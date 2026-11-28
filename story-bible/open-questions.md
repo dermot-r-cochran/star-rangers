@@ -134,7 +134,7 @@ stand.
 
 ---
 
-## S16E05, what is lifted, and the row that is not — `intake-2026-11-28-s16e05.md`, 28 November 2026 — drafted and held; fifteen choices open
+## S16E05, what is lifted, and the row that is not — `intake-2026-11-28-s16e05.md`, 28 November 2026 — merged; fifteen choices RULED 28 November 2026, as recommended (*"Yes, as recommended"*)
 
 The fifth episode of Below the Roof's fourth season, one chapter above: *What Is Lifted* (S16E05C01), shifts 376 to 379. Egede counts out the list of everything the party brought; every line is ticked or marked for the last shift. The junction's stones are the one count with no second column: Egede reads back the objection of shift 75, and Nakagawa enters the ruling again and does not argue it. Ferrant does not reset the gravimeter's band and closes its log as read. Egede names the class for the gap, owed since the turn of the fourth year. Nobody proposes a stone from the plain, and it is entered that nobody did. The intake lists every new fact with its contradiction search and what E06 and E07 inherit. Open, all his:
 
