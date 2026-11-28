@@ -134,6 +134,28 @@ stand.
 
 ---
 
+## S16E06, the loud that comes down twice, and a knock like the others — `intake-2026-11-28-s16e06.md`, 28 November 2026 — held, not merged; fifteen choices open
+
+The sixth episode of Below the Roof's fourth season, one chapter below: *As It Does* (S16E06C01). No shift is stated. The up-people's loud comes down a second time in a working time, with things falling in it, and nobody comes to the crack. The warm argues it and settles nothing; Went-Round goes round it and comes out where Went-Round went in. The small ones put carrying into the game, both ways. The newest sleeps through a stone, a small one calls *the smallest is asleep*, and the old one by the seep says it after them. Then a knock, as on every time, and the loud goes up. The intake lists every new fact with its contradiction search and what E07 inherits. Open, all his:
+
+1. The title (recommended: *As It Does*, as placed).
+2. Whether the ones below announce themselves at the second coming down (recommended: no; a stone answers a stone, and none was set).
+3. Where Stone-First is for the second coming down (recommended: on the line, until the loud has gone up twice).
+4. Who says *the smallest is asleep* after the small one (recommended: the old one by the seep, in answer to another old one).
+5. Why the small one calls it (recommended: the newest's hand does not open at the stone).
+6. *"Is it another working time, then? With no stone in it?"* (recommended: asked, and not settled).
+7. Went-Round's own, that a thing for the people would come to the line (recommended: keep, as Went-Round's).
+8. The small one who says somebody could go and look (recommended: keep).
+9. Carrying, both ways (recommended: as drafted).
+10. A flagged line on what Carried-It-Sleeping carried (recommended: keep).
+11. *"Stone-First moved one place along, so that the next would have somewhere to go"* (recommended: keep).
+12. How much of the last knock is told (recommended: the whole knock in the season's formula).
+13. The loud after that knock (recommended: uncounted, which leaves E07 free).
+14. Length, about 2,640 words, and what follows a ruling (recommended: leave; one later pull request with Episodes 1 to 5's for cast pages, the season page and an image).
+15. The timestamp (recommended: *many tellings after two stood on the line*).
+
+---
+
 ## S16E05, what is lifted, and the row that is not — `intake-2026-11-28-s16e05.md`, 28 November 2026 — merged; fifteen choices RULED 28 November 2026, as recommended (*"Yes, as recommended"*)
 
 The fifth episode of Below the Roof's fourth season, one chapter above: *What Is Lifted* (S16E05C01), shifts 376 to 379. Egede counts out the list of everything the party brought; every line is ticked or marked for the last shift. The junction's stones are the one count with no second column: Egede reads back the objection of shift 75, and Nakagawa enters the ruling again and does not argue it. Ferrant does not reset the gravimeter's band and closes its log as read. Egede names the class for the gap, owed since the turn of the fourth year. Nobody proposes a stone from the plain, and it is entered that nobody did. The intake lists every new fact with its contradiction search and what E06 and E07 inherit. Open, all his:
