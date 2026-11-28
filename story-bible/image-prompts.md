@@ -6488,3 +6488,43 @@ Houses of faith family (`images.md` § 110): a leaf of the house's book at Cill 
 - **Kind:** text to image, no references, `node scripts/image-prompts.js --generate --only solstavi --variations 4` (gemini-3.1-flash-image, 2K, 16:9). One round, four takes; take 4 filed at Dermot's *"Yes, file take 4"*, through `import-image.ps1 -MaxEdge 1600 -Finish 1`, tagged generated. The prompt is the one of record in `images.md` § 111, sent verbatim.
 - **Takes:** 1, the fan stood on the back as one sail and the limb gripped like a hand; 2, a tail; 3, a tail, and the fans leaned to a sail-back; 4, six legs in three pairs, no tail, fans along the flanks, no trunk, at work on the net.
 - **Flaws passed and named:** the grasping limbs grow from the shoulders, not from beneath the head, and their tips grip the net like mittened hands.
+
+## 2026-11-28 — S13E08C03 and S02E13C01: the third attempt (Fable, desktop)
+
+The prompts of record are in `story-bible/images.md` § 113 and are not repeated here; the edit prompts are below. **Tool**: Gemini, `gemini-3.1-flash-image`, 16:9 at 2K, `scripts/image-edit.js --n 2` for every round; filed by `import-image.ps1 -MaxEdge 1600` at strength 1, 1600×893, tagged `generated` in the file's XMP. **Plates:** none of Dermot's photographs; both are interiors.
+
+### chapters/s13e08c03.jpg — filed 28 November 2026
+- **Kind:** generation with references, then an edit
+- **Source:** `images.md` § 113; references `src/images/characters/anne-de-courtney.jpg`, `src/images/characters/ernesto-strozzi.jpg`, `src/images/chapters/s13e06c01.jpg`.
+- **Run:** Round 1, take 1 of 2; edit round 2, take 1 of 2 filed.
+- **Edit prompt** (its first change, moving the window, was not made by either take):
+
+> Edit this photograph and change four things only.
+>
+> 1. The window. Move the open window so that it is directly behind the woman in the left foreground. The wall behind her back, at the left of the frame where the empty chair stands, now has the one tall deep window opening in it, with its pair of heavy plain wooden shutters folded back and no glass, and through it the same low clay-tiled roofs, whitewashed walls and strip of pale sea in bright daylight, with nobody in sight. She sits with her back squarely to this window: the bright opening is right behind her head and shoulders, her hair and shoulders have a rim of daylight, and her face stays in soft open shade. The far wall at the end of the table, where the window was, is now plain bare whitewashed wall with no opening in it. The daylight in the room now comes from the window behind her. Remove the empty chair.
+>
+> 2. The man at the far end of the table keeps his pose, leaning back with his head raised, but his raised face is turned toward that window behind her, at the left, listening. His right hand rests still and closed on his knee, with no gesture.
+>
+> 3. The two cases by the right-hand wall: replace the latched hard plastic equipment cases with two smooth sealed matte grey capsules about the length of a forearm, lying one on the other, each with rounded ends and one fine seam round its middle, and no handles, no latches, no ribs, no hinges and no feet.
+>
+> 4. On the table: the small dark stoneware lamp is unlit, with no flame. The thick bound book in the foreground becomes a thick shut bound set of thin matte dark grey leaves like the slates, with no paper pages showing at its edges. The cups have no handles.
+>
+> Keep everything else exactly as it is: her face, her grey hair in its knot, her deep olive uniform and collar tab, her eyes down on the dark slate and the stylus in her hand; his face, grey hair and beard and his uniform; the one long scarred timber table running away from the camera, the jug, the stack of slates, the olive shell and the dark wool cloak on the pegs, the whitewash, the board floor, the colour and the grain. Nobody else in the room. No readable text, lettering or numerals anywhere. A photograph, not a render.
+
+### chapters/s02e13c01.jpg — filed 28 November 2026
+- **Kind:** generation with references, then an edit
+- **Source:** `images.md` § 113; references `src/images/chapters/s04e01c01.jpg`, `src/images/chapters/s04e03c01.jpg`, `src/images/chapters/s02e11c01.jpg`.
+- **Run:** Round 1, take 2 of 2; edit round 2, take 2 of 2 filed.
+- **Edit prompt:**
+
+> Edit this photograph and change four things only.
+>
+> 1. The top right corner: remove the mouth and chin of the person at the upper right edge entirely. No part of any face or head is in the picture; that corner shows only the pale ribs of the dock wall and the top of the rust-brown shoulder.
+>
+> 2. The grey-green sleeves at the left: each sleeve ends at the wrist in one plain smooth close band of the same heavy cloth, with no button, no buttonhole, no placket and no shirt cuff, and the garment has no buttons and no pocket flap anywhere. It is a plain work shell, not a shirt or a jacket of today.
+>
+> 3. The freight crates: each crate is one plain squared block of matte pale grey composite with softly rounded edges and perfectly smooth flat faces, with one fine seam round its middle and one small round dull bronze seal on that seam. Remove the lid outlines, the notches, the recessed grips, the corner fittings and the bronze edging strips, so that nothing about a crate looks like a cooler, a storage box or a case with a lid.
+>
+> 4. The folded sheet: the small sheet of pale paper is folded once into a short flat strip and lies pressed flat against the side of the cup, held under the single turn of string across its middle, its ends no longer than the cup's side. It does not hang below the string like a ribbon or a tag, and it is completely blank.
+>
+> Keep everything else exactly as it is: all four hands and their positions, the pale stoneware cup, the undyed cloth and string, the young strawberry plant with its three leaves, the bare forearms and the cloth brace on one wrist, the rust-brown short sleeve, the dark slate arm steadying a crate at the right edge, the low cart, the long rounded freight pod in its rest, the pale ribs and deck, the cool even light, the focus, the colour and the grain. No readable text, lettering, numerals or markings anywhere. A photograph, not a render.
