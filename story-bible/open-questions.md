@@ -134,7 +134,7 @@ stand.
 
 ---
 
-## S16E04, two returns and nobody to say whose — `intake-2026-11-28-s16e04.md`, 28 November 2026 — DRAFTED on Fable, held and not merged; fifteen choices OPEN, each with a recommendation
+## S16E04, two returns and nobody to say whose — `intake-2026-11-28-s16e04.md`, 28 November 2026 — merged; fifteen choices RULED 28 November 2026, as recommended (*"Approved as recommended"*)
 
 The fourth episode of Below the Roof's fourth season, one chapter above: *Two Returns* (S16E04C01). It is the shift of S16E03 from the roof, shift 347. Aravena's light goes to the side and finds feet; the handheld has two upright shapes and two thermal returns; the gravimeter has nothing at that minute; the entry says two were present and one answered. The survey cannot say whose the second return was and enters no guess. The intake checks each of E03's fourteen points against the chapter and lists every new fact with its contradiction search. Open, all his:
 
