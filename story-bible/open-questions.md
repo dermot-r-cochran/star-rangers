@@ -134,6 +134,28 @@ stand.
 
 ---
 
+## S16E05, what is lifted, and the row that is not — `intake-2026-11-28-s16e05.md`, 28 November 2026 — merged; fifteen choices RULED 28 November 2026, as recommended (*"Yes, as recommended"*)
+
+The fifth episode of Below the Roof's fourth season, one chapter above: *What Is Lifted* (S16E05C01), shifts 376 to 379. Egede counts out the list of everything the party brought; every line is ticked or marked for the last shift. The junction's stones are the one count with no second column: Egede reads back the objection of shift 75, and Nakagawa enters the ruling again and does not argue it. Ferrant does not reset the gravimeter's band and closes its log as read. Egede names the class for the gap, owed since the turn of the fourth year. Nobody proposes a stone from the plain, and it is entered that nobody did. The intake lists every new fact with its contradiction search and what E06 and E07 inherit. Open, all his:
+
+1. The shifts (recommended: 376 to 379, printed; the last shift's number left to E07).
+2. The class for the gap (recommended: *Dark, attended*; the alternatives are *Dark, kept* and *Interval by event*).
+3. The timing of the note (recommended: it went into the fourth summary on time, with its class line marked *owed* and signed so).
+4. Whether the planetary desk replies (recommended: no reply; the notice of the run is all that comes).
+5. Ferrant's line about the band (recommended: *"Strike the afternoon"*, then a written correction of her line 1).
+6. How the log is closed as read before the last shift (recommended: closed in her file on shift 378, later evenings added; sealed on the last shift).
+7. The numbers of the stones (recommended: 314 and 316 printed; the handset's three numbers not).
+8. *"None, as far as a light held low reaches along the row"* (recommended: keep the qualification).
+9. Egede's not asking (recommended: as drafted, written down, with a line that nobody proposed any change to the knock).
+10. The second descent each shift, which binds E06 (recommended: stated, nothing itemised).
+11. Three flagged lines (recommended: keep all three).
+12. The title (recommended: *What Is Lifted*, as placed).
+13. The objection read back (recommended: read whole and not raised, with *"It remains"*).
+14. Length, about 4,060 words, and what follows a ruling (recommended: leave; one later pull request with Episodes 1 to 4's for cast pages, the season page and an image).
+15. Aravena's question about who comes after (recommended: asked once and answered with the window's line).
+
+---
+
 ## S16E04, two returns and nobody to say whose — `intake-2026-11-28-s16e04.md`, 28 November 2026 — merged; fifteen choices RULED 28 November 2026, as recommended (*"Approved as recommended"*)
 
 The fourth episode of Below the Roof's fourth season, one chapter above: *Two Returns* (S16E04C01). It is the shift of S16E03 from the roof, shift 347. Aravena's light goes to the side and finds feet; the handheld has two upright shapes and two thermal returns; the gravimeter has nothing at that minute; the entry says two were present and one answered. The survey cannot say whose the second return was and enters no guess. The intake checks each of E03's fourteen points against the chapter and lists every new fact with its contradiction search. Open, all his:
