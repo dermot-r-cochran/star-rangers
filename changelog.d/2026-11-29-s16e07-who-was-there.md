@@ -1,3 +1,0 @@
-### Added
-
-- **S16E07: *Who Was There* and *Slept Through It* (S16E07C01, C02)** (`src/seasons/s16/e07/`, `src/seasons/s16/index.md`, `src/lore/planets/fliade.md`, `src/lore/pandoids.md`, `src/timeline/2835-the-fliade-station-is-lifted.md`, `story-bible/intake-2026-11-29-s16e07.md`, 2026-11-29, Fable). The finale of Below the Roof's fourth season and of the thread: the survey's last shift and its last log entry, and the first working time with no loud below. The season page describes the whole season; the Fliade and Pandoids entries gain one revised sentence each, and the timeline one entry. No images. **Held, not merged:** the draft's choices, the newest one's name among them, are in the intake.

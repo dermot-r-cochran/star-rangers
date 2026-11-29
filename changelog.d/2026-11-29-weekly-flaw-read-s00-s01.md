@@ -1,3 +1,0 @@
-### Fixed
-
-- **Weekly flaw read, S00–S01: four number and front-matter fixes** (`src/seasons/s01/e02/s01e02c02.md`, `src/seasons/s01/e02/index.md`, `src/seasons/s01/e05/s01e05c01.md`, `src/seasons/s00/e05/index.md`, `src/seasons/s00/e05/s00e05c01.md`, `src/characters/kirsi-lund.md`, 2026-11-29, Opus). Rook-7's *"three days ago"* at the grove is now two, which agrees with E03C01. The Episode 2 introduction now places the grove two days after the causeway. Syra's reading dates from *the early winter*, when it was formed. The S00E05 cadet is *held nearly eight minutes*, not nine; nine was the board's estimate.
