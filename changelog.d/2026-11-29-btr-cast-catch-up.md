@@ -1,0 +1,3 @@
+### Changed
+
+- **The Below the Roof cast pages, Episodes 3 to 7 of Seasons 11, 12 and 14** (`src/characters/` for Nakagawa, Aravena, Ferrant, Egede, Stone-First, Carried-It-Sleeping, Keeps-A-Hand-On-It and Went-Round; `story-bible/intake-2026-11-29-btr-cast-catch-up.md`, 2026-11-29, Fable). Each page gains what those eighteen chapters establish, in time order, before its Season 16 paragraphs. Four corrections: Nakagawa's count is sixteen shifts, not sixty-three; Keeps-A-Hand-On-It was the youngest for the thread's second season and most of its third; *the smallest* passed on in 2834 UCSD; Aravena's description is dated to the first knock. No status changes. **Held, not merged:** thirteen choices are in the intake.

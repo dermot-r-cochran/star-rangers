@@ -134,6 +134,26 @@ stand.
 
 ---
 
+## The Below the Roof cast pages, Episodes 3 to 7 of Seasons 11, 12 and 14 — `intake-2026-11-29-btr-cast-catch-up.md`, 29 November 2026 — drafted on Fable, held; thirteen choices OPEN, each with a recommendation
+
+Option (b) of choice 11 of `intake-2026-11-29-s16-pages.md`, which was ruled on (a), *leave the gap*, and asked for in the session afterwards. The eight cast pages gain what the eighteen chapters of S11E03 to E07, S12E03 to E07 and S14E03 to E07 establish, in time order, before each page's Season 16 paragraphs: Nakagawa, Aravena, Ferrant and Egede above; Stone-First, Carried-It-Sleeping, Keeps-A-Hand-On-It and Went-Round below. Four corrections: Nakagawa's count under *something happened* is sixteen and not sixty-three; Keeps-A-Hand-On-It was the youngest for the thread's second season and most of its third; *the smallest* passed to the newest one in 2834 UCSD; and Aravena's `description` no longer says the dark is asked at the end of every working time since. No status changes, no page is made, and no image. No line of this file is answered by these chapters. The intake lists each change with the chapter line it rests on. Open, all his:
+
+1. The pass itself, against the ruling on choice 11 (recommended: as drafted, held for him).
+2. How much each page takes (recommended: one paragraph for the rest of each season; one item to an episode on Egede's page).
+3. Carried-It-Sleeping's page and shift 41 (recommended: each record under its own heading, and no sentence joining them).
+4. Nakagawa's count (recommended: *sixteen*, as corrected).
+5. The seasons for which Keeps-A-Hand-On-It was the youngest (recommended: *the second season below the roof and most of its third*).
+6. How long *the smallest* stayed true (recommended: the page says when the word passed).
+7. Aravena's `description` (recommended: *from then until the first knock*, in the past tense).
+8. Things thought, or said and not filed, on a page (recommended: each given as its owner's, marked not said or not filed).
+9. The old one at the edge of the amber (recommended: *the old one*, with no name, no page, and the thing said twice not given).
+10. Went-Round's page and Season 12, where Episode 1 is not on the page (recommended: Episodes 3, 5 and 7 only, as placed).
+11. The pages around the cast: *The Told*, Fliade, Pandoids, the thread page, the Survey Corps entry (recommended: leave them).
+12. The Season 13 pages, choice 7 of `intake-2026-11-28-s13e08-pages.md` (recommended: its own pass, on its own ruling).
+13. Aravena's fourth-year sentence on no longer stopping at the bottom of the passage (recommended: leave it).
+
+---
+
 ## The pages after Season 16 — `intake-2026-11-29-s16-pages.md`, 29 November 2026 — merged; thirteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
 The pages pull request that the last choice of each Season 16 intake named. The eight cast pages are brought up to 2835 UCSD from the chapters: Nakagawa, Aravena, Ferrant and Egede above; Stone-First, Carried-It-Sleeping, Keeps-A-Hand-On-It and Went-Round below. Egede's years are corrected, S14E07's episode page no longer calls itself the thread's close *for now*, *The Told* gains the newest one's name, and five sentences on the Fliade and Pandoids entries are moved into the past. No page is made for the newest one, no image is made, and ten chapter images are owed. The intake lists each change with the chapter line it rests on. Open, all his:
