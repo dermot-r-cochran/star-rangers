@@ -17,41 +17,17 @@ const matter = require("gray-matter");
 const { createMarkdownRenderer, parsePovInfo } = require("../../lib/markdown-containers");
 const { getContentFilter, isCharacterPovIncluded } = require("../../lib/content-filter");
 const { getEdition } = require("../../lib/editions");
-const { ownPortrait } = require("../../lib/character-image");
+const { loadCharacterPages } = require("../../lib/character-pages");
 
 const SEASONS_DIR = path.join(__dirname, "..", "seasons");
 const CHARACTERS_DIR = path.join(__dirname, "..", "characters");
 const CHAPTER_FILENAME = /^s(\d\d)e(\d\d)c(\d\d)\.md$/;
 
-// Maps character front-matter `id` (the key :::pov blocks use) to that
-// character's portrait and page URL. Keyed by `id` rather than filename
-// because the two differ (id "tissadelle" lives in tissadelle-shepherd.md),
-// and a POV id with no character page - or a page with no portrait - simply
-// yields no portrait, which the layout renders as nothing.
+// Maps character front-matter `id` (the key :::pov blocks use, plus any
+// `pov_ids:` aliases) to that character's portrait and page URL: see
+// lib/character-pages.js, which the chapter renderer shares.
 function loadCharacterPortraits() {
-  const map = new Map();
-  for (const entry of fs.readdirSync(CHARACTERS_DIR)) {
-    if (!entry.endsWith(".md") || entry === "index.md") continue;
-    const { data } = matter(fs.readFileSync(path.join(CHARACTERS_DIR, entry), "utf8"));
-    if (!data.id) continue;
-    const record = {
-      // A borrowed picture is not a portrait (lib/character-image.js).
-      image: ownPortrait(data.image),
-      imageAlt: data.image_alt || null,
-      url: `/characters/${entry.replace(/\.md$/, "")}/`
-    };
-    map.set(String(data.id).toLowerCase(), record);
-    // A page may also answer to other POV ids (`pov_ids:`, since 2026-10-10):
-    // three chapters name a character by an id that is not the page's own
-    // ("krast" for maren-solveig-krast, "karla-wender" for wender,
-    // "marisol-achebe" for achebe). Renaming the chapter's id would move the
-    // scene-POV page's URL and comment thread, which embed it, so the page
-    // declares the extra ids instead and the chapters stay as written.
-    for (const alias of Array.isArray(data.pov_ids) ? data.pov_ids : []) {
-      if (alias) map.set(String(alias).toLowerCase(), record);
-    }
-  }
-  return map;
+  return loadCharacterPages(CHARACTERS_DIR);
 }
 
 function findChapterFiles(dir) {
