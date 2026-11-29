@@ -134,7 +134,7 @@ stand.
 
 ---
 
-## The pages after Season 16 — `intake-2026-11-29-s16-pages.md`, 29 November 2026 — held, not merged; thirteen choices OPEN, each with a recommendation
+## The pages after Season 16 — `intake-2026-11-29-s16-pages.md`, 29 November 2026 — merged; thirteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
 The pages pull request that the last choice of each Season 16 intake named. The eight cast pages are brought up to 2835 UCSD from the chapters: Nakagawa, Aravena, Ferrant and Egede above; Stone-First, Carried-It-Sleeping, Keeps-A-Hand-On-It and Went-Round below. Egede's years are corrected, S14E07's episode page no longer calls itself the thread's close *for now*, *The Told* gains the newest one's name, and five sentences on the Fliade and Pandoids entries are moved into the past. No page is made for the newest one, no image is made, and ten chapter images are owed. The intake lists each change with the chapter line it rests on. Open, all his:
 

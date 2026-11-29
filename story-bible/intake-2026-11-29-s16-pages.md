@@ -188,6 +188,8 @@ Twelve sentences go a step past restating a `canon_facts` line. Each was held to
 
 ## Choices for him
 
+**RULED 29 November 2026**, his words: *"Yes, as recommended"*; all 13 settled on (a), as drafted.
+
 Thirteen. Each has a recommendation and its basis. Where a choice is already placed, the other option is a small change. None is settled here.
 
 1. **The four adults' status.**
