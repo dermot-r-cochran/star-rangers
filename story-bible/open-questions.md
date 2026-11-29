@@ -148,7 +148,7 @@ The choices, each his:
 
 Whichever he rules, the staging rule in (3) is now followed in the image register regardless (`images.md` §§ 114 to 118 already stage this way). Drafting the glossary entry under (1) is an hour's work and waits on his word.
 
-## The Five Islands cast pages, S13E02 to S13E07 — `intake-2026-11-29-five-islands-cast-catch-up.md`, 29 November 2026 — held, not merged; eight choices OPEN
+## The Five Islands cast pages, S13E02 to S13E07 — `intake-2026-11-29-five-islands-cast-catch-up.md`, 29 November 2026 — merged; eight choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
 Option (b) of choice 7 of `intake-2026-11-28-s13e08-pages.md`, which was ruled on (a), *leave the gap*, and asked for on 29 November (*"Yes please"*, to *the Season 13 cast pages*); it is also the pass choice 12 of the note below set aside. The pages of Wren, Bram Tollick, Oriel Fenwick, Osbern Kell, the Abbess, la Chapelle, de Courtney and Strozzi gain what the eight chapters of S13E02 to E07 establish, in time order, before each page's S13E08 material; Strozzi's is also brought through S13E08. No corrections and no status changes. The Accounting's name is on no page. No line of this file is answered by those chapters.
 
