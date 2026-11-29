@@ -1,0 +1,3 @@
+### Added
+
+- **A picture on each chapter of Season 16, Episodes 1 to 4** (`src/images/chapters/s16e01c01.jpg` to `s16e04c01.jpg`, the six chapter pages, `story-bible/images.md` § 114, `story-bible/image-prompts.md`, 2026-11-29, Fable, desktop, under his instruction of 15 November that every chapter carries one and his 29 November word to generate for chapters reviewed at least once). Six frames by § 53's method with filed frames as references: the warm during the telling, the answer at the line, the supply run's day on the roof, the junction with four, two of the Told on the line, and the fifty-two seconds as the lamp saw them. The station and the run's craft stay undrawn, no child of the Told is pictured, and what each frame passes and names is in § 114.
