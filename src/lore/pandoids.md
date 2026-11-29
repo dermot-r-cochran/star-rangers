@@ -2,7 +2,7 @@
 layout: lore-entry.njk
 title: "Pandoids"
 revealed_by: s11e01c01
-revised_by: [s12e01c06, s14e02c03]
+revised_by: [s12e01c06, s14e02c03, s16e07c01]
 category: "Species"
 tags: [pandoids, fliade, the-told, species, cavern-biosphere, first-contact, below-the-roof, star-rangers]
 description: "The people of Fliade's deep cavern networks, named Pandoids by the survey that found them and the Told by themselves: large, upright and furred, on the Endoskelia frame and nobody's relatives, who do not travel in space, keep their record by speaking it, and name one another by tellings."
@@ -99,6 +99,8 @@ The Survey Corps' surface party began work in the upper levels in 2831 UCSD, und
 In 2832 UCSD one of the party's relay units was carried from the junction where the party had left it and stood upright at the line where the party's own tracks stopped. The survey filed two readings of the act and kept both. After it, the survey lead ruled that the party announces itself. Before every shift one of the party sets a stone of the upper levels on the line and steps back, and an adult standing on the line answers by moving a rock. Neither side has crossed the line.
 
 In 2834 UCSD, the survey's fourth year on the ground, something was said at the line by the one who answers to the one who knocked. The party heard it and did not record it, and the survey holds no word of it. The people's side is held by way of the thread: one of the up-people was told a telling, and the Told no longer hold the up-people to be people who have not been told. Being told one thing does not make a person one of the Told.
+
+In 2835 UCSD, its fifth year on the ground, the surface party was lifted entire, the stones it had set on the line were left as set, and the survey window stands open ([*Who Was There*, S16E07C01](/star-rangers/seasons/s16/e07/s16e07c01/)).
 
 The charter has a harder question here than the Protocols do. The Rangers enter a world by invitation and leave when it is withdrawn, and there is no body on Fliade that can issue an invitation in any form the charter recognises. The Pandoids did not come to anyone. They were arrived at. [Fliade](/star-rangers/lore/planets/fliade/) carries that question, and the record does not resolve it.
 

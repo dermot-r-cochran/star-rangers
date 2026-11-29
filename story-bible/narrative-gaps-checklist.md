@@ -161,11 +161,15 @@ said 205 and seven (updated there the same day).
   the same day, and the sixteenth Deputy knocks at the hatch (S09E08C02). His
   seven choices are ruled, as recommended (`intake-2026-11-27-s09e08.md`);
   the page updates are in `intake-2026-11-27-s09e08-pages.md`.
-- [ ] **Below the Roof** — the survey's last shift; a fourth season, last in
-  order. His choice 9 is ruled (27 November): the survey leaves. A
-  treatment is written and waits on his read, with thirteen choices
-  (`below-the-roof-fourth-season-treatment.md`, 28 November); no chapter is
-  drafted.
+- [x] **Below the Roof** — the survey's last shift; a fourth season, last in
+  order. Paid 29 November 2026 by Season 16, seven episodes and ten chapters
+  (S16E01 to S16E07, #2201 to #2210), closed by S16E07C01 *Who Was There* and
+  S16E07C02 *Slept Through It*: on shift 382 the station is lifted entire, the
+  319 stones are left as set, and the last entry ends on who was there; below,
+  on the first working time with no loud, the newest one is named
+  Slept-Through-It. Every choice of the treatment and of each episode is ruled,
+  as recommended (`below-the-roof-fourth-season-treatment.md`,
+  `intake-2026-11-29-s16e07.md`).
 - [x] **Five Islands** — a crowning, entered three ways; one episode.
   Paid 28 November 2026 by S13E08 (S13E08C01 *As Long as a Name*, S13E08C02
   *The Day's Line*, S13E08C03 *As Heard*, #2185): in the survey's fourth year
