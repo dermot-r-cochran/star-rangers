@@ -6684,3 +6684,48 @@ Edit this photograph. Change exactly one thing and nothing else: the lit rectang
 Edit this photograph. Change exactly one thing and nothing else: the open book lying on the shelf beside the cat. Make both of its open pages completely blank, plain pale paper with no printed lines, no handwriting and no marks of any kind. Keep the cat, the woman, the shelves, the volumes, the dark aisle, the light and the grain exactly as they are.
 ```
 
+
+## 2026-11-29 — Coda chapter pictures (§118): run record
+
+Generation: `node scripts/image-prompts.js --generate --only <keys>` (gemini-3.1-flash-image, 2K, 16:9, 2 variations). Edits: `scripts/image-edit.js`. The edit prompts, verbatim:
+
+### image-out/editsC/c01.txt
+
+```
+Edit this photograph. Change exactly two things and nothing else; keep everything else exactly as it is: the man, his pose, the file in his hands, the open drawer and its files, the room, the window and the grain.
+
+First: remove the small dark keyhole from the upper part of the cabinet, so the cabinet's top face is plain smooth composite with nothing set into it.
+
+Second: the open drawer's visible sides. Remove the metal telescopic slide rails, so the drawer is a plain smooth moulded box that simply sits open, with no metal runners, no wheels and no hardware showing anywhere on it.
+```
+
+### image-out/editsC/c02.txt
+
+```
+Edit this photograph. Change exactly two things and nothing else; keep everything else exactly as it is: the man, his pose, his hand on the counter, the black cat on the cabinet, the window and the grain.
+
+First: the pale sheet lying on the counter under his hand. Remove the pressed plant leaf from it, so it is one plain pale rectangular form lying flat, completely blank, with nothing printed, drawn or fixed on it.
+
+Second: the lit panels and the lit strip in the ceiling. Remove them, so the ceiling is plain smooth pale composite with no visible light fittings, and the room stays lit exactly as softly as it is now, as if from no visible source.
+```
+
+### image-out/editsC/c05.txt
+
+```
+Edit this photograph. Change exactly one thing and nothing else: the pale green leaf hanging from the person's left hand. Replace it with a single small pale sheet of paper folded once, held loosely between the fingers, completely blank, with nothing printed or written on it. Keep the person, the kit bag, the doors, the plant, the floor, the light and the grain exactly as they are.
+```
+
+
+### Addendum, the same day — the Five-O cabinets re-made at Dermot's "Filing cabinets are anachronistic"
+
+```
+Edit this photograph. Change exactly two things and nothing else; keep everything else exactly as it is: the man, his pose, the file in his hands, the open drawer, the flat files in it, the room, the window and the grain.
+
+First: remove the thin metal bar handle from the wall panel above and left of the drawer, so that panel is smooth unbroken composite like its neighbours.
+
+Second: remove the metal telescopic slide rail visible under the open drawer's side, so the drawer is a plain smooth moulded tray that simply sits open with no metal hardware anywhere on it.
+```
+
+```
+Edit this photograph. Change exactly one thing and nothing else: the front of the tall pale cabinet the black cat is lying on. Remove every drawer front, every handle recess and every horizontal division from it, so that its whole front is one smooth, seamless, unbroken surface of pale matte composite, like a plain built-in wall unit, with at most one faint vertical seam. Keep the cat, the man, the blank form on the counter, the window, the light and the grain exactly as they are.
+```

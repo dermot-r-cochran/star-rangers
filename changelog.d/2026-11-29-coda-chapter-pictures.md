@@ -1,0 +1,3 @@
+### Added
+
+- **A picture on each chapter of the three 27 November codas** (`src/images/chapters/s04e07c01.jpg`, `s04e07c02.jpg`, `s08e08c01.jpg`, `s09e08c01.jpg`, `s09e08c02.jpg`, the five chapter pages, `story-bible/images.md` § 118, `story-bible/image-prompts.md`, 2026-11-29, Fable, desktop). The bottom drawer opened at last and the form come home with the bureau's cat reading it upside down (Orbital Five-O); the comb turned to the first warm light (Church Space); the telling at the door on the day the order came, and the sixteenth Deputy reading the doors (Young Star Rangers). Every chapter of Seasons 0 to 16 now carries a picture. What each frame passes and names is in § 118.
