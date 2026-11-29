@@ -29,14 +29,16 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 
 | Thread | Seasons | Chapters | State |
 |---|---|---|---|
-| **Founding Era** | 0 | 7 | **Complete** — 2712 departure through the 2723 signing; gained *Correctly Formed* (S00E02C03), the first chapter in Sildron Drey's viewpoint, drafted 19 November 2026 |
-| **Tissadelle Shepherd's Arc** | 1, 3, 5, 6, 7 | 56 | The spine. Ends written; middle thin (S3 eleven chapters, five in Episode 1, four in Episode 2, which opened 4 October 2026 and gained *Received* on 2 November, and two in Episode 3, *Spent*, 9 November, and *On Assumption*, 16 November); S5 gained its E00 on 4 October 2026, and E00 its third chapter, *At Its Ends*, on 23 November 2026, Kane's answer to the letter of *Not Asked* and his first viewpoint; S1 gained her first viewpoint 7 October 2026 (*Station Time*, S01E01C04) — until then no Season 1 chapter named her |
-| **Undercover Pets** | 2 | 15 | Substantial; eleven episodes |
-| **Orbital Five-O** | 4, 10 | 13 | Season 4 six chapters, two in each of E00 (the Shepherd guest, 4 October 2026, and *Nobody at the Desk*), E01 and E02; Season 10 complete at seven (the Deputy's strand five, the crew's two), closed 3 October 2026 |
-| **Church Space** | 8 | 2 | The overlay's own thread; tier-gated to the contemplative editions |
-| **Young Star Rangers** | 9 | 5 | **Complete** — one episode, the corridor season; the fifth chapter (3 October 2026) pays the officer's silence, ruled complete the same day |
-| **Below the Roof** | 11, 12, 14 | 24 | Seasons 11 and 12, each two episodes, both complete (`below-the-roof-second-season-treatment.md`); Season 14, the third season, drafted 19 October 2026, seven chapters in two episodes, four below and three above (`below-the-roof-third-season-treatment.md`) |
-| **The Infinite Castle and the Timeless Library** | 13 | 4 | Registered 3 October 2026; two chapters in each strand, the convergence closing both, all rulings landed 4 October; whether either strand grows is Dermot's (`five-islands-treatment.md`) |
+| **Founding Era** | 0 | 12 | **Complete** — 2712 departure through the 2723 signing; nothing proposed |
+| **Tissadelle Shepherd's Arc** | 1, 3, 5, 6, 7, 15 | 89 | **Complete** — Season 15, seven episodes, closed by S15E07C01 *You're Up Early* (27 November 2026) |
+| **Undercover Pets** | 2 | 17 | **Complete** — coda S02E13C01 *Not Carried*, Lev Saunders as a Cadet in 2837 (28 November 2026) |
+| **Orbital Five-O** | 4, 10 | 27 | **Complete** — coda S04E07, the Threnody matter closed (27 November 2026) |
+| **Church Space** | 8 | 9 | **Complete** — coda S08E08C01 *If There's Anything* (27 November 2026); tier-gated to the contemplative editions |
+| **Young Star Rangers** | 9 | 14 | **Complete** — coda S09E08, Varn's reposting (27 November 2026) |
+| **Below the Roof** | 11, 12, 14, 16 | 52 | **Complete** — Season 16, the fourth and last, closed by S16E07 *Who Was There* and *Slept Through It* (29 November 2026) |
+| **The Infinite Castle and the Timeless Library** (Five Islands) | 13 | 13 | **Complete** — coda S13E08, a crowning entered three ways (28 November 2026) |
+
+**Re-counted from disk on 29 November 2026**, at the close of the completion plan (`thread-completion-2026-11-27.md`): 233 chapter files in seventeen seasons (0 to 16), eight threads, every one complete. Counted per `lib/storyline-threads.js`, chapters as `sNNeNNcNN.md` under each season.
 
 ---
 
@@ -108,7 +110,7 @@ against `src/seasons/` on 20 October 2026 and held.
 
 ### Treated, nothing drafted
 
-- [ ] **The Five Islands** — *The Infinite Castle and The Timeless Library*: the
+- [x] **The Five Islands** — *The Infinite Castle and The Timeless Library*: the
   court's oral chronicle against the Abbey's Long Accounting, the survey's
   instrument log off both (`five-islands-treatment.md`). First chapter
   drafted 3 October 2026 (S13E02C01 *The Same Hand*, the Library's strand)
@@ -120,6 +122,9 @@ against `src/seasons/` on 20 October 2026 and held.
   October (*1 a 2 yes 3 yes*); the convergence drafted the same day as
   S13E01C02 *A Door Was Given* and S13E02C02 *Always There* on shape (a),
   ruled the same day (*1 a 2 yes 3 yes*; `intake-2026-10-04.md`).
+  Drafted since, and completed 28 November 2026 by the coda S13E08 (#2185),
+  thirteen chapters in all; see the *Five Islands* entry under the completion
+  plan above.
 
 ### Thread completion: the map of 27 November 2026
 
