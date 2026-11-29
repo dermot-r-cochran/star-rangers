@@ -6582,3 +6582,88 @@ The prompts of record are in `story-bible/images.md` § 113 and are not repeated
 > 4. The folded sheet: the small sheet of pale paper is folded once into a short flat strip and lies pressed flat against the side of the cup, held under the single turn of string across its middle, its ends no longer than the cup's side. It does not hang below the string like a ribbon or a tag, and it is completely blank.
 >
 > Keep everything else exactly as it is: all four hands and their positions, the pale stoneware cup, the undyed cloth and string, the young strawberry plant with its three leaves, the bare forearms and the cloth brace on one wrist, the rust-brown short sleeve, the dark slate arm steadying a crate at the right edge, the low cart, the long rounded freight pod in its rest, the pale ribs and deck, the cool even light, the focus, the colour and the grain. No readable text, lettering, numerals or markings anywhere. A photograph, not a render.
+
+## 2026-11-29 — Season 16 chapter pictures (§114 and §115): run record
+
+Generation: `node scripts/image-prompts.js --generate --only <keys>` (gemini-3.1-flash-image, 2K, 16:9, 2 variations); a second round for s16e03c01 and s16e07c02 after round 1 failed on staging (the two Told turned inward to meet the person; the row doubled). Edits: `scripts/image-edit.js`, two takes each, on the takes named in images.md. The edit prompts, verbatim:
+
+### image-out/chapters-s16e01c01/edit-1.txt
+
+```
+Edit this photograph. Change only the heads of the five furred beings; keep everything else in the picture exactly as it is: the cave, the glowing fungus, the floor, every body, every coat, the light and the grain.
+
+Turn every head the same way, so that all five beings — the four lying down and the one standing — face toward the right edge of the picture and past it, toward something out of the picture to the right that cannot be seen. No being looks at the standing one, no being looks at the camera, and the standing one looks the same way as all the others, so that it is plainly one listener among many and not a speaker. Keep each lying being's head raised exactly as high as it is now, no higher. The standing being's head becomes a dark unlit profile turned to the right, with no eye visible and no light on its face; keep its body, posture and fur exactly as they are. Do not add anything, do not remove any being, do not brighten the picture.
+```
+
+### image-out/chapters-s16e01c01/edit-2.txt
+
+```
+Edit this photograph. Change exactly two heads and nothing else; keep everything else in the picture exactly as it is: the cave, the glowing fungus, the floor, every body, every coat, the light and the grain.
+
+First: the large standing furred being in the middle. Turn its head so that it faces toward the right edge of the picture, the same way as the lying beings on the left are facing. Its face stays a dark unlit profile with no eye visible; its body, posture and fur do not change; only the head turns from left to right.
+
+Second: the lying being at the far right of the picture. Turn its head so that it also faces toward the right edge of the picture, away from the standing one, with its head raised exactly as high as it is now.
+
+After the edit, all five beings face the same way, toward the right edge of the picture and past it, toward something out of the picture that cannot be seen. Nobody looks at the standing one and nobody looks at the camera. Do not add anything and do not remove anything.
+```
+
+### image-out/chapters-s16e01c01/edit-3.txt
+
+```
+Edit this photograph. Change exactly one thing and nothing else: the lying furred being at the far right of the picture. Turn its head so that it faces toward the right edge of the picture, the same way as every other being in the picture is facing, with its head raised exactly as high as it is now and its body unchanged. Keep everything else in the picture exactly as it is: the cave, the glowing fungus, the floor, the standing being, the other three lying beings, the light and the grain. Do not add anything and do not remove anything.
+```
+
+### image-out/edits/e01c02.txt
+
+```
+Edit this photograph. Change exactly two things and nothing else; keep everything else exactly as it is: the cave, the stones, both figures, their poses, the light and the grain.
+
+First: the lamp in the standing person's hand. Make it a small plain matte grey block with a single softly glowing pale face, held low at the knee and pointed down at the ground, so that its light is soft and pools on the sand near the person's feet instead of glaring. It must not look like a glowing white bar or a lantern; it is dimmer than it is now.
+
+Second: the person's boots. Make them plain, seamless, dark moulded boots with no laces, no eyelets and no visible sole edge pattern.
+
+Do not change the furred being, the rock it touches, the row of stones, the walls or the fungus.
+```
+
+### image-out/edits/e02c01.txt
+
+```
+Edit this photograph. Change exactly three things and nothing else; keep everything else exactly as it is: the plain, the sky, the person's pose, the case carried, the wind-blown dust, the light and the grain.
+
+First: the person's boots. Make them plain, seamless, dark moulded boots with no laces and no visible tread, not wellingtons.
+
+Second: the ribbed barrel on the ground at the right. Make it a squat, plain, seamless matte pale-grey drum with smooth sides, no ribs, no rings, no lid rim and no markings.
+
+Third: the person's jacket front. Remove the zip pull and any visible zipper teeth, so the front closes with a plain sealed seam showing no fastening.
+```
+
+### image-out/edits/e02c02.txt
+
+```
+Edit this photograph. Change exactly three things and nothing else; keep everything else exactly as it is: the four people, their faces and poses, the rock walls, the floor and the grain.
+
+First: the grey cylinder in the middle. Remove the flat plate and the upright bracket at its base, so the cylinder stands upright on a small plain round base of its own, with nothing else attached to it.
+
+Second: at the mouth of the dark passage on the right, add a few small shelves of softly glowing fungus growing on the rock, amber on one side of the mouth and blue-green on the other, dim and natural.
+
+Third: make the whole scene a little darker and more cave-like, as if lit only by the two small lamps: deepen the shadows in the passages and on the upper walls, keep the pools of light on the floor.
+```
+
+### image-out/edits/e04c01.txt
+
+```
+Edit this photograph. Change exactly one thing and nothing else: the two furred feet standing in the pool of lamp light. Replace the five human-like toes with toenails on each foot with a broad, rounded animal foot ending in thick, blunt, rounded digits with no nails at all, with bare pale leathery pads underneath, wider and heavier than a human foot, pressed firmly into the soft silt. Keep the grey fur above the feet, the long black shadow, the pool of light, the silt and the darkness exactly as they are. Do not add anything.
+```
+
+### image-out/edits/e05c01.txt
+
+```
+Edit this photograph. Change exactly one thing and nothing else: the person's boots. Make them plain, seamless, dark moulded boots with no laces, no buckles and no visible tread, not wellingtons. Keep everything else exactly as it is: the plain, the sky, the stone, the blown ice dust, the person's pose seen from behind, the clothing, the light and the grain.
+```
+
+### image-out/edits/e06c01.txt
+
+```
+Edit this photograph. Change exactly one thing and nothing else: the hand resting on the stone. Make it a broad, heavy hand with thick, blunt, rounded digits and no nails, the palm and digits with bare pale leathery pads, resting flat and still on top of the stone, not gripping it. Keep the arm's fur, the stone, the body, the head, the cave and the light exactly as they are. Do not add anything.
+```
+
