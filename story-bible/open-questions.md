@@ -134,7 +134,7 @@ stand.
 
 ---
 
-## S16E07, the last shift, the last entry, and a name — `intake-2026-11-29-s16e07.md`, 29 November 2026 — held, not merged; eighteen choices open
+## S16E07, the last shift, the last entry, and a name — `intake-2026-11-29-s16e07.md`, 29 November 2026 — merged; eighteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
 The finale of Below the Roof's fourth season and of the thread, two chapters: *Who Was There* (S16E07C01, above, shift 382) and *Slept Through It* (S16E07C02, below). The knock of S16E06 is told from above and is the last. The junction is carried up, Aravena stops at the bottom of the long passage and says nothing, Ferrant seals the gravimeter, and Nakagawa's last entry closes its counts (319 knocks and stones, 163 darks, 241 handheld shifts) and ends on four names and where each stood. Below, the loud does not come down; the warm argues it; a telling of the up-people is put together with no middle; a name grows for the newest; and Stone-First goes up to the line. The season page, one sentence each on the Fliade and Pandoids entries and a timeline entry are in the same pull request. The intake lists every new fact with its contradiction search, both critic reads and exactly what was read. Open, all his:
 
