@@ -62,6 +62,30 @@ commentsCategory: lore
   <div class="lore-entry__body">
     {{ content | safe }}
   </div>
+
+  {#- "In the chapters": the chapters this build carries that reveal, revise,
+      name, link to or are cited by this page, in story order, derived at
+      build time (lib/lore-chapters.js). Dermot, 29 November 2026: *"Lore
+      pages should have links to chapters that explain, illustrate or reveal
+      that lore, if any"*. The inverse of a chapter's "In the Archive" and
+      "From the Archive", and like them it sits under the text. Absent where
+      no chapter qualifies, and left off the children's short page, which is
+      "In short only". -#}
+  {%- set storyChapters = { title: title, revealed_by: revealed_by, revised_by: revised_by } | loreChapters(page.url, collections.chapters, collections.lore) -%}
+  {% if storyChapters.length %}
+  <aside class="archive-links lore-chapters" aria-labelledby="lore-chapters-heading" data-pagefind-ignore>
+    <h2 class="archive-links__heading" id="lore-chapters-heading">In the chapters</h2>
+    <p class="archive-links__lede">Chapters of the story that show what this page records.</p>
+    <ul class="archive-links__list" role="list">
+      {% for ch in storyChapters %}
+      <li>
+        <a href="{{ ch.url }}">{{ ch.title }}</a>
+        <span class="archive-links__kind">{{ ch.id | upper }}{% if ch.relation == "revealed" %} · first revealed here{% elif ch.relation == "revised" %} · the page was revised after it{% endif %}</span>
+      </li>
+      {% endfor %}
+    </ul>
+  </aside>
+  {% endif %}
   {% endif %}
 
   <footer class="lore-entry__footer" data-pagefind-ignore>
