@@ -134,6 +134,31 @@ stand.
 
 ---
 
+## S16E07, the last shift, the last entry, and a name — `intake-2026-11-29-s16e07.md`, 29 November 2026 — held, not merged; eighteen choices open
+
+The finale of Below the Roof's fourth season and of the thread, two chapters: *Who Was There* (S16E07C01, above, shift 382) and *Slept Through It* (S16E07C02, below). The knock of S16E06 is told from above and is the last. The junction is carried up, Aravena stops at the bottom of the long passage and says nothing, Ferrant seals the gravimeter, and Nakagawa's last entry closes its counts (319 knocks and stones, 163 darks, 241 handheld shifts) and ends on four names and where each stood. Below, the loud does not come down; the warm argues it; a telling of the up-people is put together with no middle; a name grows for the newest; and Stone-First goes up to the line. The season page, one sentence each on the Fliade and Pandoids entries and a timeline entry are in the same pull request. The intake lists every new fact with its contradiction search, both critic reads and exactly what was read. Open, all his:
+
+1. The newest one's name (recommended: *Slept-Through-It*, as drafted; alternatives *Was-Asleep-For-It* and *Slept-While-We-Listened*).
+2. The last shift's number (recommended: 382).
+3. Descents on the last shift (recommended: two, as on the six before).
+4. Whose viewpoint has Aravena's wait (recommended: Nakagawa's, going up ahead and not turning).
+5. How much Nakagawa recalls there (recommended: the interval's source and Aravena's unfiled reading, one sentence each).
+6. Ferrant's ground for the line that says who was there (recommended: the one thing she can give with no band on it).
+7. The entry's form (recommended: as drafted, four counts and four lines of names).
+8. The exchange over the room under the names (recommended: keep, as cut by the critic).
+9. *"A place left to a stranger is left until they ask"*, said below (recommended: keep).
+10. The small one's question about what the line is for (recommended: asked, not answered).
+11. The newest one's hand, open at Stone-First's stone (recommended: keep).
+12. C02's last lines (recommended: as they stand, with the critic's cut above them).
+13. Four smaller critic notes not applied (recommended: leave).
+14. The thread page's intro (recommended: no edit; it does not say the thread is open).
+15. The titles (recommended: *Who Was There* and *Slept Through It*).
+16. The season page says *fourth and last*, and the lore entries gain one sentence each with their tense left alone (recommended: as placed).
+17. What follows a ruling (recommended: one pages pull request; no page for the newest).
+18. The Below the Roof line in `narrative-gaps-checklist.md` (recommended: tick it once he has ruled; not ticked here).
+
+---
+
 ## S16E06, the loud that comes down twice, and a knock like the others — `intake-2026-11-28-s16e06.md`, 28 November 2026 — merged; fifteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
 The sixth episode of Below the Roof's fourth season, one chapter below: *As It Does* (S16E06C01). No shift is stated. The up-people's loud comes down a second time in a working time, with things falling in it, and nobody comes to the crack. The warm argues it and settles nothing; Went-Round goes round it and comes out where Went-Round went in. The small ones put carrying into the game, both ways. The newest sleeps through a stone, a small one calls *the smallest is asleep*, and the old one by the seep says it after them. Then a knock, as on every time, and the loud goes up. The intake lists every new fact with its contradiction search and what E07 inherits. Open, all his:
