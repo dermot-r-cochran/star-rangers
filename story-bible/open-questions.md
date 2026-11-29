@@ -148,6 +148,21 @@ The choices, each his:
 
 Whichever he rules, the staging rule in (3) is now followed in the image register regardless (`images.md` §§ 114 to 118 already stage this way). Drafting the glossary entry under (1) is an hour's work and waits on his word.
 
+## The Five Islands cast pages, S13E02 to S13E07 — `intake-2026-11-29-five-islands-cast-catch-up.md`, 29 November 2026 — held, not merged; eight choices OPEN
+
+Option (b) of choice 7 of `intake-2026-11-28-s13e08-pages.md`, which was ruled on (a), *leave the gap*, and asked for on 29 November (*"Yes please"*, to *the Season 13 cast pages*); it is also the pass choice 12 of the note below set aside. The pages of Wren, Bram Tollick, Oriel Fenwick, Osbern Kell, the Abbess, la Chapelle, de Courtney and Strozzi gain what the eight chapters of S13E02 to E07 establish, in time order, before each page's S13E08 material; Strozzi's is also brought through S13E08. No corrections and no status changes. The Accounting's name is on no page. No line of this file is answered by those chapters.
+
+1. How much each page takes (recommended: one paragraph or item to a chapter, as placed).
+2. Oriel's page and the day Wren sat beside her (recommended: the page keeps its distance; nothing of S13E07C01 on it).
+3. Strozzi's item and the word *photographic* (recommended: the rendering described, the word not printed).
+4. Strozzi's page through S13E08, against the ruling on choice 4 of the S13E08 pages intake (recommended: the drafted line, as placed).
+5. De Courtney's *"and nothing else"* and *"has forwarded no request"* beside her one request (recommended: leave both, and add the item).
+6. The Abbess's and Bram's pages and the coda (recommended: leave both at the end of the third year).
+7. Wren's two answers, *there isn't one* and *I have no name for it* (recommended: both, as placed).
+8. The pages around the cast: the Kingdom's page, *The Seat*, the thread page, the *Photographic Beings* entry (recommended: leave them).
+
+---
+
 ## The Below the Roof cast pages, Episodes 3 to 7 of Seasons 11, 12 and 14 — `intake-2026-11-29-btr-cast-catch-up.md`, 29 November 2026 — merged; thirteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
 Option (b) of choice 11 of `intake-2026-11-29-s16-pages.md`, which was ruled on (a), *leave the gap*, and asked for in the session afterwards. The eight cast pages gain what the eighteen chapters of S11E03 to E07, S12E03 to E07 and S14E03 to E07 establish, in time order, before each page's Season 16 paragraphs: Nakagawa, Aravena, Ferrant and Egede above; Stone-First, Carried-It-Sleeping, Keeps-A-Hand-On-It and Went-Round below. Four corrections: Nakagawa's count under *something happened* is sixteen and not sixty-three; Keeps-A-Hand-On-It was the youngest for the thread's second season and most of its third; *the smallest* passed to the newest one in 2834 UCSD; and Aravena's `description` no longer says the dark is asked at the end of every working time since. No status changes, no page is made, and no image. No line of this file is answered by these chapters. The intake lists each change with the chapter line it rests on. Open, all his:

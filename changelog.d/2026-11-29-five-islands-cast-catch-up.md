@@ -1,0 +1,3 @@
+### Changed
+
+- **The Five Islands cast pages, S13E02 to S13E07** (`src/characters/` for Wren, Bram Tollick, Oriel Fenwick, Osbern Kell, Abbess Ilsabet Marrowtide, Emma la Chapelle, Anne de Courtney and Ernesto Strozzi; `story-bible/intake-2026-11-29-five-islands-cast-catch-up.md`, 2026-11-29, Fable). Each page gains what those eight chapters establish, in time order, before its S13E08 material. Strozzi's page is also brought through S13E08. No corrections, no status changes, no images. The Accounting's name is on no page. Asked for on 29 November (*"Yes please"*). **Held, not merged:** eight choices are in the intake.
