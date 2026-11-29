@@ -130,7 +130,7 @@ Seven episodes and eight chapters. Two of the chapters are prose already approve
 
 Each goes in its chapter's PR as a choice.
 
-**Three places where the outline has still to meet what is already fixed**, found by the critic read of this note on 27 November 2026 and put to him in `open-questions.md`, *Critic read of #2159*. None is settled here.
+**Three places where the outline has still to meet what is already fixed**, found by the critic read of this note on 27 November 2026 and put to him in `open-questions.md`, *Critic read of #2159*. All three are RULED — point 1 on 27 November, points 2 and 3 on 29 November 2026 (*"All as recommended"*): Tobble carries the second block in E03, E07's first times stay first, and the member Asteria carries a block in E06C02 as well as E04 — the last two as *None Seated* (S15E06C02) already drafts them.
 
 - E03 names one point of view. `scripts/validate-content.js` fails a chapter with fewer than two `povs` entries, and only S01E00C02 is excepted.
 - E07 is placed word for word, and in it Tobble *"had wondered whether"* the ground would stop leaning and has it *"on the record now that it did"*. E06C02 comes first and has the claim *"declined"* with *"nothing to seat itself in"*.
