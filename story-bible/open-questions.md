@@ -134,7 +134,7 @@ stand.
 
 ---
 
-## What the century writes on — Dermot's four directions of 29 November 2026, raised during the chapter-picture runs (#2212 to #2217)
+## What the century writes on — Dermot's four directions of 29 November 2026, raised during the chapter-picture runs (#2212 to #2217) — shape (1) drafted at his "Yes, draft it"; the name RULED 29 November 2026, verbatim "Record leaf" (#2220)
 
 His words, in sequence, while the Season 15, 16 and coda chapter pictures were filing: *"Filing cabinets are anachronistic"* (ruled and applied the same hour: the two Five-O frames re-made, `images.md` § 118); then *"What so many paper records in every situation?"*; then *"The paper records at the lighthouse made some sense but not sure if paper records are always needed"*; then *"An intentional decision to use paper records in the 29th century is fine but there may be digital technologies that blend the advantages of both."*; and then *"The environmental cost of transient paper records - they would not be used for temporary records or anything that would be wasteful of paper or other materials."*
 
@@ -146,7 +146,7 @@ The choices, each his:
 2. **Per-institution notes only** — a line on the Five-O, Threshold and Cnoc na mBeach pages each, no general entry.
 3. **Leave it undefined** and keep the staging rule alone: a sheet appears in a frame only where the chapter names one; otherwise the frame takes an act, not a document.
 
-Whichever he rules, the staging rule in (3) is now followed in the image register regardless (`images.md` §§ 114 to 118 already stage this way). **Drafting under (1) approved the same day** (his *"Yes, draft it"* to the wrap-up's question): the entry is drafted as `src/glossary/record-leaf.md` with its card and its Union Irish line (*Bileog Taifid*, Opus's, under the model split), and its pull request is held unmerged on the one decision still his: **the name**. Candidates: **record leaf** (recommended — the record's prose has said *leaf* since Season 0, and the Irish keeps the sense); *working leaf* (names the reusable form but not the medium); *record sheet* (plainest, loses the prose's own word). The entry's two new canon assertions are named in the PR: the per-entry attestable seal, and release-to-blank as a formal closing act — both derived from his four directions; the leaf/bound-log split preserves instrument-drift's *a written line is not recalibrated*.
+Whichever he rules, the staging rule in (3) is now followed in the image register regardless (`images.md` §§ 114 to 118 already stage this way). **Drafting under (1) approved the same day** (his *"Yes, draft it"* to the wrap-up's question): the entry is drafted as `src/glossary/record-leaf.md` with its card and its Union Irish line (*Bileog Taifid*, Opus's, under the model split), and its pull request was held on the one decision still his, **the name**, and he ruled it the same day, verbatim *"Record leaf"* — the recommended candidate, the prose's own word; *working leaf* and *record sheet* declined. The entry merged as drafted (#2220). The entry's two new canon assertions are named in the PR: the per-entry attestable seal, and release-to-blank as a formal closing act — both derived from his four directions; the leaf/bound-log split preserves instrument-drift's *a written line is not recalibrated*.
 
 ## The Below the Roof cast pages, Episodes 3 to 7 of Seasons 11, 12 and 14 — `intake-2026-11-29-btr-cast-catch-up.md`, 29 November 2026 — merged; thirteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
