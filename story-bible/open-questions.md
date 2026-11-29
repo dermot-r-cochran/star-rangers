@@ -134,7 +134,7 @@ stand.
 
 ---
 
-## S16E06, the loud that comes down twice, and a knock like the others — `intake-2026-11-28-s16e06.md`, 28 November 2026 — held, not merged; fifteen choices open
+## S16E06, the loud that comes down twice, and a knock like the others — `intake-2026-11-28-s16e06.md`, 28 November 2026 — merged; fifteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
 The sixth episode of Below the Roof's fourth season, one chapter below: *As It Does* (S16E06C01). No shift is stated. The up-people's loud comes down a second time in a working time, with things falling in it, and nobody comes to the crack. The warm argues it and settles nothing; Went-Round goes round it and comes out where Went-Round went in. The small ones put carrying into the game, both ways. The newest sleeps through a stone, a small one calls *the smallest is asleep*, and the old one by the seep says it after them. Then a knock, as on every time, and the loud goes up. The intake lists every new fact with its contradiction search and what E07 inherits. Open, all his:
 
