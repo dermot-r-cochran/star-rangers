@@ -120,6 +120,11 @@ description: "Fian Ilchruinne is hard science fiction with a hopeful heart. Real
     repository's <code>CONTENT-LICENSE.md</code> for the details and conditions.
   </p>
   <p>
+    Publishing, translation for sale, audio, game, television, streaming and film rights are
+    available by arrangement with the author: see
+    <a href="/star-rangers/about/#rights">Rights and adaptations</a>.
+  </p>
+  <p>
     The Eleventy site engine and deployment tooling behind this site are licensed separately,
     under the permissive <strong>MIT</strong> licence. See the
     <a href="https://github.com/dermot-r-cochran/star-rangers">GitHub repository</a> for details.

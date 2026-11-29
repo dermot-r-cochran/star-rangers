@@ -35,8 +35,9 @@ commentsCategory: lore
       directly. The four canon statuses are the easiest thing on this site to
       flatten, and flattening them turns a named source's account into the
       Archive stating fact. `author` is required on every codex entry for this
-      exact reason (lib/content-schema.js), so the notice can always name
-      someone to attribute the claims to.
+      exact reason (lib/content-schema.js); the byline above carries the
+      name in full, and the notice itself always reads "its author"
+      (ruled 29 November 2026 — one rule, no list of author-line cases).
     -#}
     {#- data-pagefind-ignore for the same reason the breadcrumb and footer
         carry it: identical boilerplate on all 32 codex entries would
@@ -45,7 +46,7 @@ commentsCategory: lore
     <aside class="codex-entry__status" aria-label="How to read this document" data-pagefind-ignore>
       <p><strong>A primary source, not the Archive's own voice.</strong>
       This document is canon <em>for its author</em>: it records what
-      {% if author and not r/^(Uncredited|Unattributed|Traditional|Recorded from)/i.test(author) %}{{ author }}{% else %}its author{% endif %} set down, by their own lights and with their own
+      its author set down, by their own lights and with their own
       blind spots. It may be partial, self-serving, or contradicted by
       <a href="/star-rangers/lore/">settled lore</a>, by a chapter, or by
       another codex entry. Cite it as an account, not as established fact.</p>
