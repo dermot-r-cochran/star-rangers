@@ -6667,3 +6667,20 @@ Edit this photograph. Change exactly one thing and nothing else: the person's bo
 Edit this photograph. Change exactly one thing and nothing else: the hand resting on the stone. Make it a broad, heavy hand with thick, blunt, rounded digits and no nails, the palm and digits with bare pale leathery pads, resting flat and still on top of the stone, not gripping it. Keep the arm's fur, the stone, the body, the head, the cave and the light exactly as they are. Do not add anything.
 ```
 
+
+## 2026-11-29 — Season 15 chapter pictures (§116 and §117): run record
+
+Generation: `node scripts/image-prompts.js --generate --only <keys>` (gemini-3.1-flash-image, 2K, 16:9, 2 variations). Edits: `scripts/image-edit.js`, two takes asked (the s15e02c01 call returned one). The edit prompts, verbatim:
+
+### image-out/edits15/e02.txt
+
+```
+Edit this photograph. Change exactly one thing and nothing else: the lit rectangular panels in the ceiling. Remove them, so the ceiling is plain smooth pale composite with no visible light fittings of any kind, and the room stays lit exactly as softly as it is now, as if from no visible source. Keep the woman, her pose, the leaf in her hand, the window, the stormy sea, the table, the form on it and the grain exactly as they are.
+```
+
+### image-out/edits15/e04.txt
+
+```
+Edit this photograph. Change exactly one thing and nothing else: the open book lying on the shelf beside the cat. Make both of its open pages completely blank, plain pale paper with no printed lines, no handwriting and no marks of any kind. Keep the cat, the woman, the shelves, the volumes, the dark aisle, the light and the grain exactly as they are.
+```
+
