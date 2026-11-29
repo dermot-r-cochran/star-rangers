@@ -134,6 +134,26 @@ stand.
 
 ---
 
+## The pages after Season 16 — `intake-2026-11-29-s16-pages.md`, 29 November 2026 — merged; thirteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
+
+The pages pull request that the last choice of each Season 16 intake named. The eight cast pages are brought up to 2835 UCSD from the chapters: Nakagawa, Aravena, Ferrant and Egede above; Stone-First, Carried-It-Sleeping, Keeps-A-Hand-On-It and Went-Round below. Egede's years are corrected, S14E07's episode page no longer calls itself the thread's close *for now*, *The Told* gains the newest one's name, and five sentences on the Fliade and Pandoids entries are moved into the past. No page is made for the newest one, no image is made, and ten chapter images are owed. The intake lists each change with the chapter line it rests on. Open, all his:
+
+1. The four adults' status (recommended: *Active — on Fliade until the station was lifted in 2835 UCSD; the record does not say where since*, as placed).
+2. The status of the four of the Told (recommended: all stay *Active*, unchanged).
+3. Where the record places Egede (recommended: from the party's first day to the lifting in 2835, with no first year named).
+4. Carried-It-Sleeping's page and shift 347 (recommended: each record under its own heading, and no sentence joining them).
+5. Aravena's stop at the bottom of the long passage (recommended: on Aravena's and Nakagawa's pages, in the chapter's own words).
+6. The name *Slept-Through-It* outside its chapter (recommended: on *The Told* and on Keeps-A-Hand-On-It's page only).
+7. Keeps-A-Hand-On-It's `role` and `description` (recommended: *Once the smallest of the Told*).
+8. The present tense of the cast pages' openings (recommended: leave).
+9. The tense of the two lore entries (recommended: as placed, two sentences dated *From 2831 to 2835*).
+10. S14E07's episode page (recommended: *"The thread has one more season after it, Season 16, which is its last."*).
+11. The seasons between: the cast pages hold nothing of Episodes 3 to 7 of Seasons 11, 12 and 14 (recommended: leave the gap).
+12. Two new items under Aravena's *What the Record Does Not Carry* (recommended: keep both).
+13. What this pass did not do: the ten images, `scripts/extract-arcs.js` and two stale rows of `narrative-gaps-checklist.md` (recommended: leave each for its own occasion).
+
+---
+
 ## S16E07, the last shift, the last entry, and a name — `intake-2026-11-29-s16e07.md`, 29 November 2026 — merged; eighteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
 The finale of Below the Roof's fourth season and of the thread, two chapters: *Who Was There* (S16E07C01, above, shift 382) and *Slept Through It* (S16E07C02, below). The knock of S16E06 is told from above and is the last. The junction is carried up, Aravena stops at the bottom of the long passage and says nothing, Ferrant seals the gravimeter, and Nakagawa's last entry closes its counts (319 knocks and stones, 163 darks, 241 handheld shifts) and ends on four names and where each stood. Below, the loud does not come down; the warm argues it; a telling of the up-people is put together with no middle; a name grows for the newest; and Stone-First goes up to the line. The season page, one sentence each on the Fliade and Pandoids entries and a timeline entry are in the same pull request. The intake lists every new fact with its contradiction search, both critic reads and exactly what was read. Open, all his:
@@ -666,7 +686,7 @@ Seventy-nine chapters; every season now has at least seven episodes, Episode 0 c
 Left open by the drafts, for later chapters to respect, none needing a ruling now:
 
 1. **Season 8: the letter Fintan sends in *Anything to Go*.** Its addressee, contents and any reply are unrecorded. Recommended (applied): unnamed until a chapter needs it.
-2. **Season 14: Ferrant's continued attendance** after *Returned Unopened* is pending her side's answer.
+2. ~~**Season 14: Ferrant's continued attendance** after *Returned Unopened* is pending her side's answer.~~ **ANSWERED 28 November 2026** by S16E02 (#2203): on shift 318, in the survey's fifth year, the boundary side accepts her first line, reads and agrees her third, refers the second ground to the planetary desk with the survey lead's request, and has her remain in attendance on her statement until that desk has answered (S16E02C01). It does not say whether the need in her second line is real. She leaves with the station on shift 382 (S16E07C01). Her letter of the third year is not answered, and no ruling on it is in the record.
 3. ~~**Season 9: when the Corps posts Varn on** is open; the finale says Varn will tell Noah the day it happens.~~ **ANSWERED 27 November 2026** by S09E08 (#2181): the early winter of 2828, by one printed leaf that gives no reason, to a watch that is not Eden's; Varn tells Noah at the hour of the same shift (S09E08C01). The station's name is not carried, by his ruling on choice 1 of `intake-2026-11-27-s09e08.md`.
 4. **Season 13: the name** Wren climbs for stays unheard; the door stays open, and the instrument stays off both records.
 5. **Seasons 1, 2, 4, 5 and 8 stay open**, with no finale; the next episode of each is unwritten.
