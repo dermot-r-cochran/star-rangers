@@ -1,3 +1,0 @@
-### Added
-
-- **A picture on each chapter of Season 16, Episodes 5 to 7, completing the season** (`src/images/chapters/s16e05c01.jpg` to `s16e07c02.jpg`, the four chapter pages, `story-bible/images.md` § 115, `story-bible/image-prompts.md`, 2026-11-29, Fable, desktop). Four frames by § 53's method: the stone of the plain with Egede's back to the lens, the stopped hand at the top of the shelving, Aravena's unfiled interval at the bottom of the long passage, and the keeper at the row's end on a time when nothing happens. Every Season 16 chapter now carries a picture; what each frame passes and names is in § 115.

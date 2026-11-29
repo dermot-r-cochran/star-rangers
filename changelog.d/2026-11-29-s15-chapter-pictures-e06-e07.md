@@ -1,3 +1,0 @@
-### Added
-
-- **A picture on each chapter of Season 15, Episodes 6 and 7, completing the season** (`src/images/chapters/s15e06c01.jpg` to `s15e07c01.jpg`, the three chapter pages, `story-bible/images.md` § 117, `story-bible/image-prompts.md`, 2026-11-29, Fable, desktop). Three frames by § 53's method: the audit question raised at the boundary desk the day after the closure, the low wall at first light with somebody seated far out, and the gold morning with someone at the edge. Neither wall frame resolves who is out there, because the record does not. Every Season 15 chapter now carries a picture; what each frame passes and names is in § 117.

@@ -1,3 +1,0 @@
-### Changed
-
-- **The 29 November rulings land: "All as recommended"** (`src/characters/teddy.md`, `src/characters/saint-aoife.md`, `src/_includes/codex.njk`, `src/index.md`, `story-bible/`, 2026-11-29, Fable). Teddy is the fourth Pandoid entered in the log and the one told apart; Aoife's Known History carries *The Shade at the Field's Edge*, with See-also links to both leaves and to *Brigid at the Thorn Well*; the Codex notice always reads *"it records what its author set down"*; the home page's Licence section gains the rights sentence, linking *Rights and adaptations*. The critic reads of #2147/#2149, #2151–#2157 and #2159 close in `open-questions.md`; E07's first times stay first and the member Asteria carries a block in E06C02, as *None Seated* drafts them.
