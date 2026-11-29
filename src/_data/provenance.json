@@ -581,6 +581,7 @@
     {"path":"src/images/glossary/predictive-closure.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/prophet.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/reclaimers.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
+    {"path":"src/images/glossary/record-leaf.jpg","source":"card","tool":"scripts/make-emblem-card.ps1","note":"Designed card for Fian Ilchruinne, made by script, not photographed.","record":"src/glossary/record-leaf.md; changelog.d/2026-11-29-record-leaf-glossary.md","tagged":true,"iptc":"digitalCreation","updated":"2026-11-29"},
     {"path":"src/images/glossary/sel.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/simian.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/slipwave.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
