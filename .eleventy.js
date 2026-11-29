@@ -36,6 +36,7 @@ const { findMeanwhile, pickArchiveOption } = require("./lib/reading-options");
 const { statusKey } = require("./lib/status-key");
 const { byTitle, groupCharacters, groupLore, groupTimeline } = require("./lib/index-grouping");
 const { findArchiveBacklinks } = require("./lib/archive-backlinks");
+const { findLoreChapters } = require("./lib/lore-chapters");
 const { findArchiveCompanions } = require("./lib/archive-companions");
 const { getEdition, validateEditions, PRESENTATION_MODES, editionForDomain } = require("./lib/editions");
 const { unlinkExcluded } = require("./lib/unlink-excluded");
@@ -613,6 +614,33 @@ module.exports = function(eleventyConfig) {
     }));
     add(lore, "lore"); add(glossary, "glossary"); add(codex, "codex"); add(journal, "journal");
     return findArchiveBacklinks(chapterData, pages);
+  });
+
+  // The lore layout's "In the chapters" block: the chapters this build
+  // includes that reveal, revise, name, link to or are cited by this lore
+  // page, in story order. The inverse of the two chapter-side blocks above
+  // and below; derived, never authored. See lib/lore-chapters.js.
+  const rawSource = (item) => typeof item.rawInput === "string"
+    ? item.rawInput
+    : (item.template && item.template.frontMatter && item.template.frontMatter.content) || "";
+  eleventyConfig.addFilter("loreChapters", function(pageData, pageUrl, chapters, lore) {
+    const loreItem = (lore || []).find((item) => item.url === pageUrl);
+    const page = {
+      title: pageData && pageData.title,
+      url: pageUrl,
+      raw: loreItem ? rawSource(loreItem) : "",
+      revealedBy: pageData && pageData.revealed_by,
+      revisedBy: pageData && pageData.revised_by,
+    };
+    const list = (chapters || []).map((item) => ({
+      id: item.data.id,
+      comment_id: item.data.comment_id,
+      title: item.data.title,
+      url: item.url,
+      related: item.data.related,
+      raw: rawSource(item),
+    }));
+    return findLoreChapters(page, list).map((entry) => ({ ...entry, url: `/star-rangers${entry.url}` }));
   });
 
   // The chapter layout's "From the Archive" aside: the Archive entries that

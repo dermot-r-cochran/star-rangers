@@ -1,0 +1,3 @@
+### Added
+
+- **Every lore page lists the chapters that show it** (`lib/lore-chapters.js`, the `loreChapters` filter in `.eleventy.js`, `src/_includes/lore-entry.njk`, `test/lore-chapters.test.js`; 2026-11-29, Dermot: *"Lore pages should have links to chapters that explain, illustrate or reveal that lore, if any"*). An *In the chapters* box under the body names, in story order, each chapter the build carries that the page's `revealed_by` or `revised_by` names, whose `related:` names the page, that links to the page, or that the page itself cites. It is derived every build, the inverse of a chapter's *In the Archive* and *From the Archive*, and absent where no chapter qualifies. On the day 77 of 209 lore pages carry one. The children's short page stays *In short* only.
