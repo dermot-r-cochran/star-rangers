@@ -8,7 +8,7 @@ status: Historical
 aliases:
   - "Cadet Lund"
 tags: [ssdc, mars, sol-system, solar-command, founding, history, human]
-description: "A Mars-born officer cadet of ten weeks who stood for General Krast's sentence at an intake dinner, having first heard it at sixteen in a school corridor as a warning, and who read the unexamined section of a staff paper because a district car was held nine minutes at a pressure door."
+description: "A Mars-born officer cadet of ten weeks who stood for General Krast's sentence at an intake dinner, having first heard it at sixteen in a school corridor as a warning, and who read the unexamined section of a staff paper because a district car was held nearly eight minutes at a pressure door."
 ---
 
 Kirsi Lund heard the same sentence in two rooms that were each certain what it meant. The record has one page of hers, with a line at the foot she expected to lose a mark for.

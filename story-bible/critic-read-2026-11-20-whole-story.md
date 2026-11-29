@@ -106,3 +106,63 @@ The five choices above are still his.
 ## Found clean
 
 The Founding Era dates and ages; Galahad's 2806/2814/2826 arithmetic; the dock clocks and the grove timings; the S04E02 mass arithmetic; S03E03C02's 160 agreements and relay round trip; S02E11's loop counts; Season 6's 19/34/53-day chain; the S10 day chain; *fourteen centuries* (1216 AD = 1416 UCSD); the S14 shift arithmetic (211 / 164 / 16 + 148; 219 / 156); the S11 count of sixteen; the three Below the Roof convergences detail for detail; the Told's body and senses against the 17 November design; rank bars, names and pronouns throughout.
+
+## Weekly read, 29 November 2026 — S00–S01
+
+The first weekly flaw read of the rotation (S00–S01, then S02–S04, S05–S10, S11–S14), on `origin/main` at `46194605`. Two Opus readers read every chapter of S00 and S01 in full, one taking S00 and S01E00, the other S01E01 to E06, with the lore and character pages they lean on. They left out everything applied, ruled or left above and in `critic-read-2026-11-26-loose-ends.md`. Opus checked every finding against the text. Fable was at 100% of its weekly allowance, so no prose was drafted. The prose repairs are parked for Fable (`F:\CLAUDE\TODO.md`, *Waiting for Fable*), and only number, date and front-matter fixes were applied.
+
+**Applied (numbers, dates, front matter).**
+
+| # | Where | Before → after |
+|---|---|---|
+| 1 | `s01e02c02.md:100` | *"at the failed ritual site three days ago"* → *"two days ago"*. The next evening, E03C01 says *"three days ago"* twice (`s01e03c01.md:34`, `:94`). |
+| 2 | `s01/e02/index.md:18` | *"a day and a night at the Marsh Causeway"* → *"a day at the Marsh Causeway, a night in its grove two days later"*. This matches row 1. |
+| 3 | `s01e05c01.md:92` | Syra's *"From the autumn"* → *"From the early winter"*. The reading was formed in S01E03C05, which is timestamped *Early Winter* (`:10`, `:104-110`). |
+| 4 | `s00/e05/index.md:19`, `s00e05c01.md:12`, `src/characters/kirsi-lund.md:11` | *"held nine minutes at a pressure door"* → *"held nearly eight minutes"*. Nine was the board's estimate (`s00e05c01.md:75`); the hold came in at *"Seven minutes forty … Under."* (`:179`). |
+
+**Parked for Fable (one-phrase prose repairs, each verified).**
+
+| # | Where | Before → after |
+|---|---|---|
+| 5 | `s01e04c01.md:176` vs `s01e01c02.md:113` | *"Restated on the seventh day"* → *"Restated at the first briefing"*. The line is in the first morning's briefing; the day-seven log (`s01e01c04.md`) has no such line. |
+| 6 | `s01e04c01.md:178` vs `:42`, `s01e01c01.md:39` | *"the author of five documents"* → *"the author of two of the five documents"*. The desk wrote two responses; the survey office wrote the three reports. |
+| 7 | `s01e02c05.md:35`, `:51`; `s01e02c03.md:41`; `s01e03c04.md:61`; `s01e02c04.md:33` vs `src/lore/what-the-record-refuses.md:87-97` | Displays shown projected (*"the harmonic trace projected above the table"*, and three more) and *"overhead strip lights"*. Repairs: *"on the table"*, *"laid … on the table"*, *"laid … out across"*, *"the room's light"*. |
+| 8 | `s01e03c06.md:37` vs `:87`, `:107` | *"sit in a file for a week"*, when the finding had already sat a week → *"for a second week"*. |
+| 9 | `s00e07c02.md:92` vs `s00e01c01.md:56`, `s00e01c02.md:68` | *"Kilbride had signed two of his predecessors' notes"*. She signed the 2712 note; the 2714 note was Fenwick's ship. Repair: *"signed one of his predecessors' notes in her time and could have recited both"*. Fable should first confirm that no transit she flew between 2715 and 2723 drew a note. |
+
+**Put to him** (`open-questions.md`, *Weekly flaw read, S00–S01*). (1) When the grove model was withdrawn: the morning after (E03C03, E04C01) or three days on (E03C02, E04C02). (a) is recommended: bring E03C02 and E04C02 to the morning after. (2) Syra's *"three words"* are two words, counted eight times. (a) is recommended: *"two words"*.
+
+**Dropped.** S00E07's *"fourth visit"* and *"fourth entry"*: they read as the fourth family's page, which agrees with the log's *"Fourth family member received"* (`s00e07c01.md:109`). The lit board and wall screen of S00E05C01: the refusals are stated for the 29th century, and 2723 is not ruled. Aldera's *"I have not met that unit"*. Nuala's *"a third one by the spring"*. The report numbering, which is 20 November row 7 ground.
+
+**The improvement** (next-improvement, on the block).
+- **Good and must not move:**
+  - Rook-7's withdrawal *"in the same file … at the same level of detail"* (`s01e03c02.md:120`).
+  - The Sceir register arithmetic, carried unbroken from E01 to E06.
+  - Syra's line between a reading and a finding (`s01e03c05.md:108`).
+  - The Founding Era date chain.
+  - The counted texts of S00.
+- **Lacking:** the S01E02–E03 day chain is never stated on the page. It has now produced three slips across two reads.
+- **The one improvement:** a derived clause at the head of S01E02C02 placing the grove two nights after the failed circle. It is written up as proposal 3 in `open-questions.md` and parked for Fable, to land awaiting his read.
+
+**Found clean.**
+- **S00:**
+  - The Founding chain (2712/2714/2715/2719/2722/2723).
+  - Voss's nine years; Drey's ages and spans; Kirsi at sixteen.
+  - The Halyard vote (12–2, then 8–4–2 of 14).
+  - The counted texts, word by word.
+  - Deadwater's 2805 to 2826 and its 8,760 launches.
+  - Wender's ages.
+- **S01E00:**
+  - The Counterpane day chain to summer 2815.
+  - The C07 hour chain.
+  - Varga's 14 of 20 nights.
+- **S01E01 to E06:**
+  - The clock readings; the 106 groups; the tide.
+  - The register's 217 years, fourteen attendants and five movements.
+  - Watches 40, 41 and 47, and the 103 watches.
+  - The station's thirteen years.
+  - Galahad's and Elvira's chains.
+  - The 04:41:07 + 11 min severance.
+  - The twelve days of E04C01.
+  - The seven weeks of E05C01.
+- **Throughout:** ranks, names and pronouns.
