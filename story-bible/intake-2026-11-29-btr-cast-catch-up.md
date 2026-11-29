@@ -130,6 +130,8 @@ Fourteen sentences go a step past restating a `canon_facts` line. Each was held 
 
 ## Choices for him
 
+**RULED 29 November 2026**, his words: *"Yes, as recommended"*; all 13 settled on (a), as drafted. Choice 1 is his own request of the same day (*"the cast pages"*), which reverses choice 11 of `intake-2026-11-29-s16-pages.md`.
+
 Thirteen. Each has a recommendation and its basis. Where a choice is already placed, the other option is a small change. None is settled here.
 
 1. **The pass itself.** Choice 11 of `intake-2026-11-29-s16-pages.md` was ruled *leave the gap*.

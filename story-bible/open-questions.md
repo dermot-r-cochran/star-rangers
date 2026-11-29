@@ -134,7 +134,7 @@ stand.
 
 ---
 
-## The Below the Roof cast pages, Episodes 3 to 7 of Seasons 11, 12 and 14 — `intake-2026-11-29-btr-cast-catch-up.md`, 29 November 2026 — drafted on Fable, held; thirteen choices OPEN, each with a recommendation
+## The Below the Roof cast pages, Episodes 3 to 7 of Seasons 11, 12 and 14 — `intake-2026-11-29-btr-cast-catch-up.md`, 29 November 2026 — merged; thirteen choices RULED 29 November 2026, as recommended (*"Yes, as recommended"*)
 
 Option (b) of choice 11 of `intake-2026-11-29-s16-pages.md`, which was ruled on (a), *leave the gap*, and asked for in the session afterwards. The eight cast pages gain what the eighteen chapters of S11E03 to E07, S12E03 to E07 and S14E03 to E07 establish, in time order, before each page's Season 16 paragraphs: Nakagawa, Aravena, Ferrant and Egede above; Stone-First, Carried-It-Sleeping, Keeps-A-Hand-On-It and Went-Round below. Four corrections: Nakagawa's count under *something happened* is sixteen and not sixty-three; Keeps-A-Hand-On-It was the youngest for the thread's second season and most of its third; *the smallest* passed to the newest one in 2834 UCSD; and Aravena's `description` no longer says the dark is asked at the end of every working time since. No status changes, no page is made, and no image. No line of this file is answered by these chapters. The intake lists each change with the chapter line it rests on. Open, all his:
 
