@@ -8,6 +8,7 @@ const { chapterObject, seriesObject } = require("./lib/work-structured-data");
 const { DateTime } = require("luxon");
 const pluginNavigation = require("@11ty/eleventy-navigation");
 const { createMarkdownRenderer, povTierVisible } = require("./lib/markdown-containers");
+const { loadCharacterPages } = require("./lib/character-pages");
 const { imageSize } = require("./lib/image-size");
 const { isPlaceholderImage } = require("./lib/placeholder-marker");
 const { seasonPortraits } = require("./lib/season-portraits");
@@ -431,7 +432,13 @@ module.exports = function(eleventyConfig) {
   // tier=contemplative`) by this build's edition tier - see the TIER-GATED
   // section of lib/markdown-containers.js. scenePovPages.js builds its own
   // instance with the same option, so both views of a chapter agree.
-  eleventyConfig.setLibrary("md", createMarkdownRenderer({ buildTier: getEdition().tier }));
+  // Each POV header links its name to the character's page
+  // (lib/character-pages.js), read once at config time.
+  const characterPages = loadCharacterPages();
+  eleventyConfig.setLibrary("md", createMarkdownRenderer({
+    buildTier: getEdition().tier,
+    characterUrl: (id) => (characterPages.get(String(id).toLowerCase()) || {}).url || null,
+  }));
 
   // The chapter layout's "View from" buttons come from `povs:` front matter,
   // not from the rendered body, so they need the same gate: an entry carrying

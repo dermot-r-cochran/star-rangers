@@ -31,7 +31,7 @@ commentsCategory: episodes
         <img class="scene-pov-heading__portrait" src="/star-rangers/images/characters/{{ item.character.image }}" alt="{{ item.character.imageAlt | default('Portrait of ' + item.character.label) }}" width="72" height="72" loading="lazy" />
       </a>
       {% endif %}
-      <h1 class="chapter-title">{{ item.character.label }}</h1>
+      <h1 class="chapter-title">{% if item.character.url %}<a class="scene-pov-heading__name-link" href="/star-rangers{{ item.character.url }}">{{ item.character.label }}</a>{% else %}{{ item.character.label }}{% endif %}</h1>
     </div>
 
     <dl class="chapter-details">

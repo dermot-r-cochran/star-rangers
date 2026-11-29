@@ -644,6 +644,18 @@ a:focus {
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }
+/* The name links to the character's page (2026-11-29); it keeps the
+   heading's accent and capitals, underlined so it reads as a link. */
+.pov-header__link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+}
+.pov-header__link:hover,
+.pov-header__link:focus-visible {
+  text-decoration-thickness: 2px;
+}
 /* The label's bracket, on its own line under the name in ordinary case, so a
    long frame or posting never wraps the capitals heading (2026-11-13). */
 .pov-header__frame {
@@ -1029,6 +1041,12 @@ a:focus {
   object-position: top;
   border: 2px solid var(--color-border);
   display: block;
+}
+.scene-pov-heading__name-link {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
 }
 .scene-pov-heading__portrait-link {
   flex-shrink: 0;
