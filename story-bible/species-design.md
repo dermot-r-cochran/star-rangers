@@ -1156,15 +1156,15 @@ coat, long on the chest and shoulders, matted with silt at the feet; broad
 hands and feet with bare pale pads*. Negative: *sloth, ape,
 gorilla, monkey, yeti, troll, human; toy, plush, puppet, costume, animated
 film character, render; cub, young one; external ears, large round eyes, eye
-rings; lying flat on all fours, head turned backwards* (*bear* and *panda*
-removed and the last two added on 30 November 2026, below). Where a small ear-like nub comes back anyway, it is edited out:
+rings; head turned backwards* (*bear* and *panda* removed and the last
+added on 30 November 2026, below). Where a small ear-like nub comes back anyway, it is edited out:
 two of the four portraits needed a second edit for it.
 
 **Panda-like is allowed — ruled 30 November 2026.** Dermot, verbatim: *"It
 is ok for them to look like upright humanoid pandas or similar, hence the
 name."* Asked of a generated frame of five Told in a fungus-lit cavern, in
 which the standing one's head faced back over a body turned the other way
-and the four others lay flat on all fours like rodents. What it changes:
+and four others lay at rest. What it changes:
 
 - **A frame no longer fails for reading as an upright panda or a bear-like
   person.** *Bear* and *panda* are out of the fail list and the standard
@@ -1172,10 +1172,16 @@ and the four others lay flat on all fours like rodents. What it changes:
   does not ask for a panda; the ruling widens what passes, not what is
   asked for.
 - **Still fails:** a sloth, an ape, a yeti or a human reading; a toy,
-  plush or film creature; a Told lying flat on all fours (they stand, sit,
-  squat and lie down as people do); and a head turned back over the
-  shoulders, which a body with no neck cannot do (it turns the shoulders
-  with the head, or the whole body). Both are now in the negative.
+  plush or film creature; and a head turned back over the shoulders,
+  which a body with no neck cannot do (it turns the shoulders with the
+  head, or the whole body). That last is now in the negative.
+- **Lying is not a fault (corrected the same day).** This block first
+  also failed *a Told lying flat on all fours* and put it in the negative.
+  That was wrong: the Told lie down (*The Body*, `pandoids.md`), the old
+  ones lie at the edge of the amber (S14E03C01), and the frame that
+  prompted the ruling, `s16e01c01.jpg`, asks for exactly that. Withdrawn at
+  Dermot's *"Yes, both"*; the whiskered-marmot reading of a lying Told
+  stays accepted as on 17 November.
 - **The record's refusal is untouched.** *Humanoid* here means the general
   upright shape with two arms, not the human frame: `pandoids.md` and
   `planets/fliade.md` keep that no observer could mistake a Pandoid for a
