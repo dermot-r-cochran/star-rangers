@@ -1867,10 +1867,12 @@ a:focus {
   max-height: 70vh;
   width: auto;
 }
-.journal-entry__figure {
+.journal-entry__figure,
+.chapter-image__figure {
   margin: 0;
 }
-.journal-entry__caption {
+.journal-entry__caption,
+.chapter-image__caption {
   font-family: var(--font-ui);
   font-size: 0.85rem;
   color: var(--color-text-muted);

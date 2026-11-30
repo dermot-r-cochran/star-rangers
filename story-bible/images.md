@@ -809,6 +809,19 @@ what is heard. Season 0's six
 chapters are the pilot (section 53); the rest wait on his view of them.
 Episode heroes that exist stay.
 
+**A chapter image is captioned only where it would be misread** (Dermot,
+30 November 2026, verbatim *"Only where misread"*). By default a chapter
+image carries no visible caption: many frames show hands, rooms or backs
+rather than a face, a caption above the prose would name who is present
+before the text does, and the character pages already hold each likeness.
+The optional `image_caption:` field names who is in the frame only where a
+reader would otherwise take one character for another — two or more people
+who could be confused, or a character shown unlike their portrait (another
+season, out of uniform). It names no one the chapter has not yet introduced
+and says nothing the picture does not show; `image_alt` is unchanged and
+still describes the file. `chapter.njk` renders a captioned image as a
+figure, the same pattern as a journal entry's.
+
 ### Prompt craft (learned the hard way)
 
 - **Name the sheen, not the substance.** "Stone-textured skin" for a Basaltborn
