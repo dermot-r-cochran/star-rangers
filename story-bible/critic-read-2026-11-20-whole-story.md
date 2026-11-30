@@ -120,7 +120,7 @@ The first weekly flaw read of the rotation (S00–S01, then S02–S04, S05–S10
 | 3 | `s01e05c01.md:92` | Syra's *"From the autumn"* → *"From the early winter"*. The reading was formed in S01E03C05, which is timestamped *Early Winter* (`:10`, `:104-110`). |
 | 4 | `s00/e05/index.md:19`, `s00e05c01.md:12`, `src/characters/kirsi-lund.md:11` | *"held nine minutes at a pressure door"* → *"held nearly eight minutes"*. Nine was the board's estimate (`s00e05c01.md:75`); the hold came in at *"Seven minutes forty … Under."* (`:179`). |
 
-**Parked for Fable (one-phrase prose repairs, each verified).**
+**Parked for Fable (one-phrase prose repairs, each verified). Applied 30 November 2026 (#2245), all five as worded below; for row 7, `s01e02c03.md:41` reads *"set three overlaid traces on it"*; for row 9, the record gives Kilbride no transit between 2712 and the 2723 training flight.**
 
 | # | Where | Before → after |
 |---|---|---|
@@ -130,7 +130,7 @@ The first weekly flaw read of the rotation (S00–S01, then S02–S04, S05–S10
 | 8 | `s01e03c06.md:37` vs `:87`, `:107` | *"sit in a file for a week"*, when the finding had already sat a week → *"for a second week"*. |
 | 9 | `s00e07c02.md:92` vs `s00e01c01.md:56`, `s00e01c02.md:68` | *"Kilbride had signed two of his predecessors' notes"*. She signed the 2712 note; the 2714 note was Fenwick's ship. Repair: *"signed one of his predecessors' notes in her time and could have recited both"*. Fable should first confirm that no transit she flew between 2715 and 2723 drew a note. |
 
-**Put to him** (`open-questions.md`, *Weekly flaw read, S00–S01*). (1) When the grove model was withdrawn: the morning after (E03C03, E04C01) or three days on (E03C02, E04C02). (a) is recommended: bring E03C02 and E04C02 to the morning after. (2) Syra's *"three words"* are two words, counted eight times. (a) is recommended: *"two words"*.
+**Put to him** (`open-questions.md`, *Weekly flaw read, S00–S01*). (1) When the grove model was withdrawn: the morning after (E03C03, E04C01) or three days on (E03C02, E04C02). (a) is recommended: bring E03C02 and E04C02 to the morning after. (2) Syra's *"three words"* are two words, counted eight times. (a) is recommended: *"two words"*. Both were settled (a) by Fable on 30 November (#2243) and applied the same day (#2245).
 
 **Dropped.** S00E07's *"fourth visit"* and *"fourth entry"*: they read as the fourth family's page, which agrees with the log's *"Fourth family member received"* (`s00e07c01.md:109`). The lit board and wall screen of S00E05C01: the refusals are stated for the 29th century, and 2723 is not ruled. Aldera's *"I have not met that unit"*. Nuala's *"a third one by the spring"*. The report numbering, which is 20 November row 7 ground.
 
