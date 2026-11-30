@@ -1,3 +1,0 @@
-### Fixed
-
-- **The week's owed one-phrase prose repairs** (2026-11-30, Fable; each settled beforehand in `story-bible/open-questions.md` and the critic-read records). Rook-7's grove model is now withdrawn a day and a half after filing (`s01e03c02.md`, `s01e04c02.md`). Syra's *survives correction* is counted as two words (`s01e00c05.md`, her page, Adair's page). Parked repairs 5 to 9 of the 29 November read landed in S00E07C02 and S01E02 to E04: the first briefing, two of the five documents, unprojected displays, the second week, one signed note. Tobble's first entry is *Morning, the first* (`s15e06c02.md`, his page); Wyn's line has one reader and then two (`s15e06c01.md`); the unit's base stays below (`s16e02c01.md`).

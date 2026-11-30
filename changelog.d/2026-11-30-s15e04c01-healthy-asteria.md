@@ -1,3 +1,0 @@
-### Changed
-
-- **S15E04C01's picture remade with a healthy Asteria** (`src/images/chapters/s15e04c01.jpg`, `src/seasons/s15/e04/s15e04c01.md`, `story-bible/images.md`, `story-bible/image-prompts.md`, `story-bible/negative-examples/`, 2026-11-30, Opus, desktop, at Dermot's *"Regenerate it fresh"*, *"Soften her face slightly"* and *"File softened 2"*). The woman on the step had read thin and slumped, partly because the old Asteria portrait was her reference. The prompt now asks for a white-haired woman of great age in full health, and the frame was regenerated with the updated portrait as reference, then her face softened. Alt updated.
