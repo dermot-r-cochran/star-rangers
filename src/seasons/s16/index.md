@@ -14,7 +14,7 @@ permalink: /seasons/s16/
 
 <h1 class="page-title">Season 16</h1>
 <p class="page-intro">
-  Below the roof, another year on. Season 16 is the fourth and last season of the Below the Roof thread: the Told of <a href="/star-rangers/lore/planets/fliade/">Fliade</a> in the warm deep, with a newest one in the middle of the warm who was born after everything the earlier seasons tell, and the survey on the roof above them, in its fifth year on the ground, which is the year it is asked what it is there for. Written for the child reader.
+  Below the roof, another year on. Season 16 is the fourth and last season of the Below the Roof thread: the Told of <a href="/star-rangers/lore/planets/fliade/">Fliade</a> in the warm deep, with a newest one in the middle of the warm who was born after the up-people stayed, and the survey on the roof above them, in its fifth year on the ground, which is the year it is asked what it is there for. Written for the child reader.
 </p>
 <p class="page-intro">
   A season that stands alone, though a reader of <a href="/star-rangers/seasons/s11/">Season 11</a>, <a href="/star-rangers/seasons/s12/">Season 12</a> and <a href="/star-rangers/seasons/s14/">Season 14</a> will know the line, the stones on it, the light that once came out of the near wall, and what the people mean by a telling with its edges and no middle.
