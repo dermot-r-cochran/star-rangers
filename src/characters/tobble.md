@@ -57,7 +57,7 @@ On the first night after the founding the greeting said, for the first time, som
 
 Before the morning Shepherd went through, he was asked, and he considered declining, which was open to him. What decided him was neither duty nor Shepherd, who had refused to ask. It was the house. That morning she put her hand down and he pressed his head against it. He did not answer her last words in words. Afterward he said good morning in full, to somebody who could not hear it. Later he entered the day in the book in one line, and glossed it ([None to Correct (S15E05C01)](/star-rangers/seasons/s15/e05/s15e05c01/)).
 
-From the second morning he made the morning's entry himself, in the book, at the table, with the book still squared to her chair. He greeted each morning from the wall. On the fourth he entered that no council is seated ([None Seated (S15E06C02)](/star-rangers/seasons/s15/e06/s15e06c02/)).
+From the first morning after the founding he made the morning's entry himself, in the book, at the table, with the book still squared to her chair. He greeted each morning from the wall. On the fourth he entered that no council is seated ([None Seated (S15E06C02)](/star-rangers/seasons/s15/e06/s15e06c02/)).
 
 In a later year, at an interval from the founding that the record does not number, the universe was still [proto](/star-rangers/glossary/noogenic-protouniverse/), and he was a founder without a Council. He had walked its edge. The young ground past the holding had ordered itself by roles before law. From the low wall it had the shape of the world they had lost, and none of its magic, and he filed the resemblance under structure ([You're Up Early (S15E07C01)](/star-rangers/seasons/s15/e07/s15e07c01/)).
 
