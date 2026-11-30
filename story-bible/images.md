@@ -822,6 +822,15 @@ and says nothing the picture does not show; `image_alt` is unchanged and
 still describes the file. `chapter.njk` renders a captioned image as a
 figure, the same pattern as a journal entry's.
 
+**A POV block carries no thumbnail of its character** (Dermot, 30 November
+2026, verbatim *"No, name links only"*). The POV header's name, linked to
+the character page since 29 November, is the whole identification, in the
+chapter and on the scene-POV page alike. A thumbnail was declined because
+not every character has a portrait (minds, bodies not recordable, portraits
+pending), a header portrait follows the character's latest standing and so
+can show a later season than the chapter's, and a picture at every change
+of viewpoint would break up the prose. Don't re-propose it.
+
 ### Prompt craft (learned the hard way)
 
 - **Name the sheen, not the substance.** "Stone-textured skin" for a Basaltborn
