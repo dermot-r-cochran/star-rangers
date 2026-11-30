@@ -6729,3 +6729,66 @@ Second: remove the metal telescopic slide rail visible under the open drawer's s
 ```
 Edit this photograph. Change exactly one thing and nothing else: the front of the tall pale cabinet the black cat is lying on. Remove every drawer front, every handle recess and every horizontal division from it, so that its whole front is one smooth, seamless, unbroken surface of pale matte composite, like a plain built-in wall unit, with at most one faint vertical seam. Keep the cat, the man, the blank form on the counter, the window, the light and the grain exactly as they are.
 ```
+
+
+## 2026-11-30 — Age reads healthy: three portraits edited, one chapter frame held (Opus, desktop)
+
+Dermot asked which portraits looked too old or frail for a 29th-century photograph, sending `chapters/s15e04c01.jpg`, and added *"People live longer but also have much better health, fitness and energy levels"* (now a convention in `images.md`, *Age reads healthy*). A sweep of all 174 files in `src/images/characters/` found three that leaned frail; he asked for all four to be re-rolled. Each was an **edit of the filed frame**, changing only the person, so the settings stay as they were won. The full record of each round is under the frame's entry in `images.md`; each replaced frame is a 480-pixel negative example in `story-bible/negative-examples/` (`*-2026-11-30.jpg`).
+
+- **Tool:** Gemini, `gemini-3.1-flash-image`, `scripts/image-edit.js`, 16:9 at 2K, two takes per round, the filed frame as the only input image. Filed through `import-image.ps1 -MaxEdge 1200 -Finish 1 -Provenance generated`.
+- **Round 1** (the prompts below without their last paragraph): settings held perfectly, faces barely moved; Asteria went to parade rest and broadened.
+- **Round 2** (the prompts below in full): the faces moved.
+- **Verdicts**, his *"First 3 are fine"*: `asteria-the-sage.jpg` round 2 take 2, `aoibheann-ni-mheara.jpg` round 2 take 1, `meret-kolhaas.jpg` round 2 take 1, all filed; `s15e04c01.jpg` round 2 take 1 not passed, the filed frame kept. Logged with `log_verdict.py`.
+- Takes and run logs: `C:\work\sr-age-1130\` (Dermot's machine).
+
+### asteria-the-sage.jpg — edit, round 2
+
+```
+Edit this photograph. Change only the woman; keep everything else exactly as it is: the stone barn and its door, the dry-stone walls, the lane, the green hills, the sky with the thin pale trail climbing in it, the light, the framing, the camera position, the grain and the colour.
+
+The woman is one hundred and five years old in a century where people live long and stay healthy, fit and full of energy to the end. Keep her identity: the same face shape, the same short white hair, the same grey working robe over the blue garment, the same belt, the same place in the frame. Change how her age reads: she should look like a strong, fit, energetic woman of about seventy, not ninety. Her face is lined and weathered by outdoor work, with white hair and some age at the eyes and mouth, but with good colour in her skin, firm cheeks, a strong jaw and clear bright eyes; her skin is not papery, not heavily spotted and not deeply creased all over. Her body is broad, solid and upright: square shoulders, a strong neck, thick capable forearms and hands that look like they hauled feed sacks this morning. Instead of hands clasped at her waist, she stands at parade rest, hands behind her back, weight set forward, chin level, looking straight at the viewer, assessing and faintly impatient, like a senior officer who happens to be in robes.
+
+Not frail, not gaunt, not thin, no sunken cheeks, no hollow eyes, no stoop, no tremor, no shrunken frame, no papery skin, no heavy age spots, no tired or sad look. Not middle-aged either: she is plainly old, white-haired and lined, just in vigorous health. Photographed, not rendered: real skin with pores, real cloth; no airbrushing, no smoothing, no plastic sheen. No readable text anywhere.
+
+
+The first attempt at this edit left the face almost unchanged, so change the face decisively. Redraw her face as the face of a fit seventy-year-old: remove most of the deep wrinkles across the forehead and cheeks, keep only crow's feet, smile lines and a few forehead lines; firm, full cheeks and a firm jawline with no jowls; smooth, even, healthy skin on the neck; clear skin with only a few faint freckles, no age spots; bright, alert eyes with no bags under them. Keep the white hair and her stern, level expression. Her hands and forearms are strong and smooth-skinned, not knotted.
+```
+
+### aoibheann-ni-mheara.jpg — edit, round 2
+
+```
+Edit this photograph. Change only the woman; keep everything else exactly as it is: the room of pale composite and the old limestone wall, the timber table and the two dark sheets on it, the wide glass, the view of dry-stone walls, the cut field, the small grey-green machine working at the wall, the misty upland, the two pale moons, the light, the framing, the camera position, the grain and the colour.
+
+The woman is in her sixties, in a century where people stay healthy, fit and energetic long into old age. Keep her identity: the same long narrow face, the same white hair pinned low at the nape, the same deep green high-necked wool dress and grey wrap, the same thin grey sheet in her hands, the same pose looking out of the window. Change how her age reads: she should look a vigorous, healthy sixty, not seventy-five. Fuller, firmer cheeks with good colour, a strong neck, a little more weight and strength in her frame and shoulders, an alert, energetic bearing, standing tall and straight. Her face keeps some lines and her hair stays white, but nothing in her reads as fragile.
+
+Not frail, not gaunt, not thin, no hollow cheeks, no sinewy or thin neck, no bony wrists, no stoop, no tired or drawn look. Not young either. Photographed, not rendered: real skin with pores and fine lines, real wool; no airbrushing, no smoothing, no plastic sheen. No readable text anywhere.
+
+
+The first attempt at this edit left the face almost unchanged, so change the face decisively. Redraw her face as the face of a healthy sixty-year-old: fuller cheeks, a firm jaw and neck with no hollows or cords, far fewer lines, a healthy warm colour in the skin, no gauntness at the temples. Her frame is a little fuller and stronger through the shoulders and arms. Keep the white hair, the long narrow face shape and her calm, intent expression.
+```
+
+### meret-kolhaas.jpg — edit, round 2
+
+```
+Edit this photograph. Change only the woman; keep everything else exactly as it is: the plain pale-panelled office, the table, the form and the pen, the small cream device, the window with rain on the glass and the grey harbour and moored hulls beyond, the light, the framing, the camera position, the grain and the colour.
+
+The woman is in her late fifties, in a century where people stay healthy, fit and energetic long into old age. Keep her identity: the same square face, the same pale blue eyes, the same short grey hair, the same dark brown band-collared jacket, the same pose writing the claim by hand. Change how her age reads: she should look a healthy, solid, fit woman of about fifty-five, not seventy. Ruddy weathered colour in her cheeks, firm skin with the lines of a lived face but not deep folds, a strong neck, solid shoulders, alert eyes and the settled energy of someone good at her work. Nothing about her reads as tired.
+
+Not frail, not gaunt, no hollow or sunken cheeks, no drawn or tired look, no heavy folds at the mouth or neck, no sagging. Not young either. Photographed, not rendered: real skin with pores, real cloth; no airbrushing, no smoothing, no plastic sheen. No readable text anywhere.
+
+
+The first attempt at this edit left the face almost unchanged, so change the face decisively. Redraw her face as the face of a fit fifty-five-year-old: firmer, fuller cheeks, no folds at the mouth, a firm jawline and smooth neck, far fewer lines, warm ruddy healthy colour, no shadows under the eyes. Her hair stays short and grey. Her hands are firm and smooth-skinned. Keep her square face shape and her settled expression.
+```
+
+### chapters/s15e04c01.jpg — edit, round 2, not passed
+
+```
+Edit this photograph. Change only the woman sitting on the low step; keep everything else exactly as it is: the tall pale shelving ranges and their identical record volumes, the dark aisle running into plain black darkness with nothing in it, the reading shelf with the open book and the stylus, the big ginger cat sitting upright beside the book, the low light, the framing, the camera position, the grain and the colour.
+
+The woman is very old in years, in a century where people live long and stay healthy, fit and full of energy to the end, and she should look it: a strong, healthy woman of about seventy in appearance, with grey-white hair gathered low and a lined face, but broad-framed, solid and well fed, with good colour in her face. She sits upright and alert on the step, back straight, shoulders square, her hands folded in her lap, her head turned a little toward the dark end of the aisle, awake and attentive, keeping a watch, calm and unafraid. She wears the same long plain dark garment of matte cloth.
+
+Not frail, not thin, not gaunt, no sunken cheeks, no hunched or slumped back, no bowed head, no tired, sad or diminished look, no shrunken frame. Nothing in the dark aisle. Photographed, not rendered: real skin, real cloth, heavy high-ISO grain in the dark; no airbrushing, no smoothing, no plastic sheen. No readable text anywhere.
+
+
+The first attempt at this edit left the face almost unchanged, so change the face decisively. Redraw her as a robust, healthy woman of about sixty-five in appearance: a fuller, rounder face with firm cheeks and few lines, good warm colour, a solid broad body that fills the garment, shoulders square and back straight. Keep her grey-white hair gathered low, the dark garment and her calm attentive look toward the dark.
+```
