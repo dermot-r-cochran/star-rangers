@@ -13,6 +13,13 @@ image_alt: "Seven old trees with bone-white bark standing close together on a lo
 
 At Marsh Causeway, the wind moves first and the leaves answer a heartbeat later. That slight delay is often the first sign that a dryadic grove is nearby.
 
+<video controls preload="none" poster="/star-rangers/video/dryadic-trees-poster.jpg" style="width:100%;max-width:40rem;display:block;margin:1.5rem 0;background:#000">
+  <source src="/star-rangers/video/dryadic-trees.mp4" type="video/mp4">
+  Your browser does not support the video element. <a href="/star-rangers/video/dryadic-trees.mp4">Download the clip</a>.
+</video>
+
+*Ten seconds from a fixed survey camera at the edge of the marsh: one breath of wind crosses the grove, through the reeds first and then, a moment behind it, through the leaves.*
+
 Dryadic trees are long-lived plant organisms found where Etheric fault lines intersect physical ground near boundary-proximate sites. Their anomalies are lawful. Over centuries, their roots adapt not only through soil but downward into the Etheric layer.
 
 They were named after old tree-spirit folklore. The name stayed. The explanation changed. What people took for haunting is better understood as a Class II use pattern acting through the tree, not an innate spirit inside it.
