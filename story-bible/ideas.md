@@ -379,6 +379,9 @@ worked case, and drop it if none exists by 30 November 2026. The reasons are
 in `open-questions.md`. The tagline is mentioned once at most, since
 Sudowrite is already the foil in two published entries.
 
+**Closed 30 November 2026:** dropped at the drop date with no draft written.
+*The Same Discipline at a Different Desk* now carries the core argument.
+
 ## Three Routes to One Stillness — the Krenyi beside the INFJ-A, 9 October 2026, agreed
 
 Dermot asked for the [Krenyi](../src/lore/krenyi.md) compared with the sigma

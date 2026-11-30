@@ -5061,7 +5061,7 @@ recommended** (*"Approved"*): the body points extended into
 `src/lore/cerebraun.md`, and Sohrel's portrait re-rolled and filed (§ 13 of
 `images.md`).
 
-## Engineering as the writing method, a Journal entry — raised 11 October 2026, SETTLED BY FABLE 14 October 2026 (draft after a trigger; drop if none by 30 November 2026)
+## Engineering as the writing method, a Journal entry — raised 11 October 2026, SETTLED BY FABLE 14 October 2026, CLOSED 30 November 2026 (dropped at the drop date)
 
 Noted in `ideas.md` (*Engineering as the Writing Method*) at Dermot's choice,
 *Option 1, note it for later*. Nothing is drafted. Fable drafts it, since
@@ -5109,6 +5109,16 @@ session with the capacity for it (a Journal entry, not this triage's work),
 with the worked cases now plentiful (every daily fill since 19 October names
 the choices it settled in its PR body); the 30 November 2026 drop date stands,
 and if no draft exists by then this section closes with that reason.
+
+*30 November 2026: closed, dropped.* No draft exists at the drop date, so
+this section closes as Fable's 14 and 26 October readings set out (Dermot
+may reopen it). The core argument has since reached the Journal by another
+route: *The Same Discipline at a Different Desk* says why a career in
+software engineering is not set aside when the work is a story, and treats
+the gates as contracts. Model routing and who approves whom, the one part
+no published entry carries, stays in `CLAUDE.md` and needs no essay unless
+a later lesson calls for one. The `ideas.md` note stays as the record of
+the idea.
 
 ## The four polities' populations — raised 10 October 2026, RULED same day (*Option 1, Celtic Union has better diplomatic ties the the Federation and Hegemony*)
 
