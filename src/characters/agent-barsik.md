@@ -43,6 +43,6 @@ Ten years before, he had come to that rail to see whether a loading chain would 
 
 He corrected his doctrine line of 2827, which ended *he is eight, he has a cat, and he is not ours.* That line no longer describes him. He has learned. His hand went out, and he stopped it and said the word, and it cost him what it costs anybody. The line now reads *He is eighteen, he has a cat, and he is theirs.*
 
-The list he keeps of people on the habitat who can stand being rude for four seconds was longer by one that day. A dock hand at the fourth place from the ramp, Maud Okoro, held a tin from the galley, asked whether it was on the list, and handed it back. Barsik wrote *correct rate of progress* beside the list. He had only ever put that in a trainee's log.
+The list he keeps of people on the habitat who can stand being rude for four seconds was longer by one that day. A dock hand at the fourth place from the ramp, [Maud Okoro](/star-rangers/characters/maud-okoro/), held a tin from the galley, asked whether it was on the list, and handed it back. Barsik wrote *correct rate of progress* beside the list. He had only ever put that in a trainee's log.
 
 The unsigned sheet he lodged where the bureau floor could read it ([Carrying Two (S02E03C03)](/star-rangers/seasons/s02/e03/s02e03c03/)) is still lodged. Nobody has answered it. He is in no hurry. See [Not Carried (S02E13C01)](/star-rangers/seasons/s02/e13/s02e13c01/).
