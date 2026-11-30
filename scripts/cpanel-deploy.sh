@@ -795,7 +795,11 @@ build_and_deploy() {
   # of rsync's view entirely - it's never part of the Eleventy build, so
   # without this, --delete-delay would remove it (and any in-progress
   # certificate challenge) on every single deploy.
-  rsync -av --delete-delay --exclude=.well-known/acme-challenge/ "$REPOSITORY_ROOT/_site/" "$dest" \
+  # --delay-updates holds every changed file in a .~tmp~ folder and renames
+  # them all into place at the end, so visitors and crawlers see the old site
+  # or the new one, not a mix of the two for the length of the copy. The
+  # deletions wait until then too (--delete-delay).
+  rsync -av --delete-delay --delay-updates --exclude=.well-known/acme-challenge/ "$REPOSITORY_ROOT/_site/" "$dest" \
     || { echo "FAIL [$label]: rsync to $dest" >&2; return 1; }
   test -f "${dest}index.html" \
     || { echo "FAIL [$label]: post-deploy check - ${dest}index.html missing" >&2; return 1; }
