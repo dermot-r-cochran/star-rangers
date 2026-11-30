@@ -1141,8 +1141,8 @@ own when a chapter needs one.
 **What the round showed and what is accepted.** The toy reading is gone in
 every re-made frame. Up close the face reads as a large marmot, mole, otter
 or capybara, the mildest of the attractors, and that reading is accepted by
-his pick; a frame fails if it reads as a sloth, an ape, a yeti, a bear or a
-human. The re-made frames and their rounds are in `images.md` (the four
+his pick; a frame fails if it reads as a sloth, an ape, a yeti or a human
+(*a bear* struck on 30 November 2026, below). The re-made frames and their rounds are in `images.md` (the four
 portrait entries and §§ 73 and 74, *17 November 2026*); the reference frame
 for the body is `story-bible/reference-art/told-body-2026-11-17.jpg` (body
 only; its room is Went-Round's passage).
@@ -1153,11 +1153,33 @@ short thick legs; a small blunt head set low with no neck and no external
 ears; very small dark eyes almost hidden in the coat; a wide fan of long
 stiff pale whiskers round the muzzle and over the brow; a coarse uneven grey
 coat, long on the chest and shoulders, matted with silt at the feet; broad
-hands and feet with bare pale pads*. Negative: *bear, panda, sloth, ape,
+hands and feet with bare pale pads*. Negative: *sloth, ape,
 gorilla, monkey, yeti, troll, human; toy, plush, puppet, costume, animated
 film character, render; cub, young one; external ears, large round eyes, eye
-rings*. Where a small ear-like nub comes back anyway, it is edited out:
+rings; lying flat on all fours, head turned backwards* (*bear* and *panda*
+removed and the last two added on 30 November 2026, below). Where a small ear-like nub comes back anyway, it is edited out:
 two of the four portraits needed a second edit for it.
+
+**Panda-like is allowed — ruled 30 November 2026.** Dermot, verbatim: *"It
+is ok for them to look like upright humanoid pandas or similar, hence the
+name."* Asked of a generated frame of five Told in a fungus-lit cavern, in
+which the standing one's head faced back over a body turned the other way
+and the four others lay flat on all fours like rodents. What it changes:
+
+- **A frame no longer fails for reading as an upright panda or a bear-like
+  person.** *Bear* and *panda* are out of the fail list and the standard
+  negative above. The prompt still describes the body ruled on 17 November and
+  does not ask for a panda; the ruling widens what passes, not what is
+  asked for.
+- **Still fails:** a sloth, an ape, a yeti or a human reading; a toy,
+  plush or film creature; a Told lying flat on all fours (they stand, sit,
+  squat and lie down as people do); and a head turned back over the
+  shoulders, which a body with no neck cannot do (it turns the shoulders
+  with the head, or the whole body). Both are now in the negative.
+- **The record's refusal is untouched.** *Humanoid* here means the general
+  upright shape with two arms, not the human frame: `pandoids.md` and
+  `planets/fliade.md` keep that no observer could mistake a Pandoid for a
+  person, and a panda-like upright body is not one that could be.
 
 ### Body: options put to Dermot, 17 Nov 2026 — RULED: B on A's coat
 
