@@ -6792,3 +6792,13 @@ Not frail, not thin, not gaunt, no sunken cheeks, no hunched or slumped back, no
 
 The first attempt at this edit left the face almost unchanged, so change the face decisively. Redraw her as a robust, healthy woman of about sixty-five in appearance: a fuller, rounder face with firm cheeks and few lines, good warm colour, a solid broad body that fills the garment, shoulders square and back straight. Keep her grey-white hair gathered low, the dark garment and her calm attentive look toward the dark.
 ```
+
+## 2026-11-30 — s16e01c01 re-rolled: the head turned with the body (Opus, desktop)
+
+Two edit rounds of `scripts/image-edit.js` on the filed frame (prompts kept in the session scratch) fixed the backward head but turned the standing figure to face the old ones in all four takes. Then `node scripts/image-edit.js --provenance generated --n 2` with the `images.md` entry's prompt unchanged and its three references (`s14e05c01.jpg`, `told-body-2026-11-17.jpg`, `stone-first.jpg`), the one change being this sentence appended before *Landscape orientation.*:
+
+```
+Posture negatives: a head turned backwards over the shoulders, a twisted neck, a body facing one way and its head the other, the standing being facing the lying beings or looking along the wall at them, the lying beings looking at the standing being. The standing being has no neck: its whole body turns with its head, chest and feet toward the same point out of the picture past the camera's right shoulder as every raised head.
+```
+
+Take 2 filed (`import-image.ps1 -MaxEdge 1600 -Provenance generated`); take 1 faced the old ones.
