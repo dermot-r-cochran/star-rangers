@@ -8554,6 +8554,8 @@ The continuity-seams audit found three seams that need a bridging scene; two are
 
 **Ruled by Dermot, 20 November 2026, verbatim:** *"She can't tell him apart"*. Option 1. The scene is drafted as a new scene 1 of S06E01C01 ~~and waits for his read~~ (**read and kept**: his *"Yes, as recommended"* of 20 November 2026 to point 4 of the critic read of #2004 to #2023, applied in #2025); what it commits to and the three readings chosen in it are in the intake, *Ruled, 20 November 2026: S06-1, option 1*.
 
-## Messenger pigeons and Smart Pet pigeons — `ideas.md`, 1 December 2026 — OPEN, his
+## Messenger pigeons and Smart Pet pigeons — `ideas.md`, 1 December 2026 — RULED 1 December 2026, way 2; team open
 
 Dermot's idea of *"Messenger and Smart Pigeons and Doves"*, drafted as a planning note with nothing written to `src/`. Recommended order: a kept custom of lofts and racing on a Union world first; a Smart Pet pigeon (a certified harness within about 22 g) second; a pigeon post only where the record already gives a reason not to use a channel. **Never without him:** any use near a boundary (birds failing to home there would explain a shadow by observation). *Dove* is avoided for anything new because of the Turquoise Dove.
+
+**Ruled by Dermot, 1 December 2026, verbatim:** *"A Smart Pet pigeon if a useful addition to the team"*. A Smart Pet pigeon may join a team where it is useful; nothing is drafted until a chapter gives it that job. **Still open, his:** which team, and its first chapter.

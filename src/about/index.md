@@ -48,7 +48,7 @@ eleventyComputed:
 <p class="page-intro">
   Dermot R. Cochran is a senior software engineer working in applied AI, based in Dublin,
   Ireland. His work spans engineering, photography, and fiction, with a growing focus on
-  engineering intelligence, human-AI systems, and the role of intelligent tools in
+  engineering intelligence and the role of intelligent tools in
   creativity and decision-making.
 </p>
 
