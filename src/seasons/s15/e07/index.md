@@ -15,10 +15,10 @@ permalink: /seasons/s15/e07/
 
 <h1 class="page-title">Season 15 · Episode 7</h1>
 <p class="page-intro">
-  A later morning on the hill. There is a holding, a low wall with the third course shifted, a kettle, a flock somewhere below, a book, and an edge that Tobble has walked. The morning comes up grey, then gold, and then there is someone at the edge. On Threshold Station the file is closed, and the arrays have gone on listening.
+  A later morning on the hill. There is a holding, a low wall with the third course shifted, a kettle, a flock somewhere below, a book, and an edge that Tobble has walked. The morning comes up grey, then gold, and then there is someone at the edge. On Threshold Station the file is closed, and the arrays have gone on listening. Some mornings on, Tobble takes the day up again in the book, and hands the page to a reader.
 </p>
 <p class="page-intro">
-  One chapter, in a later year that the record does not number: the hill, and then the station. It is the last chapter of the season, and it is read after the six episodes before it.
+  Two chapters, in a later year that the record does not number: the hill, and then the station, and then the hill again some mornings on. They are the last chapters of the season, and they are read after the six episodes before them.
 </p>
 
 {% set seasonNumber = "15" %}

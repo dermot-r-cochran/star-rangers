@@ -206,7 +206,11 @@ Finished prose in the story-bible waiting for a slot; each stays out of
   the edge of Tobble's universe; sits after the terminus. Slotted
   27 November 2026 as S15E07C01, word for word, one chapter in two scenes,
   after the founding episode (`intake-2026-11-27-s15e07.md`). The interval
-  since the founding stays unnumbered.
+  since the founding stays unnumbered. A second chapter, S15E07C02
+  *Consistent With*, was drafted 1 December 2026 at his direction of
+  29 November (*"Tobble's conclusion about the visitor"*): Tobble's finding,
+  entered as his and held at *consistent with*; awaits his read
+  (`intake-2026-12-01-s15e07c02.md`). C01 is untouched.
 - [ ] **Elvira's dream** (`scene-draft-elviras-dream.md`) — at the causeway,
   after Aldera's arrival; slot unfixed, five readings flagged.
 - [ ] ***One Warmth in the Room*** (`scene-draft-one-warmth-in-the-room.md`) —
