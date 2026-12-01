@@ -1,3 +1,0 @@
-### Added
-
-- **A clip for S06E01C01** (2026-12-01, Opus). *The grey and the gold*: ten seconds from a fixed camera high on the hillside over the Boirinn Uplands, the morning coming up grey and then gold, on the wood, the pasture and last the house. Made on Grok Imagine from a grey before-sunrise version of the chapter's still, edited with Gemini, since the tool starts from its image and the still is the gold end. It sits in Tissadelle's block after the gold sentence, with a poster, a watch page and generated-media tags in both files. The second of two takes, unaltered; both are recorded under the prompt.

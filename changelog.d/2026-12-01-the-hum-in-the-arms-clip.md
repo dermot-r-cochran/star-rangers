@@ -1,3 +1,0 @@
-### Added
-
-- **A clip for S11E01C02** (2026-12-01, Opus). *The hum in the arms*: ten seconds from a record camera in the passage, the youngest walking on with the unit held close and then, at the hum, not moving at all, made on Grok Imagine from the chapter's still. Its picture is unaltered; its sound, which a spectrogram showed to be a shifting tune rather than an even hum, was replaced with a track made with ffmpeg (room tone, footfalls to the stop, a steady hum from 4.4 to 8.4 s), and the file is tagged as a composite. It sits in the youngest's block after *The youngest stopped*, with a poster and a watch page.
