@@ -592,6 +592,7 @@
     {"path":"src/images/glossary/uncommissioned.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/unfounded.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/universe-fertility-index-ufi.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
+    {"path":"src/images/glossary/upwelling.jpg","source":"card","tool":"Fian Ilchruinne image pipeline (dermot-r-cochran/star-rangers)","note":"Emblem card, make-emblem-card.ps1","tagged":true,"iptc":"digitalCreation","updated":"2026-12-01"},
     {"path":"src/images/glossary/virtual-reality.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/worldwright.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/xenomusicology.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},

@@ -1,0 +1,3 @@
+### Added
+
+- **Upwelling** (2026-12-01, design by Fable, entry by Opus). A glossary entry for the filed opposite of the Unfounded: a moment of joy, friendship, clarity, courage, fortitude or inspiration that rises in a person unbidden, asks nothing and does not stay. It is a class of moments, not of beings, recorded at the Material layer by testimony alone, with its source a marked absence and no practice that produces it. It can be counterfeited (the Gilded Saints' consolation) and is told apart only afterwards. Union Irish *Borradh*. The Unfounded entry gains a short paragraph and a related link pointing to it, and the new entry carries the children's tier tag and an emblem card.

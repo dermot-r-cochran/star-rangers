@@ -9,6 +9,7 @@ short: "The Survey Archive's collective term for the predatory pattern-entities 
 related:
   - "Cosmic Cascade"
   - "Levril"
+  - "Upwelling"
 tags: [unfounded, predatory-entities, meta-dimensional, cosmology, layers, archive-doctrine, undercover-pets.com]
 plain: "The Unfounded is the Survey Archive's name for all the beings from outside our universe that feed on people's feelings, from the clever ones down to the small cute ones. 'Unfounded' means there is nothing underneath them: nothing made them and nothing meant them to be. They have no leaders and do not work together. Nobody can strike a bargain with one. The way to stop one is not to feed it."
 image: "glossary/unfounded.jpg"
@@ -89,5 +90,7 @@ for the standing position it sits under: the setting's predators are ecology,
 not theology.
 
 **The term deliberately does not cover** [Levrils](/star-rangers/glossary/levril/), dragons included, nor any Cascade tier: those are founded, created and defined by the strata above them, with genuine standing and genuine agency. A dangerous founded being and an Unfounded pattern can look alike from inside an encounter. The Archive's file on telling them apart is short and unsatisfying: the founded one can answer you.
+
+**The class has a filed opposite.** An [upwelling](/star-rangers/glossary/upwelling/) is a moment of joy, friendship, clarity or courage that rises in a person unbidden: wholly the person's own, where an Unfounded thing is nobody's. It is opposite in standing, never a countermeasure.
 
 Devotional traditions keep their own vocabulary for these classes and are not obliged to adopt the Archive's; see the codex record for readings the Archive registers without endorsing. One such reading is registered beside the rule for *angel* in the [canonical guide](/star-rangers/lore/glossary/canonical-glossary-and-migration-guide/): the church-space tradition reads its own scripture's *demon* and *unclean spirit* as figurative or, taken literally, as this class — the whole class, whichever mode the counterfeit runs in — and yields to the record on the one point where the two part, the adversary-in-chief. Another is older than the term: a thirteenth-century leaf of Cill Aoife, [The Apparition at Cill Aoife](/star-rangers/codex/the-apparition-at-cill-aoife/), has *unfounded* in a holy woman's mouth in its transcription's English. The Archive registers the echo; its own term was taken from its own findings and derives nothing from the leaf.
