@@ -30,7 +30,7 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 | Thread | Seasons | Chapters | State |
 |---|---|---|---|
 | **Founding Era** | 0 | 12 | **Complete** — 2712 departure through the 2723 signing; nothing proposed |
-| **Tissadelle Shepherd's Arc** | 1, 3, 5, 6, 7, 15 | 89 | **Complete** — Season 15, seven episodes, closed by S15E07C01 *You're Up Early* (27 November 2026) |
+| **Tissadelle Shepherd's Arc** | 1, 3, 5, 6, 7, 15 | 90 | **Complete** — Season 15, seven episodes, closed by S15E07C01 *You're Up Early* (27 November 2026); its second chapter, S15E07C02 *Consistent With* (1 December 2026, #2266), now ends it |
 | **Undercover Pets** | 2 | 17 | **Complete** — coda S02E13C01 *Not Carried*, Lev Saunders as a Cadet in 2837 (28 November 2026) |
 | **Orbital Five-O** | 4, 10 | 27 | **Complete** — coda S04E07, the Threnody matter closed (27 November 2026) |
 | **Church Space** | 8 | 9 | **Complete** — coda S08E08C01 *If There's Anything* (27 November 2026); tier-gated to the contemplative editions |
@@ -142,7 +142,8 @@ said 205 and seven (updated there the same day).
   terminus, the founding. His choices 1 to 8 are ruled (27 November, as
   recommended); E01, *None Put*, landed the same day (#2160), and the season
   was completed the same day by its seventh episode, S15E07C01 *You're Up
-  Early*. Eight chapters in seven episodes.
+  Early*. Eight chapters in seven episodes; nine since S15E07C02 *Consistent
+  With* was added on 1 December 2026 (#2266).
 - [x] **Undercover Pets** — Lev Saunders as a cadet, about 2837 (ruled
   27 September); one episode.
   Paid 28 November 2026 by S02E13 (S02E13C01 *Not Carried*, #2189): in the
@@ -209,8 +210,9 @@ Finished prose in the story-bible waiting for a slot; each stays out of
   since the founding stays unnumbered. A second chapter, S15E07C02
   *Consistent With*, was drafted 1 December 2026 at his direction of
   29 November (*"Tobble's conclusion about the visitor"*): Tobble's finding,
-  entered as his and held at *consistent with*; awaits his read
-  (`intake-2026-12-01-s15e07c02.md`). C01 is untouched.
+  entered as his and held at *consistent with*; merged 1 December 2026
+  at his *"Yes, as recommended"*, readings as drafted (#2266,
+  `intake-2026-12-01-s15e07c02.md`). C01 is untouched.
 - [ ] **Elvira's dream** (`scene-draft-elviras-dream.md`) — at the causeway,
   after Aldera's arrival; slot unfixed, five readings flagged.
 - [ ] ***One Warmth in the Room*** (`scene-draft-one-warmth-in-the-room.md`) —
@@ -267,8 +269,9 @@ Finished prose in the story-bible waiting for a slot; each stays out of
   by S15E04C01 *None Admitted* and S15E06C02 *None Seated*; sacrifice at the
   terminus by S15E05C01 *None to Correct*; the founding by S15E05C01, told
   again from outside and inside by S15E06C01 *None Further* and S15E06C02.
-  S15E07C01 *You're Up Early* closes the season, and with it the line went
-  public on the thread's intro and in the README synopsis.
+  S15E07C01 *You're Up Early* closed the season, and with it the line went
+  public on the thread's intro and in the README synopsis; S15E07C02
+  *Consistent With* (1 December 2026) now ends it.
 - [x] **Lev Saunders joins the Rangers when older** — ruled 27 September;
   waits on a thread reaching about 2837.
   Paid 28 November 2026 by S02E13C01 *Not Carried* (#2189): a Cadet at
