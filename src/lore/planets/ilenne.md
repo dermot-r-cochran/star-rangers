@@ -9,6 +9,8 @@ known: learned
 era: recent
 galaxy: "Milky Way"
 locationType: "Planet"
+image: "planets/ilenne.jpg"
+image_alt: "A broad, worn upland valley seen from a plateau rim in warm, soft midday light under a pale hazy sky, flat-topped tablelands far off. Long bands of low grey cushion plants, made of curled leathery plates, run along the pale stony slopes, dormant in a dry spell; the nearest cushion fills the left foreground. In the valley below, under a low dark cliff, one small stand of the same plants is still olive green where a seep comes out."
 ---
 
 Every survey of Ilenne has opened with the weather, and none has closed with it, because nobody has yet found the rule the weather keeps.
