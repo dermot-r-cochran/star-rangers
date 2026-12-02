@@ -4202,6 +4202,8 @@ The six chapter stills are in `images.md` § 66. Each chapter and POV block was 
 
 **Run and judged, 1 December 2026: take A's picture passes; its sound does not.** Grok Imagine from Dermot's Chrome, image to video from the chapter's still, 720p, 10 s, the prompt as written; two takes, downloaded from their post pages, judged from frames every half-second, crops of her face, the audio tagger and a spectrogram. Both keep the corridor, the rib, her pose and the slate; nothing that strikes is seen; no lettering. **Take A:** eyes closed and still to about 7 s, then her head lifts and turns along the rib with her eyes opening, her hand on the rib; but its track has two strikes, at about 0.8 s and 5.8 s, not three. **Take B:** her head rises and her eyes open from the first second: fails. Prepared for his ear, on the *hum in the arms* precedent: A's picture, stream-copied, with an ffmpeg track of three taps at 1, 4 and 7 s, each ringing as two tones 3 Hz apart (412 and 415 Hz, 1046 and 1049 Hz) over room tone (`take-a-strikes.mp4` in `image-out/video/third-strike/`). Not filed: his ear decides.
 
+**Filed, 2 December 2026,** at Dermot's *"Yes, file all four"*: take A's picture, unaltered, with the replacement track above, as `the-third-strike.mp4` with its poster at 2 s, in Tissadelle's block after *It took three transits*; tagged as a composite with generated material.
+
 ## Season 6 chapter clips, written 17 November 2026, before anything is generated
 
 The four chapter stills are in `images.md` § 67. Each chapter and POV block was asked the one question: does motion carry something its still cannot? Three do. They are in the shape of the Season 0 to 5 entries: one held shot of ten seconds from a named mount, one motion, negatives as objects, what is heard said in the prompt and again in a **Heard** line, and a judging line. Two takes each when run, from his Chrome; nothing is generated yet.
@@ -4268,6 +4270,8 @@ The four chapter stills are in `images.md` § 69. Each chapter and POV block was
 
 **Run and judged, 1 December 2026: take B passes with one named fault; A fails.** **Take A:** the *standing* woman picks up the stylus at about 4.5 s and holds it out to the seated one, and the track tags as Music 0.77: fails. **Take B:** the seated woman reaches at about 4 s and lifts the stylus by 6 s; the standing woman watches the hand; no record moves; Music 0.05. The fault: from about 7.5 s she holds it upright in a writing grip with its tip resting on the bare desk, no mark made, rather than *a little above*, and the stylus reads thicker than in the still. His to take or leave. Takes in `image-out/video/stylus-taken-up/`.
 
+**Filed, 2 December 2026,** at Dermot's *"Yes, file all four"*: take B, unaltered, as `the-stylus-taken-up.mp4` with its poster at 2 s, in Wender's block after *Wender picked up the stylus*; the writing grip with the tip on the bare desk from about 7.5 s is passed and named.
+
 ### The kettle (S07E01C02, Órla's block; start frame `chapters/s07e01c02.jpg`)
 
 **Why it earns a clip.** *The kettle came to the boil, in a kitchen that could not decide how far it stood from a well fourteen centuries and a galaxy away, and for one morning — held open, unresolved, entirely true — it was enough.* The still has a thread of steam. Coming to the boil is a thing that happens over time, and that she lets it and does nothing else is the block.
@@ -4308,6 +4312,8 @@ The two chapter stills are in `images.md` § 70. Season 8 is the Church Space ov
 
 **Run and judged, 1 December 2026: take B's picture passes; neither track carries the half-tone.** Two takes from the chapter's still, mean brightness measured every second. **Take A:** holds to 6 s, then falls from 71 to 43 in the last two seconds, a fade rather than dusk: fails *slowly and evenly*. **Take B:** dims evenly from 73 to 49.5 over the ten seconds, the lamp lit and steady, nothing in the doorway, no bee, no bell: passes the picture. B's track is wind and three short tones near 380 Hz, with no hive hum. Prepared for his ear, on the same precedent: B's picture with an ffmpeg track of two hums at 230 and 230.4 Hz (two hives as one voice) and a quieter third at 217.1 Hz, a semitone below, steady under a light wind (`take-b-hives.mp4` in `image-out/video/half-tone/`). Not filed: his ear decides.
 
+**Filed, 2 December 2026,** at Dermot's *"Yes, file all four"*: take B's picture, unaltered, with the replacement track above, as `the-half-tone.mp4` with its poster at 2 s, in Fintan's block after *A hive in order hums in one voice*; tagged as a composite with generated material.
+
 ## Season 9 chapter clips, written 17 November 2026, before anything is generated
 
 The five chapter stills are in `images.md` § 71. Each chapter and POV block was asked the one question: does motion carry something its still cannot? Two do, and both are a step. They are in the shape of the Season 0 to 8 entries: one held shot of ten seconds from a named mount, one motion, negatives as objects, what is heard said in the prompt and again in a **Heard** line, and a judging line. Two takes each when run, from his Chrome; nothing is generated yet.
@@ -4325,6 +4331,8 @@ The five chapter stills are in `images.md` § 71. Each chapter and POV block was
 **Judging a take.** It fails if the officer does not step back, or steps more than once, or steps forward; if the officer's face comes into the frame; if he goes on laughing, or his face does not change, or he looks at the lens; if he stands, pours or leaves; if his face is not the still's; if the plant, the can or the corridor change shape during the take; if a door opens or anyone else appears; if the camera travels; if any lettering appears; and, by ear, if there is speech or music. Read the frames at 0, 3, 6 and 9 seconds: laughing with the legs near, the legs a pace further, the face closing, the eyes on the can. The still is the fourth day and the step is the fifth; the take borrows the still's staging, and the chapter gives both days the same hour, the same can and the same plant.
 
 **Run and judged, 1 December 2026: take A passes with one named fault; B fails.** Two takes from the chapter's still, as written, judged from frames every half-second. **Take A:** he looks up and laughs from about 1.5 to 4.5 s; the officer's boots take one step back between about 2.5 and 5 s and stand; his smile goes and his eyes drop to the can by 7.5 s; he stays crouched; no face of the officer, no third person, no lettering. The fault: from about 9.3 s he lifts the can and tips its spout toward the plant, though no water shows. **Take B:** the officer walks out of the right of the frame and the young man keeps smiling: fails. A is his to take as it is with the fault named, or trimmed to 9.2 s. Takes in `image-out/video/step-back/`.
+
+**Filed, 2 December 2026,** at Dermot's *"Yes, file all four"*: take A trimmed to 9.2 s (re-encoded; Grok's own sound), which drops the can tipping toward the plant, as `the-step-back.mp4` with its poster at 2 s, in Varn's block after *He stopped laughing*.
 
 ### The step that moved (S09E01C05, Varn's first block; end frame `chapters/s09e01c05.jpg`)
 
