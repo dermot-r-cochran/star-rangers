@@ -42,6 +42,14 @@ Relativistic dilation between regions in different states of motion is real and 
 
 The quality metric of the whole system is **closure**. Every synchronisation logs an offset, and around any closed circuit of courier runs the logged offsets must sum to zero within the error budget. Reconciliation *is* loop-closing: apply the known corrections, close the loop, file the residual. A residual that survives that, a loop that refuses to close after everything predicted has been subtracted, is not absorbed as bookkeeping slack. It is a reading, and readings are handed to instruments and the people who stand watches over them.
 
+## How Far It Reaches
+
+The standard reaches exactly as far as the facts it rests on, and each has its own [scope](/star-rangers/lore/the-scope-of-physical-law/).
+
+- **Anywhere in this universe, in full.** The second, the constants used to reduce each proper time, and the cosmic time by which both [faster-than-light channels](/star-rangers/lore/ftl-mechanics/) order their crossings are all facts of this membrane or wider. A date is therefore anchored at the farthest station in settled space exactly as it is at Sol; neither distance nor transit weakens it. What distance costs is lateness: the date of a distant event is exact once it is known, and knowing it waits for a courier. Sol-barycentric reduction is the home system's convention; every other region declares its own in its calibration certificates.
+- **In another universe, the unit but not the date.** The second crosses intact wherever the record has carried it; the hardest case on file is [Counterpane](/star-rangers/lore/counterpane-archecluster/), whose kernel is not ours and where the unit still realises exactly as here. The date does not cross, because there is no shared frame to reduce it to, and it arrives as chain of custody, below.
+- **Beyond the formcluster, nowhere.** No instrument has operated there and none can, so there is nothing for a standard to reach.
+
 ## Between Universes
 
 Within a universe, a date is *anchored*: reducible, in principle, to the stated convention by any competent archive. Across an Interval no shared convention exists to reduce to, so a date carried into another universe arrives the only way it can, as **chain of custody**: a courier's proper time, link by link, back to the ensemble that issued it. Cross-Concordant dates are genealogical rather than anchored. They have a pedigree, not a frame, and archives record the chain the way they record any other provenance. For timescales where even the pedigree strains, the deep-time [Galactic Stardate](/star-rangers/lore/galactic-stardate/) exists so that it does not have to carry everything.

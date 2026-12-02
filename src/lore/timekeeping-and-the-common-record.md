@@ -33,6 +33,8 @@ This is why timekeeping is courier work, and why the same neutral carriers trust
 
 Between regions in different states of motion, relativistic time dilation is real and measurable, and far-separated clocks accumulate offsets exactly as physics predicts. At the scales civil record-keeping operates, the effect is minimal — small, predicted, and corrected as a matter of routine. Reconciliation applies the known adjustments, files them, and moves on; the corrections are deliberately boring.
 
+Faster-than-light transit adds nothing to the list. Both channels order their crossings by one cosmic time, so a crew comes home neither older nor younger than the transit alone would make them, and the corrections a returning clock needs are those of the motion and gravity it passed through on the way, seconds a year at most ([FTL Mechanics, *Transit and the Clock*](/star-rangers/lore/ftl-mechanics/)).
+
 The discipline earns its keep at the margin: because the routine corrections are known and applied, a discrepancy that *survives* reconciliation is not a bookkeeping error to be absorbed. It is a reading — and readings are handed to instruments and the people who stand watches over them.
 
 ## No Galactic Calendar
