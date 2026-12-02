@@ -1,3 +1,0 @@
-### Changed
-
-- **S01E02C02 says when the grove night happens** (`src/seasons/s01/e02/s01e02c02.md`, 2026-12-01, Fable). One sentence in Galahad's opening block places it two nights after the failed circle of S01E02C01: *"It was two nights since he had crouched beside a failed circle at the causeway."* The interval was already fixed by S01E03C01's *"three days ago"*, Rook-7's *"two days ago"* in the same chapter and the episode index; it was never stated on the page, and had produced three slips in two weekly reads. An extension: nothing else in the chapter moves. Proposal 3 of the 29 November weekly flaw read.
