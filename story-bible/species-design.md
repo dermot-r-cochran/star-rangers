@@ -3359,6 +3359,64 @@ They are for use where a scene, a world page or a picture of Solsta needs other 
 
 ---
 
+## The people of Caldra (working heading; no name yet) — a body from the vent (2 December 2026, Opus, at Dermot's ruling of 27 October 2026: *"Yes C is the best of those three"*)
+
+**Why.** A people for Caldra, the ice-shelled vent moon (`src/lore/planets/caldra.md`, merged in #1552). The world was written first and the body follows from it. Three plans were studied on one sheet on 27 October 2026 (`F:\CLAUDE\_caldra-studies.jpg`), and Dermot chose the third, plan C, *the cage over the vent*, in his words: *"Yes C is the best of those three"*. That session's transcript is gone; the ruling survives in a line of `F:\CLAUDE\TODO.md`, and the round history below is read back from the three study sheets. Drafted on Opus. Every point is marked **his** (his ruling), **derived** (follows from the planet page, or from physics applied to it) or **chosen, his to amend** (a choice that fits, made here). A people's designed body is on the never-without-Dermot list, so every chosen point waits on his read. **The people has no name.** The heading is descriptive; nothing here proposes one, and any name that appears in a study file or prompt is not his.
+
+### What the rulings and pages force (derived)
+
+- **Not on the human frame**, and not an Earth vent animal. The Krenyi are the only other people on the human frame (*A singular exception stays singular*); the alien dilemma's first failure is the familiar, and on a vent floor the familiar is the tube worm, the vent crab and the deep-sea fish.
+- **No eyes.** *"Nothing that lives there has eyes"* (`caldra.md`). The ocean has never been lit, so nothing in the body is for light: no eye, no eyespot, no colour made for being seen.
+- **No colour of its own.** *"What a camera records is the colour of the minerals it has drawn out of the water, black and rust and white"* (`caldra.md`). The body's surfaces are mineral black, iron rust and silica white, and a picture never gives it a hue the floor does not have.
+- **No gas space anywhere.** About 1,700 atm at the floor (`caldra.md`, checked in the 28 October critic read). No bladder, float, lung or hollow; every part is solid or water-filled tissue.
+- **It lives in the metre.** All life on Caldra is in the metre of water round a vent, between scalding and near-freezing (`caldra.md`, *Heat From Below*). So the body sits astride a vent and spans that gradient.
+- **It must move with its warmth.** A vent wanders a few metres a year; *"a body that cannot move with its warmth dies"* (`caldra.md`).
+- **What kills is the floor, not a hunter.** A vent going cold, a vent shifting or opening, a chimney falling (`caldra.md`, *What Kills on Caldra*). Nothing hunts anything large enough to see, so the body carries no armour against teeth and no speed for flight.
+- **Chemistry goes one way; sound goes everywhere.** *"Sound carries far in that water, and the quakes carry further. Chemistry carries only one way"* (`caldra.md`). Anything the body releases reaches only those downstream.
+
+### The body (his where marked; chosen, his to amend, unless marked)
+
+1. **Plan: a cage of grown limbs over the vent (his, plan C).** The body stands astride a vent mouth on a ring of limbs rooted in the floor round it, arching up and over the rising water, so that the hot water passes up through the body and out. *Derived:* this puts the body across the whole metre between scald and cold, which is where Caldra's chemistry is.
+2. **Grown, never made (chosen, his to amend; the reason derived).** The limbs are of unequal thickness and unequal number, never evenly spaced. The body lays mineral into its own limbs from the vent water, as the chimneys do, so the old limbs are thick, crusted black and rust, and partly fused at their roots into the chimney's own precipitate; the young ones are thin and paler. *This is the point the three study rounds missed, and the render strategy turns on it (below).*
+3. **Lopsided with the current (derived from *The Water That Runs One Way*; the form chosen).** The vent's plume leans downstream, and minerals drop where the warm water cools, so the body is built up heavily on its downstream side: the thickest, most crusted limbs are there, leaning into the current like a windbreak, and the upstream side is open and light.
+4. **It walks by growing (derived; the form chosen).** The body follows a wandering vent by growing new limbs on the side the warmth moves toward and letting the old limbs on the far side die back, at about the vent's pace of a few metres a year. A body at any moment therefore shows young growth on one side and dead or dying stumps on the other.
+5. **Breaks and regrows (derived from the quakes and the falling chimneys; the form chosen).** Limbs snap in quakes and under falling chimney fragments; a snapped limb is not mended but regrown from beside the break, so old bodies carry stumps with newer limbs rising next to them. Limbs are stiff with mineral near the root and flexible towards the top, the better to ride a quake.
+6. **No top ring, no crown (chosen, his to amend; the reason is the study history).** The limbs do not meet in a ring. Some arch over and fuse into one another partway; some stop short; the top is an irregular open tangle where the plume comes through. A ring at the top is what made round 2 a lampshade and round 3 a birdcage.
+7. **Size (chosen, his to amend).** About two to three metres tall and as wide, the old downstream limbs as thick as a person's thigh at the root, the young ones finger-thin. At a seventh of standard gravity and in water, so slender an arch carries itself (derived: low gravity and buoyant support; the limit is the quakes, not the weight).
+8. **How it feeds (derived).** The vent water carries dissolved hydrogen and sulphide to be burned against the moon's oxidants (`caldra.md`, *The Pressure and the Floor*). The body takes them through the limb surfaces as the water rises past; it has no mouth and eats nothing that moves.
+9. **How it senses (derived for sound and taste; the organs chosen).** No eyes. It hears and feels pressure through the whole frame and the rock it stands on, which is how it would know a quake coming and a chimney leaning. It tastes the water, and since chemistry comes only from upstream, it tastes what the vents above it are doing. *Chosen:* the sense organs are clusters of fine pale filaments on the limbs, which can turn and lean together.
+10. **The sign of a mind (chosen, his to amend; required by his 10 November ruling, *"Not all peoples have a face but they should look sapient and sentient in some way"*).** Attention and deliberate work on the floor's own danger: the filament clusters on several limbs turned together, at slightly different angles, toward one thing that is neither food nor light (a cracked chimney leaning over the vent), and one thick limb laid against that chimney as a brace. A plant does not prop a chimney; a body that does is minding what kills.
+11. **Speech (chosen, his to amend; the medium derived).** Sound carries far and both ways, so they speak by sound, knocked or rung through the limbs and the rock. Chemistry carries only downstream, so a scent can be a message only to those below, never a reply.
+12. **Not established:** reproduction, young, how one body tells another apart, lifespan, numbers, whether bodies share a vent, and the people's name.
+
+### What failed on the way (three study rounds, 27 October 2026; a fourth, 2 December 2026)
+
+Scratch only, never filed. Sheets at `F:\CLAUDE\_caldra-studies.jpg`, `_caldra-studies-c.jpg` and `_caldra-studies-c3.jpg`; the prompts of those rounds are not on record.
+
+- **Round 1 (plans A, B, C).** A, a mottled white dome on many short limbs, read as a pot or puffball on feet. B, a long body laid along the floor, read as a sea cucumber or slug. C, pale limbs branching down from a point above the vent into the floor, read as **tree roots** turned over, with a hairy fringe. Dermot chose C.
+- **Round 2 (C, the roots reading fixed).** Limbs made separate and webbed, meeting at the top. The roots went, but the frame read as **made**: evenly spaced identical struts, a neat padded **ring at the top**, sheets of membrane like fabric: **a lampshade**.
+- **Round 3 (C, "irregular, leaning, lopsided" added to the same prompt; not reported to him).** The whole leaned, and nothing else changed: the struts stayed white, even and evenly spaced, the ring stayed a clean torus, the webbing stayed fabric. **A birdcage.** Adding an adjective to a prompt whose nouns describe a made object does not unmake it.
+- **In every frame of all three rounds:** a present-day ROV manipulator arm with a sampling tube, and a floodlight array in the corner. Both are wrong for the period (`twenty-ninth-century-look`) and both pull the frame toward a 21st-century documentary.
+- **Round 4 (2 December 2026, Opus; one take and two rounds, eight frames):** the nouns changed instead of the adjectives (grown, unequal, crusted limbs; no cage words; no top ring; no membrane; the camera's own light; no ROV). Every frame lost the made-object reading and the ROV arm. None passed the critic: anemone tufts on branches, then limb tips as snake heads, then **bleached dead branches and tree roots on a rock**, the round 1 roots reading come back from below. Detail under `images.md` § 119.
+
+### Traps closed
+
+- **The lampshade and the birdcage.** Never use *cage*, *strut*, *ring*, *frame* or *web* in the positive text: they are words for made things. Describe the growth: unequal limbs, mineral crust, fusion with the chimney, stumps and regrowth, lopsided with the current, no top ring. Negate *birdcage, lampshade, basket, lantern, crinoline, chandelier, sculpture, scaffolding* by name.
+- **The roots.** Limbs that branch downward from one point read as an upturned tree. They rise from the floor and arch over; they do not branch from a top.
+- **The ROV.** Name no vehicle, probe or lamp. The light is the survey camera's own, small and close, falling off to black within a few metres; negate robot arm, manipulator, sampling tube, floodlights and lamps in frame.
+- **The fabric.** No membrane between the limbs.
+- **The Earth vent fauna.** Tube worms, vent crabs, squat lobsters, sponges, coral, sea fans, crinoids, jellyfish and octopus are each a one-word reading; negate them by name.
+
+### Prompt vocabulary and standard negative
+
+The prompt of record for any portrait is the `images.md` entry (§ 119, a portrait-candidate round, not filed). **Standard negative:** *birdcage, cage, lampshade, basket, lantern, crinoline, chandelier, sculpture, statue, architecture, scaffolding, a ring or hoop at the top, evenly spaced identical bars, fabric or membrane webbing, tree roots, mangrove, a tree, tube worms, vent crabs, squat lobsters, coral, sponge, sea fan, crinoid, sea lily, jellyfish, octopus, squid, spider, or any other Earth animal or plant; eyes, a face, a mouth; ROV, submersible, robot arm, manipulator, sampling tube, floodlights, lamps or light beams in frame; divers, people; lettering, captions, overlays, date stamps; 3D render, CGI, concept art, clay, plastic, toy, figurine.*
+
+### Where this goes
+
+A people page for Caldra's people, and its illustration, wait on Dermot: on whether to run the next attempt § 119 names (round 4 passed nothing; its nearest misses are at `F:\CLAUDE\_caldra-studies-r4.jpg`), on every chosen point above, and on a name, which is his. Nothing is filed under `src/images/` from the studies.
+
+---
+
 ## Living with other life — companions, working animals and commensals, people by people
 
 Written 14 October 2026 at Dermot's direction, verbatim: *"Pets and companion
