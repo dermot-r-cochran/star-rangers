@@ -4500,6 +4500,8 @@ The seven chapter stills are in `images.md` §§ 76 and 78. Each chapter and POV
 
 **Filed, 2 December 2026,** at Dermot's *"Yes, file them as recommended"*: take B, unaltered, with its own sound, as `the-light-went-with-them.mp4` with its poster at 2 s, after *The up-person heard it*; the three readings above are passed and named.
 
+**Sound replaced, 2 December 2026,** at Dermot's *"Yes, as recommended"*, after he asked whether background music suits the clips (recommended: keep scores out of the chapter clips, which are footage from a record camera, and leave music to the Journal films). The picture is unchanged byte for byte; the new track, made with ffmpeg, is still cavern air, one grind of rock from 1.8 to 2.7 s as the rock moves, a breath at about 3.3 s, five soft footsteps from 3.6 to 6.0 s, and cloth brushing rock from 7.6 to 8.9 s as the person goes into the crack. Tagged as a composite with generated material.
+
 ## Season 12 chapter clips, written 17 November 2026, before anything is generated
 
 The nine chapter stills are in `images.md` §§ 77 and 79. Each chapter and POV block was asked the one question: does motion carry something its still cannot? The shape is that of the Season 11 entries above: one held shot of ten seconds from a named mount, one motion, negatives as objects, what is heard said in the prompt and again in a **Heard** line, and a judging line. Two takes each when run, from his Chrome; nothing is generated yet. Episode 1's one is here; Episode 2's follow below them when that episode lands.
