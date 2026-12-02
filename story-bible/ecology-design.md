@@ -224,10 +224,12 @@ No third case is to be added, and no page says either is a case of design.
   verdict. The Cascade encodes no reward or punishment
   (`cosmic-cascade.md`, the invariants).
 
-**Open, his** (also in `open-questions.md`): whether any tier ever acts on
-biology below the level of archetypes, for instance through the Subtle
-Influence. The lore leaves that to the devotional readings, filed under their
-authors. Recommended: leave it unestablished, as the page already does.
+**Ruled unestablished** (Dermot, 2 December 2026, verbatim: *"As
+recommended, leave it unestablished"*; `open-questions.md`): whether any tier
+ever acts on biology below the level of archetypes, for instance through the
+Subtle Influence. The record neither asserts nor denies it, as
+`cosmic-cascade.md` already does, and the devotional readings stay filed under
+their authors. No page, Archive narration or ecology section says either way.
 
 ---
 

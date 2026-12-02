@@ -8566,8 +8566,10 @@ Dermot's idea of *"Messenger and Smart Pigeons and Doves"*, drafted as a plannin
 
 His point: rewilding does not work well without weeding (the Killarney rhododendron). The 1 November rule bars predation and infection across biospheres, not competition, so an introduced producer may crowd out a native one, or the reverse, without breaking it. Recorded as *Competition is not barred* in `ecology-design.md`, *Purpose and rules*; nothing is written to `src/`. **Open, Fable's to design (his only if it becomes a dilemma):** whether any settled world carries such a case, which world, and what was planted.
 
-## Design and emergence in evolution — Dermot in conversation, 2 December 2026 — RECORDED; one point open, his
+## Design and emergence in evolution — Dermot in conversation, 2 December 2026 — RECORDED; RULED 2 December 2026, option 1
 
 He asked how far evolution is the Cascade's direct design and how far it is emergent. The answer, read from published lore and recorded at his request as *Design and emergence* in `ecology-design.md`, *Purpose and rules*: the design tiers fix possible forms and the recurring patterns; which lineage arises, each mutation and extinction, is emergent, lawful selection; the record's method cannot measure the split; the Krenyi and Tír na nÓg stay the only cases of direct authorship, both kept off the pages. Nothing is written to `src/`.
 
-**Open, his:** whether any tier ever acts on biology below the level of archetypes (for instance through the Subtle Influence). **(1) Recommended: leave it unestablished**, as `cosmic-cascade.md` already does, with the devotional readings filed under their authors. **(2)** Rule that no tier does, which would close a question the page deliberately leaves to the traditions.
+**Was open:** whether any tier ever acts on biology below the level of archetypes (for instance through the Subtle Influence). **(1) Recommended: leave it unestablished**, as `cosmic-cascade.md` already does, with the devotional readings filed under their authors. **(2)** Rule that no tier does, which would close a question the page deliberately leaves to the traditions.
+
+**Ruled by Dermot, 2 December 2026, verbatim:** *"As recommended, leave it unestablished"*. Option 1. Nothing is open.
