@@ -20,6 +20,17 @@
 - `src/lore/timekeeping-and-the-common-record.md`: one paragraph in *Relativity, Reconciled*.
 - `src/lore/universal-cosmic-stardate.md`: new section *How Far It Reaches*.
 
-## Not settled here
+## Not settled here, then settled the same evening
 
-Sub-light cruising speeds are not set by this ruling; the figures above apply to whatever speeds the record gives.
+Sub-light cruising speeds were not set by this ruling. Dermot then gave three directions, verbatim:
+
+- *"Sub-light cruising speeds depend on a realistic size of fusion reactor for a ship and realistic propulsion methods"*
+- *"Also the only gravity substitute is either the acceleration of a ship or centrifugal motion of a station"*
+- *"So a multi-species ship might be an engineering challenge to get right for everyone"*
+
+They landed as principles 13 to 15 of `story-bible/starship-design.md`, with a reader-facing section, *The Ceiling Under Thrust*, and two constraints in `src/lore/the-fusion-ceiling.md`:
+
+- **Speeds.** Thrust is 2P/vₑ, so acceleration is 2α/vₑ with α the ship's jet power per kilogram, and a burn of time t reaches about √(2αt). Radiators cap a continuous fusion drive at about 1 kW/kg (10 at the edge): 35 km/s after a week, 70 after a month, 250 after a year; in-system cruise is tens of km/s. The generation arks ran a pulsed drive (exhaust about 10,000 km/s, no radiator cap): a two-hundredth of a g for ten years reaches about 5% of light, a mass ratio of about 20, and four light-years in about ninety years, matching the Currach Fleet's *decades-long* crossing *of generations*. The ark sheet's drive line and principle 1's *burns for years* clause were brought into line with this.
+- **Weight.** Spin or thrust, no third source; no artificial gravity or inertial damping, and none was found in the record to retire. Thrust is thousandths of a g, so lasting weight is spun; a full g of thrust only in an ascent.
+- **Shared hulls.** A drum gives one spin rate and weight in proportion to radius; it cannot give more than its rim, every people's spin tolerance, or one air for all. Multi-species hulls carry several drums at different rates, angular momenta cancelling; the Lee-class's two drums and hub-side floater chamber fit.
+- **Time dilation, sub-light:** about 11 seconds a year at 250 km/s; about 11 hours a year at 5% of light. Negligible and reconciled as routine, as the earlier sections say.

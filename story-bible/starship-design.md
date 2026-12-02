@@ -23,7 +23,7 @@ blueprint figure not cited is a derivation from real physics and is marked
 1. **Real physics, with one licensed deviation** (`CLAUDE.md`, *Hard science
    fiction by default*). Nothing about a hull may need magic. Weight comes
    from spin or from thrust; heat has to go somewhere; a drive that burns for
-   years is not a drive the record has.
+   years is not a drive the record has, the old arks apart (principle 14).
 
 2. **Two lawful channels, both slow in their way** (`src/lore/ftl-mechanics.md`,
    canon). Harmonic corridors advance a vessel about a light-year a day and
@@ -118,6 +118,83 @@ blueprint figure not cited is a derivation from real physics and is marked
     reason for the slower arrival beyond what a headquarters hull is built for
     are his (open items).
 
+13. **Weight has two sources and no third** (Dermot, 2 December 2026,
+    verbatim: *"the only gravity substitute is either the acceleration of a
+    ship or centrifugal motion of a station"*). Principle 1's *spin or thrust*
+    is exhaustive: no gravity plating, no artificial-gravity field, no
+    inertial damping, aboard anything. A search of the record that day found
+    none to retire. And under principle 14, thrust weight on a working fusion
+    hull is thousandths of a g, so **lasting weight is always spun**; thrust
+    supplies a slight tilt aft during a burn and a full g or more only in the
+    minutes of an ascent (`src/lore/ascent-javelins.md`: *ninety seconds of
+    being sat on by the planet*).
+
+14. **Sub-light speed is set by the plant and its radiators** (Dermot,
+    2 December 2026, verbatim: *"Sub-light cruising speeds depend on a
+    realistic size of fusion reactor for a ship and realistic propulsion
+    methods"*; fusion is the ceiling, `src/lore/the-fusion-ceiling.md`).
+    The arithmetic: a drive putting jet power *P* into exhaust at speed
+    *v*ₑ gives thrust *F* = 2*P*/*v*ₑ, so a ship of mass *m* accelerates at
+    *a* = 2α/*v*ₑ, where α = *P*/*m* is the whole ship's specific power,
+    plant, drive and radiators included. Burning for a time *t*, the best
+    speed it can reach is of order √(2α*t*). Three drive classes follow.
+    - **The continuous drive** (every working Concord hull). A magnetically
+      confined plant whose waste heat must leave by radiator (principle 8);
+      the radiators cap α at about **1 kW/kg** for a working hull, 10 kW/kg
+      at the edge of the possible. At 1 kW/kg: about **35 km/s** after a
+      week's burn, **70 km/s** after a month, **250 km/s** after a year (at
+      10 kW/kg, about three times each). Acceleration is a few thousandths of
+      a g. *So:* in-system cruise is **tens of kilometres a second**, rising
+      to a couple of hundred only on long hauls; Earth to Mars is one to two months,
+      Earth to Jupiter three to four months. A hull of a few thousand tonnes
+      at 1 kW/kg is a few gigawatts of jet power and, at about 1,200 K, some
+      twenty thousand square metres of radiator, the size of three playing
+      fields: which is why radiators are the most visible thing on a hull.
+    - **The pulsed drive** (the arks, `src/lore/the-generation-ark-era.md`).
+      Small fusion pellets fired in a magnetic nozzle put their energy
+      straight into exhaust rather than into radiators, reaching *v*ₑ
+      **about 10,000 km/s**, a thirtieth of light. At a two-hundredth of a g
+      for about ten years an ark reaches **about 5% of light**, coasts, and
+      spends ten more years slowing. Accelerating and braking total a tenth
+      of light, so the mass ratio is e³, **about 20**: an ark leaves
+      nineteen parts fuel to one part ship. Four light-years then take about ninety years:
+      decades, and generations, as the Currach Fleet's crossing was (`src/lore/celtic-union-of-planets.md`). The
+      Concord no longer builds these; the folds and corridors replaced them.
+    - **The ascent drive** (`src/lore/ascent-javelins.md`): chemical-cycle, or fusion-thermal on heavy worlds;
+      high thrust and low exhaust speed, minutes long. The one place a hull
+      feels a full g of thrust.
+    *So:* sub-light time dilation is negligible in every class: 250 km/s is
+    about 11 seconds a year, and an ark at 5% of light about 11 hours a year
+    against home, reconciled like any other offset. No hull in the record
+    flies at a large fraction of light.
+
+15. **A shared hull is a weight budget** (Dermot, 2 December 2026, verbatim:
+    *"So a multi-species ship might be an engineering challenge to get right
+    for everyone"*). With weight spun only (principle 13), a drum gives one
+    spin rate and a range of weights: *g* = ω²*r*, so a deck at half the rim's
+    radius carries half the rim's weight, and the hub carries none. A drum
+    turning at 2 rpm with a 224 m rim gives 1 g at the rim and a Prismeri's
+    0.40 g (`species-design.md`, the Prismeri body sheet) about 90 m out. What
+    one drum cannot give:
+    - **More weight than its rim.** A people from a heavier world than the
+      drum's design needs a bigger or faster drum, or lives light.
+    - **Every people's spin tolerance.** Below about 2 rpm most humans adapt
+      (principle 6); other bodies' inner ears, or their equivalents, set
+      other limits, and the fastest-tolerating passenger does not set the
+      rate.
+    - **One air.** Gas mix, pressure, temperature, humidity and light differ
+      by people; each needs its own sealed section, and a water section is
+      heavy load on a spun structure.
+    - **Its own thrust.** Every passenger feels the same aft tilt during a
+      burn, so the burn is set by the least tolerant body aboard.
+    *So:* a multi-species hull carries **two or more drums at different rates
+    and radii**, their angular momenta cancelling (*I*₁ω₁ = *I*₂ω₂, principle
+    7) so the ship still carries none, with low-weight spaces near a hub. The
+    Lee-class fits exactly: two short drums amidships, an aquatic corridor,
+    and a low-gravity floater chamber (`src/lore/kalypsis-dawn.md`), which
+    by this principle sits near a hub. Getting it right for everyone is the
+    design brief of principle 9, and why such hulls are few.
+
 ---
 
 ## Blueprints
@@ -131,8 +208,8 @@ figures follow from the principles and real physics and are his to change.
   crossing of generations; what decided survival was provisioning and the
   durability of the company, not the drive; the Currach Fleet's six all
   arrived.
-- **Drive** (derived): low continuous thrust for years, far below a
-  hundredth of a g, then a long coast, then the same again to slow. Nothing
+- **Drive** (derived; principle 14, the pulsed drive): low thrust for
+  about ten years, about a two-hundredth of a g, then a long coast, then the same again to slow. Nothing
   about it lights the hull. Thrust weight is never the crew's weight.
 - **Weight** (derived): the hull is a **drum spun about its long axis**, the
   axis along the line of travel (principle 7). A working figure: **200 m
