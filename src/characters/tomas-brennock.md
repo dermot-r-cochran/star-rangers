@@ -11,7 +11,7 @@ description: "The grower who chairs the committee that holds Eden's ring terrace
 image: "tomas-brennock.jpg"
 image_alt: "A man in his fifties in a canvas apron on a long curved planting terrace inside a ring habitat, holding up an uprooted strawberry plant with clean white roots, his other hand on a green valve wheel, rows of plants curving away under a pale diffuse roof"
 ---
-Tomas Brennock has chaired Eden's Terrace Committee for six years, and grows on terrace five, which is his in the way the terraces' grant means: he works it, and its valve is under his hand.
+Tomas Brennock has chaired Eden's Terrace Committee since 2820 UCSD, and grows on terrace five, which is his in the way the terraces' grant means: he works it, and its valve is under his hand.
 
 The committee holds the ring terraces under a grant Eden's first administration wrote in 2671 UCSD, twenty-three years before the [AI Safety Kernel](/star-rangers/lore/ai-safety-kernel/)'s Accords. It gives the terraces to the people who work them and puts every valve on the terrace loop under a grower's hand, and every committee since has renewed the clause, Brennock's included. He voted for it because he did not think the reason for it had gone away. [The Warden](/star-rangers/characters/eden-warden/) sees the loop where it meets the habitat's water, at its intake and its drain, and has never turned a valve on it.
 

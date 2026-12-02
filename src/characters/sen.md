@@ -10,12 +10,12 @@ aliases:
   - "Sen"
   - "The Archivist"
 tags: [survey-archive, plural-mind, archivist, threshold-station, records, ai, ai-safety-kernel]
-description: "Senior Archivist of the Survey Archive, and the person quietly correcting the institutional record for eleven years. Sen is a plural mind — Cael, Wyn, and Sen, sharing one body, one desk, and the surname Lovax."
+description: "Senior Archivist of the Survey Archive, and the person quietly correcting the institutional record since 2815 UCSD. Sen is a plural mind — Cael, Wyn, and Sen, sharing one body, one desk, and the surname Lovax."
 image: "sen.jpg"
 image_alt: "Sen Lovax, Senior Archivist, grey-haired, in the deep olive field shell of the Survey Corps with a small tab at the collar, seated still at a clear desk in a warm, quiet room of the Survey Archive, one hand flat on a closed volume, a mug beside it and a rust-coloured scarf over the chair."
 ---
 
-Every institution that keeps records eventually needs someone willing to reopen the ones everyone else has agreed to leave closed. At the Survey Archive, that has been Sen's desk for eleven years.
+Every institution that keeps records eventually needs someone willing to reopen the ones everyone else has agreed to leave closed. At the Survey Archive, that has been Sen's desk since 2815 UCSD.
 
 Sen holds the Archive's least comfortable job: not writing the record, but reconciling it — cross-referencing what a station filed against what a station's own instruments actually logged, and noting the gap when the two don't match. Most of that work is invisible by design. An "archivist's note, added during the 2826 UCSD archive pass" has appeared, unsigned, at the bottom of more incident reports than anyone in the Survey Corps has ever traced to one desk. It traces to this one.
 

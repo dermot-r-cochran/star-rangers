@@ -13,7 +13,7 @@ image: "marisol-achebe.jpg"
 image_alt: "A young Black woman with locs tied back, in a plain blue-grey band-collared work jacket with a small white tab bearing one black stroke at the collar, sits on cloth sacks of flour in a pale, seamless stores room with rounded shelving, crocks and baskets of vegetables, hands clasped, looking to her left. A brown rabbit sits up on the floor beside her, facing the blank wall where a patch of warm light falls."
 ---
 
-Marisol Achebe is one of the three junior detectives on Superintendent [Rasa Oyelaran](/star-rangers/characters/rasa-oyelaran/)'s roster at Eden Space Habitat, all recently posted, all reporting through Detective Senior Sergeant Halvard Osei rather than to Oyelaran directly. The roster note beside the three names says that none has a case worth remembering yet. It is still true by every metric the bureau keeps. The record keeps one anyway.
+Marisol Achebe is one of the three junior detectives on Superintendent [Rasa Oyelaran](/star-rangers/characters/rasa-oyelaran/)'s roster at Eden Space Habitat, all newly posted as of 2826 UCSD, all reporting through Detective Senior Sergeant Halvard Osei rather than to Oyelaran directly. The roster note beside the three names says that none has a case worth remembering yet. It is still true by every metric the bureau keeps. The record keeps one anyway.
 
 She is also, on the station's small-livestock allowance, the registered keeper of a rabbit — *pet (rabbit), one* — which is the most accurate line in any animal file on Eden, and the only line in hers that is not about work.
 

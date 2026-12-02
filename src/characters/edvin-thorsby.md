@@ -7,7 +7,7 @@ role: "Field Officer, Star Rangers (general operations track)"
 status: Active
 aliases: []
 tags: [human, mars, sol-system, star-rangers, field-officer, general-operations, boundary-watch, fold-staging, lagrange-points]
-description: "A career Field Officer on the fold-approach watch at the Earth–Moon L4 staging zone, who reports what can be supported and requests the follow-on the evidence allows, has held the rank for twenty years, and in the late autumn of 2811 UCSD wrote one true line into a shift log that the Corps' instrument standard caught up with twelve years later without ever having read."
+description: "A career Field Officer on the fold-approach watch at the Earth–Moon L4 staging zone, who reports what can be supported and requests the follow-on the evidence allows, has held the rank since 2806 UCSD, and in the late autumn of 2811 UCSD wrote one true line into a shift log that the Corps' instrument standard caught up with twelve years later without ever having read."
 image: edvin-thorsby.jpg
 image_alt: "Edvin Thorsby, a tall clean-shaven man in his late forties with close-cropped hair grey at the temples, in plain grey-brown Star Rangers service dress with a small slate-blue tab at the collar, standing at a dark desk in a long narrow compartment and reading a bound log lying open on it, rounded grey capsules set into both walls, a softly lit curved ceiling and a closed hatch at the far end."
 ---
@@ -20,7 +20,7 @@ He was born on [Mars](/star-rangers/lore/planets/mars/) in 2778 UCSD and entered
 
 Thorsby's postings are of the kind the [decision doctrine](/star-rangers/lore/star-rangers-decision-and-communication/) was written for and the record visits once: three approach watches in twenty years, the L4 watch the longest of them, since 2808. Authority sits with whoever is closest to the event and holds the relevant rank, and on an approach watch that is the Field Officer, several times a year, for minutes at a time. Then the notice, in the form the watch uses: the time, the duration, the class in the table's words, whether a transit was cleared, with the list's reference beside it. The fifth line is remarks. Thorsby has never written on it.
 
-The officers who write his assessments say what the doctrine says. He reports what he observed and what it did and did not match. He requests exactly the follow-on action the evidence supports. He does not manufacture confidence and he does not hedge it away, and he has done this on every shift of every rotation for twenty years without the doing of it once becoming interesting enough to cite. On paper his conduct is the conduct of the best officers at the rank, and the paper is the only thing a board has.
+The officers who write his assessments say what the doctrine says. He reports what he observed and what it did and did not match. He requests exactly the follow-on action the evidence supports. He does not manufacture confidence and he does not hedge it away, and he has done this on every shift of every rotation since 2806 UCSD without the doing of it once becoming interesting enough to cite. On paper his conduct is the conduct of the best officers at the rank, and the paper is the only thing a board has.
 
 ## The Deputies
 
