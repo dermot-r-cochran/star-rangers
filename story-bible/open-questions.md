@@ -8561,3 +8561,7 @@ The continuity-seams audit found three seams that need a bridging scene; two are
 Dermot's idea of *"Messenger and Smart Pigeons and Doves"*, drafted as a planning note with nothing written to `src/`. Recommended order: a kept custom of lofts and racing on a Union world first; a Smart Pet pigeon (a certified harness within about 22 g) second; a pigeon post only where the record already gives a reason not to use a channel. **Never without him:** any use near a boundary (birds failing to home there would explain a shadow by observation). *Dove* is avoided for anything new because of the Turquoise Dove.
 
 **Ruled by Dermot, 1 December 2026, verbatim:** *"A Smart Pet pigeon if a useful addition to the team"*. A Smart Pet pigeon may join a team where it is useful; nothing is drafted until a chapter gives it that job. **Still open, his:** which team, and its first chapter.
+
+## Competition across biospheres — Dermot in conversation, 2 December 2026 — RECORDED, open for design
+
+His point: rewilding does not work well without weeding (the Killarney rhododendron). The 1 November rule bars predation and infection across biospheres, not competition, so an introduced producer may crowd out a native one, or the reverse, without breaking it. Recorded as *Competition is not barred* in `ecology-design.md`, *Purpose and rules*; nothing is written to `src/`. **Open, Fable's to design (his only if it becomes a dilemma):** whether any settled world carries such a case, which world, and what was planted.

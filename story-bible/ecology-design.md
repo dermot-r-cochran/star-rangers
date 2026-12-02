@@ -123,6 +123,43 @@ and on Sen's doctrine an explained gap invites the record to defend a guess
 forever. Nothing in any other section may become a second Earth-like web,
 however close a likeness runs.
 
+### Competition is not barred (Dermot, 2 December 2026)
+
+Dermot's point in conversation, 2 December 2026: rewilding does not work well
+without weeding, because a plant brought in on purpose can crowd out what was
+there. The Irish case is *Rhododendron ponticum*, planted in Victorian
+demesnes, which shades out the ground layer of Killarney's oakwoods and stops
+the oaks regenerating. He asked for the cross-biosphere side of it to be
+recorded here.
+
+- **The 1 November ruling bars two relations, not every relation** (reading
+  `src/lore/what-a-life-is-built-from.md`, *Nothing Hunts or Infects Across
+  Biospheres*). Predation needs a body the hunter's metabolism can use, and
+  infection needs a shared record. **Competition needs neither.** Two
+  organisms that never touch each other's chemistry can still want the same
+  light, water, ground or mineral. So an introduced organism may crowd out a
+  native one, or the other way round, without breaking the rule.
+- **A producer is the likely competitor** (derived, real ecology). An
+  introduced animal can live only on food its metabolism can use, which on
+  most worlds means the colony's own crops, so it never meets the native web
+  as a rival. An introduced producer needs only light, water and minerals,
+  which every world offers. A colony's crop, hedge or garden plant escaping
+  the holdings, or a native producer overgrowing the colony's ground, is the
+  case to expect. Shading, root space and drawing down a scarce nutrient (the
+  limiting nutrient above) are the ways it happens.
+- **Where it cannot happen** (derived). On ground whose native life had no
+  producer, such as Winterbourne's bare downs before the founders, there is
+  nothing to crowd out. On Tír na nÓg the case is already open: the section
+  below notes that a compatible web is *"open both ways to invasion"*, and
+  that whether invasion has happened is not established.
+- **Nothing is asserted.** No page says that any world has such a case, and
+  this section adds none. Whether a settled world carries one, which world,
+  and what was planted are world-building design questions, and so Fable's,
+  under the four tests in `CLAUDE.md` for extending canon. A case gives the
+  record an ecological cost of settlement that is not predation or disease. A
+  remedy is fine at that level: weeding is gardening, not a counter-move to a
+  shadow.
+
 ---
 
 ## The order of the worlds
