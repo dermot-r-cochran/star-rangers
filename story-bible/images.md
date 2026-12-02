@@ -4500,7 +4500,10 @@ none. No person is in frame: the Chthonari are inside the rock.
   - Filed alt (from the filed frame, round two `tsittak-2`): *Tsittak from a few kilometres out: a lone, lumpy, potato-shaped body of dark nickel-iron pitted with craters, mostly in shadow against a dense star field and a faint band of the galaxy, with a small warm amber dock recessed into one cut face and a faint cross of cut channels running from it.*
   - **Written 16 October 2026** (Opus, under the 16 October rule); generated 16 October 2026; round one read as a toaster and was re-rolled, round two variant 2 filed (#1261).
 
-### 5m. Outstanding lore illustrations — 19 October 2026 (Ilenne, owed; no prompt yet)
+### 5m. Outstanding lore illustrations — 19 October 2026 (Ilenne, owed; prompt written 2 December 2026, § 120)
+
+*(2 December 2026: the prompt is written and run under § 120, placed directly
+below this section; nothing is filed until Dermot picks a frame.)*
 
 A new Locations page with no image: `src/lore/planets/ilenne.md`, the Mnemari
 home world, drafted at Dermot's *"1 A"* so the Mnemari body could be derived
@@ -4513,6 +4516,71 @@ high, old, dry uplands of plateau and broad valley far from small shallow seas;
 low, long-lived producers that can stand grey for decades in a dry spell; no
 Mnemari in frame unless the portrait's body section is followed, and no human
 settlement. Generation is a desktop step.
+
+### 120. Missing lore illustrations — Ilenne, the uplands in a dry spell, a header for the planet page (written 2 December 2026, Opus, desktop)
+
+*(Placed here, under § 5m which owed it, rather than at the end of the file,
+so that it merges cleanly beside other sections added the same day.)*
+
+The page is `src/lore/planets/ilenne.md`, the Mnemari home world (§ 5m). A
+place gets an illustration, so the page is owed one. This is its **header
+image**: landscape, 1600 px on the long edge, at finish strength 1, filed as
+`src/images/lore/planets/ilenne.jpg` beside Cirrane, Corryn, Fliade, Titan and
+Verdance. The page carries no `image:` until Dermot picks a frame.
+
+**Why this prompt is Opus's.** A world is mostly physics (the 16 October
+rule). **Generator exemption** (3 September): no camera can photograph the
+uplands of another biosphere under another star.
+
+**What the page fixes, and the prompt keeps** (`ilenne.md`; `ecology-design.md`, *Ilenne*):
+- an **old, quiet orange dwarf**, dimmer than the Sun, so the light is warm and
+  soft at every hour, not only at evening;
+- **old, worn uplands of plateau and broad valley, high and dry**, far from any
+  sea; so **no sea in frame**;
+- a **cool, dry** climate (the ecology's trap: no dunes, no hot sand desert, no
+  camels or oases);
+- **low, long-lived producers** that hold water and reserves, so that *a
+  hillside can stand apparently dead for decades*: in a dry spell the slopes
+  read grey and dormant, not dead and not burnt;
+- **food and water scattered, not absent**: *a valley whose deep-rooted stands
+  survived, a seep under one particular cliff*;
+- **no Mnemari in frame** (the elephant trap, and the body is Ulessa's
+  portrait's to get right), **no human settlement**, and no made thing at all.
+
+**Readings taken for the frame** (Opus's, each his to overrule; none is
+written to the page):
+- **The time is a dry spell, years in.** The page's whole subject is the
+  waiting, and a grey hillside is the picture only Ilenne gives. A wet run
+  would read as any green upland.
+- **The star stands high and its light is still warm.** On Earth warm light
+  means a low evening sun; here it is midday, with short shadows and an
+  amber-white cast. That is the one visibly not-Earth cue in the light, and it
+  is physics, not a filter. The star itself is kept out of frame, so that no
+  sunset or second sun can be drawn.
+- **The producers grow in bands.** Real water-limited ground on Earth
+  (banded vegetation, *tiger bush*) sorts plants into stripes along the
+  contour, spaced by the water each band can catch. The stands here are low,
+  domed, leathery cushions of thick overlapping grey plates, set in long
+  parallel bands across the gentle slopes with bare ground between. The
+  banding is plausible physics; the plant forms are not Earth's.
+- **One refuge holds.** At the foot of a low cliff in the valley floor, one
+  narrow stand of the same cushions is not grey but deep olive green with a
+  bronze cast: the seep under the cliff. It is small, so the frame says
+  *scattered*, not *oasis*.
+- **No animal.** The page's large walkers would draw the generator's elephant
+  or camel; a frame without them still says *sparse*.
+
+- **`planets/ilenne.jpg`** — Ilenne's high uplands in a dry spell: a broad worn valley and plateau under a warm midday light, the producers grey in bands, one seep still green; header image for the planet page.
+  > Documentary landscape photograph taken inside the world by a 29th-century field camera, available light, 16:9 landscape, an uninhabited upland of a planet that is not Earth, cool and dry, midday. The camera stands at standing eye height on the rounded rim of a high, old, worn plateau, looking out and down across a broad flat-floored valley several kilometres wide to a long, low, level plateau edge on the far side. Every outline is old and softened: rounded shoulders of pale buff and grey-brown rock, gentle slopes of fine stony ground, no jagged peaks, no sand dunes. The light is the light of an old orange star standing high overhead, out of frame: soft, warm amber-white light at midday, with short shadows directly beneath things, gentle contrast, a pale warm haze over the distance, and a pale washed sky of faint warm grey-blue, almost cloudless. In the near foreground, at the lower left corner and cut by the frame edge, sharp, lies part of one large living cushion, knee to waist high: a low, flattened, irregular mound with a lumpy uneven outline, not a neat hemisphere, made of thick leathery plates of many different sizes, from a thumbnail to a palm, growing outward in overlapping whorls from many small centres like a colony, the plate edges thin and slightly curled up, fine pale dust caught between them, dull silver-grey with a faint violet-bronze sheen on the curled edges, dry and dormant, clearly a living growth spreading over the ground and not a rock, a shell or a pile of stones. Across the slopes and the valley floor beyond grow many more of these low, flattened, irregular cushions, each one a few metres across, the same silver-grey, half-sunk into the stony ground. They stand in a few broad, soft-edged, irregular bands that loosely follow the contour of the slopes, each band a loose chain of separate rounded domes of different sizes with gaps between them, the bands far apart with wide strips of bare pale stony ground between, like the banded vegetation of a dry slope seen from a hill, never neat rows, never stone walls, never terraces. Below, in the valley floor, at the foot of one low dark cliff, a single narrow stand of the same cushions is alive and colourful: deep olive green with a warm bronze cast, fuller and swollen, over a darker patch of damp ground, with no open water, where a seep comes out under the rock; it is small in the frame, the only colour of growth in view. Nothing moves. No animals, no birds, no people, no paths, no buildings, no made thing of any kind. Quiet, patient, enduring; a land waiting, not a disaster. Natural true-to-life colour and normal exposure: warm buff, grey and silver ground, one patch of olive and bronze, a pale warm sky. Photographed, not rendered: real atmospheric haze over a great distance, real stone texture and fine dust, deep focus from the near cushions to the far rim, a wide lens held level, slight softness toward the corners, fine grain. Negative: a sea, a lake, a river, standing water, an oasis with palms, sand dunes, a hot sand desert, camels, cacti, agave, aloe, succulents, yuccas, Joshua trees, sagebrush, grass, a meadow, trees, shrubs with leaves, flowers, moss, ferns, coral, mushrooms, glowing plants, bioluminescence, crystals; a tortoise, a turtle shell, scutes, a pangolin, an armadillo, a pine cone, an artichoke, a pile of pebbles, river stones, eggs, an igloo, sheep, a flock; elephants, any animal, any creature, birds, people, figures, footprints, a road, a track, a fence, terraces, terraced fields, contour ploughing, furrows, dry-stone walls, rows of stones, cairns, a building, ruins, a settlement, a dome, a tower, a vehicle, a spacecraft, a satellite; two suns, a visible sun disc, a sunset, sunrise, golden-hour glow, god rays, a red sky, an orange sky, a purple sky, a green sky, moons in the sky, a ringed planet, a starfield, auroras, storm clouds, lightning, rain; cracked mud, dead trees, bones, skulls, a scorched or burnt landscape, a wasteland, dystopia; snow, ice, glaciers; the Grand Canyon, Monument Valley, Utah, Arizona, the Atacama, the Andean Altiplano, yareta or llareta cushion plants, Tibet, Mongolia, Mars; readable text, lettering, numerals, signage, labels, watermarks; monochrome, sepia, teal and orange grade, heavy colour filter, HDR. Render negatives: 3D render, CGI, octane render, video-game render, concept art, digital painting, matte painting, illustration, fantasy art, plastic sheen, over-smooth surfaces, glossy stock photograph. Landscape orientation.
+  - **The test is not-Earth without a trope.** First, does it read as an Earth landscape with a filter (a Utah mesa at sunset, an Australian rangeland, a Scottish moor)? If the light is low and golden, it fails: the warmth must come with a high star and short shadows. Then the producers: cacti, succulents, sagebrush, tussock grass or trees fail on sight; they must be domed plate-cushions in contour bands. Then the tropes: a visible star, two suns, moons, rings, glowing plants fail. Then *waiting, not dead*: burnt, cracked or skeletal ground fails the tone rule. Then the refuge: one small green-bronze stand under a cliff; a pool or an oasis fails. Then nothing made and no one in frame. Then the photograph test.
+  - **Proposed alt** (to be corrected to the filed frame): *A broad, worn upland valley on Ilenne seen from a plateau rim in warm midday light, its pale stony slopes striped with long bands of low grey dome-shaped cushion plants, dormant in a dry spell, and in the valley floor below one small stand of the same plants still olive green under a low cliff where a seep comes out.*
+  - **Written 2 December 2026** (Opus, desktop); generated the same day; nothing filed until Dermot picks.
+  - **Runs, 2 December 2026** (image critic on every frame; takes at `F:\CLAUDE\_ilenne-studies\`, sheet `F:\CLAUDE\_ilenne-studies.jpg`). The prompt above is the round-2 text.
+    - **First take (r0-1), the first text:** the light and ground right, a real photograph, but at thumbnail the thin contour bands read as a terraced or ploughed Earth hillside on the Altiplano (rung 1). Repair: one large cushion in the near foreground, the bands loose chains of separate domes; terraces, walls, the Altiplano and yareta negated.
+    - **Round 1 (three takes):** the plants now read as not-Earth, but the neat hemispherical domes of equal plates read as shells. r1-2 a tortoise shell (rung 1); r1-3 a heap of pebbles, with a pool at the seep; r1-1 passes with a flaw named, the small domes in the middle distance reading as curled pangolins at full size. Repair: the near cushion flattened, irregular, of plates of many sizes curling in whorls, cut by the frame; shells, pangolins, pebbles, sheep negated; no open water at the seep.
+    - **Round 2 (three takes):** r2-1 passes, the pick, with two flaws named: the near cushion can read as heaped oyster shells, and the green seep stand reads as Earth moss rather than the grey cushions alive. r2-2 fails rung 1 (the near cushion is cabbages or a succulent rosette); r2-3 fails rung 1 (the far domes are mushroom caps).
+    - **Stopped after two rounds** as the critic's rule says. Every take keeps the light (warm, soft, short shadows, no star, no trope), so the open question is only the plant form.
+  - **Desktop step after his pick:** file through `import-image.ps1 -MaxEdge 1600` at strength 1 as `src/images/lore/planets/ilenne.jpg`; add `image: "planets/ilenne.jpg"` and `image_alt` to the page from the filed frame; register the run in `image-prompts.md`.
 
 ### 6. Images that should not stay — audited 2026-08-10
 
