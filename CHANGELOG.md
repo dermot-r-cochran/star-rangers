@@ -8,6 +8,28 @@ The format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 Entries for the next release are in [`changelog.d/`](changelog.d/), one file per change, and are gathered here when a release is cut (`scripts/gather-changelog.js`). Nothing is written under this heading.
 
+## [1.87.0] — 2026-12-02
+
+Eight more chapter clips, four with plain sound tracks made in place of the generator's and tagged as composites, and one earlier clip given the same treatment. Ilenne and Caldra gain their pictures. Two planning notes join the ecology design, on competition across biospheres and on design and emergence in evolution, and S01E02C02 now says on the page that the grove night falls two nights after the failed circle.
+
+### Added
+
+- **Ilenne and Caldra have pictures** (`src/images/lore/planets/ilenne.jpg`, `src/images/lore/planets/caldra.jpg`, 2026-12-02, Opus, desktop, at Dermot's *"Yes, file both"*). Ilenne: a worn upland valley in warm, soft light, bands of grey cushion plants dormant in a dry spell and one stand still green at a seep. Caldra: life rooted at a vent on the dark ocean floor, crusted limbs arching over the plume, one leaning on a cracked chimney. Both are generated and tagged so; each carries its flaw in its record. Records: `images.md` § 119 and § 120, `image-prompts.md`, and the body of Caldra's people in `species-design.md` (unpublished).
+
+- **Four more chapter clips** at Dermot's word, each with its poster, watch page and provenance entry: *The wind comes back* (S01E03C02) and *The light went with them* (S14E01C04), unaltered; *The step that moved* (S09E01C05), trimmed to 9.3 seconds; and *The stylus put down* (S03E02C02), its sound replaced with a track made with ffmpeg and tagged as a composite.
+
+- **Four chapter clips** filed at Dermot's word, each with its poster, watch page and provenance entry: *The third strike* (S05E01C01) and *The half-tone* (S08E01C01), Grok pictures with their sound replaced by tracks made with ffmpeg and tagged as composites; *The step back* (S09E01C02), trimmed to 9.2 seconds; and *The stylus taken up* (S07E01C01), started from a Gemini edit of the chapter's still, its one fault named under the prompt.
+
+- **Design and emergence in evolution, recorded as a planning note** (`story-bible/ecology-design.md`, *Design and emergence*, and `story-bible/open-questions.md`, 2026-12-02, Opus, at Dermot's request). Read from `cosmic-cascade.md` and `cross-biosphere-taxonomy.md`: the design tiers fix possible forms, lineages emerge by lawful selection, and the Krenyi and Tír na nÓg stay the only cases of direct authorship. Nothing in `src/` changes; whether any tier acts below the level of archetypes is left unestablished, at his word the same day.
+
+- **Competition across biospheres, recorded as a planning note** (`story-bible/ecology-design.md`, *Competition is not barred*, and `story-bible/open-questions.md`, 2026-12-02, Opus, at Dermot's request). The 1 November rule bars predation and infection across biospheres but not competition, so an introduced producer may crowd out a native one. Nothing is asserted in `src/`; whether any world has a case is left open for design.
+
+### Changed
+
+- **The light went with them** (S14E01C04): the clip's music bed replaced with a plain track made with ffmpeg (cavern air, the rock's grind, a breath, footsteps, cloth on rock); the picture is unchanged, and the clip is now tagged as a composite.
+
+- **S01E02C02 says when the grove night happens** (`src/seasons/s01/e02/s01e02c02.md`, 2026-12-01, Fable). One sentence in Galahad's opening block places it two nights after the failed circle of S01E02C01: *"It was two nights since he had crouched beside a failed circle at the causeway."* The interval was already fixed by S01E03C01's *"three days ago"*, Rook-7's *"two days ago"* in the same chapter and the episode index; it was never stated on the page, and had produced three slips in two weekly reads. An extension: nothing else in the chapter moves. Proposal 3 of the 29 November weekly flaw read.
+
 ## [1.86.0] — 2026-12-01
 
 A day of chapter clips: thirteen ten-second clips, each set moving from its chapter's own still and placed in the block it shows, with one moved to the ride it actually shows and one given a quieter last second. Season 15's finale gains a second chapter, *Consistent With*, with Tobble's finding on the visitor, carried onto his and Asteria's pages, and the glossary gains *Upwelling*, the filed opposite of the Unfounded.
