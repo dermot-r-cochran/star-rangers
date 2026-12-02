@@ -4394,6 +4394,8 @@ The seven chapter stills are in `images.md` § 72. Each chapter and POV block wa
 
 **Triage, 1 December 2026 (Fable): not run as written; the chapter keeps its still.** The filed still is a gouache artist's impression by his choice (17 November), made after every photographic take of the crew failed; this prompt asks for *Photographed, not rendered: real matte chitin*, the same failure in motion. Put to him, not holding the queue: (a) keep the still, no clip (recommended); (b) one round as a moving impression from the painted still.
 
+**Ruled 2 December 2026, Dermot's *"Agreed as recommended"*: (a), no clip.** The chapter keeps its painted still. The prompt above stays as a record and is not run.
+
 ## Season 11 chapter clips, written 17 November 2026, before anything is generated
 
 The eight chapter stills are in `images.md` §§ 73 and 74. Each chapter and POV block was asked the one question: does motion carry something its still cannot? They are in the shape of the Season 0 to 10 entries: one held shot of ten seconds from a named mount, one motion, negatives as objects, what is heard said in the prompt and again in a **Heard** line, and a judging line. Two takes each when run, from his Chrome; nothing is generated yet. Episode 2's two are here; Episode 1's follow below them when that episode lands.
@@ -4473,6 +4475,8 @@ The four chapter stills are in `images.md` § 75. Each chapter and POV block was
 **Judging a take.** It fails if the shape has a face, clothing or any feature; if it moves, turns, fades in or out, flickers, or stands anywhere else after the dark; if it casts a shadow or lights the walls; if it is still there in the dark, or absent in the light; if it reads as a ghost, an angel or a person in a suit of light; if the lamp, a hand or a person comes into frame; if the case lights; if the room has blocks, joints or a window; if the camera travels; if any lettering appears; and, by ear, if there is a voice, a tone, a hum or music. Read the frames at 0, 4, 6 and 9 seconds: the shape standing in lamplight; a dark room and nothing in it; the shape standing exactly as at 0; the same.
 
 **Triage, 1 December 2026 (Fable): for him; not run.** The entry is not offered for a run until he says so, and three filed frames hold the Castle's picture rule (its people are not drawn). Choices: **A. No clip; the chapter keeps its still (recommended):** every Castle frame hints and does not show, a generated standing figure of light is the likeliest thing in the queue to come back as a ghost or an angel, and a vanish *at once, with no fading* is what Grok does worst. **B.** A hinting clip from the hall still: the lamp out of frame lowered and raised twice, the hall and doorway going dark and returning, nothing drawn in the room. **C.** As written.
+
+**Ruled 2 December 2026, Dermot's *"Agreed as recommended"*: A, no clip.** The chapter keeps its still, and the Castle's people stay undrawn. The prompt above stays as a record and is not run.
 
 ## Season 14 chapter clips, written 17 November 2026, before anything is generated
 
