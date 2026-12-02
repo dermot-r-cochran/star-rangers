@@ -6,7 +6,7 @@ species: Human
 role: "Hauler pilot, Knarr Line — the far-edge ice-prospecting run"
 status: Active
 tags: [human, knarr-line, belt, sol-system, knarrheim, saltvik, the-tally, civilian]
-description: "A Knarrheim-born Knarr Line pilot who did her Saltvik season, has not been questioned on her piloting since, and now flies the far-edge prospecting run — the heading on which a Line convoy found a moored hull with lights in it two generations ago, and the run the Survey Corps rides when the Tally invite it out."
+description: "A Knarrheim-born Knarr Line pilot who did her Saltvik season, has not been questioned on her piloting since, and now flies the far-edge prospecting run — the heading on which a Line convoy found a moored hull with lights in it two generations before 2826 UCSD, and the run the Survey Corps rides when the Tally invite it out."
 image: "tove-strand.jpg"
 image_alt: "Tove Strand in a habitat-ring cargo bay whose floor climbs away ahead of her, a gloved hand on one of a wall of round pale cylinder end-caps: blue-grey coveralls over a cream knitted jumper, red-brown hair plaited and pinned up, looking up the bay away from the camera."
 ---
@@ -15,7 +15,7 @@ Tove Strand flies ice. That is the whole of her trade and she would not thank an
 
 She was born on [Knarrheim](/star-rangers/lore/knarrheim/), in one of the residential rings, to a family with roots there deep enough to do what such families do with a newest crew generation: send it to [Saltvik](/star-rangers/lore/saltvik/) first. She worked a full season on a claim-tender in the rubble field, where no two charts agree from one season to the next and the approach lanes are the hardest routine piloting in Belt-registered space, and by the custom the Line keeps without ever writing down, nobody has questioned her piloting anywhere else in the fleet since.
 
-The far-edge run is the one on which, two generations ago, a Line ice-prospecting convoy found a moored hull with lights in it where the charts had nothing: [the Tally](/star-rangers/lore/the-tally/). Strand has flown the heading for several seasons. When the Tally invite the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) out to be shown the ledgers, the Survey's readers ride the Line's prospecting run to the mooring and back, at the Line's ordinary rate, because it is the traffic that goes there; which of those seasons were hers the record does not say. She has seen the lights from a docking distance. She has not been aboard, and the record does not say whether any Line crew has.
+The far-edge run is the one on which, two generations before 2826 UCSD, a Line ice-prospecting convoy found a moored hull with lights in it where the charts had nothing: [the Tally](/star-rangers/lore/the-tally/). Strand has flown the heading for several seasons. When the Tally invite the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) out to be shown the ledgers, the Survey's readers ride the Line's prospecting run to the mooring and back, at the Line's ordinary rate, because it is the traffic that goes there; which of those seasons were hers the record does not say. She has seen the lights from a docking distance. She has not been aboard, and the record does not say whether any Line crew has.
 
 ## Known History
 

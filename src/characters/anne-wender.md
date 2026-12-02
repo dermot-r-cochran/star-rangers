@@ -39,7 +39,7 @@ The course of the election itself — what the Trust argued, on what grounds, an
 
 ## Character Notes
 
-**The three rules were a method, and she still uses it.** Eat, sleep, and get a true answer — she did not invent a philosophy at fifteen, she invented a rota and a rule against lying, and she has never found a version of the job that wanted anything else. A settlement in buildout wants the same three things a wrecked compartment wants, in the same order, and she has been running that list for forty years.
+**The three rules were a method, and she still uses it.** Eat, sleep, and get a true answer — she did not invent a philosophy at fifteen, she invented a rota and a rule against lying, and she has never found a version of the job that wanted anything else. A settlement in buildout wants the same three things a wrecked compartment wants, in the same order, and she has been running that list since 2788 UCSD.
 
 **She counts.** On the ninth day she counted eight small machines down the corridor toward the compartment, and when the last lock closed she counted five of them back, and gave the two numbers to nobody. She has been the person with the count ever since — of stock, of shifts, of who is where and whether anyone has been missed — and she is still not in the habit of saying the total out loud unless somebody with a reason asks for it.
 

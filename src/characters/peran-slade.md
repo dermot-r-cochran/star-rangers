@@ -12,7 +12,7 @@ image_alt: "Peran Slade at dusk in the open stone doorway of the chapter house, 
 description: "A novice of the Fellowship of Light at the chapter house on the green hill — certain of the vocation and not yet of its shape. The order's one calling has two expressions, and nobody at the house will say which is theirs, which turns out to be the teaching."
 ---
 
-Peran Slade arrived at the chapter house on the green hill at twenty, on foot, with a letter of introduction nobody asked to see. They have been a novice there for two years, which the house does not consider long, and which Peran considers an eternity, and both of these judgements are recorded here because both are correct.
+Peran Slade arrived at the chapter house on the green hill at twenty, on foot, with a letter of introduction nobody asked to see. They have been a novice there since 2825 UCSD, which the house does not consider long, and which Peran considers an eternity, and both of these judgements are recorded here because both are correct.
 
 What brought them is not in question. Peran notices. A room's temperature before anyone names it, the hour a place goes quiet, the small wrongness in an evening that resolves, three days later, into a neighbour's bad news — the unmeasured noticing the [Fellowship of Light](/star-rangers/lore/fellowship-of-light/)'s contemplative houses have trained for centuries, arriving in this case untrained and unasked. The house tested it the way such houses do, which is to say it gave Peran the lamps to trim and waited a season, and by spring the question was settled: the vocation is real. What is not settled — what Peran came hoping to have settled *for* them — is its shape.
 
