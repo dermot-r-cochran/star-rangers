@@ -160,6 +160,77 @@ recorded here.
   remedy is fine at that level: weeding is gardening, not a counter-move to a
   shadow.
 
+### Design and emergence: what the Cascade authors in a biosphere (Dermot, 2 December 2026)
+
+Dermot asked, 2 December 2026, how far evolution is caused by the Cascade's
+direct design and how far it is emergent. He asked for the answer to be
+recorded here. It is a reading of published lore, recommended by Opus and his
+to overrule; it adds nothing to `src/`.
+
+**What the record states:**
+
+- **Design fixes possibility, not the branch.** The Design Structure tiers
+  *"define possible forms"* and turn archetypes into *"physical admissibility
+  windows"*, and design *"fixes what *can* happen without fixing which branch
+  the present settles on"* (`src/lore/cosmic-cascade.md`, *Design Structure*
+  and *Through, Not As*). A cosmology *"authored to its foundations"* still has
+  *"an open future"* (same page).
+- **Acts above the Celestials arrive as lawful outcomes,** *"with nothing left
+  over that names the actor"*, and the page allows no magic (same page).
+- **Design's visible trace is convergence:** *"recurring pattern classes
+  across distinct civilizations"* (same page). Lookalike species across
+  biospheres are *"convergent design or coincidence, never branches of one
+  line"* (`src/lore/cross-biosphere-taxonomy.md`), so the record keeps both
+  explanations of one likeness and picks neither.
+- **The method cannot measure the split.** A timeless stratum's influence
+  inside time is *"precisely the kind of thing its invariant-only inference
+  method would be structurally unable to detect"* (`cosmic-cascade.md`, *The
+  Subtle Influence*).
+
+**The reading (derived):**
+
+| Level | Designed or emergent |
+|---|---|
+| Physical law, chemistry, the forms a life can take | Designed: the admissibility windows |
+| Forms unrelated biospheres keep reaching | Read as design, with coincidence never ruled out |
+| Which lineage arises on which world, each mutation, each extinction | Emergent: lawful selection inside designed limits |
+
+So the Cascade is the opposite of a gardener. It sets the ground, the climate
+and what can grow, and then does not weed. Selection in a biosphere is
+undirected in the sense the term *evolved mind* needs (`intake-2026-11-15.md`,
+seventh section): nothing in a lineage's record was chosen by anyone.
+
+**The exceptions stay singular** (`CLAUDE.md`, *A singular exception stays
+singular*). Direct authorship of a lineage appears in two places only, both
+kept open on the pages:
+
+- The Krenyi, made by a higher power as authorial truth only and a shut
+  mystery (`intake-2026-11-15.md`, *Enhanced animals, cyborgs and the
+  Krenyi*). The pages keep their origin unrecorded.
+- Tír na nÓg's near-Earth web, whose cause the record leaves in six theories
+  (*The Tír na nÓg exception*, above).
+
+No third case is to be added, and no page says either is a case of design.
+
+**Working consequences for this file and for prose** (derived):
+
+- An ecology here is built from its energy source by real ecology, never by
+  appeal to a designer. A section that needs a tier to explain an organism has
+  gone wrong.
+- A likeness between biospheres may be called convergence in the Archive's
+  voice. Only a Codex author or a character may call it design, in their own
+  voice.
+- An extinction, a plague within one world or a failed lineage is nobody's
+  verdict. The Cascade encodes no reward or punishment
+  (`cosmic-cascade.md`, the invariants).
+
+**Ruled unestablished** (Dermot, 2 December 2026, verbatim: *"As
+recommended, leave it unestablished"*; `open-questions.md`): whether any tier
+ever acts on biology below the level of archetypes, for instance through the
+Subtle Influence. The record neither asserts nor denies it, as
+`cosmic-cascade.md` already does, and the devotional readings stay filed under
+their authors. No page, Archive narration or ecology section says either way.
+
 ---
 
 ## The order of the worlds
