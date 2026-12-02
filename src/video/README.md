@@ -66,3 +66,10 @@ Four more chapter clips on 2 December 2026, each 1280×704 at 24 fps, recorded u
 - `the-step-back.mp4`, on S09E01C02, the laugh, the Deputy's step back and the young man's face closing. The first of two takes, trimmed to 9.2 seconds to drop the can tipping toward the plant at its end, Grok's own sound.
 - `the-stylus-taken-up.mp4`, on S07E01C01, Wender's hand going to the stylus and lifting it. Ten seconds, unaltered, Grok's own sound; started from a Gemini edit of the chapter's still with the stylus on the desk, kept outside the repository; the second of two takes, filed with its fault named (from about 7.5 s the stylus is held with its tip on the bare desk).
 
+Four more on 2 December 2026, from the run on the second Grok login, each 1280×704 at 24 fps and recorded under its prompt:
+
+- `the-wind-comes-back.mp4`, on S01E03C02 (clip V), the wind returning to the grove before dawn. Ten seconds, the second of two takes, unaltered, Grok's own sound.
+- `the-light-went-with-them.mp4`, on S14E01C04, the up-person going back through the crack with the light. Ten seconds, the second of two takes, unaltered, Grok's own sound; its named readings (the being straightens a beat early, the person faint in the crack at the end, a light music bed) are recorded under the prompt.
+- `the-step-that-moved.mp4`, on S09E01C05, the Deputy walking to the desk. The first of two takes, trimmed to 9.3 seconds to drop both heads coming back up, Grok's own sound; started from a Gemini edit of the chapter's still with the Deputy at the hatch, kept outside the repository.
+- `the-stylus-put-down.mp4`, on S03E02C02 (clip Y of Season 3), the stylus held over the blank log and laid down. Ten seconds, the first of two takes, picture unaltered, started from a Gemini edit of the chapter's still; its sound replaced with a track made with ffmpeg (the dock's hush, water once far off, one dry click as the stylus lands at 7 s), since its own carried music. Tagged as a composite with generated material.
+
