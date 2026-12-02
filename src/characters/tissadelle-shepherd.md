@@ -8,7 +8,7 @@ plural_system: "Tissadelle Shepherd"
 status: "Active — until the Dock Seven file was closed complete, at her own order; elsewhere since"
 aliases:
   - "Shepherd"
-  - "Tiss"
+  - "Tissa"
 tags: [human, star-rangers, novice, cadet, music-corps, xenomusicology, line-captain, celtic-union, tir-na-nog, sentinel, meridian, halyx-system, season-1, season-5, season-6, season-15, plural-mind, tobble]
 description: "Star Ranger cadet at the start of Season 1; earns the rank of Line Captain by Season 5 — by way of rotations through almost every branch of every specialist corps, a generalist's route that ends, deliberately, on the command path."
 image: tissadelle-shepherd.jpg
@@ -178,7 +178,7 @@ It is the one line on her record that has nothing to do with rank. Her instructo
 
 ## Home Ground
 
-Shepherd was born and raised on [Tír na nÓg](/star-rangers/lore/planets/tir-na-nog/), the flagship world of the [Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/), on a flock-holding in the Boirinn Uplands kept by her mother, Órla Shepherd, and five generations of women before her. "Shepherd" is not a Ranger affectation — it is the family's working name, older than her enlistment by a couple of centuries.
+Shepherd was born and raised on [Tír na nÓg](/star-rangers/lore/planets/tir-na-nog/), the flagship world of the [Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/), on a flock-holding in the Boirinn Uplands kept by her mother, Órla Shepherd, and five generations of women before her. "Shepherd" is not a Ranger affectation — it is the family's working name, older than her enlistment by a couple of centuries. Her full name is Tissadelle Helena Shepherd. At home she is Tissa, a name used only by her mother and the few closest to her.
 
 By Season 5, the Union's standing information-sharing agreement with the Survey Corps gives her official reasons to return that her rank alone would not. What she notices on her own family's hillside once the uniform is off is a separate matter, and one the charter never anticipated needing to forbid.
 
