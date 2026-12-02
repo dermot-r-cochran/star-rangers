@@ -3976,6 +3976,8 @@ The six chapter stills are in `images.md` (the Season 1, Episode 3 chapter secti
 
 **Run and judged, 2 December 2026: both takes candidates; B preferred.** Grok Imagine from Dermot's Chrome on the second login (Profile 8, at his *"Switch to my second profile until that one is used up"*), 720p, 10 s, 16:9; two takes, 1280×704, 24 fps, downloaded from their post pages, judged from frames, motion measures and the audio tagger, with the revised wording above. Twig motion measured as the 95th percentile of optical-flow displacement over each quarter-second in the top of the frame: about 2 pixels (grain) to 2.5 s in both, then 4 to 8 pixels from 3.5 s to the end; the three figures and the lamp hold; nothing glows. The wind arrives at about 3 s rather than 4. **Take B** has the cleaner track (music 0.10 against A's 0.33). Whether the twigs read as wind at full size is for his eye. Takes in `image-out/video/wind-comes-back/`.
 
+**Filed, 2 December 2026,** at Dermot's *"Yes, file them as recommended"*: take B, unaltered, as `the-wind-comes-back.mp4` with its poster at 2 s, in Galahad's block after *That was all. No sound.*
+
 ### W. Choosing to be seen (S01E03C01, Elvira's block; start frame `chapters/s01e03c01.jpg`)
 
 **Why it earns a clip.** *The stillness did not move immediately. When it did, it was unhurried — a cat choosing to be seen rather than being caught at it.* The sentence is a delay and then a movement at a chosen speed. The still shows her already at the edge of the stones; only a take shows the wait and the choosing.
@@ -4081,6 +4083,8 @@ The eleven chapter stills are in `images.md` § 64. Each chapter and POV block w
 **Triage, 1 December 2026 (Fable): start frame first** (the still is the end state). Made with `scripts/image-edit.js` from `chapters/s03e02c02.jpg`: her right hand at the frame's edge holding the stylus a hand's height above the sill, to the right of the log; v1 of two kept in `image-out/video/startframes/s03e02c02/`. The prompt gains *Start exactly from the attached photograph and keep its sill, log, hand, cuff, cadet, door and window.*; judging adds the 9 s frame set beside the filed still. Named from the still: the cadet's chest tab carries two short bars, not lettering. Not yet run.
 
 **Run and judged, 2 December 2026: take A's picture a near pass; its sound does not pass.** Grok Imagine from Dermot's Chrome on the second login (Profile 8, at his *"Switch to my second profile until that one is used up"*), 720p, 10 s, 16:9; two takes, 1280×704, 24 fps, downloaded from their post pages, judged from frames, motion measures and the audio tagger, from the start frame. **Take A:** the tip comes down to the near corner of the right-hand leaf by about 3 s and holds there (touching or a hair above, which 720p cannot settle; no mark appears), draws back, lays the stylus on the sill by 7.5 s and rests empty on the sill's edge. Its track carries music (0.55): a replacement (the dock's hush, one dry click, water once) is for his ear. **Take B:** the stylus swings over the left leaf before it is laid down, and the hand leaves frame. Takes in `image-out/video/stylus-put-down/`.
+
+**Filed, 2 December 2026,** at Dermot's *"Yes, file them as recommended"*: take A's picture, unaltered, with an ffmpeg track (the dock's hush, water once at about 4 s, one dry click as the stylus settles at 7.0 s), as `the-stylus-put-down.mp4` with its poster at 2 s, after *She put the stylus down.*; tagged as a composite with generated material.
 
 ### Z. Out (S03E02C04, Halvorsen's first block; start frame `chapters/s03e02c04.jpg`)
 
@@ -4358,6 +4362,8 @@ The five chapter stills are in `images.md` § 71. Each chapter and POV block was
 
 **Run and judged, 2 December 2026: both takes near passes with one fault.** Grok Imagine from Dermot's Chrome on the second login (Profile 8, at his *"Switch to my second profile until that one is used up"*), 720p, 10 s, 16:9; two takes, 1280×704, 24 fps, downloaded from their post pages, judged from frames, motion measures and the audio tagger, from the start frame. In both the young officer walks to the desk end in about 3 s (the room is short), lays a hand on it, stands, and from about 7 s the older officer's head tips down and then the young officer's; the six lights hold; the tracks are quiet. The fault, in both: in the last second both heads come back up. Candidate: take A trimmed to about 9.3 s, as *The step back* was. Takes in `image-out/video/step-that-moved/`.
 
+**Filed, 2 December 2026,** at Dermot's *"Yes, file them as recommended"*: take A trimmed to 9.3 s (re-encoded; its own sound), which drops both heads coming back up, as `the-step-that-moved.mp4` with its poster at 2 s, in Varn's block after *Varn had not decided that.*
+
 ## Season 10 chapter clips, written 17 November 2026, before anything is generated
 
 The seven chapter stills are in `images.md` § 72. Each chapter and POV block was asked the one question: does motion carry something its still cannot? Two do. They are in the shape of the Season 0 to 9 entries: one held shot of ten seconds from a named mount, one motion, negatives as objects, what is heard said in the prompt and again in a **Heard** line, and a judging line. Two takes each when run, from his Chrome; nothing is generated yet.
@@ -4491,6 +4497,8 @@ The seven chapter stills are in `images.md` §§ 76 and 78. Each chapter and POV
 **Triage, 1 December 2026 (Fable):** run with one wording change: the wall has two cracks, so *the wide dark crack in the wall just behind the person* for *at the left*. Five beats in ten seconds: if both takes rush or drop the exit, split at the turn and use the Extend grant, each extension written first. *A bear's* in the judging line is read as above. Not yet run.
 
 **Run and judged, 2 December 2026: take B a near pass; A fails.** Grok Imagine from Dermot's Chrome on the second login (Profile 8, at his *"Switch to my second profile until that one is used up"*), 720p, 10 s, 16:9; two takes, 1280×704, 24 fps, downloaded from their post pages, judged from frames, motion measures and the audio tagger, with the crack wording above. **Take A:** the person walks to the wall and stands facing it from 6 s to the end, never entering the crack. **Take B:** the rock shifts under the being's hand by 4.5 s; the person turns, walks to the crack and goes into it, the lamp's pool gone by 7.5 s; the being then lifts its hand, straightens and turns away. Named: the being straightens a little before the person is fully gone, the person is still faintly visible inside the crack at 10 s, and the track carries a music bed (0.47). His pick. Takes in `image-out/video/light-went/`.
+
+**Filed, 2 December 2026,** at Dermot's *"Yes, file them as recommended"*: take B, unaltered, with its own sound, as `the-light-went-with-them.mp4` with its poster at 2 s, after *The up-person heard it*; the three readings above are passed and named.
 
 ## Season 12 chapter clips, written 17 November 2026, before anything is generated
 
