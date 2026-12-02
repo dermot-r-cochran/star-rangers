@@ -6824,3 +6824,17 @@ Posture negatives: a head turned backwards over the shoulders, a twisted neck, a
 ```
 
 Take 2 filed (`import-image.ps1 -MaxEdge 1600 -Provenance generated`); take 1 faced the old ones.
+
+## 2026-12-02 — Ilenne and Caldra, two planet headers (Opus, desktop)
+
+The prompts of record are in `story-bible/images.md` § 120 (Ilenne) and § 119 (Caldra), each with its full run record, and are not repeated here. **Tool**: Gemini, `gemini-3.1-flash-image`, 16:9 at 2K, `scripts/image-prompts.js`; finished by `import-image.ps1 -MaxEdge 1600` at strength 1, tagged `generated`.
+
+### lore/planets/ilenne.jpg — filed 2 December 2026
+- **Kind:** generation, no reference
+- **Source:** `images.md` § 120
+- **Run:** round 2, take 1 of 3 filed (eleven takes in three rounds)
+
+### lore/planets/caldra.jpg — filed 2 December 2026
+- **Kind:** generation, no reference; cropped 22 % from the left before finishing
+- **Source:** `images.md` § 119, round 5 (the body in `species-design.md`, plan C)
+- **Run:** round 5, round 2 take 4 of 4 filed

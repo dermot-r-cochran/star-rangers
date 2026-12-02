@@ -8,6 +8,8 @@ plain: "Caldra is an ice-covered moon of a gas giant with a deep, dark ocean und
 known: specialist
 galaxy: "Milky Way"
 locationType: "Moon"
+image: "planets/caldra.jpg"
+image_alt: "In black water lit only by a small lamp, a shimmering plume of hot water rises from a crusted mound on the ocean floor. Around it, rooted in the mound, thick unbranched limbs crusted black and rust, their tips paler and grey, rise and arch over the plume; one leans its tip against a cracked mineral chimney beside the vent."
 ---
 
 Most worlds are surveyed from above. Caldra was surveyed from below its own sky, because it has one, and the sky is ice.

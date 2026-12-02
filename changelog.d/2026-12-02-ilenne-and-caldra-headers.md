@@ -1,0 +1,3 @@
+### Added
+
+- **Ilenne and Caldra have pictures** (`src/images/lore/planets/ilenne.jpg`, `src/images/lore/planets/caldra.jpg`, 2026-12-02, Opus, desktop, at Dermot's *"Yes, file both"*). Ilenne: a worn upland valley in warm, soft light, bands of grey cushion plants dormant in a dry spell and one stand still green at a seep. Caldra: life rooted at a vent on the dark ocean floor, crusted limbs arching over the plume, one leaning on a cracked chimney. Both are generated and tagged so; each carries its flaw in its record. Records: `images.md` § 119 and § 120, `image-prompts.md`, and the body of Caldra's people in `species-design.md` (unpublished).

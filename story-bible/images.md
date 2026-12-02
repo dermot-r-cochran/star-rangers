@@ -4517,7 +4517,10 @@ low, long-lived producers that can stand grey for decades in a dry spell; no
 Mnemari in frame unless the portrait's body section is followed, and no human
 settlement. Generation is a desktop step.
 
-### 120. Missing lore illustrations — Ilenne, the uplands in a dry spell, a header for the planet page (written 2 December 2026, Opus, desktop)
+### 120. Missing lore illustrations — Ilenne, the uplands in a dry spell, a header for the planet page (written 2 December 2026, Opus, desktop; FILED the same day)
+
+**Filed 2 December 2026** (Opus, desktop), at Dermot's *"Yes, file both"*: round 2, take 1 (`r2-1`), through `import-image.ps1 -MaxEdge 1600` at strength 1, 1600×893, tagged `generated`, as `src/images/lore/planets/ilenne.jpg`; `image` and `image_alt` added to `src/lore/planets/ilenne.md`, the alt written from the filed file. Eleven takes in three rounds; three passed the ladder (r1-1, r2-1, r3-3) and r2-1 was chosen as the one whose plants read alive. **Its flaw, stated rather than hidden:** at full size the near cushion can read as a heap of oyster shells, and the stand at the seep as Earth moss. Round 3's flat mats fixed the seep but turned the plants to pebbles, so the domed cushion stayed. The dry spell, the banding and the plants' form are choices made here, his to amend. A later round that beats it replaces it.
+
 
 *(Placed here, under § 5m which owed it, rather than at the end of the file,
 so that it merges cleanly beside other sections added the same day.)*
@@ -15939,7 +15942,10 @@ The same instruction and gate as § 114: the codas to Orbital Five-O (*Not Shown
 - **`s09e08c02`**: take 2, then one edit (the pale leaf in the left hand — the generator's second reading of the word — made a single blank sheet folded once). Take 1 kept a sliver of profile. **Ladder:** rung 2, no part of the face shows and nothing about the figure says who they are, which is the record's own refusal; rung 7, the sheet blank. **Passed and named:** the echo of the first day's frame is deliberate and named in the entry; the plant stands by the far door where the entry put it beside the nearer; the boots carry a soft tread.
 - **Faces:** Larsen's, Albercombe's, Barsik's, the Keeper's, Varn's and Noah's, each held by reference; the sixteenth Deputy has none, by the record's own rule.
 
-### 119. Missing lore illustrations — the people of Caldra, a portrait-candidate round for plan C (written and run 2 December 2026, Opus, desktop; nothing filed)
+### 119. Missing lore illustrations — the people of Caldra, a portrait-candidate round for plan C (written and run 2 December 2026, Opus, desktop; FILED the same day as the Caldra page's header)
+
+**Filed 2 December 2026** (Opus, desktop), at Dermot's *"Yes, file both"*: round 5, round 2 take 4, cropped by 22 % from the left to remove a stray lamp on a stand (the frame's only rung-7 failure), then through `import-image.ps1 -MaxEdge 1600` at strength 1, 1600×899, tagged `generated`, as `src/images/lore/planets/caldra.jpg`, the header of `src/lore/planets/caldra.md`. It is filed as an artist's impression after five rounds, on the Rhuven and Elsha Rootkin precedent. **What the page claims:** the alt text describes life rooted at a vent, which the page already says; it names no people and asserts no mind, because the people of Caldra are not yet on any published page (the body is in `species-design.md`). **Its flaw, stated:** the two pale upper tips can read as giant worms or sea cucumbers. A later round that beats it replaces it.
+
 
 A study round for Dermot's pick, not a filing. The body is `species-design.md`, *The people of Caldra (working heading; no name yet)*, plan C, *the cage over the vent*, his ruling of 27 October 2026 (*"Yes C is the best of those three"*). The people has no name and no page, so the target file below is a placeholder for the queue and **nothing is filed under `src/images/`** from this entry; the frames go to a contact sheet at `F:\CLAUDE\_caldra-studies-r4.jpg`.
 
