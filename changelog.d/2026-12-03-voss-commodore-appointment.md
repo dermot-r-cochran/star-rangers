@@ -1,0 +1,3 @@
+### Changed
+
+- **Rutger Voss's rank explained** (`src/characters/rutger-voss.md`, 2026-12-03, at Dermot's *"As recommended"*). He went from a lieutenant fresh off training in 2715 UCSD to Commodore in 2723, with no reason given, which read as a second Shepherd-paced climb. A clarification states that *Commodore* was the appointment the Command gave the officers it seated at the charter table during the reorganisation, not a grade he climbed to, and that the record does not give the rank under it. His red hair, a cross-cast choice of 13 October, stays, since the promotion parallel was the larger echo.
