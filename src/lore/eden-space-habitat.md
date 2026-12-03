@@ -67,6 +67,8 @@ The founding charter cited Eden directly: *a permanent inhabited platform at fol
 
 Eden remains active. It is now designated a Class I Fold-Proximate Research Platform under joint oversight from the Star Rangers' Survey Corps and the Solar System Defence Command, the institution that replaced the MSC after the Consolidation Accords. That oversight governs the fold route. Eden's ordinary civil administration and policing runs on a separate, parallel chain — the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/) — that answers to neither the Survey Corps nor the SSDC at all. Day to day, most residents' only contact with either chain is indirect, riding the [Ring-Rail](/star-rangers/lore/eden-ring-rail/) that circles the habitat's spin ring — ordinary Compact-run transit, except for the one spoke car that answers to the Passage oversight instead.
 
+Who may come to live at Eden is the habitat's own decision, made on its civil side by [the common custom of the Compact's habitats](/star-rangers/lore/orbital-habitats-compact/#coming-to-live-in-a-habitat). A research platform beside a fold route is most often short of the studies and trades its research depends on, though the record does not hold what Eden names at present.
+
 The route is now mapped, monitored, and named: the Eden Passage.
 
 *Patience First* was found in 2732 UCSD. The crew were alive. The classified record contains the full account. Publicly, only this is stated: they were found by entities who were not human, not [Krenyi](/star-rangers/lore/krenyi/), and not mechanical—and who had been waiting for someone to arrive.
