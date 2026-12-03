@@ -1,0 +1,3 @@
+### Added
+
+- **A clip for *The light on the girder*** (S04E01C02, Alala's block; `src/video/the-light-on-the-girder.mp4`, with its poster, registered in `lib/videos.js`, 2026-12-03, at Dermot's *"File B with dock air"*). Ten seconds from a record camera fixed under the dock ring's roof: the light runs the rib first, then the raven lands on it. The picture is Grok's second-round take B, unaltered; the sound is replaced with dock air over the take's own landing. Both files are tagged in their metadata. The run, both takes' verdicts and a correction to the 2 December reading are in `story-bible/video-prompts.md`.

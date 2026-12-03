@@ -4363,7 +4363,7 @@ The six chapter stills are in `images.md` § 65. Each chapter and POV block was 
 
 **A correction to 2 December.** The same overlay and shift measure find no camera move in either take of 2 December either: 0 px at every half-second, no doubled edge between 0 s and 9 s. What read as drift on the contact sheets was the rib brightening as the channel lit, and the figures walking off. Take A of 2 December still fails on its lit arc on the deck; take B of 2 December was not re-judged in full.
 
-Not filed: the take is his pick. Takes, overlays and the replacement track in `image-out/video/girder/round2/`.
+**Filed from take B with the dock-air track** at Dermot's *"File B with dock air"*, as `the-light-on-the-girder.mp4`, picture unaltered, with its poster at 2 s, in Alala's block after *a wingbeat ahead of her*; tagged as a composite with generated material. Take A, B's own track, the overlays and the 2 December takes stay in `image-out/video/girder/`.
 
 ### Z. The timing (S04E02C01, Larsen's first block; start frame `chapters/s04e02c01.jpg`)
 
