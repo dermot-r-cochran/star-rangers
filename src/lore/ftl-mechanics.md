@@ -135,7 +135,7 @@ One consequence is the rule stated above in its deepest form: the two channels s
 **The sizes are seconds.** A clock moving at speed *v* falls behind a clock at rest by about *v*²/2*c*² of the time that passes, and a clock at distance *r* from the centre of a mass *M* falls behind a clock far away by about *GM*/*rc*², where *c* is the speed of light and *G* the gravitational constant. At civil scale both are small:
 
 - A star system moving at 300 kilometres a second through the frame of cosmic time: about 16 seconds a year.
-- Orbiting Sol at Earth's distance, against a clock far from any star: about a third of a second a year.
+- Orbiting Sol at Earth's distance, against a clock far from any star: about half a second a year.
 - Standing on Earth's surface, against a clock far from Earth: about 22 thousandths of a second a year.
 - A sub-light leg at a thousand kilometres a second: about half a second for each day it lasts.
 
