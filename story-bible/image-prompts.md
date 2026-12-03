@@ -6838,3 +6838,11 @@ The prompts of record are in `story-bible/images.md` § 120 (Ilenne) and § 119 
 - **Kind:** generation, no reference; cropped 22 % from the left before finishing
 - **Source:** `images.md` § 119, round 5 (the body in `species-design.md`, plan C)
 - **Run:** round 5, round 2 take 4 of 4 filed
+
+## 2026-12-03 — Lore emblem card (Opus, desktop)
+
+One card for the new *Camera Societies and Other Hobby Societies* page, drawn, not generated. The epithet is the page's own sentence, word for word; the palette is the Culture warm brown-black.
+
+```powershell
+.\scripts\make-emblem-card.ps1 -Page src\lore\hobby-societies.md -Device rings -Tint '#221C14' -Accent '#D2BC8E' -Epithet 'A score decides nothing'
+```
