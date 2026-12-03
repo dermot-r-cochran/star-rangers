@@ -7,7 +7,7 @@ Never rendered, and that is policy (settled 2026-07-25): this is the only place 
 The full annotated inventory is under *Annotated inventory* below; this is the map:
 
 - **Index** — `open-questions.md`.
-- **Narrative planning** — `story-bible-summary.md` (the internal glossary of engine terms and the canon-status table), `narrative-gaps-checklist.md`, `tissadelle-arc-s6-7.md`, `five-o-second-season-treatment.md`, and the `scene-draft-*.md` files: unpublished scenes with no slot yet (the newest is `scene-draft-above-the-silt-line.md`, a survey crew on Caldra's floor, 3 December 2026).
+- **Narrative planning** — `story-bible-summary.md` (the internal glossary of engine terms and the canon-status table), `narrative-gaps-checklist.md`, `tissadelle-arc-s6-7.md`, `five-o-second-season-treatment.md`, and the `scene-draft-*.md` files: unpublished scenes with no slot yet (the newest are `scene-draft-above-the-silt-line.md`, a survey crew on Caldra's floor, and `scene-draft-a-little-further-along.md`, the same crew back at the same field two dives later, both 3 December 2026).
 - **Working methods** — `benevolent-critic.md`, `pr-review.md`, `decision-making.md` (how a direction becomes a ruling, and the merge-unless-open rule).
 - **Style** — `prose-style.md` (derived from the corpus, not prescribed), `edition-reader-profiles.md`.
 - **Design notes** — `species-design.md`, `mind-design.md`, `alien-contact-constraints.md`, `uniforms-and-insignia.md`, `cascade-structure-and-limits.md`.
