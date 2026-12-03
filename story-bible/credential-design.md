@@ -73,6 +73,26 @@ hash-based schemes barely support thresholds at all. This note assumes the
 problem is solved by 2826 UCSD. That is plausible over eight centuries, and it
 is still an assumption.
 
+## How far the mathematics reaches
+
+**Decided** (Dermot, 3 December 2026, verbatim, after approving the design above): *"The mathematics behind Cryptography would be universal up to the mathematical regime of a Metawright"*
+
+**Derived.** The record already puts the line there. Each Metawright settles its own system of mathematical axioms within its conceptual realm, and the widest scope physics can have is one such mathematical regime (`src/lore/five-layers.md`; `src/lore/the-scope-of-physical-law.md`). Applied to cryptography, the decision separates three things that are usually run together:
+
+| Layer | Settled by | How far it holds |
+|---|---|---|
+| The theorems: a one-time pad is unbreakable; a scheme's security reduces to a lattice problem | The Metawright's axioms | Across the whole mathematical regime, Counterpane included |
+| The machines: which kinds of computer can be built at all | Physics, within *The Scope of Physical Law* | Only as far as that physics holds, which can be less than one archecluster |
+| Whether a scheme is safe: the theorem against the attacker's best machine | Both together | Only where both hold |
+
+Three consequences follow.
+
+- **Only information-theoretic security holds wherever the mathematics holds.** A one-time pad's guarantee is a theorem of probability with no machine in it. The courier-carried pad is therefore the only scheme whose security reaches across a whole Metawright's regime.
+- **Computational security is local to a physics.** A signature scheme like ML-DSA is secure against the machines a given physics permits. Counterpane is the worked case: *"Quantum computers certified here don't work there"* (`src/lore/counterpane-archecluster.md`). Every theorem about a scheme stays true there. What changes is which machines an attacker could build, and the record does not say whether Counterpane's physics would make a given scheme weaker or stronger. A credential that crosses into another archecluster therefore carries the theorems with it, not its guarantee.
+- **Across a Metawright boundary nothing is assumed.** Another conceptual realm may settle different axioms, so neither the theorems nor the security of any scheme can be carried across. Nothing in the record has crossed such a boundary, so this asserts no event; it only marks the limit.
+
+For the design above this changes nothing in settled space. Every Ranger credential is issued and checked within one archecluster and one physics. It does bound any future question about credentials carried by fold transit to another archecluster: they would need re-issuing there, or would rest on courier-carried pads alone.
+
 ## The design
 
 **Proposed, as the plainest reading of the three decisions.**

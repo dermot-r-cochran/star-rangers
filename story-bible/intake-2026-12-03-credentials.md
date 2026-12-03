@@ -13,6 +13,11 @@ Dermot, 3 December 2026, verbatim, each answering a question put to him:
 3. Asked what a Ranger does in a sparse region while waiting for a renewal (stand down, act under the expired key, or a different threshold):
    > They act under the expired key, logged for review
 
+4. After approving the design, unprompted:
+   > The mathematics behind Cryptography would be universal up to the mathematical regime of a Metawright
+
+   Recorded at his choice (*"Option 1, add it to this PR"*) as a derived section, *How far the mathematics reaches*, in `credential-design.md`, written on Opus because it applies existing scope rules and designs nothing. It separates three layers. The theorems are settled by the Metawright and hold across its regime. The machines that can exist are settled by physics. Whether a scheme is safe needs both. Only information-theoretic security, the courier-carried pad, holds wherever the mathematics holds. The worked case is Counterpane, where the record's quantum computers do not work (`src/lore/counterpane-archecluster.md`). It asserts no event across a Metawright boundary.
+
 ## Measured before drafting
 
 - No page in `src/` or `story-bible/` mentioned cryptography, keys or signatures in this sense on the day (a search for `cryptograph`, `encrypt`, `cipher`, `one-time pad`, `quantum key` and `signature scheme` found only *cipher* used for a people standing in for an Earth group).
