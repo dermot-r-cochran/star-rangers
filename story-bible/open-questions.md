@@ -159,6 +159,21 @@ section.
 
 ---
 
+## *Four Seconds* (S02E10C01) redrafted to his original idea — `intake-2026-12-03-s02e10c01-hatch.md`, 3 December 2026 — the redraft RULED (*"Yes, brief Fable"*); all eight readings RULED 3 December 2026 (*"Yes, as recommended"*): 1 to 6 and 8 as drafted (a), 7 (b), the paragraph cut; merged
+
+His direction of 2 to 3 December: Knopka and Lev follow Muffin down a service hatch too small for adults and most robots, Lev meaning the box for Knopka and catching Muffin instead, while the specimen drains the deck's power and inhibits made minds and Smart Pets and leaves Knopka unaffected, all within the existing physics. The chapter is redrafted on the mechanism Opus checked (a pocket of local physics disagreement; no new force; nothing named on the page). Open, each put as choices with a recommendation in the intake, all drafted as (a):
+
+1. Where the word is said: in the run and heard through the grilles (a), at the hatch mouth in sight (b), unheard (c).
+2. Whose box: the detective's carrier, taken in to fetch her rabbit (a), or Lev's own (b).
+3. Why Knopka follows: the warm (a), or the animal (b).
+4. When the pocket exists: only the three days on the walkway (a), or always and too small to log (b).
+5. Whether the stopped crowd comes before the chase: yes (a), or the chase ends on the walkway (b).
+6. Whether a stopped drone is seen on the page: two, seen from three viewpoints (a), or reported only (b).
+7. The readings returning to normal that evening: entered and not joined (a), or left out (b).
+8. Lev telling Bubochka that his cat is fine: kept (a), or struck (b).
+
+The carrier: **RULED 3 December 2026** (*"Keep the capsule"*): it stays the electrostatic holding capsule of 12 November, whose seal and charge are for the rabbit and never what holds the specimen, so the 15 November settlement stands beside it (intake, *What resisted*, 1). The clip prompt for this scene in `video-prompts.md` is stale against the draft and is left to the branch that holds it.
+
 ## Weekly flaw read, S00–S01 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 29 November 2026* — both choices SETTLED BY FABLE 30 Nov 2026, each (a), his to overrule; their phrases APPLIED 30 Nov 2026 (#2245); the parked proposal APPLIED 2 December 2026 (#2268)
 
 Raised by the weekly flaw read (Opus readers, Opus verification). Every other finding of the week was either applied as a number or front-matter fix, or is parked for Fable as a one-phrase prose repair; both lists are in the critic-read record.
