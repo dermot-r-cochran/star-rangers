@@ -1,6 +1,6 @@
 # Intake: how a Ranger's standing is proved where news is slow — 3 December 2026
 
-**Status.** Three decisions RECORDED from Dermot on 3 December 2026, made in a conversation about post-quantum cryptography that started as a tutoring session. The design that follows from them was DRAFTED by Fable the same day as world-building design (the 29 November 2026 split), in `story-bible/credential-design.md`. Opus checked its computed parts. Nothing is written to `src/`, and nothing is canon until a chapter needs it.
+**Status.** CONFIRMED by Dermot on 3 December 2026, verbatim: *"Approved"*, on draft PR #2310. The six recommendations and the design note stand; nothing is open. Three decisions RECORDED from Dermot on 3 December 2026, made in a conversation about post-quantum cryptography that started as a tutoring session. The design that follows from them was DRAFTED by Fable the same day as world-building design (the 29 November 2026 split), in `story-bible/credential-design.md`. Opus checked its computed parts. Nothing is written to `src/`, and nothing is canon until a chapter needs it.
 
 ## His words
 
