@@ -194,7 +194,7 @@ open, and ground where the two meet.
 | World | Native producer on the record | Introduced producer in the open | Reading |
 | --- | --- | --- | --- |
 | Aethelrock | *"a mosslike cover on the granite"* | The sward, the flocks and the arable on every clan's ground | Carries the case: the only page with both, side by side |
-| Winterbourne | The page logs the native biosphere as marine, and the downs as *"bare rock under a crust of nothing taller than a lichen"*; what the crust is, is not stated | The whole downland web | Not used: the bullets above rule it out, and its page says *"nothing native was cleared to make room"* |
+| Winterbourne | The page logs the native biosphere as marine, and the downs as *"bare rock under a crust of nothing taller than a lichen"*; what the crust is, is not stated | The whole downland web | Not used: the bullets above rule it out, and its page says *"nothing native was cleared to make room"* (see the note under this table) |
 | Tír na nÓg | A whole web | Mixed fields and countryside | Invasion there is not established, and stays so |
 | Kernowek Reach | None named; a native animal whose food is not established | *"Engineered ground-cover scrub"*, planted on purpose along the ridge roads | The nearest second candidate, and not designed: there is no native producer on the record to be crowded, and the scrub sits inside a deliberate reclamation |
 | Drithane | None named | *"agriculture runs under glass"*; grazing range between the valleys | Nothing to derive a case from |
@@ -215,6 +215,15 @@ which is a question for him and not a design choice. None is proposed.
 is about what the founders did on purpose. A plant that spread by itself at a
 margin, was noticed, and is pulled by the clans' own hands clears nothing on
 purpose. The case keeps the ruling, and the weeding is how the clans keep it.
+
+**A mismatch noted, not settled** (3 December 2026). The 2 December bullet
+above reads Winterbourne's downs as ground whose native life had no producer.
+The 3 October intake calls *"Winterbourne's lichen crust"* new native life,
+with Aethelrock's cover *"the minimum a breathable atmosphere needs"*, and
+the page has the turf set into the chalk's mantle with nothing native cleared.
+Whether that crust is a producer the turf now lies over is a reading for Opus
+or for him. It does not change the Aethelrock answer, and Winterbourne is not
+used here.
 
 ### Design and emergence: what the Cascade authors in a biosphere (Dermot, 2 December 2026)
 
@@ -1737,7 +1746,9 @@ and what the cover is.
   size. Neither web can use the other's living or dead. A shared recycling
   floor is Tír na nÓg's alone.
 - **They meet only at an edge** (derived). The page puts the cover on the
-  rock. The clans' ground was set into the glens. So the two producers touch
+  rock. The clans' ground was set into the glens, and ice that cuts a glen
+  leaves drift on its floor and lower slopes (real geology), which is ground a
+  sward can be set into where bare granite is not. So the two producers touch
   only where made ground stops and granite begins: the foot of a glen side,
   and the upper edge of the grazing.
 - **What they can contest there** (derived, from *Competition is not barred*):
@@ -1780,8 +1791,10 @@ One case, and no new organism. Everything in it is proposed unless marked.
   Earth a hill flock is carried through the winter on heather, an evergreen
   dwarf shrub that thrives on acid, hungry granite ground where little else
   will (real husbandry). So the founding generations sowed it on the hill
-  ground above the glen floors, on purpose and for a good reason, as the
-  Victorian demesnes planted rhododendron. It is the plant in the sward that
+  ground, on purpose and for a good reason, as the Victorian demesnes planted
+  rhododendron. The hill ground is the ice-laid drift of the lower slopes,
+  above the glen floors and below the rock. None of it was sown on the
+  granite, which carried the cover. It is the plant in the sward that
   needs least. Heather has done the same on Earth: sown across Tongariro in
   New Zealand from 1912 to make a grouse moor, it has since spread over tens
   of thousands of hectares of native ground.
@@ -1836,7 +1849,11 @@ One case, and no new organism. Everything in it is proposed unless marked.
   One season is taken as one standard year. The length of Aethelrock's year is
   **not established**, and the hem scales with the number of seasons.
 - **When it was noticed: in the fourth generation, by the clans** (proposed).
-  The herders who walk the marches pass the same rock every season. By the
+  The page has the marches walked on foot once a season. Its marches are the
+  contested lines between grazings, and its fences are serviced by drones. So
+  it is proposed, and not on the page, that a walk also follows the upper edge
+  of a grazing, where the fence meets the rock. Where it does, the herders
+  who walk pass the same rock every season. By the
   end of the fourth generation the edge had been moving for one generation, 18
   to 22 years, and stood about four metres above the fence. The first escaped
   bushes had closed their canopies by then, and under them the cover was
@@ -1845,7 +1862,8 @@ One case, and no new organism. Everything in it is proposed unless marked.
   first raised the world in 2824. Whether its logging of the cover records the
   hem is **not established**.
 - **The remedy: pulled by hand on the march walk** (proposed). The walk is on
-  the page. What is proposed is that the people who walk it pull the heather
+  the page. What is proposed is that it takes in the upper edge of the
+  grazing, as above, and that the people who walk it pull the heather
   seedlings above the fence as they go. A seedling needs about five seasons
   to set seed and the line is walked at least once a season, so each seedling
   is passed five times or more before it can seed. The pulling never ends.
@@ -1893,10 +1911,11 @@ memory, and want checking before a page leans on them.
 | Light under a building-phase bush, about 2% | Measured | Earth: Scottish heath, the heather cycle (Barclay-Estrup, 1971); mature 20%, degenerate 57% |
 | Phase ages 6, 15, 25, and a life of 30 to 40 years | Measured | Earth: the same literature (Gimingham) |
 | Seed tail, 80 m | Measured | Earth: Dorset heath (Bullock and Clarke, 2000) |
+| Heather sown at Tongariro from 1912, since spread over tens of thousands of hectares | Recorded | Earth: New Zealand's Tongariro National Park; from memory |
 | Buried seed, 30 years and more | 30 ÷ 22.3 = 1.3; 30 ÷ 17.9 = 1.7 generations | Earth heaths |
 | Raw ground under one bush, 8 to 10 mm | 25.4 mm ÷ 100 = 0.254 mm a year; × 30 = 7.6; × 40 = 10.2 | *An inch a century*, `the-thin-inheritance.md` |
 | A metre-wide scar closes in 17 to 50 years | 0.5 m ÷ 0.03 = 17; 0.5 m ÷ 0.01 = 50 | Earth rock covers at 1 to 3 cm a year; the cover's own rate is not established |
-| Passes before a seedling seeds, 5 or more | 5 seasons × at least one walk a season | *Once a season* on the page |
+| Passes before a seedling seeds, 5 or more | 5 seasons × at least one walk a season | *Once a season* on the page; that the walk follows the upper fence is proposed |
 
 ### Traps
 
@@ -1915,7 +1934,9 @@ memory, and want checking before a page leans on them.
   cover, the ark's soil life rotting it, or a sheep eating it, the draft has
   made Aethelrock compatible. That is Tír na nÓg's alone.
 - **Explaining the cover.** Its nature was left unstated by ruling. The case
-  needs only that it holds rock and takes light.
+  needs only that it holds rock and takes light, and proposes one thing more:
+  that it cannot live at a fiftieth of open light. Nothing else about it is
+  said or needed.
 - **A quarrel hung on it.** The marches are contested on the page for their
   own reasons. This section makes the hem nobody's claim to ground and
   proposes no Ridgemoot business. If a chapter wants either, that is the
