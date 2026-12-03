@@ -6846,3 +6846,20 @@ One card for the new *Camera Societies and Other Hobby Societies* page, drawn, n
 ```powershell
 .\scripts\make-emblem-card.ps1 -Page src\lore\hobby-societies.md -Device rings -Tint '#221C14' -Accent '#D2BC8E' -Epithet 'A score decides nothing'
 ```
+
+## 2026-12-03 — Ollune species frame re-made in the Cirrane body (Opus, desktop)
+
+### lore/ollune.jpg — filed 3 December 2026
+
+- **Type:** reference-led generation (body references only).
+- **Tool:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-edit.js --prompt <file> --out <dir> --n 4 --provenance generated src/images/characters/ilyare.jpg src/images/characters/vellire.jpg`; take v3 of four, at Dermot's *"File v3"*. Verdicts in `images.md`, *Species (1)*.
+- **Finish:** `import-image.ps1 -MaxEdge 1600`, strength 1.
+- **Prompt of record:**
+
+> The two attached photographs show two individuals of the Ollune, a sapient people who live their whole lives afloat in the cloud layer of a gas giant. Use them ONLY for the body: the same irregular, lopsided, soft gas envelope with no straight lines, much wider than tall; the weathered, finely furred russet-brown upper skin, sometimes patched paler ochre; the translucent amber membrane with irregular branching veins toward a fat, soft, rolled rim; the ring of long soft translucent ribbed filter-vanes growing from just under the rim, uneven in size, some spread and some half-folded; and the dozen fine, straight, thread-thin tendrils from the centre of the underside. Do NOT copy their distance, their framing or their single figure.
+>
+> Make a new documentary photograph taken inside the world by a 29th-century camera on a long telephoto lens from a survey craft holding station in the open air of the same temperate cloud layer, 16:9 landscape, camera level, available light, late afternoon. Four Ollune drift at different distances some hundreds of metres away, each one whole and small in the frame, the nearest filling no more than a fifth of the frame's width, the farthest small and pale in the haze. Each is a different individual: different sizes, a different lean, different patching on the furred top. The nearest two drift close together, rim almost to rim, and a few of their straight thread-thin tendrils angle sideways across the gap between them so that the tips meet: a hold forming, the two bodies leaning a little toward each other, the vanes on the facing sides spread toward one another, the far vanes half-folded. The other two hang alone, farther off, their tendrils straight down. The low sun is to one side, lighting the furred tops from the side so their colour and texture show, while the thin rims glow amber where the light comes through. All around them warm luminous haze of fine sunlit particles and thin falling veils; above, a vast pale cloud deck lit from one side; below, a long row of curling billows where two wind bands shear past each other, and far beneath that a darker amber deck. No ground, no horizon of land, no solid object, no craft, no window frame. Quiet, enormous, alive, at home.
+>
+> Natural, full, rich, true-to-life colour, normal exposure, the creatures' russet and ochre hides strong against the cream and amber haze. A real photograph, not a render: the flattened perspective and slight softness of a long lens, real haze between the camera and every being so the farther ones are softer, paler and lower in contrast, visible grain, real organic texture with blemishes and wear on the hides.
+>
+> Not a jellyfish, not a bell, not a symmetrical dome, not a flying saucer, not a mushroom, not a pie, no scallop shells, no shell-shaped fans, no curled or coiled tentacles, no octopus, no manta ray, no whale, no hot-air balloon, airship or paper lantern, no glow from inside, no faces, eyes or limbs, no pelt or rug draped over it, no rags or torn edges, no planet rings, moon, stars or planet disc, no lens flare. Not grey, not muted, not desaturated. Not a 3D render, not CGI, not smooth plastic, not clay, not a toy, not concept art or illustration. No text, letters or numbers anywhere.

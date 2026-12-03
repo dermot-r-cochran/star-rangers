@@ -8,7 +8,7 @@ plain: "The Ollune, whose name means 'the held', live in the upper air of the ga
 known: learned
 era: recent
 image: "ollune.jpg"
-image_alt: "Several translucent rounded gas bladders, veined and lit from behind, drifting at different distances in hazy amber light above layered cloud decks, each with a short fringe of fine tendrils hanging beneath"
+image_alt: "Four Ollune drifting at different distances in warm amber haze above a row of curling cloud billows: broad, low, lopsided gas envelopes with weathered russet hides, thinning at fat rounded rims to translucent amber membrane, each with a ring of pale ribbed vanes beneath the rim. The nearest two drift rim to rim, one patched paler ochre, a few fine tendrils meeting across the gap between them; the farther two hang alone, pale in the haze, their tendrils straight down."
 ---
 
 Ask an Ollune why they cried out, and the question does not translate. Crying out is free. It costs nothing, binds nothing, and commits no one to anything, and an Ollune who felt the air go wrong and said so has not made a claim, laid an accusation, or accepted a duty. They have only made a noise that everyone in the band can hear. To an Ollune, asking why someone raised an alarm is like asking why they exhaled.
