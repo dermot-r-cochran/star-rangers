@@ -19,8 +19,10 @@ permalink: /seasons/s02/e10/
   gets bored of the Deck 7 galley door and sits down on the walkway, and the whole deck stops to give it
   things. The bureau is asked to do something about it, and nobody can write the word. Then Lev, the boy
   whose cat Bubochka found in <a href="/star-rangers/seasons/s02/e07/">Episode 7</a>, comes to tell the rabbit
-  his cat is fine, finds Knopka instead, and does the one thing the agency's file says works. It takes him
-  four seconds, and he does not notice it was hard.
+  his cat is fine, and finds Knopka instead. Muffin goes down a service hatch that nobody on the walkway
+  can fit, Knopka goes in after the warm, and Lev goes in after Knopka with the detective's box. There he
+  does the one thing the agency's file says works. It takes him four seconds, and he does not notice it
+  was hard.
 </p>
 
 {% set seasonNumber = "2" %}
