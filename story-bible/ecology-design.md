@@ -2198,7 +2198,8 @@ Everything in this part is proposed unless marked.
 
 **The oxidant: made by decay, held in three forms**
 
-- **The source is radiolysis, mostly in the ocean's own water** (proposed).
+- **The source is radiolysis, mostly in the ocean's own water** (proposed;
+  chosen by Dermot on 3 December 2026, open item 3, option A).
   If Caldra's ocean carries potassium at about the level of Earth's sea,
   which is assumed and **not established**, its decay delivers about four
   gigawatts into the water. That splits water at a rate of about six thousand
@@ -2370,7 +2371,7 @@ Everything in this part is proposed unless marked.
   restocked slowly or not at all.
   This reads the page's *"everything alive on Caldra lives in that metre"* as
   where life lives and grows, and allows a dormant body in transit outside it.
-  That reading is open item 2.
+  That reading is his, ruled 3 December 2026 (open item 2, option A).
 
 **What feeds Caldra's people**
 
@@ -2381,7 +2382,8 @@ Everything in this part is proposed unless marked.
   surfaces"*. It eats nothing, so nothing here contradicts *"eats nothing that
   moves"*, and it hunts nothing.
 - **Whether its own tissue burns the fuel, or it keeps seam-film that does,
-  is not established** (a body question, and so his: open item 4). Either way
+  is not established** (a body question, left so at his ruling of 3 December
+  2026, open item 4, option A). Either way
   its food is the vent's fuel and the ocean's oxidant.
 - **One mouth is about one body's living** (derived from the budget). A mouth
   yields about twenty to two hundred watts for everything in its metre. A
@@ -2478,7 +2480,7 @@ want a source before any page relies on them.
 - **Life under the floor or adrift in the water.** The page says everything
   alive lives in the metre. Nothing here puts a living community in the rock
   below a vent or in the open ocean, and no draft should. Only a dormant body
-  in transit is proposed, and that is open item 2.
+  in transit is allowed, by his reading of 3 December 2026 (open item 2).
 - **A plume-stander as a plant, and the people as a kind of one.** *Producer*
   and *rooted* are translations. A plume-stander is not a tree, a coral or a
   tube worm, and nothing here says the people are kin to one. The people are
@@ -2512,8 +2514,8 @@ decay of what is dissolved in it, that there is far less of it than of fuel,
 and that the rust on the floor is where it has been. A second, in *The Water
 That Runs One Way*: that each vent takes the oxidant from the water passing
 it, so the upstream face is the richer one. Both are extensions, they would
-make the radiolysis route canon, and so the choice in open item 3 is confirmed
-then and not before. The names *seam-film*, *plume-stander*, *film-cropper*,
+make the radiolysis route canon. He chose that route on 3 December 2026 (open
+item 3), and it reaches `src/` only when a chapter needs it. The names *seam-film*, *plume-stander*, *film-cropper*,
 *lee-sifter* and *rust-turner* would enter as survey field names, with the
 survey named as the observer.
 
@@ -2608,6 +2610,7 @@ overrule.
    - **(C) Leave it unestablished**, and strike *Young go one way too* from
      the section.
    - Nothing is changed in `src/` under any of the three.
+   - **Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A.
 
 3. **The origin of Caldra's oxidant** (no conflict; put here because it sets
    how much life the moon can hold, and so a ceiling on its people).
@@ -2622,6 +2625,8 @@ overrule.
    - **(C) Left unestablished**, as the page has it. The section's budget
      then stands only as an illustration, and the upstream face still matters
      under any route.
+   - **Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A. Nothing reaches `src/` until a chapter
+     needs it.
 
 4. **Whether Caldra's people burn the vent's fuel in their own tissue, or
    keep producers that do it for them** (a body question, and so never
@@ -2632,6 +2637,8 @@ overrule.
    - **(B) Their own tissue.** The people are producers outright.
    - **(C) Kept producers.** Earth's vent animals do this, which is a reason
      for caution: it is the nearest borrowed animal.
+   - **Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A. It stays not
+     established.
 
 No genuine dilemma was found in the ecology itself. Fliade's energy base, the
 gap the direction named, is answered by derivation: the chapters already put
