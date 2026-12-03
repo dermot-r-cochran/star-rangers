@@ -81,3 +81,7 @@ One character clip on 3 December 2026, 1280×704 at 24 fps, recorded under its p
 One chapter clip on 3 December 2026, 1280×704 at 24 fps, recorded under its prompt (*Y. The light on the girder*):
 
 - `the-light-on-the-girder.mp4`, on S04E01C02 in Alala's block, the light running the length of the roof rib before the raven lands on it. Ten seconds; the second of two takes in the second round, image to video from a Gemini-edited start still kept outside the repository, picture unaltered. Its sound is replaced with a track made with ffmpeg: dock air with the take's own landing laid back in place, since its own track had a tone as the light came on. Tagged as a composite with generated material.
+
+One chapter clip on 3 December 2026, 1280×720 at 24 fps, recorded under its prompt (*X. The tide of lights*):
+
+- `the-tide-of-lights.mp4`, on S02E03C01 in Bubochka's block after *The lights went out the way a tide goes out*, the windows going out down the valley from the far end to the nearest house while the red points stay lit. Ten seconds; a composite, not a Grok take: the Gemini-edited start still kept outside the repository is held for the whole clip, and each window is put out in turn by blending to a Gemini edit of the same still with every window unlit, at the times of the second round's take A, since both Grok takes let the dusk fall with the lights. Moving grain is added. Its sound is a track made with ffmpeg: cold valley air, with no bark and no door. Tagged as a composite with generated material.
