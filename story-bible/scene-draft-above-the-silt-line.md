@@ -91,6 +91,12 @@ fair *not a finding*. The insignia match the command and uniform pages
 
 **Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A on all three: Caldra is surveyed by the Star Rangers Survey Corps; the scene sits after the survey's first finding of life, which stays untold; the lamp allowance stays. The slot is still unfixed, and nothing reaches `src/` until a season wants Caldra.
 
+**Corrected the same day (Opus), on the second draft's catch:** the lamp
+allowance at the move read *two hours ten*, which left about an hour and a
+half of burn unaccounted for before *nine minutes* remained. It now reads
+*forty minutes*: about half an hour burns between the move and the lights
+going out for the silt, so nine minutes left when they come back up holds.
+
 **The questions as they were put:**
 
 1. **Who surveys Caldra?** (A) Recommended: the Star Rangers Survey Corps,
@@ -160,7 +166,7 @@ She wrote it as it was. *Cropper series, cold face, chimney C, field nine: third
 
 The rock let go of the legs. In the frame the mouth slid left: the shimmer of the column, one plume-stander crusted black in it, the white ground, C. Then the lamps' reach ended, as it ended in every direction a few metres out, and the frame held water.
 
-Two hours ten of the field's lamp allowance stood on the tide. She left the lamps up. There would be something to see or there would not.
+Forty minutes of the field's lamp allowance stood on the tide. She left the lamps up. There would be something to see or there would not.
 
 :::
 
