@@ -13,7 +13,7 @@ related:
   - "Mnemari"
 tags: [ollune, species]
 image: "lore/ollune.jpg"
-image_alt: "Several translucent rounded gas bladders, veined and lit from behind, drifting at different distances in hazy amber light above layered cloud decks"
+image_alt: "Four Ollune drifting at different distances in warm amber haze above a row of curling cloud billows: broad, low, lopsided gas envelopes with weathered russet hides, thinning at fat rounded rims to translucent amber membrane, each with a ring of pale ribbed vanes beneath the rim. The nearest two drift rim to rim, one patched paler ochre, a few fine tendrils meeting across the gap between them; the farther two hang alone, pale in the haze, their tendrils straight down."
 ---
 
 **Ollune** is the species' own word for itself, rendering roughly as *the held*. They are native to **Freyari** — the temperate shell of habitable air wrapping [Cirrane](/star-rangers/lore/planets/cirrane/), a gas giant with no surface. The distinction matters to them: *Cirrane* is a Federation survey name for the whole body, while *Freyari* names only the inhabited band, and is also the Ollune word for *everywhere*. They float by holding a gas envelope above ambient temperature through continuous metabolic effort — so lift is not something an Ollune has but something an Ollune pays for, hourly, for life. Sleep is therefore communal: an unconscious Ollune sinks, and is carried by the waking members of a tethered **hold**.
