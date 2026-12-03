@@ -3389,6 +3389,20 @@ In both, the crowd itself holds: people keep their things, the crouched man stay
 
 Dermot's dilemma, raised while this ran (verbatim): *"However not everyone needs to a worker. I have a dilemma about that. Almost all menial tedious work has been automated in the 29th century and beyond."*, then *"Although Habitats have limited space so people do need to earn their place if not already a resident."*, *"There is space for everyone but always in the habitat of their first choice."*, *"not always"*, and *"Are there photographers in the 29th century?"* The clip's reading: the cook and the grower are chosen crafts, the rest are residents, and nobody does menial work. The question itself is world-building and goes to its own session.
 
+**Part 1, takes 3 and 4 (at Dermot's "Retry part 1 as is", same still and prompt; `four-seconds-r6-p1-take3.mp4`, `-take4.mp4`).**
+- **Take 3 fails line 6 and the sound.** The camera creeps in, and the glove is out of frame by 3 s. There are voices at 0 to 2 s and two separate utterances around 4 s.
+- **Take 4 passes the frames, with one fault of continuity.** The camera holds: the glove stays put from the first frame to the last. Nobody walks, the crouched man stays down, and the lamp stays lit. One clear, high word comes at about 4.0 s. The small round unit in front of the hatch vanishes at about 3 s. The sound fails: a tonal music-like bed runs from the word to the end (Music 0.72 at 3 to 5 s).
+
+**Take 4's sound, replaced** (`four-seconds-r6-p1-take4-hum.mp4`, the skill's route for a wrong track). Grok's word is kept, 3.80 to 4.50 s with short fades, over a plain deck hum: brown noise low-passed at 180 Hz. Re-tagged, Music is 0.05 to 0.08 everywhere but the word's own window (0.21, the old bed under the voice). His ear decides.
+
+**Part 2 runs from take 4's last frame** (`four-seconds-r6-p1-last-frame.png`), by the part 2 prompt above with one change: *beside the small round unit* is struck, since the unit is not in the last frame.
+
+**Part 2 from take 4, run 3 December 2026 (Profile 1, two takes; `four-seconds-r6-p2-take1.mp4`, `-take2.mp4`).** In both, the camera holds (the glove stays put), the case comes out of the hatch, and the crowd walks on by 9 s. Both fail line 1.
+- **Take 1.** The boy crawls out head first, facing the lens, and his face is plainly seen from 2 to 4 s. A music bed rises to 0.63 by the end.
+- **Take 2.** His face shows briefly as he comes out at about 1 s. By 6 s he stands in mid-floor at about a third of the frame's height. The crowd leans in, laughs and walks on well; the boy is hidden by 9 s.
+
+The geometry is the cause, as section 4 of `image-critic` warns: in this still the hatch is mid-frame and near, so anyone who comes out of it is near and large. Per the runbook's rule for line 1, a third take is not run on the same wording. Put to Dermot as choices.
+
 ### Superseded: the prompt of 3 November 2026, kept for the record, not to be run
 
 Everything from here to the end of this section is the 3 November offer with
