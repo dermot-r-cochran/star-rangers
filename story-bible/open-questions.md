@@ -159,6 +159,18 @@ section.
 
 ---
 
+## Work, residence and photographers in the 29th century — `intake-2026-12-03-work-and-residence.md`, 3 December 2026 — three choices RULED 3 December 2026, as recommended
+
+Raised during the *Four Seconds* clip run (a crowd "as if mesmerised"): his words *"not everyone needs to a worker"*, *"people do need to earn their place if not already a resident"*, *"There is space for everyone but … not always"* in the habitat of first choice, and *"Are there photographers in the 29th century?"* Ten points settled by precedent (Fable); the three below put to him.
+
+1. What is expected of someone who takes no trade: **(a) nothing**; a life goes to what the person chooses, and none ranks below another.
+2. What "earn a place" usually means where a habitat asks it: **(a) by what you bring**, a trade, study or craft the habitat is short of, said openly; the common custom, each habitat free to differ. A place to live is never earned.
+3. The photographer's vocation: **(c) witness and craft, as one trade**.
+
+Work owed: the three `src/lore/` paragraphs listed in the intake (Fable's prose), and a crowd-staging line for the look skill (Opus).
+
+---
+
 ## *Four Seconds* (S02E10C01) redrafted to his original idea — `intake-2026-12-03-s02e10c01-hatch.md`, 3 December 2026 — the redraft RULED (*"Yes, brief Fable"*); all eight readings RULED 3 December 2026 (*"Yes, as recommended"*): 1 to 6 and 8 as drafted (a), 7 (b), the paragraph cut; merged
 
 His direction of 2 to 3 December: Knopka and Lev follow Muffin down a service hatch too small for adults and most robots, Lev meaning the box for Knopka and catching Muffin instead, while the specimen drains the deck's power and inhibits made minds and Smart Pets and leaves Knopka unaffected, all within the existing physics. The chapter is redrafted on the mechanism Opus checked (a pocket of local physics disagreement; no new force; nothing named on the page). Open, each put as choices with a recommendation in the intake, all drafted as (a):
@@ -8577,9 +8589,11 @@ Dermot's idea of *"Messenger and Smart Pigeons and Doves"*, drafted as a plannin
 
 **Ruled by Dermot, 1 December 2026, verbatim:** *"A Smart Pet pigeon if a useful addition to the team"*. A Smart Pet pigeon may join a team where it is useful; nothing is drafted until a chapter gives it that job. **Still open, his:** which team, and its first chapter.
 
-## Competition across biospheres — Dermot in conversation, 2 December 2026 — RECORDED, open for design
+## Competition across biospheres — Dermot in conversation, 2 December 2026 — RECORDED; DESIGNED, settled by Fable 3 December 2026, his to overrule
 
-His point: rewilding does not work well without weeding (the Killarney rhododendron). The 1 November rule bars predation and infection across biospheres, not competition, so an introduced producer may crowd out a native one, or the reverse, without breaking it. Recorded as *Competition is not barred* in `ecology-design.md`, *Purpose and rules*; nothing is written to `src/`. **Open, Fable's to design (his only if it becomes a dilemma):** whether any settled world carries such a case, which world, and what was planted.
+His point: rewilding does not work well without weeding (the Killarney rhododendron). The 1 November rule bars predation and infection across biospheres, not competition, so an introduced producer may crowd out a native one, or the reverse, without breaking it. Recorded as *Competition is not barred* in `ecology-design.md`, *Purpose and rules*; nothing is written to `src/`. **Was open, Fable's to design (his only if it becomes a dilemma):** whether any settled world carries such a case, which world, and what was planted.
+
+**Settled by Fable, 3 December 2026, his to overrule.** One world carries a case: Aethelrock. Its page is the only one that puts a native producer on the land (*"a mosslike cover on the granite"*) beside an Earth sward in the open. What was planted is proposed as heather, sown by the founding generations as winter keep for the flocks. It seeds above the grazing fence onto the granite and shades out the cover one bush at a time (about 2% of open light under a closed bush, then an inch of raw ground a century over the rock). An edge nobody pulled would stand about thirty metres above the fence after eight generations. The clans noticed it themselves in the fourth generation, and the people who walk the marches pull the seedlings by hand each season. The design and its figures are in `ecology-design.md`, *Aethelrock*, with the answer and a table of the other worlds under *Competition is not barred*. **Precedent:** the 1 November ruling as read on 2 December (competition is not barred); the 3 October 2026 ruling that *nothing native was cleared*, read as what the founders did on purpose, which the case keeps; *A singular exception stays singular*, since the heather takes nothing from the cover and Aethelrock stays not compatible; and the Thavren and Meridian sections of 31 October, the earlier world sections designed on Fable. **Commits the record to:** nothing. No page says any of it; the plant becomes canon only when a chapter walks a march and the page takes one sentence. **Leaves open, not his unless a chapter asks:** a date for the noticing, which clans walk their lines, and any Ridgemoot business. **Never without him:** the other direction, a native producer overgrowing colony ground, whose remedy would be pulling up native life; and any case on Tír na nÓg, where invasion stays unestablished.
 
 ## Design and emergence in evolution — Dermot in conversation, 2 December 2026 — RECORDED; RULED 2 December 2026, option 1
 

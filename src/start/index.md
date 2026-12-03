@@ -47,6 +47,10 @@ permalink: /start/
 {% for entry in collections.codex %}
   {%- if entry.url == "/codex/marked-absences/" %}{% set markedAbsencesIncluded = true %}{% endif -%}
 {% endfor %}
+{% set ucsdIncluded = false %}
+{% for entry in collections.glossary %}
+  {%- if entry.url == "/glossary/ucsd/" %}{% set ucsdIncluded = true %}{% endif -%}
+{% endfor %}
 
 {% if edition.readingPlan %}
 {#- ======================================================================
@@ -152,7 +156,7 @@ permalink: /start/
 <h1 class="page-title">The Reading Plan</h1>
 <p class="continue-reading" data-continue-reading hidden></p>
 <p class="page-intro">
-  <em>An archivist's note, which is to say: unofficial, signed, and permitted an opinion. I keep the record you are about to read reconciled. This note is what I tell people who ask my desk where to start, written down so I can stop repeating it. The record is one history attested by many witnesses, and the shelf around it is reference, not homework. You need none of it before you begin. If you would rather browse than be guided, <a href="/star-rangers/seasons/">Seasons &amp; Episodes</a> lists everything, and my feelings will survive.</em>
+  <em>An archivist's note, which is to say: unofficial, signed, and permitted an opinion. I keep the record you are about to read reconciled. This note is what I tell people who ask my desk where to start, written down so I can stop repeating it. The record is one history attested by many witnesses, and the shelf around it is reference, not homework. You need none of it before you begin. One sum is worth having first: dates in the record are given in {% if ucsdIncluded %}<a href="/star-rangers/glossary/ucsd/">UCSD</a>{% else %}UCSD{% endif %}, which is the old common-era year plus two hundred, so 2826 UCSD is 2626 CE, and the record's twenty-ninth century is the common era's twenty-seventh. If you would rather browse than be guided, <a href="/star-rangers/seasons/">Seasons &amp; Episodes</a> lists everything, and my feelings will survive.</em>
 </p>
 
 {#- "Begin here" opens on the spine's first numbered episode, not on
