@@ -1,3 +1,0 @@
-### Added
-
-- **What Earth's deep sea shows about dark worlds** (`story-bible/ecology-design.md`, method section; 2026-12-03, at Dermot's *"As recommended, option A"*). Radiolysis is noted under the chemistry energy source as a way a world with no starlight gets both fuel and oxidant. A new subsection sets out what vent and seep life shows (chemistry can feed a web; producers housed in the body) and what it does not: Earth's vents mostly burn oxygen made by surface photosynthesis, so their abundance is no guide to an ocean under ice. Real science only, no world or creature designed. Planning note; nothing in `src/`.

@@ -1,3 +1,0 @@
-### Added
-
-- **Competition across biospheres, designed: Aethelrock's heather line** (`story-bible/ecology-design.md`, *Competition is not barred* and a new *Aethelrock* section; `story-bible/open-questions.md`; 2026-12-03, designed by Fable, his to overrule). Answers the question left open on 2 December. One settled world carries a case. Heather, proposed as the founders' winter keep for the flocks, seeds above the grazing fence and shades out the native cover on the granite. The clans pull it by hand on the seasonal march walk. A table says why no other world carries one yet, and the figures are listed for checking. Planning note only; nothing in `src/`.
