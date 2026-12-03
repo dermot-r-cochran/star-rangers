@@ -1,0 +1,3 @@
+### Added
+
+- **Four chapter clips set in post** (2026-12-03, at Dermot's *"File all four"*, after the Fable triage of 3 December), each registered in `lib/videos.js` with its poster and tagged in its metadata as a composite with generated material: *The half-beat* (S05E06C01, the trees moving a third of a second behind the weeds), *The warm edge* (S06E01C03, the warmth at the left edge alone), *Forty seconds at the passage mouth* (S12E02C01, the filed still's shape there for four seconds and then not) and *The light going round* (S12E02C03, the lamp's light going round the dark shape). What was done to each Grok take, and what is waived, is in `story-bible/video-prompts.md` under each entry.
