@@ -42,6 +42,23 @@ What I can't promise is coverage. I triage, I answer what I can, and I answer so
 
 There is no social-media presence for this project — I don't use social media, and no account anywhere speaks for it. This repo, the site, and the comments board are the whole of it.
 
+## Appearing in the story
+
+There are two ways to be in *Fian Ilchruinne*, and the choice is yours.
+
+**As a character I write.** Send me a few photos of yourself and some details: the name you'd like used (or that I may choose one), a little about who you are, and anything you'd rather the character never be or do. I'll write you in as one of the people in the record. A few things come with that:
+
+- **You need to be 18 or over**, and the photos should be of you alone.
+- **The character is mine to write.** You'll be someone living in the 29th century, so your name may be respelled to suit it, your part is whatever the story needs, and you may appear in one scene or many. Nobody in this story is written as a villain, and nobody is mocked.
+- **Your photos stay private.** I use them only as a reference for a portrait. They are never published and never added to this repository. The portrait will look like you, but it's a new photograph: a new pose, place and light, never your photo reworked. Its file says it was generated.
+- **The story allows fan works** ([`CONTENT-LICENSE.md`](./CONTENT-LICENSE.md)), so a character based on you may turn up in other people's fan fiction too. Please only send photos if you're comfortable with that.
+- **Sending them is your consent to all of the above.** If you change your mind before the character is published, tell me and I'll drop it. After that I'll take the portrait down if you ask, but the character's part in the story stays.
+- I can't promise when, or that every request becomes a character. As above, silence is capacity, not dismissal.
+
+Please send them to **characters@fianilchruinne.com**, not the comments board, which is public. This address is only for photos for the story. Questions still belong on the board.
+
+**As a character you write.** If you'd rather tell your own story, the Fan Works Policy lets you, and [`FORKING.md`](./FORKING.md) shows how. Fan fiction sits beside the record rather than in it, and it's entirely yours.
+
 ## In short
 
-Take the engine, write your own story, write fan work under the Fan Works Policy — all encouraged. Just keep it self-contained, so this stays something one person can actually sustain.
+Take the engine, write your own story, write fan work under the Fan Works Policy, or send me photos to appear in the story as a character I write — all encouraged. Just keep it self-contained, so this stays something one person can actually sustain.
