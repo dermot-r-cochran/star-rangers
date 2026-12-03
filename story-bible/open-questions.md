@@ -159,6 +159,18 @@ section.
 
 ---
 
+## Work, residence and photographers in the 29th century — `intake-2026-12-03-work-and-residence.md`, 3 December 2026 — three choices RULED 3 December 2026, as recommended
+
+Raised during the *Four Seconds* clip run (a crowd "as if mesmerised"): his words *"not everyone needs to a worker"*, *"people do need to earn their place if not already a resident"*, *"There is space for everyone but … not always"* in the habitat of first choice, and *"Are there photographers in the 29th century?"* Ten points settled by precedent (Fable); the three below put to him.
+
+1. What is expected of someone who takes no trade: **(a) nothing**; a life goes to what the person chooses, and none ranks below another.
+2. What "earn a place" usually means where a habitat asks it: **(a) by what you bring**, a trade, study or craft the habitat is short of, said openly; the common custom, each habitat free to differ. A place to live is never earned.
+3. The photographer's vocation: **(c) witness and craft, as one trade**.
+
+Work owed: the three `src/lore/` paragraphs listed in the intake (Fable's prose), and a crowd-staging line for the look skill (Opus).
+
+---
+
 ## *Four Seconds* (S02E10C01) redrafted to his original idea — `intake-2026-12-03-s02e10c01-hatch.md`, 3 December 2026 — the redraft RULED (*"Yes, brief Fable"*); all eight readings RULED 3 December 2026 (*"Yes, as recommended"*): 1 to 6 and 8 as drafted (a), 7 (b), the paragraph cut; merged
 
 His direction of 2 to 3 December: Knopka and Lev follow Muffin down a service hatch too small for adults and most robots, Lev meaning the box for Knopka and catching Muffin instead, while the specimen drains the deck's power and inhibits made minds and Smart Pets and leaves Knopka unaffected, all within the existing physics. The chapter is redrafted on the mechanism Opus checked (a pocket of local physics disagreement; no new force; nothing named on the page). Open, each put as choices with a recommendation in the intake, all drafted as (a):
