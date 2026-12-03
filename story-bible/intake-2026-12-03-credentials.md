@@ -18,6 +18,11 @@ Dermot, 3 December 2026, verbatim, each answering a question put to him:
 
    Recorded at his choice (*"Option 1, add it to this PR"*) as a derived section, *How far the mathematics reaches*, in `credential-design.md`, written on Opus because it applies existing scope rules and designs nothing. It separates three layers. The theorems are settled by the Metawright and hold across its regime. The machines that can exist are settled by physics. Whether a scheme is safe needs both. Only information-theoretic security, the courier-carried pad, holds wherever the mathematics holds. The worked case is Counterpane, where the record's quantum computers do not work (`src/lore/counterpane-archecluster.md`). It asserts no event across a Metawright boundary.
 
+5. Asked which way Counterpane's correlations differ from ours:
+   > Counterpane's correlations are stronger than quantum
+
+   Recorded at his choice (*"Option 1, add it to this PR"*) as an **extension** of `src/lore/counterpane-archecluster.md`: one sentence in *The Other Kernel* saying the joint statistics are more strongly correlated than our kernel permits and still carry no signal. Before the edit, the page and the six chapters and one Codex entry that mention Counterpane were searched, and none of them states a direction (`s03e02c02` to `c04`, `s03e04c01`, `s03e05c01`, `s01e00c05`, `the-width-before-the-reading.md`), so no published sentence changes. The page is not locked. Its line *"a different composition rule, not a looser one"* still stands, for the reason given in `credential-design.md`.
+
 ## Measured before drafting
 
 - No page in `src/` or `story-bible/` mentioned cryptography, keys or signatures in this sense on the day (a search for `cryptograph`, `encrypt`, `cipher`, `one-time pad`, `quantum key` and `signature scheme` found only *cipher* used for a people standing in for an Earth group).

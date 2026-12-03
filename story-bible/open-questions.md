@@ -8624,3 +8624,5 @@ His direction, verbatim: *"Ask Fable to draft a scene on Caldra's floor"*, with 
 **Approved by Dermot, 3 December 2026, verbatim:** *"Approved"*, on draft PR #2310. Every recommendation stands, including Fable's two choices as written in the note. Nothing is open. Nothing reaches `src/` until a chapter needs it.
 
 **Added by Dermot the same day, verbatim:** *"The mathematics behind Cryptography would be universal up to the mathematical regime of a Metawright"*. Recorded as the derived section *How far the mathematics reaches* in `credential-design.md`. The theorems hold across the Metawright's regime, which machines can exist depends on the physics, and only the courier-carried pad's security holds wherever the mathematics does. Nothing is open.
+
+**Added by Dermot the same day, verbatim:** *"Counterpane's correlations are stronger than quantum"*. An extension of `src/lore/counterpane-archecluster.md`, *The Other Kernel*, by one sentence. No published sentence changes. Across the Counterpane boundary, device-independent key exchange fails, and key exchange proved from no-signalling alone holds, as does the pad (`credential-design.md`). Nothing is open.
