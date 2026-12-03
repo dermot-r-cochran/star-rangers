@@ -1,3 +1,0 @@
-### Added
-
-- **A clip for *The tide of lights*** (S02E03C01, Bubochka's block; `src/video/the-tide-of-lights.mp4`, with its poster, registered in `lib/videos.js`, 2026-12-03, at Dermot's *"File the composite"*). Ten seconds from a survey camera fixed above the valley: the windows go out far to near, the nearest house last, and only the red points stay lit, under a dusk that does not change. Both Grok takes of the second round kept the order but let the dusk fall, so the clip is a composite on the start still, timed from take A. Both files are tagged in their metadata. The run and the composite are recorded in `story-bible/video-prompts.md`.

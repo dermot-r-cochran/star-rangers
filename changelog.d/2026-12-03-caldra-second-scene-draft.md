@@ -1,3 +1,0 @@
-### Added
-
-- `story-bible/scene-draft-a-little-further-along.md`: a second unpublished scene on Caldra's floor, survey crew only, drafted on Fable at Dermot's direction of 3 December 2026. It follows `scene-draft-above-the-silt-line.md` two dives later, has no slot and commits nothing; its header lists what it would commit to, the figures (checked on Opus) and one choice for him (the sampling line), also recorded in `story-bible/open-questions.md`. The same change corrects the first draft's lamp-allowance figure at the move from two hours ten to forty minutes, so its arithmetic holds. Nothing in `src/` changes.
