@@ -8609,8 +8609,10 @@ His direction, verbatim: *"Ask Fable to design an icy moon biosphere."* Designed
 
 **Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A on all three: the metre is where life lives and grows, with dormant bodies in transit allowed; the oxidant is made inside the moon by radioactive decay; whether the people burn the fuel in their own tissue stays not established. Nothing is open. Nothing reaches `src/` until a chapter needs it.
 
-## A scene on Caldra's floor — Dermot, 3 December 2026 — DRAFTED by Fable the same day; three choices OPEN
+## A scene on Caldra's floor — Dermot, 3 December 2026 — DRAFTED by Fable the same day; RULED the same day
 
 His direction, verbatim: *"Ask Fable to draft a scene on Caldra's floor"*, with his two choices: a story-bible draft with no slot or canon commitment, and survey crew only. Drafted as `scene-draft-above-the-silt-line.md`: three new minor people in a pressure craft, a chimney falling at the tide's quake, and a banded broken face counted and left unexplained. Caldra's people are not shown or hinted at. Nothing is written to `src/`.
 
 **Open, each put in the draft's header with a recommendation:** (1) whether Caldra's *survey* is the Star Rangers Survey Corps (recommended: yes), a polity's survey, or left unnamed; (2) whether the scene sits after the survey's first finding of life (recommended, as drafted), is that first finding, or sits after it with a year fixed; (3) whether the per-field, per-tide *lamp allowance* is kept (recommended) or struck as more protocol than `caldra.md` supports.
+
+**Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A on all three: Caldra is surveyed by the Star Rangers Survey Corps; the scene sits after the survey's first finding of life, which stays untold; the lamp allowance stays. The slot is still unfixed, and nothing reaches `src/` until a season wants Caldra. Nothing is open but the slot.
