@@ -68,6 +68,8 @@ If you have an original idea for adding to the story, the same two routes apply.
 
 **Or both.** You can offer an idea to the record and also write your own fan fiction from it. If I use the idea, the record's version is mine to write and you're credited for the idea. Your fan fiction is your own words and your own copyright, and it sits beside the record rather than in it.
 
+**Similar ideas.** Sometimes an idea someone offers is close to one I use but not the same, or I came to a similar idea on my own. Then I give a partial acknowledgement, the way a research paper's related-work section notes work like its own: it names the resemblance without saying that the idea came from you.
+
 ## In short
 
 Take the engine, write your own story, write fan work under the Fan Works Policy, or send me photos to appear in the story as a character I write — all encouraged. Just keep it self-contained, so this stays something one person can actually sustain.
