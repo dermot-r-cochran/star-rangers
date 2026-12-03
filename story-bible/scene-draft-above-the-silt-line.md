@@ -89,7 +89,9 @@ fears in scene 1. Nineteen millimetres of lean against ten of scatter is a
 fair *not a finding*. The insignia match the command and uniform pages
 (Deputy three bars, Senior five, indigo piloting tab, Survey Corps olive).
 
-**Questions for Dermot, as choices:**
+**Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A on all three: Caldra is surveyed by the Star Rangers Survey Corps; the scene sits after the survey's first finding of life, which stays untold; the lamp allowance stays. The slot is still unfixed, and nothing reaches `src/` until a season wants Caldra.
+
+**The questions as they were put:**
 
 1. **Who surveys Caldra?** (A) Recommended: the Star Rangers Survey Corps,
    as drafted; it is the corps that *collects* and it has an Ecology Branch.
