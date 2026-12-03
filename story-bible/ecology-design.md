@@ -99,8 +99,9 @@ Added 2026-12-03 at Dermot's *"As recommended, option A"*, after his
 observation that deep-sea life is a clue to how life might develop on cold
 outer-system planets and moons with very little sunlight. Every point is
 **derived** from real biology and planetary science. None is about a world in
-the record, and which of the record's worlds, if any, holds a dark-ocean
-biosphere stays **not established**.
+the record. The record holds one dark-ocean biosphere, Caldra
+(`src/lore/planets/caldra.md`), and its section below applies this method to
+it; any other is **not established**.
 
 - **What it shows** (derived). Chemistry can be the base of a food web.
   At hydrothermal vents and cold seeps, microbes build food from sulphide,
@@ -390,6 +391,7 @@ beside.
 | Thavren | 1 (S01E03C04, its people in Rhuven's block; added 31 October 2026) | 0 |
 | Meridian | 4 (S03E01 C01–C04, the Halyx Relay Station; the Long Shelf by its channel) | 0 |
 | Aethelrock | 0 (one timeline entry, 2824 UCSD; added 3 December 2026) | 0 |
+| Caldra | 0 (added 3 December 2026) | 0 |
 
 The four worlds at one chapter are all named in the same assembly scene, so
 they are ordered as the direction listed them. Trígrian has no chapter, and it
@@ -404,6 +406,9 @@ set on the relay station, and the sea is reached only by its channel.
 Aethelrock was added on 3 December 2026 with no chapter at all, because the
 question *Competition is not barred* left open needed a world and its page is
 the one that fits; the count is at that date.
+Caldra was added the same day, also with no chapter, at Dermot's direction
+to design an icy moon biosphere: it is the record's one icy moon, and its
+page names a fuel and leaves the oxidant unnamed.
 
 ---
 
@@ -2027,6 +2032,493 @@ choice of heather is confirmed then and not before.
 
 ---
 
+## Caldra
+
+Added 3 December 2026 on Fable, at Dermot's direction of the same day,
+verbatim: *"Ask Fable to design an icy moon biosphere."* It is world-building
+design under `CLAUDE.md`, *Which model does which work*, and it applies the
+method of *What Earth's deep sea shows about dark worlds, and what it does
+not*, above. Caldra is the record's one icy moon and its page is published, so
+everything the page states is fixed and this section only builds under it. The
+people's body is settled in `species-design.md`, *The people of Caldra*, and
+nothing here changes it. Nothing is written to `src/`. The markings are this
+file's: **derived**, **proposed**, **not established**. Every computed figure
+is listed under *Figures for checking*, for Opus.
+
+### What the record says
+
+All from `src/lore/planets/caldra.md` unless another path is given.
+
+- The moon is *"a little smaller than Earth's Moon, rock at the core"*, under
+  *"a shell of water ice between twenty and thirty kilometres thick"* and *"an
+  ocean about a hundred kilometres deep that covers the moon entirely"*.
+  *"Surface gravity is about a seventh of standard."* *"Nothing under the ice
+  has ever been lit by the star, and nothing that lives there has eyes."*
+- *"The gas giant's pull flexes the rocky core every few days"*, and the heat
+  *"comes out of the floor of the ocean along a small number of long fault
+  zones, as hot water forced up through the rock: at the mouth of a vent it is
+  hot enough to scald, and a metre away it is the near-freezing water of the
+  open ocean. Everything alive on Caldra lives in that metre."*
+- *"A vent field lasts for centuries; any one vent in it wanders by a few
+  metres a year"*. *"A body that cannot move with its warmth dies when the
+  warmth leaves it."*
+- The floor is at *"about seventeen hundred atmospheres"*. The vent water
+  carries *"dissolved hydrogen and sulphide to burn against the oxidants that
+  the moon's chemistry supplies, and the iron, silica and calcium that come
+  out of the water as it cools, as chimneys and crusts and pale mineral films
+  over everything near a vent"*.
+- *"Small quakes come every few days on the tide's schedule, and larger ones
+  less often."*
+- The circulation *"carries water along the floor in the same direction along
+  each fault zone"*, and *"what is released into the water at one vent is
+  carried past every vent below it and never back to any above"*. *"Sound
+  carries far in that water, and the quakes carry further. Chemistry carries
+  only one way."*
+- Three things kill: a vent going cold, a vent shifting or opening, a chimney
+  falling. *"The survey has found nothing on the floor that hunts anything
+  large enough to see. Life there is crowded, still and patient, and its
+  quarrels are over warmth and over position in the current."*
+- *"Life on Caldra has no colour of its own to show: what a camera records is
+  the colour of the minerals it has drawn out of the water, black and rust and
+  white."* The biosphere is *"sealed under ice"* and *"has never met anything
+  from outside it"*.
+- *"The age of the ocean, and how long anything has lived in it, are not
+  established."*
+- The people's body (`story-bible/species-design.md`, *The people of Caldra*,
+  settled 3 December 2026): a ring of grown limbs astride a vent mouth, two to
+  three metres tall and as wide, built up on its downstream side and *"open
+  and light"* upstream. *"The body takes them through the limb surfaces as the
+  water rises past; it has no mouth and eats nothing that moves."* Its
+  reproduction, young, lifespan and numbers, and whether bodies share a vent,
+  are not established there.
+
+What the page leaves unstated: the moon's radius and the giant's distance from
+its star, the temperature at a vent mouth, the flow of a vent, the number and
+length of the faults, the speed of the current, the ocean's salts, and what
+the oxidants are.
+
+### What it derives
+
+**The energy source**
+
+- **Energy base: chemistry, with the fuel named and the oxidant not**
+  (derived from the page). The fuel is the hydrogen and sulphide in the vent
+  water. Heat is the habitat and not the meal (*Purpose and rules*, above).
+  The page gives the oxidant only as what *"the moon's chemistry supplies"*,
+  so its origin is this section's first job.
+- **The oxidant is in the cold water, not the hot** (derived, real
+  chemistry). Water that has passed through hot rock carrying hydrogen and
+  sulphide has had every strong oxidant stripped from it on the way. So the
+  oxidant arrives from the other side, in the ocean. The two meet only where
+  vent water mixes with ocean water. That mixing zone is the page's metre, and
+  it is why the metre is where the life is: outside it there is fuel with
+  nothing to burn it against, or oxidant with nothing to burn.
+- **The page's *rust* is evidence** (derived, real chemistry). Iron leaves hot
+  reducing water as black sulphide. Rust is iron in its oxidised state. With no
+  light, iron rusts on an ocean floor only if the water carries an oxidant
+  stronger than water itself. So the ocean holds one, and it is strong enough
+  to burn sulphide, as the page says is done.
+- **The mixing that cools the water is the mixing that brings the oxidant**
+  (derived). To bring scalding water to within about two degrees of the ocean
+  it must be diluted about forty times. Every litre of ocean water drawn in to
+  do that carries its share of oxidant. A vent's income of oxidant is
+  therefore set by its flow and by what the ocean holds, and by nothing an
+  organism can do.
+- **The metre is a measure along the floor; the warm water goes up**
+  (derived, plume physics). A plume from a small vent is narrow. At a seventh
+  of standard gravity it rises slowly and entrains slowly. For a mouth
+  passing a litre a second, the rising column is about a third of a metre in
+  radius at three metres up, and is diluted about four times at one metre,
+  about twenty-five times at three, and forty times at four. So a metre to the
+  side the water is the open ocean's at every height, as the page says, and
+  the warm column stands a few metres tall above the mouth. The people's two
+  to three metres of height are inside it.
+
+**The oxidant's origin: three routes weighed**
+
+- **Through the shell, from a radiolysed surface** (derived; not chosen). If
+  the giant has radiation belts, they make oxidants in the surface ice, as
+  Jupiter's do on Europa. They would then have to cross twenty to thirty
+  kilometres of ice. The page gives no belts and no turnover of the shell, and
+  it calls the biosphere sealed. This route would also tie the size of
+  Caldra's life to events at the surface, which the page nowhere suggests.
+  Whether any oxidant comes down this way is **not established**.
+- **An inherited stock of sulphate** (derived; not chosen as the base). An
+  ocean can hold sulphate left from its early history. Sulphate is a weak
+  oxidant: hydrogen burned against it yields about a sixth of what the same
+  hydrogen yields against oxygen. It cannot burn sulphide at all, since
+  sulphate is what sulphide burns to. And it cannot make rust. So sulphate
+  alone contradicts the page twice. Whether the ocean also holds an inherited
+  stock is **not established**, and it bears on the ocean's age, which the
+  page leaves open.
+- **Radiolysis inside the moon** (derived as available; proposed as the
+  source, below). Radioactive decay splits water into hydrogen and oxidants
+  wherever water and radioactive atoms are together. That happens in the pore
+  water of the rock, where uranium, thorium and potassium decay. It also
+  happens in the ocean itself, where dissolved potassium carries its
+  radioactive isotope into every litre. This needs no star, no belts and no
+  path through the ice, and it is *"the moon's chemistry"* in the plainest
+  sense.
+
+**What follows from any route**
+
+- **The pyramid starts poor** (derived, the deep-sea subsection applied).
+  There is no borrowed oxygen and no marine snow. Whatever makes the oxidant
+  makes it slowly, so the web is short and its base is thin.
+- **A large body is paid for only at the first level** (derived, the pyramid).
+  Each level up keeps about a tenth. The people's body takes fuel through its
+  limb surfaces and eats nothing, so by its settled design it stands at the
+  first level and pays no such tax. That is the only place on Caldra where a
+  body of that size can be afforded.
+- **Bodies on Caldra are mostly stone** (derived from the page and the body).
+  Minerals come out of cooling vent water without any organism paying for
+  them. A body that lays that mineral into itself gets size and stiffness
+  nearly free, and needs only a thin living layer over it. This is how
+  anything there can be large on so little, and how it can regrow by metres in
+  a year to follow a vent.
+- **The cold slowness of Earth's deep sea does not carry over whole**
+  (derived). The deep-sea subsection gives slow growth and long lives as the
+  rule in cold water. On Caldra nothing lives in the cold water. Life is in
+  warm water, on ground that moves by metres a year. So the small life there
+  turns over quickly, and only what can follow a vent lives long.
+- **Recyclers are needed twice over** (derived). The dead must be returned,
+  and so must the oxidant's spent forms. The floor itself removes both: the
+  page's cracks *"seal with the minerals the hot water drops"*, and what dies
+  on a vent that moves on is crusted over. On Caldra the dead are sealed into
+  stone as often as they are rotted.
+- **Seasonality: three clocks, none of them a year** (derived from the page).
+  The tide, every few days. The quakes, on the tide's schedule and at longer
+  intervals. The wandering of a vent over years and the life of a field over
+  centuries. No tilt, no weather and no star reach the floor.
+- **What kills a large body** (derived): as the page says, and nothing living.
+
+### Proposed
+
+Everything in this part is proposed unless marked.
+
+**The oxidant: made by decay, held in three forms**
+
+- **The source is radiolysis, mostly in the ocean's own water** (proposed).
+  If Caldra's ocean carries potassium at about the level of Earth's sea,
+  which is assumed and **not established**, its decay delivers about four
+  gigawatts into the water. That splits water at a rate of about six thousand
+  million moles of hydrogen a year and half as much oxygen, about three
+  thousand million moles. Radiolysis in the pore water of the rock adds to
+  this. Its size depends on how deep water reaches into the rock, which is
+  **not established**, and on any reasonable figure it is the smaller share.
+- **Three forms** (proposed; the chemistry of each is real).
+  - *Dissolved oxygen*, a trace in the cold ocean. It is the strongest and
+    the scarcest. The supply above, set against what the vents draw, holds it
+    at about one to ten micromoles in a kilogram of water. Earth's deep sea
+    holds about a hundred and fifty to two hundred and fifty.
+  - *Sulphate*. Oxygen that reaches sulphide with no organism in between
+    burns it anyway, and the product is sulphate. Sulphate is inert in cold
+    water and only life can use it. An oxygen spent this way keeps about a
+    sixth of its worth.
+  - *Rust*. Oxygen that reaches dissolved iron leaves it on the floor as
+    rust. Rust is an oxidant that stays where it falls. It is the page's
+    second colour.
+- **The fuel outruns the oxidant** (proposed; the arithmetic is derived). The
+  shell's thickness implies about seven hundred gigawatts of heat leaving the
+  moon. If between a tenth and all of it leaves the floor as vent water, the
+  vents carry between six and sixty times more hydrogen than the oxygen can
+  burn. Most of the hydrogen leaves every vent unburned. Where it goes after
+  that is **not established**. On Caldra, life is limited by its oxidant, and
+  the fuel is in surplus.
+- **The consequence: about forty megawatts for the whole moon** (derived from
+  the proposal). All the oxygen made in a year, burned against hydrogen,
+  yields about forty-three megawatts. That is a ceiling for the steady state.
+  The sulphate and the rust are the same oxygen in other forms, so they add
+  nothing to it. What the bare rock of the floor takes without any organism
+  comes off it. Earth's producers run on about a hundred and twenty thousand
+  gigawatts. Caldra's whole biosphere runs on the power of one small town.
+- **And yet the metre is crowded** (derived from the proposal and the page).
+  The heat implies between about two hundred thousand and two million vent
+  mouths. Each has an income of about twenty to two hundred watts of chemical
+  power, falling on about three square metres of floor. Per square metre that
+  is as rich as a forest on Earth, or richer. All the living ground on the
+  moon, added together, comes to between one and seven square kilometres, on
+  a floor of twenty-seven million. The page's *crowded* and its *everything
+  alive lives in that metre* are the same fact seen from near and from far.
+
+**Producers**
+
+- **Seam-film** (proposed). The producers of the base: a thin living film on
+  every mineral surface where vent water meets ocean water. It is banded by
+  what it burns. On the cold outer faces, where the ocean's oxygen arrives,
+  it burns sulphide and hydrogen against oxygen and stands in rust. Inward,
+  where the oxygen is already spent, it burns hydrogen against sulphate and
+  against the rust itself, and stands in black iron sulphide. Silica and
+  calcium minerals lie white over both. So the page's three colours are a map
+  of the chemistry: rust where the oxidant reaches, black where the fuel
+  rules, white where the water has only cooled. It takes its carbon from what
+  is dissolved in the ocean. Fresh mineral is filmed within days.
+- **Plume-standers** (proposed). Large, still producers rooted round a mouth,
+  which grow mineral-stiffened bodies up into the warm column. The floor
+  offers only a ring a metre wide. The column offers several metres of height
+  in which fuel and oxidant are still mixing. A body that stands up into it
+  takes a share that a film on the floor cannot reach. They are the page's
+  life that is *"rooted where the warmth comes out"*, and their quarrel is
+  the page's quarrel: over warmth, and over the upstream face. They grow
+  toward a moving vent and die back behind it, or they die.
+  The people's body lives in this way. Whether any plume-stander is kin to
+  the people is **not established**.
+
+**Consumers**
+
+- **Film-croppers** (proposed). Small, slow bodies that crop seam-film from
+  the crusts and from the standers' surfaces. They are the second level and
+  take about a tenth. They move, since the film regrows behind them, and they
+  are the only things on the floor that go anywhere within a lifetime. They
+  eat a film, which is not a thing large enough to see, so the page's
+  sentence holds.
+- **Lee-sifters** (proposed). Still bodies fixed on the downstream side of a
+  mouth and along the floor below a field. They take what the current brings
+  them from above: shed film, fragments, the dead. They are most numerous
+  where the oxidant is least, which is downstream.
+- **No third level large enough to see** (derived from the budget; the page
+  states the fact). A hunter of visible prey would stand at the third level
+  or above. One mouth's third level makes between fifteen and a hundred and
+  fifty grams of carbon in a year. The next field is kilometres away across
+  cold, bare floor. No body large enough to see can live on that, and the
+  survey has found none. Whether anything too small to see hunts within the
+  film is **not established**.
+
+**Recyclers**
+
+- **Rust-turners** (proposed). They live where no oxygen reaches: inside the
+  crusts, under fallen chimney, and in the cooling ground a vent has left
+  behind. They burn the dead, and the hydrogen that leaks past everyone else,
+  against rust and sulphate. Turning rust back to dissolved iron frees what
+  the rust was holding, and that matters more than the energy (the limiting
+  nutrient, next).
+- **The floor is the other recycler, and it does not give back** (derived).
+  What is sealed into a closed crack or buried under a chimney is out of the
+  web until the rock is broken open again. The quakes do that.
+
+**The limiting nutrient: phosphorus, held by the rust**
+
+- Proposed, on real chemistry. Rust takes phosphate out of water and holds it
+  on its surface, and calcium minerals lock it up as well. The page puts both
+  round every vent. So the metal the oxidant leaves behind captures the one
+  element every producer needs and the water does not hold much of. A
+  producer on Caldra can have fuel in surplus and oxidant enough and still
+  stop growing for want of phosphorus.
+- The rust-turners release it. A stretch of floor is fertile where old rust
+  is being turned, which is the cooling ground behind a wandering vent and
+  the rubble of a fallen chimney.
+- It also explains the empty ocean (proposed; the page states the emptiness).
+  The open water holds oxygen and stray hydrogen, but the phosphorus and the
+  metals a cell is built with are on the floor near the vents, bound in
+  mineral. Nothing can be built out there.
+- The ocean's stock of fixed nitrogen is **not established**. Nothing above
+  needs it to be scarce.
+
+**The seasons**
+
+- **The tide is the day** (proposed; tidal pulsing of vent flow is real).
+  The flexing that heats the rock also squeezes it, so a vent's flow rises
+  and falls once each orbit. At the surge the scald reaches further out and
+  the column stands taller. At the ebb the cold closes in. A thing rooted for
+  the middle of the range is scalded a little and chilled a little, every few
+  days, for all of its life. The small quakes come on the same schedule.
+- **The quake is the storm** (proposed). A larger quake fells chimneys, opens
+  and shuts mouths, and breaks open sealed crust. What it buries is lost.
+  What it uncovers is fresh mineral and old rust, and seam-film takes it
+  within days, the croppers follow, and standers take years. A field is a
+  patchwork of ground at different stages since its last breaking.
+- **The wander is the year** (proposed, from the page's few metres a year).
+  A mouth that moves a few metres a year crosses its own metre in less than
+  one. So every community is lopsided along the line of its vent's travel. On
+  the leading side there is fresh mineral, pale new growth, and film with few
+  croppers yet. On the trailing side is cooling ground: dead standers going
+  to stone, lee-sifters, and rust-turners working through what was left. The
+  people's settled body shows the same two sides for the same reason.
+- **The field's death is the long winter** (derived from the page). After
+  some centuries a field goes cold and everything on it starves.
+
+**The one-way current: an oxidant shadow and a nutrient trail**
+
+- **The oxidant comes from upstream and is used on the way** (derived from
+  the proposal and the page). The current brings ocean water along the fault.
+  Each mouth strips the oxygen from the water it draws in. The water that
+  goes on has less. So below every mouth there is a shadow in the oxidant,
+  and it refills only as water from above and from the sides mixes back in.
+  How long a shadow runs depends on the speed of the current, which is **not
+  established**.
+- **Position in the current is the upstream face** (derived). The upstream
+  side of a mouth, and the upstream end of a field, meet water that nothing
+  has yet used. This is what the page's *"quarrels … over position in the
+  current"* are over. It is also why the settled body is open on its upstream
+  side, where the oxidant comes in, and built heavy on the other.
+- **What is lost goes downstream** (derived). Freed phosphorus, shed film,
+  fragments, the dead and every waste travel one way. So a fault zone has two
+  ends that differ.
+  - *Upstream:* the most oxidant, the least phosphorus, and nothing arriving
+    from anywhere. Producers that burn against oxygen dominate. Rust is
+    thick. There are few lee-sifters, since nothing is carried to them.
+  - *Downstream:* less oxygen, more sulphate and more of everything shed
+    above. Producers shift toward the weak oxidants. Lee-sifters and
+    rust-turners are many. The floor is blacker.
+- **Young go one way too** (proposed). Whatever a living thing sheds to found
+  another is carried to the mouths below and never to those above. So kinds
+  accumulate downstream, and the head of a fault holds the fewest. It can be
+  reached only the long way round: by something carried off the foot of the
+  fault into the open ocean, round the whole slow circulation, and down again
+  at the head. That must be rare, and it must be survived dormant, in cold
+  water, with nothing to live on. A field that dies at the head of a fault is
+  restocked slowly or not at all.
+  This reads the page's *"everything alive on Caldra lives in that metre"* as
+  where life lives and grows, and allows a dormant body in transit outside it.
+  That reading is open item 2.
+
+**What feeds Caldra's people**
+
+- **The same income, taken at the first level** (derived from the settled
+  body). The body stands astride one mouth. Hydrogen and sulphide rise through
+  it from below. The ocean's oxidant comes in at its open upstream side. The
+  two meet on and among its limbs, and the body takes them *"through the limb
+  surfaces"*. It eats nothing, so nothing here contradicts *"eats nothing that
+  moves"*, and it hunts nothing.
+- **Whether its own tissue burns the fuel, or it keeps seam-film that does,
+  is not established** (a body question, and so his: open item 4). Either way
+  its food is the vent's fuel and the ocean's oxidant.
+- **One mouth is about one body's living** (derived from the budget). A mouth
+  yields about twenty to two hundred watts for everything in its metre. A
+  resting human runs on about a hundred, a fifth of it for the brain. So a
+  thinking body of the settled size takes most of what a mouth has, or it
+  lives much more slowly than a human does, or both. Which it is, and whether
+  two bodies can share a mouth, stay **not established**, as the body note
+  leaves them. What the budget does say is that a mouth is not a living for a
+  crowd.
+- **A ceiling on their numbers** (derived from the budget). If the people
+  took the whole moon's forty-three megawatts, which they cannot, it would
+  run about four hundred thousand bodies at a human's rate. Their number is
+  **not established**, and it is far below that.
+- **Their limiting nutrient is the world's** (derived). A body that walks by
+  growing must find phosphorus for every metre of new limb. It gets it from
+  the turned rust of the ground it is leaving. This gives the dying-back side
+  of the settled body a use: what is let go there is what feeds the growth on
+  the other side, once the rust-turners have been through it.
+- **Their neighbours** (derived). Upstream of a person is whoever takes the
+  oxidant first. Downstream is whoever lives in that person's shadow and on
+  what that person sheds. The settled body already has scent travel only
+  downward. So does everything else a body gives or takes.
+- **Not established, and left so:** whether the people tend seam-film,
+  croppers or rust-turners; whether they place themselves along a fault by
+  any agreement; what they do when a field dies; and everything in the body
+  note's point 12.
+
+### Figures for checking
+
+For Opus, by the 16 October 2026 rule that Opus checks the computed parts of a
+design. *Assumed* marks a value the page does not give. The Earth and Europa
+figures are quoted from memory and want checking before a page leans on them.
+
+**Checked on Opus, 3 December 2026.** Every row's arithmetic was reworked and
+agrees to the precision given (mass and density, floor pressure, ocean
+volume, shell conduction, vent count and hydrogen, the plume, the potassium-40
+dose and its radiolytic yield, the 43 MW ceiling, oxygen per kilogram,
+per-mouth power and carbon, and the Earth comparisons). The Earth and Europa
+literature values still stand as quoted from memory, of the right order, and
+want a source before any page relies on them.
+
+| Figure | Working | Source or status |
+| --- | --- | --- |
+| Radius, 1,600 km | Assumed | The page: *a little smaller than Earth's Moon* (1,737 km) |
+| Surface gravity, 1.40 m/s² | 9.807 ÷ 7 | The page |
+| Mass, 5.4 × 10²² kg; mean density, 3,130 kg/m³ | g R² ÷ G = 1.40 × (1.6 × 10⁶)² ÷ 6.674 × 10⁻¹¹; ÷ (4/3 π R³) | Derived from the two rows above; a check that the radius is sane |
+| Floor pressure, about 1,750 atm | 1.40 × (25,000 × 920 + 100,000 × 1,040) = 1.78 × 10⁸ Pa | Agrees with the page's *about seventeen hundred* |
+| Ocean volume, 2.9 × 10¹⁸ m³; mass, 3.0 × 10²¹ kg | 4/3 π (1,575³ − 1,475³) km³ = 2.92 × 10⁹ km³; × 1,030 kg/m³ | Shell taken as 25 km; about 2.2 times Earth's ocean by volume |
+| Floor area, 2.7 × 10¹³ m² (27 million km²) | 4π × (1,475 km)² | Derived |
+| Surface area, 3.2 × 10¹³ m² | 4π × (1,600 km)² | Derived |
+| Heat through the shell, about 7 × 10¹¹ W | q = 567 × ln(270 ÷ 100) ÷ 25,000 m = 0.0225 W/m²; × surface area = 7.2 × 10¹¹ W | Ice conductivity 567/T W/m/K; surface at 100 K *assumed*; a conducting shell. From 50 K and 20 km to 130 K and 30 km it runs 4.4 × 10¹¹ to 1.5 × 10¹² W. A convecting shell would carry more |
+| Radiogenic share of that heat, about 1.7 × 10¹¹ W | 5.0 × 10²² kg of rock × 3.45 × 10⁻¹² W/kg | Chondritic heat production today, from memory. The rest is tidal |
+| Mouth temperature, 80 °C; flow, 1 kg/s | Assumed | The page: *hot enough to scald*. Flow by analogy with a single Earth vent orifice |
+| Heat carried by one mouth, 3.2 × 10⁵ W | 1 kg/s × 4,000 J/kg/K × 80 K | Derived from the row above |
+| Vent mouths, 2.3 × 10⁵ to 2.3 × 10⁶ | 7.2 × 10¹¹ ÷ 3.2 × 10⁵ = 2.3 × 10⁶ if all the heat leaves as vent water; a tenth of that if a tenth does | The fraction is *assumed*; the page says the heat *comes out … as hot water* |
+| Hydrogen in vent water, 5 mmol/kg | Assumed | Earth: the Lost City field reports about 1 to 15 |
+| Hydrogen from all vents, 3.6 × 10¹⁰ to 3.6 × 10¹¹ mol a year | 2.3 × 10⁵ or 2.3 × 10⁶ kg/s × 0.005 mol/kg × 3.156 × 10⁷ s | Derived from the rows above |
+| Dilution to cool to within 2 K, 40 times | 80 K ÷ 2 K | Derived |
+| Plume volume flux at height z | Q = (6α/5)(9α/10)^(1/3) π^(2/3) F^(1/3) z^(5/3), α = 0.1; F = g × 0.032 × 10⁻³ m³/s = 4.5 × 10⁻⁵ m⁴/s³ | Morton, Taylor and Turner's plume, still water. Thermal expansion 4 × 10⁻⁴ per K over 80 K *assumed* for water at this pressure |
+| Dilution 4, 13, 25 and 41 times at 1, 2, 3 and 4 m | Q = 4.1, 13, 26 and 41 L/s against a source of 1 L/s | From the row above |
+| Plume radius, 0.36 m at 3 m up | b = (6α/5) z = 0.12 z | The same model |
+| Potassium in the ocean, 0.40 g/kg | Assumed | Earth's seawater. **Not established** for Caldra, and the whole budget scales with it |
+| Decay power in the water, 1.3 × 10⁻¹² W/kg; 3.9 × 10⁹ W in all | 0.40 g/kg × 31 Bq/g = 12.4 Bq/kg; × (0.893 × 0.56 + 0.107 × 1.46) MeV = 0.66 MeV; × 1.602 × 10⁻¹³ J/MeV; × 3.0 × 10²¹ kg | Potassium-40 at 0.0117% of potassium; mean beta energy and the gamma, all absorbed in so large a body of water |
+| Hydrogen made by radiolysis, 5.8 × 10⁹ mol a year; oxygen, 2.9 × 10⁹ | G(H₂) = 0.45 molecules per 100 eV, so 2.14 × 10⁷ J per mole; 3.9 × 10⁹ W ÷ 2.14 × 10⁷ = 183 mol/s; oxygen at half | G-value for low-LET radiation in water. Chyba and Hand (2001) give a figure of the same order, about 10¹⁰ mol a year, for Europa's ocean; from memory |
+| Ceiling on the biosphere's power, 43 MW | 2.9 × 10⁹ mol × 474 kJ/mol ÷ 3.156 × 10⁷ s | 2H₂ + O₂ → 2H₂O, −237 kJ per mole of hydrogen |
+| Fuel in surplus, 6 to 62 times | 3.6 × 10¹⁰ or 3.6 × 10¹¹ ÷ (2 × 2.9 × 10⁹) | Vent hydrogen against what the oxygen can burn |
+| Oxygen in the ocean, 1 to 10 µmol/kg | 2.9 × 10⁹ mol a year = 91 mol/s; ÷ the ocean water the mouths draw in, 2.3 × 10⁶ × 0.041 m³/s = 9.3 × 10⁴ m³/s, gives 1.0 × 10⁻³ mol/m³; ten times that with a tenth of the mouths | A steady state in which the vents take all that is made. Earth's deep sea: about 150 to 250, from memory |
+| Income of one mouth, 19 to 190 W | 43 MW ÷ 2.3 × 10⁶ or 2.3 × 10⁵; or 0.041 m³/s × 10⁻³ or 10⁻² mol/m³ × 474 kJ/mol | The two workings agree by construction |
+| Living ground per mouth, 3.1 m²; in all, 0.7 to 7 km² | π × (1 m)²; × 2.3 × 10⁵ or 2.3 × 10⁶ | The page's metre |
+| Power on the living ground, 6 to 60 W/m²; kept as growth, 0.6 to 6 W/m² | 19 or 190 W ÷ 3.1 m²; × 0.1 | A productive forest on Earth keeps about 1.2 W/m² as growth (1 kg of carbon a square metre a year × 39 kJ/g) |
+| Sulphate's worth, about a sixth | 4H₂ + SO₄²⁻ + H⁺ → HS⁻ + 4H₂O, −152 kJ; per O₂ that made the sulphate, 76 kJ; 76 ÷ 474 = 0.16 | Standard free energies at pH 7. HS⁻ + 2O₂ → SO₄²⁻ + H⁺ is −796 kJ, or 398 per O₂, and 398 + 76 = 474 |
+| New living matter, about 3,400 tonnes of carbon a year | 43 MW × 0.1 × 3.156 × 10⁷ s ÷ 4 × 10⁴ J per gram of carbon | A tenth of the energy kept as growth, *assumed*. Earth: about 10¹¹ tonnes, so Caldra is about one thirty-millionth |
+| First level at one mouth, 1.5 to 15 kg of carbon a year; 0.5 to 5 kg/m² | 3.4 × 10⁹ g ÷ 2.3 × 10⁶ or 2.3 × 10⁵; ÷ 3.1 m² | Derived |
+| Third level at one mouth, 15 to 150 g of carbon a year | A tenth, twice | The pyramid's tenth |
+| Earth's producers, about 1.2 × 10¹⁴ W | 10¹⁷ g of carbon a year × 39 kJ/g ÷ 3.156 × 10⁷ s | From memory |
+| Bodies at a human's rate, about 430,000 | 43 MW ÷ 100 W | A ceiling that cannot be reached; a resting human at about 100 W, the brain about 20 |
+| Radiolysis in the rock, of the order of 10⁸ mol of hydrogen a year | Top 5 km of rock: 2.7 × 10¹³ m² × 5,000 m × 3,000 kg/m³ × 3.45 × 10⁻¹² W/kg = 1.4 × 10⁹ W; 2% absorbed in pore water; G(H₂) about 1 per 100 eV | Every input *assumed*. Given only to show it is the smaller share |
+
+### Traps
+
+- **The borrowed vent.** An Earth vent field is dense because it burns the
+  Sun's oxygen. Caldra's is dense only inside the metre, and the metre is all
+  there is. Never write a reef, a garden or a forest of it, and never a
+  shoal. Negate *tube worms, vent crabs, shrimp, mussels, clams, anglerfish
+  and giant isopods* by name in any picture, with the body note's standard
+  negative.
+- **The glow.** Nothing on Caldra makes light, and nothing has eyes. The
+  deep-sea subsection's sense for a vent's faint glow is not used here. The
+  only light is the survey's.
+- **The hunter in the dark.** The budget does not pay for one and the page
+  says there is none. No shape at the edge of the lamp, and no dread built on
+  one. The tone is unsettling at most: what is strange is how little there is
+  and how still it stands.
+- **Life under the floor or adrift in the water.** The page says everything
+  alive lives in the metre. Nothing here puts a living community in the rock
+  below a vent or in the open ocean, and no draft should. Only a dormant body
+  in transit is proposed, and that is open item 2.
+- **A plume-stander as a plant, and the people as a kind of one.** *Producer*
+  and *rooted* are translations. A plume-stander is not a tree, a coral or a
+  tube worm, and nothing here says the people are kin to one. The people are
+  a people.
+- **The starving world.** The budget is small, and that is the ordinary state
+  of the place and not a crisis. Nothing in it is running out on any span a
+  story covers. No decline and no race against time.
+- **Tending as a remedy.** If a chapter ever has the people tend the ground
+  they leave, that is husbandry, like the march walk on Aethelrock. It is
+  never a pattern for what anyone does at a boundary.
+- **The figures in prose.** Watts, moles and micromoles are for this file and
+  the check. A page would say that the ocean's own chemistry makes the
+  oxidant slowly, that the vents give more fuel than it can burn, and that
+  the upstream face is the one worth having.
+- **Explaining the ocean's past.** The page leaves the ocean's age and the
+  age of its life not established. The steady state above needs neither. A
+  draft that uses an inherited stock of sulphate, or says how long the oxygen
+  took to gather, has dated the ocean.
+- **The survey's own touch.** The page has the ocean reached under sterile
+  protocols. The oxidant budget gives a second reason for care that a chapter
+  may use: a crewed craft's waste heat or a leak of its air would be a large
+  event on ground that lives on twenty watts.
+
+### What a page would need
+
+Nothing for now. The page already says what a reader needs, and none of the
+names above has a chapter. If a chapter is set on the floor, the smallest
+extension to `planets/caldra.md` is one short paragraph in *The Pressure and
+the Floor*: that the oxidant is made in the ocean's own water by the slow
+decay of what is dissolved in it, that there is far less of it than of fuel,
+and that the rust on the floor is where it has been. A second, in *The Water
+That Runs One Way*: that each vent takes the oxidant from the water passing
+it, so the upstream face is the richer one. Both are extensions, they would
+make the radiolysis route canon, and so the choice in open item 3 is confirmed
+then and not before. The names *seam-film*, *plume-stander*, *film-cropper*,
+*lee-sifter* and *rust-turner* would enter as survey field names, with the
+survey named as the observer.
+
+---
+
 ## The rest, in one table
 
 What each page gives an ecology, and what it owes if a chapter ever calls for
@@ -2098,6 +2590,48 @@ overrule.
      paragraph goes on to frame it as theirs.
    - Nothing is changed in `src/` by this file; the item is recorded in
      `open-questions.md`.
+
+2. **How to read Caldra's *"everything alive … lives in that metre"***
+   (a reading of a published page, raised 3 December 2026 by the Caldra
+   section). The page's sentence, read to the letter, leaves nothing alive
+   anywhere else, not even in transit. The one-way current then means a vent
+   can only ever be reached from the vents above it, and the head of a fault,
+   once dead, stays dead.
+   - **(A) Recommended: the sentence says where life lives and grows.** A
+     dormant body carried between vents, or round the ocean to the head of a
+     fault, is in transit and not living there. The page stands as written
+     and the section's *Young go one way too* holds.
+   - **(B) To the letter.** Nothing leaves the metre alive. Life spreads only
+     by growing along the floor from mouth to mouth, a field cut off from its
+     neighbours is never restocked, and every fault's life is its own.
+     Stranger and bleaker, and it makes each fault a separate lineage.
+   - **(C) Leave it unestablished**, and strike *Young go one way too* from
+     the section.
+   - Nothing is changed in `src/` under any of the three.
+
+3. **The origin of Caldra's oxidant** (no conflict; put here because it sets
+   how much life the moon can hold, and so a ceiling on its people).
+   - **(A) Recommended: made inside the moon by radioactive decay**, mostly in
+     the ocean's own water. Sealed, slow and small: about forty megawatts for
+     the whole biosphere, all the living ground a few square kilometres, and
+     a mouth roughly one body's living.
+   - **(B) Brought down through the ice** from a surface the giant's
+     radiation works on. It could be ten or a hundred times larger. It needs
+     belts and a shell that turns over, neither of which is on the page, and
+     it makes the sealed ocean depend on its surface.
+   - **(C) Left unestablished**, as the page has it. The section's budget
+     then stands only as an illustration, and the upstream face still matters
+     under any route.
+
+4. **Whether Caldra's people burn the vent's fuel in their own tissue, or
+   keep producers that do it for them** (a body question, and so never
+   without him). The settled body says only that it *"takes them through the
+   limb surfaces"*.
+   - **(A) Recommended: leave it not established**, with reproduction and the
+     rest of the body note's point 12. Nothing in the ecology needs it.
+   - **(B) Their own tissue.** The people are producers outright.
+   - **(C) Kept producers.** Earth's vent animals do this, which is a reason
+     for caution: it is the nearest borrowed animal.
 
 No genuine dilemma was found in the ecology itself. Fliade's energy base, the
 gap the direction named, is answered by derivation: the chapters already put
