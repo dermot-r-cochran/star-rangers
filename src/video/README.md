@@ -77,3 +77,7 @@ Four more on 2 December 2026, from the run on the second Grok login, each 1280×
 One character clip on 3 December 2026, 1280×704 at 24 fps, recorded under its prompts (*A clip for* Four Seconds, *re-staged 3 December 2026*):
 
 - `lev-four-seconds.mp4`, on Lev's page in its *Four Seconds* section, the Deck 7 walkway hearing the word through the grilles, then closing round the service hatch and walking on. Two Grok takes joined: part 1 (10 s, image to video from a Gemini-edited start still kept outside the repository) and part 2 (chained from part 1's last frame, cut at 6.5 s with a half-second fade). Sixteen and a half seconds. Part 1's sound is replaced with a track made with ffmpeg: Grok's one word kept over a plain deck hum, since its own track carried a music bed. Part 2's sound is Grok's own. No child is in frame: the boy is inside the wall, and then behind the crowd. Tagged as a composite with generated material.
+
+One chapter clip on 3 December 2026, 1280×704 at 24 fps, recorded under its prompt (*Y. The light on the girder*):
+
+- `the-light-on-the-girder.mp4`, on S04E01C02 in Alala's block, the light running the length of the roof rib before the raven lands on it. Ten seconds; the second of two takes in the second round, image to video from a Gemini-edited start still kept outside the repository, picture unaltered. Its sound is replaced with a track made with ffmpeg: dock air with the take's own landing laid back in place, since its own track had a tone as the light came on. Tagged as a composite with generated material.
