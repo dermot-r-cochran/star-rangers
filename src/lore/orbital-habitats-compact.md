@@ -4,7 +4,7 @@ title: "The Orbital Habitats Compact"
 category: "Institutions"
 tags: [orbital-habitats-compact, governance, eden, orbital-five-o, institutions, self-governing]
 description: "The civil administration governing five self-governing orbital habitats in near-Earth space, including Eden Space Habitat — and how its ordinary policing chain runs alongside, not through, the Star Rangers' fold-route oversight."
-plain: "The Orbital Habitats Compact is the civil government of five self-governing habitats in near-Earth space, Eden among them, where the Star Rangers hold no authority. A Governor sits at the top, then a Chief Commissioner, then each habitat's own Commissioner, who answers also to its elected Mayor, with the habitat's detective bureau and AI Collective below them. Each bureau polices only its own habitat, so a case that crosses habitat lines falls between them; Orbital Five-O was commissioned by the Governor to close that gap, and it is the tier that decides when a matter is the Rangers' and invites them in. New London is not a member."
+plain: "The Orbital Habitats Compact is the civil government of five self-governing habitats in near-Earth space, Eden among them, where the Star Rangers hold no authority. A Governor sits at the top, then a Chief Commissioner, then each habitat's own Commissioner, who answers also to its elected Mayor, with the habitat's detective bureau and AI Collective below them. Each bureau polices only its own habitat, so a case that crosses habitat lines falls between them; Orbital Five-O was commissioned by the Governor to close that gap, and it is the tier that decides when a matter is the Rangers' and invites them in. New London is not a member. Each habitat decides for itself who may come to live there, and the usual custom is that a newcomer brings a trade, a study or a craft the habitat is short of."
 known: common
 image: "orbital-habitats-compact.jpg"
 image_alt: "Designed cover for the Orbital Habitats Compact: concentric blue rings forming a civil-governance emblem, on a dark background."
@@ -44,6 +44,18 @@ The task force's close recommended nothing. It referred the seam to the Governor
 Eden Space Habitat is a member of the Compact for civil administration and ordinary policing, the chain above. It is, separately, a Class I Fold-Proximate Research Platform under joint [Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) and Solar System Defence Command oversight for anything touching the [Eden Passage](/star-rangers/lore/eden-space-habitat/) itself. The two chains run in parallel and rarely need to consult each other: one governs the habitat, the other governs the fold route the habitat happens to sit beside.
 
 A third, unofficial chain also runs through Eden's civil bureau without appearing on its books at all. This is the [Undercover Pets Detective Agency](/star-rangers/characters/agent-barsik/)'s own compartmentalised network, which files logs rather than reporting up any chain of command the Compact would recognise. Superintendent Oyelaran signs off on its presence at Eden without ever having been told, by anyone at any level, what it actually is.
+
+## Coming to Live in a Habitat
+
+A habitat's floor is fixed, and room on it is a real budget. So each of the five member habitats decides for itself who may come to live there, as part of governing itself. The Compact sets no common rule.
+
+What a habitat's rule decides is narrower than it sounds. Nobody in settled space [goes without shelter](/star-rangers/lore/civilisation-comparison/#enough-and-nothing-wasted), and a home is never something a person earns. There is room for everyone. There is not always room in the habitat a person would choose first, and that is the only question a habitat's rule answers.
+
+Two things hold in all five. A person born in a habitat holds their place there and is asked for nothing. A person who joins a household already living there has arrived, and an arrival is not something earned.
+
+For a newcomer with no household to join, the common custom is that a place in the habitat is earned by what the person brings: a trade, a study or a craft the habitat is short of. The habitat says openly what that is, so nobody has to guess. It is a custom and not a law of the Compact, and a habitat may ask something else. The custom concerns the door only. A resident owes the habitat no trade, as nobody in settled space [owes one for living](/star-rangers/lore/civilisation-comparison/#enough-and-nothing-wasted).
+
+[New London](/star-rangers/lore/new-london-space-habitat/), in Earth orbit and outside the Compact, shows how far a habitat's own rule can run. For most of its history its immigration policy was restrictive, and in recent decades it has relaxed considerably. Among the members, [Eden](/star-rangers/lore/eden-space-habitat/) and [Antariksha](/star-rangers/lore/antariksha/) each give their own case on their own pages.
 
 ## See Also
 
