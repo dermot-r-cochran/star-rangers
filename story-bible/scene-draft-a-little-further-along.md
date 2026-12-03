@@ -120,7 +120,9 @@ That leaves about an hour and a half of burn unaccounted for. This draft gives
 one allowance figure only and does no sum with it. **Corrected by Opus the same day** in the first
 draft: the allowance at the move now reads *forty minutes*, and the sum holds.
 
-**Question for Dermot** (also in `open-questions.md`):
+**Ruled by Dermot, 3 December 2026, verbatim:** *"Yes, as recommended"*. Option A: the sampling line stays as drafted, and the dive plan, not the Principal, withdraws the sample. The slot is still unfixed, and nothing reaches `src/` until a season wants Caldra.
+
+**The question as it was put:**
 
 1. **The sampling line.** The dive office grants one sliver from the upper
    part of C where it lies outside the metre; the new mouth has put that

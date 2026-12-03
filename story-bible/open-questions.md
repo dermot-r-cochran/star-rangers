@@ -8617,13 +8617,15 @@ His direction, verbatim: *"Ask Fable to draft a scene on Caldra's floor"*, with 
 
 **Ruled by Dermot, 3 December 2026, verbatim:** *"As recommended"*. Option A on all three: Caldra is surveyed by the Star Rangers Survey Corps; the scene sits after the survey's first finding of life, which stays untold; the lamp allowance stays. The slot is still unfixed, and nothing reaches `src/` until a season wants Caldra. Nothing is open but the slot.
 
-## A second scene on Caldra's floor — Dermot, 3 December 2026 — DRAFTED by Fable the same day; ONE CHOICE OPEN
+## A second scene on Caldra's floor — Dermot, 3 December 2026 — DRAFTED by Fable the same day; RULED the same day
 
 His direction, verbatim: *"Ask Fable to draft a second Caldra scene."* Drafted as `scene-draft-a-little-further-along.md` on the first draft's terms (story-bible draft, survey crew only, his three rulings of the same day applied). The same three people return to field nine on dive forty-four: the broken face is filmed over, a new mouth has opened nine metres down-fault on the craft's old station, the old mouth sounds lower, and the ground under the craft's own legs proves to be fallen, banded chimney. What a band pair measures and whether the dark laminae were alive stay not established. Caldra's people are not shown or hinted at. Nothing is written to `src/`.
 
 **Open, his, put in the draft's header:** the **sampling line**. The dive plan grants one sliver from the fallen top of chimney C where it lies outside the metre; the new mouth has put that piece inside a metre and the Principal lets the line lapse. **(A) Recommended: keep it as drafted.** **(B)** Strike the sampling line, so no page ever holds the possibility of a sample. **(C)** Let a sliver be taken, its reading left to the Science Corps and never shown; this keeps a standing promise of an answer, which the shadow rule argues against.
 
 **For Opus:** the header's table of computed and physical details, checked by Opus the same day; and the first draft's lamp-allowance arithmetic, which was out by about an hour and a half, corrected the same day to *forty minutes* at the move.
+
+**Ruled by Dermot, 3 December 2026, verbatim:** *"Yes, as recommended"*. Option A: the sampling line stays as drafted, and the dive plan, not the Principal, withdraws the sample. The slot is still unfixed, and nothing reaches `src/` until a season wants Caldra. Nothing is open but the slot.
 
 ## How a Ranger's standing is proved where news is slow — Dermot in conversation, 3 December 2026 — RECORDED; DESIGNED by Fable the same day; APPROVED the same day
 
