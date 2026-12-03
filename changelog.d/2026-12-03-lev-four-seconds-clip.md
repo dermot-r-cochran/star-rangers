@@ -1,0 +1,3 @@
+### Added
+
+- **A clip for Lev's *Four Seconds* section** (`src/video/lev-four-seconds.mp4`, with its poster, registered in `lib/videos.js`, 2026-12-03, at Dermot's *"Yes, file it"*). It runs 16.5 seconds from Barsik's bin at the end of the Deck 7 walkway. The crowd, stopped with what they were carrying, hears the word come out of the warm-air grilles, then closes round the hatch and walks on. No child and no animal is in frame. Two Grok takes are joined, and part 1's sound is replaced with a deck hum under Grok's own word. Both files are tagged in their metadata. The run and every take's verdict are in `story-bible/video-prompts.md`.
