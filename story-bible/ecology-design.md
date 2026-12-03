@@ -51,6 +51,15 @@ what returns the remains. Never start from an animal.
    - **Chemistry**: reduced matter meeting an oxidant, such as hydrogen,
      sulphur compounds or metallic iron meeting oxygen, water or other
      oxidised matter. Producers that live on this need no light at all.
+     The fuel and the oxidant must both be supplied, and on a dark world
+     the oxidant is the harder half (see *What Earth's deep sea shows*,
+     below). **Radiolysis** is one source of both that needs no star
+     (derived, real physics, added 2026-12-03). Ionising radiation splits
+     water into hydrogen and oxidants such as hydrogen peroxide and oxygen,
+     and turns sulphide into sulphate. The radiation can come from
+     radioactive decay in rock or from a giant planet's radiation belts
+     striking a moon's ice. It is still chemistry, not a sixth source:
+     radiation is what makes the reactants.
    - **Geothermal heat.** Heat is a habitat, not a meal. Uniform warmth can
      keep a solvent liquid and speed every reaction, but no organism can eat
      it. What a warm spring offers as food is the chemistry its water
@@ -83,6 +92,69 @@ what returns the remains. Never start from an animal.
      more than one star, from a star's flares, or from weather that keeps no
      period. A world's season is whichever of these dominates, and several
      worlds below have no tilt season at all.
+
+### What Earth's deep sea shows about dark worlds, and what it does not
+
+Added 2026-12-03 at Dermot's *"As recommended, option A"*, after his
+observation that deep-sea life is a clue to how life might develop on cold
+outer-system planets and moons with very little sunlight. Every point is
+**derived** from real biology and planetary science. None is about a world in
+the record, and which of the record's worlds, if any, holds a dark-ocean
+biosphere stays **not established**.
+
+- **What it shows** (derived). Chemistry can be the base of a food web.
+  At hydrothermal vents and cold seeps, microbes build food from sulphide,
+  methane and hydrogen, and animals are built on them. The commonest body
+  plan there **houses its producers instead of hunting for them**: the vent
+  tubeworm *Riftia* has no mouth or gut and lives on bacteria kept in its
+  own tissue. Vents need not be volcanic. The Lost City field in the
+  Atlantic runs on serpentinisation, seawater reacting with olivine-rich
+  rock and releasing hydrogen, which is the nearest Earth case to an icy
+  moon's ocean floor. Enceladus's plumes carry molecular hydrogen, silica
+  grains that imply hot water meeting rock, and phosphate, all consistent
+  with that chemistry.
+- **What it does not show: the borrowed oxygen** (derived). Earth's deep
+  sea is not independent of the Sun. Most vent chemosynthesis, *Riftia*'s
+  symbionts included, oxidises its fuel with dissolved oxygen, and that
+  oxygen was made by photosynthesis at the surface. Most of the rest of the
+  deep sea lives on *marine snow*, organic matter falling from the lit
+  water above. An ocean under ice has neither. So a vent community's size
+  on Earth is **not evidence** for the size of one under ice, and a writer
+  should not borrow its density.
+- **The fully independent cases are small** (derived). Without borrowed
+  oxygen, producers are left with weak reactions (methanogenesis, hydrogen
+  with carbon dioxide, yields little energy per reaction) or with an
+  oxidant made locally. Earth's clearest dark-independent case is the deep
+  rock biosphere: *Desulforudis audaxviator*, found about 2.8 km down in a
+  South African gold mine, lives on hydrogen and sulphate made by
+  radiolysis, close to an ecosystem of one species. Europa may have a
+  larger supply, since Jupiter's radiation makes oxidants in its surface
+  ice. Whether ice turnover carries them down to the ocean is not known.
+- **What follows for a dark ocean** (derived, the pyramid above applied).
+  It is energy-poor, so its webs are short (two levels, perhaps three).
+  Life clusters in **oases** around vents or wherever the oxidant arrives,
+  separated by near-empty water and linked by drifting young, as Earth's
+  vent fields are. Cold slows metabolism, so growth is slow and lives
+  long: some seep tubeworms live for centuries. A large animal there is
+  rare, slow, or both.
+- **Senses** (derived). In Earth's deep water the working senses are
+  chemical, pressure, touch and flow, with light made by the animals
+  themselves. On a world that never had sunlight, eyes are not to be
+  assumed. A sense for the faint glow of hot vents is possible: the vent
+  shrimp *Rimicaris* carries a light-sensing patch on its back that may
+  detect it.
+- **The trap** (derived, the attractor rule below). The deep sea is
+  vivid, so a dark-ocean creature drifts toward an anglerfish, a giant
+  isopod or a tubeworm. Name it by what it does and build it from its
+  world's chemistry, and borrow from the deep sea only its *constraints*:
+  little energy, borrowed or local oxidant, oases, slowness. Never borrow
+  its animals.
+
+**What a page would need.** A world whose life is built on this, written
+with its energy source, its oxidant's origin and its recycler named, as the
+sections below do for the worlds the chapters use. Designing one is
+world-building design and so Fable's; the chemistry and energy figures are
+checked on Opus.
 
 ### The Earth-animal attractor rule, for named fauna and flora
 
