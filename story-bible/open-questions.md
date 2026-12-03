@@ -172,7 +172,7 @@ His direction of 2 to 3 December: Knopka and Lev follow Muffin down a service ha
 7. The readings returning to normal that evening: entered and not joined (a), or left out (b).
 8. Lev telling Bubochka that his cat is fine: kept (a), or struck (b).
 
-Not resolved and named in the intake: the carrier is an electrostatic holding capsule (12 November) and no field holds the specimen (15 November); the draft asserts neither. The clip prompt for this scene in `video-prompts.md` is stale against the draft and is left to the branch that holds it.
+The carrier: **RULED 3 December 2026** (*"Keep the capsule"*): it stays the electrostatic holding capsule of 12 November, whose seal and charge are for the rabbit and never what holds the specimen, so the 15 November settlement stands beside it (intake, *What resisted*, 1). The clip prompt for this scene in `video-prompts.md` is stale against the draft and is left to the branch that holds it.
 
 ## Weekly flaw read, S00–S01 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 29 November 2026* — both choices SETTLED BY FABLE 30 Nov 2026, each (a), his to overrule; their phrases APPLIED 30 Nov 2026 (#2245); the parked proposal APPLIED 2 December 2026 (#2268)
 
