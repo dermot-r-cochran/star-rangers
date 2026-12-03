@@ -101,6 +101,21 @@ Three consequences follow.
 
 For the design above this changes nothing in settled space. Every Ranger credential is issued and checked within one archecluster and one physics. It does bound any future question about credentials carried by fold transit to another archecluster: they would need re-issuing there, or would rest on courier-carried pads alone.
 
+### A second discrepant archecluster, weaker than ours
+
+**Decided** (Dermot, 3 December 2026, verbatim): *"Weaker-than-quantum correlations in a different archecluster"*. Then, on how it fits the record: *"It is a question of what year in which the second archecluster was discovered"*. Asked to choose a year, he answered: *"Option 1, after 2837 with the year open"*.
+
+So a second archecluster exists whose correlations are **weaker** than our kernel's, the mirror of Counterpane. It is **discovered after 2837 UCSD**, the latest story date published on the day of writing. The year stays open until a chapter needs it. Until then nobody in the record knows of it, and no Archive page may hold it.
+
+**Derived, for the published record.** Two pages say Counterpane is *the one other archecluster* the record has surveyed (`src/lore/counterpane-archecluster.md`, and the sentence on meta-dimensional observation that names it). Both stay true for every published date. When the chapter that discovers the second archecluster lands, both are revised to call Counterpane *the first*, with a `revised_by` naming that chapter. That is a revision under the revelation rule, not a contradiction. Fold reach is not established. Counterpane is reachable because it shares our Formwright and formtype, and whether the second archecluster does is open.
+
+**Proposed, and open: which weaker kernel.** There are two real-world candidates, and the choice can wait for the chapter.
+
+- **(a) A real-number kernel.** It agrees with ours on every two-party Bell test, but it cannot reach some correlations in networks of independent sources, which is the class of experiment in which Counterpane was found. Quantum computation there is close to ours, so Shor-style attacks still work. It would be found the way Counterpane was, by a residual in a three-source calibration, this time running short instead of over.
+- **(b) A classical-like kernel**, with no Bell violation at all but still with no-cloning. Quantum computers lose their advantage there, so the old public-key schemes are safe again. No device-independent key exchange is possible.
+
+**Derived for the ladder** (`How far the mathematics reaches`, above). The one-time pad holds in both, as it does everywhere in the regime. Key exchange proved from no-signalling alone holds in both, provided no-signalling holds there, which is not established. Device-independent key exchange holds in (a) only where the network correlations it relies on are not among those the kernel cannot reach. In (b) it is impossible.
+
 ## The design
 
 **Proposed, as the plainest reading of the three decisions.**

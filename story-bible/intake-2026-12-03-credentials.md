@@ -23,6 +23,17 @@ Dermot, 3 December 2026, verbatim, each answering a question put to him:
 
    Recorded at his choice (*"Option 1, add it to this PR"*) as an **extension** of `src/lore/counterpane-archecluster.md`: one sentence in *The Other Kernel* saying the joint statistics are more strongly correlated than our kernel permits and still carry no signal. Before the edit, the page and the six chapters and one Codex entry that mention Counterpane were searched, and none of them states a direction (`s03e02c02` to `c04`, `s03e04c01`, `s03e05c01`, `s01e00c05`, `the-width-before-the-reading.md`), so no published sentence changes. The page is not locked. Its line *"a different composition rule, not a looser one"* still stands, for the reason given in `credential-design.md`.
 
+6. Unprompted, after Counterpane was settled:
+   > Weaker-than-quantum correlations in a different archecluster
+
+   Told that two published pages call Counterpane *the one other archecluster* the record has surveyed, he answered:
+   > It is a question of what year in which the second archecluster was discovered
+
+   Given three choices (after 2837 UCSD with the year open; a fixed year after 2837; a year between 2828 and 2837), he chose:
+   > Option 1, after 2837 with the year open
+
+   Recorded in `credential-design.md`, *A second discrepant archecluster, weaker than ours*. The dates were measured first. Counterpane is surveyed by 2828 UCSD (S03E02 runs from 2828 into 2829). The latest published chapter timestamp is 2837 UCSD, and the timeline reaches 2835. Nothing published changes. Which weaker kernel it has (real-number or classical-like) is open and can wait for the chapter.
+
 ## Measured before drafting
 
 - No page in `src/` or `story-bible/` mentioned cryptography, keys or signatures in this sense on the day (a search for `cryptograph`, `encrypt`, `cipher`, `one-time pad`, `quantum key` and `signature scheme` found only *cipher* used for a people standing in for an Earth group).
