@@ -84,12 +84,19 @@ ErrorDocument 404 /404.html
   # preload, which is hard to undo.
   Header always set Strict-Transport-Security "max-age=31536000"
 
-  # Conservative CSP for static site with same-origin assets.
+  # CSP: everything same-origin except the giscus comment box. Narrowed from a
+  # blanket https: on 2026-12-04 after a security review audited what the
+  # pages load: templates, content, served CSS on four editions and a sample
+  # of live pages named no external host but giscus.app. giscus needs its
+  # script, the stylesheet its client.js prepends (style-src), and its
+  # iframe. A new external host on any page must be added here by name.
   # 'wasm-unsafe-eval' is required by the search box: Pagefind compiles a
   # WebAssembly module client-side at init(), and Chromium-family browsers
   # gate WASM compilation on script-src - without this token the import
   # fails and search silently returns nothing (search.js swallows the error).
-  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https:; script-src 'self' 'wasm-unsafe-eval' https:; font-src 'self' data: https:; connect-src 'self' https:; frame-src https://giscus.app; object-src 'none'; base-uri 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+  # No 'unsafe-inline' for scripts: test/no-inline-scripts.test.js keeps the
+  # layouts free of inline script, which this policy would block.
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://giscus.app; script-src 'self' 'wasm-unsafe-eval' https://giscus.app; font-src 'self' data:; connect-src 'self'; media-src 'self'; frame-src https://giscus.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 </IfModule>
 
 # Block access to hidden files except .well-known
