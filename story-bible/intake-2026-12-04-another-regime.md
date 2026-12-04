@@ -28,9 +28,17 @@
 4. **The first cycle's record is unchanged.** It still holds no named second regime, a regime is still never a place anyone in it goes, and no page in `src/` names one. The rule is about the work's structure, not a fact the Archive holds.
 5. **The shared cosmic framework holds.** Conseleme fixes what *any* mathematics must satisfy, so the other regime still answers to it, and the rest of the Cascade (Hyperomnium, Kieme, Conseleme above; the Metawright's own Formwrights and everything below) has the same shape. *Mathematics is not Ensemble-wide* and *nothing is made of mathematics* both stand: a being in that cycle exists under its regime, as something its mathematics describes.
 
+## Later the same day: how different the axioms are
+
+His words: *"A different set of fundamental axioms"*. Four options were put to him: (1) same logic, different foundations; (2) a different logic, with truth still one; (3) non-classical truth values; (4) record the line only. He chose **option 1** (*"Option 1, as recommended"*).
+
+6. **The other regime differs at its fundamental axioms, not only in what can be reached from shared ones.** Its axioms of number, set and infinity differ from this regime's. Examples of the kind of difference allowed, none of them chosen yet: no actual infinity, the axiom of choice denied, or a question left open here settled the other way.
+7. **The logic is the same.** Truth there has two values and means what it means here, so *truth is absolute* holds in that metacycle as in this one. No regime has non-classical truth values (option 3 was refused because it breaks the core theme).
+8. **Conseleme's floor is consistency plus the shared logic.** This is what *any* mathematics must satisfy. It is authorial canon in the story bible, because no page in `src/` says what the floor is, and none changes now.
+
 ## Left open
 
-- What the other regime's mathematics is, how it differs, and which Metawright settles it. That is world-building design, so it is Fable's (`CLAUDE.md`, *Which model does which work*), with Opus checking anything computed.
+- Which axioms the other regime actually has, within the bounds of points 6 to 8, and which Metawright settles it. That is world-building design, so it is Fable's (`CLAUDE.md`, *Which model does which work*), with Opus checking anything computed.
 - Any cycle, thread or chapter set there, and its name.
 - Where such a cycle's pages would live on the site. The engine has no cycle registry, and nothing is built until a cycle needs it.
 
