@@ -25,4 +25,6 @@ ErrorDocument 404 /index.html
 <IfModule mod_headers.c>
   Header always set X-Content-Type-Options "nosniff"
   Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  # Same one-year HSTS as the site itself (src/static/.htaccess), 2026-12-04.
+  Header always set Strict-Transport-Security "max-age=31536000"
 </IfModule>

@@ -1,0 +1,3 @@
+### Security
+
+- **HSTS on every cPanel domain** (`src/static/.htaccess`, `scripts/alias-notice/.htaccess`, 2026-12-04, Opus). Each edition, subdomain and alias now sends `Strict-Transport-Security: max-age=31536000`, so a browser that has visited once goes straight to https and a first plain-http request can no longer be intercepted before the 301. One year, with no `includeSubDomains` and no preload, the same header dermotcochran.com has carried since 27 October. Recommended by the 4 December security review of the cPanel sites and approved by Dermot ("Yes, all three"). GitHub Pages ignores `.htaccess`, so fianilchruinne.com itself is unchanged.
