@@ -690,6 +690,65 @@ Nothing. The Fliade page and the chapters hold all of it.
   relay station's instrumentation renders what comes back, with its
   connotation argued and its confidence stated.
 
+### The Halyx channel end to end, and what stands on Sohrel's desk (derived, 4 December 2026)
+
+Written when Dermot found S03E01C03's frame unreadable and asked for the
+instrument to be redesigned and derived. Before this the desk instrument was a
+guess (`images.md`, S03E01C03: *"the season's one made object with no
+description on record"*): a dark ceramic block with a well of clear liquid for
+the chemical side and a stone disc for the percussion side. The guess put the
+sea on the desk, and that is the part that fails.
+
+- **Where the water is** (derived, real physics). Claw-percussion and the
+  chemical signal exist only in Meridian's ammonia-saline sea, and the relay
+  station is somewhere in the Halyx System, not in the sea. A chemical signal
+  cannot cross space; only a reading of it can. So both channels are taken
+  at the water, by the proxy's striker and sampling inlet above, and only data
+  reaches the station. Nothing struck and nothing diffused ever reaches a desk.
+- **Three housings, one machine half** (derived from section 2). A translating
+  set stands *"on or at the medium it reads"*, so the channel has a housing
+  wherever its medium changes:
+  1. **At the water:** the proxy, which strikes, samples and links by cable or
+     sound to a submersible platform (this section).
+  2. **In the channel's bay:** the instrumentation Tavesh keeps, a low broad
+     sealed housing of pale composite with a bare working surface
+     (`tavesh.jpg`, filed). This is where the *"half-hour of the
+     instrumentation arguing with itself over connotation"* happens.
+  3. **On the Administrator-Voice's desk:** the office's own translating set.
+     S03E01C04 gives it two jobs: it *"carr[ies] what she said"* and speaks
+     *"in the flat voice it gave everything"*, so it listens and speaks in air
+     for a human; and it renders to the Cerebraun, since *"every exchange
+     between a Cerebraun and a human passes through machine translation"*
+     (`cerebraun.md`).
+- **How the petition reaches Sohrel** (derived). Sohrel *read* the council's
+  sentence (S03E01C03), and section 2's house form for a rendering is a sheet,
+  read by a person. So the petition comes to the desk as a rendering on a thin
+  matte sheet, beside the set and written by it, with the council's clause
+  kept *"in its exact shape"* and the instrumentation's competing renderings
+  kept beside it. The sheet is the record's display: unlit, read by the
+  room's light.
+- **The desk set's form** (proposed, Opus, his to overrule). Section 2's
+  translating set as it stands: a plain sealed matte box, unlit. Here it is a
+  low box of dark matte ceramic, wider than it is tall, about the length of a
+  hand, with softly rounded edges and one honest seam. Nothing is on its top,
+  and it has no light, button, grille or disc: it listens and speaks through
+  its sealed skin. **The well of liquid and the stone disc both go**, since
+  nothing struck and nothing chemical reaches the desk. A round puck with a
+  pale top and a lit dot reads as a present-day smart speaker, so that outline
+  is refused too (the first round of 4 December 2026 drew exactly that from
+  the old outline). S03E01C04's frame still shows the old puck and is brought
+  to match by a one-object edit, as it was matched to C03 on 16 November.
+- **The sheet's writing.** No page gives a look for Cerebraun writing, so a
+  picture shows only the layout of a rendering, never its glyphs: a few rows
+  of plain bars for the chosen rendering, one row set apart for the council's
+  clause, and a narrow column of fainter rows for the alternatives kept beside
+  it. No cursive, which would read as a human letter.
+- **Not established, and the set does not show it:** how a rendering reaches a
+  Cerebraun in their own first channel. Their language may be sound outside
+  human hearing or not sound at all (`cerebraun.md`). Nothing on the set
+  pictures that medium. A rendering to Sohrel is shown only as a sheet,
+  because the chapter has Sohrel *read*.
+
 ### Traps
 
 - **The crab robot and the mech.** A proxy drawn as a giant mechanical
