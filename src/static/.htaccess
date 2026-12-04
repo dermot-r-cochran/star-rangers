@@ -77,6 +77,13 @@ ErrorDocument 404 /404.html
   Header always set Permissions-Policy "geolocation=(), microphone=(), camera=()"
   Header always set X-XSS-Protection "0"
 
+  # HSTS, added 2026-12-04 after a security review of the cPanel domains: without
+  # it a reader's first plain-http request can be intercepted before the 301
+  # above. One year, the same as dermotcochran.com, and deliberately no
+  # includeSubDomains (cPanel's own subdomains are not ours to promise) and no
+  # preload, which is hard to undo.
+  Header always set Strict-Transport-Security "max-age=31536000"
+
   # Conservative CSP for static site with same-origin assets.
   # 'wasm-unsafe-eval' is required by the search box: Pagefind compiles a
   # WebAssembly module client-side at init(), and Chromium-family browsers
