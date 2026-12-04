@@ -1,3 +1,0 @@
-### Changed
-
-- **The light out of the wall (S12E01C04) round 2 recorded** (`story-bible/video-prompts.md`, 2026-12-04, Opus). Two Grok Imagine takes were run from the filed still, asking for the change backwards, and each was reversed in post. In take A, reversed, the shape grows up out of a mound, so it fails. Take B, reversed, clears every fail clause: the shape gathers in place, no being steps, and it ends on the filed still. Its left wall goes out in under a second, before the light gathers, so the two changes never overlap, and that is named. B is made up as a composite with a flat cavern-air track and waits on Dermot's eye; nothing is filed yet.
