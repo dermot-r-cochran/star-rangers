@@ -42,7 +42,7 @@ eleventyComputed:
 {% if entry.data.category == "Locations" and entry.data.galaxy == galaxy and entry.data.system == system %}
 <a class="codex-card" href="/star-rangers{{ entry.url }}">
 {% if entry.data.image %}
-<img class="codex-card__thumb" src="/star-rangers/images/lore/{{ entry.data.image }}" alt="{{ entry.data.image_alt | default(entry.data.title) }}" />
+<img class="codex-card__thumb" src="/star-rangers/images/{{ entry.data.image | loreImageRel }}" alt="{{ entry.data.image_alt | default(entry.data.title) }}" />
 {% endif %}
 <p class="codex-card__category">{{ entry.data.locationType | default("Location") }}</p>
 <h3 class="codex-card__title">{{ entry.data.title }}</h3>
@@ -70,7 +70,7 @@ eleventyComputed:
 {% for entry in unplaced %}
 <a class="codex-card" href="/star-rangers{{ entry.url }}">
 {% if entry.data.image %}
-<img class="codex-card__thumb" src="/star-rangers/images/lore/{{ entry.data.image }}" alt="{{ entry.data.image_alt | default(entry.data.title) }}" />
+<img class="codex-card__thumb" src="/star-rangers/images/{{ entry.data.image | loreImageRel }}" alt="{{ entry.data.image_alt | default(entry.data.title) }}" />
 {% endif %}
 <p class="codex-card__category">{{ entry.data.locationType | default("Location") }}</p>
 <h3 class="codex-card__title">{{ entry.data.title }}</h3>
