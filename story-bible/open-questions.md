@@ -159,6 +159,20 @@ section.
 
 ---
 
+## *Patience First*: the published facts its season must land on — raised by Dermot 4 December 2026 (*"Add that to open-questions.md as a watch item"*) — a WATCH ITEM, nothing to decide; the mystery stays shut until its own season (*"Keep it shut until its own season"*, same day)
+
+Asked whether the *Patience First* terminus is a loose end, the answer was no: the record marks it as a sealed absence (Sen's *Marked Absences*), no chapter owes it (`thread-completion-2026-11-27.md`), and the founding arc closes on an open question that has grown larger and been paid for on the page (the charter's permanent line for all six, the Survey Corps letter of 2723). But some of the outcome is already published, and whenever that season is written it has to land on what the pages already say:
+
+- **Found in 2732 UCSD, crew alive** (`src/timeline/2714-patience-first-departs.md`, `src/lore/eden-space-habitat.md`, `src/codex/marked-absences.md`).
+- **Found by entities "not human, not Krenyi, and not mechanical — and who had been waiting for someone to arrive"** (`src/lore/eden-space-habitat.md`, its last paragraph).
+- **The full account is classified, and the public record says so**, a seal acknowledged as a seal (*Marked Absences*).
+- **Six crew on a ship departing Eden in 2714**, on Pitch's model, which had been confirmed only as far as the corridor's crossing point (the timeline entry's canon facts).
+- **Pages that point at 2732 and say nothing of it**: Adaeze Okafor's (*"says nothing of what she learned in 2732"*), the charter's line for all six as Kilbride reads it (S00E03C02), and the Survey Corps letter to the six families (S00E07C02), which promised no recovery and ruled none out.
+
+Not on the record, and not to be assumed before that season: where the terminus is, who did the finding, whether or when the crew came back to the Solar System, and what the families heard. A guess that any return would come back through the Eden Passage was raised in the same conversation and deliberately left unrecorded as canon. Check this list before any page touches *Patience First*, and before that season's treatment.
+
+---
+
 ## Work, residence and photographers in the 29th century — `intake-2026-12-03-work-and-residence.md`, 3 December 2026 — three choices RULED 3 December 2026, as recommended
 
 Raised during the *Four Seconds* clip run (a crowd "as if mesmerised"): his words *"not everyone needs to a worker"*, *"people do need to earn their place if not already a resident"*, *"There is space for everyone but … not always"* in the habitat of first choice, and *"Are there photographers in the 29th century?"* Ten points settled by precedent (Fable); the three below put to him.
