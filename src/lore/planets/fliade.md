@@ -27,6 +27,8 @@ Most survey verdicts that matter arrive too late to be of any use. Fliade's arri
 
 **Fliade** is a rocky terrestrial world orbiting far enough from its star to sit well below Earth-like temperatures across nearly all of its surface. Its equatorial band is the most hospitable ground on the planet and reaches cool temperate conditions at the peak of its season. Even there, snowfall is ordinary and standing water freezes for long stretches of the year. The poles are permanently glaciated and support no surface-dwelling life worth the name. A visitor who judged the planet from orbit, or from a season on the equatorial plain, would file it as marginal.
 
+Fliade is close to Earth in size, and its surface gravity is close to Earth's standard. Its size is part of why the planet is still warm inside. A world much smaller would long since have lost the internal heat that warms its caverns. A human party needs no adjustment for weight there: the survey party of 2831 to 2835 UCSD dressed for the cold, and not for the gravity.
+
 The judgement would be wrong by most of the biosphere. **Fliade's life is underground.** Cavern systems honeycomb the crust on a scale the surface gives no hint of, warmed by geothermal activity and fed by subterranean rivers, and they hold self-contained ecosystems that evolved largely independent of the conditions above them. The surface is not where the planet failed to be habitable. It is the roof.
 
 ## Below the Roof

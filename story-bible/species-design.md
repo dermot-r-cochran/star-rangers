@@ -978,6 +978,11 @@ above; nothing from the world, because the world is not on record.
    physical cost is proposed and small: a boneless body at human-station
    gravity tires in the lower tier, and a Cerebraun working long at a surface
    rests the body on it, which a human reads as slumping and should not.
+   **Ruled 4 December 2026** (Dermot, verbatim *"As recommended for both"*,
+   choosing to rule this proposal as it stands, over station layouts by
+   species, which he did not take). It is now on `cerebraun.md`, with the
+   gravity a Cerebraun would choose marked unestablished beside their air.
+   Stations have no gravity sections by species; none is to be assumed.
 
 8. **What the biology made them good at, and the job that followed
    (derived).** Holding a correct position and an unresolved one at once
