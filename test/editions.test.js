@@ -349,6 +349,10 @@ test("aliasesOf inverts the ALIASES map: every parked alias of a domain, sorted,
   assert.deepEqual(aliasesOf("starquest.site"), ["star-rangers.site", "starquest.online"]);
   assert.deepEqual(aliasesOf("https://www.fianilchruinne.com/"), [
     "fian-ilchruinne.com",
+    "fian-ilchruinne.net",
+    "fian-ilchruinne.online",
+    "fian-ilchruinne.site",
+    "fian-ilchruinne.space",
     "fianilchruinne.net",
     "fianilchruinne.online",
     "fianilchruinne.site",
