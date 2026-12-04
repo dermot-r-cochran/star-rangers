@@ -1,0 +1,3 @@
+### Added
+
+- **A design for the second mathematical regime** (`story-bible/regime-design.md`, the 4 December intake, `story-bible-summary.md`, `CLAUDE.md`, 2026-12-04, Fable design, Opus check). Dermot allowed a multivalued partial logic (*"allow multivalued partial logic"*), which amends the morning's two-valued point. The regime has truth-value gaps but no gluts, unrestricted comprehension without extensionality or choice, and potential infinity only. Conseleme's floor is restated as non-contradiction, singleness, soundness, permanence and a shared core of connectives. One claim about the continuum was withdrawn as unverified. Story bible only: nothing in `src/` changes.
