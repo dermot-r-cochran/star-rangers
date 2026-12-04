@@ -1,0 +1,3 @@
+### Changed
+
+- **sciencefiction.site now names fianilchruinne.com as canonical** (`lib/editions.js`, `test/editions.test.js`, `story-bible/domain-strategy-and-duplicate-content.md`, `story-bible/open-questions.md`, 2026-12-04, Opus). The general-tier edition carries nearly every page the canonical site does, and Search Console (report of 30 Nov) had indexed 3 of its pages and left 672 as "Discovered - currently not indexed". With `ranksAt: "fianilchruinne.com"` every page there takes a cross-domain canonical and its sitemap goes empty, so IndexNow submits nothing for it; readers sent to the domain still get the general-tier view. Dermot reopened point 3 of the 25 November critic read and chose option (c) ("Yes, go with (c)").

@@ -364,3 +364,13 @@ test("aliasesOf inverts the ALIASES map: every parked alias of a domain, sorted,
     assert.ok(aliasesOf(ALIASES[alias]).includes(alias), `${alias} missing from aliasesOf(${ALIASES[alias]})`);
   }
 });
+
+test("sciencefiction.site ranks at fianilchruinne.com (Dermot, 2026-12-04) and every other edition outside the Fellowship ranks at itself", () => {
+  const { editionForDomain } = require("../lib/editions");
+  assert.equal(editionForDomain("sciencefiction.site").ranksAt, "fianilchruinne.com");
+  assert.equal(editionForDomain("fianilchruinne.com").ranksAt || "", "");
+  for (const host of ["church-space.site", "starquest.site", "undercover-pets.com"]) {
+    assert.equal(editionForDomain(host).ranksAt || "", "", `${host} should rank at itself`);
+  }
+  assert.doesNotThrow(() => validateEditions({ audioDir: path.join(REPO, "src", "audio"), cssDir: path.join(REPO, "src", "css"), heroDir: HERO_DIR }));
+});
