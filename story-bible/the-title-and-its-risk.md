@@ -229,7 +229,7 @@ week's vetting kept converging on:
   existed to keep the September title test unbiased, and the umbrella
   has no pending test.
   **PURCHASED, 3 August 2026:** `fianilchruinne.com` is registered and
-  resolving (to 31.22.4.67 as of purchase day). Later the same day the
+  resolving (to its cPanel host as of purchase day). Later the same day the
   full protective fleet followed: **fian-ilchruinne.com** (the
   hyphenated settled spelling — resolving), plus
   **fianilchruinne .site / .space / .online / .net** (registered per
