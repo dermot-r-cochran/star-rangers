@@ -213,8 +213,10 @@ Finished prose in the story-bible waiting for a slot; each stays out of
   entered as his and held at *consistent with*; merged 1 December 2026
   at his *"Yes, as recommended"*, readings as drafted (#2266,
   `intake-2026-12-01-s15e07c02.md`). C01 is untouched.
-- [ ] **Elvira's dream** (`scene-draft-elviras-dream.md`) — at the causeway,
-  after Aldera's arrival; slot unfixed, five readings flagged.
+- [x] **Elvira's dream** (`scene-draft-elviras-dream.md`) — at the causeway,
+  after Aldera's arrival. Slotted 13 October 2026 as S01E02C00 *A Working
+  That Worked*, before the failed ritual at the causeway ruins; published.
+  (This line still read "slot unfixed" until 4 December 2026.)
 - [ ] ***One Warmth in the Room*** (`scene-draft-one-warmth-in-the-room.md`) —
   Suvra Kel and Sen; after Suvra Kel's entry into service.
 - [ ] **The Tír na nÓg expulsion parting**
