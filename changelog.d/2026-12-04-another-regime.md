@@ -1,3 +1,0 @@
-### Changed
-
-- **A cycle may be set under a different Metawright** (`story-bible/intake-2026-12-04-another-regime.md`, `story-bible-summary.md`, `open-questions.md`, `cascade-structure-and-limits.md`, `CLAUDE.md`, 2026-12-04, Opus). Dermot chose to allow a cycle set wholly in a very different mathematical regime, as a new metacycle (*"Option 1, as recommended"*). The mathematical regime becomes the meta-category above the formcluster. Nothing crosses between such a cycle and the first cycle's record, which still names no second regime, so nothing in `src/` changes. What the other regime's mathematics is stays open, and is Fable's to design.

@@ -1,3 +1,0 @@
-### Added
-
-- **The light out of the wall clip filed on S12E01C04** (2026-12-04, at Dermot's *"Yes, file it"* on the playing clip). `the-light-out-of-the-wall.mp4` shows the amber going out of the near wall and the light gathering in the middle of the ring. It is registered in `lib/videos.js` with its poster, and tagged in its metadata as a composite with generated material: a Grok take that asked for the change backwards, reversed in post so it ends on the filed still, with a flat cavern-air track. Its named flaw, the wall going out before the light gathers, is recorded in `story-bible/video-prompts.md` under the entry.
