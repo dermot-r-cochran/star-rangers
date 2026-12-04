@@ -5,12 +5,12 @@
     including the root font-size, which a body-level attribute could not reach.
     Always emitted, since every edition record resolves a mode: "story" is a
     real value with no rules of its own rather than an absent one. -#}
-<html lang="{{ site.language | default('en') }}" data-presentation="{{ edition.presentation }}">
+<html lang="{{ site.language | default('en') }}" data-presentation="{{ edition.presentation }}" data-presentation-modes="{{ presentationModeIds | join(' ') }}">
 <head>
   <meta charset="UTF-8" />
   {#- READER'S PRESENTATION MODE, RESTORED BEFORE FIRST PAINT.
 
-      This has to be inline and blocking. src/js/presentation.js is deferred,
+      This has to be blocking. src/js/presentation.js is deferred,
       like every other script here, and a deferred script cannot do this job:
       the page would paint in the edition's own mode and then jump to the
       reader's when the type size changed under it. A visible reflow on every
@@ -24,17 +24,16 @@
       The key is duplicated in presentation.js and noted there. The valid list
       comes from lib/editions.js via .eleventy.js so the two cannot drift; an
       unrecognised stored value (a retired mode, a hand-edited key) is ignored
-      rather than applied, since applying it would select no CSS at all. -#}
-  <script>
-    (function () {
-      try {
-        var stored = window.localStorage.getItem("fi:presentation-mode");
-        if (stored && {{ presentationModeIds | dump | safe }}.indexOf(stored) !== -1) {
-          document.documentElement.setAttribute("data-presentation", stored);
-        }
-      } catch (err) { /* storage unavailable - keep the edition's mode */ }
-    })();
-  </script>
+      rather than applied, since applying it would select no CSS at all. The
+      list reaches the script as data-presentation-modes on <html>.
+
+      A same-origin file with no `defer`, not an inline script: the cPanel
+      editions' Content-Security-Policy (src/static/.htaccess) allows scripts
+      from 'self' only, and blocked the inline version on every page until
+      2026-12-04. A plain <script src> in <head> blocks parsing exactly as the
+      inline one did. Keep inline executable scripts out of this file;
+      test/no-inline-scripts.test.js checks it. -#}
+  <script src="/star-rangers/js/presentation-early.js?v={{ build.assetVersion }}"></script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="{{ description | default(site.description) }}" />
   {#- What this domain is serving; also at /version.txt. See src/_data/build.js. -#}
