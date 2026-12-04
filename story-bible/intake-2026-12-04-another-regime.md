@@ -33,12 +33,25 @@
 His words: *"A different set of fundamental axioms"*. Four options were put to him: (1) same logic, different foundations; (2) a different logic, with truth still one; (3) non-classical truth values; (4) record the line only. He chose **option 1** (*"Option 1, as recommended"*).
 
 6. **The other regime differs at its fundamental axioms, not only in what can be reached from shared ones.** Its axioms of number, set and infinity differ from this regime's. Examples of the kind of difference allowed, none of them chosen yet: no actual infinity, the axiom of choice denied, or a question left open here settled the other way.
-7. **The logic is the same.** Truth there has two values and means what it means here, so *truth is absolute* holds in that metacycle as in this one. No regime has non-classical truth values (option 3 was refused because it breaks the core theme).
-8. **Conseleme's floor is consistency plus the shared logic.** This is what *any* mathematics must satisfy. It is authorial canon in the story bible, because no page in `src/` says what the floor is, and none changes now.
+7. *(Amended below: the logic may be partial.)* **The logic is the same.** Truth there has two values and means what it means here, so *truth is absolute* holds in that metacycle as in this one. No regime has non-classical truth values (option 3 was refused because it breaks the core theme).
+8. *(Replaced below, by `regime-design.md`.)* **Conseleme's floor is consistency plus the shared logic.** This is what *any* mathematics must satisfy. It is authorial canon in the story bible, because no page in `src/` says what the floor is, and none changes now.
+
+## Later again: a multivalued partial logic
+
+His words: *"Start the design and allow multivalued partial logic"*. This **amends points 7 and 8** above. The logic may have truth-value gaps: some statements have no value, but nothing is ever both true and false. Opus's reading, given to Fable with the brief: a gap is an absence of truth, never truth relative to anything, so *truth is absolute* still holds. The reason point 7 gave for refusing option 3 is superseded. Option 3 had meant gluts or graded truth, and those stay refused.
+
+Fable designed the regime and Opus checked it. The design is in `regime-design.md`:
+- a strong three-valued partial logic;
+- unrestricted comprehension without extensionality or choice;
+- potential infinity only;
+- arithmetic that is settled wherever its conditions are total.
+
+`regime-design.md` also restates Conseleme's floor for every regime, replacing point 8: non-contradiction, singleness, soundness, permanence, and a shared core of connectives where statements have values. Bivalence is this record's own Metawright's axiom, not part of the floor. Opus withdrew one of Fable's claims, that the size of the continuum has no value, as unverified. The design's four open choices were settled on the recommendation, his to overrule.
 
 ## Left open
 
-- Which axioms the other regime actually has, within the bounds of points 6 to 8, and which Metawright settles it. That is world-building design, so it is Fable's (`CLAUDE.md`, *Which model does which work*), with Opus checking anything computed.
+- Which Metawright settles the other regime, and any native name for the gap. The design is in `regime-design.md` and waits on a cycle for these.
+- Whether the continuum's size has a value there (withdrawn as unverified in `regime-design.md`). That is world-building design, so it is Fable's (`CLAUDE.md`, *Which model does which work*), with Opus checking anything computed.
 - Any cycle, thread or chapter set there, and its name.
 - Where such a cycle's pages would live on the site. The engine has no cycle registry, and nothing is built until a cycle needs it.
 
