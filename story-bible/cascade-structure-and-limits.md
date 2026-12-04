@@ -835,6 +835,10 @@ where it is — Codex, overlay, or marked absence.
    different physics. Only across Metawrights, and the record holds no named
    second regime. The furthest the device reaches and the least usable, since
    a proof carried between regimes arrives as an assertion.
+   Since 4 December 2026 (`intake-2026-12-04-another-regime.md`) such a
+   story may be a whole cycle set under the other Metawright, as a new
+   metacycle, with nothing crossing to this record. Inside this record
+   the dilemma is still structure only.
 
 **What has actually come up.** Four dilemmas are recorded in the intakes, all
 small and all in-cluster: the Photographic Beings figure against a dark hall
