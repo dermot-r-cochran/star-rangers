@@ -5812,13 +5812,13 @@ stamped on 30 August 2026". The two unpicked options are closed.
 
 ## The burnt-out leader direction — raised 26 August 2026
 
-`intake-2026-08-26.md` records the direction verbatim (rejecting the
-corrupt-politician trope; the burnt-out leader claimed as ground Dermot
-identifies with) with a canon survey showing the corpus already holds it. The
+`intake-2026-08-26.md` records the direction (rejecting the
+corrupt-politician trope; the burnt-out leader claimed as ground the story
+may write from inside) with a canon survey showing the corpus already holds it. The
 theme section is in `ideas.md`; a distilled line proposed into
 `life-lessons.md`. Three readings await his confirmation:
 
-- ~~**"can identity with"** read as a typo for *can identify with*.~~ —
+- ~~**A typo in the original wording** read as the obvious word.~~ —
   **confirmed, settled by Fable 19 Oct 2026, his to overrule**: a typo reading, mechanical, with no other
   plausible expansion.
 - ~~**The rejection's scope** read as a *trope* rejection (corruption never
@@ -5829,7 +5829,7 @@ theme section is in `ideas.md`; a distilled line proposed into
   engine of a leader or major figure; minor corruption in minor or supporting
   characters permitted as texture. Both qualifiers load-bearing; recorded in
   full in `intake-2026-08-26.md`.
-- ~~**"I can identify with"** read as licensing interiority — burnt-out
+- ~~**The identification** read as licensing interiority — burnt-out
   leadership writable from inside as a POV position, generalised per
   `life-lessons.md`'s rule (the structure enters the work, the circumstances
   don't).~~ — **confirmed, settled by Fable 19 Oct 2026, his to overrule**: it rests on `life-lessons.md`'s

@@ -520,8 +520,8 @@ carries the application the journal deliberately doesn't spell out.
 
 ## The Burnt-Out Leader, Not the Corrupt Politician — Dermot's direction, 26 August 2026
 
-Dermot's direction, as given: **rejecting the trope of the corrupt politician
-but I can identify with the burnt out leader.** Captured verbatim with canon
+Dermot's direction, in short: **reject the trope of the corrupt politician;
+the burnt-out leader is a figure the story may write from inside.** Recorded with canon
 check and flagged readings in `intake-2026-08-26.md`; readings await his
 confirmation, the survey below stands either way.
 
@@ -570,7 +570,7 @@ restating it:
 (Thorne, the administrator) or at historical distance (the
 Administrator-Supreme); nobody yet carries burnout as a *lived arc* — the
 noticing, the delegation, the recovery or the laying-down. That arc is where
-"I can identify with" points, and it connects to Mentorship and The Older Hero
+the licence for interiority points, and it connects to Mentorship and The Older Hero
 above: the interesting story is not the leader failing but the leader
 noticing the depletion and deciding what to do about it, with laying an
 office down well available as a form of heroism rather than a defeat.
