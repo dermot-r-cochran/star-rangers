@@ -1,0 +1,3 @@
+### Added
+
+- **Fliade's gravity and the Cerebraun at human gravity** (`src/lore/planets/fliade.md`, `src/lore/cerebraun.md`, `story-bible/species-design.md`, `story-bible/intake-2026-12-04-gravity.md`, 2026-12-04, Opus). Fliade's surface gravity is now stated as close to Earth's standard, which fits a world that has kept enough interior heat to warm its caverns, and the survey party needed no adjustment for weight. The Cerebraun page now says their boneless lower tier tires at human gravity and they rest the body on it, which humans misread as slumping; the gravity they would choose is marked unestablished. Both are extensions, at Dermot's "As recommended for both".
