@@ -46,7 +46,7 @@ Fable designed the regime and Opus checked it. The design is in `regime-design.m
 - potential infinity only;
 - arithmetic that is settled wherever its conditions are total.
 
-`regime-design.md` also restates Conseleme's floor for every regime, replacing point 8: non-contradiction, singleness, soundness, permanence, and a shared core of connectives where statements have values. Bivalence is this record's own Metawright's axiom, not part of the floor. Opus withdrew one of Fable's claims, that the size of the continuum has no value, as unverified. The design's four open choices were settled on the recommendation, his to overrule.
+`regime-design.md` also restates Conseleme's floor for every regime, replacing point 8: non-contradiction, singleness, soundness, permanence, and a shared core of connectives where statements have values. Bivalence is this record's own Metawright's axiom, not part of the floor. Opus withdrew one of Fable's claims, that the size of the continuum has no value, as unverified. The design's four choices were settled on the recommendation and confirmed by him on 5 December 2026 (*"As recommended"*).
 
 ## Left open
 
