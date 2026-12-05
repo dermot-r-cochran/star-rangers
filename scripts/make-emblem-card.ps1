@@ -45,7 +45,7 @@
 [CmdletBinding()]
 param(
   [string]$Page,
-  [ValidateSet('sphere','dome','figure','chevron','rings','lagrange','fold','sundial','triad','shield','vanes')]
+  [ValidateSet('sphere','dome','figure','chevron','rings','lagrange','fold','sundial','triad','shield','vanes','closure')]
   [string]$Device = 'rings',
   [string]$Tint = '#141A26',
   [string]$Accent = '#9FB6CE',
@@ -71,6 +71,7 @@ Device vocabulary (all line-drawn, all deterministic):
   triad     three nested arcs       -> classifications, comparisons, eras
   shield    a plain shield outline  -> corps, safety, certification
   vanes     vanes over a band       -> the Verdani apron; a people with no figure to draw
+  closure   equal dots, arcs between -> the UCSD mark: no master clock, a loop that closes
 '@
   exit 0
 }
@@ -143,6 +144,20 @@ function Draw-Device($g, [string]$Kind, $Pen, [single]$Cx, [single]$Cy, [single]
                    $g.DrawLine($Pen, $Cx+[Math]::Cos($rad)*$R*0.82, $Cy+[Math]::Sin($rad)*$R*0.82,
                                      $Cx+[Math]::Cos($rad)*$R, $Cy+[Math]::Sin($rad)*$R) }
                  $g.DrawLine($Pen, $Cx, $Cy, $Cx+$R*0.55, $Cy-$R*0.45) }
+    'closure'  { # The UCSD mark (Dermot's pick, 5 Dec 2026): nine equal clocks, none
+                 # master and nothing at the centre, joined by courier runs into one loop
+                 # that closes (Count and Calibration: No Master Clock; Reduction and
+                 # Closure). Nine is decorative, not a count the record gives. Heavier
+                 # than the line-drawn devices on purpose, since it is a mark: arc width
+                 # 0.153 R, dot radius 0.09 R, a 17.5-degree gap at each dot.
+                 $n = 9; $step = 360.0 / $n; $gapDeg = 17.5
+                 $arcPen = New-Object System.Drawing.Pen($Pen.Color, [single]($R * 0.153))
+                 $dot = New-Object System.Drawing.SolidBrush($Pen.Color); $dr = $R * 0.09
+                 for ($i = 0; $i -lt $n; $i++) {
+                   $a0 = -90 + $i * $step
+                   $g.DrawArc($arcPen, [single]($Cx-$R), [single]($Cy-$R), [single]($R*2), [single]($R*2), [single]($a0 + $gapDeg/2), [single]($step - $gapDeg))
+                   $rad = [Math]::PI * $a0 / 180
+                   $g.FillEllipse($dot, [single]($Cx + [Math]::Cos($rad)*$R - $dr), [single]($Cy + [Math]::Sin($rad)*$R - $dr), [single]($dr*2), [single]($dr*2)) } }
     'triad'    { foreach ($f in 1.0, 0.72, 0.44) { $r = $R*$f
                    $g.DrawArc($Pen, $Cx-$r, $Cy-$r, $r*2, $r*2, 200, 140) } }
     'vanes'    { # The Verdani apron (species-design.md, RULED A, 19 Nov 2026): a low
