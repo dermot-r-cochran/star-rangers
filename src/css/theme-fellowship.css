@@ -2149,6 +2149,15 @@ a:focus {
 .plates__link:focus-visible .plates__title {
   text-decoration: underline;
 }
+/* The in-story credit under a plate (lib/image-credits.js): who in the
+   record took the picture. Outside the plate's own link, since a link may
+   not sit inside another. */
+.plates__credit {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
 
 .season-portraits {
   margin: var(--spacing-xl) 0;
