@@ -7,7 +7,7 @@ era: "2826-onward"
 summary: "The council of Meridian's Long Shelf reef-city petitions to be consulted on the Sentinel, the first such request from outside the Hegemony. Its analysts' comparison finds resemblance and establishes nothing further."
 tags: [meridian, long-shelf, cerebraun-hegemony, sentinel, halyx-system, sohrel, sixth-course, tavesh]
 image: "chapters/s03e01c03.jpg"
-image_alt: "A close view along a bare pale desk top in a dim room: on the left stands a low rounded block of dark matte ceramic with one seam and one small pale indicator, and set into its top a small pale stone disc beside a shallow well of clear liquid, faint rings spreading on its surface. Nothing else is on the desk, and the walls behind are out of focus."
+image_alt: "A close, low view of a rounded block of dark matte ceramic on a pale desk, lit from one side: one seam runs down its face with a thin line of light in it, and set into its top are a small pale stone disc and a shallow well of clear liquid, rings spreading across its surface. Its long shadow falls across the desk, and the dim violet wall behind is out of focus."
 ---
 
 <article class="lore-entry">

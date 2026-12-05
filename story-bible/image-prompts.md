@@ -3330,6 +3330,14 @@ The prompts of record are in `story-bible/images.md` § 64, with the references 
 
 Dermot's *"Yes please fix"* to the points of `images.md` § 64. The record of the round is `images.md` § 64, *Fixes, 16 November 2026*. **Tool** throughout: Gemini, `gemini-3.1-flash-image`, through `scripts/image-edit.js`, 2K; chapter edits at 16:9, heroes at 3:2. Every kept take was finished at strength 1 by `scripts/photo-finish.py`.
 
+### chapters/s03e01c03.jpg — replaced 5 December 2026
+- **Kind:** a fresh generation with references (composition fail under the 5 December ruling)
+- **Source:** the old filed `chapters/s03e01c03.jpg` and `chapters/s03e01c04.jpg`, as references for the instrument.
+- **Run:** `scripts/image-edit.js`, round 1, three takes. Filed: take 1, at 1600 px, finish strength 1, tagged generated.
+- **Prompt (filed):**
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape. A close, low still life made by a careful archive photographer: the camera is a hand's height above a pale matte desk top and very close to one small object, which fills the left-centre of the frame, about half the frame's height, placed on the left third. The object is the same translation instrument shown in the reference images: a low rounded block of dark matte grey ceramic the size of two fists, with one honest vertical seam, one small steady pale indicator on its side, and set into its top a small pale stone disc beside a shallow round well of clear liquid. The point of sharpest focus is the liquid in the well: a few faint concentric rings spreading across its surface, as if the stone had just been struck once. Light: one soft raking light from the right, low and from a concealed source with no fitting visible, so the ceramic shows a gentle gradient from lit to shadow, the seam catches a thin line of light, the rings in the liquid catch small highlights, and the block throws a long soft shadow across the desk toward the left. The desk surface shows fine real texture and faint honest marks of use, kept and clean. Background: the dim office of the Administrator-Voice aboard Halyx Relay Station, 2828 UCSD, far out of focus, a deep muted slate-violet with one darker soft vertical shape, nothing recognisable, plenty of quiet dark space on the right side of the frame balancing the object. Shallow depth of field on the object only, real lens character, fine film-like grain, slightly imperfect, a real photograph and not a render. Nothing else on the desk. No people, no body, no limb, no hand, no animal. No text, letters, numerals, screens, glow, lamps, cables, buttons, dials, rust, grime or dust.
+
 ### chapters/s03e01c03.jpg — fixed 16 November 2026
 - **Kind:** an edit of the filed frame
 - **Source:** the filed `s03e01c03.jpg` only.
