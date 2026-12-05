@@ -1,3 +1,0 @@
-### Added
-
-- **A design for a third mathematical regime** (`story-bible/regime-design-third.md`, `story-bible/intake-2026-12-05-third-regime.md`, `story-bible-summary.md`, `CLAUDE.md`, 2026-12-05, Fable design, checked by Opus). Dermot chose a ratio scheme for division by zero (*"A ratio scheme, perhaps as a third mathematical regime"*). The regime has two-valued logic, numbers as ratios with total division, one unsigned point at infinity, one null ratio (0 : 0) that is a number and never a truth value, and finite sets only. It passes Conseleme's floor. Its four choices were settled on the recommendation, his to overrule. Story bible only.
