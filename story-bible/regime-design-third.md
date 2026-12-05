@@ -2,7 +2,7 @@
 
 Unpublished authorial note, the sibling of `regime-design.md`. It holds the design of a **third mathematical regime**: the axioms settled by a Metawright that is neither this record's nor the second regime's, for a cycle that may one day be set wholly inside it, as a new metacycle (`intake-2026-12-05-third-regime.md`).
 
-**Status.** Designed by Fable on 5 December 2026, at Dermot's *"A ratio scheme, perhaps as a third mathematical regime"*. Checked by Opus the same day (*How it was checked*). The four choices at the end were settled on the recommendation, none being a genuine dilemma, and each is his to overrule.
+**Status.** Designed by Fable on 5 December 2026, at Dermot's *"A ratio scheme, perhaps as a third mathematical regime"*. Checked by Opus the same day (*How it was checked*). The four choices at the end were settled on the recommendation, then confirmed by him on 5 December 2026 (*"Yes, as recommended"*).
 
 **Scope.** Nothing here reaches `src/`. The first cycle's record names no second regime and no third, has never met a different arithmetic, and holds no observation of one. Nothing crosses between a cycle set in this regime and the first cycle's record, or between this regime and the second. A regime is never a place anyone goes. This is structure for a future metacycle and nothing more.
 
@@ -217,9 +217,9 @@ The arithmetic in this file stands. A finite check is still not a proof, as said
 - That finite-set surreal numbers are exactly the ratios with a power of 2 below.
 - The exact proof strength of the regime's axioms.
 
-## Choices settled on the recommendation (his to overrule)
+## Choices confirmed by Dermot
 
-None is a genuine dilemma, so each was settled on the recommendation under his standing rule, and each stands unless he overrules it.
+Settled on the recommendation, then confirmed by him on 5 December 2026 (*"Yes, as recommended"*).
 
 1. **A third regime, or a part of the second.** His word was *"perhaps"*.
    - **A. A third regime, under a third Metawright (recommended).** The reasons are in *What makes it a third regime*.
