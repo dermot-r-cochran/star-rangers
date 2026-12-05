@@ -49,7 +49,14 @@ Two things that make the line land where it does:
 
 And in every tier: **say what you did.** A session that drafts narrative, changes canon, or touches a live domain's configuration reports it plainly, so nothing lands by default because nobody noticed it.
 
-**A process repeated three times is a candidate skill or artifact** (Dermot, 2026-12-05, verbatim: *"As a general rule any process that we have already repeated three or more times should be considered as a possible skill or artifact"*). When a session notices that it is doing a piece of work the same way for at least the third time, it offers him the choice of a skill under `.claude/skills/` (the workflow, its bounds and its checks, with any check script under `scripts/`), an artifact, both, or neither. It names the earlier instances, and it builds nothing before he chooses. The first case was the `regime-design` skill and `scripts/regime-check.py`, after four rounds of regime work on 4 and 5 December 2026.
+**A process repeated three times is a candidate skill or artifact** (Dermot, 2026-12-05, verbatim: *"As a general rule any process that we have already repeated three or more times should be considered as a possible skill or artifact"*). When a session notices that it is doing a piece of work the same way for at least the third time, it offers him the choice of a skill under `.claude/skills/` (the workflow, its bounds and its checks, with any check script under `scripts/`), an artifact, both, or neither. It names the earlier instances, and it builds nothing before he chooses. The first case was the `regime-design` skill and `scripts/regime-check.py`, after four rounds of regime work on 4 and 5 December 2026. **The house standard for a skill built under it** (his *"As recommended"*, the same day). The general craft of writing a skill is the `skill-creator` skill's. What this repository adds:
+- the skill opens with its bounds: what it may and may not assert, by the tiers above;
+- it says which model does which step;
+- where it makes computed claims, it comes with a check script under `scripts/`, and each check is shown to fail on a planted error before it is trusted;
+- his words are recorded verbatim;
+- it lands through an ordinary PR.
+
+A meta-skill for designing skills waits for the rule of three to apply to skill design itself. When a third skill or agent definition is built (after `mechanical` and `regime-design`), the session checks whether it repeated these steps and, if so, offers him one.
 
 ### Which model does which work
 
