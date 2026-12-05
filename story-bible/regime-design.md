@@ -2,7 +2,7 @@
 
 Unpublished authorial note, a sibling of `species-design.md`, `language-design.md` and the other `-design` notes. It holds the design of a **mathematical regime** other than this record's: the axioms settled by a different Metawright, for a cycle that may one day be set wholly inside it, as a new metacycle (`intake-2026-12-04-another-regime.md`).
 
-**Status.** Designed by Fable and checked by Opus on 4 December 2026, at Dermot's *"Start the design and allow multivalued partial logic"*. The four open choices at the end were settled on the recommendation, under his standing rule that only a genuine dilemma goes to him. He may overrule any of them.
+**Status.** Designed by Fable and checked by Opus on 4 December 2026, at Dermot's *"Start the design and allow multivalued partial logic"*. The four choices at the end were settled on the recommendation, then confirmed by him on 5 December 2026 (*"As recommended"*).
 
 **Scope.** Nothing here reaches `src/`. The first cycle's record still names no second regime, has never met a different arithmetic, and holds no observation of one. This is structure for a future metacycle and nothing more.
 
@@ -99,7 +99,9 @@ Checked by hand against the standard results. Nothing was machine-verified.
 - **Russell set, universal set and complements.** Verified in the least fixed point: the Russell set's self-membership is gapped, the universal set contains itself, and membership in the union of a set and its complement is gapped wherever the condition is.
 - **Corrected: the continuum.** Fable's draft said there is *no ascending tower of infinities* and that the size of the continuum compared with the numbers has *no value*. Neither is verified. Diagonalisation still gives a new settled real against any settled list, so a Cantor-style result survives for settled objects. Whether the size comparison taken over the whole universe has a value depends on which correspondences are grounded, and that has not been worked out. The claim is withdrawn as a theorem. It may be kept as a design aim, to be settled only if a cycle needs it.
 
-## Choices settled on the recommendation (his to overrule)
+## Choices confirmed by Dermot
+
+Settled on the recommendation on 4 December 2026, then confirmed by him on 5 December 2026, verbatim: *"As recommended"*.
 
 1. **What *multivalued* means: two values and a gap.**
    - Not taken: a determinate "depth of grounding" carried as a second datum.
