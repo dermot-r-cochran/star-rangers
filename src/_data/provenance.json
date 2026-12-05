@@ -589,6 +589,7 @@
     {"path":"src/images/glossary/tafs.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/telearch.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/the-seanad-draw.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
+    {"path":"src/images/glossary/ucsd.jpg","source":"card","tool":"scripts/make-emblem-card.ps1","note":"Emblem card with the UCSD mark (closure device), chosen by the author, 5 Dec 2026.","tagged":true,"iptc":"digitalCreation","updated":"2026-12-05"},
     {"path":"src/images/glossary/uncommissioned.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/unfounded.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/universe-fertility-index-ufi.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},

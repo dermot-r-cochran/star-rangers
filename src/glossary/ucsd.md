@@ -10,8 +10,8 @@ plain: "UCSD is the calendar most records in this story use, the way we use date
 related:
   - "Concordant"
 tags: [timekeeping, ucsd, concord, records, undercover-pets.com]
-image: "lore/universal-cosmic-stardate.jpg"
-image_alt: "Six identical low sealed housings in a row across a clean, pale, seamless room, each on its own pedestal, with a faint violet glow in a small window on top of each"
+image: "glossary/ucsd.jpg"
+image_alt: "Designed emblem card on a deep slate ground with a faint scatter of stars: the category Timekeeping in spaced capitals at the top; at the centre, in muted gold within a soft glow, a ring of nine equal dots joined by short arcs into one closed loop, with nothing at its centre; below a short rule, the title Universal Concord Standard Date (UCSD) in pale serif capitals, and under it the Union Irish name Dáta Caighdeánach Uilíoch an Chomhréitigh."
 ---
 
 **Universal Concord Standard Date (UCSD)** is the civil dating standard of [the Solar System Concord](/star-rangers/lore/solar-system-concord/): the shared spine that dates in the public record convert to, whatever notation they were first written in.
