@@ -1,0 +1,3 @@
+### Changed
+
+- **The membrane is a formtype** (`src/glossary/formtype.md`, `src/lore/post-eleven-dimensional-manifold.md`, 2026-12-05, Opus, on Dermot's rulings the same day). Both changes clarify what the pages already implied. The idea that a coherent universe occupies one bounded seat in the Common Manifold is now named as a formtype, the seat beside the arena. Each actual membrane is a local instance, as DNA is of biological life, and the membrane is not a fact of the mathematical regime. The manifold page adds that no universe is without a membrane: a protouniverse has its edge from its founding, and a seed that never coheres never became a universe.
