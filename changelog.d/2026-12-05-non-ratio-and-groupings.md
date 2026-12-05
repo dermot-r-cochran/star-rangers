@@ -1,0 +1,3 @@
+### Added
+
+- **The third regime's non-ratio numbers, and a note on groupings of Metawrights** (`story-bible/regime-design-third.md`, `story-bible/regime-groupings.md`, `story-bible/intake-2026-12-05-non-ratio-and-groupings.md`, `CLAUDE.md`, `story-bible-summary.md`, `open-questions.md`, 2026-12-05, Fable design, checked by Opus). Magnitudes come in layers: ratios, exact roots, and approaches held as finite rules, with an optional plane layer from Dermot's example of complex pairs. Each keeps one ∞ and one ⊥. The groupings note recommends none finer than Conseleme's floor. Four choices stand on the recommendation, one of them (the absence of kinship among Metawrights: marked, not asserted) settled by Opus. Story bible only.

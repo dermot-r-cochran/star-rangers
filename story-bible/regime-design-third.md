@@ -2,7 +2,7 @@
 
 Unpublished authorial note, the sibling of `regime-design.md`. It holds the design of a **third mathematical regime**: the axioms settled by a Metawright that is neither this record's nor the second regime's, for a cycle that may one day be set wholly inside it, as a new metacycle (`intake-2026-12-05-third-regime.md`).
 
-**Status.** Designed by Fable on 5 December 2026, at Dermot's *"A ratio scheme, perhaps as a third mathematical regime"*. Checked by Opus the same day (*How it was checked*). The four choices at the end were settled on the recommendation, then confirmed by him on 5 December 2026 (*"Yes, as recommended"*).
+**Status.** Designed by Fable on 5 December 2026, at Dermot's *"A ratio scheme, perhaps as a third mathematical regime"*. Checked by Opus the same day (*How it was checked*). The four choices at the end were settled on the recommendation, then confirmed by him on 5 December 2026 (*"Yes, as recommended"*). The section *Magnitudes that are not ratios* was added later the same day. Opus checked its computed claims the same day; its choices stand on the recommendation, his to overrule (`regime-groupings.md` and the 5 December intake list them).
 
 **Scope.** Nothing here reaches `src/`. The first cycle's record names no second regime and no third, has never met a different arithmetic, and holds no observation of one. Nothing crosses between a cycle set in this regime and the first cycle's record, or between this regime and the second. A regime is never a place anyone goes. This is structure for a future metacycle and nothing more.
 
@@ -158,7 +158,7 @@ Only what the arithmetic needs is fixed.
 - Two infinities added do not give infinity.
 - There is one infinity and it is unsigned. There is no tower of infinite sizes, because there are no infinite sets to have sizes.
 - No theorem that needs a completed infinite set is available: no power set of the numbers, no well-ordering of a continuum, no paradoxical decomposition.
-- The diagonal of a unit square is still not a ratio. That is a theorem of finite counting and holds as it does here. How this regime treats such magnitudes is left open below.
+- The diagonal of a unit square is still not a ratio. That is a theorem of finite counting and holds as it does here. It is a root, a further kind of exact number (*Magnitudes that are not ratios*).
 
 **Not taken.** Other real schemes for division by zero were shown to Dermot before he chose. They are noted so that a later session does not mix them in.
 - *The projective line without ⊥.* It leaves ∞ + ∞ and 0 · ∞ without a value. That is the second regime's kind of answer.
@@ -166,6 +166,178 @@ Only what the arithmetic needs is fixed.
 - *Transreal arithmetic.* It has two signed infinities and one further element. This regime's ∞ is unsigned.
 - *Meadows.* They set /0 = 0. Then there is no infinity at all.
 - *Surreal numbers.* They keep every field law and never divide by zero, and they need completed infinite sets. With finite sets only, the surreal construction yields the ratios whose second member is a power of 2, as recalled and not re-proved.
+
+## Magnitudes that are not ratios
+
+Designed by Fable on 5 December 2026, at Dermot's *"Draft the non-ratio numbers"* and his example of the same day, *"The ratios could be composed of two pairs of complex numbers or even a triad, just for example"* (`intake-2026-12-05-non-ratio-and-groupings.md`). The computed claims are listed under *What Opus is asked to check* and have not yet been checked by Opus. The two choices at the end stand on the recommendation unless Dermot overrules.
+
+The confirmed regime above is the base and is unchanged. Everything in this section is a layer on top of it.
+
+One idea carries the section: **a ratio is a pair of wholes, and the layers differ only in what a whole may be**. The rule of identity, the three operations and laws 1 to 12 are the same at every layer. There is still exactly one ∞ and exactly one ⊥.
+
+### Why the layers add no new improper number
+
+Take any collection of *wholes* that can be added and multiplied as the integers can, in which a product is 0 only when one of its factors is 0. Form pairs (a : b) of wholes, with the identity rule of *Number*: two pairs are the same when non-zero wholes s and t give sa = tc and sb = td.
+
+- A pair with b ≠ 0 is a proper number.
+- Every pair (a : 0) with a ≠ 0 is the same number as (1 : 0). Take s = 1 and t = a.
+- (0 : 0) is the same as nothing else.
+
+So the pairs fall into the same three kinds, with the same single ∞ and the same single ⊥. The condition on products matters. Where two non-zero wholes can multiply to 0, the improper numbers multiply (see *Not taken* below).
+
+### The three layers of the line
+
+A **magnitude** is anything that has a place on the line of proper ratios. That means it is less than, the same as, or greater than each proper ratio. There are three ways to give one. Each is a finite object.
+
+**1. A ratio.** As above. Identity is found by reducing to lowest terms.
+
+**2. A root.** A *root* is given by an equation and a count: a polynomial with integer coefficients that cannot be factored, and a natural number k that picks the k-th of its solutions on the line, counted from the least. The name is provisional and ours.
+
+- The diagonal of a unit square is the root (x² − 2, second). It is written √2.
+- Every proper ratio a/b is the root (bx − a, first).
+- How many solutions a polynomial has on the line, and which of them lies between two given ratios, are found by a finite calculation on the coefficients (Sturm's method, as recalled). So whether a root is below, at or above a given ratio is decidable.
+- The sum, product, negative and reciprocal of roots are roots, and each is found by a finite calculation. Example: √2 + √3 is the root (x⁴ − 10x² + 1, fourth), and it lies between 3 and 4.
+- Identity of roots is decidable. Example: (√2 + √3) − √3 and √2 reduce to the same equation and the same count.
+- On the roots, every field law holds and the order behaves as on the ratios. In our terms the roots are the real algebraic numbers.
+- A *root number* is a pair (α : β) of roots under the identity rule. By the argument above the root numbers are the roots, ∞ and ⊥. Laws 1 to 12 hold for them.
+
+**3. An approach.** An *approach* is a finite rule that returns, for each natural number n, a proper ratio r(n), such that any two of its outputs r(m) and r(n) differ by at most 2⁻ᵐ + 2⁻ⁿ. The name is provisional and ours.
+
+- A rule is a finite list of instructions, so it is a finite object and may be a member of a finite set. Running it for a given number of steps is finite counting.
+- The circumference of a circle of unit diameter is an approach. So is the base of the natural logarithm. Neither is a root (Lindemann and Hermite, as recalled and not re-proved).
+- Every root is also given by an approach, by halving the interval that holds it.
+- **Same magnitude.** Two approaches r and s give the same magnitude exactly when |r(n) − s(n)| ≤ 2 · 2⁻ⁿ for every n. This is written r ≈ s.
+- **Less than.** r < s exactly when some n has r(n) + 2 · 2⁻ⁿ < s(n).
+- **Sum.** (r + s)(n) = r(n + 1) + s(n + 1).
+- **Product.** (r · s)(n) = r(n + k) · s(n + k), where k is the least number with 2ᵏ ≥ |r(0)| + |s(0)| + 4.
+- There is no set of all the outputs of an approach and no set of all approaches equal to a given one. The regime speaks of the rule and of the relation ≈, never of a class. A magnitude is not a completed cut and not a completed sequence.
+
+### Truth and finding come apart at the third layer
+
+This is the point of the design, and the place most easily got wrong.
+
+- "The rule r is an approach", "r ≈ s" and "r < s" each quantify over every natural number. The confirmed design makes every such statement true or false by the logic itself. None is gapped, because nothing here is.
+- For ratios and roots, the true answer is also *found* by a finite calculation.
+- For approaches there is no finite calculation that finds the answer in every case. That is a theorem about rules, and it is the same theorem there as here, because it is a statement of finite counting (the halting theorem, as recalled).
+- So r ≈ s is settled and is not always decidable. "Not decidable" is a fact about what calculation can reach. It is not a third status for the statement. It is not the second regime's gap, and it is not ⊥.
+- The order is one-sided for calculation. If r < s is true, running both rules will show it at some n. If r ≈ s is true, no run of any length shows it, and only a proof does.
+
+**Division is still total.** A *magnitude number* is a pair (r : s) of approaches under the identity rule, with ≈ in place of sameness of wholes. By the argument above the magnitude numbers are the proper magnitudes, ∞ and ⊥.
+
+- /(r : s) is (s : r), as always. Nothing is refused.
+- Which of the three kinds a given pair is, is true or false and is not always decidable.
+- A worked case. Take any program. Let r(n) be 0 if the program has not halted within n steps, and 2⁻ʰ if it halted at step h ≤ n. Then r is an approach. It is the magnitude 0 exactly when the program never halts. So /r is ∞ if the program never halts and the proper ratio 2ʰ if it halts at step h. /r has exactly one of those values. No single calculation says which for every program.
+- The base design said that a careful worker tests whether x is proper by one multiplication, 0x = 0. For ratios and roots that test is still a finite calculation. For approaches it is a statement to be proved.
+
+The terms convention of *The logic* applies unchanged. A rule is not a term for a magnitude until it has been proved to be an approach.
+
+### What differs from our real numbers
+
+- A bounded, rising rule of ratios need not close on any approach. In our mathematics every bounded rising sequence has a limit, and the proof uses a completed set. Here some rule-given sequences have no limiting approach (Specker's sequence, as recalled and not re-proved).
+- Nobody there says how many magnitudes there are. There is no set of them to have a size.
+- No rule lists exactly the approaches, because being an approach is not decidable. Given any rule that lists approaches, a new approach differing from each can be built from it.
+- Every operation above is itself a rule on rules. So what can be computed about magnitudes there should be what our computable analysis computes. That correspondence is expected and has not been verified.
+- The exact strength of the regime's axioms for proving facts about roots and approaches has not been worked out.
+
+### The plane layer (his example: pairs of complex numbers)
+
+His example is read as follows. A *plane number* is a pair (a, b) of line magnitudes, written a + bi, with (a, b) · (c, d) = (ac − bd, ad + bc). A ratio of two plane numbers is then two pairs, which is his *"two pairs of complex numbers"*.
+
+- A product of plane numbers is 0 only when a factor is 0. So the argument above applies: the ratios of plane numbers are the proper plane numbers, one ∞ and one ⊥. They are the same ∞ and ⊥ as on the line.
+- A ratio of two proper plane numbers is a plane number again. So this layer is a wider choice of wholes and nothing stranger. It is the same move as the root layer, taken in a second direction.
+- Taken over the ratios alone, it gives the *Gaussian ratios* a + bi with a and b proper ratios. Laws 1 to 12 hold for them. They contain i and do not contain √2.
+- So the plane layer complements the root and approach layers and does not replace them. The full system is the plane numbers whose two members are roots (the *plane roots*) or approaches.
+- The equation x · x = −1 has exactly two solutions among the plane numbers, i and −i. /i = −i.
+- The equation /x = x still has exactly three solutions: 1, −1 and ⊥.
+- Every polynomial equation with plane-root coefficients, other than a constant one, has a solution among the plane roots (the fundamental theorem of algebra for algebraic numbers, as recalled and not re-proved).
+- **Order.** Less than is true only between proper line magnitudes, as before. The round order R holds only among line magnitudes and ∞. A plane number off the line is on neither. The plane numbers with ∞ form a sphere and not a circle.
+
+### Square roots
+
+**On the line, √ is a description and not an operation.** The reciprocal is total because it is an operation on pairs: it swaps the two members. It was never "the y with xy = 1", which fails for 0, ∞ and ⊥. The square root has no such operation on pairs. "The y with y · y = x" is a description, and by the terms convention a description is a term only when exactly one thing is proved to satisfy it.
+
+- For a proper x greater than 0 there are two such y. The convention picks the one greater than 0.
+- For x = 0 the only such y is 0.
+- For x = ∞ the only such y is ∞. So √∞ = ∞.
+- For x = ⊥ the only such y is ⊥. So √⊥ = ⊥.
+- For a proper x less than 0 there is no such y on the line. "Some line number squares to −1" is a plain false statement. "√(−1)" is then not a term at all, so no term fails to denote.
+- **Not taken:** setting √(−1) = ⊥. The confirmed design says ⊥ does not mean undefined. And ⊥ · ⊥ = ⊥, which is not −1, so the equation would be false.
+
+**In the plane, √ is total.** For a proper plane number z = a + bi, the *principal root* is the y with y · y = z whose first member is greater than 0, or whose first member is 0 and whose second is not less than 0. With m for the root of a² + b², it is √((m + a)/2) + i√((m − a)/2), with the second part negated when b is less than 0. So √(−1) = i. Also √∞ = ∞ and √⊥ = ⊥.
+
+- The principal root of a plane root is a plane root, found by finite calculation.
+- The principal root of a plane number given by approaches is one definite number. No single rule finds it for every input, because the choice of sign turns on whether b is 0 or less than 0. This is the same parting of truth and finding as for the reciprocal.
+
+### Geometry (his example: a triad)
+
+A triad is read as the three members of a point or a line in the plane, not as a new kind of number. Triads cannot be multiplied in any natural way, so they are geometry and not arithmetic.
+
+A **point** is a triad (a : b : c) of line wholes, and a **line** is a triad [l : m : n]. Two triads are the same when non-zero wholes scale one into the other. A point with c ≠ 0 is the ordinary point (a/c, b/c). A point (a : b : 0) other than the null triad is a *point at infinity*, one for each direction, and the direction's slope is the number (b : a). The **null triad** is (0 : 0 : 0). A point lies on a line when neither is null and la + mb + nc = 0. The join of two points and the meet of two lines are given by one formula (the cross product), and both are total, as division is. Two different lines always meet: parallel lines meet at a point at infinity. Two different points always have a join. The join of a point with itself, and the meet of a line with itself, is the null triad, which absorbs as ⊥ does. The slope of the join of two ordinary points is the ratio (difference of heights : difference of positions). It is ∞ for an upright line and ⊥ for two identical points. A line is a condition on points and never a set of them. The diagonal of a unit square has a length there, the root √2, and so does every length that straightedge and compasses reach. The length of a curve is in general an approach: the circumference of a circle is one, and it is not a root. Distances and angles beyond this are not designed.
+
+### The other readings of a triad
+
+- **Three coefficients naming a solution of a quadratic equation.** This is a root of degree 2, so it is inside layer 2. It is not enough alone: √2 + √3 solves no quadratic equation with integer coefficients, since x⁴ − 10x² + 1 does not factor.
+- **A ratio whose wholes have three members each.** If the three-member wholes multiply as the roots of a cubic do, for example the wholes built on the cube root of 2, they are roots and are inside layer 2. If they multiply member by member, two non-zero wholes can multiply to 0. Each member is then separately proper, ∞ or ⊥, which gives 27 patterns, 26 of them not wholly proper. That breaks "one ∞ and one ⊥", so it is **not taken**.
+
+### Against Conseleme's floor
+
+Nothing in this section touches the logic, so the five points hold as before. The one point that needs saying is singleness. An approach's identity with another is one fact, true or false, and is indexed to no observer and to no proof. That some such facts cannot be found by calculation is a limit on finding, which the floor does not mention.
+
+### What a cycle set there would show (structure only)
+
+- A worker asks two questions of a quantity, and keeps them apart: what kind it is, and whether its kind can be calculated.
+- A length along a straight construction is exact. A length along a curve is a rule for getting closer.
+- "These two are the same" is said of approaches only with a proof. A long run of agreement is evidence and is graded as evidence.
+- Two lines always meet, and the question is only where.
+
+### Choices for Dermot
+
+Each stands on the recommendation unless he overrules.
+
+1. **The plane layer.** His example of pairs of complex numbers.
+   - **A. Taken as a layer above the line (recommended).** Number in the widest sense is then a ratio of plane numbers. √ is total there and √(−1) = i.
+   - B. The line only. The plane numbers are then something a native could define and are not part of what *number* means there. √ stays a description.
+2. **The triad.**
+   - **A. Points and lines of the plane, with total join and meet and a null triad (recommended).** It gives the regime its geometry in the regime's own manner.
+   - B. No geometry designed yet. The triad is left as the quadratic reading only, which layer 2 already contains.
+
+### Settled by Fable
+
+- Three layers on the line: ratio, root, approach. Roots are taken as well as approaches, because they keep exact, decidable identity for the diagonal and its kin.
+- An approach is a finite rule with the stated bound. The modulus 2⁻ⁿ and the sum and product rules are one workable choice among equivalent ones.
+- Identity and order of approaches are true or false, and not always decidable.
+- √ on the line is a description. √(−1) is not ⊥.
+- The reading of *"two pairs of complex numbers"* as a ratio of two plane numbers, and so as a wider choice of wholes.
+- Member-by-member triples are not taken.
+- The provisional names *magnitude*, *root*, *approach*, *plane number*, *principal root* and *null triad*. All are ours and not a native's.
+
+### What Opus is asked to check
+
+Fable checked the following with `/tmp/claude-0/s/256900481689/scratchpad/check_non_ratio.py` (standard library only, 39 checks, all passing). A check on a finite sample is not a proof.
+
+1. Over the wholes a + b√2: every pair is proper, ∞ or ⊥; the operations do not depend on the pair chosen (4,000 cases); laws 1 to 12 hold on all 2,197 triples of a 13-number sample that includes √2, 1/√2, ∞ and ⊥.
+2. In that sample x · x = 2 has exactly two solutions; x · x = ∞ only ∞; x · x = ⊥ only ⊥; x · x = −1 none.
+3. Over the Gaussian ratios: the same three kinds; laws 1 to 12 on all 1,728 triples of a 12-number sample; x · x = −1 has exactly i and −i; /x = x has exactly 1, −1 and ⊥; /i = −i; x + 1 = x has exactly ∞ and ⊥; x · x = x has exactly 0, 1, ∞ and ⊥.
+4. No Gaussian ratio squares to i. By hand: (a + bi)² = i needs a² = b² and 2ab = 1, so a² = 1/2.
+5. x² − 2 has two solutions on the line and one between 1 and 2. x⁴ − 10x² + 1 has four, one between 3 and 4 and none above 4. √2 + √3 satisfies it exactly. It has no factor of lower degree with integer coefficients.
+6. (√2 + √3) − √3 = √2. (√2 · √3)² = 6. 2(1/√2)² − 1 = 0. With φ for (x² − x − 1, second): φ² = φ + 1 and /φ = φ − 1.
+7. The ratios 1, 3/2, 7/5, 17/12 and 41/29 each have |p² − 2q²| = 1.
+8. Four rules (Newton and halving for √2, a Machin series for the circumference, the factorial series for the base of the natural logarithm) meet the approach bound for m, n < 40. The two √2 rules satisfy ≈ for n < 60. The sum rule and the product rule give approaches, and √2 · √2 ≈ 2.
+9. The halting rule is an approach whether or not the program halts, and is the magnitude 0 exactly when it does not.
+10. Join and meet by cross product do not depend on scaling, are incident with both arguments, and are null exactly when the two are the same or one is null (5,000 cases). The lines y = 0 and y = 1 meet at a point at infinity. Slope is ∞ for an upright line and ⊥ for identical points.
+11. Member-by-member triples give 27 patterns of kind.
+12. The principal-root formula squares back to z with first member not less than 0, and gives i for −1 (floating point, 400 cases, an illustration only).
+
+**Reasoned by hand and not computed.** The three-kinds argument for any wholes without zero divisors. The bound 2 · 2⁻ⁿ in ≈ (if both rules are within 2⁻ⁿ of one magnitude, their outputs differ by at most twice that). The product rule's shift k.
+
+**Not verified, and marked as such above.**
+- That sums and products of roots are always roots, with decidable identity, in a regime with finite sets only. It is standard for the real algebraic numbers in our mathematics. Its proof inside this regime's axioms has not been checked.
+- Sturm's method as the way the count is found.
+- That the circumference and the base of the natural logarithm are not roots (Lindemann, Hermite).
+- Specker's sequence, and that it can be stated and proved in this regime.
+- That ≈ is transitive, which is standard (Bishop's treatment of the constructive reals, as recalled).
+- The fundamental theorem of algebra for plane roots, and that the principal root of a plane root is always a plane root.
+- That no single rule computes the principal root or the reciprocal for every approach.
 
 ## Against Conseleme's floor
 
@@ -247,7 +419,7 @@ These are routine and were not put to him.
 ## Left open
 
 - Which Metawright settles this regime, and any native name for ∞, for ⊥ or for the round order.
-- How magnitudes that are not ratios are handled: by approximation without end, or by some further kind of number. A geometry there would need this settled. It is Fable's to design, with Opus checking anything computed.
+- Distances, angles and the rest of a geometry beyond points, lines, join and meet (*Magnitudes that are not ratios*, designed 5 December 2026).
 - The exact strength of the regime's axioms of counting.
-- Whether the second and third regimes are related in the lineage above the regime level. Nothing in the rulings groups regimes, and none is assumed.
+- Whether the second and third regimes are related in the lineage above the regime level. Nothing in the rulings groups regimes, and none is assumed. The question is weighed in `regime-groupings.md`, whose recommendation is that there is no such lineage.
 - Any cycle, thread or chapter set there, and its name.
