@@ -1,3 +1,0 @@
-### Added
-
-- **Trapunto, a second named archecluster of Wholecloth** (`src/lore/trapunto-archecluster.md`, 2026-12-05, design by Fable, physics checked by Opus). Known by report only. Its Archewright's possibility space admits one pattern of seven forces with fixed signs: gravity as ours, outweighed between bodies by a long-range push on ordinary matter, a short-range hold that gathers matter into bodies, and a second light only a hidden matter sees. Worlds keep their distance, orbits are rosettes, and only the hidden matter gathers by gravity. Its source account is the Codex entry *The Raised Work, as Taught*, by the same analyst as *The Cloth, as Taught*. Wholecloth gains one sentence naming it. Emblem card from the start.
