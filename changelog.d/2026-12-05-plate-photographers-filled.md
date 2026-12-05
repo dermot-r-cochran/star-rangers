@@ -1,0 +1,3 @@
+### Added
+
+- **The plates' remaining photographers are named** (`lib/image-credits.js`, `story-bible/images.md`, 2026-12-05, Opus). At Dermot's *"Plate photographers not yet on the record; in-story historical photographers are allowed"*, 11 of the 13 plates that said the record does not name the photographer now name one: four existing characters (Gráinne Ní Chathail aboard a Currach ark, Tissadelle Shepherd, Oriane Kessel, Elvira), the Federation survey probe at Cirrane, and two devised takers with no page of their own, the Currach Fleet hull-watch keeper Muireann Ní Fhaoláin and the Communion chaplain Matthias Ardel, recorded in the story bible. The Sentinel and Keeps-A-Hand-On-It stay blank, since any taker would contradict their pages.
