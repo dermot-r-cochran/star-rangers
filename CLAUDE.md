@@ -49,6 +49,8 @@ Two things that make the line land where it does:
 
 And in every tier: **say what you did.** A session that drafts narrative, changes canon, or touches a live domain's configuration reports it plainly, so nothing lands by default because nobody noticed it.
 
+**A process repeated three times is a candidate skill or artifact** (Dermot, 2026-12-05, verbatim: *"As a general rule any process that we have already repeated three or more times should be considered as a possible skill or artifact"*). When a session notices that it is doing a piece of work the same way for at least the third time, it offers him the choice of a skill under `.claude/skills/` (the workflow, its bounds and its checks, with any check script under `scripts/`), an artifact, both, or neither. It names the earlier instances, and it builds nothing before he chooses. The first case was the `regime-design` skill and `scripts/regime-check.py`, after four rounds of regime work on 4 and 5 December 2026.
+
 ### Which model does which work
 
 Dermot's direction, 2026-10-11: the delegation line above is also the model line. Fable's quota is the one he runs out of; Opus's he does not.
@@ -117,6 +119,7 @@ node scripts/link-glossary-terms.js     # report every glossary and lore entry's
 .\scripts\make-placeholder-card.ps1          # PORTRAIT/ILLUSTRATION PENDING cards, stamped so the image queue counts them as unfinished
 .\scripts\image-file.ps1                     # files a generated/downloaded image into the right src/images/ subdir at the right size and stages it on a branch
 python scripts/photo-finish.py --measure src/images/lore/x.jpg   # a generated image's tones and grain beside Dermot's own photographs (scripts/photo-profile.json); import-image.ps1 runs the finish itself, -Finish 0 for cards and plates
+python scripts/regime-check.py           # re-checks the computed claims of the mathematical regimes in story-bible/regime-design*.md (stdlib; `--list` for sections); used by the regime-design skill, never a gate (5 Dec 2026)
 python scripts/set-readouts.py IN.png OUT.png --box X,Y,W,H --text 03:10:01   # sets exact digits on a generated frame's blank readout panels, a stroke font the script draws, so a still never asks a generator for numerals (13 Nov 2026)
 python scripts/set-readouts.py video TAKE.mp4 OUT.mp4 --box X,Y,W,H --start 03:59:52 --track   # the same, frame by frame on a clip, the reading advancing with running time; --track fails a take whose panel creeps (19 Nov 2026); `--stabilise --crop 20,11` holds a take whose camera crept
 ```
