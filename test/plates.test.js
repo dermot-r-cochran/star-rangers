@@ -40,3 +40,36 @@ test("a plate may name a body image with its own alt", () => {
 test("an edition with no selection has none, and there is no fallback", () => {
   assert.deepEqual(platesFor("no-such-edition"), []);
 });
+
+const { creditFor, IMAGE_CREDITS } = require("../lib/image-credits.js");
+
+test("a credit links its taker only when the build carries the page", () => {
+  IMAGE_CREDITS["test/x.jpg"] = { by: "a", name: "A" };
+  try {
+    assert.deepEqual(creditFor("test/x.jpg", new Set(["/characters/a/"])),
+      { text: "Photographed by", name: "A", url: "/star-rangers/characters/a/" });
+    assert.deepEqual(creditFor("test/x.jpg", new Set()), { text: "Photographed by", name: "A" });
+  } finally {
+    delete IMAGE_CREDITS["test/x.jpg"];
+  }
+});
+
+test("an unnamed taker says so, and an uncredited picture carries nothing", () => {
+  IMAGE_CREDITS["test/y.jpg"] = { kind: "painted" };
+  try {
+    assert.deepEqual(creditFor("test/y.jpg"), { text: "Painter not in the record" });
+    assert.equal(creditFor("test/none.jpg"), null);
+  } finally {
+    delete IMAGE_CREDITS["test/y.jpg"];
+  }
+});
+
+test("a resolved plate carries its picture's credit", () => {
+  IMAGE_CREDITS["characters/a.jpg"] = { by: "b", name: "B" };
+  try {
+    const [p] = resolvePlates([{ page: "/characters/a/" }], { lore, characters, codex: [] });
+    assert.deepEqual(p.credit, { text: "Photographed by", name: "B", url: "/star-rangers/characters/b/" });
+  } finally {
+    delete IMAGE_CREDITS["characters/a.jpg"];
+  }
+});

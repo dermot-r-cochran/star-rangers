@@ -12,7 +12,7 @@ eleventyComputed:
 {% set platesShown = edition.id | editionPlates(collections.lore, collections.characters, collections.codex) %}
 <h1 class="page-title">Plates</h1>
 <p class="page-intro">
-  Pictures from the record, chosen for this edition. Each one opens the page it belongs to.
+  Pictures from the record, chosen for this edition, each under the name of whoever in the record took it. Each one opens the page it belongs to.
 </p>
 <ul class="plates" role="list">
 {%- for plate in platesShown %}
@@ -21,6 +21,11 @@ eleventyComputed:
       <img class="plates__image" src="{{ plate.src }}" alt="{{ plate.alt }}" loading="lazy" />
       <span class="plates__title">{{ plate.title }}</span>
     </a>
+    {%- if plate.credit %}
+    <p class="plates__credit">{{ plate.credit.text }}
+      {%- if plate.credit.url %} <a href="{{ plate.credit.url }}">{{ plate.credit.name }}</a>
+      {%- elif plate.credit.name %} {{ plate.credit.name }}{% endif %}</p>
+    {%- endif %}
   </li>
 {%- endfor %}
 </ul>

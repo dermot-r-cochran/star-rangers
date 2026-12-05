@@ -12,6 +12,15 @@
 // and a selection may not name a page twice, run past MAX_PLATES, or be keyed
 // by an edition id that does not exist.
 //
+// The in-story credits (lib/image-credits.js, since 2026-12-05) are checked
+// here too, since the Plates page is where they show: each names an image
+// that exists, a `by` that is a character page, a known `kind`, a name
+// whenever it names a page, and never the credited character's own portrait.
+// No credit on a picture src/_data/provenance.json lists as third-party (a
+// real person's or agency's work keeps its own credit: Dermot, 5 December
+// 2026, the James Webb image being the one such picture on a story page) or
+// as a card (a diagram or emblem nobody photographed).
+//
 // The template drops a plate whose page the build does not carry, so without
 // this check a bad entry would vanish from a live edition silently.
 //
@@ -27,6 +36,7 @@ const { getRelatedContentUrls, editionCarriesAllReference } = require("../lib/co
 const { isPlaceholderImage } = require("../lib/placeholder-marker");
 const { MAX_PLATES, PLATES } = require("../lib/plates");
 const { characterImageRel } = require("../lib/character-image");
+const { KINDS: CREDIT_KINDS, IMAGE_CREDITS } = require("../lib/image-credits");
 
 const REPO = path.join(__dirname, "..");
 const SRC = path.join(REPO, "src");
@@ -127,6 +137,27 @@ function main() {
     }
     console.log(`check-plates: ${id}: ${list.length} plate(s).`);
   }
+
+  const provenance = JSON.parse(fs.readFileSync(path.join(SRC, "_data", "provenance.json"), "utf8"));
+  const sourceOf = new Map(provenance.entries.map((e) => [e.path, e.source]));
+  for (const [image, credit] of Object.entries(IMAGE_CREDITS)) {
+    const where = `lib/image-credits.js: ${image}`;
+    const source = sourceOf.get(`src/images/${image}`);
+    if (source === "third-party" || source === "card") {
+      failures.push(`${where}: provenance.json lists it as ${source}; it takes no in-story credit.`);
+    }
+    if (!fs.existsSync(path.join(SRC, "images", image))) failures.push(`${where}: src/images/${image} does not exist.`);
+    if (credit.kind && !CREDIT_KINDS.includes(credit.kind)) failures.push(`${where}: kind "${credit.kind}" is not one of ${CREDIT_KINDS.join(", ")}.`);
+    if (credit.by && !credit.name) failures.push(`${where}: a credit that names a page needs a name to show where the edition does not carry it.`);
+    if (credit.by) {
+      const page = pages.get(`/characters/${credit.by}/`);
+      if (!page) failures.push(`${where}: by "${credit.by}" is not a page in src/characters/.`);
+      else if (page.data.image && characterImageRel(page.data.image) === image) {
+        failures.push(`${where}: ${credit.by} is credited with their own portrait.`);
+      }
+    }
+  }
+  console.log(`check-plates: ${Object.keys(IMAGE_CREDITS).length} in-story credit(s).`);
 
   if (failures.length) {
     console.error(`check-plates: ${failures.length} problem(s)\n  ` + failures.join("\n  "));
