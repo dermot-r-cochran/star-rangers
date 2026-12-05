@@ -64,6 +64,8 @@ This sharpens the operational warning accordingly. The three bands above are one
 
 **What a Worldwright does make, and what comes with it.** Creating the universe creates the membrane, because a membrane is what a universe occupies by virtue of being one. There is no second act in which a skin is fitted to a finished vessel. Note the consequence that follows: membrane-hood is **not** a Worldwright privilege. Derived universes receive no Worldwright and occupy membranes regardless, exactly as coherence-not-authorship predicts.
 
+**And no universe is without one.** That a coherent universe occupies one bounded membrane is itself a [formtype](/star-rangers/glossary/formtype/), the seat beside the arena, so membrane-hood arrives with coherence and not after it. A [protouniverse](/star-rangers/glossary/noogenic-protouniverse/) has an edge from its founding, while it is still forming. A seed that never coheres is not a universe without a membrane. It never became a universe at all.
+
 **And nothing can be moved.** If seating is an Upper Structure condition, then no Worldwright, Telearch or Universal Authority can shift its universe relative to another, closer or further, ever. Membrane proximity is something that **happens to** universes rather than something anyone does to them. That is the structural reason a boundary event is discovered rather than caused, and why the record has never once produced a party to hold responsible for one — not because the investigation failed, but because the category of responsible party does not apply at this tier.
 
 ## For a Reader Who Knows the Physics
