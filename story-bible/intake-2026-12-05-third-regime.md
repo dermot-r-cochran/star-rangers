@@ -1,6 +1,6 @@
 # Intake: a ratio scheme, perhaps as a third regime — 5 December 2026
 
-**Status.** His direction is recorded. The design made from it is `regime-design-third.md` (Fable's, checked by Opus the same day). Its four choices were settled on the recommendation, none being a genuine dilemma, and each is his to overrule.
+**Status.** His direction is recorded. The design made from it is `regime-design-third.md` (Fable's, checked by Opus the same day). Its four choices were settled on the recommendation and confirmed by him on 5 December 2026 (*"Yes, as recommended"*).
 
 ## His words
 
@@ -28,7 +28,7 @@ He was then offered two courses.
 ## Ruled
 
 1. **The ratio scheme is taken.** Division by zero is to have a value somewhere in the work's structure, by the scheme above.
-2. **It may be a third mathematical regime.** His word was *"perhaps"*, so whether it is a third regime or a part of the second is the first choice in `regime-design-third.md`, settled on the recommendation (a third regime) and his to overrule.
+2. **It may be a third mathematical regime.** His word was *"perhaps"*, so whether it is a third regime or a part of the second is the first choice in `regime-design-third.md`, settled on the recommendation (a third regime) and confirmed by him on 5 December 2026 (*"Yes, as recommended"*).
 
 Nothing else was ruled. The rulings of 4 December stand for any regime: nothing crosses, the first cycle's record is unchanged and names no other regime, the shared cosmic framework holds, and Conseleme's floor binds.
 
