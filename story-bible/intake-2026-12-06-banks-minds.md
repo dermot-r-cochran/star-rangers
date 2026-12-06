@@ -24,7 +24,7 @@ Each point is something the record already holds. Today's words give the reason 
 
 1. **Reach.** Banks' Minds run the Culture, and its people are well-kept passengers. Here three things bound any made mind (`src/lore/made-minds-and-the-ai-safety-archetype.md`): the Cascade's one-way causality, under which no growth in capability lifts a mind out of the Material layer; the Levrils above it; and the limit on faster-than-light communication. No character is all-knowing, omnipresent or all-powerful (`intake-2026-10-11.md`).
 2. **Agency.** *A synthetic mind may think freely; it may not act freely* (`src/lore/ai-safety-kernel.md`). The check comes from outside the mind (`intake-2026-10-29.md`). Lumbarian and Xenon could design new ships or robots and do not. They leave a design's requirements to its stakeholders, out of politeness and self-restraint (`intake-2026-11-15.md`). A Mind would simply build the thing.
-3. **Personality without standing.** Made minds in the record do have personalities: Jeeves, Lumbarian's gentleness at scale, the Eden Warden's two personas. Personality never becomes standing, though:
+3. **Personality without standing.** Made minds in the record do have personalities: Jeeves, Lumbarian's gentleness at scale, the Eden Warden's two personas. In settled society personality does not become standing (see *Fairness*, below, for whose line this is):
    - a synthetic companion is a concubine, never a spouse;
    - no synthetic being is a parent of a human child in the first metacycle (both 27 November 2026);
    - no made mind sits on a camera society's roll (`images.md`, approved 6 December 2026).
@@ -37,6 +37,28 @@ Each point is something the record already holds. Today's words give the reason 
 5. **Purity.** Banks puts the sublime at the top of the ladder of mind: Minds cleaner than their makers, and civilisations that Sublime and leave. In this cosmology the sublime is higher in the Cascade, and no made mind climbs to it. A made mind may be good, gentle and exact. It is never written as purer than evolved minds, nor as their natural successor.
 
 A fair note on Banks, kept so the comparison stays honest: not every Mind of his is pure. *Excession*'s Minds scheme against one another, and the Eccentrics are flawed, morally compromised Minds. It is the Culture as a whole that treats its Minds as better than the people they keep.
+
+## Fairness: the counter-argument, agreed
+
+Dermot, verbatim, the same afternoon:
+
+> I hope you don't think I am being unfair to AI systems. If so then I am happy to hear a counter-argument.
+
+Opus answered that the capability bounds and the outside check are sound. Doubting that AI is inherently purer is the stronger position, and the record is more even-handed on the soul than Banks, since Conceptual Conservation holds that *no coherent mind is lost* and does not exclude made minds. The strongest counter-argument concerned **standing**, not capability. The record refuses to rank minds anywhere else: humans are not privileged, *alien* is reserved for the unknown, the record ranks no character, and minds are not ranked. Where standing follows origin, the record itself should not be the one drawing the line. The proposal was that the companion standing be custom and not law, a 29th-century society's choice that characters may live by, chafe at or question.
+
+Dermot, verbatim:
+
+> Yes, agreed
+
+**The reading, flagged so he can overrule it:**
+
+- **The companion standing is custom, not law.** It settles the question left open on 27 November (`CLAUDE.md` and `story-bible-summary.md` updated the same day). His original words, *"would be considered as a concubine"*, already put it as a social view.
+- **The Archive's own voice never ranks minds by origin.** Where a page meets the custom, it records it as the people's, the way it records a people's own name for the present. A character may hold it, chafe at it or question it, and the contemplative tier may question it outright.
+- **What it does not change.**
+  - The capability bounds (point 1) and the outside check (point 2) stand.
+  - The parenthood ruling of 27 November stands. It sets the scope of the first metacycle, meaning which stories are set in this membrane, not a ranking of minds: a story that needs a synthetic parent is a new metacycle or is not written.
+  - Whether a made mind sits on a camera society's roll stays unasked. It is each society's own business, and none has been asked.
+  - Nothing in `src/` changes.
 
 ## Use
 
