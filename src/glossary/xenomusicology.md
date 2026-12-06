@@ -12,6 +12,7 @@ related:
   - "The Star Rangers Music Corps"
   - "Slipwave"
   - "The Star Rangers Academy"
+  - "Xenolinguistics"
 image: "glossary/xenomusicology.jpg"
 image_alt: "Designed emblem card on a dark slate ground: the category Institutions in spaced capitals at the top, a thin arc drawn above five small circles in a soft glow at the centre, and below a short rule the title Xenomusicology in pale serif capitals, with the line “How the peoples the Rangers meet understand music”"
 ---
