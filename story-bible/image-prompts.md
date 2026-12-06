@@ -6879,3 +6879,19 @@ Drawn, not generated (#2357). The Music Corps' file, so the corps family (§ 110
 ```powershell
 .\scripts\make-codex-cover.ps1 -TitleLines "HEARD ALONE" -Category "CULTURAL RECORD" -Subtitle "One Ovruhn keeping, followed by instrument" -Institution "Music Corps file; Survey Archive, Threshold Station" -Author "Renske Maalouf, Xenomusicology" -Stamp "RENDERED" -Motif rules -Accent "#7FBFB4" -Symbol sight -Out src\images\codex\heard-alone.jpg
 ```
+## 2026-12-06 — The two Slipwave singers' portraits (Opus, desktop)
+
+Prompts of record: `images.md` § 121, unchanged (#2362).
+
+### characters/linnea-oduya.jpg — filed 6 December 2026
+
+- **Type:** text-to-image generation.
+- **Tool:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only linnea-oduya,malati-deshmukh --variations 4`; take 2 of four, at Dermot's *"File both picks"*. Verdicts in `images.md` § 121.
+- **Retouch:** a second badge on the chest removed by a local clone heal (Pillow), no generator.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.
+
+### characters/malati-deshmukh.jpg — filed 6 December 2026
+
+- **Type:** text-to-image generation, same run as above; take 2 of four, at the same words.
+- **Retouch:** a bindi removed by a local clone heal (Pillow), no generator.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.

@@ -8,9 +8,8 @@ status: Active
 tags: [human, star-rangers, deputy, musician-specialization, music-corps, slipwave, ligeia, titan, anthem, music, culture]
 description: "A Deputy with the Music Corps' musician specialization, born on Ligeia Habitat, who sang the Star Rangers Anthem at cadet musters for two years before she learned whose it was, and who has sung with Slipwave's expanded ensemble since a posting in 2830 UCSD put her where Perrin Ashgrove serves."
 known_codex: [star-rangers-anthem]
-image: "glossary/slipwave.jpg"
-image_alt: "Designed emblem card on a warm brown-black ground: the category Culture in spaced capitals at the top, a thin arc drawn above five small circles in a soft glow at the centre, and below a short rule the title Slipwave in pale serif capitals, with the line “A three-person spacer-folk band”"
-image_caption: "Slipwave's card; the record holds no picture of Linnea Oduya yet"
+image: "linnea-oduya.jpg"
+image_alt: "Linnea Oduya, a tall young woman with warm brown skin and long fine black braids bound at the nape, in a dark plum-grey high-collared field uniform with a small tab at the collar, standing alone at the front of an empty hall of plain low grey benches and singing a held note, her eyes lowered and her right hand raised lightly beside her face; behind her the floor of the hall rises with the habitat's ring, so the far rows stand higher than the near ones under a long cove of cool light."
 ---
 
 Linnea Oduya sings with the expanded ensemble that plays as [Slipwave](/star-rangers/glossary/slipwave/). She serves in the Star Rangers as a [Deputy](/star-rangers/lore/star-rangers-command-hierarchy/) with the [Music Corps](/star-rangers/lore/star-rangers-music-corps/)' musician specialization, and she is one of the Rangers the Slipwave entry describes: posted where the band's founders happen to be. Since 2830 UCSD she has sung the verses [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/) once sang, beside [Perrin Ashgrove](/star-rangers/characters/perrin-ashgrove/)'s percussion and [Marlow Calloway](/star-rangers/characters/marlow-calloway/)'s strings, in the muster halls and dock common rooms the two of them have always played.
