@@ -229,7 +229,8 @@ const ARCS = [
     id: "lev-saunders", name: "Lev Saunders joins the Rangers when older", threads: ["undercover-pets"], seasons: [2],
     drivers: ["lev"],
     source: [GAPS, "Lev Saunders joins the Rangers when older — ruled 27 September"],
-    state: "reserved", stateEvidence: [GAPS, "waits on a thread reaching about 2837."],
+    state: "paid", stateEvidence: [GAPS, "Paid 28 November 2026 by S02E13C01 Not Carried (#2189): a Cadet at eighteen, in the late summer of 2837, with his corps unstated."],
+    closed: { chapter: "s02e13c01", evidence: [GAPS, "Paid 28 November 2026 by S02E13C01 Not Carried (#2189)"] },
     beats: [],
   },
   {
