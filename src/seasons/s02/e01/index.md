@@ -15,7 +15,7 @@ permalink: /seasons/s02/e01/
 
 <h1 class="page-title">Season 2 · Episode 1</h1>
 <p class="page-intro">
-  A case comes in that should have stayed with Eden's own detectives. Instead it leads to a supply line that runs between habitats, where no one habitat is in charge. That is exactly the kind of case Orbital Five-O was set up to solve.
+  A case comes in that should have stayed with Eden's own detectives. Instead it leads to a supply line that runs between habitats, where no one habitat is in charge. That is exactly the kind of case Orbital Five-O was set up to solve. But the first to read the form is Agent Barsik, a cat, upside down from the top of the records cabinet.
 </p>
 
 {% set seasonNumber = "2" %}
