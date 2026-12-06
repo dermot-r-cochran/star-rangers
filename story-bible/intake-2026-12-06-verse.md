@@ -84,3 +84,12 @@ Choices 1 and 3 are the two most worth his eye. The first assigns work between t
 - No page the note leans on is locked.
 - The *Quiet-Built* wording was judged a **clarification** and fixed in the same change: `xenomusicology.md` and `star-rangers-music-corps.md` now read *"The Krenyi, the Quiet-Built, take little interest in music at all"*, since `krenyi.md` uses *Quiet-Built* as a name for the whole people and the old wording read as a subset.
 - None of the PROPOSED items moves a published sentence, opens the Krenyi origin, the Carillon or the Sentinel, or gives anything a repeatable answer. The Ovruhn item (keepers made audible to one another) stays in the note as proposed and reaches no page without his word.
+
+## Ruled by Dermot, 6 December 2026
+
+Put to him as choices in the session; his answers, verbatim:
+
+- **Choice 1, whose work verse is:** *"Both, split (Recommended)"*. The xenomusicologist files the form; the Survey Corps xenolinguist renders the meaning and owns the error; no new school.
+- **Choice 3, the Krenyi:** *"Design nothing (Recommended)"*. The branch's file records the asking and the declining, and no Krenyi form is invented.
+
+Choices 2 and 4 to 8 stand on the recommendation, his to overrule.
