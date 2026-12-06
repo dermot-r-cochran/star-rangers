@@ -21,3 +21,13 @@ Dermot, verbatim:
 **What was added.** Two paragraphs at the end of *Social and Relational*, headed *Clear in what they intend, closed in why*, and one sentence in the `plain:` line. The paragraphs file the opacity as a fact about the observer and not as concealment, keep the declined elaboration as the mechanism, and name the usual error: supplying a human motive, which is mythification from the other side. They explain no motive; the mystery is kept, not closed.
 
 **Wording.** *"The most mysterious of all peoples"* is rendered as *"among the least understood"*, because the record ranks no people's minds (`what-the-record-refuses.md`); the page already calls them *"the strangest people in the record"*, which carries his superlative where the record has one. *"Very few truly understand"* is kept as *"Very few understand"*, without saying whether the few include other Krenyi.
+
+## Still is not bored
+
+Dermot, verbatim:
+
+> A human unfamiliar with Kyreni might almost assume that they are bored instead of quiet, but most Kyreni have learnt the correct microexpressions to look polite and subtly paying attention rather than bored or indifferent.
+
+**Drafted by Opus as an extension** of `src/lore/krenyi.md`: one paragraph, *Still is not bored, and most Krenyi have learned to show it*, in *Social and Relational* before *Urgency suspends the courtesy*.
+
+**How it sits with the page.** The page says the face leaks nothing *"not by discipline but by construction"*, and that the signals Krenyi pass to one another are *"pitched below what a human eye registers"*. The learned expressions are a third thing and contradict neither: deliberate, not leaked; pitched for a human eye, not for another Krenyi. The page's floor that the Quiet-Built *"use no social deception"* holds, because the expressions show an attention that is really being paid, never a feeling that is absent. *Most* and *almost* are kept from his words. No particular expression is listed, so the record does not fix a human face's repertoire onto them.
