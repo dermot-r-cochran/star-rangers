@@ -237,7 +237,7 @@ permalink: /start/
   </p>
   {%- if preludeFirst -%}
   <p class="thread-section__description">
-    The same season also keeps an <a href="/star-rangers{{ preludeFirst.url | replace(preludeFirst.fileSlug + "/", "") }}">Episode 0</a> of prequels: a household cat, three machines on a wrecked ship, a boundary analyst's three words. The <em>Next</em> link will not hand you these on this path. Read them after the station, when you know what they were before.
+    The same season also keeps an <a href="/star-rangers{{ preludeFirst.url | replace(preludeFirst.fileSlug + "/", "") }}">Episode 0</a> of prequels: a household cat, three machines on a wrecked ship, a boundary analyst's two words. The <em>Next</em> link will not hand you these on this path. Read them after the station, when you know what they were before.
   </p>
   {%- endif -%}
   {%- else -%}
