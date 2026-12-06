@@ -166,3 +166,69 @@ The first weekly flaw read of the rotation (S00–S01, then S02–S04, S05–S10
   - The twelve days of E04C01.
   - The seven weeks of E05C01.
 - **Throughout:** ranks, names and pronouns.
+
+## Weekly read, 6 December 2026 — S02–S04
+
+The second weekly flaw read of the rotation, on `origin/main` at `b7331893`. Three Opus readers read every chapter of S02, S03 and S04 in full, one season each, with the lore, glossary and character pages they lean on. They left out everything applied, ruled or left above, in `critic-read-2026-11-26-loose-ends.md`, in the seams intake and in the S02E10C01 intake of 3 December. Opus checked every finding against the text. Fable was at 19% of its weekly allowance and drafted the prose repairs.
+
+**Applied.**
+
+| # | Where | Before → after |
+|---|---|---|
+| 1 | `s03e02c04.md:100`, `src/start/index.md:240` | *"three words"* → *"two words"*. These are leftovers of the 30 November ruling on Syra's *Survives correction* (#2245). |
+| 2 | `s02e01c02.md:58` (Fable) | *"before leaving Eden"* → *"before leaving the bureau"*. He goes up Eden's own lift to the Chief Commissioner (`:42`, `:58`), and S02E01C03:94 has the form leave Eden only afterwards. |
+| 3 | `s02e03c03.md:87` (Fable) | *"by the evening shift"* → *"by the next day's evening shift"*. `:79` gives the specimen one full day in the laundry after the unloading. |
+| 4 | `s03e02c04.md:106` (Fable) | *"She folded the sheet once."* → *"She put the sheet under her arm."* The Survey floor's sheet is a record leaf, which is stiff (`src/glossary/record-leaf.md:18`). |
+| 5 | `s04e03c02.md:48` (Fable) | *"a folded leaf … opened it against the board"* → *"a leaf … laid it against the board"*. This is the same rule. Five-O's paper keeps its folds: `:116`, `s04e03c01.md:120` and `s04e07c01.md:59` are paper slips and printing, used deliberately (`record-leaf.md:32`). |
+
+**Put to him** (`open-questions.md`, *Clear (S04E05C01)*):
+- **The sixty-two clear days.** Under the stated rule, every day off a habitat's deck is clear, which is more than the figure the five files give *"between them"*. (a) is recommended: make *clear* the rest day the guidance owes, which `:91` already says, so that no number moves.
+- **The week's improvement**, as a proposal (below).
+
+**Dropped**, each on an in-story reading:
+- S03E07C01:60 *"two winters ago"*, meant loosely as about two years.
+- S04E07C01:59 *"since the winter it was opened"*. The task-force file could have been opened in the winter after the late-autumn handover.
+- S02E08C01:35 *"twice a competent adult"*, the second time being a boy of eight. This is the floor's joke in Nakamura's telling.
+- Readers' own drops: S02E10C01's night-before-day count, S02E02C01's *"again"*, Achebe's plait, S03's *"by report"*, S04E02's *"a month"*, and the E07 screen lines, which are the S02 motif paid off.
+
+**The improvement** (next-improvement, Opus, on the block).
+- **Good and must not move:**
+  - The refusal at the ramp, and *"But the tin had stopped at fourth"* (`s02e13c01.md:168`).
+  - S03's close on Sohrel's line (`s03e07c01.md:82` against `s03e01c01.md:62`).
+  - Tamura's statement of use (`s03e05c01.md:76`).
+  - The remarks line across three threads, with Barsik's second note (`s04e07c02.md:63`).
+  - HC-2290 left unresolved (`s04e02c01.md:101`).
+- **Lacking:** a route from the block's paper to the page that explains it. The paper-or-leaf line is ruled (`record-leaf.md:30-32`, #2220), but no chapter in S02–S04 shows the entry in its *From the Archive* block, and *"The object is not paper"* on the refusals page does not link it.
+- **The one improvement:** link that phrase to the entry, and add `related: "Record Leaf"` to S04E07C02. It is lore and front matter, not prose, so it is put to him as proposal (a), not applied.
+- **Runners-up:**
+  - The one lit face in the block, *"the glow of it on the man's face"* (`s02e01c02.md:34`). The 20 November read left it as possibly Eden's register.
+  - A page for Commissioner Anselm Duarte.
+
+**Found clean.**
+- **S02:**
+  - E01's six days and four stamps.
+  - E02's doors 14 and 15.
+  - E06's fourteen objects.
+  - E08's seventh morning.
+  - E09's twelve nights.
+  - E11's 108 loops and 2671 + 23.
+  - E12's lag series and six occurrences in nineteen days.
+  - E13's nine pairs of hands, and Lev from 8 to 18.
+- **S03:**
+  - The file counts 411, 412 and 590–593.
+  - The E01 day chain.
+  - 33 days and 66 initials.
+  - 160 agreements, and the relay round trip.
+  - The carry's thirteen days.
+  - The 2,214 streams.
+  - The 68–73 s period.
+  - Ranks and tabs.
+- **S04:**
+  - E00's rota and ninety minutes.
+  - The 193 people.
+  - The S04E02 mass and quarter arithmetic.
+  - 26 + 29 + 157 = 212.
+  - The E04 spin (600 m, 77 m/s, a raven at about 11 m/s).
+  - 29 + 19 + 14 = 62.
+  - E07's eight closes and stamps.
+- **Throughout:** names, ranks and pronouns.
