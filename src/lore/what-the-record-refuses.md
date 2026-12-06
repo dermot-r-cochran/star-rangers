@@ -88,7 +88,7 @@ The fences around the refusal are short and firm. A machine may be powered down 
 
 What replaced the screen went quiet instead. **A display in this era is a matte, still, unlit object**: a thin rigid sheet or a bound set of them, read by whatever light is already in the room, the way a page is read. It holds its content without consuming power to do so, changes it without announcing the change, and looks, when it is not being used, like nothing at all. It has no glow, no bezel, no frame, no visible edge to its picture, and no colour it did not need. A Ranger carrying one is carrying something the size and weight of a slim book. Frequently it *is* bound like a book, because the form turned out to be right the first time and nothing since has improved on holding a stack of leaves and turning them.
 
-**A book that is not a book** is the usual way people describe it, and the description is exact in both directions. The object is not paper and holds more than any volume could. It is also, in every way that matters to a person reading it, a book: silent, matte, patient, needing no attention until it is given some, and telling nobody across the room what is on the page.
+**A book that is not a book** is the usual way people describe it, and the description is exact in both directions. [The object is not paper](/star-rangers/glossary/record-leaf/) and holds more than any volume could. It is also, in every way that matters to a person reading it, a book: silent, matte, patient, needing no attention until it is given some, and telling nobody across the room what is on the page.
 
 Three consequences worth keeping straight.
 

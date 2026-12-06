@@ -15,7 +15,7 @@ image: "glossary/record-leaf.jpg"
 image_alt: "Designed emblem card on a dark blue-black ground: the category Technology in spaced capitals at the top, concentric rings in a soft glow at the centre, and below a short rule the title Record Leaf in pale serif capitals, with the line “The original is the document”"
 ---
 
-A **record leaf** is the standard working record medium of the record's present: a stiff, matte, pale leaf, about the size of a hand or two, that takes a stylus and holds what is written on it in the material itself.
+A **record leaf** is the standard working record medium of the record's present: a stiff, matte, pale leaf, about the size of a hand or two, that takes a stylus and holds what is written on it in the material itself. Like stiff card, it may be folded once.
 
 It is the thing this record's own pages have always shown without naming. The watch log at [Threshold Station](/star-rangers/lore/threshold-station/) is pictured as a hinged set of thin rigid grey leaves, written with a slim stylus ([S01E01C04](/star-rangers/seasons/s01/e01/s01e01c04/)). The boundary desk writes its slips and columns by hand, and an officer countersigns under another officer's line. The leaf is why none of this is quaint: the century writes by hand on purpose, and the medium is built for it.
 
