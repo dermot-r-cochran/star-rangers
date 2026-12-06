@@ -159,6 +159,18 @@ section.
 
 ---
 
+## *Station Time* (S01E01C04): one count in the Principal's initialling — daily flaw check, 6 December 2026 — OPEN, his to choose
+
+The first night was *"forty watches ago"* (`:36`), so tonight is the forty-first watch. The Principal *"initialled the line, under Shepherd's initial, and then the forty before it"* (`:58`), which needs forty-one lines in the log. Shepherd then writes *"the next entry"*, and *"The forty-first line looked exactly like the forty before it"* (`:62`); the canon fact and Rook-7's log both put the first marked line on the forty-first watch. So the line the Principal initialled is the fortieth, and only thirty-nine stand before it. Options:
+
+- **(a)** `:58` *"and then the forty before it"* → *"and then the thirty-nine before it"*; nothing else moves.
+- **(b)** `:58` → *"and then every one before it"*, which keeps the gesture and drops the count.
+- **(c)** Leave it: the count is the Principal's gesture, not a tally.
+
+Recommended (a), the smallest number repair. Not applied, because it rests on reading when tonight's line was written.
+
+---
+
 ## *Patience First*: the published facts its season must land on — raised by Dermot 4 December 2026 (*"Add that to open-questions.md as a watch item"*) — a WATCH ITEM, nothing to decide; the mystery stays shut until its own season (*"Keep it shut until its own season"*, same day)
 
 Asked whether the *Patience First* terminus is a loose end, the answer was no: the record marks it as a sealed absence (Sen's *Marked Absences*), no chapter owes it (`thread-completion-2026-11-27.md`), and the founding arc closes on an open question that has grown larger and been paid for on the page (the charter's permanent line for all six, the Survey Corps letter of 2723). But some of the outcome is already published, and whenever that season is written it has to land on what the pages already say:
