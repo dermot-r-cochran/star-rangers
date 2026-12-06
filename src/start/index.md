@@ -268,7 +268,7 @@ permalink: /start/
     {%- if shelfHas.lore %}<li><a href="/star-rangers/lore/">Lore</a> — the settled record: what the Archive will state flatly and stand behind. History, factions, species, technology, and the cosmology under all of it.</li>{% endif -%}
     <li><a href="/star-rangers/characters/">Characters</a> — who's who, and whose eyes you have been reading through.</li>
     {%- if shelfHas.atlas %}<li><a href="/star-rangers/atlas/">Atlas</a> — where everything is.</li>{% endif -%}
-    {%- if shelfHas.codex %}<li><a href="/star-rangers/codex/">Codex</a> — the paperwork itself: primary sources with named authors, some incomplete, some biased, one or two built to mislead. Unlike lore, a codex entry can be wrong. I keep those shelves too, and I say this with affection. Read them the way I file them, with the author's name held firmly in view.</li>{% endif -%}
+    {%- if shelfHas.codex %}<li><a href="/star-rangers/codex/">Codex</a> — the paperwork itself: primary sources with named authors, some incomplete, some partial, some mistaken. Unlike lore, a codex entry can be wrong. I keep those shelves too, and I say this with affection. Read them the way I file them, with the author's name held firmly in view.</li>{% endif -%}
   </ul>
 </section>
 
