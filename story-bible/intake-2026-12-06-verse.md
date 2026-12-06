@@ -93,3 +93,40 @@ Put to him as choices in the session; his answers, verbatim:
 - **Choice 3, the Krenyi:** *"Design nothing (Recommended)"*. The branch's file records the asking and the declining, and no Krenyi form is invented.
 
 Choices 2 and 4 to 8 stand on the recommendation, his to overrule.
+
+## The first listening file, drafted (6 December 2026, later the same day)
+
+His words, verbatim:
+
+> Draft the Codex listening file for an Ovruhn recital
+
+This is option C of section 7 of `verse-design.md`. Fable drafted; Opus's check of canon, quotations and computed facts is owed. Nothing was committed by the drafting session.
+
+**What was drafted.**
+
+- `src/codex/heard-alone.md`, *Heard Alone*: a listening file kept over five of the translation desk's days in 2824 UCSD, at one recital of a chanted precedent on Thavren, with a receiving desk's note before and after. Valid for its author; no `canon_facts`.
+- `src/characters/renske-maalouf.md`: the author's page, grounded only in the entry, the rest marked absent.
+- `changelog.d/2026-12-06-heard-alone.md`.
+
+**The author is new, not Ilse Varga.** Varga's page says the record holds her at two postings, and a third would have changed that sentence on a page tied to a published chapter. A second officer also keeps the branch from being one person, and lets the file cite *It Weighs Nothing* (2822 UCSD) under the 24 October 2026 rule that in-story authors may cite one another. Renske Maalouf is human, and the copy gives her branch and not her rank, as Varga's does.
+
+**How the ruling on choice 1 is carried.** Every line of form is Maalouf's, from three pressure heads and a floor pickup. Every line of meaning is marked *L*, for a Survey Corps xenolinguist who sat for the Archive's translation desk at that recital and is not named, with L's confidence (high, fair, low or declined). Five things are declined and kept as declined: a keeper's remark on Day 1, where the one who heard alone went, one line whose person-form is in the under-song, the withdrawn form of a corrected line, and the question whether it is music, which L would not put. The renderings are plain prose, under the rendering rule.
+
+**What the entry proposes, valid for its author only.**
+
+- The content of one precedent, in five rendered lines: a thing one keeper heard where no other was in reach is not held false and is not held, and another goes; until then it is said with the one in it; if no other can go it is carried as heard alone while the one is in reach, and after that it is not carried. It is derived from Mhoren's climbers (*"We checked them. We sent others."*) and from *"a fact dies with its last keeper"*. The receiving desk files it as not the law of Thavren.
+- What the instruments show: voices that take up on a steady gap not kept in ordinary talk; an under-song trace that stays with each body; one line where it rises on one bearing and then on all; one gap that goes by empty before a line is taken again.
+- That a keeper sounded the pickup's case, and that a keeper called her sheets *a thing heard alone*.
+
+**The proposed mechanism stays unruled, and the entry does not state it.** Maalouf sees the gap miss once at a correction, writes *how did they know?* in her margin, and asks. The answer as rendered is *It was not the part*, which the linguist says answers whether and not how. The receiving desk says in its own voice that the Archive does not say how keepers are checked and that the file does not either.
+
+**The pictures.** Both pages borrow. A codex page's `image:` resolves only under `src/images/codex/`, so the entry takes `the-quiet-has-no-far-side.jpg`, the title card of another Ovruhn recital, with that card's alt unchanged. It is a card with another entry's title and author on it. A card of the entry's own, from `scripts/make-codex-cover.ps1`, is a desktop step. The character page takes `glossary/xenomusicology.jpg`, captioned as the branch's card.
+
+**Not done.** No Ovruhn word, phonology or phonetic spelling. No body, sense or custom beyond the people's page, other than the precedent's content above. No lore, glossary or other character page was changed; Ilse Varga's page does not yet link the new author.
+
+### Opus's check of *Heard Alone* (6 December 2026)
+
+- Every restatement of `ovruhn.md`, `thavren.md` (*home world*, *heavy world*), `it-weighs-nothing.md` and `the-quiet-has-no-far-side.md` checked against the pages. The desk's *"felt rather than heard by most peoples"* stands for the page's *species*, by the usage rule.
+- The author's character page gave her role as *Officer*, which is a rank the page says the record does not hold. Changed to *Xenomusicologist*.
+- **Settled at Opus, his to overrule:** (1) the five rendered lines of the precedent are acceptable as Codex content: valid for the author, rendered by L at stated confidence, and bounded by the desk as *not the law of Thavren*. (2) The measured gap and its one empty pass stay. They observe without stating how keepers check one another, the margin question stays open, and the desk says so in its own voice, so the unruled proposal in `verse-design.md` is not asserted.
+- **Image:** the entry borrows the card of *The Quiet Has No Far Side* (alt copied exactly), because `codex.njk` reads only from `src/images/codex/`. A card of its own from `make-codex-cover.ps1` is a desktop step, recorded as a `needs-desktop` issue.

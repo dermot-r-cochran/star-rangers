@@ -1,0 +1,3 @@
+### Added
+
+- **A Codex listening file from one Ovruhn recital, *Heard Alone*, and its author's page** (`src/codex/heard-alone.md`, `src/characters/renske-maalouf.md`, 2026-12-06, Fable's draft at Dermot's *"Draft the Codex listening file for an Ovruhn recital"*). A Xenomusicology branch officer, Renske Maalouf, sits through one chanted precedent on Thavren in 2824 UCSD. The form is hers and every line of meaning is a Survey Corps xenolinguist's rendering, marked, with its confidence, as he ruled the same day. It is valid for its author, carries no `canon_facts` and states no way in which keepers check one another. Both pages borrow filed cards; a title card of the entry's own is a desktop step.
