@@ -1,0 +1,3 @@
+### Fixed
+
+- **Four points of the 6 December flaw reads, ruled as recommended** (2026-12-06, Opus; Dermot's *"All as recommended"*). *Clear* (S04E05C01): the five welfare files now enter as clear the rest day the guidance owes after every two on station, in the canon fact and at `s04e05c01.md:53`, so the sixty-two clear days hold and no number moves. *Station Time* (S01E01C04): the Principal initials *"the thirty-nine before it"*, not forty. *Record Leaf* now says a leaf may be folded once, like stiff card, and no chapter changes. The refusals page's *"The object is not paper"* links to *Record Leaf*, and S04E07C02 lists it under *From the Archive*. Record: `story-bible/open-questions.md`.
