@@ -6871,3 +6871,27 @@ One card for the new *Camera Societies and Other Hobby Societies* page, drawn, n
 > Natural, full, rich, true-to-life colour, normal exposure, the creatures' russet and ochre hides strong against the cream and amber haze. A real photograph, not a render: the flattened perspective and slight softness of a long lens, real haze between the camera and every being so the farther ones are softer, paler and lower in contrast, visible grain, real organic texture with blemishes and wear on the hides.
 >
 > Not a jellyfish, not a bell, not a symmetrical dome, not a flying saucer, not a mushroom, not a pie, no scallop shells, no shell-shaped fans, no curled or coiled tentacles, no octopus, no manta ray, no whale, no hot-air balloon, airship or paper lantern, no glow from inside, no faces, eyes or limbs, no pelt or rug draped over it, no rags or torn edges, no planet rings, moon, stars or planet disc, no lens flare. Not grey, not muted, not desaturated. Not a 3D render, not CGI, not smooth plastic, not clay, not a toy, not concept art or illustration. No text, letters or numbers anywhere.
+
+## 2026-12-06 — Codex title card for *Heard Alone* (Opus, desktop)
+
+Drawn, not generated (#2357). The Music Corps' file, so the corps family (§ 110): sea-green accent, the `sight` mark. Wording as *It Weighs Nothing*'s card, its sibling file.
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "HEARD ALONE" -Category "CULTURAL RECORD" -Subtitle "One Ovruhn keeping, followed by instrument" -Institution "Music Corps file; Survey Archive, Threshold Station" -Author "Renske Maalouf, Xenomusicology" -Stamp "RENDERED" -Motif rules -Accent "#7FBFB4" -Symbol sight -Out src\images\codex\heard-alone.jpg
+```
+## 2026-12-06 — The two Slipwave singers' portraits (Opus, desktop)
+
+Prompts of record: `images.md` § 121, unchanged (#2362).
+
+### characters/linnea-oduya.jpg — filed 6 December 2026
+
+- **Type:** text-to-image generation.
+- **Tool:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only linnea-oduya,malati-deshmukh --variations 4`; take 2 of four, at Dermot's *"File both picks"*. Verdicts in `images.md` § 121.
+- **Retouch:** a second badge on the chest removed by a local clone heal (Pillow), no generator.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.
+
+### characters/malati-deshmukh.jpg — filed 6 December 2026
+
+- **Type:** text-to-image generation, same run as above; take 2 of four, at the same words.
+- **Retouch:** a bindi removed by a local clone heal (Pillow), no generator.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.

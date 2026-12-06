@@ -8,9 +8,8 @@ status: Active
 tags: [human, civilian, slipwave, antariksha, orbital-habitats-compact, hobby-societies, anthem, music, culture]
 description: "A civilian singer from Antariksha's common rooms, who had the Star Rangers Anthem in her own set before she met the two men who played on it, and who has sung above the tune with Slipwave's expanded ensemble since 2829 UCSD, whenever her circuit brings her to where one of them is posted."
 known_codex: [star-rangers-anthem]
-image: "glossary/slipwave.jpg"
-image_alt: "Designed emblem card on a warm brown-black ground: the category Culture in spaced capitals at the top, a thin arc drawn above five small circles in a soft glow at the centre, and below a short rule the title Slipwave in pale serif capitals, with the line “A three-person spacer-folk band”"
-image_caption: "Slipwave's card; the record holds no picture of Malati Deshmukh yet"
+image: "malati-deshmukh.jpg"
+image_alt: "Malati Deshmukh, a woman of about forty with warm brown skin, a round face and a long black plait, in a high-necked marigold tunic and an open charcoal cardigan, standing by a long round-cornered window in an empty plain common room and singing softly to herself, one hand on the sill and the other at her collarbone; through the window the city inside the habitat rises on both sides and curves overhead in golden haze under a line of light along its axis."
 ---
 
 Malati Deshmukh sings with the expanded ensemble that plays as [Slipwave](/star-rangers/glossary/slipwave/). She is a civilian and has never been anything else. She comes from [Antariksha](/star-rangers/lore/antariksha/), one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/), and she is one of the singers the Slipwave entry describes: from the arts circuits that took up the anthem. Since 2829 UCSD she has sung with [Perrin Ashgrove](/star-rangers/characters/perrin-ashgrove/) and [Marlow Calloway](/star-rangers/characters/marlow-calloway/) whenever her own circuit brings her to where they are posted. She was about forty when she first did.

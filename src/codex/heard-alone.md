@@ -7,8 +7,8 @@ author: "Renske Maalouf, of the Star Rangers Music Corps, Xenomusicology branch;
 institution: "Star Rangers Music Corps, Xenomusicology branch (the file); Survey Archive general collection (receiving)"
 location: "Survey Archive general collection, Threshold Station — a branch file copied to the general collection: a listener's day notes and her closing page; the sheets from the pressure heads and the floor pickup are held by the branch and are not on file here; the linguist's own rendering of the recital is the translation desk's and is not part of this file; no archival master of the precedent exists or can, since the master is the chorus that keeps it"
 tags: [ovruhn, thavren, federation-of-sentient-beings, chorus-keeping, star-rangers, music-corps, xenomusicology, xenolinguistics, translation, renske-maalouf]
-image: "the-quiet-has-no-far-side.jpg"
-image_alt: "Designed codex title card in the house navy palette, with sage-green accents and a mark of a broken ring: the category line Cultural Record, ruled lines, a stamp reading Rendered, and the title The Quiet Has No Far Side above the subtitle An Ovruhn keeping, rendered at one recital, the line The Archive's translation desk, and the name Mhoren of Thavren."
+image: "heard-alone.jpg"
+image_alt: "Designed codex title card in the house navy palette, with sea-green accents and a mark of a sighting ring with four ticks: the category line Cultural Record, ruled lines, a stamp reading Rendered, and the title Heard Alone above the subtitle One Ovruhn keeping, followed by instrument, the line Music Corps file; Survey Archive, Threshold Station, and the name Renske Maalouf, Xenomusicology."
 description: "A xenomusicologist sits through one Ovruhn recital of a chanted precedent on Thavren with three pressure heads and a floor pickup, and a xenolinguist beside her for every word. She writes down how the keeping goes: the voices that take up on a held gap, the low band that rises under one hard line, the one gap that goes by empty. What it says is another's rendering, marked. She says what she can show, what she cannot, and what the chorus said of her sheets."
 ---
 
