@@ -178,11 +178,18 @@ The second weekly flaw read of the rotation, on `origin/main` at `b7331893`. Thr
 | 1 | `s03e02c04.md:100`, `src/start/index.md:240` | *"three words"* → *"two words"*. These are leftovers of the 30 November ruling on Syra's *Survives correction* (#2245). |
 | 2 | `s02e01c02.md:58` (Fable) | *"before leaving Eden"* → *"before leaving the bureau"*. He goes up Eden's own lift to the Chief Commissioner (`:42`, `:58`), and S02E01C03:94 has the form leave Eden only afterwards. |
 | 3 | `s02e03c03.md:87` (Fable) | *"by the evening shift"* → *"by the next day's evening shift"*. `:79` gives the specimen one full day in the laundry after the unloading. |
-| 4 | `s03e02c04.md:106` (Fable) | *"She folded the sheet once."* → *"She put the sheet under her arm."* The Survey floor's sheet is a record leaf, which is stiff (`src/glossary/record-leaf.md:18`). |
-| 5 | `s04e03c02.md:48` (Fable) | *"a folded leaf … opened it against the board"* → *"a leaf … laid it against the board"*. This is the same rule. Five-O's paper keeps its folds: `:116`, `s04e03c01.md:120` and `s04e07c01.md:59` are paper slips and printing, used deliberately (`record-leaf.md:32`). |
+
+A separate Opus counter-critic pass judged rows 1 to 3 improvements.
+
+**Drafted and withheld.** Two folds were drafted by Fable and then reverted on the counter-critic's verdict, CHANGE, not improvement:
+- `s03e02c04.md:106`, *"She folded the sheet once."*
+- `s04e03c02.md:48`, *"a folded leaf … opened it against the board"*.
+
+The record leaf is *"stiff"* (`src/glossary/record-leaf.md:18`), and its plain line likens it to *"stiff pale paper"*. The *"thin rigid sheet"* of `what-the-record-refuses.md:89` is a display. Canon folds leaves elsewhere: S09E08C01:42 and :126 have a leaf *"folded once"*. Whether a leaf folds is a rule he has not made, so it is put to him rather than applied one passage at a time.
 
 **Put to him** (`open-questions.md`, *Clear (S04E05C01)*):
 - **The sixty-two clear days.** Under the stated rule, every day off a habitat's deck is clear, which is more than the figure the five files give *"between them"*. (a) is recommended: make *clear* the rest day the guidance owes, which `:91` already says, so that no number moves.
+- **Whether a record leaf folds**, with the four folded leaves in S03E02C04, S04E03C02 and S09E08C01. (b) is recommended: a leaf may be folded once, which moves no chapter.
 - **The week's improvement**, as a proposal (below).
 
 **Dropped**, each on an in-story reading:

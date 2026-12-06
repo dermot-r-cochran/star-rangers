@@ -175,6 +175,11 @@ Recommended (a): it moves no number and no scene, and it makes the chapter's own
 - **(b)** (a), plus `related:` on S02E01C02 and S02E12C01. This brings the entry onto the children's edition, where it would need that edition's tag and a `plain:` line check.
 - **(c)** Leave it.
 
+**Whether a record leaf folds.** The entry calls the leaf *"stiff"* (`src/glossary/record-leaf.md:18`; its plain line likens it to *"stiff pale paper"*). The 20 November read mended a folded nomination in S05 on the refusals page's *"thin rigid sheet"* (`what-the-record-refuses.md:89`), but that sentence describes a display. Four leaves fold in the published text: `s03e02c04.md:106` (*"She folded the sheet once"*), `s04e03c02.md:48` (*"a folded leaf"*), and `s09e08c01.md:42` and `:126` (*"folded once"*). This week's read drafted repairs to the first two and withheld them on the counter-critic's verdict. Five-O's paper is not in question.
+- **(a)** A leaf does not fold. Add one clause to `record-leaf.md` saying so, and mend all four passages with a verb that does not fold the leaf.
+- **(b)** A leaf may be folded once, like stiff card. Add that clause and change no chapter. **Recommended:** it moves no published passage, and *folded once* is a gesture the story repeats.
+- **(c)** Leave it unstated.
+
 ---
 
 ## *Station Time* (S01E01C04): one count in the Principal's initialling — daily flaw check, 6 December 2026 — OPEN, his to choose
