@@ -192,7 +192,7 @@ The record leaf is *"stiff"* (`src/glossary/record-leaf.md:18`), and its plain l
 - **Whether a record leaf folds**, with the four folded leaves in S03E02C04, S04E03C02 and S09E08C01. (b) is recommended: a leaf may be folded once, which moves no chapter.
 - **The week's improvement**, as a proposal (below).
 
-**Ruled 6 December 2026** (*"All as recommended"*): all three as recommended, the clear days (a), the leaf (b) and the improvement (a), applied in #PRNUM; record in `open-questions.md`, *Clear (S04E05C01)*.
+**Ruled 6 December 2026** (*"All as recommended"*): all three as recommended, the clear days (a), the leaf (b) and the improvement (a), applied in #2373; record in `open-questions.md`, *Clear (S04E05C01)*.
 
 **Dropped**, each on an in-story reading:
 - S03E07C01:60 *"two winters ago"*, meant loosely as about two years.

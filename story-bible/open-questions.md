@@ -159,7 +159,7 @@ section.
 
 ---
 
-## *Clear* (S04E05C01): the sixty-two clear days against the rule the chapter states — weekly flaw read, 6 December 2026 (`critic-read-2026-11-20-whole-story.md`, *Weekly read, 6 December 2026*) — RULED 6 December 2026, as recommended (*"All as recommended"*): (a), the proposal (a), the leaf (b); applied in #PRNUM
+## *Clear* (S04E05C01): the sixty-two clear days against the rule the chapter states — weekly flaw read, 6 December 2026 (`critic-read-2026-11-20-whole-story.md`, *Weekly read, 6 December 2026*) — RULED 6 December 2026, as recommended (*"All as recommended"*): (a), the proposal (a), the leaf (b); applied in #2373
 
 The rule, twice: each of the five files *"records her days on that habitat's own deck and enters every other day as clear"* (canon_fact, `s04e05c01.md:17`), and *"Eden's style, like the other four, enters as clear any day on which she is not on station"* (`:53`). The figure: *"Between them the files entered sixty-two days that year as clear"* (`:97`; again at `:18`, `:105`). The date: the lamps have said summer for seven weeks (`:49`), and the UCSD year turns at midwinter (`src/glossary/ucsd.md`), so well over a hundred days have passed. Under the rule as written, Eden's file alone (23 days on its deck) enters every other day as clear, which is more than the 62 all five enter *"between them"*; no reading of *between them* makes the rule and the figure agree. The sum 29 + 19 + 14 = 62 holds either way. Options:
 
@@ -169,7 +169,7 @@ The rule, twice: each of the five files *"records her days on that habitat's own
 
 Recommended (a): it moves no number and no scene, and it makes the chapter's own sentence at `:91` the rule. Not applied, because it changes what a canon_fact says the files do.
 
-**RULED 6 December 2026** (*"All as recommended"*): (a). The canon_fact at `:17` and the sentence at `:53` now carry the wording above; no number moved (#PRNUM).
+**RULED 6 December 2026** (*"All as recommended"*): (a). The canon_fact at `:17` and the sentence at `:53` now carry the wording above; no number moved (#2373).
 
 **Proposal from the same read (the week's one improvement): give Seasons 2 to 4's paper a route to the page that explains it.** S02 opens on paper as evidence (S02E01C02) and S04 closes on it (S04E07C02). A reader who has met *"The object is not paper"* (`src/lore/what-the-record-refuses.md:91`) has no link to `src/glossary/record-leaf.md`, whose `:32` already says why the Compact keeps paper originals (ruled 29 November 2026, #2220). No chapter in the block shows *Record Leaf* in its *From the Archive* block. It adds no words and moves nothing; it is lore and front matter, so it is put to him rather than applied. Options:
 
@@ -177,18 +177,18 @@ Recommended (a): it moves no number and no scene, and it makes the chapter's own
 - **(b)** (a), plus `related:` on S02E01C02 and S02E12C01. This brings the entry onto the children's edition, where it would need that edition's tag and a `plain:` line check.
 - **(c)** Leave it.
 
-**RULED 6 December 2026** (*"All as recommended"*): (a). *"The object is not paper"* in `what-the-record-refuses.md` now links to `/star-rangers/glossary/record-leaf/`, and S04E07C02's `related:` lists *Record Leaf* (#PRNUM).
+**RULED 6 December 2026** (*"All as recommended"*): (a). *"The object is not paper"* in `what-the-record-refuses.md` now links to `/star-rangers/glossary/record-leaf/`, and S04E07C02's `related:` lists *Record Leaf* (#2373).
 
 **Whether a record leaf folds.** The entry calls the leaf *"stiff"* (`src/glossary/record-leaf.md:18`; its plain line likens it to *"stiff pale paper"*). The 20 November read mended a folded nomination in S05 on the refusals page's *"thin rigid sheet"* (`what-the-record-refuses.md:89`), but that sentence describes a display. Four leaves fold in the published text: `s03e02c04.md:106` (*"She folded the sheet once"*), `s04e03c02.md:48` (*"a folded leaf"*), and `s09e08c01.md:42` and `:126` (*"folded once"*). This week's read drafted repairs to the first two and withheld them on the counter-critic's verdict. Five-O's paper is not in question.
 - **(a)** A leaf does not fold. Add one clause to `record-leaf.md` saying so, and mend all four passages with a verb that does not fold the leaf.
 - **(b)** A leaf may be folded once, like stiff card. Add that clause and change no chapter. **Recommended:** it moves no published passage, and *folded once* is a gesture the story repeats.
 - **(c)** Leave it unstated.
 
-**RULED 6 December 2026** (*"All as recommended"*): (b). `record-leaf.md:18` now adds *"Like stiff card, it may be folded once."*; no chapter changed. The clause's wording is Claude's (Opus), his to amend (#PRNUM).
+**RULED 6 December 2026** (*"All as recommended"*): (b). `record-leaf.md:18` now adds *"Like stiff card, it may be folded once."*; no chapter changed. The clause's wording is Claude's (Opus), his to amend (#2373).
 
 ---
 
-## *Station Time* (S01E01C04): one count in the Principal's initialling — daily flaw check, 6 December 2026 — RULED 6 December 2026, as recommended (*"All as recommended"*): (a); applied in #PRNUM
+## *Station Time* (S01E01C04): one count in the Principal's initialling — daily flaw check, 6 December 2026 — RULED 6 December 2026, as recommended (*"All as recommended"*): (a); applied in #2373
 
 The first night was *"forty watches ago"* (`:36`), so tonight is the forty-first watch. The Principal *"initialled the line, under Shepherd's initial, and then the forty before it"* (`:58`), which needs forty-one lines in the log. Shepherd then writes *"the next entry"*, and *"The forty-first line looked exactly like the forty before it"* (`:62`); the canon fact and Rook-7's log both put the first marked line on the forty-first watch. So the line the Principal initialled is the fortieth, and only thirty-nine stand before it. Options:
 
@@ -198,7 +198,7 @@ The first night was *"forty watches ago"* (`:36`), so tonight is the forty-first
 
 Recommended (a), the smallest number repair. Not applied, because it rests on reading when tonight's line was written.
 
-**RULED 6 December 2026** (*"All as recommended"*): (a). `s01e01c04.md:58` now reads *"and then the thirty-nine before it"*; nothing else moved (#PRNUM).
+**RULED 6 December 2026** (*"All as recommended"*): (a). `s01e01c04.md:58` now reads *"and then the thirty-nine before it"*; nothing else moved (#2373).
 
 ---
 
