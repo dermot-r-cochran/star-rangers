@@ -1,0 +1,3 @@
+### Fixed
+
+- **Codex intro no longer promises deceptive sources** (`src/codex/index.md`, `src/start/index.md`, 2026-12-06, Opus, at Dermot's *"Yes, open the PR"*). Both pages said some Codex entries were "built to mislead", but none of the 115 is: every one is a sincere account, valid for its author, and at most self-serving or partial (the Hyperfold *Offering Memorandum*, filed "as the Combine wished to be read") or mistaken. Dermot had envisaged them "as subjective rather than deceptive in nature". The lines now read "incomplete, partial, or mistaken" and "some incomplete, some partial, some mistaken". No entry changes.
