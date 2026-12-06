@@ -6,7 +6,7 @@ irish_gloss: "a band's own name, kept"
 id: slipwave
 category: "Culture"
 short: "A three-person spacer-folk band from Eden Space Habitat's civilian arts circuit, active while its vocalist, Tissadelle Shepherd, was a Music Corps Novice placed with it under the Xenomusicology branch's Slipwave project, before her Cadet standing was confirmed. Best known for the recordings later adopted informally as the Star Rangers Anthem and for 'Ballad of the Stars.'"
-plain: "Slipwave was a three-person spacer-folk band that played the civilian arts circuit of Eden Space Habitat for a little under two years. Its vocalist, Tissadelle Shepherd, was placed with it in its last year as a Music Corps Novice, before her Cadet standing was confirmed; to the circuit it was a band, to the Corps' Xenomusicology branch a file. Its handful of surviving recordings include the song later adopted informally as the Star Rangers Anthem, and 'Ballad of the Stars'."
+plain: "Slipwave was a three-person spacer-folk band that played the civilian arts circuit of Eden Space Habitat for a little under two years. Its vocalist, Tissadelle Shepherd, was placed with it in its last year as a Music Corps Novice, before her Cadet standing was confirmed; to the circuit it was a band, to the Corps' Xenomusicology branch a file. Its handful of surviving recordings include the song later adopted informally as the Star Rangers Anthem, and 'Ballad of the Stars'. Since she left, its two other members have kept playing under the name with an expanded ensemble, among them one or two women singers."
 tags: [slipwave, music, band, culture, music-corps, xenomusicology, tissadelle, perrin-ashgrove, marlow-calloway, eden, pre-ranger, anthem, ballad, musician-specialization]
 image: "glossary/slipwave.jpg"
 image_alt: "Designed emblem card on a warm brown-black ground: the category Culture in spaced capitals at the top, a thin arc drawn above five small circles in a soft glow at the centre, and below a short rule the title Slipwave in pale serif capitals, with the line “A three-person spacer-folk band”"
@@ -32,7 +32,13 @@ Slipwave did not formally disband. Its two other members — **Perrin Ashgrove**
 
 No one involved describes the band's end as a tragedy. Shepherd's path went to command; theirs went sideways instead of up. When postings happen to overlap, the three of them still play a set together, by all accounts exactly as unpolished as it always was.
 
-Decades on, Ashgrove and Calloway recorded a third track without Shepherd: [Protectors of the Fold](/star-rangers/codex/protectors-of-the-fold/), a more declarative, mixing-booth-polished piece a training officer cut under a Survey Corps orientation reel. It carries no more charter status than the first anthem did — the Corps still commissions nothing — but its diction reads closer to doctrine than dock-circuit folk. The two musicians attribute that gap to years of playing memorials and musters rather than to anyone handing them a brief.
+## The Expanded Ensemble
+
+Slipwave did not stay three. Since Shepherd left for the Corps, the ensemble that plays under the name has grown around Ashgrove and Calloway, who remain its constant. One or two women singers have taken the voice she left, or sung beside it, and other players have joined them. Some are Rangers who carry the musician specialization and happen to be posted where the founders are. Others are civilians from the arts circuits that took up the anthem. The record names none of them yet.
+
+The larger line-up is a live one, playing the muster halls and dock common rooms the founders always have. It has not changed what the trio is: the set the three of them play when postings overlap is still theirs alone.
+
+Decades on, Ashgrove and Calloway recorded a third track without Shepherd: [Protectors of the Fold](/star-rangers/codex/protectors-of-the-fold/), a more declarative, mixing-booth-polished piece a training officer cut under a Survey Corps orientation reel. It carries no more charter status than the first anthem did — the Corps still commissions nothing — but its diction reads closer to doctrine than dock-circuit folk. The two musicians attribute that gap to years of playing memorials and musters rather than to anyone handing them a brief. They cut it as a pair in a mixing booth, and its credit names the two of them alone.
 
 ## Beyond the Corps
 
