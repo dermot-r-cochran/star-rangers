@@ -159,6 +159,12 @@ section.
 
 ---
 
+## Five-O's second season: does it carry the "local detective calls in the Rangers" beat? — carried over from Dermot's TODO list (8 September 2026), parked here 6 December 2026 (*"All as recommended"*) — OPEN, decide when a chapter needs it
+
+Two linked questions: does Orbital Five-O's second season carry the beat in which a local detective calls in the Rangers? If so, who on the Rangers' side is the one called in? The ladder itself is Dermot's 8 September 2026 ruling, on the Compact page (#763): bureau first, then Five-O, then the Rangers by invitation. Nothing published depends on the answer. When a Five-O chapter first needs it, put it to him as a choice with a recommendation. Until then, write nothing toward it.
+
+---
+
 ## *Clear* (S04E05C01): the sixty-two clear days against the rule the chapter states — weekly flaw read, 6 December 2026 (`critic-read-2026-11-20-whole-story.md`, *Weekly read, 6 December 2026*) — RULED 6 December 2026, as recommended (*"All as recommended"*): (a), the proposal (a), the leaf (b); applied in #2373
 
 The rule, twice: each of the five files *"records her days on that habitat's own deck and enters every other day as clear"* (canon_fact, `s04e05c01.md:17`), and *"Eden's style, like the other four, enters as clear any day on which she is not on station"* (`:53`). The figure: *"Between them the files entered sixty-two days that year as clear"* (`:97`; again at `:18`, `:105`). The date: the lamps have said summer for seven weeks (`:49`), and the UCSD year turns at midwinter (`src/glossary/ucsd.md`), so well over a hundred days have passed. Under the rule as written, Eden's file alone (23 days on its deck) enters every other day as clear, which is more than the 62 all five enter *"between them"*; no reading of *between them* makes the rule and the figure agree. The sum 29 + 19 + 14 = 62 holds either way. Options:
