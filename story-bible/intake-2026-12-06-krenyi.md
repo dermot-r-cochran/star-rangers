@@ -1,0 +1,23 @@
+# Intake: Krenyi speech and Krenyi clarity — 6 December 2026
+
+**Status.** Two directions of the same evening, recorded verbatim. The first is authorial intent for the story bible (`verse-design.md`, *Krenyi*); the second is drafted by Opus as an **extension** of `src/lore/krenyi.md` (not locked). Nothing is open.
+
+## Krenyi speech is never heard as poetry or song
+
+Dermot, verbatim:
+
+> I almost cannot imagine any Kyreni, even Elvira, speaking in a way that any human would recognise as poetry or song
+
+*Kyreni* is his spelling of *Krenyi*. Recorded in `verse-design.md`, *Krenyi*, as authorial intent: no Krenyi speech, Elvira's included, is written so that a human would hear it as verse or song, in prose, in a Krenyi-voiced Codex entry or in a human character's reaction. *Almost* is kept and opens no exception by itself; a case that seemed to need one goes to him under *A singular exception stays singular*. The note's earlier derived line, that a human reader tends to hear verse in the Krenyi rank clauses, is withdrawn. Elvira's kind stays authorial intent only (`intake-2026-10-25.md`), so no public page names her in this connection. Nothing in `src/` shows a Krenyi or Elvira singing, chanting or speaking in verse (searched the same evening), so no page needed changing.
+
+## Clear in what they intend, closed in why
+
+Dermot, verbatim:
+
+> Krenyi are very good communicators and yet also the most mysterious of all peoples. Very few truly understand their inner deeper motivations, yet they can be perfectly clear in their intentions, requests and advice.
+
+**Why it is an extension.** `krenyi.md` already held both halves apart: the clarity (*"no ornamental mystery"*, the two speeds of speech pitched to the listener, the material answer and the declined elaboration, the face that leaks nothing) and the strangeness (*"the strangest people in the record"*, an origin the record does not hold). What is new is that the page now states the two together: plain intentions, requests and advice, and deeper motivations that very few understand.
+
+**What was added.** Two paragraphs at the end of *Social and Relational*, headed *Clear in what they intend, closed in why*, and one sentence in the `plain:` line. The paragraphs file the opacity as a fact about the observer and not as concealment, keep the declined elaboration as the mechanism, and name the usual error: supplying a human motive, which is mythification from the other side. They explain no motive; the mystery is kept, not closed.
+
+**Wording.** *"The most mysterious of all peoples"* is rendered as *"among the least understood"*, because the record ranks no people's minds (`what-the-record-refuses.md`); the page already calls them *"the strangest people in the record"*, which carries his superlative where the record has one. *"Very few truly understand"* is kept as *"Very few understand"*, without saying whether the few include other Krenyi.

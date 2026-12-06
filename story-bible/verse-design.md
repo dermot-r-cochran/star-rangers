@@ -395,13 +395,25 @@ Dermot's.
   three. It does not ask a listener to read a person as symbol or omen. And a
   people who are *"poor keepers of anything whose value has not yet been
   demonstrated"* would keep a form only while it does work.
-- **DERIVED.** The Krenyi rendering of the rank ladder is on file: present-
-  tense clauses with no honorific, such as *goes where it thins* and *answers
-  for a place* (`the-ladder-in-other-tongues.md`). A human reader tends to
-  hear verse in it. That is a fact about the reader, in the same way that
-  Varga's whistling is a fact about her raising. A Krenyi would call the
-  clauses descriptions.
-- **Nothing is designed, and that is the recommendation (open choice 3).**
+- **AUTHORIAL INTENT (Dermot, 6 December 2026, verbatim):** *"I almost
+  cannot imagine any Kyreni, even Elvira, speaking in a way that any human
+  would recognise as poetry or song"* (*Kyreni* his spelling of *Krenyi*). So
+  no Krenyi speech, Elvira's included, is written so that a human would hear
+  it as verse or song: not in prose, not in a Krenyi-voiced Codex entry, not
+  in a human character's reaction. *Almost* is his word and is kept; it opens
+  no exception by itself, and any case that seemed to need one goes to him
+  under *A singular exception stays singular*. Elvira's kind remains authorial
+  intent only (`intake-2026-10-25.md`), so no public page names her in this
+  connection.
+- **DERIVED, revised the same day under that direction.** The Krenyi
+  rendering of the rank ladder is on file: present-tense clauses with no
+  honorific, such as *goes where it thins* and *answers for a place*
+  (`the-ladder-in-other-tongues.md`). They are descriptions, and are read as
+  descriptions. The earlier draft of this note said a human reader tends to
+  hear verse in them; that is withdrawn. A rendering that made them sound
+  like verse would be the translator's form replacing theirs, the failure
+  section 5's rendering rule exists to close.
+- **Nothing is designed, as ruled (open choice 3, *"Design nothing"*).**
   The page closes the question on purpose and says whose the absence is. The
   branch's Krenyi file is therefore a record of asking: the question put, the
   material answer given, the elaboration declined, and the date. It is the
