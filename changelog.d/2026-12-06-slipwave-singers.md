@@ -1,0 +1,3 @@
+### Added
+
+- **Slipwave's two singers** (`src/characters/linnea-oduya.md`, `src/characters/malati-deshmukh.md`, `src/glossary/slipwave.md`, 2026-12-06, Fable). At Dermot's *"Have Fable design the two Slipwave singers"*: Linnea Oduya, a Deputy with the musician specialization, born on Ligeia Habitat, singing with the founders since a posting in 2830 UCSD; and Malati Deshmukh, a civilian circuit singer from Antariksha, with them since 2829. Each has a character page that borrows the Slipwave card, and *The Expanded Ensemble* names and links both. The other players stay unnamed. An extension; nothing published moves. Intake: `story-bible/intake-2026-12-06-slipwave.md`.
