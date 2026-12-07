@@ -10,7 +10,7 @@ test("a link to an excluded page becomes a span that keeps the text and the path
   const html = '<p>See <a href="/star-rangers/lore/communion-of-the-called/">the Communion</a> today.</p>';
   assert.equal(
     unlinkExcluded(html, excluded),
-    '<p>See <span class="gated-link" data-gated-url="/lore/communion-of-the-called/" title="Not carried by this edition">the Communion</span> today.</p>'
+    '<p>See <span class="gated-link" data-gated-url="/lore/communion-of-the-called/">the Communion</span> today.</p>'
   );
 });
 
@@ -26,7 +26,7 @@ test("fragments, queries and a missing trailing slash all resolve to the page", 
     "/star-rangers/threads/church-space",
   ]) {
     const out = unlinkExcluded(`<a href="${href}">Church Space</a>`, excluded);
-    assert.match(out, /^<span class="gated-link" data-gated-url="\/threads\/church-space\/" title="Not carried by this edition">Church Space<\/span>$/, href);
+    assert.match(out, /^<span class="gated-link" data-gated-url="\/threads\/church-space\/">Church Space<\/span>$/, href);
   }
 });
 
@@ -34,7 +34,7 @@ test("attributes before and after href, and markup inside the anchor, are handle
   const html = '<a class="codex-card" href="/star-rangers/threads/church-space/" rel="x"><h2>Church <em>Space</em></h2></a>';
   assert.equal(
     unlinkExcluded(html, excluded),
-    '<span class="gated-link" data-gated-url="/threads/church-space/" title="Not carried by this edition"><h2>Church <em>Space</em></h2></span>'
+    '<span class="gated-link" data-gated-url="/threads/church-space/"><h2>Church <em>Space</em></h2></span>'
   );
 });
 
@@ -66,8 +66,34 @@ test("a See also list with nothing left to follow is removed", () => {
   assert.equal(unlinkExcluded(html, ex), "<p>x</p>");
 });
 
-test("a See also paragraph that is a sentence, not a list, keeps the dotted name", () => {
+test("a See also paragraph that is a sentence, not a list, keeps the name as plain text", () => {
   const ex = new Set(["/lore/a/"]);
   const out = unlinkExcluded('<p>See also: the <a href="/star-rangers/lore/a/">A</a> page for more.</p>', ex);
   assert.match(out, /the <span class="gated-link"[^>]*>A<\/span> page for more/);
+});
+
+// A DOTTED NAME THAT GOES NOWHERE IS DROPPED (Dermot, 2026-12-07): with a
+// carrying domain and an edition that may link off its domain, the name is an
+// optional link to the page there; without either, plain text.
+const carried = new Map([["/lore/communion-of-the-called/", "fianilchruinne.com"], ["/threads/church-space/", "church-space.site"]]);
+
+test("an off-site edition links the name to the page on the domain that carries it", () => {
+  const html = '<p>See <a href="/star-rangers/lore/communion-of-the-called/#rites">the Communion</a> today.</p>';
+  assert.equal(
+    unlinkExcluded(html, carried, { offsite: true }),
+    '<p>See <a class="offsite-link" href="https://fianilchruinne.com/lore/communion-of-the-called/#rites" title="Not in this edition. Read it on fianilchruinne.com">the Communion</a> today.</p>'
+  );
+  assert.match(unlinkExcluded('<a href="/star-rangers/threads/church-space">x</a>', carried, { offsite: true }), /href="https:\/\/church-space\.site\/threads\/church-space\/"/);
+});
+
+test("an edition that may not link off its domain gets plain text, even with a domain known", () => {
+  const html = '<a href="/star-rangers/lore/communion-of-the-called/">the Communion</a>';
+  assert.equal(unlinkExcluded(html, carried), '<span class="gated-link" data-gated-url="/lore/communion-of-the-called/">the Communion</span>');
+  assert.equal(unlinkExcluded(html, carried, { offsite: false }), '<span class="gated-link" data-gated-url="/lore/communion-of-the-called/">the Communion</span>');
+});
+
+test("a See also list keeps an entry that now leads off-site", () => {
+  const ex = new Map([["/lore/a/", "fianilchruinne.com"]]);
+  const out = unlinkExcluded('<p>See also: <a href="/star-rangers/lore/a/">A</a>, <a href="/star-rangers/lore/c/">C</a>.</p>', ex, { offsite: true });
+  assert.equal(out, '<p>See also: <a class="offsite-link" href="https://fianilchruinne.com/lore/a/" title="Not in this edition. Read it on fianilchruinne.com">A</a>, <a href="/star-rangers/lore/c/">C</a>.</p>');
 });

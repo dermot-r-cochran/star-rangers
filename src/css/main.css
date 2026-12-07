@@ -1417,15 +1417,20 @@ a:focus {
   color: var(--color-title);
   margin-bottom: var(--spacing-lg);
 }
-/* A link to a page this build excludes, rendered as plain text by the
-   unlinkExcluded transform (lib/unlink-excluded.js, 2026-10-09). Marked only
-   by a dotted underline and the title attribute's hint, so it reads as a
-   name and not as a broken link. */
+/* A link to a page this build excludes (lib/unlink-excluded.js). Since
+   2026-12-07 there is no dotted mark: where the edition may link off the
+   domain the name is a real link to the page on the domain that carries it,
+   marked with a small arrow; elsewhere it is plain text. */
 .gated-link {
   color: inherit;
-  text-decoration: underline dotted;
-  text-underline-offset: 0.15em;
-  cursor: help;
+}
+.offsite-link::after {
+  content: "\2197";
+  content: "\2197" / "";
+  font-size: 0.75em;
+  margin-left: 0.1em;
+  vertical-align: super;
+  line-height: 0;
 }
 
 .page-intro {
