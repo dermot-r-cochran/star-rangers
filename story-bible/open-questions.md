@@ -182,6 +182,17 @@ the 30 November triage left.
 
 ---
 
+## Weekly Benevolent Critic read, 7 December 2026: two findings left for him — weekly Fable pass, stage 2 (Opus); its three mechanical findings applied in #2399 — OPEN
+
+1. ***Four Seconds* (S02E10C01): the day count.** The referral already counts three stoppages: *"failed to clear at shift change three times running … Sixty-one Unattended Article Reports had come off the walkway on the third night"* (prose and canon fact 1). Achebe then arrives to a fourth stoppage, but canon fact 3 says *"On the third day the specimen went from the walkway into that run"*, and `src/characters/muffin.md` says the same. Read in order, the capture comes before the referral that set it up. This is a reading of his approved redraft (3 December), so it is left for him, as the 2 November triage did with *The tables Drey asks for*.
+   - (a) *"third day"* becomes *"fourth day"* in canon fact 3 and on Muffin's page: two words, and everything else stands. **Recommended.**
+   - (b) *"third night"* becomes *"second night"* in the prose, canon fact 1 and Muffin's page, so that "three times running" counts the stoppage still under way.
+   - (c) Leave it, as the office's loose count.
+2. **`src/lore/ftl-mechanics.md`: the 1,000 km/s example.** *"A sub-light leg at a thousand kilometres a second: about half a second for each day it lasts."* The arithmetic is right. `the-fusion-ceiling.md` gives *"tens of kilometres a second in-system, a few hundred at most on long hauls"* for working hulls. The same line also gives about a twentieth of light (about 15,000 km/s) for the old pulsed-fusion arks, so the example speed is one the record's hulls have flown, though no working hull flies it now. The critic's wording, *"faster than any working hull flies"*, would be true only of working hulls, so it is not carried forward as written.
+   - (a) Leave it. It is an illustration of scale, and the arks show the speed is not impossible. **Recommended.**
+   - (b) Use 250 km/s, the long-haul ceiling: *"A sub-light leg at 250 kilometres a second: about three hundredths of a second for each day it lasts."*
+   - (c) Keep 1,000 km/s and add *", faster than any hull flies today"*.
+
 ## The Conceptual and Etheric layers in pictures: the design of 7 December 2026 (`images.md` § 122, Fable, at his *"Yes, hand it over"*) — the rest settled by Fable 7 Dec 2026; the four points RULED 7 December 2026, all as recommended (*"As recommended"*): 1 (a) and 2 (a) drawn the same day, 3 (a) generated and filed the same day at his *"File take 1"*, 4 (a)
 
 **Settled by Fable, under *Who approves whom*.** A layer is never the subject of a frame (`images.md`, *Conventions*). The Etheric is shown by a correlate with its control in frame, by a body that grew to it, by the hand at work, or by a diagram with no scale; the Conceptual layer takes a card and a label and never a clip. *The Mathematics of the Etheric Layer* keeps its one figure and gets nothing more. No new clip is asked for: the leaf lag and the wind's return are filed. The other listed pages keep what they have. Stage 2 (a card, a figure and one prompt, each after his pick) is Opus's, on the desktop.

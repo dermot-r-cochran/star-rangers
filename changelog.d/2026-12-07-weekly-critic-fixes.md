@@ -1,0 +1,3 @@
+### Fixed
+
+- **Three mechanical repairs from the weekly Benevolent Critic read** (2026-12-07, Opus, weekly Fable pass, stage 2). `src/timeline/2719-outer-stations-consolidation-hearing.md`: "no settlement yet stood beyond it" becomes "no settlement Sol knew of", since the Currach Fleet had left centuries earlier and Sol had filed it as a failure. `src/characters/malati-deshmukh.md`: her opening now says she sings with Ashgrove *or* Calloway, where one of them is posted, as her Known History already says. `src/characters/edvin-thorsby.md`: two "in twenty years" spans that the 2 December conversion missed become "since 2806 UCSD", under the absolute-dates rule. Clarifications only; no canon moves.

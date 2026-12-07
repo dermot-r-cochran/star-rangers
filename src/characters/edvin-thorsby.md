@@ -18,7 +18,7 @@ He was born on [Mars](/star-rangers/lore/planets/mars/) in 2778 UCSD and entered
 
 ## The Work
 
-Thorsby's postings are of the kind the [decision doctrine](/star-rangers/lore/star-rangers-decision-and-communication/) was written for and the record visits once: three approach watches in twenty years, the L4 watch the longest of them, since 2808. Authority sits with whoever is closest to the event and holds the relevant rank, and on an approach watch that is the Field Officer, several times a year, for minutes at a time. Then the notice, in the form the watch uses: the time, the duration, the class in the table's words, whether a transit was cleared, with the list's reference beside it. The fifth line is remarks. Thorsby has never written on it.
+Thorsby's postings are of the kind the [decision doctrine](/star-rangers/lore/star-rangers-decision-and-communication/) was written for and the record visits once: three approach watches since 2806 UCSD, the L4 watch the longest of them, since 2808. Authority sits with whoever is closest to the event and holds the relevant rank, and on an approach watch that is the Field Officer, several times a year, for minutes at a time. Then the notice, in the form the watch uses: the time, the duration, the class in the table's words, whether a transit was cleared, with the list's reference beside it. The fifth line is remarks. Thorsby has never written on it.
 
 The officers who write his assessments say what the doctrine says. He reports what he observed and what it did and did not match. He requests exactly the follow-on action the evidence supports. He does not manufacture confidence and he does not hedge it away, and he has done this on every shift of every rotation since 2806 UCSD without the doing of it once becoming interesting enough to cite. On paper his conduct is the conduct of the best officers at the rank, and the paper is the only thing a board has.
 
@@ -44,7 +44,7 @@ The record holds the shift log of 2811, the sheet, and the revision of 2823 with
 
 Promotion boards have noted him eligible for [Senior](/star-rangers/lore/star-rangers-command-hierarchy/) twice, in 2816 and 2822. His reply is in the file each time, in the house style: a request to finish the posting he is on. The two replies read, word for word, as the replies of officers who hold the rank on purpose read, and there is nothing on the paper that would let a board tell the difference, which is not a fault in the board. He has never asked what the boards concluded. The posting is the posting, and he is on it.
 
-What the record can say of him is what a record is for. In twenty years nothing he has entered has needed correcting, nothing he has signed has been signed over, and no Deputy has left his watch having been told a thing he could not support. The line of 2811 cost him a finding, and the record says so. It cost him nothing else that the record can see.
+What the record can say of him is what a record is for. Since 2806 UCSD nothing he has entered has needed correcting, nothing he has signed has been signed over, and no Deputy has left his watch having been told a thing he could not support. The line of 2811 cost him a finding, and the record says so. It cost him nothing else that the record can see.
 
 He would not dispute that the line of 2811 was his. He has never been asked.
 
