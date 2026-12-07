@@ -1,0 +1,3 @@
+### Changed
+
+- **The Kernel page and the *Uncommissioned* entry now record the first find** (`src/lore/ai-safety-kernel.md`, `src/glossary/uncommissioned.md`, 2026-12-07, Fable, at Dermot's *"Yes, brief Fable"*; the revision owed since *Declared Mass* landed). *Who Holds a Found Mind* said that no such find was yet on the record. It now says that the record holds one: a unit under a cargo-loader's certificate, detained in an inspection bay on Halcyon in the late winter of 2830 UCSD by the bay's own lawful system, its custody not settled. The entry's *Example* and its `plain:` line say the same. Both pages carry `revised_by: [s17e01c01]` and link the chapter. Nothing beyond Episode 1 is stated, and no current doctrine supplies the close, as before.
