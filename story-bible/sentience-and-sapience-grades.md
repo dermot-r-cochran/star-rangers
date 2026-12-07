@@ -80,4 +80,4 @@ A column counts when the evidence is clear. A partial result is noted but not co
 
 - Whether any named kind in the record is graded. Nothing is assigned yet.
 - The in-world term. *Semi-sapient* is his word. Whether the Survey Corps writes the grades as fractions, as names, or both is left until a page needs it.
-- Whether partial evidence ever counts. The recommendation is no: a grade counts only clear evidence, and the partial results are listed beside it.
+- ~~Whether partial evidence ever counts.~~ **No: settled by Fable 7 Dec 2026, his to overrule** (`open-questions.md`, *Sentience and sapience grades*). A grade counts only clear evidence, and the partial results are listed beside it, as the definition above already has it.

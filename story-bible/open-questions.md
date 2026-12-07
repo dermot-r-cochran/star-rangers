@@ -157,13 +157,36 @@ Ilenne, the rate of boundary effects, the early drafts, *Real astronomy in the
 record*, the 14 October worklist and the *Histories in their own voices*
 section.
 
+**Triage of 7 December 2026 (Fable).** The same pass over every line added or
+changed since 30 November, under the same rule. He ruled nearly everything of
+the week himself, most of it on the day it was raised, and what he left was
+settled in the sections that raised it (the Aethelrock heather case, six of the
+verse choices, the defence readings, the third regime's four). One line settled
+by recommendation, marked *settled by Fable 7 Dec 2026, his to overrule*:
+partial evidence never counts toward a sentience or sapience grade, which the
+note's own definition already says. Four stale clauses closed against the
+repository: *Consistent With* (S15E07C02) *open for his read* (ruled 1
+December, #2266); the work owed by the work-and-residence rulings (#2293); the
+*Open for him* label on the layer pictures (all four ruled; #2389 and #2390);
+and *Nothing is built* on the Archive desk (#2386). One note added and nothing
+decided: Five-O's second-season question stays parked as he left it on 6
+December, with what Season 10 already carries set beside it. No line met the
+bar for him, and nothing in `src/` changes. One thing is his by `focus.md`'s
+own rule and is not a dilemma: Season 17's focus line, *proposed* until his
+word. Work owed and not a decision: a picture for *At Its Ends* (S05E00C03),
+still without one. Left as he left them: the Smart Pet pigeon's
+team, the second archecluster's year and kernel, the Hyperomnium working paper,
+which animals count as *advanced*, the world with several sapient kinds, the
+in-world term for the grades, the *Patience First* watch item, and everything
+the 30 November triage left.
+
 ---
 
 ## The Conceptual and Etheric layers in pictures: the design of 7 December 2026 (`images.md` § 122, Fable, at his *"Yes, hand it over"*) — the rest settled by Fable 7 Dec 2026; the four points RULED 7 December 2026, all as recommended (*"As recommended"*): 1 (a) and 2 (a) drawn the same day, 3 (a) generated and filed the same day at his *"File take 1"*, 4 (a)
 
 **Settled by Fable, under *Who approves whom*.** A layer is never the subject of a frame (`images.md`, *Conventions*). The Etheric is shown by a correlate with its control in frame, by a body that grew to it, by the hand at work, or by a diagram with no scale; the Conceptual layer takes a card and a label and never a clip. *The Mathematics of the Etheric Layer* keeps its one figure and gets nothing more. No new clip is asked for: the leaf lag and the wind's return are filed. The other listed pages keep what they have. Stage 2 (a card, a figure and one prompt, each after his pick) is Opus's, on the desktop.
 
-**Open for him.** Stage 2 draws and generates nothing for points 1 to 3 until he has picked. The counter-critic (Opus) withheld all three from settlement.
+**Was open for him; all four RULED 7 December 2026, each (a)** (*"As recommended"*). The card and the figure of points 1 and 2 landed in #2389, and the drawing of point 3 in #2390; point 4 asks for no work. Nothing open (the label closed as stale by the triage of 7 December 2026). As raised: stage 2 draws and generates nothing for points 1 to 3 until he has picked. The counter-critic (Opus) withheld all three from settlement.
 
 1. **The header of *The Five Layers of Reality*.** It is a spiral galaxy with translucent planes across it, his own choice of July 2026 (*"taste, not repair"*, `d4a273b0`).
    - **(a)** An emblem card in the cosmology cards' form, with the epithet *Causal modes, not metaphorical planes*. **Recommended:** the picture shows planes and the page says the layers are not planes, and the page's neighbours in the index are cards.
@@ -183,13 +206,15 @@ section.
 
 ## The Archive desk: a reading game built on Sen's genera — `archive-desk-game.md`, 7 December 2026 — RULED 7 December 2026, all as recommended (*"All as recommended"*); BUILT the same day (`src/archive-desk/`)
 
-His question, verbatim: *"what kind of interactive game, if any, would complement the Star Rangers story?"*, then *"Yes, write it up"*. The proposal is a static reader's page where the reader grades a claim the record already holds (verified, consistent, sole or carried) and then sees the desk's grading from *Standing Claims*. Nothing is built. The three choices: (1) build it, hold it, or no game (recommended: a three-case deck now, with case 2 waiting on its sources); (2) out of world, outside the Codex, or in world as a Codex entry, which would extend canon (recommended: out of world); (3) no score, or a client-local tally (recommended: no score).
+His question, verbatim: *"what kind of interactive game, if any, would complement the Star Rangers story?"*, then *"Yes, write it up"*. The proposal is a static reader's page where the reader grades a claim the record already holds (verified, consistent, sole or carried) and then sees the desk's grading from *Standing Claims*. ~~Nothing is built.~~ Built the same day as ruled (#2386; closed as stale by the triage of 7 December 2026). The three choices: (1) build it, hold it, or no game (recommended: a three-case deck now, with case 2 waiting on its sources); (2) out of world, outside the Codex, or in world as a Codex entry, which would extend canon (recommended: out of world); (3) no score, or a client-local tally (recommended: no score).
 
 ---
 
 ## Five-O's second season: does it carry the "local detective calls in the Rangers" beat? — carried over from Dermot's TODO list (8 September 2026), parked here 6 December 2026 (*"All as recommended"*) — OPEN, decide when a chapter needs it
 
 Two linked questions: does Orbital Five-O's second season carry the beat in which a local detective calls in the Rangers? If so, who on the Rangers' side is the one called in? The ladder itself is Dermot's 8 September 2026 ruling, on the Compact page (#763): bureau first, then Five-O, then the Rangers by invitation. Nothing published depends on the answer. When a Five-O chapter first needs it, put it to him as a choice with a recommendation. Until then, write nothing toward it.
+
+**Read against the record, triage of 7 December 2026 (Fable). Not a ruling; the item stays parked as he left it.** Five-O's second season is Season 10 (`focus.md`), and it is complete (S10E07C02, 23 November). It carries one invitation. In *By Invitation* (S10E01C06) Five-O, on the Governor's authority, invites the Engineering Corps to a joint inspection of Eden's approach mount three, and in S10E01C07 two of the Corps' engineers, one human and one Chthonari, stand under the dock ring beside two of Eden's. That is the ladder's top rung. The matter was the Corps' own fold-approach watch's question, which Eden's Certification Office could not answer; it went up to the Chief Commissioner's office and from there to Five-O as a referral (S10E01C03), so no bureau detective makes a call in that season, and nobody on the Rangers' side is called in by one. The trigger above is still live: Season 17, Five-O's third, is being drafted with a bureau detective (#2397), and its treatment brings no Ranger in. If one of its chapters wants the beat, that is the moment to put the choice to him.
 
 ---
 
@@ -258,7 +283,7 @@ Raised during the *Four Seconds* clip run (a crowd "as if mesmerised"): his word
 2. What "earn a place" usually means where a habitat asks it: **(a) by what you bring**, a trade, study or craft the habitat is short of, said openly; the common custom, each habitat free to differ. A place to live is never earned.
 3. The photographer's vocation: **(c) witness and craft, as one trade**.
 
-Work owed: the three `src/lore/` paragraphs listed in the intake (Fable's prose), and a crowd-staging line for the look skill (Opus).
+~~Work owed: the three `src/lore/` paragraphs listed in the intake (Fable's prose), and a crowd-staging line for the look skill (Opus).~~ **Done 3 December 2026:** the lore landed in #2293 (five pages, additions only; `what-the-record-refuses.md` untouched and no glossary entry), and the staging line is in the look skill, outside the repository (intake, *Work owed*). Nothing owed (closed as stale by the triage of 7 December 2026).
 
 ---
 
@@ -7676,7 +7701,7 @@ the portrait's tab, adopt the system on the page.
 
 **PUBLISHED 27 November 2026 as S15E07C01 *You're Up Early*** (`intake-2026-11-27-s15e07.md`), word for word, as the finale of Season 15; the bodies were compared with the draft and are identical. Its ten choices — the title, the season of the year in the timestamp, the four seams with Episodes 1 to 6, the note quoted in the `canon_facts`, the `related` list, the wording of *the shape of the saga*, and the season's focus line — were **RULED 27 November 2026**, his words: *"Yes, as recommended"*, all ten on (a) as placed; the focus line is approved and in `focus.md` (this line said OPEN until 29 November, two days after the ruling). What the thing is and whether it ever leaves stay unsaid on the page.
 
-**A second chapter, S15E07C02 *Consistent With*, DRAFTED 1 December 2026 and OPEN for his read** (`intake-2026-12-01-s15e07c02.md`), at his direction of 29 November, *"Tobble's conclusion about the visitor"*. Tobble enters, as his own finding, that what stands at the edge is consistent with a seed shed at the dock; the member Asteria reads it and does not sign it; the record still does not say what it is or whether it leaves. Open for him: whether *the visitor* meant the thing at the edge (as drafted) or the avatar of S15E06C02; the title; and the readings numbered in the intake.
+**A second chapter, S15E07C02 *Consistent With*, DRAFTED 1 December 2026 and ~~OPEN for his read~~ RULED and merged the same day** (`intake-2026-12-01-s15e07c02.md`), at his direction of 29 November, *"Tobble's conclusion about the visitor"*. Tobble enters, as his own finding, that what stands at the edge is consistent with a seed shed at the dock; the member Asteria reads it and does not sign it; the record still does not say what it is or whether it leaves. Open for him: whether *the visitor* meant the thing at the edge (as drafted) or the avatar of S15E06C02; the title; and the readings numbered in the intake. **RULED 1 December 2026** (*"Yes, as recommended"*; the intake's last section): the visitor is the thing at the edge, as drafted, and all nine readings stand, the title among them. Merged the same day (#2266). Nothing open (the label closed as stale by the triage of 7 December 2026).
 
 Dermot, 5 September 2026: a lingering shadow tries to invade Tobble's
 noögenic universe by assuming Tissadelle's appearance and form, but behaves
@@ -8744,9 +8769,9 @@ His rulings, verbatim: *"29th century AI defense systems will protect against al
 
 **RULED 7 December 2026, verbatim *"Recognition is the turn"* (choice 1, as recommended; intake, last section):** his *"a story dilemma about newly evolved sapient beings with sapient predators or owners"*. A kind crosses from semi-sapient to sapient while a sapient people preys on it or owns it. Choices: **(1) recognition is the turn (recommended)**: protection moves to the first rank at recognition; the predator people change at their own cost and are never stopped by force; ownership becomes guardianship and then ends; the story sits at the threshold. **(2)** a shadow kept shut: whether the kind has crossed stays unsettled and marked. **(3)** not in this metacycle. **Added the same day, verbatim:** *"Also a scenario where the older race declines and the younger race becomes more advanced"*. Recorded as the dilemma's long arc, within these bounds: the record says *people*, not *race*; *more advanced* means more reach or means, never more worth; the decline is a waning, never a collapse or a dystopia; there is no revenge plot. The question is whether the younger people meet the elder as the elder should have met them. **Added the same day, verbatim:** *"A planet with two or more different kinds of sentient sapient beings and people"*. Recorded as the dilemma's setting: the only place sapient predation can happen, since nothing hunts across biospheres. No such world is on record yet. The bounds are no hybrids, minds not ranked, no second Krenyi or Tír na nÓg, and disease possible within the shared biosphere. **Open:** whether the world exists in the first metacycle, and its design, which is Fable's when a chapter needs it.
 
-## Sentience and sapience grades — `sentience-and-sapience-grades.md`, 7 December 2026 — DEFINED by Opus at his direction; one reading settled, his to overrule
+## Sentience and sapience grades — `sentience-and-sapience-grades.md`, 7 December 2026 — DEFINED by Opus at his direction; one reading settled, his to overrule; partial evidence SETTLED BY FABLE 7 Dec 2026 (it does not count), his to overrule
 
-His direction, verbatim: *"definition of semi- demisemi- and hemidemisemi- sentience and sapience in very advanced animals"*, then *"compare with dolphins, whales, elephants, primates, dogs and cats"*. The prefixes halve, as the note values do: 4, 2 and 1 of eight observed columns. **Settled on the recommendation, his to overrule:** the grades count columns, not height; they measure what the record has observed; they sit below the sapience line only; and a sentience grade never reduces the Kernel's protection from harm. On clear evidence, great apes are semi-, elephants and dolphins demisemi-, whales hemidemisemi- (under-measured), and dogs and cats fall below the scale. **Open:** grading any named kind in the record, the in-world term, and whether partial evidence ever counts (recommended: no).
+His direction, verbatim: *"definition of semi- demisemi- and hemidemisemi- sentience and sapience in very advanced animals"*, then *"compare with dolphins, whales, elephants, primates, dogs and cats"*. The prefixes halve, as the note values do: 4, 2 and 1 of eight observed columns. **Settled on the recommendation, his to overrule:** the grades count columns, not height; they measure what the record has observed; they sit below the sapience line only; and a sentience grade never reduces the Kernel's protection from harm. On clear evidence, great apes are semi-, elephants and dolphins demisemi-, whales hemidemisemi- (under-measured), and dogs and cats fall below the scale. **Open:** grading any named kind in the record, the in-world term, and ~~whether partial evidence ever counts (recommended: no)~~. **Partial evidence does not count: settled by Fable 7 Dec 2026, his to overrule.** The note's own definition already says so (*"A column counts when the evidence is clear. A partial result is noted but not counted."*; "*Partial* means suggestive but not counted."), and its table places dogs below the scale on that rule. It is not a dilemma, since no two commitments clash, so by his rule of 13 October 2026 the recommendation stands. Nothing in `src/` changes; the note's own open line is marked in the same PR. Grading a named kind and the in-world term stay open until a page needs them.
 
 ## The regress that stops: why the Hyperomnium needs no origin beyond itself, and *who created the Creator* — `ideas.md`, 7 December 2026 — RECORDED at his *"Yes, add it"*; waits on a draft (Opus by default, as a working paper)
 
