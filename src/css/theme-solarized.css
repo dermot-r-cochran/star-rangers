@@ -2663,3 +2663,24 @@ main th {
 }
 .lore-entry__footer a { color: var(--color-accent); text-decoration: none; }
 .lore-entry__footer a:hover { text-decoration: underline; }
+
+/* --- The Archive Desk (src/archive-desk/index.md): plain HTML, no script --- */
+.desk-grade {
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  padding: var(--spacing-sm) var(--spacing-md);
+  margin: var(--spacing-md) 0 var(--spacing-sm);
+}
+.desk-grade legend {
+  padding: 0 var(--spacing-xs);
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  color: var(--color-text-muted);
+}
+.desk-grade label {
+  display: inline-block;
+  margin: var(--spacing-xs) var(--spacing-md) var(--spacing-xs) 0;
+  font-family: var(--font-ui);
+}
+.desk-reveal { max-width: var(--max-prose); margin: var(--spacing-sm) 0 var(--spacing-lg); }
+.desk-reveal summary { cursor: pointer; color: var(--color-accent); font-family: var(--font-ui); }

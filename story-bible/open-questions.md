@@ -181,7 +181,7 @@ section.
 
 ---
 
-## The Archive desk: a reading game built on Sen's genera — `archive-desk-game.md`, 7 December 2026 — RULED 7 December 2026, all as recommended (*"All as recommended"*)
+## The Archive desk: a reading game built on Sen's genera — `archive-desk-game.md`, 7 December 2026 — RULED 7 December 2026, all as recommended (*"All as recommended"*); BUILT the same day (`src/archive-desk/`)
 
 His question, verbatim: *"what kind of interactive game, if any, would complement the Star Rangers story?"*, then *"Yes, write it up"*. The proposal is a static reader's page where the reader grades a claim the record already holds (verified, consistent, sole or carried) and then sees the desk's grading from *Standing Claims*. Nothing is built. The three choices: (1) build it, hold it, or no game (recommended: a three-case deck now, with case 2 waiting on its sources); (2) out of world, outside the Codex, or in world as a Codex entry, which would extend canon (recommended: out of world); (3) no score, or a client-local tally (recommended: no score).
 
