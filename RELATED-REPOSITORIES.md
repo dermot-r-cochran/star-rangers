@@ -111,7 +111,11 @@ codex entry *Three Disciplines of the Record* mirrors them in-world
   beliefs are explicit objects with confidence and lifecycle state, evidence
   is validated before it may influence them, and every revision is kept.
   Mirrored by the record's canon statuses, the Codex of sourced accounts and
-  the Survey Archive.
+  the Survey Archive. Its `docs/case-studies/` holds a worked case for the
+  edge-node trust model of its ADR-0006 to ADR-0010, *the memory card that
+  was right* (7 December 2026): trust kept per source and facet, confidence
+  per claim, and calibration, with each section labelled fact, theory or
+  opinion. Nothing in it crosses into this repository.
 - **`dermot-r-cochran/Voting`** — a deterministic, invariant-preserving
   allocation engine in Rust: exact arithmetic, conservation asserted at every
   phase boundary, a loud stop preferred to a silent error. Mirrored by this
@@ -187,12 +191,13 @@ reference for how a thing is done here:
   `careful-memory`, `world-model`, `foundation-model`, `shadow-architect`,
   `visual-llm`.
 - Five keep **architecture decision records**: `swarm`, `careful-memory`,
-  `world-model`, `shadow-architect`, the ADM. `swarm` guards all five of its own
-  with a named test, so a breached decision fails CI rather than
-  drifting; `shadow-architect` guards four of its five (ADR 003 has no
-  guard yet); `world-model`'s tests exercise ADRs 001–004 without naming a
-  guard; the ADM's records are the specification's own and no test guards
-  them; and `careful-memory` names its guards in its README's safety table.
+  `world-model`, `shadow-architect`, the ADM. `swarm` guards all seven of its
+  Accepted ADRs with a named test (ADR-0008 to ADR-0010 are Proposed), so a
+  breached decision fails CI rather than drifting; `shadow-architect` guards
+  four of its five (ADR 003 has no guard yet); `world-model`'s tests exercise
+  ADRs 001–004 without naming a guard; the ADM's records are the
+  specification's own and no test guards them; and `careful-memory` names its
+  guards in its README's safety table.
 
 This section is the one place these lists and counts live. Each
 repository's own *Siblings by convention* paragraph points here instead of
