@@ -1,0 +1,3 @@
+### Changed
+
+- **Open questions triaged for the week** (`story-bible/open-questions.md`, 2026-12-07, Fable). One line is settled by recommendation, his to overrule: partial evidence never counts toward a sentience or sapience grade, as the note's own definition already says. Four stale clauses are closed against the repository: *Consistent With* awaiting his read (#2266), the lore owed by the work-and-residence rulings (#2293), the *Open for him* label on the layer pictures (#2389, #2390) and *Nothing is built* on the Archive desk (#2386). Five-O's second-season question stays parked, with a note of what Season 10 already carries. Nothing under `src/` changes, and no line is put to him.
