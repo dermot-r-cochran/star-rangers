@@ -159,7 +159,7 @@ section.
 
 ---
 
-## The Conceptual and Etheric layers in pictures: the design of 7 December 2026 (`images.md` § 122, Fable, at his *"Yes, hand it over"*) — four points of taste OPEN for him; the rest settled by Fable 7 Dec 2026, his to overrule
+## The Conceptual and Etheric layers in pictures: the design of 7 December 2026 (`images.md` § 122, Fable, at his *"Yes, hand it over"*) — the rest settled by Fable 7 Dec 2026; the four points RULED 7 December 2026, all as recommended (*"As recommended"*): 1 (a) and 2 (a) drawn the same day, 3 (a) to be generated, 4 (a)
 
 **Settled by Fable, under *Who approves whom*.** A layer is never the subject of a frame (`images.md`, *Conventions*). The Etheric is shown by a correlate with its control in frame, by a body that grew to it, by the hand at work, or by a diagram with no scale; the Conceptual layer takes a card and a label and never a clip. *The Mathematics of the Etheric Layer* keeps its one figure and gets nothing more. No new clip is asked for: the leaf lag and the wind's return are filed. The other listed pages keep what they have. Stage 2 (a card, a figure and one prompt, each after his pick) is Opus's, on the desktop.
 
