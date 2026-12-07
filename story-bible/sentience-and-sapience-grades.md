@@ -1,0 +1,83 @@
+# Sentience and sapience grades: semi-, demisemi-, hemidemisemi-
+
+**Status.** DEFINED by Opus on 7 December 2026, at Dermot's direction. Story bible only, and nothing is written to `src/`. One reading below was settled on the recommendation and is his to overrule: grades measure the evidence, not the height of a mind. A definition is Opus's work. Designing a particular people or kind remains Fable's work.
+
+## His words
+
+Dermot, 7 December 2026, verbatim:
+
+> definition of semi- demisemi- and hemidemisemi- sentience and sapience in very advanced animals
+
+> compare with dolphins, whales, elephants, primates, dogs and cats
+
+The same day he ruled that *"semi-sapient animals also have secondary rights of protection but not protection from natural predators"* (`intake-2026-12-07-defence-systems.md`).
+
+## The names mean what they say
+
+The prefixes come from the note values of music: semiquaver, demisemiquaver, hemidemisemiquaver. Each added prefix halves the value before it.
+
+| Grade | Share |
+|---|---|
+| **semi-** | one half |
+| **demisemi-** | one quarter (half of a half) |
+| **hemidemisemi-** | one eighth (half of a quarter) |
+
+The share is a share of a fixed list of eight observed capabilities, so the thresholds are 4, 2 and 1 of 8. The arithmetic stays plain: a kind is semi-sapient when it clearly shows at least four of the eight sapience columns.
+
+## The reading that makes the grades fit the record (settled, his to overrule)
+
+`src/lore/what-the-record-refuses.md` says minds are not ranked. Sapience is *"an observed capability and never a rank"*, and the Frontier Transformation Protocols' sapience clause is *"a threshold that protects, not a grade"*. So the grades are read this way:
+
+1. **They count columns, not height.** The eight columns below are separate capabilities, taken in any order. Two kinds at the same grade may show entirely different columns, because capability is a shape, not a height. Nothing in a grade implies an order in which minds acquire capabilities.
+2. **They measure what the record has observed.** The Frontier Transformation Protocols page says surveys get sapience wrong. A low grade can mean a kind is under-measured, not that its mind is less. Every grade is the observer's trust, built from partial evidence and never finished, which is the truth-and-trust theme applied to minds.
+3. **They sit below the line, and only there.** Recognition as a person is the sapience clause's own judgement, not a count of eight. Above the line nothing is graded: persons are not ranked. The grades say which animals hold the second rank of protection, and how well the record knows them.
+4. **Sentience grades never reduce protection from harm.** The Kernel counts any animal's suffering as harm. A sentience grade says *which* harms a kind can suffer, so that a system knows what to protect. For example, separation harms a kind that forms attachments, and loss harms a kind that grieves.
+
+## The sapience columns
+
+A column counts when the evidence is clear. A partial result is noted but not counted.
+
+1. **Self-model.** It recognises itself, by any sense.
+2. **Other minds.** It attributes intent or belief to others.
+3. **Planning.** It acts for a need that is not present yet.
+4. **Tool making.** It shapes an object for later use, not only uses one.
+5. **Culture.** It passes on learned traditions across generations.
+6. **Open symbol.** It combines symbols open-endedly, as in a grammar.
+7. **Abstraction.** It reasons about number, category or cause beyond the thing in front of it.
+8. **Accountability.** It makes and keeps commitments, and answers for them.
+
+## The sentience columns
+
+1. **Felt pain**, as distinct from reflex.
+2. **Fear and distress.**
+3. **Pleasure and play.**
+4. **Attachment.**
+5. **Curiosity and boredom.**
+6. **Consolation**: it comforts another in distress.
+7. **Grief.**
+8. **Reflective feeling**: it shows, or reports, that it knows what it feels.
+
+## Earth's yardstick: the six kinds compared
+
+**These are our century's findings.** They belong in the story bible only. The Archive's voice names nobody from our century, and an in-world page would state the comparison as the record's own survey. Grades are counted on clear evidence. *Partial* means suggestive but not counted.
+
+| Kind | Sapience columns clearly shown | Partial | Sapience grade | Sentience |
+|---|---|---|---|---|
+| Great apes (chimpanzees, bonobos, orangutans) | self-model (Gallup 1970), planning (Mulcahy & Call 2006, saving tools for later), tool making, culture (Whiten et al. 1999) | other minds (Krupenye et al. 2016, anticipatory looking in a false-belief test), open symbol (lexigram-trained apes), abstraction | **semi-** (4 clear) | columns 1–7; consolation (de Waal & van Roosmalen 1979) |
+| Elephants | self-model (Plotnik, de Waal & Reiss 2006, one of three Asian elephants), tool making (Hart et al. 2001, branches cut and shaped to switch flies) | other minds, culture (McComb et al. 2001, older matriarchs' social knowledge) | **demisemi-** (2 clear) | columns 1–7; consolation (Plotnik & de Waal 2014), attention to the remains of their own kind (McComb, Baker & Moss 2006) |
+| Dolphins (bottlenose) | self-model (Reiss & Marino 2001), culture (Krützen et al. 2005, sponge carrying) | open symbol (Herman et al. 1984, comprehension of artificial grammars), abstraction, individual names (Janik et al. 2006, signature whistles) | **demisemi-** (2 clear) | columns 1–6 clear; grief suggestive |
+| Whales (orcas, sperm whales, humpbacks) | culture (Noad et al. 2000, song spreading between populations; Rendell & Whitehead 2001, clans and codas) | self-model (orca results suggestive only) | **hemidemisemi-** (1 clear) | columns 1–4 clear; grief suggestive (an orca carrying her dead calf for weeks, 2018) |
+| Dogs | — | self-model by scent (Horowitz 2017), reading human pointing (Hare et al. 2002), word learning (Kaminski, Call & Fischer 2004) | **below the scale** on clear evidence; hemidemisemi- if partial evidence were counted | columns 1–5 clear |
+| Cats | — | discriminating their own names (Saito et al. 2019), secure attachment to people (Vitale et al. 2019) | **below the scale**; under-studied | columns 1–5 clear |
+
+**What the table shows, and why it supports reading 2.**
+
+- Whales rank below elephants and dolphins here for one reason: their minds are the hardest of the six to test, not evidence of less. The grade marks what has been measured.
+- Dogs and cats fall below the scale on clear evidence, but both are fully protected from harm by the Kernel. The second rank is about protection when something must be put first, not about whether suffering counts.
+- **Very advanced animals** are what the grades exist for: kinds near the line. In the record's present that means enhanced animals, Smart Pets and other worlds' near-sapient kinds. Earth's best are the yardstick that places them, not the top of the scale.
+
+## Open, his, when a page needs it
+
+- Whether any named kind in the record is graded. Nothing is assigned yet.
+- The in-world term. *Semi-sapient* is his word. Whether the Survey Corps writes the grades as fractions, as names, or both is left until a page needs it.
+- Whether partial evidence ever counts. The recommendation is no: a grade counts only clear evidence, and the partial results are listed beside it.
