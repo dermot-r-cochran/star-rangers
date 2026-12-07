@@ -1,3 +1,0 @@
-### Changed
-
-- **The Five Layers of Reality takes an emblem card and a figure** (`src/lore/five-layers.md`, `src/images/lore/five-layers.jpg`, 2026-12-07, Opus, at Dermot's *"As recommended"* to `story-bible/images.md` § 122). The header galaxy, with translucent planes across it, showed what the page says the layers are not. A Cosmology emblem card replaces it: device `lagrange`, five points side by side under one arc, with the page's phrase *Causal modes, not metaphorical planes*. *What Exists Is Not What Is Recorded* now opens with one diagram: the layers in the order of constraint, arrows down only, each layer's registration beside it and their extent in two brackets. Every label is the page's own words.

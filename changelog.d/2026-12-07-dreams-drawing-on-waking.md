@@ -1,3 +1,0 @@
-### Changed
-
-- **Dreams Across the Interval takes a drawing made on waking** (`src/lore/dreams-across-the-interval.md`, `src/images/lore/dreams-across-the-interval.jpg`, 2026-12-07, Opus, at Dermot's *"File take 1"*, under `story-bible/images.md` § 122). The October frame put a pale light on a cabin wall, where the page puts the effect in a sleeper. The new picture follows the page's own account of how a dream reaches anyone: as a work. It shows a kept cabin in morning light with the bunk slept in, and on the desk a freehand drawing of rooms too tall and too narrow for a body. Nobody is in the room, and nothing glows. It is generated and tagged as such.

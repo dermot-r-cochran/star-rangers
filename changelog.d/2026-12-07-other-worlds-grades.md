@@ -1,3 +1,0 @@
-### Added
-
-- **Sentience and sapience grades for other worlds' kinds** (`story-bible/sentience-and-sapience-grades.md`, 7 December 2026, at Dermot's request). A second table grades the grianmhór, the vessik, the Anstolik and the other named fauna on the record's own published evidence only, citing pages rather than papers. Every kind is below the scale today, mostly because it is unmeasured. Meta-dimensional beings are not graded. A new section records his remark that super- or hyper- grades are hard to define or measure, and why none is defined above the sapience line. `scripts/grade-check.py` now checks both tables, and the `grade-a-kind` skill covers the second.

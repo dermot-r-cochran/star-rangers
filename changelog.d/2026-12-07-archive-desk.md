@@ -1,3 +1,0 @@
-### Added
-
-- **The Archive Desk, a reading game outside the story** (`src/archive-desk/index.md`, 2026-12-07, Opus, at Dermot's *"All as recommended"* to `story-bible/archive-desk-game.md`). Three claims the record already holds, each with links to the pages that bear on it. The reader grades each claim by the four genera of Sen's *Standing Claims* (verified, consistent, sole, carried), then opens the desk's grading to compare. It is static HTML with no script, no score and no saved state, and it is written out of world. It shows only on an edition that carries all six Codex entries it links to, so the children's and young-adult editions see one line saying so. The Codex index links to it in one sentence, gated the same way; no Codex entry is changed.
