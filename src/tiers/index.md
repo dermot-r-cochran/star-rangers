@@ -117,7 +117,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
     finds what the senses and the heart make of them: longing, devotion, nearness, choice.
   </p>
   <p class="thread-section__description">
-    Adds <a href="/star-rangers/threads/orbital-five-o/">Orbital Five-O</a>, Seasons 4 and 10 —
+    Adds <a href="/star-rangers/threads/orbital-five-o/">Orbital Five-O</a>, Seasons 4, 10 and 17 —
     the Governor's Investigative Task Force — and
     <a href="/star-rangers/threads/young-star-rangers/">Young Star Rangers</a>, Season 9 —
     Cadets and Deputies in their first field postings. The young-adult reader's proxy is a
