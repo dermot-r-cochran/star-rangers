@@ -1,0 +1,61 @@
+---
+layout: base.njk
+title: "Season 17"
+eleventyComputed:
+  description: "Episodes and chapters in Season 17 of {{ site.name }}."
+permalink: /seasons/s17/
+---
+<nav class="chapter-breadcrumb" aria-label="Season location">
+  <ol class="breadcrumb" role="list">
+    <li><a href="/star-rangers/seasons/">Seasons</a></li>
+    <li aria-current="page">Season 17</li>
+  </ol>
+</nav>
+
+<h1 class="page-title">Season 17</h1>
+<p class="page-intro">
+  Orbital Five-O's third season, and one case. In the late winter of 2830, two years after the form went back up Eden's ring, the crew of <a href="/star-rangers/lore/orbital-habitats-compact/">Halcyon</a>'s bonded hall puts a maintenance crate on the instrument for no better reason than that the instrument is free. The crate is forty-three kilograms heavier than its manifest. Its leg began at <a href="/star-rangers/lore/antariksha/">Antariksha</a>'s dock, so Halcyon's bureau cannot finish it, and it comes up to the task force, which does what it has done since a drone was berthed twice. It goes to look at the thing the paper describes.
+</p>
+<p class="page-intro">
+  Season 4's first case turned on a machine that did less than its certificate claimed. This season's turns on one that does more, and on a question the Compact has had written down without ever having to answer it: when such a thing is found, whose is it to keep. The task force finds and refers. It does not keep.
+</p>
+<p class="page-intro">
+  Episode 1 opens the case on Halcyon's floor. The season stands alone, though a reader of <a href="/star-rangers/seasons/s04/">Season 4</a> and <a href="/star-rangers/seasons/s10/">Season 10</a> will know the letter, the raven and the shape of a close.
+</p>
+<p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (17 | threadForSeason).id }}/">{{ (17 | threadForSeason).name }}</a></p>
+
+{% set seasonNumber = "17" %}
+{% include "season-portraits.njk" %}
+{% set hasSeasonChapters = false %}
+{% set currentEpisode = "" %}
+{% for chapter in collections.chapters %}
+  {%- if (chapter.data.season ~ "") == seasonNumber -%}
+    {%- if not hasSeasonChapters %}{% set hasSeasonChapters = true %}{% endif -%}
+    {%- set episodeValue = chapter.data.episode ~ "" -%}
+    {%- if episodeValue != currentEpisode -%}
+      {%- if currentEpisode %}</ul></div>{% endif -%}
+      {%- set currentEpisode = episodeValue -%}
+      <div class="season-block">
+        <h2 class="season-block__title">
+          <a href="/star-rangers/seasons/s17/e{{ chapter.data.episode | zeroPad }}/">Episode {{ chapter.data.episode }}</a>
+        </h2>
+        <ul class="chapter-list" role="list">
+    {%- endif -%}
+          <li class="chapter-list__item">
+            <a href="/star-rangers{{ chapter.url }}">
+              <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
+              <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
+              {%- if chapter.data.location -%}
+              <span class="chapter-list__loc">{{ chapter.data.location }}</span>
+              {%- endif -%}
+            </a>
+          </li>
+  {%- endif -%}
+{% endfor %}
+{% if hasSeasonChapters %}
+  </ul></div>
+{% else %}
+  <p class="page-intro">This edition carries no chapters of this season.</p>
+{% endif %}
+
+{% include "season-nav.njk" %}

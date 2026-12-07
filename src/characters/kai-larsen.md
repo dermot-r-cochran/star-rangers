@@ -7,7 +7,7 @@ role: Commander, Orbital Five-O (Governor's Investigative Task Force)
 status: Active
 aliases:
   - "Commander Larsen"
-tags: [human, orbital-five-o, governor, orbital-habitats-compact, commander, season-2, season-4, season-10]
+tags: [human, orbital-five-o, governor, orbital-habitats-compact, commander, season-2, season-4, season-10, season-17]
 description: "A former Survey Corps officer who resigned over a jurisdictional wall and was hired by the Governor of Orbital Space Habitats to take one down: commander of the task force everyone calls Orbital Five-O."
 image: "kai-larsen.jpg"
 image_alt: "Commander Kai Larsen, a man with short greying hair, in a plain dark jacket, standing at a curved gallery above the terraced green interior of a habitat, looking out past the camera."
