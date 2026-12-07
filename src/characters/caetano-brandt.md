@@ -13,7 +13,7 @@ description: "The detective at the freight desk of Halcyon's bureau, who sent a 
 
 Caetano Brandt keeps the freight desk in the detective bureau of Halcyon, one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). In the late winter of 2830 UCSD he had been fourteen years in the bureau, and nine of them at that desk.
 
-The desk takes what the bonded hall sends across: a slip, a manifest, a figure that does not agree with another figure. Most of it is nothing, and he has said that what the work mostly teaches is how much of a hall's paper is honest.
+The desk takes what the bonded hall sends across: a slip, a manifest, a figure that does not agree with another figure. What he mostly learned from the audit of 2827 was how much of a hall's paper is honest.
 
 ## Known History
 
@@ -34,4 +34,4 @@ He does not question what he has not cautioned.
 
 The record gives no birth year, no family, and no account of where on Halcyon he lives or how he came to the bureau. It does not say what he looks like, and the page carries no portrait until it does. It does not name his Superintendent.
 
-See also: [Commander Kai Larsen](/star-rangers/characters/kai-larsen/), [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/), [Uncommissioned](/star-rangers/glossary/uncommissioned/).
+See also: [Commander Kai Larsen](/star-rangers/characters/kai-larsen/), [Alala](/star-rangers/characters/alala/), [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/).

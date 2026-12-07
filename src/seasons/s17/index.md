@@ -14,13 +14,10 @@ permalink: /seasons/s17/
 
 <h1 class="page-title">Season 17</h1>
 <p class="page-intro">
-  Orbital Five-O's third season, and one case. In the late winter of 2830, two years after the form went back up Eden's ring, the crew of <a href="/star-rangers/lore/orbital-habitats-compact/">Halcyon</a>'s bonded hall puts a maintenance crate on the instrument for no better reason than that the instrument is free. The crate is forty-three kilograms heavier than its manifest. Its leg began at <a href="/star-rangers/lore/antariksha/">Antariksha</a>'s dock, so Halcyon's bureau cannot finish it, and it comes up to the task force, which does what it has done since a drone was berthed twice. It goes to look at the thing the paper describes.
+  Orbital Five-O's third season, and one case. In the late winter of 2830, the second winter after the form went back up Eden's ring, the crew of <a href="/star-rangers/lore/orbital-habitats-compact/">Halcyon</a>'s bonded hall puts a maintenance crate on the instrument for no better reason than that the instrument is free. The crate is forty-three kilograms heavier than its manifest. Its leg began at <a href="/star-rangers/lore/antariksha/">Antariksha</a>'s dock, so Halcyon's bureau cannot finish it, and it comes up to the task force, which does what it has done since a drone was berthed twice. It goes to look at the thing the paper describes.
 </p>
 <p class="page-intro">
-  Season 4's first case turned on a machine that did less than its certificate claimed. This season's turns on one that does more, and on a question the Compact has had written down without ever having to answer it: when such a thing is found, whose is it to keep. The task force finds and refers. It does not keep.
-</p>
-<p class="page-intro">
-  Episode 1 opens the case on Halcyon's floor. The season stands alone, though a reader of <a href="/star-rangers/seasons/s04/">Season 4</a> and <a href="/star-rangers/seasons/s10/">Season 10</a> will know the letter, the raven and the shape of a close.
+  Episode 1 opens the case on Halcyon's floor, with a certificate that is in order, a form with every stamp on it, and a mass that agrees with neither. The season stands alone, though a reader of <a href="/star-rangers/seasons/s04/">Season 4</a> and <a href="/star-rangers/seasons/s10/">Season 10</a> will know the letter, the raven and the shape of a close.
 </p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (17 | threadForSeason).id }}/">{{ (17 | threadForSeason).name }}</a></p>
 
