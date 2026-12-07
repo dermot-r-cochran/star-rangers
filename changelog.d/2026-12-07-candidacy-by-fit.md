@@ -1,0 +1,3 @@
+### Changed
+
+- **Smart Pet candidacy is by fit, not grade** (`story-bible/sentience-and-sapience-grades.md`, 2026-12-07, at Dermot's *"Yes, add the candidacy line"*). The grades note now says that a kind's sentience and sapience grade decides protection, not candidacy. What decides candidacy is the assessment of what an animal's own cognition does with an asymmetry, along with cover, temperament, the institution's way of working, the team's need and the harness's load. Knopka's failed candidacy is the worked case. The line restates what published pages already show, and nothing under `src/` changes.
