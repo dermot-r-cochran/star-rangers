@@ -28,11 +28,15 @@ commentsCategory: lore
     <div class="codex-grid">
       {%- for entry in cat.items -%}
         <a class="codex-card" href="/star-rangers{{ entry.url }}">
-          {%- if entry.data.image -%}
-          <img class="codex-card__thumb" src="/star-rangers/images/{{ entry.data.image | loreImageRel }}" alt="{{ entry.data.image_alt | default(entry.data.title) }}" />
+          {%- set kids = edition.tier == "children" -%}
+          {%- set cardTitle = entry.data.title_children if (kids and entry.data.title_children) else entry.data.title -%}
+          {%- set cardImage = entry.data.image_children if (kids and entry.data.image_children) else entry.data.image -%}
+          {%- set cardAlt = entry.data.image_alt_children if (kids and entry.data.image_children) else entry.data.image_alt -%}
+          {%- if cardImage -%}
+          <img class="codex-card__thumb" src="/star-rangers/images/{{ cardImage | loreImageRel }}" alt="{{ cardAlt | default(cardTitle) }}" />
           {%- endif -%}
           <p class="codex-card__category">{{ entry.data.category | default("General") }}</p>
-          <h3 class="codex-card__title">{{ entry.data.title }}</h3>
+          <h3 class="codex-card__title">{{ cardTitle }}</h3>
         </a>
       {%- endfor -%}
     </div>
