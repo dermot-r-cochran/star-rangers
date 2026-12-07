@@ -478,6 +478,8 @@ This does not reopen *a concept is never pictured; it is carded*. A card
 stands for a concept as a page's image; a diagram draws a structure the text
 has already stated, in the body.
 
+**A layer is never the subject of a frame; a difference is** (design settled by Fable, 7 December 2026, at Dermot's *"Yes, hand it over"*; his to overrule; the reasons and the page-by-page plan are § 122). The Five Layers are causal modes, and a lens records a place at a time. So no photograph, generated picture or clip shows a layer: no realm, plane, veil, glow, aura, field or figure stands for one, and no template is ever drawn, because the record says it does not know what a template is. **The Etheric** is shown only by a correlate with its control in the same frame (the leaves late beside the reeds on time), by a body that grew to it, by the hand at work, or by a diagram of form with no scale. **The Conceptual layer** has no correlate a camera can stand in front of. It takes a card and a label on a diagram, and never a clip. A frame may show what people do about someone the layer keeps (a place set, a marker left blank), and its `image_alt` describes that and nothing more. Before a frame is called Etheric, ask whose observable it is by the page's own table: two clocks that disagree are the Physical signature, filed beside the Etheric one and not it.
+
 **The exemption, stated** (Dermot's ruling, 3 September 2026). The portfolio
 site takes only his own single-frame photographs; this repository is exempt
 from that rule, and the exemption has a shape:
@@ -16172,3 +16174,166 @@ written to either page):
   - **Proposed alt** (to be corrected to the filed frame): *Malati Deshmukh, a woman of about forty with warm brown skin, a round face and a long black plait, in a high-necked marigold tunic and a charcoal cardigan, standing by a long window in an empty plain common room and singing softly to herself, one hand on the sill; through the window the city inside the habitat rises on both sides and curves overhead in golden haze.*
   - **Written 6 December 2026** (Opus). **Filed 6 December 2026, round 1, take 2 of four**, at Dermot's *"File both picks"*. Verdicts: takes 1, 2 and 4 each drew a bindi, negated by name; take 3 had none but opened the cylinder's end cap onto open sky and a horizon, which the century triage fails. Take 2 has the clearest view along the cylinder, the city rising on both sides and meeting overhead under the axial light. **Retouched before filing:** the bindi removed by a local clone heal; no generator was used for the heal. **Flaws passed, named:** her hair shows more grey at the temple than the single thread asked for. **For the next portrait of a South Asian woman:** the generator drew a bindi in three of four takes despite the negative; name the forehead as bare in the description itself.
   - **Desktop step:** `node scripts/image-prompts.js --generate --only malati-deshmukh`; four variations in the first round, two rounds at most; judge each at full size by the triage above; file through `import-image.ps1 -MaxEdge 1200`, tag its provenance, and replace the borrowed card on `src/characters/malati-deshmukh.md` with `image:` and `image_alt` from the filed frame (removing its `image_caption`). If both rounds fail, record the rounds here and in `image-prompts.md` and leave the borrowed card.
+
+### 122. The Conceptual and Etheric layers in pictures: what may be shown, and which page takes what (designed 7 December 2026, Fable; stage 1 of 2, nothing generated, drawn or filed)
+
+**Why.** Dermot, 7 December 2026, verbatim: *"Yes, hand it over"*, to the line on the working folder's Waiting for Fable list that asked how the record may show the Conceptual and Etheric layers in stills, designed cards, diagrams and short clips, and which pages carry what. No plan existed. It is world-building design, so it is Fable's, and it is settled here under *Who approves whom* (`CLAUDE.md`); every point is his to overrule, and the four that are his taste are put as options at the end. **Stage 2 is Opus's**: the prompt for the one photograph, and the card and the figure drawn, read back and filed on the desktop. Nothing under `src/` changes in the pull request that adds this section. The cosmology is taken exactly as the pages state it. This section says only how a lens, a card and a figure may meet it.
+
+**Two things the request assumed that the record had already moved past.**
+
+- *The Mathematics of the Etheric Layer* is not without a picture. Its intake of 25 October filed it with no image, *"an abstract concept, complete without one"*. Since 15 November every page carries one, and § 83 (18 November) gave the page its persistence figure and recorded that *"the diagram is the picture"*. That decision is kept below.
+- The Five Layers picture is his own choice, and it has been looked at twice since. It went in on 25 July 2026 as *"Dermot's layered-planes galaxy"*, a change its commit called *"taste, not repair"* (`d4a273b0`; *History (2026-07-24)*, above). The photorealism audit of 11 October filed `five-layers` under *(I) Immaterial or abstract, non-photographic art right*, and on 25 November he classified the file as generated and it stayed. § 93 (22 November) replaced the twelve stock lore pictures, nine of them with cards, because *"a sky says nothing the page says"*. This picture was not stock, so that pass did not reach it. What this section says about it is therefore a recommendation put to him, not a settlement.
+
+#### The principle: a layer is never the subject of a frame
+
+*The Five Layers of Reality* says the layers *"are causal modes, not metaphorical planes"*. A photograph or a clip records a place at a time, and a mode is neither. Two sentences of the record say what a lens can do about that:
+
+- of the Etheric: *"A Material-layer instrument reads the extension only through its correlates, because an instrument is a kernel device"* (*The Mathematics of the Etheric Layer*);
+- of the Conceptual and Spiritual layers: *"No instrument reaches them, and no practice, devotional or technical, has ever been shown to"* (*The Five Layers of Reality*).
+
+A camera is an instrument. So a picture of the Etheric is always a picture of a correlate in the Physical or Material layer, and a picture of the Conceptual layer does not exist, even as a correlate.
+
+The request's working hypothesis was that the layers are shown by their effects where the Physical layer registers them. It was tested page by page. **It holds for Layer 3, with one correction, and it fails for Layer 2**, which registers in no frame at all.
+
+#### The test for any frame: whose observable is this?
+
+Ask it of the page's own table before a frame is planned, and again before it is captioned.
+
+| What is in frame | Whose it is, by the record |
+|---|---|
+| Two chronometers forty seconds apart; a clock whose disagreement comes and goes | The **Physical** signature (causal timing, bands 16–19). *Concordant Membranes*: *"Neither signature causes the other."* It is filed at the same stations as the Etheric signature and is not it. |
+| A Membrane Shadow | **Physical**: gravity, through the bulk. |
+| Leaves that answer the wind 0.1 to 0.4 seconds late | **Etheric**: the foliage's coupling, *"a reliable field indicator"* (*Dryadic Trees*). |
+| A pattern that goes on after its cause has stopped | **Etheric**: Layer 3's one observable. |
+| Pale bark; a grove whose plan follows the fault lines | **Etheric**, registered in a body over centuries. |
+| A chalk ring, thread, weights, water in vessels | **Material**: the hand, a procedure that reads Layer 3 by trial (*Constraint Literacy*). |
+| A bench of ordinary apparatus with nobody in the room | The kernel, unamended: the laboratory theory the extension is laid over. |
+| A dream near a narrowed Interval | **Etheric**, registered by a mind and by nothing a camera can stand in front of. |
+| One pattern among peoples who never met | **Conceptual**: Layer 2's one observable from below. It is a comparison, and it is in no one place. |
+| A place set for someone absent; a marker left blank | **Material**: what people do about someone the layer keeps. It is not the layer. |
+
+**The correction for Layer 3.** The request's own example, instrument drift filed beside *"Etheric interference"*, is the neighbouring signature. A frame of the two clocks is honest on a boundary page, and it is never captioned or described in an `image_alt` as the Etheric.
+
+#### What the Etheric layer may be shown as
+
+**A difference, with its control in the same frame.** The layer is read only as a departure from what the kernel alone would do, which is why the persistence figure draws two lines. A photograph or a clip of an Etheric effect needs both: the thing that answers the template, and beside it an ordinary thing answering the same cause on the kernel's schedule. The reeds stand beside the leaves. Without the control the frame is a tree in the wind.
+
+It has four forms, and the record already holds each once:
+
+1. **The lag, or the persistence, in motion.** A clip, because the page says of the observable *"That is a statement about time, and it is measured as one"*.
+2. **The body that grew to it.** A still: the pale bark and the plan of a dryadic grove.
+3. **The hand at work.** A still: chalk, thread and weights laid by someone testing where a thing holds. The line marks where a person tried, never where an edge is. It is the nearest thing to an outline the record has, and it is an outline drawn by trial.
+4. **A diagram of form.** Curves and bars drawn from the page's sentences, with no scale.
+
+**It may not be shown as:**
+
+- a realm, a plane, a stratum, a sheet, a veil, a mist, or a second landscape laid over the first;
+- a glow, an aura, a halo, a shimmer, light with no source, sparks, particles, field lines or anything a reader would call energy;
+- **a template, drawn**: no grid, lattice, wireframe, blueprint line or geometry laid over a thing or under the ground. The page says *"How a template is represented is not known"*, so a drawn template is a canon change made by drawing. This binds a diagram as well as a photograph;
+- roots, or anything else, going down into another storey. The Etheric glossary entry keeps the jargon and denies the picture: *"What reaches in reaches into a mode of constraint, not down into a lower storey of space"*;
+- a number on an axis or in a caption beyond the leaf lag its own page gives: *"No constant has been measured"*;
+- an instrument invented for the purpose. The record describes no Etheric analyst's instrument, readout or patch, so none is drawn;
+- a figure, a face or a presence standing for the layer.
+
+#### What the Conceptual layer may be shown as
+
+- **A card.** The designed, lettered form, where the words carry it.
+- **A label on a diagram.** It is the one layer that keeps a register, and a figure may say so in words.
+- **Beside it, never as it:** a photograph of what people in the record do about someone the layer keeps and nobody can address. A place set at a table. A marker with nothing on it. These are Material-layer frames. They are honest as that, and each `image_alt` describes what is in the frame and makes no claim about the layer. Two are on file.
+- **Reserved, and not yet available: the pair plate.** The layer's one observable is a sameness with no path between its two ends. Its honest still would be two made things from two peoples the record says never met, the same pattern on both, set side by side on an Archive table with nothing joining them. It may be made only for a recurrence that a page names, and no page names one under Layer 2 today. *Arilon* is the nearest catalogue of recurrence, but its page reads the pattern through the Cascade as the footprint of Champions, so `lore/arilon.jpg` stays that page's own and is not borrowed for a Layer 2 page.
+
+**It may not be shown as:**
+
+- anything on the Etheric list above;
+- a register pictured as a place or a thing: a library, an archive hall, shelves, a ledger, a list of names, a store of records, or a field of points each standing for a mind;
+- the conserved pictured as people: translucent figures, faces, crowds, silhouettes of light, anyone arriving or leaving. The page says what conservation looks like from below: *"not a message, not a presence, and nobody's voice"*;
+- the furniture of an afterlife: a light at the end of anything, a gate, clouds, motes rising. Two accounts stand over one observable, and the Archive rules on neither. A picture cannot decline to rule, so it shows neither;
+- a mind as a brain, a network, circuitry or nodes;
+- a conceptual realm's mathematics as symbols afloat in a space;
+- **a clip, of any kind.** *"It is retained. It does not continue."* A moving picture continues, so a clip of something conserved would show the one thing the page denies. Nothing in the layer's observable is a motion in any case.
+
+#### The cards already drawn stand
+
+On an emblem card the device is a family mark from the fixed vocabulary, never a drawing of the subject, and the soft ground behind it is the template's own on every card, not light from the thing named. So *Etheric* (three nested arcs), *Conceptual Conservation* (three rings), *Constraint Literacy* and *Unfounded* stand as drawn. A later read need not raise the ground as a glow.
+
+#### Page by page
+
+**Which pages are here.** A page is listed if its subject is one of the two layers, an observable or signature of one, or the practice of reading one. Some seventy-five pages use the word *Etheric* and some thirty name the Conceptual layer or its terms; the rest keep what they have and are not listed. Three that the request named are in that group: *The Cosmic Cascade* and *The Common Manifold* keep their cards and figures, and *Membrane Shadows* keeps its photograph, which is of the Physical signature and says so. Each page below was read, and its filed picture looked at, before its line was decided.
+
+**1. *The Five Layers of Reality* (lore): an emblem card in place of the picture, and one diagram in the body. Both are recommended, and both are his to pick (options 1 and 2 below).**
+
+*The case against the galaxy.* It rests on what the picture shows. The galaxy is a sky, and nothing on the page is a sky. The translucent sheets laid across it are the one thing the page's second paragraph says the layers are not, *"metaphorical planes"*, and its `image_alt` describes them as *"suggesting depth strata"*. The page then spends its last section taking the nested picture apart. So the header teaches the misreading and the body has to undo it. The standing rule points the same way: *a concept is never pictured; it is carded* (*Conventions*), and its three neighbours in the lore index (the Cascade, the Membranes, the Manifold) are cards, two of them since § 93. No other page borrows the file. Against all that stands one fact: he chose this picture himself, as taste. So the replacement is put to him, with the card recommended.
+
+*The card.* The cosmology cards' violet-navy ground and layout, so that it sits with the Cascade, Membranes and Manifold cards. Category line *Cosmology*; the title; and for the epithet a phrase the page already holds word for word: *Causal modes, not metaphorical planes*. Stage 2 chooses the device at page size, between two. One is five points under one arc (`lagrange` in the fixed vocabulary), the only device with five of anything, read here as five modes side by side under one bound, none inside another and none above another. The other is `triad`, the vocabulary's mark for a classification, which the *Etheric* card already carries. The script files `lagrange` under orbital mechanics, so if the five points read that way on the drawn card, it is `triad`. The card must not draw `rings` (concentric: the page says *"Rings of one figure would share a centre"*, and the layers do not), `chevron` (a stack, and the Cascade's own mark), or `sphere` (a world), and no new device of five stacked bars or sheets is made for it. The `image_alt` is written from the card as drawn, and the file's line in the provenance list moves from generated to card.
+
+*The diagram.* The page states an order, so the 29 September convention allows a figure, and it belongs at the head of *What Exists Is Not What Is Recorded*, where the page itself argues about which picture is right. One figure holds the page's three relations, each with its own kind of mark so they cannot be run together. Five labelled boxes stand in one column in the page's order, each with its name and its one-line definition. **Constraint** is a solid arrow between each box and the next, pointing down only, labelled once: *constraint runs downward, and it is total*. **Registration** has no arrow. A word stands beside each box instead: *grounds without naming* at Layer 1, *keeps a register* at Layer 2, *instantiate without naming* at Layers 3 to 5, with Layer 2's box alone carrying the class mark, named on the figure. **Extent** is two brackets down one side: *multiverse-wide* over Layers 1 and 2, *this universe alone* over Layers 3 to 5. A last column may give each layer's *Observable Effects* line, word for word, under the heading of what an observer is given. The caption carries the disclaimer in words: the rows are the order of constraint, not positions, and nothing here is above anything else in space. The figure must not draw concentric rings, since the page grants them for constraint alone and then shows them failing on registration and on extent. It must not draw sheets or planes in perspective, an upward arrow for registration (which is partial and is not a flow), a human figure, or any number. It adds no fact, and every label is a phrase from the page. One risk is named so that stage 2 can judge the drawn figure against it: a column of five boxes can itself read as the stack the page takes apart. The words beside the boxes and the caption are there to prevent that, and a figure that still reads as storeys at page size is not filed.
+
+**2. *The Mathematics of the Etheric Layer* (lore): keeps its one figure. No header image and no second figure.**
+
+The persistence figure is in frame already: a pattern held level while its trigger drives it, then two lines parting at *trigger removed*, with no scale on either axis. It is the layer's one observable drawn as the page states it, and it is this section's control rule in its plainest form. Three additions were weighed and none adds something true. *A header card* would repeat the *Etheric* card, and § 83's *"the diagram is the picture"* stands. *A second figure of a constraint shrinking a set*, one region inside another, is valid mathematics and is the page's own sentence (*"Lay a constraint over any set of possibilities and the set gets smaller or stays the same"*). Drawn, though, a region reads as a place, which is the misreading the page's scope section exists to stop (*"The mathematics does not make the Etheric a place"*), and the page says it does not know what kind of object a template is. *A figure of a coefficient against distance from a boundary* is refused outright: it would give a shape to a number the record says nobody has measured.
+
+**3. *Etheric* (glossary), and the timeline entry *Boundary Readings Classified as Etheric Interference* (~2780), which borrows its card: keep.** A card is the right form for the layer named as a concept. The timeline entry took the card of its own subject in § 89, in place of a protocol cover dated decades later, and that holds.
+
+**4. *Conceptual Conservation* (glossary): keeps its card.** The epithet, *No coherent mind is lost*, is the principle in the entry's own words. No photograph is owed.
+
+**5. *Dryadic Trees* (lore): keeps its photograph and its clip. This is the layer's worked case.** The still is seven pale trees close on a low mound at the edge of a reed marsh, by day. It shows the body that grew to the layer, with ordinary reeds around it. The clip is ten seconds from a fixed survey camera: one breath of wind crosses the reeds and then, a moment behind it, the leaves. Both the control and the lag are in one held frame. Nothing is to be added, and no glow, figure or root going down is ever to be.
+
+**6. *Concordant Membranes and Intermembrane Bleed* (lore), and *Intermembrane Bleed* (glossary), which borrows its card: keep the card and the two-panel figure.** Panel B is already the honest diagram of the Etheric's reach across the Interval: one bar among four, labelled with its carrier and what it carries. It draws the carrier and never the template. The page says of its own model *"This is an instrument model, not a claim about what the Etheric layer fundamentally is"*, and the figure keeps to that.
+
+**7. *Boundary Zones and Concordant Edges* (lore) and *Intermembrane Bleed Graded Against the Boundary Types* (timeline, 2819): keep the Dock Seven frame, under the caption rule.** Two identical sealed clocks over two doors, forty seconds apart and both right. It is the Physical signature. On the 2819 entry it stands for the event the grading is of, which has two signatures, and its `image_alt` describes clocks and makes no Etheric claim. That is correct and stays so.
+
+**8. *Dreams Across the Interval* (lore): a new photograph is recommended, and the pick is his (option 1 below).**
+
+*What is filed.* A dark cabin with an empty unmade bunk, a small window, and on the far wall a pale indistinct shape of light. Two points count against it. The shape on the wall is a light with no source, placed where a camera could see it. The October prompt asked for exactly that (*"on the far wall a faint indistinct patterning of light"*), so the frame is faithful to its brief; it is the brief that put on a wall what the page puts in a sleeper. And at full size the cabin is riveted plate, stained panels and metal bunks. The century audit of 11 October filed the frame under *(A) Reads 29th century, or plain with nothing period*, so this second point is a new reading, made at full size against the *well kept* ruling of the same day, and it is his to weigh. The October prompt's own note was right and is kept: *the room is empty in both directions*, because the mechanism refuses a sender.
+
+*The design.* The page already says how a dream reaches anyone else: it is *"told, drawn, written, sung"*, and *"That is a work, with an author and a date"*. So the frame is the work, and the dream is never pictured (the S01E02 clip notes reached the same rule for *A Working That Worked*). A kept cabin of the century on a habitat near a narrowed Interval, in the first light of its morning, taken by the cabin's occupant with their own camera before the sheet was put away. The bunk has been slept in and left, the cover turned back. On the fold-down desk lies one thin, rigid, matte sheet, unlit, with a stylus beside it, and on the sheet a freehand drawing in dark line: a run of rooms in careful perspective whose proportions are wrong for a body, with doorways too tall and too narrow and a ceiling too far off, some lines restarted and one corner unfinished. That is the page's own phrase, *"rooms built to proportions no one here sits inside"*. Through the window is the ordinary local view, the habitat's own ground curving up, which carries the century and is also the control: the local grammar outside, and a different one on the sheet. Nobody is in the room. The drawing has no figure, face, eye or anyone standing in a doorway, and nothing that could read as a sender or a visitor. It is not a diagram, a ruled plan, a circle, a sigil or a pattern, and it carries no lettering. Nothing glows, least of all the sheet. The `image_alt` says *a drawing made on waking*.
+
+**9. *Constraint Literacy* (glossary): keeps its card.** The hand itself is pictured where it belongs, on the pages of the person who has it: Elvira's portrait (crouched on a chalk floor, setting a weight on a thread of a survey grid, with vessels of water at intervals and a straightedge and a plumb line on the table) and the header of *The Broken Causeway* (a wide chalk ring with stone weights, glasses of water and a stretched thread, a woman seated at its centre and a man crouched at its rim, touching nothing). Those two frames are the standing pattern for form 3 above. The witchcraft negatives on Elvira's entry stay whole.
+
+**10. *Compact Dimensions* (glossary): keeps its figure.** The entry is about where an Etheric effect becomes measurable, and its figure draws dimensions, not the layer.
+
+**11. *A Generalisation of Quantum Mechanics* (lore): keeps the quiet bench.** A long pale bench with five optical holders and a sealed housing, in a bare kept laboratory. Nobody is in the room. It is a frame of the kernel, the laboratory theory that survives exactly, and it is honest because nothing in it is offered as the extension.
+
+**12. *What a Mind Is Carried By* (lore): keeps the set place.** A sealed housing at one side of a table, an empty chair at the other, a cup of something warm put down as a courtesy. A Material-layer frame beside Layer 2, under the rule above.
+
+**13. *The Resurrection and the Life* (lore, the overlay's page): keeps the burial ground.** Rows of plain rounded markers with nothing on them, in wet grass at first light. The markers are blank, which is the Archive declining to rule, in a picture.
+
+**14. *Unfounded* (glossary) and *Predatory Entities* (lore): keep the card and the empty compartment.** A made bunk, a cup, and a chair turned to face a bare wall, with nobody there. *The Five Layers* says of these patterns, recorded at Layer 2 and grounded in nothing, that every attempt to negotiate with one failed the same way, *"not refused, simply unanswered"*, and the frame is of that.
+
+#### Clips: whether one earns its place
+
+A clip is justified only where the point is a motion a still cannot show (Dermot, 22 November 2026, verbatim: *"That might be a valid reason for adding a video clip or GIF when a still image would not capture the idea well"*).
+
+- **The Etheric is the one layer a clip can serve**, because its observable is a statement about time. Both motions the record states are filmed already, in the same grove: the leaf lag on *Dryadic Trees* (clip AB in `video-prompts.md`, filed 30 November 2026 as a re-timed composite at his word) and the wind's return with the leaves a moment behind (clip V, *The wind comes back*, S01E03C02, filed 2 December 2026). **No new clip is asked for.**
+- **Clip T, if it is ever reopened.** *Against the wind* (S01E02C02), shelved on 20 November after four takes, is the purest case: the crowns move and the wind has died. It is Layer 3's one observable, a pattern outlasting its cause. Whether to run it again is the clip triage's question, not this section's. If it runs, it is judged by the control rule: the reeds must be seen to stand still in the same held frame.
+- **The Five Layers page takes no clip.** One layer's effect would have to stand for five.
+- **The Conceptual layer takes no clip**, for the reason above.
+- ***Dreams Across the Interval* takes no clip.** A dream is not pictured, and a sleeper does not move.
+- **The clocks are not this section's.** A clip of two clocks is a clip of the Physical signature and is judged under its own entries.
+
+#### Open for him: four points of taste, each with a recommendation
+
+None holds the pull request, which changes nothing a reader sees. Stage 2 draws and generates nothing for points 1 to 3 until he has picked.
+
+1. **The header of *The Five Layers of Reality*.**
+   - **(a)** The emblem card, as designed at 1 above. **Recommended:** the picture shows planes and the page says the layers are not planes, and the page's neighbours in the index are cards.
+   - **(b)** The galaxy stays. It was his choice in July, and the 11 October audit passed it as abstract art.
+2. **A figure on *The Five Layers of Reality*.**
+   - **(a)** Add the one figure designed at 1 above. **Recommended:** the page spends a section on which picture of the layers is wrong, and gives a visual reader none that is right.
+   - **(b)** Leave the page without one. A column of boxes may read as the stack the page denies, and the text is complete as it stands.
+3. **The picture on *Dreams Across the Interval*.** A filed frame is not remade until he picks.
+   - **(a)** The drawing made on waking, as designed at 8 above. **Recommended:** it is the page's own account of how a dream reaches anyone, and it shows the outline the thing cast and not the thing.
+   - **(b)** The filed subject kept and remade to the century's look with the wall left bare: a slept-in bunk and a window. True, and it says only that someone slept.
+   - **(c)** Leave the filed frame.
+4. **Whether the Conceptual layer ever gets a photograph of its own.**
+   - **(a)** No: it keeps cards, a label on the Five Layers figure, and the frames that stand beside it. **Recommended:** the layer's force on the page is that nothing below reads it, and a page naming a recurrence would be new canon, not picture work.
+   - **(b)** Yes, later: a lore extension names one recurrence between two peoples the record says never met, and the pair plate is made for it.
+
+#### For stage 2 (Opus, desktop)
+
+1. After his pick on option 1, draw the Five Layers card with `scripts/make-emblem-card.ps1`, `-WhatIf` first, in place at the path the page's `image:` names. Look at it at full size and at index size, decide `lagrange` or `triad` there, write the `image_alt` from the card as drawn, and record the command in `image-prompts.md`. The epithet must match the page word for word.
+2. After his pick on option 2, draw the Five Layers figure as inline SVG under the 29 September convention, using only the classes the existing figures use. Read every label against the page, and read the figure back in a light and a dark theme.
+3. Write the *Dreams* prompt only after his pick on option 3, opening as a documentary photograph taken inside the world by a 29th-century camera, and judge each take with `image-critic`: first the century, then any light with no source, then any figure in the room or in the drawing.
+4. Check `lib/locked-pages.json` before each edit. None of the three pages was locked on 7 December 2026.
+
+**Counter-critic (Opus, 7 December 2026), run on this section's proposals before it landed:** 1 improvement landed (the standing rule in *Conventions*); 4 changes withheld from settlement, of which the Five Layers header, the Five Layers figure and the *Dreams* picture are put to him above and the card's device is left to stage 2; 0 regressions dropped. It found that the galaxy was his own choice of July 2026, which the first draft of this section had called settled by rule, and every quotation here was checked against its page.

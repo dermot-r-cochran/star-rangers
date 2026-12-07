@@ -159,6 +159,28 @@ section.
 
 ---
 
+## The Conceptual and Etheric layers in pictures: the design of 7 December 2026 (`images.md` § 122, Fable, at his *"Yes, hand it over"*) — four points of taste OPEN for him; the rest settled by Fable 7 Dec 2026, his to overrule
+
+**Settled by Fable, under *Who approves whom*.** A layer is never the subject of a frame (`images.md`, *Conventions*). The Etheric is shown by a correlate with its control in frame, by a body that grew to it, by the hand at work, or by a diagram with no scale; the Conceptual layer takes a card and a label and never a clip. *The Mathematics of the Etheric Layer* keeps its one figure and gets nothing more. No new clip is asked for: the leaf lag and the wind's return are filed. The other listed pages keep what they have. Stage 2 (a card, a figure and one prompt, each after his pick) is Opus's, on the desktop.
+
+**Open for him.** Stage 2 draws and generates nothing for points 1 to 3 until he has picked. The counter-critic (Opus) withheld all three from settlement.
+
+1. **The header of *The Five Layers of Reality*.** It is a spiral galaxy with translucent planes across it, his own choice of July 2026 (*"taste, not repair"*, `d4a273b0`).
+   - **(a)** An emblem card in the cosmology cards' form, with the epithet *Causal modes, not metaphorical planes*. **Recommended:** the picture shows planes and the page says the layers are not planes, and the page's neighbours in the index are cards.
+   - **(b)** The galaxy stays.
+2. **A figure on *The Five Layers of Reality*.**
+   - **(a)** One diagram at the head of *What Exists Is Not What Is Recorded*: five boxes in a column, constraint as downward arrows, registration as words, extent as two brackets. **Recommended:** the page spends a section on which picture of the layers is wrong and gives a visual reader none that is right.
+   - **(b)** Leave the page without one. A column of boxes may read as the stack the page denies.
+3. **The picture on *Dreams Across the Interval*.** The filed frame shows a pale light on a cabin wall, as its October prompt asked, where the page puts the effect in a sleeper; at full size the cabin is riveted and stained, though the 11 October century audit passed it.
+   - **(a)** A drawing made on waking, lying on the desk of a kept cabin, with the ordinary local view through the window; nobody in the room and no figure in the drawing. **Recommended:** the page says a dream crosses to another person only as a work, *"told, drawn, written, sung"*.
+   - **(b)** The filed subject remade to the century's look with the wall left bare.
+   - **(c)** Leave the filed frame.
+4. **Whether the Conceptual layer ever gets a photograph of its own.**
+   - **(a)** No: cards, a label on the Five Layers figure, and the frames that stand beside it (a place set, a marker left blank). **Recommended:** a page naming a recurrence would be new canon, not picture work.
+   - **(b)** Yes, later: a lore extension names one recurrence between two peoples the record says never met, and a pair plate is made for it.
+
+---
+
 ## The Archive desk: a reading game built on Sen's genera — `archive-desk-game.md`, 7 December 2026 — RULED 7 December 2026, all as recommended (*"All as recommended"*)
 
 His question, verbatim: *"what kind of interactive game, if any, would complement the Star Rangers story?"*, then *"Yes, write it up"*. The proposal is a static reader's page where the reader grades a claim the record already holds (verified, consistent, sole or carried) and then sees the desk's grading from *Standing Claims*. Nothing is built. The three choices: (1) build it, hold it, or no game (recommended: a three-case deck now, with case 2 waiting on its sources); (2) out of world, outside the Codex, or in world as a Codex entry, which would extend canon (recommended: out of world); (3) no score, or a client-local tally (recommended: no score).
