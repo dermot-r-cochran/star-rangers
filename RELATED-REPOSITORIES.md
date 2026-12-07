@@ -111,7 +111,11 @@ codex entry *Three Disciplines of the Record* mirrors them in-world
   beliefs are explicit objects with confidence and lifecycle state, evidence
   is validated before it may influence them, and every revision is kept.
   Mirrored by the record's canon statuses, the Codex of sourced accounts and
-  the Survey Archive.
+  the Survey Archive. Its `docs/case-studies/` holds a worked case for the
+  edge-node trust model of its ADR-0006 to ADR-0010, *the memory card that
+  was right* (7 December 2026): trust kept per source and facet, confidence
+  per claim, and calibration, with each section labelled fact, theory or
+  opinion. Nothing in it crosses into this repository.
 - **`dermot-r-cochran/Voting`** — a deterministic, invariant-preserving
   allocation engine in Rust: exact arithmetic, conservation asserted at every
   phase boundary, a loud stop preferred to a silent error. Mirrored by this
