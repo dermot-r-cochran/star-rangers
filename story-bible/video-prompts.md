@@ -176,7 +176,7 @@ present (his choice the same day), never in a period film look.
 
 ### A layer is never filmed
 
-Design settled by Fable, 7 December 2026, his to overrule; the rule is in `images.md` (*Conventions*, *A layer is never the subject of a frame*) and its reasons in § 122 there. No clip shows the Conceptual or the Etheric layer as a place, a light or a presence. The Etheric's one observable is a statement about time, so it is the one layer a clip can serve, and only as a difference with its control in the same held frame: the reeds answer the wind and the leaves answer a moment later (clip AB below, filed). A take without the control is a tree in the wind. The Conceptual layer takes no clip at all. Its page says of a conserved mind *"It is retained. It does not continue"*, and a moving picture continues.
+Design settled by Fable, 7 December 2026, his to overrule; the rule is in `images.md` (*Conventions*, *A layer is never the subject of a frame*) and its reasons in § 122 there. No clip shows the Conceptual or the Etheric layer as a place, a light or a presence. A being the record says gives its own light is a being and not the layer, and is judged under its people's rules. The Etheric's one observable is a statement about time, so it is the one layer a clip can serve, and only as a difference with its control in the same held frame: the reeds answer the wind and the leaves answer a moment later (clip AB below, filed). A take without the control is a tree in the wind. The Conceptual layer takes no clip at all. Its page says of a conserved mind *"It is retained. It does not continue"*, and a moving picture continues.
 
 ### A brief binds canon; the rest is offered
 

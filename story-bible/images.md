@@ -478,7 +478,7 @@ This does not reopen *a concept is never pictured; it is carded*. A card
 stands for a concept as a page's image; a diagram draws a structure the text
 has already stated, in the body.
 
-**A layer is never the subject of a frame; a difference is** (design settled by Fable, 7 December 2026, at Dermot's *"Yes, hand it over"*; his to overrule; the reasons and the page-by-page plan are § 122). The Five Layers are causal modes, and a lens records a place at a time. So no photograph, generated picture or clip shows a layer: no realm, plane, veil, glow, aura, field or figure stands for one, and no template is ever drawn, because the record says it does not know what a template is. **The Etheric** is shown only by a correlate with its control in the same frame (the leaves late beside the reeds on time), by a body that grew to it, by the hand at work, or by a diagram of form with no scale. **The Conceptual layer** has no correlate a camera can stand in front of. It takes a card and a label on a diagram, and never a clip. A frame may show what people do about someone the layer keeps (a place set, a marker left blank), and its `image_alt` describes that and nothing more. Before a frame is called Etheric, ask whose observable it is by the page's own table: two clocks that disagree are the Physical signature, filed beside the Etheric one and not it.
+**A layer is never the subject of a frame; a difference is** (design settled by Fable, 7 December 2026, at Dermot's *"Yes, hand it over"*; his to overrule; the reasons and the page-by-page plan are § 122). The Five Layers are causal modes, and a lens records a place at a time. So no photograph, generated picture or clip shows a layer: no realm, plane, veil, glow, aura, field or figure stands for one, and no template is ever drawn, because the record says it does not know what a template is. A body the record says gives its own light, a Caomhari at a Conjunction window, is a being and not the layer: it is pictured under the rules for a people, and its light licenses no glow anywhere else. **The Etheric layer itself** is shown only by a correlate with its control in the same frame (the leaves late beside the reeds on time), by a body that grew to it, by the hand at work, or by a diagram of form with no scale. **The Conceptual layer** has no correlate a camera can stand in front of. It takes a card and a label on a diagram, and never a clip. A frame may show what people do about someone the layer keeps (a place set, a marker left blank), and its `image_alt` describes that and nothing more. Before a frame is called Etheric, ask whose observable it is by the page's own table: two clocks that disagree are the Physical signature, filed beside the Etheric one and not it. The two filed frames this touches, the Five Layers galaxy and the *Dreams Across the Interval* cabin, stand until he picks (§ 122, options 1 and 3).
 
 **The exemption, stated** (Dermot's ruling, 3 September 2026). The portfolio
 site takes only his own single-frame photographs; this repository is exempt
@@ -16202,13 +16202,14 @@ Ask it of the page's own table before a frame is planned, and again before it is
 | What is in frame | Whose it is, by the record |
 |---|---|
 | Two chronometers forty seconds apart; a clock whose disagreement comes and goes | The **Physical** signature (causal timing, bands 16–19). *Concordant Membranes*: *"Neither signature causes the other."* It is filed at the same stations as the Etheric signature and is not it. |
-| A Membrane Shadow | **Physical**: gravity, through the bulk. |
+| A Membrane Shadow; a Photographic Being | **Physical**: gravity, through the bulk; and this side's daylight gathered into a far-side outline. Nothing crossed. |
 | Leaves that answer the wind 0.1 to 0.4 seconds late | **Etheric**: the foliage's coupling, *"a reliable field indicator"* (*Dryadic Trees*). |
 | A pattern that goes on after its cause has stopped | **Etheric**: Layer 3's one observable. |
 | Pale bark; a grove whose plan follows the fault lines | **Etheric**, registered in a body over centuries. |
 | A chalk ring, thread, weights, water in vessels | **Material**: the hand, a procedure that reads Layer 3 by trial (*Constraint Literacy*). |
 | A bench of ordinary apparatus with nobody in the room | The kernel, unamended: the laboratory theory the extension is laid over. |
 | A dream near a narrowed Interval | **Etheric**, registered by a mind and by nothing a camera can stand in front of. |
+| A Caomhari in a body at a Conjunction window, luminous by its own voice | **Etheric, seen in a body**: *"A Luminescent Ethereal Being is the Etheric channel seen in a body"*. The neighbour's coupling of sound and light holds on this side only while the bleed runs, and *"The light is theirs and the energy is theirs."* It is a person with a light of their own, not the layer. |
 | One pattern among peoples who never met | **Conceptual**: Layer 2's one observable from below. It is a comparison, and it is in no one place. |
 | A place set for someone absent; a marker left blank | **Material**: what people do about someone the layer keeps. It is not the layer. |
 
@@ -16218,17 +16219,19 @@ Ask it of the page's own table before a frame is planned, and again before it is
 
 **A difference, with its control in the same frame.** The layer is read only as a departure from what the kernel alone would do, which is why the persistence figure draws two lines. A photograph or a clip of an Etheric effect needs both: the thing that answers the template, and beside it an ordinary thing answering the same cause on the kernel's schedule. The reeds stand beside the leaves. Without the control the frame is a tree in the wind.
 
-It has four forms, and the record already holds each once:
+The layer itself has four forms, and the record already holds each once:
 
 1. **The lag, or the persistence, in motion.** A clip, because the page says of the observable *"That is a statement about time, and it is measured as one"*.
 2. **The body that grew to it.** A still: the pale bark and the plan of a dryadic grove.
 3. **The hand at work.** A still: chalk, thread and weights laid by someone testing where a thing holds. The line marks where a person tried, never where an edge is. It is the nearest thing to an outline the record has, and it is an outline drawn by trial.
 4. **A diagram of form.** Curves and bars drawn from the page's sentences, with no scale.
 
+**One licensed light, and it is a person's.** The record holds a single case of something luminous on the Etheric channel: the Caomhari who cross in a body at a Conjunction window and are luminous by their own voices, *a lamp's worth* and never more, for as long as the window lasts (*Luminescent Ethereal Beings*). That is a body giving light by physics its page states, so it falls under *nothing glows that would not glow*, and any picture of it is a picture of a people, governed by the rules for a people and by the Union's contact doctrine. It is not a picture of the layer, and it licenses no glow on a wall, a tree, an instrument or the air.
+
 **It may not be shown as:**
 
 - a realm, a plane, a stratum, a sheet, a veil, a mist, or a second landscape laid over the first;
-- a glow, an aura, a halo, a shimmer, light with no source, sparks, particles, field lines or anything a reader would call energy;
+- a glow, an aura, a halo, a shimmer, light with no source, sparks, particles, field lines or anything a reader would call energy (the one licensed light is the Caomhari's own, above);
 - **a template, drawn**: no grid, lattice, wireframe, blueprint line or geometry laid over a thing or under the ground. The page says *"How a template is represented is not known"*, so a drawn template is a canon change made by drawing. This binds a diagram as well as a photograph;
 - roots, or anything else, going down into another storey. The Etheric glossary entry keeps the jargon and denies the picture: *"What reaches in reaches into a mode of constraint, not down into a lower storey of space"*;
 - a number on an axis or in a caption beyond the leaf lag its own page gives: *"No constant has been measured"*;
@@ -16282,7 +16285,7 @@ The persistence figure is in frame already: a pattern held level while its trigg
 
 **7. *Boundary Zones and Concordant Edges* (lore) and *Intermembrane Bleed Graded Against the Boundary Types* (timeline, 2819): keep the Dock Seven frame, under the caption rule.** Two identical sealed clocks over two doors, forty seconds apart and both right. It is the Physical signature. On the 2819 entry it stands for the event the grading is of, which has two signatures, and its `image_alt` describes clocks and makes no Etheric claim. That is correct and stays so.
 
-**8. *Dreams Across the Interval* (lore): a new photograph is recommended, and the pick is his (option 1 below).**
+**8. *Dreams Across the Interval* (lore): a new photograph is recommended, and the pick is his (option 3 below).**
 
 *What is filed.* A dark cabin with an empty unmade bunk, a small window, and on the far wall a pale indistinct shape of light. Two points count against it. The shape on the wall is a light with no source, placed where a camera could see it. The October prompt asked for exactly that (*"on the far wall a faint indistinct patterning of light"*), so the frame is faithful to its brief; it is the brief that put on a wall what the page puts in a sleeper. And at full size the cabin is riveted plate, stained panels and metal bunks. The century audit of 11 October filed the frame under *(A) Reads 29th century, or plain with nothing period*, so this second point is a new reading, made at full size against the *well kept* ruling of the same day, and it is his to weigh. The October prompt's own note was right and is kept: *the room is empty in both directions*, because the mechanism refuses a sender.
 
@@ -16299,6 +16302,8 @@ The persistence figure is in frame already: a pattern held level while its trigg
 **13. *The Resurrection and the Life* (lore, the overlay's page): keeps the burial ground.** Rows of plain rounded markers with nothing on them, in wet grass at first light. The markers are blank, which is the Archive declining to rule, in a picture.
 
 **14. *Unfounded* (glossary) and *Predatory Entities* (lore): keep the card and the empty compartment.** A made bunk, a cup, and a chair turned to face a bare wall, with nobody there. *The Five Layers* says of these patterns, recorded at Layer 2 and grounded in nothing, that every attempt to negotiate with one failed the same way, *"not refused, simply unanswered"*, and the frame is of that.
+
+**15. *Luminescent Ethereal Beings* (glossary): keeps its card.** The epithet is the entry's own, *Luminous by their own envelope's coupling of sound and light*. No photograph of a Caomhari at a window is planned here: the Union's contact doctrine is *don't follow, don't detain, don't publish the timing*, and a frame of one would be a portrait of a people, which is not this section's to design.
 
 #### Clips: whether one earns its place
 
