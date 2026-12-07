@@ -191,9 +191,9 @@ reference for how a thing is done here:
   `careful-memory`, `world-model`, `foundation-model`, `shadow-architect`,
   `visual-llm`.
 - Five keep **architecture decision records**: `swarm`, `careful-memory`,
-  `world-model`, `shadow-architect`, the ADM. `swarm` guards all five of its own
-  with a named test, so a breached decision fails CI rather than
-  drifting; `shadow-architect` guards four of its five (ADR 003 has no
+  `world-model`, `shadow-architect`, the ADM. `swarm` guards all seven of its
+  Accepted ADRs with a named test (ADR-0008 to ADR-0010 are Proposed), so a
+  breached decision fails CI rather than drifting; `shadow-architect` guards four of its five (ADR 003 has no
   guard yet); `world-model`'s tests exercise ADRs 001–004 without naming a
   guard; the ADM's records are the specification's own and no test guards
   them; and `careful-memory` names its guards in its README's safety table.
