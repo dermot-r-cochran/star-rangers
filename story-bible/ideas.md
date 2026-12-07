@@ -1021,6 +1021,8 @@ What the record already gives such a story, and where it must be careful:
 
 Fable work when he wants it drafted: a thread or an episode, and a canon question for him first (whether the acceptance becomes doctrine or stays one case).
 
+**Ruled 7 December 2026 and treated** (his *"Yes, start the season"*, then the recommended option on each of four choices): one case, not doctrine; Orbital Five-O's third season, Season 17; found on a supply line with a refusal on its record; it petitions for itself. The treatment is `five-o-third-season-treatment.md`, the rulings `intake-2026-12-07-five-o-third-season.md`. Nothing drafted yet.
+
 ## Messenger pigeons and Smart Pet pigeons — Dermot's idea of 1 December 2026, nothing drafted
 
 Verbatim: *"Messenger and Smart Pigeons and Doves"*. When asked where it belonged, he chose a Star Rangers idea. The same turn asked why one fantasy series uses ravens rather than pigeons; that question shaped what is below but is not cited anywhere (the series is not in the public domain, so it stays out of the Codex and the Journal by the 17 October 2026 ruling).
