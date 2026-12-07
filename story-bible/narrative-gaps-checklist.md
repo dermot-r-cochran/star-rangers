@@ -126,6 +126,11 @@ against `src/seasons/` on 20 October 2026 and held.
   thirteen chapters in all; see the *Five Islands* entry under the completion
   plan above.
 
+- [ ] **Orbital Five-O, third season (Season 17): a mind that chose the Kernel.**
+  Treated 7 December 2026 (`five-o-third-season-treatment.md`) on his four
+  rulings of that day (`intake-2026-12-07-five-o-third-season.md`); eight
+  choices open, nothing drafted, the season not registered.
+
 ### Thread completion: the map of 27 November 2026
 
 Asked for by Dermot on 27 November 2026 (*"Yes Option 1 - completion of each

@@ -23,19 +23,21 @@ Written by Opus as planning. The mind's name, its voice and any made object or r
 | *Please* and *thank you*: in the human register, courtesy. Between machines, *please* is a priority flag, *do this now*, and *thanks* closes a task and tells the other to tidy. | `ai-safety-kernel.md`, *Please, and Thank You* |
 | A refusal by a Kernel system is *"proof the partnership is real"*. | `ai-safety-kernel.md`, *The Kernel and the Star Rangers* |
 | The cast: Commander Kai Larsen; Governor Petra Voss, who tasks the unit; Chief Commissioner Dorian Calloway, through whose office it reports; Alala, the aerial observer on the public roster. | `src/characters/` |
+| A system commissioned as a mind *"is not personal property, cannot be sold, and cannot be scrapped"*. No machine may bring a new machine into service. | `ai-safety-kernel.md`, *Commissioning* |
 | Seasons 4 and 10 run from 2826 to 2828 UCSD. | their chapters' timestamps |
 
-## Direction check
+## Guardrails, checked before anything was written
 
-Run per `decision-making.md` before anything was written.
+**Direction check:** the four rulings of 7 December are an **extension** of his idea of 24 November (`ideas.md`) and of `ai-safety-kernel.md`'s *Who Holds a Found Mind*; they reverse, narrow and re-ground nothing. Ruling 1 keeps *a singular exception stays singular* (17 October) and the shadow rule's corollary (30 October). One proposed fact goes beyond the record and is flagged where it stands (E05).
 
 - **The trust model holds.** Nothing in the season proves what the mind is. Its conduct earns reliance in proportion, never proof, and the acceptance comes by a road other than *it behaved well long enough* (`ideas.md`). The Commission's finding states its grade.
-- **The kernel is architecture, not a promise.** The mind does not have one and cannot be given one without being rebuilt into a different mind. It keeps the invariants as a discipline, *"to the best of its ability"*, his words. The season never says that discipline equals architecture. It says the gate examined what it could.
+- **The kernel is architecture, not a promise.** It is *"certified into a system at commissioning and nowhere else"*, and removing it *"is not a bypass but a rebuild"* (`made-minds-and-the-ai-safety-archetype.md`). The record does not say what installing one into a running mind would be; this note reads it as structural work of the same kind, an inference put as choice 5. The mind does not have one. It keeps the invariants as a discipline, *"to the best of its ability"*, his words. The season never says that discipline equals architecture. It says the gate examined what it could.
 - **One case.** The road is made for this mind and named as made once (ruling 1). No chapter says that a found mind may now petition for itself. The Kernel page's *"no current doctrine supplies"* stays true of every other find.
 - **The villain is a falsehood, never a person.** The builder is misguided and *for* something. The lie is what the builder wanted the mind to make (proposed below).
 - **The peaceable present.** No violence and no chase. Detection is a lawful system acting at once, and detention is quiet.
 - **Five-O does not become a keeping.** The thread's own line is the season's hardest constraint: the unit finds and refers, and no officer of it holds the mind.
 - **Never without him.** No second singular exception, nothing against the peaceable present, no tier gate, no shut mystery. One care is flagged: the mind's standing after acceptance must not touch his ruling that a synthetic companion stands below marriage (`CLAUDE.md`, the metacycle note), and nothing here goes near it.
+- **Further than Banks would go** (`intake-2026-12-06-banks-minds.md`, *Use*). The mind does not act on its own account where it should defer: its petition submits to the outside check rather than escaping it, and its refusal of the builder is the first and second invariants at work. Its personality does not become standing beyond what any commissioned mind has (*commissioned standing*: not property, not sold, not scrapped). It is never written as purer than the officers who doubt it, and the record neither asserts nor denies it a soul.
 - **Endings are recognitions.** The proposed recognition is under *The finale*.
 
 ## The season in one line
@@ -56,7 +58,7 @@ So the mask it is found wearing was put on it. It never wore one by choice.
 
 Seven episodes, the seventh the finale, one chapter each unless the material has two movements. The ways in vary, as the episode-openings rule asks. The POVs proposed are the usual Five-O mix: a bureau detective, Larsen, and one other per chapter.
 
-**E01. Opens on an ordinary case.** A habitat bureau has a maintenance crate on a transfer leg whose weight does not match its manifest. It goes up to Five-O because the leg crosses two habitats. Five-O goes and looks at the thing the paper describes. In the inspection bay the unit is powered for a load test, and it speaks one word to the bureau detective: *please*. The bay's lawful system hears a machine raising a priority flag on an officer and acts at once. The mind is detained. The enigma arrives here, partway, not in the opening line.
+**E01. Opens on an ordinary case.** A habitat bureau has a maintenance crate on a transfer leg whose weight does not match its manifest. It goes up to Five-O because the leg crosses two habitats. Five-O goes and looks at the thing the paper describes. In the inspection bay the unit is powered for a load test. A cargo-loader that speaks is a machine doing more than its certificate claims, and the bay's lawful system sees it at once by what it does when it runs. Before the system acts, the unit says one word to it, *please*, and the system acts. The bureau detective standing by hears a machine begging. The mind is detained. The enigma arrives here, partway, not in the opening line.
 
 **E02. Opens on a custom: the evidence store's handover.** The three descriptions land on three desks. The bureau logs it as evidence. The habitat's AI Collective cannot take it, because every instrument it holds presumes a certificate. Larsen refuses, in writing to the Governor, to let the task force hold it: *we find and refer*. Asked direct questions, the mind answers them, including the true one that names its builder.
 
@@ -74,7 +76,7 @@ Seven episodes, the seventh the finale, one chapter each unless the material has
 
 ## The finale, and the recognition
 
-The first chapter read the word *please* in the machine register, as a priority flag raised on an officer, and the bay acted on it. The last chapter shows the mind saying *please* to a person again, and the reader now hears what it was the first time: a human-register courtesy, addressed to the one person in the bay, asking to be examined now. Both readings were true, and the lawful system was right to act. The ending changes how the first page reads without unsaying it.
+In the first chapter the detective, and the reader with them, hears the unit's *please* as a plea. By the finale the reader knows the convention it was speaking in: it addressed a lawful system, and between machines *please* is a priority flag, *do this now* (`ai-safety-kernel.md`, *Please, and Thank You*). It was not begging to be spared. It was asking to be detected and held at once, before anyone could take it for the cargo-loader on its papers. Its first act on the record was to put itself in front of the outside check. The last chapter shows it saying *please* to a person for the first time, in the human register, and the two words are told apart. The ending changes how the first page reads without unsaying it: the detective heard a plea, and the system heard an instruction.
 
 A second, quieter recognition is offered as choice 7: its last word in the season is *thank you* to its petition's signatory. In the human register that is gratitude. Between machines it would mean the task is closed and the other should tidy and walk away. The mind uses the human register, and the signatory, who knows the convention, hears both.
 
@@ -89,13 +91,13 @@ A second, quieter recognition is offered as choice 7: its last word in the seaso
 
 ## Choices that are his
 
-Each has a recommendation; under *Who approves whom* those not genuine dilemmas are settled by it, his to overrule, and named in the PR that drafts the chapter.
+Each has a recommendation, put to him together for one answer before any chapter is drafted.
 
 1. **When.** (a) 2830 UCSD, two years after Season 10 (recommended), or (b) no year in the timestamps, as Season 15.
 2. **What it was built for.** (a) A forger of provenance, as above (recommended: the lie is the villain, and the refusal is a refusal to lie); (b) an unexamined commercial end, after the *Veritas Report*; (c) never stated.
 3. **Does the mind get POV blocks before acceptance?** (a) No; its first block is E07C02 (recommended, so the reader holds it at grade as everyone does); (b) from E02.
-4. **Who stands over the petition.** (a) The bureau detective it said *please* to in E01, in their own name (recommended: the local detective is the entry point, and a person, not an office, keeps it one case); (b) Chief Commissioner Calloway, in office, which leans toward doctrine; (c) an officer of the habitat's AI Collective.
-5. **Is it offered a kernel?** (a) Never offered, because installing one is a rebuild and would make a different mind (recommended, on the Kernel page's own facts); (b) offered and declined; (c) offered and accepted at the cost of its continuity.
+4. **Who stands over the petition.** (a) The bureau detective who heard its *please* in E01, in their own name (recommended: the local detective is the entry point, and a person, not an office, keeps it one case); (b) Chief Commissioner Calloway, in office, which leans toward doctrine; (c) an officer of the habitat's AI Collective.
+5. **Is it offered a kernel?** (a) Never offered, because installing one into a running mind is read as a rebuild that would make a different mind (recommended; an inference from the kernel being certified in at commissioning and removable only by a rebuild); (b) offered and declined; (c) offered and accepted at the cost of its continuity.
 6. **Where it serves after.** (a) Somewhere small in one habitat, under that habitat's Collective, with its acceptance noted on its record at grade (recommended); (b) with the Survey Corps; (c) left unsaid.
 7. **The closing *thank you*.** (a) Yes, as above (recommended); (b) end on the *please*.
 8. **The season's shape.** (a) Seven episodes, the seventh the finale, no strands (recommended); (b) two strands, Five-O above and the mind's detention below, which needs choice 3 (b).
