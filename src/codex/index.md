@@ -14,6 +14,16 @@ eleventyComputed:
   The record keeps its documents where the world keeps them. Entries below are shelved by holding collection — from the Survey Archive's binders to the recordings that survive only by being passed post to post — and each entry's own page records its precise shelf-mark.
 </p>
 
+{#- Offered only where the Archive Desk can play: every Codex entry it links to is on this edition (src/archive-desk/index.md runs the same check). -#}
+{%- set deskNeeds = ["/codex/standing-claims/", "/codex/hall-of-quiet-instruments-dialogue/", "/codex/incident-report-001/", "/codex/maintenance-log-day-49-dock-seven/", "/codex/paper-galaxies-audit-dialogue/", "/codex/marked-absences/"] -%}
+{%- set deskFound = [] -%}
+{%- for entry in collections.codex %}{% if entry.url in deskNeeds %}{% set deskFound = (deskFound.push(entry.url), deskFound) %}{% endif %}{% endfor -%}
+{% if deskFound.length == deskNeeds.length %}
+<p class="page-intro">
+  For practice in reading these sources the way the Survey Archive grades them, the <a href="/star-rangers/archive-desk/">Archive Desk</a> is a short game set outside the story.
+</p>
+{% endif %}
+
 {#- Shelved by library, A-Z within each shelf (lib/index-grouping.js). -#}
 {% set codexEntries = collections.codex | byTitle %}
 {% set libraries = [

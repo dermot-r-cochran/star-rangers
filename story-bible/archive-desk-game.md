@@ -1,6 +1,6 @@
 # The Archive desk: a design note for a reading game
 
-**Status: RULED 7 December 2026, all three as recommended** (Dermot, verbatim: *"All as recommended"*): (1)(a) build a three-case deck now, (2)(a) out of world, outside the Codex, (3)(a) no score. Written the same day (Opus), from his question *"what kind of interactive game, if any, would complement the Star Rangers story?"* and his *"Yes, write it up"* to the answer. The decisions are at the end.
+**Status: RULED 7 December 2026, all three as recommended** (Dermot, verbatim: *"All as recommended"*): (1)(a) build a three-case deck now, (2)(a) out of world, outside the Codex, (3)(a) no score. **Built 7 December 2026** as `src/archive-desk/index.md`, cases 1, 3 and 4 of the table below. It departs from this note in three ways. It has no script at all, so it keeps no client-local note either. "Too high" and "too low" are named once, for the whole page, not per case. And it shows only on an edition whose `collections.codex` carries all six Codex entries it links to; elsewhere it says so in one line, and the Codex index sentence that links it is gated the same way. Its claims are worded from Sen's own words: *rightly attributed to Sen's desk* and *rightly filed under the title*. Written the same day (Opus), from his question *"what kind of interactive game, if any, would complement the Star Rangers story?"* and his *"Yes, write it up"* to the answer. The decisions are at the end.
 
 ## In short
 
