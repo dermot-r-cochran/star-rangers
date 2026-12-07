@@ -29,7 +29,7 @@ On the closed Dock Seven file, in a later autumn that the record does not number
 
 ## In Cael's own words
 
-Where the record gives Cael's words, they come as short declaratives, one finding to each. The same day, Cael dictated the first half of the desk's note on the account, ending it *End.*, and Sen's hand kept up ([Not Under a Name (S07E01C04)](/star-rangers/seasons/s07/e01/s07e01c04/)).
+Where the record gives Cael's words, they come as short declaratives, one finding to each. On the Deep Winter day the signal was set beside the record, Cael dictated the first half of the desk's note on the account, ending it *End.*, and Sen's hand kept up ([Not Under a Name (S07E01C04)](/star-rangers/seasons/s07/e01/s07e01c04/)).
 
 On whether the desk should sign its notes, Cael holds that a name moves no standing: signed or unsigned, a note holds what it holds. *I want the line left because a name is not evidence.* Wyn says Cael wants the line left because a blank line is tidy. The difference is theirs and is settled by none of the three.
 
