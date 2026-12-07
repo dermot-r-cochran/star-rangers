@@ -75,7 +75,17 @@ Dermot, 7 December 2026, verbatim:
 
 The dilemma lies on the line between semi-sapient and sapient. A kind that crosses it moves from the second rank of protection to the first. Its predators, if they are a sapient people, become people who take persons, and its owners become people who hold persons. The predator case can only arise within one world. The owner case can also arise across biospheres, as with settlers' animals.
 
-**Choices, for Dermot:**
+**RULED by Dermot, 7 December 2026, verbatim:** *"Recognition is the turn"*. That is choice (1) below, as recommended. Choices (2) and (3) are set aside. This settles the following:
+
+- **Recognition decides.** Recognition as sapient moves a kind from the second rank of protection to the first.
+- **Predators.** A sapient predator people changes at its own cost. A defence system never stops it by force, and it is never written as a villain.
+- **Owners.** Ownership becomes guardianship at recognition, and the guardianship then ends.
+- **Where the story sits.** It sits at the threshold: the evidence is partial, someone has to stand behind the finding, and the grades in `sentience-and-sapience-grades.md` are the instrument the record uses to read the approach to that line.
+- **The reversal arc** is the far end of this choice.
+
+**Still open, his, when a chapter needs it:** whether a world with several sapient kinds exists in the first metacycle, and its design, which is Fable's work. Recognition can also be tested on the owner case without such a world, for example on settlers' animals or enhanced animals. Nothing is drafted now.
+
+**Choices, as they were put to Dermot:**
 
 - **(1) Recognition is the turn (recommended).**
   - The record answers at the moment a kind is recognised as sapient.
