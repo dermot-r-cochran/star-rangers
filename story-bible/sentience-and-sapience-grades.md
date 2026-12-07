@@ -57,7 +57,7 @@ A column counts when the evidence is clear. A partial result is noted but not co
 7. **Grief.**
 8. **Reflective feeling**: it shows, or reports, that it knows what it feels.
 
-## Earth's yardstick: the six kinds compared
+## Earth's yardstick: the six kinds compared, and corvids
 
 **These are our century's findings.** They belong in the story bible only. The Archive's voice names nobody from our century, and an in-world page would state the comparison as the record's own survey. Grades are counted on clear evidence. *Partial* means suggestive but not counted.
 
@@ -69,11 +69,14 @@ A column counts when the evidence is clear. A partial result is noted but not co
 | Whales (orcas, sperm whales, humpbacks) | culture (Noad et al. 2000, song spreading between populations; Rendell & Whitehead 2001, clans and codas) | self-model (orca results suggestive only) | **hemidemisemi-** (1 clear) | columns 1–4 clear; grief suggestive (an orca carrying her dead calf for weeks, 2018) |
 | Dogs | — | self-model by scent (Horowitz 2017), reading human pointing (Hare et al. 2002), word learning (Kaminski, Call & Fischer 2004) | **below the scale** on clear evidence; hemidemisemi- if partial evidence were counted | columns 1–5 clear |
 | Cats | — | discriminating their own names (Saito et al. 2019), secure attachment to people (Vitale et al. 2019) | **below the scale**; under-studied | columns 1–5 clear |
+| Corvids (ravens, crows, jays, magpies, rooks) | planning (Raby et al. 2007, scrub-jays caching for tomorrow's hunger; Kabadayi & Osvath 2017, ravens keeping a tool or token for later, challenged by Hampton), tool making (Weir, Chappell & Kacelnik 2002, a New Caledonian crow bending wire into a hook; Hunt & Gray 2003, three pandanus tool designs in the wild) | other minds (Emery & Clayton 2001, scrub-jays re-caching food they were watched hiding; Bugnyar, Reber & Buckner 2016, ravens guarding caches at an open peephole, a result whose authors call the question still open), self-model (Prior, Schwarz & Güntürkün 2008, magpies; not replicated by Soler et al. 2020), culture (Hunt & Gray 2003, contested), abstraction (Smirnova et al. 2015, hooded crows matching relations) | **demisemi-** (2 clear), counted across the family | columns 1–6; play, pair bonds, consolation (Fraser & Bugnyar 2010, bystanders affiliating with ravens after a fight); grief not shown |
 
 **What the table shows, and why it supports reading 2.**
 
 - Whales rank below elephants and dolphins here for one reason: their minds are the hardest of the six to test, not evidence of less. The grade marks what has been measured.
 - Dogs and cats fall below the scale on clear evidence, but both are fully protected from harm by the Kernel. The second rank is about protection when something must be put first, not about whether suffering counts.
+- **Corvids are graded as a family, which flatters each species.** The two clear columns come from different birds: planning from scrub-jays (and ravens, if Hampton's challenge is set aside), tool making from New Caledonian crows. Ravens alone show planning, contested, and a partial result for other minds, so they are **demisemi-** only if Kabadayi & Osvath stands and **hemidemisemi-** if it does not. Wild ravens make few tools. The family row is still the honest yardstick for a corvid Smart Pet, because the record's own page credits the kind, not one species (`src/glossary/smart-pet.md`, *Corvids: A Different Shape*: planning, hiding differently when watched, and making tools).
+- **The crow "funerals" are not grief.** Swift & Marzluff (2015) found that American crows gather at a dead crow to learn where danger is: they mob, and stay wary of a person seen with one for days afterwards. A dead pigeon does not set this off. The gathering is evidence of learning, not of mourning, so the grief column is not counted, not even as partial. Ravens remembering an unfair trading partner for a month (Müller, Massen, Bugnyar & Osvath 2017) is partial at most for accountability: it is memory of others' fairness, not a commitment the bird keeps.
 - **Very advanced animals** are what the grades exist for: kinds near the line. In the record's present that means enhanced animals, Smart Pets and other worlds' near-sapient kinds. Earth's best are the yardstick that places them, not the top of the scale.
 
 ## Open, his, when a page needs it

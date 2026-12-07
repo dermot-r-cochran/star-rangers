@@ -1,0 +1,3 @@
+### Changed
+
+- **Corvids graded on Earth's yardstick** (`story-bible/sentience-and-sapience-grades.md`, 2026-12-07, Opus, at Dermot's *"Yes, add the corvid row"*). A corvid row joins the six kinds, its citations checked against the papers: **demisemi-** as a family, from planning (scrub-jays, ravens) and tool making (New Caledonian crows); ravens alone are demisemi- or hemidemisemi- depending on whether the contested 2017 planning result stands. The crow "funerals" are recorded as danger learning, not grief. The note's summary line in `open-questions.md` follows. Nothing under `src/` changes, and no named kind in the record is graded.
