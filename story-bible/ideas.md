@@ -1061,3 +1061,33 @@ Verbatim: *"Messenger and Smart Pigeons and Doves"*. When asked where it belonge
 **Decisions for him** (indexed in `open-questions.md`): whether pigeons enter the record at all, and if so which of the three ways first; and whether a Smart Pet pigeon is a character, an entry or neither.
 
 **Ruled by Dermot, 1 December 2026, verbatim:** *"A Smart Pet pigeon if a useful addition to the team"*. Way 2: a Smart Pet pigeon may enter, as a member of a team, where it is useful to that team. Read as a condition, not a commission: nothing is drafted until a chapter gives a team a job a pigeon does better than its other members (category-learning at speed is the note's candidate), and its shape is recorded as different, never higher. Ways 1 and 3 are neither taken nor refused. **Still his:** which team (the detective agency, Orbital Five-O beside Alala, or another) and the bird's first chapter.
+
+## The regress that stops — a Codex working paper on why the Hyperomnium needs no origin beyond itself; Dermot's question of 7 December 2026, nothing drafted
+
+Verbatim, in two turns of one conversation: *"Why the Hyperomnium does not need an origin condition beyond themself"*, then *"The fallacy of asking who created the Creator?"*, and on the proposal to fold the second into the first, *"Yes, add it"*. A Codex working paper is Opus's to draft by default (`CLAUDE.md`, *Which model does which work*); it becomes Fable's only if the author's mode is a telling, a dialogue scene or verse. Nothing is written to `src/` until it is drafted and read.
+
+**Why the Codex and not lore.** `cascade-structure-and-limits.md`, *Policy: interesting conflicts become Codex entries*, and the middle-rung rule in `CLAUDE.md`: the Archive may explain the structure, never argue that anything is true. An argument that the regress stops is an argument, so it is filed as a named author's account, valid for its author.
+
+**Part one: why the Hyperomnium needs no origin condition beyond itself.** Four grounds the record already holds, none new:
+
+1. **The question does not apply.** The Hyperomnium is *above and beyond the concepts of agency and of existence* (*Settled: only the Hyperomnium beholds*). *Where did it come from* is a question about a thing that exists and was brought about. The record already answers the parallel question, why it does not make a thing both so and not so, as *a description that fails to describe* (*Settled: the limit is constitutive, not designed*).
+2. **A condition, not an event.** The glossary calls it an *origin-level constraint condition*. A constraint has no first moment; time belongs to the tiers below it, under the Cascade's one-way causality. What does not begin needs no cause of its beginning.
+3. **A further tier only moves the ceiling.** *No tier can certify itself*: validation comes from above and terminates at the Hyperomnium, *whose coherence can be assumed but never demonstrated, by anyone, including itself*. An origin above it would carry the same undemonstrable coherence one level higher, so positing one explains nothing it does not also need explained.
+4. **The evidence stops there.** It is inferable only through the invariants every Concordant shares. Nothing observable distinguishes a further origin from none, so by the Archive's own discipline the absence is marked, not filled.
+
+**Part two: the fallacy of asking who created the Creator.** The author's treatment of the old objection, fair to both sides:
+
+- **When it is a fallacy.** The careful forms of the first-cause argument never say *everything has a cause*; they say whatever *begins* or *depends* has one. A first cause is defined as neither, so the question treats it as a created thing: a category error, like asking what lies north of the North Pole.
+- **When it is fair.** Against a careless form that starts from *everything has a cause* and then exempts the first cause, the objection is sound: that is special pleading. A second form is not a fallacy at all: if the world's complexity needs explaining, a maker able to make it seems to need explaining too. The usual reply, that the first cause is simple rather than complex, is contested, not settled.
+- **The honest verdict.** It refutes the careless argument and misses the careful one, and the careful one pays a price: it defines the first cause as the kind of thing that needs no cause, and the sceptic may fairly ask whether the cosmos itself could be that kind of thing.
+- **Why the Cascade escapes the trap.** Its premise was never that everything has an origin, only that derived tiers derive, so exempting the top is no special pleading. The Hyperomnium is not called a creator, or a being, so *who made it* fails twice. And the record never claims the argument won: the coherence is *assumed*. The author should leave the sceptic's question about the cosmos standing, answered at grade, not closed.
+
+**Guardrails for the draft.**
+
+- **The reader test.** After reading, canon is no less settled. The entry explains why the record stops where it does; it does not make the Hyperomnium's status a contest between equals.
+- **Not apologetics.** In the record's voice the middle rung grades claims and never argues for a belief. The author may hold a view; the entry must still read as an account at grade. A believer's version belongs on the church-space overlay, in that thread's own voice, as a separate page if ever.
+- **Citations.** Real philosophers may be named in the Codex where relevant (the 2026-09-23 and 2026-10-24 rulings): Hume's *Dialogues Concerning Natural Religion* (1779) is public domain and may be quoted briefly; Russell (died 1970) may be cited by name and argument, not quoted at length. No named political ideology; *religion* only in the author's own period voice, never as the Archive's word.
+- **The author is a character.** A named author needs a page in `src/characters/` in the same PR. The drafter chooses and names the choice: someone of the Institute whose method is derivational (the cascade note's *The Institute is not simply wrong; it is doing the only thing its method can*), or a Fellowship scholar bound by the *Two Refusals*.
+- **Pronoun.** Public pages call the Hyperomnium *it*, matching *not a character, a will, or a moral position*. His question said *themself*; the draft keeps *it* unless he rules otherwise.
+
+**Decisions for him** (indexed in `open-questions.md`): none before drafting. The author, the title and whether a church-space companion page is ever wanted are named in the PR when it is drafted.
