@@ -1,0 +1,4 @@
+### Changed
+
+- **An edition carries the cast of every chapter it carries** (`lib/content-filter.js`, 2026-12-07, Opus, at Dermot's *"if an edition includes a chapter than mentions a character then it should also include that character"*). A chapter's witnesses and the characters it links are carried with it, one hop, on every narrowed edition: starquest.site now shows Tissadelle Shepherd and Zoe Smith beside S04E00C01. `test/chapter-cast.test.js` checks every edition. *Telearch*, *Slipwave* and *Xenomusicology* join the children's tier, which Tissadelle's page now needs. Intake: `story-bible/intake-2026-12-07-edition-cast.md`.
+- **No more dotted names that go nowhere** (`lib/unlink-excluded.js`, 2026-12-07, Opus, at Dermot's direction of the same day). A link to a page an edition leaves out now leads to that page on the domain that carries it, marked with a small arrow; on the children's editions, which never link off their domain, it is plain text.

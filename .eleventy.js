@@ -324,15 +324,21 @@ module.exports = function(eleventyConfig) {
   // collections resolve before any transform runs. Registered BEFORE the
   // SITE_PATH_PREFIX rewrite, which is why lib/unlink-excluded.js matches the
   // hardcoded /star-rangers/ form every href in the corpus is written in.
-  const excludedUrls = new Set();
+  // Since 2026-12-07 each URL maps to the domain that carries the page
+  // (computeReferenceDomain, the same domain the placeholder names), and on
+  // an edition whose placeholder may link off the domain (no excludedNotice)
+  // the name stays a link to the page there instead of a dotted span - see
+  // lib/unlink-excluded.js, A DOTTED NAME THAT GOES NOWHERE IS DROPPED.
+  const excludedUrls = new Map();
+  const offsiteLinks = !getEdition().excludedNotice;
   eleventyConfig.addCollection("excludedPages", (collectionApi) => {
     excludedUrls.clear();
     const pages = collectionApi.getAll().filter((item) => item.data.layout === "excluded.njk");
-    for (const item of pages) if (item.url) excludedUrls.add(item.url);
+    for (const item of pages) if (item.url) excludedUrls.set(item.url, computeReferenceDomain(item.data));
     return pages;
   });
   eleventyConfig.addTransform("unlinkExcluded", function (content, outputPath) {
-    if (outputPath && /\.html$/.test(outputPath)) return unlinkExcluded(content, excludedUrls);
+    if (outputPath && /\.html$/.test(outputPath)) return unlinkExcluded(content, excludedUrls, { offsite: offsiteLinks });
     return content;
   });
 

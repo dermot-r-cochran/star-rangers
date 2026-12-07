@@ -15,7 +15,7 @@ related:
   - "Concordant"
   - "Cosmic Cascade"
   - "Noögenic Protouniverse"
-tags: [telearch, telearch, cascade, enforcement, cosmology, continuity]
+tags: [telearch, telearch, cascade, enforcement, cosmology, continuity, undercover-pets.com]
 image: "glossary/telearch.jpg"
 image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmic Cascade in spaced capitals at the top, three stacked chevrons in a soft glow at the centre, and below a short rule the title Telearch in pale serif capitals, with the line “The Cascade's continuity branch”"
 ---

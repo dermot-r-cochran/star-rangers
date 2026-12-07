@@ -288,9 +288,13 @@ test("isCharacterPovIncluded: CHARACTERS grants a POV page outright", () => {
 test("isCharacterPovIncluded: a TOPICS/THREADS build grants a POV page when the character's OWN page is included", () => {
   const pets = filterFor({ topics: "undercover-pets.com", threads: "undercover-pets" });
   const barsik = { id: "barsik", tags: ["cat", "undercover-pets.com"] };
-  const larsen = { id: "larsen", tags: ["human", "orbital-five-o"] };
+  // Not a real character: since 7 December 2026 a carried chapter's cast is
+  // carried (A CHAPTER CARRIES ITS CAST, lib/content-filter.js), and Larsen,
+  // who stood here, is a witness in a pets chapter, so the tag-only case
+  // needs someone no chapter mentions.
+  const stranger = { id: "no-chapter-mentions-this-id", tags: ["human", "orbital-five-o"] };
   assert.equal(isCharacterPovIncluded("barsik", pets, undefined, barsik), true);
-  assert.equal(isCharacterPovIncluded("larsen", pets, undefined, larsen), false);
+  assert.equal(isCharacterPovIncluded("no-chapter-mentions-this-id", pets, undefined, stranger), false);
   // The chapter's tags never stand in for the witness's: no character page,
   // no POV page, however the chapter itself is included.
   assert.equal(isCharacterPovIncluded("tissadelle", filterFor({ topics: "tissadelle" }), undefined, null), false);
