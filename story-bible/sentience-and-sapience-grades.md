@@ -61,7 +61,7 @@ A column counts when the evidence is clear. A partial result is noted but not co
 
 ## Earth's yardstick: the six kinds compared, with corvids, rabbits and pigeons
 
-**These are our century's findings.** They belong in the story bible only. The Archive's voice names nobody from our century, and an in-world page would state the comparison as the record's own survey. Grades are counted on clear evidence. *Partial* means suggestive but not counted.
+**These are our century's findings.** They belong in the story bible only. A row is added or revised by the `grade-a-kind` skill, and `python scripts/grade-check.py` re-checks the table's arithmetic. The Archive's voice names nobody from our century, and an in-world page would state the comparison as the record's own survey. Grades are counted on clear evidence. *Partial* means suggestive but not counted.
 
 | Kind | Sapience columns clearly shown | Partial | Sapience grade | Sentience |
 |---|---|---|---|---|

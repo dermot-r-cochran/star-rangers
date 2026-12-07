@@ -127,6 +127,7 @@ node scripts/link-glossary-terms.js     # report every glossary and lore entry's
 .\scripts\image-file.ps1                     # files a generated/downloaded image into the right src/images/ subdir at the right size and stages it on a branch
 python scripts/photo-finish.py --measure src/images/lore/x.jpg   # a generated image's tones and grain beside Dermot's own photographs (scripts/photo-profile.json); import-image.ps1 runs the finish itself, -Finish 0 for cards and plates
 python scripts/regime-check.py           # re-checks the computed claims of the mathematical regimes in story-bible/regime-design*.md (stdlib; `--list` for sections); used by the regime-design skill, never a gate (5 Dec 2026)
+python scripts/grade-check.py            # re-checks the yardstick table in story-bible/sentience-and-sapience-grades.md: clear columns counted, grade from the 4, 2 and 1 of 8 thresholds (stdlib; `--file` for a copy); used by the grade-a-kind skill, never a gate (7 Dec 2026)
 python scripts/set-readouts.py IN.png OUT.png --box X,Y,W,H --text 03:10:01   # sets exact digits on a generated frame's blank readout panels, a stroke font the script draws, so a still never asks a generator for numerals (13 Nov 2026)
 python scripts/set-readouts.py video TAKE.mp4 OUT.mp4 --box X,Y,W,H --start 03:59:52 --track   # the same, frame by frame on a clip, the reading advancing with running time; --track fails a take whose panel creeps (19 Nov 2026); `--stabilise --crop 20,11` holds a take whose camera crept
 ```
