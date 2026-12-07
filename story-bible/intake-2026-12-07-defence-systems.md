@@ -101,6 +101,23 @@ The dilemma lies on the line between semi-sapient and sapient. A kind that cross
 
 **Under choice (1), this is the arc's far end:** recognition runs both ways, and the cost of the first wrong is paid on the page by someone in the record. Under (2) or (3), it goes wherever that choice puts the whole dilemma.
 
+**Added the same day, verbatim:**
+
+> A planet with two or more different kinds of sentient sapient beings and people
+
+**Recorded as the dilemma's natural setting.** The predator case needs one biosphere, because nothing hunts across biospheres (1 November 2026). A world on which two or more sapient kinds evolved together is the only place the full dilemma can happen.
+
+**Measured:** a `git grep` over `src/lore`, `src/glossary`, `species-design.md` and `ecology-design.md` on origin/main found no world with more than one native sapient people. Peoples meet, settle and work together, but none is recorded as sharing a homeworld.
+
+**Bounds the record already sets, applied by Opus:**
+
+- No sapient kind crosses with another: no hybrids and no children of two peoples (`what-the-record-refuses.md`).
+- Minds are not ranked.
+- Neither kind is a second Krenyi, a people on the human frame, and the world is not a second Tír na nÓg, a world fit for unmodified humans. Both are singular exceptions.
+- The kinds of one world share a biochemistry and a record, so infection between them is possible where it is barred across biospheres. Any such case is the world's ecology, designed with it.
+
+**Open, his, and Fable's to design when a chapter needs it:** whether such a world exists in the first metacycle, where it is, and which kinds live on it. Choosing (1) above implies one: it is where recognition would first be tested. Designing the world, its ecology and its peoples' bodies is world-building design, and so Fable's work. Nothing is drafted now.
+
 ## Where it lands later
 
 Nothing is drafted from this ruling. When a chapter or page first needs it, the natural home is a section of `src/lore/ai-safety-kernel.md` on harm against harm. That page is unlocked, and the section would be an extension written in the Archive's voice. In the record's voice, *AI systems* become *made minds*, under the usage rule.
