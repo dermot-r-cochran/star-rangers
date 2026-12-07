@@ -56,7 +56,7 @@ And in every tier: **say what you did.** A session that drafts narrative, change
 - his words are recorded verbatim;
 - it lands through an ordinary PR.
 
-A meta-skill for designing skills waits for the rule of three to apply to skill design itself. When a third skill or agent definition is built (after `mechanical` and `regime-design`), the session checks whether it repeated these steps and, if so, offers him one.
+A meta-skill for designing skills waits for the rule of three to apply to skill design itself. The third skill or agent definition, `grade-a-kind`, was built on 7 December 2026. It repeated these steps, and he was offered one and chose to wait, verbatim *"Wait until a fourth skill is wanted"*. So the offer is not repeated now. When a fourth skill is wanted, that session builds it to this standard and offers him the meta-skill again before it starts.
 
 ### Which model does which work
 
