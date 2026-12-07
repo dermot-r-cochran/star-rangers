@@ -86,6 +86,21 @@ The dilemma lies on the line between semi-sapient and sapient. A kind that cross
 - **(2) A shadow, kept shut.** The record holds a case in which a kind may have crossed the line, and the record has not settled whether it has. The doubt is marked, and no page asserts the outcome.
 - **(3) Not in this metacycle.** As with artificial persons as parents (27 November 2026), the story is set in another universe-membrane, or it is not written.
 
+**Added the same day, verbatim:**
+
+> Also a scenario where the older race declines and the younger race becomes more advanced
+
+**Recorded as part of the same dilemma, its long arc.** Over time the positions reverse. The elder people, once the predator or owner, decline. The younger people, once prey or owned, come to hold more than the elder ever did.
+
+**Bounds the record already sets, applied by Opus:**
+
+- *Race* is his word. The record's own voice says *people* or *kind*.
+- *More advanced* is an outside yardstick. Minds are not ranked: capability is a shape, not a height. So in the record's voice the younger people come to hold more reach, means or standing, never more worth.
+- The decline is never dystopian, and it leaves hope where it found it. Natural suffering is minimal and basic needs are met, so the decline is a waning: fewer people, a withdrawal, a loss of reach. It is never a collapse into want.
+- No revenge plot. Neither people is a villain. The story's question is whether the younger people meet the elder as the elder should have met them. That is the restraint the tier ladder praises and the cast principles require.
+
+**Under choice (1), this is the arc's far end:** recognition runs both ways, and the cost of the first wrong is paid on the page by someone in the record. Under (2) or (3), it goes wherever that choice puts the whole dilemma.
+
 ## Where it lands later
 
 Nothing is drafted from this ruling. When a chapter or page first needs it, the natural home is a section of `src/lore/ai-safety-kernel.md` on harm against harm. That page is unlocked, and the section would be an extension written in the Archive's voice. In the record's voice, *AI systems* become *made minds*, under the usage rule.
