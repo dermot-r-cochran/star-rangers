@@ -1,3 +1,0 @@
-### Added
-
-- **The `grade-a-kind` skill and `scripts/grade-check.py`** (2026-12-07, at Dermot's *"Skill plus the check script, as recommended"*, under his rule of three). The skill writes down how a kind is graded on Earth's yardstick in `story-bible/sentience-and-sapience-grades.md`: its bounds, Opus doing all of it, every citation checked against its paper, and clear separated from partial. The script re-checks each row's arithmetic: real column names, the stated count, the grade the thresholds give, and no column both clear and partial. Each check was shown to fail on a planted error. It is never a gate.
