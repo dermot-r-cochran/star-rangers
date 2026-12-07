@@ -1,6 +1,6 @@
 # The Archive desk: a design note for a reading game
 
-**Status: a proposal, awaiting Dermot. Nothing is built.** Written 7 December 2026 (Opus), from his question *"what kind of interactive game, if any, would complement the Star Rangers story?"* and his *"Yes, write it up"* to the answer. The decisions are at the end. Until he rules, nothing here binds the site or the record.
+**Status: RULED 7 December 2026, all three as recommended** (Dermot, verbatim: *"All as recommended"*): (1)(a) build a three-case deck now, (2)(a) out of world, outside the Codex, (3)(a) no score. Written the same day (Opus), from his question *"what kind of interactive game, if any, would complement the Star Rangers story?"* and his *"Yes, write it up"* to the answer. The decisions are at the end.
 
 ## In short
 
