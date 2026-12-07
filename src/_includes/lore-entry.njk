@@ -13,7 +13,18 @@ commentsCategory: lore
     A short page keeps a link to its own clip's watch page where lib/videos.js
     registers one (Fliade today), so the watch page stays reachable (the
     critic read of #2127 to #2131, ruled as recommended the same day). -#}
-{%- set childrenShort = edition.tier == "children" and plain -%}
+{#- On the children's tier a page may also carry its own title, summary and
+    picture: `title_children`, `plain_children`, `image_children`,
+    `image_alt_children` (Dermot, 2026-12-07, on this page's rewrite for a
+    young child: alternate titles per edition, and more images and videos as
+    needed). Each falls back to the ordinary field, so a page without them
+    reads as before. -#}
+{%- set isChildren = edition.tier == "children" -%}
+{%- set shownTitle = title_children if (isChildren and title_children) else title -%}
+{%- set shownPlain = plain_children if (isChildren and plain_children) else plain -%}
+{%- set shownImage = image_children if (isChildren and image_children) else image -%}
+{%- set shownImageAlt = image_alt_children if (isChildren and image_children and image_alt_children) else image_alt -%}
+{%- set childrenShort = isChildren and shownPlain -%}
 <article class="lore-entry{% if childrenShort %} lore-entry--short{% endif %}" data-lore-category="{{ category }}">
   {% include "superseded-note.njk" %}
   <header class="lore-entry__header">
@@ -23,13 +34,13 @@ commentsCategory: lore
         {% if category %}
         <li>{{ category | title }}</li>
         {% endif %}
-        <li aria-current="page">{{ title }}</li>
+        <li aria-current="page">{{ shownTitle }}</li>
       </ol>
     </nav>
     {% if category %}
     <span class="character-badge">{{ category }}</span>
     {% endif %}
-    <h1 class="lore-entry__title">{{ title }}</h1>
+    <h1 class="lore-entry__title">{{ shownTitle }}</h1>
     {% if tags and tags.length and not childrenShort %}
     <ul class="chapter-tags" aria-label="Tags" role="list">
       {% for tag in tags %}
@@ -37,15 +48,15 @@ commentsCategory: lore
       {% endfor %}
     </ul>
     {% endif %}
-    {% if image %}
-    <img class="entry-image" src="/star-rangers/images/{{ image | loreImageRel }}" alt="{{ image_alt | default(title) }}" />
+    {% if shownImage %}
+    <img class="entry-image" src="/star-rangers/images/{{ shownImage | loreImageRel }}" alt="{{ shownImageAlt | default(shownTitle) }}" />
     {% endif %}
   </header>
 
-  {% if plain or known %}
+  {% if shownPlain or known %}
   <aside class="plain-summary">
     <h2 class="plain-summary__heading">In short</h2>
-    {% if plain %}<p class="plain-summary__text">{{ plain }}</p>{% endif %}
+    {% if shownPlain %}<p class="plain-summary__text">{{ shownPlain }}</p>{% endif %}
     {% if known and knownInStory[known] and not childrenShort %}
     <p class="plain-summary__known"><span class="plain-summary__known-label">In the story:</span> {% if era and knownEras[era] %}<span class="plain-summary__era">{{ knownEras[era] }}</span> {% endif %}{{ knownInStory[known] }}{% if known_note %} {{ known_note }}{% endif %}</p>
     {% endif %}

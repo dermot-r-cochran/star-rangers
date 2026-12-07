@@ -93,11 +93,17 @@ module.exports = function () {
     const relUrl = "/" + path.relative(path.join(REPO_ROOT, "src"), filePath)
       .split(path.sep).join("/")
       .replace(/\.md$/, "") + "/";
+    // On a children's-tier build the page's own children's title and summary
+    // stand in for the Archive's title and first paragraph (2026-12-07; see
+    // lib/content-schema.js on `title_children`), and the plain line where it
+    // has none, as the lore page itself does.
+    const kids = getEdition().tier === "children";
+    const kidsText = kids ? (data.plain_children || data.plain) : "";
     entries.push({
       updated,
       data,
-      title: data.title,
-      excerpt: firstParagraph(content),
+      title: (kids && data.title_children) || data.title,
+      excerpt: kidsText ? String(kidsText).replace(/\s+/g, " ").trim() : firstParagraph(content),
       url: relUrl
     });
   }

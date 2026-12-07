@@ -668,6 +668,8 @@ module.exports = function(eleventyConfig) {
       short: item.data.short,
       description: item.data.description,
       plain: item.data.plain,
+      titleChildren: item.data.title_children,
+      plainChildren: item.data.plain_children,
       revealedBy: item.data.revealed_by,
     }));
     add(glossary, "glossary"); add(lore, "lore"); add(codex, "codex");
