@@ -1,0 +1,3 @@
+### Fixed
+
+- **The dock loaders no longer lift things by hand** (`src/seasons/s04/e00/s04e00c01.md`, `s04e00c02.md`, `src/seasons/s01/e00/s01e00c06.md`, 2026-12-07, Opus, at Dermot's *"Why does anyone need to lift anything themselves?"*). Four phrases written before the 3 December ruling that menial work is the machines' (*"people who had just stopped lifting things"*, *"with the dust still on them"*, *"not lifting things"*, *"went back to lifting things"*) now speak of shifts, work shells and loading. The loaders stay people, as on the other pages, and the shift-change timing the chapters turn on is unchanged.
