@@ -91,7 +91,7 @@ A second, quieter recognition is offered as choice 7: its last word in the seaso
 
 ## Choices that are his
 
-Each has a recommendation, put to him together for one answer before any chapter is drafted.
+Each has a recommendation, put to him together for one answer before any chapter is drafted. **RULED 7 December 2026, all eight as recommended** (his *"All as recommended"*): each (a). The proposed focus line above stays *proposed* until he approves it.
 
 1. **When.** (a) 2830 UCSD, two years after Season 10 (recommended), or (b) no year in the timestamps, as Season 15.
 2. **What it was built for.** (a) A forger of provenance, as above (recommended: the lie is the villain, and the refusal is a refusal to lie); (b) an unexamined commercial end, after the *Veritas Report*; (c) never stated.

@@ -16,3 +16,7 @@ Put to him as choices in a question dialog. He took the recommended option on ea
 - Nothing under `src/` changes. The season is not registered in `lib/storyline-threads.js` until its first chapter lands.
 - The treatment is `five-o-third-season-treatment.md`. Its further choices are listed there and indexed in `open-questions.md`.
 - The rulings bind the treatment. None of them is canon until a chapter carries it.
+
+## The treatment's eight choices, ruled the same day
+
+His words, verbatim: *"All as recommended"*. Each choice of `five-o-third-season-treatment.md` takes option (a): 2830 UCSD; built as a forger of provenance; no POV block for the mind before E07C02; the bureau detective who heard its *please* signs the petition in their own name; no kernel offered; it serves somewhere small in one habitat under that habitat's AI Collective; its last word is *thank you* to the signatory; seven episodes, the seventh the finale, no strands. The second signature on a petition (E05) stands as a proposed fact until a chapter carries it. The season's focus line is still marked *proposed*.
