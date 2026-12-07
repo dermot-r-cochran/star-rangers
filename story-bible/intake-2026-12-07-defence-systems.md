@@ -50,6 +50,74 @@ If either test fails, the system does not kill. It falls back on the means the r
 4. **Whose systems these are.** They belong to the polities, the habitats, ships and stations, as their militaries do. They are never a Ranger's weapon, because no branch of the Star Rangers is military. The rule does not create a security force or a surveillance state, and it does not let anyone lose their standing as a person.
 5. **What it does not reach.** *All kinds of safety hazards* gives defence systems a duty, not a remedy. The Unfounded stay *countered, not addressed; starved, not destroyed*, and boundary phenomena and meta-dimensional fauna gain no repeatable counter-move from this rule. *Advanced animals* is read as animals with minds the record recognises beyond the ordinary, enhanced animals among them. Every other animal remains under the Kernel's ordinary duty, which already counts its suffering as harm. Which kinds count as advanced is settled when a page needs it.
 
+## Added the same day: semi-sapient animals and natural predators
+
+Dermot, 7 December 2026, verbatim:
+
+> semi-sapient animals also have secondary rights of protection but not protection from natural predators
+
+**Recorded.** The second rank of protection holds two kinds: advanced animals and semi-sapient animals. A defence system does not step in against natural predation, the predator and its prey living in the same world. That follows from the 1 November ruling that predators within one world stand, and it keeps defence systems out of the role of managing ecologies. The word *semi-sapient* is new to the record, and nothing published uses it. **Settled by Opus, his to overrule:** the exclusion covers animals only. A person attacked by a predator of their own world is protected at the first rank as usual. Predation across biospheres cannot happen anyway (1 November 2026).
+
+## A dilemma raised the same day: newly evolved sapient beings with sapient predators or owners
+
+Dermot, 7 December 2026, verbatim:
+
+> a story dilemma about newly evolved sapient beings with sapient predators or owners
+
+**The commitments in tension.**
+
+1. Predation within one world stands, and natural predators are not stopped (above).
+2. Every sentient or sapient person has first protection.
+3. No person in the record is written as a villain, a predator people included.
+4. Ownership of a person cannot stand beside that person's standing.
+5. Canon has no uplift (`intake-2026-08-29.md`), so a new sapience can only be evolved.
+6. Minds are not ranked.
+
+The dilemma lies on the line between semi-sapient and sapient. A kind that crosses it moves from the second rank of protection to the first. Its predators, if they are a sapient people, become people who take persons, and its owners become people who hold persons. The predator case can only arise within one world. The owner case can also arise across biospheres, as with settlers' animals.
+
+**Choices, for Dermot:**
+
+- **(1) Recognition is the turn (recommended).**
+  - The record answers at the moment a kind is recognised as sapient.
+  - Before that, it is semi-sapient: protected at the second rank, and its predation is natural.
+  - After it, its members are persons. A sapient predator people now know what they take, and they change at a cost they carry themselves: a custom kept, never a hunt stopped by force. Ownership becomes guardianship, and the guardianship then ends.
+  - The story sits at the threshold: the evidence is partial, someone has to stand behind the finding, and the predator people and the owners are misguided or *for* something, never villains.
+  - This fits the truth-and-trust theme and the peaceable present.
+- **(2) A shadow, kept shut.** The record holds a case in which a kind may have crossed the line, and the record has not settled whether it has. The doubt is marked, and no page asserts the outcome.
+- **(3) Not in this metacycle.** As with artificial persons as parents (27 November 2026), the story is set in another universe-membrane, or it is not written.
+
+**Added the same day, verbatim:**
+
+> Also a scenario where the older race declines and the younger race becomes more advanced
+
+**Recorded as part of the same dilemma, its long arc.** Over time the positions reverse. The elder people, once the predator or owner, decline. The younger people, once prey or owned, come to hold more than the elder ever did.
+
+**Bounds the record already sets, applied by Opus:**
+
+- *Race* is his word. The record's own voice says *people* or *kind*.
+- *More advanced* is an outside yardstick. Minds are not ranked: capability is a shape, not a height. So in the record's voice the younger people come to hold more reach, means or standing, never more worth.
+- The decline is never dystopian, and it leaves hope where it found it. Natural suffering is minimal and basic needs are met, so the decline is a waning: fewer people, a withdrawal, a loss of reach. It is never a collapse into want.
+- No revenge plot. Neither people is a villain. The story's question is whether the younger people meet the elder as the elder should have met them. That is the restraint the tier ladder praises and the cast principles require.
+
+**Under choice (1), this is the arc's far end:** recognition runs both ways, and the cost of the first wrong is paid on the page by someone in the record. Under (2) or (3), it goes wherever that choice puts the whole dilemma.
+
+**Added the same day, verbatim:**
+
+> A planet with two or more different kinds of sentient sapient beings and people
+
+**Recorded as the dilemma's natural setting.** The predator case needs one biosphere, because nothing hunts across biospheres (1 November 2026). A world on which two or more sapient kinds evolved together is the only place the full dilemma can happen.
+
+**Measured:** a `git grep` over `src/lore`, `src/glossary`, `species-design.md` and `ecology-design.md` on origin/main found no world with more than one native sapient people. Peoples meet, settle and work together, but none is recorded as sharing a homeworld.
+
+**Bounds the record already sets, applied by Opus:**
+
+- No sapient kind crosses with another: no hybrids and no children of two peoples (`what-the-record-refuses.md`).
+- Minds are not ranked.
+- Neither kind is a second Krenyi, a people on the human frame, and the world is not a second Tír na nÓg, a world fit for unmodified humans. Both are singular exceptions.
+- The kinds of one world share a biochemistry and a record, so infection between them is possible where it is barred across biospheres. Any such case is the world's ecology, designed with it.
+
+**Open, his, and Fable's to design when a chapter needs it:** whether such a world exists in the first metacycle, where it is, and which kinds live on it. Choosing (1) above implies one: it is where recognition would first be tested. Designing the world, its ecology and its peoples' bodies is world-building design, and so Fable's work. Nothing is drafted now.
+
 ## Where it lands later
 
 Nothing is drafted from this ruling. When a chapter or page first needs it, the natural home is a section of `src/lore/ai-safety-kernel.md` on harm against harm. That page is unlocked, and the section would be an extension written in the Archive's voice. In the record's voice, *AI systems* become *made minds*, under the usage rule.
