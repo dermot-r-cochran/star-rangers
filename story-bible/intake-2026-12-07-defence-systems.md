@@ -50,6 +50,42 @@ If either test fails, the system does not kill. It falls back on the means the r
 4. **Whose systems these are.** They belong to the polities, the habitats, ships and stations, as their militaries do. They are never a Ranger's weapon, because no branch of the Star Rangers is military. The rule does not create a security force or a surveillance state, and it does not let anyone lose their standing as a person.
 5. **What it does not reach.** *All kinds of safety hazards* gives defence systems a duty, not a remedy. The Unfounded stay *countered, not addressed; starved, not destroyed*, and boundary phenomena and meta-dimensional fauna gain no repeatable counter-move from this rule. *Advanced animals* is read as animals with minds the record recognises beyond the ordinary, enhanced animals among them. Every other animal remains under the Kernel's ordinary duty, which already counts its suffering as harm. Which kinds count as advanced is settled when a page needs it.
 
+## Added the same day: semi-sapient animals and natural predators
+
+Dermot, 7 December 2026, verbatim:
+
+> semi-sapient animals also have secondary rights of protection but not protection from natural predators
+
+**Recorded.** The second rank of protection holds two kinds: advanced animals and semi-sapient animals. A defence system does not step in against natural predation, the predator and its prey living in the same world. That follows from the 1 November ruling that predators within one world stand, and it keeps defence systems out of the role of managing ecologies. The word *semi-sapient* is new to the record, and nothing published uses it. **Settled by Opus, his to overrule:** the exclusion covers animals only. A person attacked by a predator of their own world is protected at the first rank as usual. Predation across biospheres cannot happen anyway (1 November 2026).
+
+## A dilemma raised the same day: newly evolved sapient beings with sapient predators or owners
+
+Dermot, 7 December 2026, verbatim:
+
+> a story dilemma about newly evolved sapient beings with sapient predators or owners
+
+**The commitments in tension.**
+
+1. Predation within one world stands, and natural predators are not stopped (above).
+2. Every sentient or sapient person has first protection.
+3. No person in the record is written as a villain, a predator people included.
+4. Ownership of a person cannot stand beside that person's standing.
+5. Canon has no uplift (`intake-2026-08-29.md`), so a new sapience can only be evolved.
+6. Minds are not ranked.
+
+The dilemma lies on the line between semi-sapient and sapient. A kind that crosses it moves from the second rank of protection to the first. Its predators, if they are a sapient people, become people who take persons, and its owners become people who hold persons. The predator case can only arise within one world. The owner case can also arise across biospheres, as with settlers' animals.
+
+**Choices, for Dermot:**
+
+- **(1) Recognition is the turn (recommended).**
+  - The record answers at the moment a kind is recognised as sapient.
+  - Before that, it is semi-sapient: protected at the second rank, and its predation is natural.
+  - After it, its members are persons. A sapient predator people now know what they take, and they change at a cost they carry themselves: a custom kept, never a hunt stopped by force. Ownership becomes guardianship, and the guardianship then ends.
+  - The story sits at the threshold: the evidence is partial, someone has to stand behind the finding, and the predator people and the owners are misguided or *for* something, never villains.
+  - This fits the truth-and-trust theme and the peaceable present.
+- **(2) A shadow, kept shut.** The record holds a case in which a kind may have crossed the line, and the record has not settled whether it has. The doubt is marked, and no page asserts the outcome.
+- **(3) Not in this metacycle.** As with artificial persons as parents (27 November 2026), the story is set in another universe-membrane, or it is not written.
+
 ## Where it lands later
 
 Nothing is drafted from this ruling. When a chapter or page first needs it, the natural home is a section of `src/lore/ai-safety-kernel.md` on harm against harm. That page is unlocked, and the section would be an extension written in the Archive's voice. In the record's voice, *AI systems* become *made minds*, under the usage rule.
