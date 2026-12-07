@@ -24,13 +24,15 @@ The prefixes come from the note values of music: semiquaver, demisemiquaver, hem
 
 The share is a share of a fixed list of eight observed capabilities, so the thresholds are 4, 2 and 1 of 8. The arithmetic stays plain: a kind is semi-sapient when it clearly shows at least four of the eight sapience columns.
 
+**Who holds the second rank of protection** (his *"Includes demisemi and hemidemisemi"*, 7 December 2026). His protection ruling of the same day gives secondary rights to *semi-sapient* animals. There the word covers every graded kind: semi-, demisemi- and hemidemisemi- alike. So any kind with at least one clear sapience column holds the second rank, alongside advanced animals, and none of them is protected from natural predators. As a grade name, *semi-* still means four or more columns. A kind below the scale, such as dogs and cats on clear evidence, is still fully protected from harm by the Kernel. It simply has no claim to the second rank by grade.
+
 ## The reading that makes the grades fit the record (settled, his to overrule)
 
 `src/lore/what-the-record-refuses.md` says minds are not ranked. Sapience is *"an observed capability and never a rank"*, and the Frontier Transformation Protocols' sapience clause is *"a threshold that protects, not a grade"*. So the grades are read this way:
 
 1. **They count columns, not height.** The eight columns below are separate capabilities, taken in any order. Two kinds at the same grade may show entirely different columns, because capability is a shape, not a height. Nothing in a grade implies an order in which minds acquire capabilities.
 2. **They measure what the record has observed.** The Frontier Transformation Protocols page says surveys get sapience wrong. A low grade can mean a kind is under-measured, not that its mind is less. Every grade is the observer's trust, built from partial evidence and never finished, which is the truth-and-trust theme applied to minds.
-3. **They sit below the line, and only there.** Recognition as a person is the sapience clause's own judgement, not a count of eight. Above the line nothing is graded: persons are not ranked. The grades say which animals hold the second rank of protection, and how well the record knows them.
+3. **They sit below the line, and only there.** Recognition as a person is the sapience clause's own judgement, not a count of eight. Above the line nothing is graded: persons are not ranked. The grades say which animals hold the second rank of protection, and how well the record knows them. All three grades hold it (ruled, below).
 4. **Sentience grades never reduce protection from harm.** The Kernel counts any animal's suffering as harm. A sentience grade says *which* harms a kind can suffer, so that a system knows what to protect. For example, separation harms a kind that forms attachments, and loss harms a kind that grieves.
 
 ## The sapience columns
