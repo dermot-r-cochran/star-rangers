@@ -93,8 +93,39 @@ A column counts when the evidence is clear. A partial result is noted but not co
 - **The crow "funerals" are not grief.** Swift & Marzluff (2015) found that American crows gather at a dead crow to learn where danger is: they mob, and stay wary of a person seen with one for days afterwards. A dead pigeon does not set this off. The gathering is evidence of learning, not of mourning, so the grief column is not counted, not even as partial. Ravens remembering an unfair trading partner for a month (Müller, Massen, Bugnyar & Osvath 2017) is partial at most for accountability: it is memory of others' fairness, not a commitment the bird keeps.
 - **Very advanced animals** are what the grades exist for: kinds near the line. In the record's present that means enhanced animals, Smart Pets and other worlds' near-sapient kinds. Earth's best are the yardstick that places them, not the top of the scale.
 
+## Other worlds' kinds, on the record's own evidence
+
+His words, 7 December 2026, verbatim: *"similar grades for advanced animals of other planets and ecosystems"*.
+
+**How these rows differ from Earth's** (settled on the recommendation, his to overrule). Earth's rows count our century's science. These rows count only what the published record states about a kind. Each one cites the page, never a paper. Where the record is silent, the column is not on record. Nothing is invented to fill it, because inventing a kind's behaviour is world-building design (Fable's) and asserts a fact about the world. So these rows measure how well the record knows a kind, which is reading 2 at its plainest. Nearly every off-world kind sits below the scale today because it is unmeasured, not because it is shown to be less. The rows change when a page or chapter shows more.
+
+| Kind | Sapience columns clearly shown | Partial | Sapience grade | Sentience |
+|---|---|---|---|---|
+| Grianmhór (Trígrian) | — | culture (`src/lore/planets/trigrian.md`: colonies move ahead of fires along routes no living member had travelled, and the survey cannot yet say what is doing the remembering), open symbol (hunts and evacuations coordinated across kilometres by means the survey has not characterised) | **below the scale** on the record; the survey holds the sapience question open | not on record |
+| Vessik (Undersong Belt) | — | none: other minds is stated absent (`src/characters/thrum.md`: *"not resistant to social pressure. It is unaware of it"*) | **below the scale**; filed non-sapient, *"a capable creature that is not sapient"* | fear at most partial: the alarm drumming is filed as a signal, not a feeling; it seeks warmth; Thrum's POV block in S02E04C01 (*"the wall was good"*) renders experience, which is a chapter's, not a survey finding; otherwise not on record |
+| Anstolik (Fliade) | — | none: the collar proposal files its cognition as *"untouched, unaugmented and uninvolved"* (`src/codex/proposal-to-collar-the-anstolik.md`, a Codex source) | **below the scale**; unmeasured | not on record; herds bellow to mark territory and defend corridors (`src/lore/planets/fliade.md`) |
+| Other named fauna (Prismere's driftjellies, thornbacks and umbral rays; Kernowek Reach's ridge-striders; Tír na nÓg's wading birds; Solsta's large animals) | — | none on record | **below the scale**; unmeasured | not on record |
+
+**What these rows show.**
+
+- **A grade is not the sapience clause.** The grianmhór sit below the scale on the record, and the survey still treats Trígrian's ceiling as open (`src/lore/planets/trigrian.md`). Both stand. The grade counts what has been shown below the line. Whether a kind is a people is the clause's question, settled by the finding about the mind and never by a count (`src/lore/sapience-beyond-the-human-measure.md`, which refuses a checklist for personhood). The grades must never become that checklist.
+- **The columns are Earth-shaped, and the grianmhór show where that bites.** Their two partial columns are a guess at which box their coordination fits. A capability shaped otherwise could fit none of the eight and still be real. A low grade on another world is the weakest kind of low grade.
+- **The vessik is the one firm row.** The record settles it as an animal and states the absence of other minds outright, so its grade is below the scale on evidence, not only on silence. It still holds full protection from harm under the Kernel.
+- **Meta-dimensional beings are not graded here** (settled on the recommendation, his to overrule). They have the record's own scheme, Class I to III (`src/lore/meta-dimensional-beings.md`), and they belong to no biosphere. Muffin is where the two would meet: filed Class III, yet it learns a door, has a favourite cook and gets bored (`src/characters/muffin.md`), which read as curiosity and preference, and on observation it benchmarks at roughly a certified Smart Pet's order. Whether a meta-dimensional being can ever carry a grade, and so a claim to the second rank, is open and his.
+- **No people is graded.** The Pandoids, the Spiralites, the Solstavi and every other people on file are persons, and persons are not ranked.
+
+## Above the line: no super- or hyper-
+
+His words, 7 December 2026, verbatim: *"super- or hyper- sentience or sapience is less easy to define or measure"*.
+
+The grades stop at the sapience line by design (reading 3), and no prefix is defined above it (settled on the recommendation, his to overrule). Three reasons, each already in the record:
+
+- **It would rank persons.** A super- or hyper- grade would place one person above another, which `src/lore/what-the-record-refuses.md` forbids: sapience is *"an observed capability and never a rank"*.
+- **A measurer cannot see past itself.** Every test of a mind measures how much the mind resembles the test's writers (`src/lore/sapience-beyond-the-human-measure.md`). A mind beyond its observer would read as under-measured, a low or puzzling result, never as a high one. So such a grade could not be reliably observed even if it were wanted.
+- **Nothing in the record is unbounded.** No character is all-knowing, omnipresent or all-powerful, and no made mind reaches cosmic power (`CLAUDE.md`, rulings of 11 October and 15 November 2026). The record files the Levrils, sapient beings extending past the four dimensions, by what they may and may not do, a limit *"of permission, not power"* (`src/lore/levrils.md`), never by a grade.
+
 ## Open, his, when a page needs it
 
-- Whether any named kind in the record is graded. Nothing is assigned yet.
+- ~~Whether any named kind in the record is graded.~~ **Graded at his request, 7 December 2026**: other worlds' kinds, on the record's own evidence only (above). Still open: whether a meta-dimensional being can carry a grade (Muffin), and grades for individual enhanced animals or Smart Pets, which wait until a page needs one.
 - The in-world term. *Semi-sapient* is his word. Whether the Survey Corps writes the grades as fractions, as names, or both is left until a page needs it.
 - ~~Whether partial evidence ever counts.~~ **No: settled by Fable 7 Dec 2026, his to overrule** (`open-questions.md`, *Sentience and sapience grades*). A grade counts only clear evidence, and the partial results are listed beside it, as the definition above already has it.

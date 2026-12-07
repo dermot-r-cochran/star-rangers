@@ -2,11 +2,12 @@
 """LOCAL AUTHORING TOOL: re-checks the arithmetic of the sentience and sapience grades.
 
 The grades are defined in story-bible/sentience-and-sapience-grades.md, and its
-yardstick table grades Earth's kinds on our century's evidence. Opus fills a row
+yardstick table grades Earth's kinds on our century's evidence; a second table
+grades other worlds' kinds on the record's own evidence. Opus fills a row
 and checks its citations; this script checks what can be computed from the row,
 so each new row is checked the same way (the grade-a-kind skill, step 4).
 
-What it checks, for every row of the yardstick table:
+What it checks, for every row of both tables:
 
 1. The clear sapience columns named in the row are real columns, from the note's
    own list of eight, and none is named twice.
@@ -37,7 +38,8 @@ import sys
 from pathlib import Path
 
 NOTE = Path(__file__).resolve().parent.parent / "story-bible" / "sentience-and-sapience-grades.md"
-TABLE_HEADING = "## Earth's yardstick"
+# Every graded table, each under its own heading: our century's science, then the record's own.
+TABLE_HEADINGS = ["## Earth's yardstick", "## Other worlds' kinds"]
 
 # The note's eight sapience columns, in its own order and words.
 SAPIENCE_COLUMNS = [
@@ -97,9 +99,9 @@ def expected_grade(count):
     return BELOW
 
 
-def table_rows(text):
-    """The yardstick table's data rows, as lists of cells."""
-    start = text.find(TABLE_HEADING)
+def table_rows(text, heading):
+    """The data rows of the first table under a heading, as lists of cells."""
+    start = text.find(heading)
     if start < 0:
         return None
     rows, seen_table = [], False
@@ -163,10 +165,13 @@ def main():
     if THRESHOLD_SENTENCE not in text:
         problems.append(f"note no longer says {THRESHOLD_SENTENCE!r}; update THRESHOLDS here to match it")
 
-    rows = table_rows(text)
-    if not rows:
-        problems.append(f"no table found under {TABLE_HEADING!r}")
-        rows = []
+    rows = []
+    for heading in TABLE_HEADINGS:
+        found = table_rows(text, heading)
+        if not found:
+            problems.append(f"no table found under {heading!r}")
+            continue
+        rows.extend(found)
 
     for cells in rows:
         for f in check_row(cells):
