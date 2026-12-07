@@ -7,7 +7,7 @@ description: "The five ontological layers and their measurable interaction rules
 plain: "Reality is expressed through five layers — Spiritual, Conceptual, Etheric, Physical and Material — and they are causal modes, not metaphorical planes. The upper two reach across the whole multiverse; the lower three belong to this universe alone. Constraint runs downward and is total: nothing at a lower layer can override a higher one, and no effect crosses layers without lawful coupling. Only the Conceptual layer keeps a register, and it conserves every coherent mind — though conservation is not continuation, and whether that is a soul the Archive does not say."
 known: specialist
 image: "five-layers.jpg"
-image_alt: "A luminous blue spiral galaxy seen face-on, with faint translucent planes of light layered across it suggesting depth strata"
+image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, five small open circles side by side beneath one shallow arc in a soft glow at the centre, and below a short rule the title The Five Layers of Reality in pale serif capitals, with the line Causal modes, not metaphorical planes"
 ---
 
 A stone falls, a promise lingers, a pattern repeats, and a prayer is mistaken for causality. The Five Layers exist to keep those different kinds of event from being confused with one another.
@@ -135,6 +135,48 @@ Material systems express lower-layer constraints through actionable processes.
 - Archetypal interference is a measurable Etheric→Material transfer pattern.
 
 ## What Exists Is Not What Is Recorded
+
+<figure class="lore-diagram">
+<svg viewBox="0 0 720 500" role="img" aria-labelledby="five-layers-order-title five-layers-order-desc">
+<title id="five-layers-order-title">The five layers in the order of constraint</title>
+<desc id="five-layers-order-desc">Five labelled boxes in one column, in the page's order: Spiritual, Conceptual, Etheric, Physical, Material, each with its one-line definition. A solid arrow runs down from each box to the next, for constraint, which runs downward and is total; no arrow runs up. Beside each box a phrase says how it registers what is below it: the Spiritual grounds without naming, the Conceptual alone keeps a register and is drawn in the accent colour, and the Etheric, Physical and Material instantiate without naming. Down the left side, one bracket spans the Spiritual and Conceptual as multiverse-wide, and another spans the other three as not travelling. The rows are the order of constraint, not positions in space.</desc>
+<defs><marker id="five-layers-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="fill-t"/></marker></defs>
+<text x="60" y="40" text-anchor="middle" class="sm mute">extent</text>
+<text x="332" y="40" text-anchor="middle" class="sm mute">constraint runs downward, and it is total</text>
+<text x="632" y="40" text-anchor="middle" class="sm mute">registration</text>
+<rect x="125" y="56" width="415" height="60" rx="4" class="line-0"/>
+<text x="140" y="78">Spiritual</text>
+<text x="140" y="98" class="sm mute">Origin condition without personhood or agency.</text>
+<rect x="125" y="142" width="415" height="60" rx="4" class="box-1"/>
+<text x="140" y="164">Conceptual</text>
+<text x="140" y="184" class="sm mute">Identity and meaning structures before embodiment.</text>
+<rect x="125" y="228" width="415" height="60" rx="4" class="line-0"/>
+<text x="140" y="250">Etheric</text>
+<text x="140" y="267" class="sm mute">Rule-template layer governing what physical</text>
+<text x="140" y="281" class="sm mute">expression can remain coherent.</text>
+<rect x="125" y="314" width="415" height="60" rx="4" class="line-0"/>
+<text x="140" y="336">Physical</text>
+<text x="140" y="356" class="sm mute">Spacetime, fields, and energy interactions.</text>
+<rect x="125" y="400" width="415" height="60" rx="4" class="line-0"/>
+<text x="140" y="422">Material</text>
+<text x="140" y="442" class="sm mute">Matter, biology, technology, and civilization.</text>
+<line x1="332" y1="117" x2="332" y2="140" class="line-t" marker-end="url(#five-layers-arrow)"/>
+<line x1="332" y1="203" x2="332" y2="226" class="line-t" marker-end="url(#five-layers-arrow)"/>
+<line x1="332" y1="289" x2="332" y2="312" class="line-t" marker-end="url(#five-layers-arrow)"/>
+<line x1="332" y1="375" x2="332" y2="398" class="line-t" marker-end="url(#five-layers-arrow)"/>
+<text x="556" y="90" class="sm">grounds without naming</text>
+<text x="556" y="176" class="sm fill-1">keeps a register</text>
+<text x="556" y="262" class="sm">instantiate without naming</text>
+<text x="556" y="348" class="sm">instantiate without naming</text>
+<text x="556" y="434" class="sm">instantiate without naming</text>
+<path d="M112 58 L104 58 L104 200 L112 200" class="line-0"/>
+<text x="96" y="133" text-anchor="end" class="sm">multiverse-wide</text>
+<path d="M112 230 L104 230 L104 458 L112 458" class="line-0"/>
+<text x="96" y="348" text-anchor="end" class="sm">do not travel</text>
+<text x="360" y="490" text-anchor="middle" class="sm mute">Rows are the order of constraint, not positions. Nothing here is above anything else in space.</text>
+</svg>
+<figcaption>The layers as the page relates them: constraint runs down every row and nothing escapes it; registration does not, and only the Conceptual layer keeps a register. They remain causal modes, not metaphorical planes.</figcaption>
+</figure>
 
 The section under Layer 2 above records the downward gap: a pattern the Conceptual layer conserves that no origin condition underwrites. This is its upward twin, and it answers a question the page has so far left open — whether the layers nest.
 
