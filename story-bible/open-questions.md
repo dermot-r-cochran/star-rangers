@@ -159,6 +159,12 @@ section.
 
 ---
 
+## The Archive desk: a reading game built on Sen's genera — `archive-desk-game.md`, 7 December 2026 — OPEN, three choices for Dermot
+
+His question, verbatim: *"what kind of interactive game, if any, would complement the Star Rangers story?"*, then *"Yes, write it up"*. The proposal is a static reader's page where the reader grades a claim the record already holds (verified, consistent, sole or carried) and then sees the desk's grading from *Standing Claims*. Nothing is built. The three choices: (1) build it, hold it, or no game (recommended: a three-case deck now, with case 2 waiting on its sources); (2) out of world, outside the Codex, or in world as a Codex entry, which would extend canon (recommended: out of world); (3) no score, or a client-local tally (recommended: no score).
+
+---
+
 ## Five-O's second season: does it carry the "local detective calls in the Rangers" beat? — carried over from Dermot's TODO list (8 September 2026), parked here 6 December 2026 (*"All as recommended"*) — OPEN, decide when a chapter needs it
 
 Two linked questions: does Orbital Five-O's second season carry the beat in which a local detective calls in the Rangers? If so, who on the Rangers' side is the one called in? The ladder itself is Dermot's 8 September 2026 ruling, on the Compact page (#763): bureau first, then Five-O, then the Rangers by invitation. Nothing published depends on the answer. When a Five-O chapter first needs it, put it to him as a choice with a recommendation. Until then, write nothing toward it.
