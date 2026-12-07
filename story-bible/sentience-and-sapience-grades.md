@@ -126,6 +126,6 @@ The grades stop at the sapience line by design (reading 3), and no prefix is def
 
 ## Open, his, when a page needs it
 
-- ~~Whether any named kind in the record is graded.~~ **Graded at his request, 7 December 2026**: other worlds' kinds, on the record's own evidence only (above). Muffin stays ungraded for now (his *"Leave Muffin ungraded for now"*). Still open: whether a meta-dimensional being can ever carry a grade, and grades for individual enhanced animals or Smart Pets, which wait until a page needs one.
+- ~~Whether any named kind in the record is graded.~~ **Graded at his request, 7 December 2026**: other worlds' kinds, on the record's own evidence only (above). Muffin stays ungraded for now (his *"Leave Muffin ungraded for now"*). Still open: whether a meta-dimensional being can ever carry a grade, and grades for individual Smart Pets, which wait until a page needs one. Grades for enhanced animals wait too (his ruling, 7 December 2026, verbatim *"Grades for enhanced animals can wait too"*).
 - The in-world term. *Semi-sapient* is his word. Whether the Survey Corps writes the grades as fractions, as names, or both is left until a page needs it.
 - ~~Whether partial evidence ever counts.~~ **No: settled by Fable 7 Dec 2026, his to overrule** (`open-questions.md`, *Sentience and sapience grades*). A grade counts only clear evidence, and the partial results are listed beside it, as the definition above already has it.
