@@ -158,8 +158,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   <p class="thread-section__description">
     Beside them on this rung: <a href="/star-rangers/threads/quiet-houses/">The Quiet
     Houses</a>, Season 18 — a working house of the Fellowship of Light and the night vigil
-    it keeps, told from inside. No case is opened and nobody presses; the season runs on a
-    kept custom and on what two people decide. One season, begun.
+    it keeps, told from inside. No case is opened and nobody presses. One season, begun.
   </p>
   <p class="thread-section__description">
     <strong>Where:</strong> <strong>fianilchruinne.com</strong>, the canonical address,

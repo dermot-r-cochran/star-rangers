@@ -10,7 +10,7 @@ tags: [human, quiet-houses, fellowship-of-light, overfold, vigil, glazier, civil
 description: "The glazier of Teach na Faire, a working house of the Fellowship of Light, who in 2836 UCSD had kept its night vigil for forty years beside her trade: she reads each night's line, initials it, and gives the book to the day."
 ---
 
-Máire Aireach is the glazier of Teach na Faire, a working house of the [Fellowship of Light](/star-rangers/lore/fellowship-of-light/)'s contemplative chapters. She is also the keeper of its vigil, and in 2836 UCSD had been so for forty years. The two are carried side by side. The lamp the vigil burns has a glass of her blowing, and the settlement below the hill buys the same glasses for its tables.
+Máire Aireach is the glazier of Teach na Faire, a working house of the [Fellowship of Light](/star-rangers/lore/fellowship-of-light/)'s contemplative chapters. She is also the keeper of its vigil, and in 2836 UCSD had been so for forty years. The two are carried side by side. The lamp the vigil burns has a glass of her blowing, and the nearest settlement buys the same glasses for its tables.
 
 Keeping the vigil is not sitting every night of it. The house's people take the nights in turn, and she takes hers among them. What is hers alone is the morning. She reads the line the sitter wrote, initials it, and carries the book across the yard to whoever has the day's first work. Asked what the office is, she said that she sees that the book is written and the lamp has a glass.
 
