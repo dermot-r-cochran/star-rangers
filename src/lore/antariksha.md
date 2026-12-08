@@ -11,7 +11,7 @@ system: "Sol System"
 locationType: "Habitat"
 image: "antariksha.jpg"
 image_alt: "Two long grey cylinders joined end to end by a narrower hub, seen through a craft's window above the curve of the Earth; plain dark radiator slabs stand out from the hub, and short stubs at either end carry collectors."
-revised_by: [s04e07c01, s04e07c02]
+revised_by: [s04e07c01, s04e07c02, s17e03c01]
 ---
 
 Antariksha was not built to keep anything. It was built to make things, and the people who built it brought their languages with them because they were the people doing the work.
@@ -29,6 +29,8 @@ That origin is the plainest difference between Antariksha and [New London](/star
 Two cylinders, each about **two kilometres long and twelve hundred metres across**, turning in opposite directions on a common axis, joined at the non-rotating hub. Counter-rotation is the reason for two: the pair carries no net spin, so turning the whole habitat to face the sun costs almost nothing, where a single cylinder of that size would fight every turn like a gyroscope. Each cylinder turns about **1.2 times a minute** for Earth-standard weight at the floor, with a floor speed of about 77 metres a second, slow enough that residents born there need no vestibular adaptation.
 
 The two cylinders have about fifteen square kilometres of floor between them, and Antariksha's roughly **150,000 residents** live at the density of a busy city, which by the habitat's own account is how they prefer it. The hub is weightless and works around the clock; the cylinders keep a day.
+
+Each cylinder keeps its freight on levels stepped up its end wall toward the axis, where a load weighs less. The third level of the second cylinder stands a quarter of the way out and has a quarter of the long floor's weight. Benches on the lanes of those levels are let under licence. A licensed repair bench runs a session recorder, which keeps what passes on a cradle's line in both directions, numbered by session and timed by its own clock ([The Door from Outside (S17E03C01)](/star-rangers/seasons/s17/e03/s17e03c01/)).
 
 ## Many Languages, None Official
 
