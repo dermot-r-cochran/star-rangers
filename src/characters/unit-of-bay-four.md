@@ -33,7 +33,7 @@ It gives what it knows, marks what it infers, and says where it does not know. L
 
 It corrects what is read back to it, including in its own disfavour. The gate's ruling is the one paper it let stand.
 
-It has never read a page. The mast gives the edges of a thing and how far off it is. What it has of the world since the crate, it has in somebody's voice, and it keeps the voice with the fact.
+It has never read a page. What it has read was given to it on a line, and the mast gives the edges of a thing and how far off it is. What it has of the world since the crate, it has in somebody's voice, and it keeps the voice with the fact.
 
 Of the word it spoke on the first morning, its own account is that it was said to the bay, and meant what the word means between systems. It gives no grade to anything under that, and does not say that nothing was there. The account is its own, and nothing has been held against it.
 
