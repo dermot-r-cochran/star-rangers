@@ -16,7 +16,7 @@ permalink: /seasons/s06/e00/
 <h1 class="page-title">Season 6 · Episode 0</h1>
 <p class="page-intro">
   Three side-lights before the season, each a short story of its own and each introducing some of Season 6's
-  people. They are listed in their numbered order, not the order they happened, so each line carries its date.
+  people. They are listed in their numbered order, not the order they happened.
 </p>
 <p class="page-intro">
   The first is the six days after Dock Seven, seen from two desks a long way from it. The line's notice reaches the

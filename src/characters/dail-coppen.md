@@ -2,7 +2,7 @@
 layout: character.njk
 title: "Dail Coppen"
 id: dail-coppen
-role: "Rigger, a yard at Threshold Station"
+role: "Rigger, Threshold Station"
 plural_system: true
 aliases: []
 tags: [plural-mind, threshold-station, season-6]
