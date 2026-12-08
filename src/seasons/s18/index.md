@@ -19,6 +19,9 @@ permalink: /seasons/s18/
 <p class="page-intro">
   Episode 1 opens on a custom, the morning the keeper of the vigil initials the night's line and gives the book to the day. It is midsummer of 2836. Before noon an analyst of the <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a> has walked up from the mast to say that a closing count has opened on the place, and by lamp-lighting there are two chairs in use in the vigil room. The season runs from that night to midwinter.
 </p>
+<p class="page-intro">
+  Episode 2 opens at work, in late summer, with the keeper at her furnace and the count at its forty-seventh night. That evening the house reckons its month, and she puts to its table an asking she has not answered. The house listens, as its custom is. Four mornings later a letter leaves with the settlement's carrier for a hermitage of the <a href="/star-rangers/lore/monasteries-of-mars/">Monasteries of Mars</a>.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (18 | threadForSeason).id }}/">{{ (18 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "18" %}

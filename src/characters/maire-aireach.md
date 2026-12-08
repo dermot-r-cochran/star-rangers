@@ -19,8 +19,10 @@ Keeping the vigil is not sitting every night of it. The house's people take the 
 - She had the keeping, and the words said at the morning handover, from the keeper before her. She once went through the house's oldest volumes for the place where those words were first set down, and found that nobody had written them.
 - In forty years she sent four lines back to their sitters, each for an hour written down without being looked at. In the same years she granted four first vigils.
 - At midsummer of 2836 UCSD [Orsava](/star-rangers/characters/orsava/), a boundary analyst of the Survey Corps, came to her furnace to say that the Corps had opened a closing count on the place the house watches. She had the analyst say it again to the house at its midday table, and gave her the second chair in the vigil room ([The Night's Line (S18E01C01)](/star-rangers/seasons/s18/e01/s18e01c01/)).
-- The same afternoon Ailbhe, two years in the house at the binder's bench, asked to sit her first vigil on the longest night of that year. She gave no answer that day.
+- The same afternoon [Ailbhe](/star-rangers/characters/ailbhe/), two years in the house at the binder's bench, asked to sit her first vigil on the longest night of that year. She gave no answer that day.
 - She sat the first night of the count herself, beside the analyst, and wrote at the middle of the night that nothing was seen and the lamp was steady.
+- In late summer of 2836 UCSD, after the count's forty-seventh night, she put the unanswered asking to the house's table on the evening it reckons its month. She told the house that it was hers to answer and that she would answer it. When Tomás, the binder, said that the house keeps the vigil because it is kept, she said that it was what she would have said to anyone who came to tell the house to stop, that she had kept it ready, and that nobody had come ([The House Listens (S18E02C01)](/star-rangers/seasons/s18/e02/s18e02c01/)).
+- She wrote the house's letter to the hermitage at Hebes, one of the [Monasteries of Mars](/star-rangers/lore/monasteries-of-mars/), and brought it to the table before it went. It asks how a practice is kept that is kept on no one's behalf, and what is said to someone who asks to begin it.
 
 ## Character Notes
 
@@ -30,8 +32,10 @@ She is old, white-haired and straight-backed, and nothing in how she handles a b
 
 She does not turn round from glass on the iron for a door, or for a question.
 
+She breaks a lamp glass for a seed in its foot that nobody at the table it stood on would have seen.
+
 ## What the Record Does Not Hold
 
 The record gives no birth year and no family, and does not say where she was before the house or how she came to glass. It does not name the keeper before her. It names no world for the house. The page carries no portrait.
 
-See also: [Orsava](/star-rangers/characters/orsava/), [The Fellowship of Light](/star-rangers/lore/fellowship-of-light/), [Overfold](/star-rangers/glossary/overfold/).
+See also: [Ailbhe](/star-rangers/characters/ailbhe/), [Orsava](/star-rangers/characters/orsava/), [The Fellowship of Light](/star-rangers/lore/fellowship-of-light/), [Overfold](/star-rangers/glossary/overfold/).
