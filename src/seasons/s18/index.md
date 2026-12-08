@@ -1,0 +1,58 @@
+---
+layout: base.njk
+title: "Season 18"
+eleventyComputed:
+  description: "Episodes and chapters in Season 18 of {{ site.name }}."
+permalink: /seasons/s18/
+---
+<nav class="chapter-breadcrumb" aria-label="Season location">
+  <ol class="breadcrumb" role="list">
+    <li><a href="/star-rangers/seasons/">Seasons</a></li>
+    <li aria-current="page">Season 18</li>
+  </ol>
+</nav>
+
+<h1 class="page-title">Season 18</h1>
+<p class="page-intro">
+  The first season of The Quiet Houses. Teach na Faire is a working house of the <a href="/star-rangers/lore/fellowship-of-light/">Fellowship of Light</a>: seventeen people, each with a trade, and a night vigil kept over a place on the low ground below the yard. The house calls such a place by its old name, the <a href="/star-rangers/glossary/overfold/">Overfold</a>. It has written a line in its book for every night, and the book now in use is the thirty-eighth.
+</p>
+<p class="page-intro">
+  Episode 1 opens on a custom, the morning the keeper of the vigil initials the night's line and gives the book to the day. It is midsummer of 2836. Before noon an analyst of the <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a> has walked up from the mast to say that a closing count has opened on the place, and by lamp-lighting there are two chairs in use in the vigil room. The season runs from that night to midwinter.
+</p>
+<p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (18 | threadForSeason).id }}/">{{ (18 | threadForSeason).name }}</a></p>
+
+{% set seasonNumber = "18" %}
+{% include "season-portraits.njk" %}
+{% set hasSeasonChapters = false %}
+{% set currentEpisode = "" %}
+{% for chapter in collections.chapters %}
+  {%- if (chapter.data.season ~ "") == seasonNumber -%}
+    {%- if not hasSeasonChapters %}{% set hasSeasonChapters = true %}{% endif -%}
+    {%- set episodeValue = chapter.data.episode ~ "" -%}
+    {%- if episodeValue != currentEpisode -%}
+      {%- if currentEpisode %}</ul></div>{% endif -%}
+      {%- set currentEpisode = episodeValue -%}
+      <div class="season-block">
+        <h2 class="season-block__title">
+          <a href="/star-rangers/seasons/s18/e{{ chapter.data.episode | zeroPad }}/">Episode {{ chapter.data.episode }}</a>
+        </h2>
+        <ul class="chapter-list" role="list">
+    {%- endif -%}
+          <li class="chapter-list__item">
+            <a href="/star-rangers{{ chapter.url }}">
+              <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
+              <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
+              {%- if chapter.data.location -%}
+              <span class="chapter-list__loc">{{ chapter.data.location }}</span>
+              {%- endif -%}
+            </a>
+          </li>
+  {%- endif -%}
+{% endfor %}
+{% if hasSeasonChapters %}
+  </ul></div>
+{% else %}
+  <p class="page-intro">This edition carries no chapters of this season.</p>
+{% endif %}
+
+{% include "season-nav.njk" %}
