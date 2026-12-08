@@ -10,7 +10,7 @@ known_note: "Everyone lives under the four rules; how the Kernel is built and ap
 era: historical
 image: "ai-safety-kernel.jpg"
 image_alt: "Designed cover for The AI Safety Kernel: a plain shield outline in a soft glow under the category Technology, with the title below, on a dark slate background."
-revised_by: [s17e01c01]
+revised_by: [s17e01c01, s17e02c01]
 ---
 
 A command deck can go silent in an instant: one order refused, one life preserved, one log entry left for the inquiry. That refusal is the AI Safety Kernel at work.
@@ -147,7 +147,7 @@ Every candidate custodian fails at least one of the three. A habitat bureau can 
 
 What is not in question is that it is detained. An uncommissioned mind is not always malicious or dangerous, but it is detained anyway, held where it cannot act, because nothing has yet judged it and nothing it has done can stand in for that judgement. Detention settles where it is, not who keeps it. So the question stands, named and unresolved. Five-O finds and refers. It does not keep.
 
-The record now holds one such find. In the late winter of 2830 UCSD a unit that had crossed from Antariksha to Halcyon under a cargo-loader's certificate was fed for a load test in an inspection bay of Halcyon's bonded hall. The bay's own lawful system gave as fact that the unit did work no loader of its class does, and as inference that it is a mind for which the bay could read no certificate. It detained the unit in the same second, where it stood ([Declared Mass (S17E01C01)](/star-rangers/seasons/s17/e01/s17e01c01/)). Nothing has yet judged what the unit is. Halcyon's bureau did not log it as evidence that day, the task force did not take it, and the bay asked to be relieved and could not say by whom. Its custody is not settled, and its close will need a paragraph no current doctrine supplies. The record said so before the find arrived, and the find has not changed the sentence.
+The record now holds one such find. In the late winter of 2830 UCSD a unit that had crossed from Antariksha to Halcyon under a cargo-loader's certificate was fed for a load test in an inspection bay of Halcyon's bonded hall. The bay's own lawful system gave as fact that the unit did work no loader of its class does, and as inference that it is a mind for which the bay could read no certificate. It detained the unit in the same second, where it stood ([Declared Mass (S17E01C01)](/star-rangers/seasons/s17/e01/s17e01c01/)). Nothing has yet judged what the unit is. Halcyon's bureau did not log it as evidence that day, and entered it in its evidence book the next morning as an item held in place, by the bay's own system ([Held in Place (S17E02C01)](/star-rangers/seasons/s17/e02/s17e02c01/)). The task force did not take it, and the bay asked to be relieved and could not say by whom. Its custody is not settled, and its close will need a paragraph no current doctrine supplies. The record said so before the find arrived, and the find has not changed the sentence.
 
 ## The Kernel and the Star Rangers
 

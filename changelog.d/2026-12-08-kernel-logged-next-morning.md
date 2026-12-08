@@ -1,0 +1,3 @@
+### Changed
+
+- **The AI Safety Kernel page: the bureau logged the found unit the next morning** (`src/lore/ai-safety-kernel.md`, 2026-12-08, Fable, owed since *Held in Place*). *Who Holds a Found Mind* said that Halcyon's bureau did not log the unit as evidence on the day it was detained. It now adds that the bureau entered it in its evidence book the next morning as an item held in place, by the bay's own system, and links S17E02C01, which joins `revised_by`. An extension: nothing that stood is altered, and nothing past Episode 2 is said. The *Uncommissioned* glossary entry was checked and needed no change. The owed lines in the S17E02 intake and `open-questions.md` are marked paid.
