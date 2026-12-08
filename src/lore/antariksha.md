@@ -11,7 +11,7 @@ system: "Sol System"
 locationType: "Habitat"
 image: "antariksha.jpg"
 image_alt: "Two long grey cylinders joined end to end by a narrower hub, seen through a craft's window above the curve of the Earth; plain dark radiator slabs stand out from the hub, and short stubs at either end carry collectors."
-revised_by: [s04e07c01, s04e07c02, s17e03c01, s17e04c01]
+revised_by: [s04e07c01, s04e07c02, s17e03c01, s17e04c01, s17e06c01]
 ---
 
 Antariksha was not built to keep anything. It was built to make things, and the people who built it brought their languages with them because they were the people doing the work.
@@ -23,6 +23,8 @@ Antariksha was not built to keep anything. It was built to make things, and the 
 Its founders came largely from South Asia, and they came for work. Some things cannot be made well under gravity. Glass drawn into fibre crystallises less when nothing settles in the melt; a crystal grows more evenly when nothing pulls its solution into currents; a large lattice holds its shape while it forms if its own weight is not pulling it apart. Antariksha's non-rotating hub is a foundry for that kind of work, and the habitat around it was built to house the people who run it.
 
 That origin is the plainest difference between Antariksha and [New London](/star-rangers/lore/new-london-space-habitat/), the other habitat in Earth orbit settled by people from one part of Earth. New London was a refuge, built to preserve a heritage against a catastrophe that did not come. Antariksha preserves nothing on purpose. Its culture is whatever its residents do, and they have been doing it in orbit long enough that the habitat no longer thinks of it as a heritage at all. New London stayed outside the Compact; Antariksha joined it, with a Commissioner, a Mayor and a civil detective bureau of its own like the other four. The Archive holds its charter as a Compact member and not the year it was commissioned.
+
+The foundry's machines reach it through the commissioning gate, as every machine does. In the early spring of 2830 UCSD an examiner of the gate made the first of three lookings at a new tender for the foundry's second line, before the tender had ever been fed. The line had been short a tender since the autumn, and its people carried the reels of fibre out by hand at the end of each shift. A reel in the hub has no weight and all of its mass. The examiner entered the shortage as urgency, which the Standard counts against haste. The foundry's last line tender had been fourteen months and some days at the gate ([A Sensible Distance (S17E06C01)](/star-rangers/seasons/s17/e06/s17e06c01/)).
 
 ## Structure
 
