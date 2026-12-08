@@ -182,6 +182,12 @@ the 30 November triage left.
 
 ---
 
+## Seven more character seeds, the Corps' world — `intake-2026-12-08-character-seeds-corps.md`, 8 December 2026 — ACCEPTED at gist (*"Yes, agreed"*), kept beside the evening's other set (*"Keep both"*); `origin: accepted`; nothing written to `src/`
+
+An under-secretary (Merith Anwen), a survey vessel's made mind (Quillon), a cadet (Ruairi Reyne), a retired survival teacher (Saoirse Dunmore), a xenochemist (Dr. Lucan Castellan), a people (the Ossiri) and an inspector's unit (Ailbhe Corrigan). **Open:** whether *Under-Secretary*, *Cadet* and *Inspector* fit the offices the record already uses; the Ossiri's body, language and culture, which are Fable's to design; Quillon's commissioning; placement in any season, thread or edition. None is urgent, and each waits until a page wants the person.
+
+---
+
 ## Who has Champions and who has avatars — `intake-2026-12-08-levril-celestial-channels.md`, 8 December 2026 — RULED 8 December 2026, all five as recommended; merged
 
 His ruling, verbatim: *"Levrils have Champions and Heros rather than Avatars. Celestials may have either."* Applied to the glossary and lore pages and `CLAUDE.md`: Levrils never have avatars; a Celestial may select a Champion or have an avatar. Ruled, (a) in each (his *"All as recommended"*): 1, a Celestial's avatar crosses no time register (the avatar from above stays the only crossing); 2, it lives "below Celestial level", unspecified; 3, a Celestial chooses a Champion by the same bounded assessment as a Levril; 4, a Celestial's Champion or avatar acts inside the Celestials' remit and Concordant law; 5, the "Levril-selected Champion" undecidability line left as it is.
