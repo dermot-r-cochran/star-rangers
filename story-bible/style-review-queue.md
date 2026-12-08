@@ -6,6 +6,8 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 
 **The order.** Chapters of 200 words or more, ranked by a tell score. The score adds up the positive z-scores, measured against all chapters, for these habits: the dash, sentences opening *Not*, *not X, but Y*, *it is not*, -ly adverbs, matched short sentence pairs and runs of three short fragments. It tells the reviewer where to look first; it is not a verdict on any chapter. Ranked from `origin/main` on 8 December 2026 with `style-critic/scripts/tell-rank.py`.
 
+**Reading level by viewpoint.** Each pass checks the chapter's grade against its tier (the lowest tier any edition shows its season at). Dermot's ruling of 8 December 2026 (*"Yes, general range"*): a POV section whose viewpoint is an adult official, such as Calloway or Larsen in Undercover Pets, is held to the general band (5–9), not to its season's children's band. A section in the season's own viewpoint keeps the season's tier.
+
 **Status.** Each row starts as `queued`. It becomes `reviewed — no change`, or the number of the PR that landed the repairs.
 
 | # | chapter | words | tell score | leading tells | status |
@@ -37,7 +39,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 25 | s14e06c01 | 2693 | 5.7 | pair, frag3 | reviewed — no change |
 | 26 | s09e01c03 | 1637 | 5.6 | it_is_not, pair | #2466 |
 | 27 | s02e01c03 | 1646 | 5.6 | ly, not_x_but | #2467 |
-| 28 | s04e00c01 | 1778 | 5.5 | not_x_but, dash | queued |
+| 28 | s04e00c01 | 1778 | 5.5 | not_x_but, dash | #2468 |
 | 29 | s01e02c04 | 1193 | 5.5 | not_x_but, dash, ly | queued |
 | 30 | s15e07c01 | 3681 | 5.5 | dash, pair, not_open | queued |
 | 31 | s02e03c03 | 1533 | 5.3 | dash, not_open | queued |
