@@ -18,7 +18,7 @@ permalink: /seasons/s17/e04/
   A place at work. In the referral room of <a href="/star-rangers/lore/antariksha/">Antariksha</a>'s bureau, Detective <a href="/star-rangers/characters/gauri-kulkarni/">Gauri Kulkarni</a> writes her sheet of particulars in two columns: what is said, and what it has been held against. The case against the holder of a bench on the ninth lane fills both, from two habitats. One line does not, and she will not lay it. It rests on the bench's own recorder, and so does the answer that the recorder holds.
 </p>
 <p class="page-intro">
-  Commander <a href="/star-rangers/characters/kai-larsen/">Kai Larsen</a> appended that answer to his referral and gave it no grade. A desk has now given it one, and he has no reply. A question goes to Halcyon on the liaison line, and Detective <a href="/star-rangers/characters/caetano-brandt/">Caetano Brandt</a> reads it in the fourth bay to what is held there. One chapter, and a whole short story: it begins with a column that has never been left empty, and ends with a line ruled under one.
+  Commander <a href="/star-rangers/characters/kai-larsen/">Kai Larsen</a> appended that answer to the case and gave it no grade. A desk has now given it one, and he has no reply. A question goes to Halcyon on the liaison line, and Detective <a href="/star-rangers/characters/caetano-brandt/">Caetano Brandt</a> reads it in the fourth bay to what is held there. One chapter, and a whole short story: it begins with a column that has never been left empty, and ends with a line ruled under one.
 </p>
 
 {% set seasonNumber = "17" %}
