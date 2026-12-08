@@ -44,7 +44,7 @@ Written by Opus as planning. The mind's name, its voice and any made object or r
 
 A mind the gate never judged asks to be judged, and the only one who can answer for it is itself.
 
-**Proposed focus line**, marked *proposed* until he approves it, and not in `focus.md`: *a find that is evidence, contraband and owed protection at once, and a road made once, for one mind, by those who would not become its keepers.*
+**Focus line, APPROVED 8 December 2026** (his *"All as recommended"* on S17E07 choice 26; now in `focus.md`): *a find that is evidence, contraband and owed protection at once, and a road made once, for one mind, by those who would not become its keepers.*
 
 ## The premise
 
