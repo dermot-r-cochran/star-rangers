@@ -2,7 +2,7 @@
 
 Unpublished planning note, written before any chapter of the season is drafted. It answers Dermot's directions of 8 December 2026 (`intake-2026-12-08-contemplative-season.md`): **one or more contemplative seasons next**, read as a quiet register for every reader, set among the record's contemplatives, with a few passages marked `tier=contemplative` and the season itself not tier-gated, planned one season at a time (his *"Yes, as recommended"*); **a fifth reading tier if needed**; **quiet intensity rather than superficial or superfluous drama**; and **each season closed cleanly, to a natural climax and a gentle release**.
 
-This note records what the record already holds, proposes a thread, a premise and seven episodes, the seventh the finale, and lists the choices that are his. Nothing here is prose, and nothing here is canon until a chapter carries it. Nothing under `src/` changes, no thread is registered and no tier is added. Open questions raised here are indexed in `open-questions.md`.
+This note records what the record already holds, proposes a thread, a premise and seven episodes, the seventh the finale, and lists the choices that are his. Nothing here is prose, and nothing here is canon until a chapter carries it. Nothing under `src/` changes, no thread is registered and no tier is added. Open questions raised here are indexed in `open-questions.md`. **Ruled 8 December 2026:** all seventeen choices as recommended (his *"All as recommended"*); merged.
 
 Written by Opus as planning. The prose, and every piece of design the season needs (the house, its trade and its rooms, the thin place, the Krenyi analyst's name, any Union Irish form), are Fable's when the chapters are drafted (`CLAUDE.md`, *Which model does which work*). Names below are proposals for Fable to confirm or replace.
 
@@ -65,7 +65,7 @@ No existing thread fits. `church-space` is gated, and his reading keeps it the o
 
 A watch kept for centuries over a place the instruments can no longer find is handed on without proof that it was ever needed, and on the longest night two kinds of attention keep it.
 
-**Focus line, *proposed*** (for `focus.md` when he approves it): *a watch kept where the instruments no longer find the world running thin, handed on without proof it was ever needed, and kept on its last measured night by two kinds of attention that never call it the same thing.*
+**Focus line, APPROVED 8 December 2026** (his *"All as recommended"*, choice 14; in `focus.md`): *a watch kept where the instruments no longer find the world running thin, handed on without proof it was ever needed, and kept on its last measured night by two kinds of attention that never call it the same thing.*
 
 ## The premise
 
@@ -151,7 +151,7 @@ If he wants one anyway, the shape is choice 13 (b) or (c), in its own engine PR.
 
 ## Choices that are his
 
-Each has a recommendation, (a) unless said, put together for one answer before any chapter is drafted. Nothing below is a ruling yet.
+Each has a recommendation, (a) unless said, put together for one answer before any chapter is drafted. *Ruled 8 December 2026: all seventeen as recommended, (a) in each (his *"All as recommended"*).*
 
 1. **The hermitage and the gate.** Cnoc na mBeach, Fintan and the Communion are gated pages, and a general-tier reader meets an *excluded* placeholder on any link to them.
    (a) **Recommended.** The season stays ungated. The keeper walks to Cnoc na mBeach in E04, and her ungated block names the hill and Fintan without a link. That means a general-tier reader meets both in prose for the first time, as a place and a man in someone else's story, with no page to follow. No chapter carries the gated thread's tags or signature tags, which are left off on purpose. Fintan's own block is `tier=contemplative`, so his voice appears only on the editions where his page is visible. *Reason:* it keeps the hermitage in and moves no gate.

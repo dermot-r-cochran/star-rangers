@@ -11,6 +11,9 @@
 3. **origin: his.** *"A fifth reading tier if needed"*.
 4. **origin: his.** *"The story should build in quiet intensity rather than superficial or superfluous drama."* A standing direction for the whole story. It was first relayed during the drafting of S17E07 and is recorded there (`intake-2026-12-08-s17e07.md`, *Quiet intensity*). This intake records it as a rule, and the same PR adds it to `CLAUDE.md`'s *Tone* rule.
 5. **origin: his.** *"I like to close each season cleanly rather than leave cliffhanger, so the quiet intensity reaches a natural climax and gentle release."* A standing direction, given the same day, also added to the *Tone* rule.
+6. **origin: his.** *"Yes, there are many many mysteries in the story, and never any contrived hooks or cliffhangers."* Given the same evening, confirming that the clean close settles a season's own story and leaves the record's mysteries open.
+
+**Ruled 8 December 2026:** all seventeen choices as recommended (his *"All as recommended"*); merged.
 
 **What was made of them.** `contemplative-season-treatment.md` proposes the season (proposed Season 18, working title *The Closing Count*), a new ungated thread, the answer on a fifth tier, and seventeen choices. Nothing under `src/` changes. The choices are indexed in `open-questions.md`.
 
@@ -34,4 +37,4 @@
 
 ## Work owed
 
-None until he answers. On his answer: the `focus.md` line, if approved; the thread's registration, with the first chapter; and the drafting briefs to Fable.
+Ruled 8 December 2026, all as recommended. The `focus.md` line is added in the same PR. Still owed: the thread's registration, with the first chapter; and the drafting briefs to Fable.
