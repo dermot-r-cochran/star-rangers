@@ -19,6 +19,7 @@ The store is handed over aloud at each change of shift. The keeper going off rea
 
 - On the morning after the fourth bay of Halcyon's bonded hall was sealed, she took over item 207 of 2830 from the night keeper: one object in a cargo-loader's casing, held in place in the bay, which the book described as powered and able to hear. She sighted it and said the word. At the bay's request she entered that it was held by the bay's own system and not by the store ([Held in Place (S17E02C01)](/star-rangers/seasons/s17/e02/s17e02c01/)).
 - At the evening bell of the same day she read the line to the keeper coming on, with what Detective [Caetano Brandt](/star-rangers/characters/caetano-brandt/) had added to its description that afternoon. She told the item when the next handover would be. Before she closed the book she turned the page toward the cradle and held it there for about as long as the line takes to read.
+- For a run of handovers later that winter a printer and a sealed case stood on the bay's table, neither of them in the book. The Commissioner's office wrote that they were not items and not the store's. The item could be heard speaking from the service way. It stopped each time the seal on the door was broken, and went on when the keepers had gone ([A Name at the Foot (S17E05C01)](/star-rangers/seasons/s17/e05/s17e05c01/)).
 
 ## Character Notes
 
