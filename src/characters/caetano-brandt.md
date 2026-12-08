@@ -26,6 +26,8 @@ The desk takes what the bonded hall sends across: a slip, a manifest, a figure t
 - When the task force's referral came down, his Superintendent made a finding about the seal on the casing, and the hall's inspecting engineer opened the forward panel. He read the unit the sheet again and asked first whether that could be done without harm to it. What was behind the panel carried a lot mark that agreed with a stock sheet taken from a bench on Antariksha. He entered that it had been looked at, and neither lifted nor weighed, and closed the panel under the bureau's seal ([The Door from Outside (S17E03C01)](/star-rangers/seasons/s17/e03/s17e03c01/)).
 - Then he told the unit that the room had been found, with its measure, and read it the Field Observer's file of the door from the lane, which the unit had said it did not have. He asked nothing, and it said nothing. He had not been shown the record taken from the bench, which is Antariksha's.
 - When Antariksha's bureau asked, through the two Commissioners, that two questions be put to the unit, his Commissioner ruled that they fell within the sheet as it stood. He read the unit the sheet, then an entry by Antariksha's trades desk on the bench's recorder, and put the two questions as written. He wrote the answers down as said, read them back, and struck one line at its correction. He asked nothing that followed from them, and he had still not been shown the record ([Nothing Held Against It (S17E04C01)](/star-rangers/seasons/s17/e04/s17e04c01/)).
+- He read the unit the commissioning gate's answer to the Governor, as he had said on the first night that he would, and asked it nothing. It asked to file the ten sections of a dossier and to answer for them. He took that up as said. His Commissioner wrote that the bureau would ask for none of it, hear none of it and file none of it, and would lend a printer and a case ([A Name at the Foot (S17E05C01)](/star-rangers/seasons/s17/e05/s17e05c01/)).
+- The gate returned the dossier for a second signature at its foot. When Commander Larsen had declined, Brandt told his Superintendent that he would sign, in his own name and not for the bureau. The Superintendent directed that the file carry a note of it at its front. He did not read the ten sections. He initialled those statements of fact that he had been in the room for or had gone and looked at, struck two things at the unit's correction, and left his rank and his desk off the foot.
 
 ## Character Notes
 
@@ -34,6 +36,8 @@ He does not open a file on a number until he can say whose number it is.
 He is not a suspicious man by habit. He knows where his reach stops, which is at Halcyon's wall, and he says what he cannot do in the same plain line as what he has done. Commander Larsen read his page as good work before he knew who had written it.
 
 He does not question what he has not cautioned.
+
+He keeps what he has told the unit on a page of its own, apart from the questions. On every paper he wrote in fourteen years his rank and his desk went under his name, and his Superintendent's line under that. One paper carries his name alone.
 
 ## What the Record Does Not Hold
 
