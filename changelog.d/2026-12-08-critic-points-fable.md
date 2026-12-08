@@ -1,0 +1,3 @@
+### Fixed
+
+- **The hatch in *Four Seconds* is on the fourth day, not the third** (`src/seasons/s02/e10/s02e10c01.md` canon fact 3, `src/characters/muffin.md`, 2026-12-08, settled by Fable, his to overrule). The chapter's prose has the walkway stop on three days, the articles collected on the third night and the bureau called the day after. Canon fact 3 and Muffin's page said *"On the third day"*; both now say *"On the fourth day"*, and Muffin's page says *"the same days"* for *"the same three days"*. A clarification: no chapter prose changes. The 1,000 km/s example in `src/lore/ftl-mechanics.md` was checked and left as it stands. `story-bible/open-questions.md` records both decisions.
