@@ -1,3 +1,0 @@
-### Added
-
-- **Story bible: slot options for the two unslotted scene drafts** (`story-bible/open-questions.md`, *The two unslotted scene drafts*, 2026-12-08). At his ask, Fable sets out where the Tír na nÓg expulsion parting and *One Warmth in the Room* could go, with what each slot commits the story to, the published facts it must fit, and its effect on reading order. Recommended for each: Season 6, Episode 0. Options only: no decision is recorded, nothing is placed, neither draft is edited, and no published page changes. Each draft's line in `narrative-gaps-checklist.md` points to the section.
