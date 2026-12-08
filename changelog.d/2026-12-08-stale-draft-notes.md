@@ -1,0 +1,1 @@
+- Story bible: `tissadelle-arc-s6-7.md` open point 1 (when the expulsion falls) and the `story-bible/README.md` inventory now record that the expulsion parting and *One Warmth in the Room* were placed as S06E00C03 and S06E00C02 (#2444). Notes only; nothing published changes.
