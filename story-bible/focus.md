@@ -89,6 +89,7 @@ Status for every line below: **approved 9 November 2026**.
 | s14 | below-the-roof | a telling is not yours until somebody has heard it, and the way to keep it is to hear it and write down only who did |
 | s15 | tissadelle-arc | an ending taken by the one whose it is: the count kept until it closes, leave taken properly, and the file shut on her order and on nobody's reading of her (approved 27 November 2026, his *"Yes, as recommended"*) |
 | s16 | below-the-roof | one side stops coming to the line and neither says so: above it is an entry with no because in it, below a telling with its edges and no middle, and the line is kept (approved 28 November 2026, his *"Season 16 approved as recommended"*) |
+| s17 | orbital-five-o | a find that is evidence, contraband and owed protection at once, and a road made once, for one mind, by those who would not become its keepers (approved 8 December 2026, his *"All as recommended"* on S17E07 choice 26) |
 
 **Notes on the seasons.**
 - **s02.** The line covers the season's Undercover Pets chapters. Episodes 1 and 2
