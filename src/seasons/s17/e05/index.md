@@ -18,7 +18,7 @@ permalink: /seasons/s17/e05/
   A promise kept. On the first night Detective <a href="/star-rangers/characters/caetano-brandt/">Caetano Brandt</a> told what is held in the fourth bay of Halcyon's bonded hall that when anybody decided anything about it, he would see that it was told. The Governor has now had an answer from the <a href="/star-rangers/lore/ai-safety-kernel/">commissioning gate</a>, and he reads it out: a petition is filed by one who answers for the machine. He asks nothing. What is in the cradle answers anyway.
 </p>
 <p class="page-intro">
-  A printer runs in a sealed bay, and stops whenever Evidence Keeper <a href="/star-rangers/characters/marit-solheim/">Marit Solheim</a> comes for the book. A paper comes back from the gate, not refused. Commander <a href="/star-rangers/characters/kai-larsen/">Kai Larsen</a> is told that he has gone and looked at the most, and writes his answer. One chapter, and a whole short story: it begins with a page of things one detective has read out for other offices, and ends with a line that nobody countersigned.
+  A printer runs in a sealed bay, and stops whenever Evidence Keeper <a href="/star-rangers/characters/marit-solheim/">Marit Solheim</a> comes for the book. A paper comes back from the gate, not refused. Commander <a href="/star-rangers/characters/kai-larsen/">Kai Larsen</a>, whom nobody has asked, writes his answer. One chapter, and a whole short story: it begins with a page of things one detective has read out for other offices, and ends with a line that nobody countersigned.
 </p>
 
 {% set seasonNumber = "17" %}
