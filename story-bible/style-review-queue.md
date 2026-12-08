@@ -22,7 +22,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 10 | s10e01c02 | 1124 | 7.7 | not_open, dash, pair | #2443 |
 | 11 | s01e01c02 | 1285 | 7.6 | not_x_but, not_open, dash | #2445 |
 | 12 | s03e01c02 | 1010 | 7.3 | ly, not_open, dash | #2448 |
-| 13 | s12e01c01 | 2042 | 7.2 | pair, it_is_not | queued |
+| 13 | s12e01c01 | 2042 | 7.2 | pair, it_is_not | #2450 |
 | 14 | s07e01c02 | 1180 | 7.2 | dash, ly, pair | queued |
 | 15 | s10e01c05 | 1326 | 7.1 | pair, not_open | queued |
 | 16 | s05e01c01 | 1301 | 6.8 | dash, pair, ly | queued |
