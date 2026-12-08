@@ -39,7 +39,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 25 | s14e06c01 | 2693 | 5.7 | pair, frag3 | reviewed — no change |
 | 26 | s09e01c03 | 1637 | 5.6 | it_is_not, pair | #2466 |
 | 27 | s02e01c03 | 1646 | 5.6 | ly, not_x_but | #2467 |
-| 28 | s04e00c01 | 1778 | 5.5 | not_x_but, dash | queued |
+| 28 | s04e00c01 | 1778 | 5.5 | not_x_but, dash | #2468 |
 | 29 | s01e02c04 | 1193 | 5.5 | not_x_but, dash, ly | queued |
 | 30 | s15e07c01 | 3681 | 5.5 | dash, pair, not_open | queued |
 | 31 | s02e03c03 | 1533 | 5.3 | dash, not_open | queued |
