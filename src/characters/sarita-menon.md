@@ -1,0 +1,35 @@
+---
+layout: character.njk
+title: "Sarita Menon"
+id: sarita-menon
+species: Human
+role: "Holder of a licensed repair bench, freight levels, Antariksha"
+status: Active
+aliases: []
+tags: [human, orbital-five-o, orbital-habitats-compact, antariksha, season-17]
+description: "The holder of a repair bench on the freight levels of Antariksha's second cylinder. In the late winter of 2830 UCSD the room was described on every wall of the habitat, and the habitat's bureau took the bench's record into its store."
+---
+
+Sarita Menon holds a bench on the ninth lane of the third freight level of the second cylinder of [Antariksha](/star-rangers/lore/antariksha/), one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). The licence on its wall reads *repair, dock class and below*, and carries the name twice, in two scripts.
+
+The name first reached the record as something said. On Halcyon, a unit detained in the bonded hall stated that it had been built by one Sarita Menon, a name it had heard used at a bench and had not seen written ([Held in Place (S17E02C01)](/star-rangers/seasons/s17/e02/s17e02c01/)). This page holds what has since been gone and looked at. Nobody has been charged with anything.
+
+## Known History
+
+- The bench is a room six metres and two centimetres by four metres and one, with two cradles and a lift door in the short wall. Nothing in it keeps the stock or the door. The stock is on a sheet on a clip, and the door goes up by a chain. It is the only door on its lane that a person lifts.
+- In the late winter of 2830 UCSD the habitat posted [Orbital Five-O](/star-rangers/characters/kai-larsen/)'s notice on its walls, with the room's measure on it and without the name. For the first three days of the task force's visit the bench's door was down. On the fourth morning it was lifted and left up ([The Door from Outside (S17E03C01)](/star-rangers/seasons/s17/e03/s17e03c01/)).
+- Detective [Gauri Kulkarni](/star-rangers/characters/gauri-kulkarni/) of Antariksha's bureau entered the bench that day on the Commissioner's authority and gave the caution for a resident. Asked about the three days, Menon said *"I was deciding"*, and of the fourth morning, *"I had decided"*, and did not say what.
+- The bureau took the bench's recorder, its stock sheet, and the counterfoil of a transfer form for one crate held for collection at Halcyon's bonded hall, which was in the drawer under the recorder. Of the recorder Menon said that it held all of what was done on the first cradle, and declined to add to it.
+- On the second cradle stood a dock tender's frame, open, with no plate. Menon said that it was not a repair, and had been built at the bench.
+
+## What Menon Has Said
+
+That the foundry's last line tender was fourteen months at the commissioning gate, and that the bench could build one in nine days. That those fourteen months are nobody's to shorten, *"and that is all my complaint has ever been"*. That the bureau's trades desk has twice been asked how much of a loader may be replaced before it is another loader, and that its two answers do not agree.
+
+These are Menon's statements. The record has the second of them from the detective who wrote one of the answers, and has not tested the first.
+
+## What the Record Does Not Hold
+
+The record gives no birth year, no family, and no account of how Menon came to the bench or how long it has been held. It does not say what was decided on the fourth morning. It does not say who was to present the counterfoil on Halcyon, or whether anyone was. It does not name the language the bench's record is kept in. It carries no portrait.
+
+See also: [Detective Gauri Kulkarni](/star-rangers/characters/gauri-kulkarni/), [Commander Kai Larsen](/star-rangers/characters/kai-larsen/), [Antariksha](/star-rangers/lore/antariksha/), [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/).
