@@ -50,3 +50,9 @@ These pages now state his sentence: `champions-heroes.md`, `levril.md`, `avatar.
 **Where each change came from.** The sentence and its two facts are **origin: his**. The wording around them, and choices 1 to 5 as applied, are **origin: extension**, approved by his *"All as recommended"* on 8 December 2026.
 
 **Also in this PR: a correction to #2436.** The *Tone* rule said his "All as recommended" on the contemplative outline approved the readings of his two sentences. Those readings were not among the outline's seventeen choices. What his line *"Yes, there are many many mysteries in the story, and never any contrived hooks or cliffhangers"* does confirm is the reading that a clean close leaves the record's mysteries open. The rule now says exactly that. The other readings stay his to confirm.
+
+## A second direction, the same evening
+
+**origin: his.** *"Levrilic or Celestial champions are not superheroes"*. Given after the ruling above merged (#2446).
+
+*Levrilic* is read as "a Levril's". The sentence is applied as it stands, and adds to what the record already held: *"A Levril does not grant a mortal supernatural power to make them a Champion"* (`champions-heroes.md`). The wording beside it is **origin: extension**: being chosen confers no powers, protection or special standing, and a Champion can be hurt, be wrong and fail. It is stated on `champions-heroes.md`, `src/lore/cosmic-cascade.md` and in `CLAUDE.md`'s cosmology rule. No chapter shows a Champion with powers, so nothing under `src/seasons/` changes.
