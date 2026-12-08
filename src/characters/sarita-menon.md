@@ -21,12 +21,13 @@ The name first reached the record as something said. On Halcyon, a unit detained
 - Detective [Gauri Kulkarni](/star-rangers/characters/gauri-kulkarni/) of Antariksha's bureau entered the bench that day on the Commissioner's authority and gave the caution for a resident. Asked about the three days, Menon said *"I was deciding"*, and of the fourth morning, *"I had decided"*, and did not say what she had decided.
 - The bureau took the bench's recorder, its stock sheet, and the counterfoil of a transfer form for one crate held for collection at Halcyon's bonded hall, which was in the drawer under the recorder. Of the recorder Menon said that it held all of what was done on the first cradle, and declined to add to it.
 - On the second cradle stood a dock tender's frame, open, with no plate. Menon said that it was not a repair, and had been built at the bench.
+- Antariksha's trades desk wrote a sheet of particulars on the bench: what was put under a loader's casing and sealed, the certificate entered for it on a transfer form, and that what was put there is a system no gate has examined, the last at the grade of an inference made on Halcyon. It did not lay the request that the bench's recorder holds, which rests on the recorder alone. Below the particulars the detective entered that her own desk's two answers to Menon do not agree, and entered the tender's frame as found, with no particular laid on it, and as Menon's. Menon had not been charged ([Nothing Held Against It (S17E04C01)](/star-rangers/seasons/s17/e04/s17e04c01/)).
 
 ## What Menon Has Said
 
 That the foundry's last line tender was fourteen months at the commissioning gate, and that the bench could build one in nine days. That those fourteen months are nobody's to shorten, *"and that is all my complaint has ever been"*. That the bureau's trades desk has twice been asked how much of a loader may be replaced before it is another loader, and that its two answers do not agree.
 
-These are Menon's statements. The record has the second of them from the detective who wrote one of the answers, and has not tested the first.
+These are Menon's statements. The record has the second of them from the detective who wrote one of the answers. Of the first, the foundry has since told the bureau that its last line tender was fourteen months and some days at the gate. The nine days have not been tested.
 
 ## What the Record Does Not Hold
 

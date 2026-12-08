@@ -101,3 +101,13 @@ Each has a recommendation, put to him together for one answer before any chapter
 6. **Where it serves after.** (a) Somewhere small in one habitat, under that habitat's Collective, with its acceptance noted on its record at grade (recommended); (b) with the Survey Corps; (c) left unsaid.
 7. **The closing *thank you*.** (a) Yes, as above (recommended); (b) end on the *please*.
 8. **The season's shape.** (a) Seven episodes, the seventh the finale, no strands (recommended); (b) two strands, Five-O above and the mind's detention below, which needs choice 3 (b).
+
+## Second lines (a plan, recorded 8 December 2026 after Episode 4)
+
+The season has no strands (choice 8). Each episode carries one light second line beside the case, and each line is paid off once, later in the season, without becoming a strand of its own:
+
+- **Brandt** (from E01): the detective who heard a plea, and who reads the unit its questions (E02, E04). His line comes due in E05, where he signs in his own name (choice 4).
+- **Solheim's three boxes** (from E02): the Evidence Keeper's store and what it can and cannot hold. Paid off in E07.
+- **Menon's grievance with the gate** (from E03, carried in E04 by the desk's two answers and the foundry's figure): fourteen months at the commissioning gate. Paid off at the gate itself in E06, where the Commission's way of examining is seen at work.
+
+This is a plan for the drafting briefs, not a ruling; each payoff is still his to rule among its episode's choices.
