@@ -19,6 +19,8 @@ Gauri Kulkarni keeps the trades desk in the detective bureau of [Antariksha](/st
 - On the fourth day of [Orbital Five-O](/star-rangers/characters/kai-larsen/)'s visit the Field Observer, [Alala](/star-rangers/characters/alala/), filed a room from a public rail on the ninth lane of the second cylinder's third freight level. Kulkarni took the Commissioner's authority there herself. She gave the caution for a resident, put a tape on the room, and found it six metres and two centimetres by four metres and one, with two cradles and a lift door in the short wall.
 - She took the bench's recorder, its stock sheet and a counterfoil from the drawer under the recorder, sealed each, and entered them in Antariksha's own store under her name. Before she touched the recorder she wrote down its clock's reading and the lane's, one under the other. They differed by two days and six minutes.
 - She put the bureau's seal on the bench and brought its door down herself, by the chain. Nobody was charged that day.
+- In the bureau's referral room she wrote the sheet of particulars on the bench: three lines, each with something held against it. Below them she entered that her own desk's two answers to the bench's holder do not agree, and entered the tender's frame as found and as the holder's. She did not lay the request that the recorder's seventy-eighth session holds, since it rests on the recorder alone, and she read the recorder for her file as a bench's own account with nothing held against it. Commander Larsen entered that the task force had no answer to her grounds ([Nothing Held Against It (S17E04C01)](/star-rangers/seasons/s17/e04/s17e04c01/)).
+- Through her Commissioner's office she had two questions put on Halcyon. She then held the recorder's ninety-one sessions against the figures of the third freight level's feed office, which gave her the hours and nothing of what was said in them, and found that the first cradle's coupling keeps no count. She sent the sheet up with its second column ruled off empty against what the recorder holds was said.
 
 ## Character Notes
 
@@ -27,6 +29,8 @@ She knows what a name is worth that has been heard and not seen written. On Anta
 She did not knock on a name that the Commissioner had kept off the wall. A detective at a bench front puts a name on a lane as surely as paste does, and she would not have been able to take it down again.
 
 Her desk has twice been asked, by the holder of that bench, how much of a loader may be replaced before it is another loader. The two answers do not agree. She wrote the second, and remembers being careful with it.
+
+The trades desk rules its sheets of particulars in two columns, one for what is said and one for what it has been held against. In sixteen years she had sent nothing up with the second column empty.
 
 ## What the Record Does Not Hold
 
