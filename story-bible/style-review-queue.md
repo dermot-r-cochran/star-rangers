@@ -30,10 +30,10 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 18 | s01e03c04 | 2451 | 6.8 | not_x_but, ly | #2457 |
 | 19 | s10e01c01 | 1090 | 6.5 | not_x_but, not_open, it_is_not | #2458 |
 | 20 | s11e01c02 | 2875 | 6.2 | pair, not_open | #2459 |
-| 21 | s02e03c02 | 1732 | 6.1 | dash, not_open | queued |
-| 22 | s16e04c01 | 3954 | 6.0 | frag3, pair | queued |
-| 23 | s04e01c01 | 1563 | 5.9 | dash, ly, pair | queued |
-| 24 | s01e00c01 | 903 | 5.9 | dash, pair | queued |
+| 21 | s02e03c02 | 1732 | 6.1 | dash, not_open | #2460 |
+| 22 | s16e04c01 | 3954 | 6.0 | frag3, pair | reviewed — no change |
+| 23 | s04e01c01 | 1563 | 5.9 | dash, ly, pair | #2462 |
+| 24 | s01e00c01 | 903 | 5.9 | dash, pair | #2463 |
 | 25 | s14e06c01 | 2693 | 5.7 | pair, frag3 | queued |
 | 26 | s09e01c03 | 1637 | 5.6 | it_is_not, pair | queued |
 | 27 | s02e01c03 | 1646 | 5.6 | ly, not_x_but | queued |
