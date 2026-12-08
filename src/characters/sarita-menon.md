@@ -29,6 +29,8 @@ That the foundry's last line tender was fourteen months at the commissioning gat
 
 These are Menon's statements. The record has the second of them from the detective who wrote one of the answers. Of the first, the foundry has since told the bureau that its last line tender was fourteen months and some days at the gate. The nine days have not been tested.
 
+The complaint has since reached the gate, in the dossier of what was built at the bench, entered there as hers. The examiner who reads that dossier keeps the Compact's round alone, and she passed the foundry's last tender. By her account most of four of its fourteen months were the foundry's own, answering two returned sections, and the rest were the tender's proving, a season at work under tag, and a round that brings her to Antariksha for eight days in forty. She has looked for the month in it that is hers to take out, and has not found one. She does not doubt that a bench could build one in nine days, and holds that the building was never the long part ([A Sensible Distance (S17E06C01)](/star-rangers/seasons/s17/e06/s17e06c01/)).
+
 ## What the Record Does Not Hold
 
 The record gives no birth year, no family, and no account of how Menon came to the bench or how long she has held it. It does not say what was decided on the fourth morning. It does not say who was to present the counterfoil on Halcyon, or whether anyone was. It does not name the language the bench's record is kept in. It carries no portrait.
