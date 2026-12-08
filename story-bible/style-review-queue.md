@@ -1,0 +1,251 @@
+# Style review queue: machine-prose tells
+
+Planning note; not rendered on the site. Started 8 December 2026. Dermot asked whether the story, openly AI-crafted, would *otherwise* show patterns a detector would catch, and then asked for every chapter to be put on a review queue.
+
+**What a review is.** A style-critic phrase pass (the `style-critic` skill, section 6). The pass varies a habit and invents nothing. It never reopens tone and never rewrites a passage, because the voice of published prose is approved. Anything distinctive stays. Settled repairs land as one small PR per chapter. Changing a fact counts as canon, so it goes to Dermot instead.
+
+**The order.** Chapters of 200 words or more, ranked by a tell score. The score adds up the positive z-scores, measured against all chapters, for these habits: the dash, sentences opening *Not*, *not X, but Y*, *it is not*, -ly adverbs, matched short sentence pairs and runs of three short fragments. It tells the reviewer where to look first; it is not a verdict on any chapter. Ranked from `origin/main` on 8 December 2026 with `style-critic/scripts/tell-rank.py`.
+
+**Status.** Each row starts as `queued`. It becomes `reviewed — no change`, or the number of the PR that landed the repairs.
+
+| # | chapter | words | tell score | leading tells | status |
+|---|---|---|---|---|---|
+| 1 | s01e02c02 | 1167 | 15.1 | not_x_but, ly, not_open | queued |
+| 2 | s01e00c00 | 688 | 12.9 | not_x_but, not_open, dash | queued |
+| 3 | s05e06c02 | 961 | 12.7 | ly, not_x_but, not_open | queued |
+| 4 | s01e03c01 | 1271 | 9.7 | not_open, ly, dash | queued |
+| 5 | s01e02c01 | 802 | 9.6 | not_x_but, frag3, dash | queued |
+| 6 | s00e01c01 | 1046 | 9.0 | not_x_but, not_open, ly | queued |
+| 7 | s11e01c01 | 1814 | 8.6 | not_open, not_x_but, pair | queued |
+| 8 | s08e01c01 | 1453 | 8.2 | dash, not_x_but, not_open | queued |
+| 9 | s00e03c02 | 1002 | 7.8 | not_x_but, ly, not_open | queued |
+| 10 | s10e01c02 | 1124 | 7.7 | not_open, dash, pair | queued |
+| 11 | s01e01c02 | 1285 | 7.6 | not_x_but, not_open, dash | queued |
+| 12 | s03e01c02 | 1010 | 7.3 | ly, not_open, dash | queued |
+| 13 | s12e01c01 | 2042 | 7.2 | pair, it_is_not | queued |
+| 14 | s07e01c02 | 1180 | 7.2 | dash, ly, pair | queued |
+| 15 | s10e01c05 | 1326 | 7.1 | pair, not_open | queued |
+| 16 | s05e01c01 | 1301 | 6.8 | dash, pair, ly | queued |
+| 17 | s03e01c01 | 945 | 6.8 | ly, dash, it_is_not | queued |
+| 18 | s01e03c04 | 2451 | 6.8 | not_x_but, ly | queued |
+| 19 | s10e01c01 | 1090 | 6.5 | not_x_but, not_open, it_is_not | queued |
+| 20 | s11e01c02 | 2875 | 6.2 | pair, not_open | queued |
+| 21 | s02e03c02 | 1732 | 6.1 | dash, not_open | queued |
+| 22 | s16e04c01 | 3954 | 6.0 | frag3, pair | queued |
+| 23 | s04e01c01 | 1563 | 5.9 | dash, ly, pair | queued |
+| 24 | s01e00c01 | 903 | 5.9 | dash, pair | queued |
+| 25 | s14e06c01 | 2693 | 5.7 | pair, frag3 | queued |
+| 26 | s09e01c03 | 1637 | 5.6 | it_is_not, pair | queued |
+| 27 | s02e01c03 | 1646 | 5.6 | ly, not_x_but | queued |
+| 28 | s04e00c01 | 1778 | 5.5 | not_x_but, dash | queued |
+| 29 | s01e02c04 | 1193 | 5.5 | not_x_but, dash, ly | queued |
+| 30 | s15e07c01 | 3681 | 5.5 | dash, pair, not_open | queued |
+| 31 | s02e03c03 | 1533 | 5.3 | dash, not_open | queued |
+| 32 | s07e01c03 | 2239 | 5.2 | not_x_but, dash | queued |
+| 33 | s01e03c05 | 3262 | 5.0 | not_x_but, it_is_not | queued |
+| 34 | s12e04c01 | 2240 | 5.0 | frag3, it_is_not | queued |
+| 35 | s02e04c01 | 1555 | 5.0 | dash, not_open | queued |
+| 36 | s06e01c03 | 1303 | 4.9 | dash, ly | queued |
+| 37 | s16e02c02 | 2976 | 4.8 | frag3, pair | queued |
+| 38 | s01e02c05 | 1131 | 4.8 | ly, dash | queued |
+| 39 | s11e06c01 | 2092 | 4.8 | frag3, not_open | queued |
+| 40 | s15e07c02 | 2733 | 4.8 | frag3, not_x_but | queued |
+| 41 | s11e04c01 | 2002 | 4.7 | frag3 | queued |
+| 42 | s03e02c03 | 1938 | 4.6 | it_is_not, not_open | queued |
+| 43 | s02e02c01 | 2341 | 4.6 | dash, ly | queued |
+| 44 | s05e06c01 | 1803 | 4.6 | dash, ly | queued |
+| 45 | s11e01c03 | 2533 | 4.5 | not_open, it_is_not | queued |
+| 46 | s11e03c01 | 2231 | 4.5 | not_open, frag3 | queued |
+| 47 | s00e02c02 | 1335 | 4.5 | ly, dash | queued |
+| 48 | s14e05c01 | 2347 | 4.4 | frag3, pair | queued |
+| 49 | s10e01c03 | 1495 | 4.4 | it_is_not | queued |
+| 50 | s06e04c01 | 2255 | 4.3 | frag3, pair | queued |
+| 51 | s02e05c01 | 1511 | 4.1 | dash, pair | queued |
+| 52 | s15e05c01 | 1974 | 4.0 | dash | queued |
+| 53 | s07e01c01 | 1343 | 4.0 | dash, ly | queued |
+| 54 | s01e01c01 | 1323 | 4.0 | ly, dash | queued |
+| 55 | s09e06c01 | 1989 | 3.9 | frag3, it_is_not | queued |
+| 56 | s14e02c01 | 2792 | 3.8 | it_is_not | queued |
+| 57 | s08e06c01 | 2335 | 3.8 | frag3, pair | queued |
+| 58 | s16e01c02 | 2197 | 3.8 | it_is_not, frag3 | queued |
+| 59 | s00e03c01 | 1734 | 3.8 | ly, not_open | queued |
+| 60 | s01e00c04 | 2383 | 3.8 | dash | queued |
+| 61 | s11e02c03 | 1998 | 3.7 | not_x_but | queued |
+| 62 | s09e01c04 | 1044 | 3.7 | pair, not_open, it_is_not | queued |
+| 63 | s06e03c01 | 2688 | 3.7 | pair, not_x_but | queued |
+| 64 | s12e01c02 | 2276 | 3.7 | pair, not_x_but | queued |
+| 65 | s13e02c01 | 2500 | 3.6 | it_is_not | queued |
+| 66 | s10e02c01 | 2236 | 3.5 | pair, not_open | queued |
+| 67 | s14e04c01 | 2503 | 3.5 | frag3 | queued |
+| 68 | s14e01c04 | 3029 | 3.5 | it_is_not | queued |
+| 69 | s02e13c01 | 2560 | 3.5 | frag3 | queued |
+| 70 | s05e05c01 | 2756 | 3.4 | not_x_but | queued |
+| 71 | s00e02c01 | 1107 | 3.4 | ly | queued |
+| 72 | s11e05c01 | 2310 | 3.3 | frag3 | queued |
+| 73 | s01e00c03 | 1329 | 3.3 | ly, dash | queued |
+| 74 | s12e02c03 | 2340 | 3.3 | it_is_not | queued |
+| 75 | s02e01c02 | 1802 | 3.2 | ly | queued |
+| 76 | s01e00c13 | 1581 | 3.2 | it_is_not, pair | queued |
+| 77 | s13e05c01 | 2589 | 3.1 | it_is_not, frag3 | queued |
+| 78 | s15e06c02 | 3321 | 3.1 | pair | queued |
+| 79 | s12e01c04 | 2367 | 3.1 | pair, not_open | queued |
+| 80 | s10e01c04 | 1388 | 3.1 | it_is_not | queued |
+| 81 | s00e01c02 | 1293 | 3.0 | ly, dash | queued |
+| 82 | s14e02c02 | 3338 | 3.0 | pair | queued |
+| 83 | s02e06c01 | 2389 | 3.0 | it_is_not | queued |
+| 84 | s14e01c03 | 3055 | 2.9 | frag3 | queued |
+| 85 | s12e02c01 | 2350 | 2.9 | frag3 | queued |
+| 86 | s04e02c02 | 2420 | 2.8 | it_is_not, not_x_but | queued |
+| 87 | s16e02c01 | 2765 | 2.8 | pair, frag3 | queued |
+| 88 | s02e01c01 | 1772 | 2.8 | ly | queued |
+| 89 | s16e01c01 | 2593 | 2.8 | it_is_not | queued |
+| 90 | s12e03c01 | 2521 | 2.8 | not_open | queued |
+| 91 | s12e01c05 | 2136 | 2.8 | not_open, frag3 | queued |
+| 92 | s16e05c01 | 4063 | 2.7 | frag3, pair | queued |
+| 93 | s03e01c04 | 2557 | 2.7 | it_is_not | queued |
+| 94 | s08e07c01 | 2272 | 2.7 | pair | queued |
+| 95 | s14e03c01 | 2926 | 2.6 | frag3, not_open | queued |
+| 96 | s14e02c03 | 3294 | 2.6 | frag3 | queued |
+| 97 | s08e03c01 | 2871 | 2.6 | it_is_not, dash | queued |
+| 98 | s01e00c02 | 990 | 2.5 | not_open | queued |
+| 99 | s03e01c03 | 1271 | 2.5 | ly | queued |
+| 100 | s09e08c02 | 2852 | 2.5 | pair | queued |
+| 101 | s16e07c02 | 3110 | 2.5 | frag3 | queued |
+| 102 | s12e02c02 | 2271 | 2.4 | it_is_not | queued |
+| 103 | s01e02c03 | 1097 | 2.4 | ly, not_open | queued |
+| 104 | s04e02c01 | 2168 | 2.4 | ly, dash | queued |
+| 105 | s05e06c03 | 3649 | 2.3 | - | queued |
+| 106 | s16e06c01 | 2637 | 2.3 | frag3 | queued |
+| 107 | s00e07c02 | 2503 | 2.3 | pair | queued |
+| 108 | s06e01c02 | 810 | 2.3 | ly | queued |
+| 109 | s09e03c01 | 1898 | 2.2 | it_is_not | queued |
+| 110 | s07e03c01 | 2007 | 2.2 | pair | queued |
+| 111 | s16e03c01 | 3280 | 2.1 | it_is_not | queued |
+| 112 | s14e01c01 | 2636 | 2.1 | not_open | queued |
+| 113 | s14e07c02 | 3154 | 2.1 | it_is_not | queued |
+| 114 | s11e01c04 | 2568 | 2.1 | pair | queued |
+| 115 | s03e02c01 | 1469 | 2.0 | it_is_not | queued |
+| 116 | s02e03c01 | 2248 | 2.0 | dash | queued |
+| 117 | s06e05c01 | 2092 | 1.9 | - | queued |
+| 118 | s10e01c07 | 1232 | 1.9 | not_open | queued |
+| 119 | s04e01c02 | 2665 | 1.8 | not_open | queued |
+| 120 | s11e02c01 | 2199 | 1.8 | - | queued |
+| 121 | s14e07c01 | 3124 | 1.8 | frag3 | queued |
+| 122 | s05e04c01 | 2588 | 1.8 | - | queued |
+| 123 | s09e05c01 | 2128 | 1.8 | frag3 | queued |
+| 124 | s01e03c02 | 2195 | 1.8 | - | queued |
+| 125 | s01e03c03 | 2144 | 1.7 | - | queued |
+| 126 | s12e07c02 | 2088 | 1.7 | it_is_not | queued |
+| 127 | s12e01c03 | 2180 | 1.7 | not_open | queued |
+| 128 | s04e07c01 | 2307 | 1.7 | pair | queued |
+| 129 | s10e01c06 | 1394 | 1.7 | pair | queued |
+| 130 | s10e07c02 | 1833 | 1.7 | not_open | queued |
+| 131 | s02e12c01 | 2961 | 1.7 | frag3 | queued |
+| 132 | s02e10c01 | 3710 | 1.6 | - | queued |
+| 133 | s06e06c01 | 2869 | 1.6 | pair | queued |
+| 134 | s09e02c01 | 2349 | 1.6 | it_is_not | queued |
+| 135 | s12e06c01 | 2113 | 1.5 | frag3 | queued |
+| 136 | s09e07c01 | 2108 | 1.5 | not_x_but | queued |
+| 137 | s11e01c05 | 2019 | 1.5 | it_is_not | queued |
+| 138 | s01e06c01 | 3075 | 1.4 | - | queued |
+| 139 | s09e04c01 | 2250 | 1.4 | pair | queued |
+| 140 | s07e04c01 | 2281 | 1.4 | - | queued |
+| 141 | s06e02c01 | 2153 | 1.4 | - | queued |
+| 142 | s07e06c01 | 1974 | 1.4 | - | queued |
+| 143 | s10e05c01 | 2179 | 1.3 | pair | queued |
+| 144 | s09e01c02 | 1446 | 1.3 | it_is_not | queued |
+| 145 | s04e03c01 | 2743 | 1.2 | not_x_but | queued |
+| 146 | s01e01c04 | 1353 | 1.2 | - | queued |
+| 147 | s03e07c01 | 2720 | 1.2 | pair | queued |
+| 148 | s08e02c01 | 2371 | 1.2 | - | queued |
+| 149 | s12e05c01 | 2452 | 1.2 | - | queued |
+| 150 | s12e07c01 | 2732 | 1.1 | - | queued |
+| 151 | s11e07c01 | 2920 | 1.1 | - | queued |
+| 152 | s13e08c03 | 2492 | 1.1 | - | queued |
+| 153 | s01e00c05 | 1991 | 1.1 | - | queued |
+| 154 | s10e07c01 | 2091 | 1.1 | it_is_not | queued |
+| 155 | s04e00c02 | 2512 | 1.1 | - | queued |
+| 156 | s13e06c01 | 2825 | 1.1 | - | queued |
+| 157 | s02e09c01 | 2166 | 1.1 | - | queued |
+| 158 | s02e07c01 | 1734 | 1.1 | - | queued |
+| 159 | s09e01c05 | 2300 | 1.0 | - | queued |
+| 160 | s07e07c02 | 2363 | 1.0 | pair | queued |
+| 161 | s03e06c01 | 2184 | 1.0 | - | queued |
+| 162 | s13e08c01 | 2551 | 1.0 | - | queued |
+| 163 | s01e03c06 | 3046 | 1.0 | - | queued |
+| 164 | s01e00c11 | 1945 | 0.9 | - | queued |
+| 165 | s17e05c01 | 4144 | 0.9 | - | queued |
+| 166 | s00e07c01 | 2288 | 0.9 | - | queued |
+| 167 | s12e01c06 | 2200 | 0.9 | - | queued |
+| 168 | s10e03c01 | 2157 | 0.9 | - | queued |
+| 169 | s03e05c01 | 2307 | 0.8 | - | queued |
+| 170 | s03e02c02 | 2425 | 0.8 | - | queued |
+| 171 | s10e06c01 | 2045 | 0.8 | - | queued |
+| 172 | s13e01c01 | 2465 | 0.8 | - | queued |
+| 173 | s08e01c02 | 2165 | 0.8 | - | queued |
+| 174 | s04e05c01 | 2718 | 0.7 | - | queued |
+| 175 | s01e00c09 | 2103 | 0.7 | - | queued |
+| 176 | s06e01c01 | 1365 | 0.7 | - | queued |
+| 177 | s03e01c05 | 2606 | 0.7 | - | queued |
+| 178 | s15e04c01 | 2676 | 0.6 | - | queued |
+| 179 | s15e03c01 | 2111 | 0.6 | - | queued |
+| 180 | s13e04c01 | 2944 | 0.6 | - | queued |
+| 181 | s08e04c01 | 2876 | 0.6 | - | queued |
+| 182 | s13e08c02 | 2521 | 0.5 | - | queued |
+| 183 | s01e05c01 | 3202 | 0.5 | - | queued |
+| 184 | s11e07c02 | 2474 | 0.5 | - | queued |
+| 185 | s04e07c02 | 2100 | 0.5 | - | queued |
+| 186 | s08e08c01 | 2828 | 0.5 | - | queued |
+| 187 | s11e02c02 | 1799 | 0.5 | - | queued |
+| 188 | s01e00c10 | 2157 | 0.5 | - | queued |
+| 189 | s01e00c07 | 3137 | 0.4 | - | queued |
+| 190 | s01e01c03 | 1942 | 0.4 | - | queued |
+| 191 | s09e01c01 | 1489 | 0.4 | - | queued |
+| 192 | s16e07c01 | 3202 | 0.4 | - | queued |
+| 193 | s15e02c01 | 2008 | 0.4 | - | queued |
+| 194 | s01e04c02 | 2285 | 0.4 | - | queued |
+| 195 | s15e01c01 | 2295 | 0.4 | - | queued |
+| 196 | s13e07c02 | 2338 | 0.3 | - | queued |
+| 197 | s13e03c01 | 2584 | 0.3 | - | queued |
+| 198 | s01e00c06 | 2750 | 0.3 | - | queued |
+| 199 | s02e08c01 | 1716 | 0.3 | - | queued |
+| 200 | s13e02c02 | 2432 | 0.3 | - | queued |
+| 201 | s00e05c01 | 2289 | 0.3 | - | queued |
+| 202 | s07e07c01 | 1856 | 0.3 | - | queued |
+| 203 | s01e02c00 | 817 | 0.3 | - | queued |
+| 204 | s04e06c01 | 2214 | 0.2 | - | queued |
+| 205 | s04e04c01 | 2781 | 0.2 | - | queued |
+| 206 | s09e08c01 | 2251 | 0.2 | - | queued |
+| 207 | s09e07c02 | 2207 | 0.2 | - | queued |
+| 208 | s03e03c02 | 2563 | 0.2 | - | queued |
+| 209 | s02e11c01 | 2581 | 0.2 | - | queued |
+| 210 | s07e05c01 | 2592 | 0.2 | - | queued |
+| 211 | s00e02c03 | 1464 | 0.2 | - | queued |
+| 212 | s05e00c01 | 2316 | 0.2 | - | queued |
+| 213 | s01e04c01 | 2648 | 0.1 | - | queued |
+| 214 | s08e05c01 | 2811 | 0.1 | - | queued |
+| 215 | s07e02c01 | 1820 | 0.1 | - | queued |
+| 216 | s14e01c02 | 2689 | 0.1 | - | queued |
+| 217 | s03e03c01 | 2202 | 0.1 | - | queued |
+| 218 | s03e02c04 | 1966 | 0.1 | - | queued |
+| 219 | s06e07c01 | 2585 | 0.1 | - | queued |
+| 220 | s15e06c01 | 3802 | 0.0 | - | queued |
+| 221 | s03e04c01 | 2628 | 0.0 | - | queued |
+| 222 | s17e04c01 | 3911 | 0.0 | - | queued |
+| 223 | s17e03c01 | 4620 | 0.0 | - | queued |
+| 224 | s17e02c01 | 3602 | 0.0 | - | queued |
+| 225 | s17e01c01 | 3298 | 0.0 | - | queued |
+| 226 | s13e07c01 | 2710 | 0.0 | - | queued |
+| 227 | s13e01c02 | 2226 | 0.0 | - | queued |
+| 228 | s10e04c01 | 2107 | 0.0 | - | queued |
+| 229 | s07e01c04 | 1265 | 0.0 | - | queued |
+| 230 | s06e00c01 | 2800 | 0.0 | - | queued |
+| 231 | s05e03c01 | 2790 | 0.0 | - | queued |
+| 232 | s05e02c01 | 2694 | 0.0 | - | queued |
+| 233 | s05e00c03 | 2205 | 0.0 | - | queued |
+| 234 | s05e00c02 | 2569 | 0.0 | - | queued |
+| 235 | s04e03c02 | 2462 | 0.0 | - | queued |
+| 236 | s01e00c12 | 2313 | 0.0 | - | queued |
+| 237 | s01e00c08 | 2792 | 0.0 | - | queued |
+| 238 | s00e06c01 | 2510 | 0.0 | - | queued |
+| 239 | s00e04c01 | 2509 | 0.0 | - | queued |
