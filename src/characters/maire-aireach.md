@@ -23,14 +23,17 @@ Keeping the vigil is not sitting every night of it. The house's people take the 
 - She sat the first night of the count herself, beside the analyst, and wrote at the middle of the night that nothing was seen and the lamp was steady.
 - In late summer of 2836 UCSD, after the count's forty-seventh night, she put the unanswered asking to the house's table on the evening it reckons its month. She told the house that it was hers to answer and that she would answer it. When Tomás, the binder, said that the house keeps the vigil because it is kept, she said that it was what she would have said to anyone who came to tell the house to stop, that she had kept it ready, and that nobody had come ([The House Listens (S18E02C01)](/star-rangers/seasons/s18/e02/s18e02c01/)).
 - She wrote the house's letter to the hermitage at Hebes, one of the [Monasteries of Mars](/star-rangers/lore/monasteries-of-mars/), and brought it to the table before it went. It asks how a practice is kept that is kept on no one's behalf, and what is said to someone who asks to begin it.
+- In early autumn the count's eighty-eighth night fell to her in the turn, the ninth she had sat of it. Near first light the analyst asked which night the house keeps for a first vigil that year. She said that it is the longest night of the year, that she knew of no book in the press where it was another, and that one had been asked for and she had not answered it. She asked whether the analyst wanted that written ([The Reader's Chair (S18E03C01)](/star-rangers/seasons/s18/e03/s18e03c01/)).
 
 ## Character Notes
 
-She reads every line before she puts her initials to it.
+She reads every line before she puts her initials to it, her own the same as anybody's.
 
 She is old, white-haired and straight-backed, and nothing in how she handles a blowing iron has slowed. She has been watched at her work all her life, as a glazier is, and stopped minding it long ago.
 
-She does not turn round from glass on the iron for a door, or for a question.
+She does not turn round from glass on the iron for a door, or for a question. She does not turn round from the lamp for one either.
+
+She sits the count's nights with her back very straight and not touching the chair's.
 
 She breaks a lamp glass for a seed in its foot that nobody at the table it stood on would have seen.
 
