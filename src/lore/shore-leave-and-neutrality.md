@@ -5,6 +5,7 @@ category: "Institutions"
 tags: [star-rangers, charter, neutrality, shore-leave, jurisdiction, officers, celtic-union, institutions]
 description: "Why an officer on personal leave is the hardest case the charter's neutrality clause has to cover, and why the Star Rangers have never written a rule that would fix it."
 plain: "A Star Ranger on personal leave at home is the hardest case the charter's neutrality clause has to cover, and the Rangers have written no rule for it. The hard case is an officer helping her family, because in a small polity a precise question about why a rule exists is already politics. Ranger status works like diplomatic accreditation: by default a polity cannot try a Ranger (the Celtic Union varies this by treaty), but it can expel her, and the Rangers never contest that. A rule strict enough to prevent the problem would stop officers going home, so the Corps issues guidance and the officer carries the judgement."
+revealed_by: s06e00c03
 known: specialist
 era: historical
 image: "shore-leave-and-neutrality.jpg"

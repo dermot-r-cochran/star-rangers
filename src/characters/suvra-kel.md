@@ -18,6 +18,10 @@ She is Ilveth, cold-bodied, and **not humanoid**; her mirror-pit sense reads pre
 
 Her work is search and rescue, and the placement is not sentiment. In smoke, blackout and collapsed structure she finds the living the way anyone else finds a lit window, and she reads a casualty before instruments do — warmth pooling where it should not, extremities going quiet, the difference between unconscious and going cold. One operational habit follows from the physics and the teams she serves with have learned to plan around it: **she goes in ahead of the suppression**, because the water that saves the compartment is the one thing in it that blinds her.
 
+## In the Record
+
+At [Threshold Station](/star-rangers/lore/threshold-station/), in a year the record does not give, she went into a fire in the fitting bay on deck nine ahead of the suppression, found two fitters behind a jammed hatch by their warmth, and called the hatch. Before the liability board that followed she testified three times that there was one warmth at the interlock, and that it was [Dail Coppen](/star-rangers/characters/dail-coppen/)'s, and she would not partition a body she had no instrument to partition ([One Warmth in the Room (S06E00C02)](/star-rangers/seasons/s06/e00/s06e00c02/)).
+
 ## Character Notes
 
 Suvra does not tire on a watch, and she prices effort the way her world does. Asked whether she will look for someone, she does not say yes; she says how long she can watch, and it is always longer than anyone thought to ask. Her one recorded maxim is heat-thrift applied to rescue: *"Do not spend what the dark will take anyway. Spend where it is still warm."*

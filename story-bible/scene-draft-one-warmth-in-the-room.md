@@ -1,5 +1,7 @@
 # Scene draft — one warmth in the room
 
+**Placed 8 December 2026 as S06E00C02, *One Warmth in the Room*, at his "Yes, as recommended" (`open-questions.md`, *The two unslotted scene drafts*); the chapter is the text of record.**
+
 **Status: draft, unpublished, story-bible only.** Not a chapter file, no front
 matter, no `comment_id`. It stays out of `src/` until Dermot decides where —
 and whether — it belongs.

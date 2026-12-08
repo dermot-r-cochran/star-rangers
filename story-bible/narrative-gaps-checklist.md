@@ -223,14 +223,17 @@ Finished prose in the story-bible waiting for a slot; each stays out of
   after Aldera's arrival. Slotted 13 October 2026 as S01E02C00 *A Working
   That Worked*, before the failed ritual at the causeway ruins; published.
   (This line still read "slot unfixed" until 4 December 2026.)
-- [ ] ***One Warmth in the Room*** (`scene-draft-one-warmth-in-the-room.md`) —
+- [x] ***One Warmth in the Room*** (`scene-draft-one-warmth-in-the-room.md`) —
   Suvra Kel and Sen; after Suvra Kel's entry into service.
   Slot options put to him 8 December 2026: `open-questions.md`, *The two
-  unslotted scene drafts*, part 2.
-- [ ] **The Tír na nÓg expulsion parting**
+  unslotted scene drafts*, part 2. Slotted 8 December 2026 at his *"Yes, as
+  recommended"* as S06E00C02, word for word, undated.
+- [x] **The Tír na nÓg expulsion parting**
   (`scene-draft-expulsion-parting.md`) — timing deliberately unfixed.
   Slot options put to him 8 December 2026: `open-questions.md`, *The two
-  unslotted scene drafts*, part 1.
+  unslotted scene drafts*, part 1. Slotted 8 December 2026 at his *"Yes, as
+  recommended"* as S06E00C03, *Effective on Departure*, word for word but for
+  *five years* (twice), timestamp *2831 UCSD, Autumn*; the visit stays unstated.
 
 ### Character arcs with promised beats
 
