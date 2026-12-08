@@ -225,8 +225,12 @@ Finished prose in the story-bible waiting for a slot; each stays out of
   (This line still read "slot unfixed" until 4 December 2026.)
 - [ ] ***One Warmth in the Room*** (`scene-draft-one-warmth-in-the-room.md`) —
   Suvra Kel and Sen; after Suvra Kel's entry into service.
+  Slot options put to him 8 December 2026: `open-questions.md`, *The two
+  unslotted scene drafts*, part 2.
 - [ ] **The Tír na nÓg expulsion parting**
   (`scene-draft-expulsion-parting.md`) — timing deliberately unfixed.
+  Slot options put to him 8 December 2026: `open-questions.md`, *The two
+  unslotted scene drafts*, part 1.
 
 ### Character arcs with promised beats
 
