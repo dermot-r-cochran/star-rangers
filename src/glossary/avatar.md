@@ -6,7 +6,7 @@ irish_gloss: "an incarnation, literally an in-fleshing"
 id: avatar
 category: "Cosmic Cascade"
 short: "An incarnation of a timeless stratum as a person operating at Celestial level or below — like its source, without being the same person as its source, and without its full authority, power, or knowledge."
-plain: "An avatar is an incarnation of a stratum of the Cosmic Cascade above the Celestials: a limited person, living in ordinary time at Celestial level or below, who can be met. It is like its source without being the same person, and has only limited knowledge and power; the source itself never enters ordinary time. From inside time, an avatar's record cannot be told apart from that of a Champion chosen by a Levril."
+plain: "An avatar is an incarnation of a Celestial, or of a stratum of the Cosmic Cascade above the Celestials: a limited person, living in ordinary time at Celestial level or below, who can be met. It is like its source without being the same person, and has only limited knowledge and power; the source itself never enters ordinary time. From inside time, an avatar's record cannot be told apart from that of a Champion chosen by a Levril."
 related:
   - "Cosmic Cascade"
   - "Kieme"
@@ -18,6 +18,8 @@ image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosm
 ---
 
 An **Avatar** is the one crossing between the Cascade's temporal registers: an incarnation of a stratum above the [Celestials](/star-rangers/glossary/celestials/) as a person operating at Celestial level or below: immanent, Material-time-bound, encounterable. The stratum may be one of the middle strata, in conceptual time, or one of the eternal strata above the [Worldwrights](/star-rangers/glossary/worldwright/).
+
+**Who may have an avatar** (Dermot, 8 December 2026, verbatim: *"Levrils have Champions and Heros rather than Avatars. Celestials may have either."*). A [Levril](/star-rangers/glossary/levril/) never has one: its instrument among material beings is the [Champion](/star-rangers/glossary/champions-heroes/) it selects. A [Celestial](/star-rangers/glossary/celestials/) may have either. A Celestial is already immanent in Material time, so its avatar crosses no register. It is a limited person living below Celestial level, like the Celestial without being it. The crossing between registers described here remains the avatar of a stratum above the Celestials.
 
 The crossing is bounded by what an avatar is *not*. It does not carry the full authority, power, or knowledge of its source. It is **like** its source without being **the same person as** its source. And because the avatar is a separate immanent person, the source itself never enters Material time. Incarnating an avatar breaches neither the prohibition on direct dialogue with time-bound entities nor the prohibition on selective intervention. The higher stratum remains in its own register. A limited person exists, whose nature derives from it.
 

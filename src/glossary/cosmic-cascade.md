@@ -28,7 +28,7 @@ The full hierarchy is:
 
 > [Hyperomnium](/star-rangers/glossary/hyperomnium/) → [Kieme](/star-rangers/glossary/kieme/) → [Conseleme](/star-rangers/glossary/conseleme/) → Metawrights → Formwrights → Archewrights → [Worldwrights](/star-rangers/glossary/worldwright/) → Universes with [Concordants](/star-rangers/glossary/concordant/) (Concordance) → [Telearchs](/star-rangers/glossary/telearch/) → [Mediarchs](/star-rangers/glossary/mediarch/) → [Celestials](/star-rangers/glossary/celestials/) ([Frenar](/star-rangers/glossary/frenar/)) → [Levrils](/star-rangers/glossary/levril/) → [Champions](/star-rangers/glossary/champions-heroes/) / Heroes
 
-No tier can override a higher tier. No moral authority is encoded in the hierarchy. Champions are sentient material beings, organic or artificial, chosen by Levrils.
+No tier can override a higher tier. No moral authority is encoded in the hierarchy. Champions are sentient material beings, organic or artificial, chosen by Levrils or by Celestials. Levrils have Champions, never avatars; Celestials may have either.
 
 The Cascade is mostly, not purely, hierarchical. Worldwrights and Telearchs are parallel branches under the Archewrights (creation and continuity, as peers), and the [Mediarchs](/star-rangers/glossary/mediarch/) are co-created, standing under both the Telearchs and the [Concordant Principals](/star-rangers/glossary/concordant-principal/). Descent is creative rather than imperative: higher strata create and define the layers beneath them more than they command them.
 
