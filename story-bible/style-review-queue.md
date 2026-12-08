@@ -12,7 +12,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 |---|---|---|---|---|---|
 | 1 | s01e02c02 | 1167 | 15.1 | not_x_but, ly, not_open | #2424 |
 | 2 | s01e00c00 | 688 | 12.9 | not_x_but, not_open, dash | #2425 |
-| 3 | s05e06c02 | 961 | 12.7 | ly, not_x_but, not_open | queued |
+| 3 | s05e06c02 | 961 | 12.7 | ly, not_x_but, not_open | #2426 |
 | 4 | s01e03c01 | 1271 | 9.7 | not_open, ly, dash | queued |
 | 5 | s01e02c01 | 802 | 9.6 | not_x_but, frag3, dash | queued |
 | 6 | s00e01c01 | 1046 | 9.0 | not_x_but, not_open, ly | queued |
