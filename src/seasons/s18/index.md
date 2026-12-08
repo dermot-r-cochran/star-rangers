@@ -22,6 +22,9 @@ permalink: /seasons/s18/
 <p class="page-intro">
   Episode 2 opens at work, in late summer, with the keeper at her furnace and the count at its forty-seventh night. That evening the house reckons its month, and she puts to its table an asking she has not answered. The house listens, as its custom is. Four mornings later a letter leaves with the settlement's carrier for a hermitage of the <a href="/star-rangers/lore/monasteries-of-mars/">Monasteries of Mars</a>.
 </p>
+<p class="page-intro">
+  Episode 3 opens on a watcher, at night, in early autumn. The count is at its eighty-eighth night, and the analyst has sat each of them in the second chair of the vigil room. This one falls to the keeper in the turn. Near first light the analyst asks which night the house keeps for a first vigil, and is told.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (18 | threadForSeason).id }}/">{{ (18 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "18" %}
