@@ -940,7 +940,12 @@ has any authority to stop either one.
 
 **Open — deliberately not decided here.**
 
-1. **When.** Órla's page is tagged season-5 and its scene is 2831 UCSD. "Her last
+1. ~~**When.**~~ **Settled 8 December 2026:** the published chapters bound it to about
+   three weeks of autumn 2831, between the croft visit (S05E06C01) and Dock Seven
+   (S05E06C03), and the scene is placed as S06E00C03, *Effective on Departure*,
+   timestamp "2831 UCSD, Autumn" (Dermot's *"Yes, as recommended"*; PR #2441 for the
+   options, #2444 for the placement). Which visit it falls on is still unsaid on the
+   page. Was: Órla's page is tagged season-5 and its scene is 2831 UCSD. "Her last
    visit" is later, but whether that puts the expulsion inside S6, between seasons,
    or in the S7 back-half changes what it is doing in the arc.
 2. **What the questions were about.** The Hollow's rule is the obvious candidate and
