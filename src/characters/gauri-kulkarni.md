@@ -26,7 +26,7 @@ She knows what a name is worth that has been heard and not seen written. On Anta
 
 She did not knock on a name that the Commissioner had kept off the wall. A detective at a bench front puts a name on a lane as surely as paste does, and she would not have been able to take it down again.
 
-Twice in her sixteen years the desk has been asked, by the holder of that bench, how much of a loader may be replaced before it is another loader. The two answers do not agree. She wrote the second, and remembers being careful with it.
+Her desk has twice been asked, by the holder of that bench, how much of a loader may be replaced before it is another loader. The two answers do not agree. She wrote the second, and remembers being careful with it.
 
 ## What the Record Does Not Hold
 
