@@ -27,7 +27,7 @@ Levrils sit below [Celestials](/star-rangers/glossary/celestials/) ([Frenar](/st
 
 **Meta-Levrils** are a subset of Levrils whose higher-dimensional extension spans more than one [Concordant](/star-rangers/glossary/concordant/) simultaneously, at a coherence cost.
 
-Levrils **select Champions** from sentient material beings, organic or artificial, based on constraint literacy and causal relevance. This selection is a bounded, lawful assessment, not supernatural favour.
+Levrils **select Champions** from sentient material beings, organic or artificial, based on constraint literacy and causal relevance. This selection is a bounded, lawful assessment, not supernatural favour. Levrils have Champions and Heroes, never avatars: no Levril is incarnated as a limited person (Dermot, 8 December 2026, verbatim: *"Levrils have Champions and Heros rather than Avatars. Celestials may have either."*). A [Celestial](/star-rangers/glossary/celestials/) may have either.
 
 Levrils may also choose to mentor mortals in [constraint literacy](/star-rangers/glossary/constraint-literacy/). This is the closest thing to "teaching magic" that occurs in the Grand Ensemble Multiverse, and it is emphatically not magic.
 
