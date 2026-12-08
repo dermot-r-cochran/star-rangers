@@ -22,6 +22,7 @@ She holds the Shepherd croft in the Boirinn Uplands the way her mother held it b
 - Raised Tissadelle Shepherd on the croft before her daughter's departure for Star Ranger training.
 - Maintains the family's unexplained Hollow customs — clear water, uncut pale wood, no lingering past dusk — inherited without a stated reason across six generations of the croft's women.
 - Received her daughter, then a Line Captain, on personal leave in 2831 UCSD following a Union data-exchange delivery at the council house, and was told — off any Ranger record, as family rather than as report — what the Hollow's rule actually protects against.
+- In the autumn of 2831 UCSD came down from the uplands to the council house, which she had never entered before, to hear the Union's order on her daughter read aloud: standing withdrawn, entry barred, effective on departure. When it had been read she crossed the floor and held her daughter, in front of strangers, for far longer than was seemly ([Effective on Departure (S06E00C03)](/star-rangers/seasons/s06/e00/s06e00c03/)).
 
 ## Character Notes
 

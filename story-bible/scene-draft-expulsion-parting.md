@@ -1,5 +1,7 @@
 # Scene draft — the expulsion order and the parting
 
+**Placed 8 December 2026 as S06E00C03, *Effective on Departure*, at his "Yes, as recommended" (`open-questions.md`, *The two unslotted scene drafts*); the chapter is the text of record.**
+
 **Status: draft, unpublished, story-bible only.** Not a chapter file, no front matter,
 no `comment_id`. It is spoiler material for the Tír na nÓg expulsion (see
 `tissadelle-arc-s6-7.md`), and it stays out of `src/` until the arc's timing is

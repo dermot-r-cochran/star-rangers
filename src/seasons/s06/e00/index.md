@@ -15,14 +15,21 @@ permalink: /seasons/s06/e00/
 
 <h1 class="page-title">Season 6 · Episode 0</h1>
 <p class="page-intro">
-  A side-light before the season, and the six days after Dock Seven, seen from two desks a long way from it. The line's notice reaches the
-  fold-approach post that was Shepherd's first command, and its Chief Ranger sends it on, as it stands,
-  to the one officer no line would think to tell: the Frontier Corps Chief she kept as an adviser, whom
-  she once asked when leaving is the correct order.
+  Three side-lights before the season, each a short story of its own and each introducing some of Season 6's
+  people. They are listed in their numbered order, not the order they happened, so each line carries its date.
 </p>
 <p class="page-intro">
-  Nobody in this episode was there, and nobody in it knows more than a notice and an open log can
-  carry. It follows what two officers do with a record that gives a place and a moment and stops.
+  The first is the six days after Dock Seven, seen from two desks a long way from it. The line's notice reaches the
+  fold-approach post that was Shepherd's first command, and its Chief Ranger, Emeka Lindahl, sends it on, as it stands,
+  to the one officer no line would think to tell: Galen Kane, the Frontier Corps Chief she kept as an adviser, whom
+  she once asked when leaving is the correct order. Nobody in it was there, and nobody in it knows more than a
+  notice and an open log can carry.
+</p>
+<p class="page-intro">
+  The second is undated: a liability board at Threshold Station, where Suvra Kel testifies to one warmth at an
+  interlock and the Archivist, Sen's three, keeps the record. The third falls in the same autumn as Dock Seven, in
+  a council house on Tír na nÓg, where an order is read to Shepherd and her mother, Órla, has come down from the
+  uplands to hear it.
 </p>
 
 {% set seasonNumber = "6" %}
