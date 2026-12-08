@@ -28,7 +28,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 16 | s05e01c01 | 1301 | 6.8 | dash, pair, ly | #2454 |
 | 17 | s03e01c01 | 945 | 6.8 | ly, dash, it_is_not | #2455 |
 | 18 | s01e03c04 | 2451 | 6.8 | not_x_but, ly | #2457 |
-| 19 | s10e01c01 | 1090 | 6.5 | not_x_but, not_open, it_is_not | queued |
+| 19 | s10e01c01 | 1090 | 6.5 | not_x_but, not_open, it_is_not | #2458 |
 | 20 | s11e01c02 | 2875 | 6.2 | pair, not_open | queued |
 | 21 | s02e03c02 | 1732 | 6.1 | dash, not_open | queued |
 | 22 | s16e04c01 | 3954 | 6.0 | frag3, pair | queued |
