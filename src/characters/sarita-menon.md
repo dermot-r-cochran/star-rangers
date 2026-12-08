@@ -18,7 +18,7 @@ The name first reached the record as something said. On Halcyon, a unit detained
 
 - The bench is a room six metres and two centimetres by four metres and one, with two cradles and a lift door in the short wall. Nothing in it keeps the stock or the door. The stock is on a sheet on a clip, and the door goes up by a chain. It is the only door on its lane that a person lifts.
 - In the late winter of 2830 UCSD the habitat posted [Orbital Five-O](/star-rangers/characters/kai-larsen/)'s notice on its walls, with the room's measure on it and without the name. For the first three days of the task force's visit the bench's door was down. On the fourth morning it was lifted and left up ([The Door from Outside (S17E03C01)](/star-rangers/seasons/s17/e03/s17e03c01/)).
-- Detective [Gauri Kulkarni](/star-rangers/characters/gauri-kulkarni/) of Antariksha's bureau entered the bench that day on the Commissioner's authority and gave the caution for a resident. Asked about the three days, Menon said *"I was deciding"*, and of the fourth morning, *"I had decided"*, and did not say what.
+- Detective [Gauri Kulkarni](/star-rangers/characters/gauri-kulkarni/) of Antariksha's bureau entered the bench that day on the Commissioner's authority and gave the caution for a resident. Asked about the three days, Menon said *"I was deciding"*, and of the fourth morning, *"I had decided"*, and did not say what she had decided.
 - The bureau took the bench's recorder, its stock sheet, and the counterfoil of a transfer form for one crate held for collection at Halcyon's bonded hall, which was in the drawer under the recorder. Of the recorder Menon said that it held all of what was done on the first cradle, and declined to add to it.
 - On the second cradle stood a dock tender's frame, open, with no plate. Menon said that it was not a repair, and had been built at the bench.
 
@@ -30,6 +30,6 @@ These are Menon's statements. The record has the second of them from the detecti
 
 ## What the Record Does Not Hold
 
-The record gives no birth year, no family, and no account of how Menon came to the bench or how long it has been held. It does not say what was decided on the fourth morning. It does not say who was to present the counterfoil on Halcyon, or whether anyone was. It does not name the language the bench's record is kept in. It carries no portrait.
+The record gives no birth year, no family, and no account of how Menon came to the bench or how long she has held it. It does not say what was decided on the fourth morning. It does not say who was to present the counterfoil on Halcyon, or whether anyone was. It does not name the language the bench's record is kept in. It carries no portrait.
 
 See also: [Detective Gauri Kulkarni](/star-rangers/characters/gauri-kulkarni/), [Commander Kai Larsen](/star-rangers/characters/kai-larsen/), [Antariksha](/star-rangers/lore/antariksha/), [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/).
