@@ -23,7 +23,7 @@ They are **sentient material beings, organic or artificial, chosen by [Levrils](
 
 Canonically, Champion, Hero, and Heros are synonymous terms for the same tier.
 
-**Who has Champions** (Dermot, 8 December 2026, verbatim: *"Levrils have Champions and Heros rather than Avatars. Celestials may have either."*). A Levril's instrument among material beings is the Champion it selects, never an [avatar](/star-rangers/glossary/avatar/). A Celestial may have either: a Champion it selects, by the same bounded assessment, or an avatar. A Champion chosen by a Celestial stands in the same tier, with the same limits, as one chosen by a Levril.
+**Who has Champions** (Dermot, 8 December 2026, verbatim: *"Levrils have Champions and Heros rather than Avatars. Celestials may have either."*). A Levril's instrument among material beings is the Champion it selects, never an [avatar](/star-rangers/glossary/avatar/). A Celestial may have either: a Champion it selects, by the same bounded assessment, or an avatar. A Champion chosen by a Celestial stands in the same tier, with the same limits, as one chosen by a Levril, and acts inside the Celestials' remit and Concordant law.
 
 Champions have no authority to override higher tiers. Their actions remain bounded by [Concordant](/star-rangers/glossary/concordant/) law. The common interpretation of Champions as "chosen by fate" is a low-context reading of what is, structurally, a constrained selection process.
 

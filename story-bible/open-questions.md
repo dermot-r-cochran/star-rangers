@@ -182,9 +182,9 @@ the 30 November triage left.
 
 ---
 
-## Who has Champions and who has avatars — `intake-2026-12-08-levril-celestial-channels.md`, 8 December 2026 — HELD, not merged; five choices open for him
+## Who has Champions and who has avatars — `intake-2026-12-08-levril-celestial-channels.md`, 8 December 2026 — RULED 8 December 2026, all five as recommended; merged
 
-His ruling, verbatim: *"Levrils have Champions and Heros rather than Avatars. Celestials may have either."* Applied to the glossary and lore pages and `CLAUDE.md`: Levrils never have avatars; a Celestial may select a Champion or have an avatar. Open, each with (a) recommended: 1, a Celestial's avatar crosses no time register (the avatar from above stays the only crossing); 2, it lives "below Celestial level", unspecified; 3, a Celestial chooses a Champion by the same bounded assessment as a Levril; 4, a Celestial's Champion or avatar acts inside the Celestials' remit and Concordant law (not yet on any page); 5, the "Levril-selected Champion" undecidability line left as it is.
+His ruling, verbatim: *"Levrils have Champions and Heros rather than Avatars. Celestials may have either."* Applied to the glossary and lore pages and `CLAUDE.md`: Levrils never have avatars; a Celestial may select a Champion or have an avatar. Ruled, (a) in each (his *"All as recommended"*): 1, a Celestial's avatar crosses no time register (the avatar from above stays the only crossing); 2, it lives "below Celestial level", unspecified; 3, a Celestial chooses a Champion by the same bounded assessment as a Levril; 4, a Celestial's Champion or avatar acts inside the Celestials' remit and Concordant law; 5, the "Levril-selected Champion" undecidability line left as it is.
 
 ## A contemplative season next: *The Closing Count* (proposed Season 18) — `contemplative-season-treatment.md`, `intake-2026-12-08-contemplative-season.md`, 8 December 2026 — RULED 8 December 2026, all seventeen as recommended; merged
 
