@@ -10,7 +10,7 @@ tags: [human, quiet-houses, fellowship-of-light, vigil, binder, civilian, season
 description: "A binder at Teach na Faire, a working house of the Fellowship of Light, two years at the bench in 2836 UCSD, who asked at midsummer of that year to sit her first vigil on the longest night, and at the house's table said that the asking was hers."
 ---
 
-Ailbhe works at the binder's bench of Teach na Faire, a working house of the [Fellowship of Light](/star-rangers/lore/fellowship-of-light/)'s contemplative chapters. In 2836 UCSD she had been two years in the house, all of them under Tomás, its binder. She sews sections, letters spines, and on the mornings when the day's first work is the bindery's she takes the vigil book from the keeper and puts it on the shelf over the sewing frame.
+Ailbhe works at the binder's bench of Teach na Faire, a working house of the [Fellowship of Light](/star-rangers/lore/fellowship-of-light/)'s contemplative chapters. In 2836 UCSD she had been two years in the house, all of them under Tomás, its binder. She sews sections, letters spines, and on the mornings when the day's first work is hers she takes the vigil book from the keeper and puts it on the shelf over the sewing frame.
 
 She has not sat a vigil. The house keeps first vigils on the longest night of its year, a first vigil is asked for, and the asking is the keeper's to answer. Whoever sits one is in the turn of sitters afterwards for as long as they are in the house.
 
