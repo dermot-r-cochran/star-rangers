@@ -1093,3 +1093,15 @@ Verbatim, in two turns of one conversation: *"Why the Hyperomnium does not need 
 - **Pronoun.** Public pages call the Hyperomnium *it*, matching *not a character, a will, or a moral position*. His question said *themself*; the draft keeps *it* unless he rules otherwise.
 
 **Decisions for him** (indexed in `open-questions.md`): none before drafting. The author, the title and whether a church-space companion page is ever wanted are named in the PR when it is drafted.
+
+## Quiet hours and the person with no answer — five seeds of 9 December 2026, nothing drafted
+
+**Origin.** `origin: accepted`, at gist level only. Proposed by Claude on 9 December 2026 from themes in Dermot's own private conversations, generalised before they came here, with every personal circumstance left out (the `life-lessons.md` rule: generalise, then fictionalise). Offered as a set for the story bible or the private inner-world repository; his acceptance of the write-up, verbatim: *"Yes"*. No single seed has been ruled, and nothing is written to `src/`.
+
+1. **A culture that measured worth by output.** A descendant of a transit generation, where every pair of hands was counted because the ship needed them, raised by elders who kept the habit after landing. Asked *what would you like to do, for its own sake?*, the character has no answer, not from emptiness but because nobody ever asked them to build one. The arc is building it. Conflict without violence. *Check before drafting:* the present is post-scarcity and natural suffering is minimal (23 November 2026), so the pressure is inherited custom, never present need; it is shown, not argued, and names no ideology.
+2. **Rest by order.** A crew member is told by the ship's doctor to spend a set number of hours achieving nothing, and finds it harder than any posting. Falling asleep the moment they stop is the first honest scene. Never framed as a disorder: it is a habit, answered as one.
+3. **When play is counted.** A habitat whose leisure is scored and tracked until play feels like a duty roster. A quiet piece of worldbuilding, not a villain: the people who built it were *for* something (the misguided-not-villainous rule).
+4. **The quiet deck.** A station observation deck where talking is set aside by custom, so a person can be among others without the cost of conversation. A custom, so it can open an episode in the *vary the way in* sense.
+5. **Talk that costs something.** One character finds small talk expensive and speaks in short, exact messages; another learns to read what sits between them. A relationship built on precision rather than charm, and trust that is built and never finished, shown in what each one risks saying.
+
+**Decisions for him** (indexed in `open-questions.md`): which seeds, if any, a season wants, and in whose viewpoint. None is needed before a chapter calls for one.
