@@ -31,6 +31,9 @@ permalink: /seasons/s18/
 <p class="page-intro">
   Episode 5 opens on a visit home, late in the autumn. Ailbhe goes a day down the road to the bakehouse where she was raised, and tells her people that she has asked to sit her first vigil. Her mother asks her what a night of it is for, and she has no answer that she can show. She comes back up the lane with a loaf for the house's table and a packet from Mars for the keeper, which is put at the keeper's place to wait for her.
 </p>
+<p class="page-intro">
+  Episode 6 opens on the place itself, on a morning late in the autumn: the low ground below the house, under frost and then sun, and the Survey's mast, where the analyst enters a night's readings at the grade the instruments give them. At the house the keeper opens the packet from Mars. Thirteen days later, on the evening the house reckons its month, the asking made at midsummer has its answer, and the analyst sets the count's last night.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (18 | threadForSeason).id }}/">{{ (18 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "18" %}

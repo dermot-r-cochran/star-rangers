@@ -3,7 +3,7 @@ layout: character.njk
 title: "Ailbhe"
 id: ailbhe
 species: Human
-role: "Binder at Teach na Faire, two years at the bench; has asked to sit her first vigil"
+role: "Binder at Teach na Faire, two years at the bench; granted her first vigil for the longest night of 2836"
 status: Active
 aliases: []
 tags: [human, quiet-houses, fellowship-of-light, vigil, binder, civilian, season-18]
@@ -14,7 +14,7 @@ Ailbhe works at the binder's bench of Teach na Faire, a working house of the [Fe
 
 She was raised over a bakehouse in a town a day by the post from the settlement below the house. Her mother, [Róisín](/star-rangers/characters/roisin/), has the bakehouse from her own mother, and keeps it with Ailbhe's father, Colm. Her brother Dónal, nineteen in 2836, has the end of the bench that was hers. She was twenty-four in the late autumn of that year.
 
-She has not sat a vigil. The house keeps first vigils on the longest night of its year, a first vigil is asked for, and the asking is the keeper's to answer. Whoever sits one is in the turn of sitters afterwards for as long as they are in the house.
+She has not sat a vigil. The house keeps first vigils on the longest night of its year, a first vigil is asked for, and the asking is the keeper's to answer. Hers was answered at the edge of the winter of 2836 UCSD, with a yes. Whoever sits one is in the turn of sitters afterwards for as long as they are in the house.
 
 ## Known History
 
@@ -26,6 +26,8 @@ She has not sat a vigil. The house keeps first vigils on the longest night of it
 - In the autumn, on a day when the keeper was away from the house, the folder that holds the house's copy of the Reading came to her bench for a new tie. She looked the leaf over as paper, read its opening as far as the words *a place where the world runs thin*, and stopped. She closed the folder without reading further, and told Tomás so ([The Ruled Page (S18E04C01)](/star-rangers/seasons/s18/e04/s18e04c01/)).
 - Late in the autumn she took five days of her own, went home, and told her family in person that she had asked and was not answered. On her last night there her mother asked her what a night of the watch is for. She said that she had no reason she could show, that she could not say why she asked on the day she did, and that wanting to be one of those who was up is not what the watch is for ([A Night in Ten (S18E05C01)](/star-rangers/seasons/s18/e05/s18e05c01/)).
 - On her way back she was given a packet from the hermitage at Hebes at the settlement's post, addressed to the keeper. She carried it up the lane without turning it over, and put it at the keeper's place at the table. That evening she told the house what her mother had asked. Asked whether she was still for the longest night, she said that it was asked, and was the keeper's to answer.
+- At the next midday table, when the keeper had read the hermitage's answer to the house, she told the keeper what her mother had asked and that she had not been able to answer, since the keeper had been sitting when she said it the evening before ([At Grade (S18E06C01)](/star-rangers/seasons/s18/e06/s18e06c01/)).
+- On the last day of the following month the keeper asked her across to the glasshouse and said yes. Before the keeper should hold to it, she said that she had read the first line of the leaf and stopped, and did not know that it is so. Told that the leaf would be read to her whole, and that the keeper would first say what the Survey has found on the low ground and what it has not, she said that she could listen to it that way.
 
 ## Character Notes
 
@@ -43,6 +45,6 @@ After two years at the frame she shapes a loaf square.
 
 ## What the Record Does Not Hold
 
-The record gives no family name for her, and does not name the town she is from. It does not say why she asked on the day she did, and she has said that she does not know. It does not hold the keeper's answer. The page carries no portrait.
+The record gives no family name for her, and does not name the town she is from. It does not say why she asked on the day she did, and she has said that she does not know. The page carries no portrait.
 
 See also: [Máire Aireach](/star-rangers/characters/maire-aireach/), [The Fellowship of Light](/star-rangers/lore/fellowship-of-light/), [Overfold](/star-rangers/glossary/overfold/).
