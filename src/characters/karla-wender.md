@@ -4,20 +4,20 @@ title: "Karla Wender"
 id: wender
 pov_ids: [karla-wender]
 species: Human
-role: "Chief Pilot, Pilot Department (Season 1) → High Captain (Season 5)"
+role: "Senior, piloting and navigation track (2809 UCSD) → Chief Pilot, Pilot Department (Season 1) → High Captain (Season 5)"
 status: Active
 aliases:
   - "Wender"
   - "High Captain Wender"
 tags: [human, star-rangers, chief-pilot, pilot-department, high-captain, season-1]
-description: "Chief Pilot of the pilot department at the start of Season 1; later known as High Captain Wender. The specialist's route: Novice to Chief Pilot on a single track, and only then into command."
+description: "A Senior pilot in 2809 UCSD, seventeen years before Season 1, and Chief Pilot of the pilot department when Season 1 opens; later known as High Captain Wender. The specialist's route: Novice to Chief Pilot on a single track, and only then into command."
 image: "karla-wender.jpg"
 image_alt: "A woman in her forties in a plain charcoal field shell with a small indigo rank tab at the collar, standing at the end of a table in a pale coved ready room, one hand flat on the bare table beside a mug and a folded jacket, listening to someone out of frame; a long low window behind her shows black space"
 ---
 
 The pilot department works in conditions where most navigation instruments fail: boundary-proximate transit, folding-adjacent approach corridors, edge conditions at [Concordant](/star-rangers/glossary/concordant/) overlap zones. Wender commands it.
 
-The record meets her long before the pilot department: a small child carried out of a wrecked long-voyage ship in 2788 UCSD (see *Before the Corps*, below). In the present-day narrative she begins Season 1 holding the rank of Chief Pilot — the working title carried by a [Chief](/star-rangers/lore/star-rangers-command-hierarchy/) on the piloting and navigation track, commanding the pilot department, and a senior operational rank carrying command authority over Rangers within the department's scope. The later rank of High Captain is part of her arc across the series. She reached it by every rung in turn, since no rank is skipped: Starwarden by early autumn 2828, Archwarden (styled Starwarden First Officer for the whole of the period in question), Line Captain by late 2829, Star Captain, and High Captain in late spring 2831. The Rank Progression below gives the chapters.
+The record meets her long before the pilot department: a small child carried out of a wrecked long-voyage ship in 2788 UCSD (see *Before the Corps*, below). It first puts her at a pilot's board in the late winter of 2809 UCSD, seventeen years before Season 1, as a Senior on the piloting and navigation track, flying a relief hull into [Deadwater](/star-rangers/lore/universes/deadwater/) ([Under Full Power (S01E00C09)](/star-rangers/seasons/s01/e00/s01e00c09/)). In the present-day narrative she begins Season 1 holding the rank of Chief Pilot — the working title carried by a [Chief](/star-rangers/lore/star-rangers-command-hierarchy/) on the piloting and navigation track, commanding the pilot department, and a senior operational rank carrying command authority over Rangers within the department's scope. The later rank of High Captain is part of her arc across the series. She reached it by every rung in turn, since no rank is skipped: Starwarden by early autumn 2828, Archwarden (styled Starwarden First Officer for the whole of the period in question), Line Captain by late 2829, Star Captain, and High Captain in late spring 2831. The Rank Progression below gives the chapters.
 
 The road *to* Chief Pilot, by contrast, is settled and simple to state: one track, all the way up. Wender entered as a Novice who already knew what she was for and climbed the entire certification ladder — Cadet to Chief — without once rotating off piloting and navigation. She is what the technical half of the ladder was designed to produce: an officer who spent every rung getting better at the same thing, until the thing and the officer were difficult to discuss separately. Command came *after* the ceiling, not instead of it — she is the working example of the crossing [the hierarchy's own doctrine](/star-rangers/lore/star-rangers-command-hierarchy/) allows a technical Chief who wants it. The deliberate mirror is [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/), whose early career rotated through almost every branch of every corps until a generalist's only remaining ladder was command. Two officers, one hinge rank, opposite reasons for crossing it — and the Corps, which needs both kinds, promoted both.
 
