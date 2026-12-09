@@ -16,7 +16,7 @@ permalink: /threads/quiet-houses/
   The <a href="/star-rangers/lore/fellowship-of-light/">Fellowship of Light</a> has an older face than the Star Rangers: houses that watched the places where the world runs thin before there was an instrument to confirm one, and that call such a place by its older name, the <a href="/star-rangers/glossary/overfold/">Overfold</a>. They are working houses. Everyone in one has a trade, and the watch is carried beside it. This thread is told from inside them.
 </p>
 <p class="page-intro">
-  Its first season is at Teach na Faire, the house of the watch, in the summer of 2836. The house has written a line for every night in a book older than the <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a>' register of the same place. On a midsummer morning an analyst of the Corps walks up the lane to say that the Survey has begun its last run of readings there, and asks the house for nothing but a chair. No case is opened and nobody is in the wrong. The thread stands alone, and a reader needs nothing from any other.
+  Its first season is at Teach na Faire, the house of the watch, in the summer of 2836. The house has written a line for every night in a book older than the <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a>' register of the same place. On a midsummer morning an analyst of the Corps walks up the lane to say that the Survey has begun its last run of readings there, and asks the house for nothing but a chair. No case is opened and nobody is in the wrong. The season runs from that midsummer to the morning after the longest night, and is complete in seven episodes. The thread stands alone, and a reader needs nothing from any other.
 </p>
 
 {% set threadId = "quiet-houses" %}
