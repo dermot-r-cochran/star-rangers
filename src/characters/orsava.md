@@ -47,6 +47,6 @@ Each sitter of the count turned the house's book on the table for her to read th
 
 ## What the Record Does Not Hold
 
-The record gives no age for her, no earlier posting by name, and nothing of her life outside the Corps. It does not say why she set the count's last night as she did, or what the vigil room was to her. The page carries no portrait.
+The record gives no age for her, no earlier posting by name, and nothing of her life outside the Corps. It does not say why she set the count's last night as she did. The page carries no portrait.
 
 See also: [Máire Aireach](/star-rangers/characters/maire-aireach/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), [Krenyi (Quiet-Built)](/star-rangers/lore/krenyi/).
