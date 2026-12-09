@@ -1,3 +1,0 @@
-### Fixed
-
-- **Daily flaw check, 9 December** (2026-12-09, Opus; one prose word by Fable). Seven small corrections, no new canon. The first vigil was granted on the last day of *that* month, not the following one (night 154 + 13 = 167): `s18e06c01` canon_facts, `maire-aireach.md`, `ailbhe.md`. The Reading's folder had never been on Ailbhe's *bench*, not her side of the yard, since it crosses to the bindery each autumn (`s18e04c01`). Sarita Menon's page puts only the proving on the closed stand, as S17E06C01 does. `formtype.md`: "Two *more* formtypes", and "archeclusters'". `avatar.md`'s `short` now includes a Celestial's avatar, as its `plain` does.
