@@ -75,7 +75,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 61 | s11e02c03 | 1998 | 3.7 | not_x_but | reviewed — no change |
 | 62 | s09e01c04 | 1044 | 3.7 | pair, not_open, it_is_not | reviewed — no change |
 | 63 | s06e03c01 | 2688 | 3.7 | pair, not_x_but | reviewed — no change |
-| 64 | s12e01c02 | 2276 | 3.7 | pair, not_x_but | queued |
+| 64 | s12e01c02 | 2276 | 3.7 | pair, not_x_but | reviewed — no change |
 | 65 | s13e02c01 | 2500 | 3.6 | it_is_not | queued |
 | 66 | s10e02c01 | 2236 | 3.5 | pair, not_open | queued |
 | 67 | s14e04c01 | 2503 | 3.5 | frag3 | queued |
