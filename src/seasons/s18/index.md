@@ -28,6 +28,9 @@ permalink: /seasons/s18/
 <p class="page-intro">
   Episode 4 opens on a road, in the middle of the autumn. The keeper walks a day west to Cnoc na mBeach, to a beekeeper who once read instruments at the boundary, and asks him what it is to have kept both kinds of watch. He shows her the book in which he enters what he does at dusk. At the house the Reading's folder comes to the binder's bench, and Ailbhe reads as far as its first line. The keeper walks home the next day.
 </p>
+<p class="page-intro">
+  Episode 5 opens on a visit home, late in the autumn. Ailbhe goes a day down the road to the bakehouse where she was raised, and tells her people that she has asked to sit her first vigil. Her mother asks her what a night of it is for, and she has no answer that she can show. She comes back up the lane with a loaf for the house's table and a packet from Mars for the keeper, which is put at the keeper's place to wait for her.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (18 | threadForSeason).id }}/">{{ (18 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "18" %}
