@@ -55,7 +55,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 41 | s11e04c01 | 2002 | 4.7 | frag3 | reviewed — no change |
 | 42 | s03e02c03 | 1938 | 4.6 | it_is_not, not_open | #2488 |
 | 43 | s02e02c01 | 2341 | 4.6 | dash, ly | #2489 |
-| 44 | s05e06c01 | 1803 | 4.6 | dash, ly | queued |
+| 44 | s05e06c01 | 1803 | 4.6 | dash, ly | #2490 |
 | 45 | s11e01c03 | 2533 | 4.5 | not_open, it_is_not | queued |
 | 46 | s11e03c01 | 2231 | 4.5 | not_open, frag3 | queued |
 | 47 | s00e02c02 | 1335 | 4.5 | ly, dash | queued |
