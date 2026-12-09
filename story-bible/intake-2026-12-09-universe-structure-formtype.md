@@ -6,7 +6,7 @@
 
 He wrote *form-type*. The pages spell it *formtype*, the record's existing term (`src/glossary/formtype.md`), and no distinction between the two spellings is read into the sentence.
 
-**Status.** Drafted and reviewed by Opus. **HELD, not merged.** The sentence is his and is canon now. Where the line falls between "the structure of a universe" and "the Cascade" is a reading, and the eight choices below are his.
+**Status.** Drafted and reviewed by Opus. **Ruled 9 December 2026:** all eight choices as recommended (his *"All as recommended"*); merged.
 
 ## What the record held before
 
@@ -38,6 +38,8 @@ Each of these is **origin: extension** (Opus's reading) and stands only as the c
 Nothing already on any page is reworded. The sentence that a Worldwright creates a universe's internal zone structure stands. The new section says the Worldwright writes this universe's zones in a shape it did not choose.
 
 ## Choices for him
+
+*Ruled 9 December 2026: all as recommended, (a) in each.*
 
 Each has a recommendation, (a) in each.
 

@@ -182,9 +182,9 @@ the 30 November triage left.
 
 ---
 
-## A universe's structure is a formtype; the Cascade is invariant — `intake-2026-12-09-universe-structure-formtype.md`, 9 December 2026 — his sentence is canon; HELD, not merged; eight choices open for him
+## A universe's structure is a formtype; the Cascade is invariant — `intake-2026-12-09-universe-structure-formtype.md`, 9 December 2026 — his sentence is canon; RULED 9 December 2026, all eight as recommended; merged
 
-His *"The structure of a universe is itself a form-type, but the overall cascade is invariant."* is written into Who Governs a Universe, the Formtype glossary entry, the Cascade's Global Invariants and CLAUDE.md. Open for him, each with a recommended (a): where the line falls for the native authority (office Cascade, composition formtype); the zones; the Mediarchs; what "invariant" spans (every formcluster); other formclusters never drawn; the Worldwright sentence kept; where it lives; the spelling *formtype*.
+His *"The structure of a universe is itself a form-type, but the overall cascade is invariant."* is written into Who Governs a Universe, the Formtype glossary entry, the Cascade's Global Invariants and CLAUDE.md. Ruled 9 December 2026, all as recommended (his *"All as recommended"*), (a) in each: where the line falls for the native authority (office Cascade, composition formtype); the zones; the Mediarchs; what "invariant" spans (every formcluster); other formclusters never drawn; the Worldwright sentence kept; where it lives; the spelling *formtype*.
 
 ## S18E07, *Go and Sit Down* and *The Next Leaf* (the finale of Season 18) — `intake-2026-12-08-s18e07.md`, drafted 9 December 2026 — DRAFTED by Fable at his *"Yes, brief Fable"*; RULED 9 December 2026, all twenty-two as recommended; merged
 
