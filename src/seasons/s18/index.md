@@ -25,6 +25,9 @@ permalink: /seasons/s18/
 <p class="page-intro">
   Episode 3 opens on a watcher, at night, in early autumn. The count is at its eighty-eighth night, and the analyst has sat each of them in the second chair of the vigil room. This one falls to the keeper in the turn. Near first light the analyst asks which night the house keeps for a first vigil, and is told.
 </p>
+<p class="page-intro">
+  Episode 4 opens on a road, in the middle of the autumn. The keeper walks a day west to Cnoc na mBeach, to a beekeeper who once read instruments at the boundary, and asks him what it is to have kept both kinds of watch. He shows her the book in which he enters what he does at dusk. At the house the Reading's folder comes to the binder's bench, and Ailbhe reads as far as its first line. The keeper walks home the next day.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (18 | threadForSeason).id }}/">{{ (18 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "18" %}
