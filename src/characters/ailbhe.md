@@ -20,12 +20,13 @@ She has not sat a vigil. The house keeps first vigils on the longest night of it
 - She did not ask a second time.
 - In late summer the keeper told the house's table that a first vigil had been asked for and was not answered. Ailbhe said, before the sixteen others, that the asking was hers ([The House Listens (S18E02C01)](/star-rangers/seasons/s18/e02/s18e02c01/)).
 - Four mornings later she sewed the house's letter to the hermitage at Hebes into its wrapper, lettered its face, and gave it to the settlement's carrier at the gate. One sentence of the letter is about her: that one of the house has asked to begin.
+- In the autumn, on a day when the keeper was away from the house, the folder that holds the house's copy of the Reading came to her bench for a new tie. She looked the leaf over as paper, read its opening as far as the words *a place where the world runs thin*, and stopped. She closed the folder without reading further, and told Tomás so ([The Ruled Page (S18E04C01)](/star-rangers/seasons/s18/e04/s18e04c01/)).
 
 ## Character Notes
 
 She will not sit at a table as *has been asked for* when everyone at it knows who asked.
 
-She reads what she closes.
+She reads what she closes. Once she has not, and she said so the same day.
 
 For seven weeks she took the keeper's silence for a judgement of her, and went back through her two years for its cause. She has a list.
 
