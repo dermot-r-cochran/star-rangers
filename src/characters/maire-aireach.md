@@ -26,6 +26,9 @@ Keeping the vigil is not sitting every night of it. The house's people take the 
 - In early autumn the count's eighty-eighth night fell to her in the turn, the ninth she had sat of it. Near first light the analyst asked which night the house keeps for a first vigil that year. She said that it is the longest night of the year, that she knew of no book in the press where it was another, and that one had been asked for and she had not answered it. She asked whether the analyst wanted that written ([The Reader's Chair (S18E03C01)](/star-rangers/seasons/s18/e03/s18e03c01/)).
 - In the middle of the autumn, with the count past its hundred and twentieth night, she walked a day west to Cnoc na mBeach with a lamp glass on her back, to a beekeeper there called Brother Fintan, whom she knew by three lamp glasses he had bought of her. He had told her once that he read instruments for the Safety Corps for thirty-one years. She asked him what it is to have kept a watch with an instrument and one without. He said that he had never done both at one place. At dusk she saw him tell his hives that a guest had come, and saw the book in which he enters it: a page ruled in two, the left for what is confirmed and the right for everything else. She told him that the house's book has the one column, and that the rest is not in it. She did not ask what he would do in her place, and he did not say. She walked home the next day and initialled the line that had waited for her ([The Ruled Page (S18E04C01)](/star-rangers/seasons/s18/e04/s18e04c01/)).
 - Late in the autumn the count's hundred and fifty-fourth night fell to her in the turn. That evening a packet from the hermitage at Hebes, addressed to her as keeper of the vigil, was put at her place at the house's table, where the house leaves a letter for the one it is for. [Ailbhe](/star-rangers/characters/ailbhe/) had carried it up from the settlement. It was not opened that evening ([A Night in Ten (S18E05C01)](/star-rangers/seasons/s18/e05/s18e05c01/)).
+- On the morning after that night she opened the packet at her place at the table. It held one leaf: the hermitage's standing answer to a Fellowship chapter that proposes affiliation, declining it, with a list under it of the years in which it had been sent and a last line for her own house. Neither of her two questions was in it, and the back of the leaf was clean. She read it to the house at midday, and there heard from Ailbhe what Ailbhe's mother had asked ([At Grade (S18E06C01)](/star-rangers/seasons/s18/e06/s18e06c01/)).
+- On the last day of the following month, after the count's hundred and sixty-seventh night, she granted Ailbhe's first vigil for the longest night, in the glasshouse where it had been asked for, with the iron on its rack. She told her that the Reading would be read on the night whole and unaltered, and that before it she would say in her own words what the Survey has found on the low ground and what it has not. She said that she had not done so for the four before, and ought to have.
+- At lamp-lighting that evening she told the analyst that there was a first vigil that year, and was told that the count's last reading would be taken on the same night. At the reckoning she told the house both, and put to it that she would speak before the leaf, which she knew of no keeper doing. Nobody objected.
 
 ## Character Notes
 
@@ -38,6 +41,10 @@ She does not turn round from glass on the iron for a door, or for a question. Sh
 She sits the count's nights with her back very straight and not touching the chair's.
 
 She does not take a question to somebody empty-handed.
+
+She opens the answer to a letter of the house's at the house's table, and reads it out.
+
+When she has an answer to give, the iron is on its rack and she is facing the door.
 
 She breaks a lamp glass for a seed in its foot that nobody at the table it stood on would have seen.
 
