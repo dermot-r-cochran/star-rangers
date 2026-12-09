@@ -70,7 +70,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 56 | s14e02c01 | 2792 | 3.8 | it_is_not | reviewed — no change |
 | 57 | s08e06c01 | 2335 | 3.8 | frag3, pair | reviewed — no change |
 | 58 | s16e01c02 | 2197 | 3.8 | it_is_not, frag3 | reviewed — no change |
-| 59 | s00e03c01 | 1734 | 3.8 | ly, not_open | queued |
+| 59 | s00e03c01 | 1734 | 3.8 | ly, not_open | #2508 |
 | 60 | s01e00c04 | 2383 | 3.8 | dash | queued |
 | 61 | s11e02c03 | 1998 | 3.7 | not_x_but | queued |
 | 62 | s09e01c04 | 1044 | 3.7 | pair, not_open, it_is_not | queued |
