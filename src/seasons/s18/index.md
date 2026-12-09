@@ -34,6 +34,9 @@ permalink: /seasons/s18/
 <p class="page-intro">
   Episode 6 opens on the place itself, on a morning late in the autumn: the low ground below the house, under frost and then sun, and the Survey's mast, where the analyst enters a night's readings at the grade the instruments give them. At the house the keeper opens the packet from Mars. Thirteen days later, on the evening the house reckons its month, the asking made at midsummer has its answer, and the analyst sets the count's last night.
 </p>
+<p class="page-intro">
+  Episode 7 opens on the night, the longest of the year, and closes the season in two chapters. The keeper says what is known of the low ground, reads the house's leaf from the second chair, and goes out. Ailbhe sits her first vigil, and the analyst sits the last night of the count in the same room. In the morning there is a line in a new hand to read, an entry to make at the mast, and a lamp glass to take out of the oven. The season is complete in seven episodes, and stands alone.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (18 | threadForSeason).id }}/">{{ (18 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "18" %}

@@ -20,6 +20,7 @@ She raised two children over the bakehouse: [Ailbhe](/star-rangers/characters/ai
 - For two years she read her daughter's letters out at the counter, and took care that none of her own should sound as though the bakehouse needed Ailbhe back. It did not.
 - In the late autumn of 2836 UCSD Ailbhe came home for five days and said at the table that she had asked to sit her first vigil, and that whoever sits one is in the turn afterwards for as long as they are in the house. On the last night Róisín asked her what a night of the watch is for, in the morning. She was told that there was no reason Ailbhe could show. She said that she would ask again in later years, and that she was not asking in order to stop her ([A Night in Ten (S18E05C01)](/star-rangers/seasons/s18/e05/s18e05c01/)).
 - She sent a loaf back for the house's table, and asked to be written to when the asking was answered, whichever way.
+- Ailbhe wrote to her on the evening that it was answered. On the morning after the longest night of 2836 UCSD the house's glazier, [Máire Aireach](/star-rangers/characters/maire-aireach/), packed a lamp glass for the bakehouse, which had not ordered one, to go down with the post. She had made it through the night of Ailbhe's first vigil, and said that it could be sent back if anything was found in it ([The Next Leaf (S18E07C02)](/star-rangers/seasons/s18/e07/s18e07c02/)).
 
 ## Character Notes
 
@@ -33,6 +34,6 @@ She holds that a person can be honest and be wrong.
 
 ## What the Record Does Not Hold
 
-The record gives no family name for her, no age, and no name for her town. It does not say what she made of the watch afterwards, beyond that the answer settled nothing for her. The page carries no portrait.
+The record gives no family name for her, no age, and no name for her town. It does not say what she made of the watch afterwards, beyond that the answer settled nothing for her, or what she made of the glass. The page carries no portrait.
 
 See also: [Ailbhe](/star-rangers/characters/ailbhe/).

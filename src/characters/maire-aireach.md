@@ -29,6 +29,11 @@ Keeping the vigil is not sitting every night of it. The house's people take the 
 - On the morning after that night she opened the packet at her place at the table. It held one leaf: the hermitage's standing answer to a Fellowship chapter that proposes affiliation, declining it, with a list under it of the years in which it had been sent and a last line for her own house. Neither of her two questions was in it, and the back of the leaf was clean. She read it to the house at midday, and there heard from Ailbhe what Ailbhe's mother had asked ([At Grade (S18E06C01)](/star-rangers/seasons/s18/e06/s18e06c01/)).
 - On the last day of the following month, after the count's hundred and sixty-seventh night, she granted Ailbhe's first vigil for the longest night, in the glasshouse where it had been asked for, with the iron on its rack. She told her that the Reading would be read on the night whole and unaltered, and that before it she would say in her own words what the Survey has found on the low ground and what it has not. She said that she had not done so for the four before, and ought to have.
 - At lamp-lighting that evening she told the analyst that there was a first vigil that year, and was told that the count's last reading would be taken on the same night. At the reckoning she told the house both, and put to it that she would speak before the leaf, which she knew of no keeper doing. Nobody objected.
+- On the longest night of 2836 UCSD, the count's hundred and eighty-first and last, she asked the analyst before lamp-lighting what the count had found, and was told that each of its hundred and eighty nights had been under the floor. In the vigil room she told Ailbhe, in her own words, what the Survey had found on the low ground and what it had not, and that the house could not tell either. She called that what is known, and the leaf what is held. Then she read the leaf from the second chair, whole and unaltered, and went out ([Go and Sit Down (S18E07C01)](/star-rangers/seasons/s18/e07/s18e07c01/)).
+- She did not sit that night, and did not cross the yard to the vigil room. She kept her furnace in, as on the nights of the four first vigils before, and made a lamp glass for the bakehouse of Ailbhe's mother, which had not ordered one. She broke four and kept the fifth.
+- At first light she read Ailbhe's line, looked at the lowest pane of the window for the frost that it recorded, and initialled it. She gave the book to the day at the bindery, where the first work that morning was Ailbhe's ([The Next Leaf (S18E07C02)](/star-rangers/seasons/s18/e07/s18e07c02/)).
+- In the middle of that morning the analyst came to the glasshouse to say, before it was posted, that the Survey had closed its count. She read the closing entry, and then the count's log, which the analyst laid on her bench and turned to her side. She read it through, turned it back, and held the door.
+- The same morning she took the lamp glass from the oven, found its foot clear, packed it, and carried the box to the bindery to be lettered for the post.
 
 ## Character Notes
 
@@ -47,6 +52,10 @@ She opens the answer to a letter of the house's at the house's table, and reads 
 When she has an answer to give, the iron is on its rack and she is facing the door.
 
 She breaks a lamp glass for a seed in its foot that nobody at the table it stood on would have seen.
+
+She will not say a number that she has only supposed. Before she told Ailbhe what the count had found, she asked the analyst.
+
+She does not look in at the door on the night of a first vigil. A keeper who did would be reading the line before it was written.
 
 ## What the Record Does Not Hold
 
