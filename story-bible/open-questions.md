@@ -8993,3 +8993,7 @@ Orbital Five-O's third season opens on Halcyon: an unbonded maintenance crate fo
 ## Seven character seeds — `intake-2026-12-08-character-seeds.md`, 8 December 2026 — RECORDED at his *"Please add them to the relevant repo"*; nothing drafted
 
 Seven seeds for new characters (a navigator, a relay-station keeper, a broker and translator, an EVA rigger, the corps' outreach imager, a Smart Pet pigeon and a forest ecologist), each a role and a tension that carries a story without violence. Their sources are withheld at his direction. Two further seeds were dropped because the record already holds them (Asteria Wessex and Saint Aoife). Open: which seeds get a page, and when (recommended: when a chapter needs each one); and the five renames made for unique names, settled on the recommendation and his to overrule.
+
+## Quiet hours and the person with no answer — `ideas.md`, 9 December 2026 — RECORDED at his *"Yes"*; nothing drafted
+
+Five seeds (a transit-generation habit of counting worth by output, rest by order, play that is counted, a quiet deck kept by custom, talk that costs something), generalised from private material with every personal circumstance left out. **Open, not a decision until a chapter calls for one:** which seeds a season wants, and in whose viewpoint.
