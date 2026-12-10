@@ -37,3 +37,11 @@ All three were ruled the same day as recommended. Dermot, verbatim: *"All as rec
    - **A. One sentence in *Enough, and Nothing Wasted*, `civilisation-comparison.md`, as an extension (recommended).** The sentence would state the ruling and nothing about the mechanism. It lands in its own pull request.
    - B. A lore page on the devices, drafted by Fable with the mechanism designed.
    - C. Nothing in `src/` until a chapter shows one.
+
+## Later the same day: the Reclaimers
+
+Dermot, verbatim: *"Paper waste is reclaimed into new pads by the Reclaimers"*.
+
+- **Paper waste goes to the Reclaimers and comes back as new pads.** `origin: his`. This is how *"No paper is wasted"* holds.
+- **"Paper waste" is read as what use leaves behind, such as a pad at the end of its working life.** `origin: extension`, of his earlier ruling that no page is torn or thrown away: so the waste can't be torn-out pages. The glossary entry still states nothing about how a pass reclaims what it takes, and nothing about what a Reclaimer is.
+- The ruling is an extension of `src/lore/civilisation-comparison.md` (*Enough, and Nothing Wasted*) and `src/glossary/reclaimers.md`, one sentence in each. Neither page is locked.
