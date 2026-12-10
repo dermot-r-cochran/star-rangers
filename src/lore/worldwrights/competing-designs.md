@@ -153,7 +153,6 @@ Their dispute anchors an enduring question in Star Rangers cosmology:
 - [Seed Mind Lifecycle](/star-rangers/lore/seed-mind-lifecycle/)
 - [Creative Entropy Framework](/star-rangers/lore/creative-entropy-framework/)
 - [Noögenic Seeding System](/star-rangers/lore/noogenic-seeding-system/)
-- [Canonical Glossary and Terminology Migration Guide](/star-rangers/story-engine/canonical-glossary-and-migration-guide/)
 
 ---
 

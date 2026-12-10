@@ -72,4 +72,4 @@ I began by saying I could tell you why the form is what it is. It is because it 
 
 *The collection names no hull, being one hull's own book, and the record does not place her on a named hull or world. The note carries no date. The air is printed in the collection in a notation of the Union's; the desk has not reproduced it and holds no recording.*
 
-See also: [Gráinne Ní Chathail](/star-rangers/characters/grainne-ni-chathail/), [The Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/), [The Generation-Ark Era](/star-rangers/lore/the-generation-ark-era/), [The Canonical Glossary](/star-rangers/story-engine/canonical-glossary-and-migration-guide/), for the record's rules for the Union's Irish.
+See also: [Gráinne Ní Chathail](/star-rangers/characters/grainne-ni-chathail/), [The Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/), [The Generation-Ark Era](/star-rangers/lore/the-generation-ark-era/), [Union Irish](/star-rangers/glossary/union-irish/), for the Union's own Irish and how it was rebuilt.
