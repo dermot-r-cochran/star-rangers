@@ -78,7 +78,20 @@ function extractScenes(md, body) {
       if (currentPov) {
         const html = md.renderer.render(currentPov.tokens, md.options, {});
         const scene = currentScene || ensureImplicitScene();
-        scene.povs.push({ id: currentPov.id, tier: currentPov.tier, html });
+        // One page per character per scene. A character can hold more than one
+        // block in a scene - S18E07C01 scene 2 has Ailbhe's block and then a
+        // `tier=contemplative` block of hers that only the contemplative builds
+        // keep - and two entries would both claim .../scene-2/ailbhe/, which
+        // failed the church-space deploy on 10 Dec 2026 (DuplicatePermalink).
+        // Join them in reading order; the page is tier-gated only if every
+        // block of hers in the scene is.
+        const same = scene.povs.find((p) => p.id.toLowerCase() === currentPov.id.toLowerCase());
+        if (same) {
+          same.html += html;
+          same.tier = same.tier && currentPov.tier ? same.tier : null;
+        } else {
+          scene.povs.push({ id: currentPov.id, tier: currentPov.tier, html });
+        }
       }
       currentPov = null;
     } else if (currentPov) {
