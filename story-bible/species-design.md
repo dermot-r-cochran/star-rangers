@@ -4888,7 +4888,7 @@ and rescue.
 
 ## A people who change bodies (working heading; no name yet) — a life from the slope (10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
 
-**Status: proposed; two choices ruled (B and C, 10 December 2026).** `origin: his` for the direction quoted in
+**Status: proposed; three choices ruled (A, B and C, 10 December 2026).** `origin: his` for the direction quoted in
 the heading, which is the whole of what he has said. `origin: extension` for
 everything else below: it extends that direction under this file's own method
 (*The questions that actually decide a body*, the world first) and the
@@ -5019,7 +5019,7 @@ these bands are stacked on a slope and walked through in one life. The
 drivers already used elsewhere (Aphel's orbit, Solsta's tilt, Trígrian's
 suns, Ilenne's droughts, Caldra's vents) are not used.
 
-### The life: four stages on three bands (proposed)
+### The life: four stages on three bands (RULED 10 December 2026 as choice A2)
 
 The stage names are plain working words, not the people's own and not final.
 
@@ -5337,13 +5337,13 @@ are **not established**.
 Each key choice has two or three shapes that differ in kind, with what each
 costs and the Earth animal a generator, or a reader, would pull it toward.
 
-**A. How many bodies.**
+**A. How many bodies. — RULED 10 December 2026: 2,** Dermot's *"2, four stages"*. *The life: four stages on three bands* (above) is settled; 1 and 3 are kept as the record of what was weighed.
 1. *Three stages, two changes:* open, plated, sealed, with the young raised
    in the cloud. Cheapest to draw. The life becomes a one-way climb, which
    is the ladder this section argues against. *Pull:* the frog and the
    dragonfly, water to land to air.
 2. *Four stages on three plans, with the return* (as drafted).
-   **Recommended.** *Basis:* the world derives it, since the young need the
+   **Recommended; ruled.** *Basis:* the world derives it, since the young need the
    floor and the sealed body cannot live there. It also puts the oldest
    beside the youngest in the same kind of body, and it needs no fourth body
    plan. *Pull:* the salmon and the eel, which also change body to go back.
