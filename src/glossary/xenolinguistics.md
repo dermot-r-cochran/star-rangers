@@ -6,7 +6,7 @@ irish_gloss: "comparative linguistics; the Union renders the sense of the prefix
 id: xenolinguistics
 category: "Institutions"
 short: "The Survey Corps' branch for learning the languages of the peoples the Rangers meet, by linguists working with Kernel-bound made minds, because there is no universal translator. A school of the Academy, sited where the standing delegations sit."
-plain: "Xenolinguistics is the Survey Corps branch, and Academy school, that learns other peoples' languages. There is no universal translator and there will not be one. A made mind lines up the texts and proposes readings with its confidence stated; the linguist decides what a word means and owns the error. First contact therefore takes years of patient work, and the branch teaches that a confident mistranslation costs more than admitting you do not know."
+plain: "Xenolinguistics is the Survey Corps branch, and Academy school, that learns other peoples' languages. There is no universal translator and there will not be one. A made mind lines up the texts and proposes readings with its confidence stated; the linguist decides what a word means and owns the error. First contact therefore takes years of patient work, and the branch teaches that a confident mistranslation costs more than admitting you do not know. On a call between officers of different peoples, a made mind adds notes on the room, the posture and the signals, with its confidence stated, and never makes the speaker look human."
 tags: [xenolinguistics, survey-corps, star-rangers-academy, institutions, branch, translation, first-contact, standing-delegation, cerebraun, five-islands, xenomusicology]
 related:
   - "The Star Rangers Survey Corps"

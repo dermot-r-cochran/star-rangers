@@ -56,7 +56,7 @@ The survey saw adults at the margin, where the upper levels shelve down into the
 
 ## A Record Kept by Speaking
 
-**They do not travel in space, and they keep their record by speaking it.** Those are two facts about what the Pandoids do. The record states them as facts and not as a level, a stage or a distance behind anyone, because [there is no such scale to be behind on](/star-rangers/story-engine/what-the-record-refuses/). A people whose world is a warm interior beneath a lethal surface was never presented with the sky as a problem to be solved.
+**They do not travel in space, and they keep their record by speaking it.** Those are two facts about what the Pandoids do. The record states them as facts and not as a level, a stage or a distance behind anyone, because [there is no such scale to be behind on](/star-rangers/lore/civilisation-comparison/#no-ladder-between-peoples). A people whose world is a warm interior beneath a lethal surface was never presented with the sky as a problem to be solved.
 
 A record kept in speech and in the memory of a community has different properties from a written one. It cannot be seized. It cannot be edited by a later hand. It does not survive the loss of the people who carry it. That is a different shape of record, and it is not a smaller one.
 
