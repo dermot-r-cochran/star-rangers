@@ -1,5 +1,7 @@
 # Scene draft — You're Up Early
 
+*Note, 10 December 2026: this file is history. Its mentions of the Unfounded and the predatory classes record what stood at the time; the 10 December ruling (`intake-2026-12-10-unfounded-rederived.md`) removed them from the record, and nothing here revives them.*
+
 **Status: published as S15E07C01, *You're Up Early*, 27 November 2026**
 (`src/seasons/s15/e07/s15e07c01.md`), placed word for word as one chapter in
 two scenes, after the terminus (S15E05C01) and the founding episode (S15E06).

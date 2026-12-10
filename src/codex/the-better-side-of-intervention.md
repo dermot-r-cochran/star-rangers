@@ -6,7 +6,7 @@ library: "Survey Archive, Threshold Station"
 author: "Unattributed; transmitted through the Doctrinal Division's correspondence file on the Cosmic Limitation on Evil"
 institution: "Survey Archive — Doctrinal Division (correspondence, filed unendorsed)"
 location: "Survey Archive, Threshold Station — correspondence annex to the doctrinal working-paper series; received 2823 UCSD"
-tags: [cosmology, kieme, evil, unfounded, cosmic-debt, archive-doctrine, devotional-traditions]
+tags: [cosmology, kieme, evil, cosmic-debt, archive-doctrine, devotional-traditions]
 description: "An unattributed devotional response to Kade's working paper on the Cosmic Limitation on Evil, arguing that Kieme's restraint is eternal discretion rather than structural constant — and that from inside time, no method could tell the difference."
 image: "the-better-side-of-intervention.jpg"
 image_alt: "Designed codex title card in the house navy palette, with pale blue accents and a mark of three level lines: the category line Doctrinal Record, a faint ring fading round its circumference, a stamp reading Filed Unendorsed, and the title The Better Side of Intervention above the line Survey Archive · Doctrinal Division and the line Unattributed."
@@ -49,7 +49,7 @@ A tier that chose once is a tier that can choose. What you call the
 exception you keep explaining away, I call the one place the door stands
 ajar.
 
-Now to the [Unfounded](/star-rangers/glossary/unfounded/), and let me be
+Now to the [Unfounded](/star-rangers/codex/withdrawing-the-predatory-classification/), and let me be
 precise, because this letter fails if I am careless here. I accept your
 record's finding entire: nothing underwrites them. They exist by no design;
 no origin condition stands behind them; the names are modes of failure and
@@ -95,3 +95,5 @@ the Unfounded, a finding the correspondent affirms rather than contests;
 and whether a chooser stands behind the constraints sits exactly where
 invariant-only inference cannot reach. The record files the question, not
 an answer.*
+
+*A later annotation, Survey Archive: since this letter was filed, the Archive has withdrawn the classification of predatory entities, the Unfounded among them ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). What the letter calls the Unfounded's persistence is, on the record as it now stands, what lies, habits and institutions do to people; nothing feeds on it, and nothing in the record persists as a being of that kind. The correspondent's argument about toleration, discretion and Kieme's restraint is untouched, since it never rested on the class, and the question it files stays where the note above left it.*

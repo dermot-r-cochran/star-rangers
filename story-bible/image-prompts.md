@@ -4880,6 +4880,7 @@ Designed cards, not generations: drawn by `scripts/make-emblem-card.ps1` from ea
 .\scripts\make-emblem-card.ps1 -Page src\glossary\formtype.md -Device triad -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'The grammar archetypes are assembled in'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\general-operations.md -Device chevron -Tint '#16202A' -Accent '#A9C4C9' -Epithet 'A service track of the Star Rangers, not a corps'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\gilded-saints.md -Device triad -Tint '#1E1A2A' -Accent '#C2A9C8' -Epithet 'Appear as worthy causes or sacred duties'
+# Superseded 10 December 2026 (gilded-saints): the entry is withdrawn from the record (intake-2026-12-10-unfounded-rederived.md); do not regenerate. Kept as history.
 .\scripts\make-emblem-card.ps1 -Page src\glossary\high-celestials.md -Device chevron -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'Ambiguous legacy designation, retired'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\higher-dimensional-folding.md -Device fold -Tint '#141A26' -Accent '#9FB6CE' -Epithet 'The long-range one'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\hyperomnium.md -Device sphere -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'The highest fixed tier in the Cosmic Cascade'
@@ -4896,6 +4897,7 @@ Designed cards, not generations: drawn by `scripts/make-emblem-card.ps1` from ea
 .\scripts\make-emblem-card.ps1 -Page src\glossary\noogenic-seed-potential-nsp.md -Device rings -Tint '#1A1A2A' -Accent '#B9B4D8' -Epithet 'The probability that a mind can compress into a stable noöseed'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\nooseed.md -Device sphere -Tint '#1A1A2A' -Accent '#B9B4D8' -Epithet 'A compressed, transferable mind-state'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\obligers.md -Device triad -Tint '#1E1A2A' -Accent '#C2A9C8' -Epithet 'Feed on ambiguity, desire loops, and social debt'
+# Superseded 10 December 2026 (obligers): the entry is withdrawn from the record (intake-2026-12-10-unfounded-rederived.md); do not regenerate. Kept as history.
 .\scripts\make-emblem-card.ps1 -Page src\glossary\overfold.md -Device fold -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'The Fellowship of Light''s traditional term'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\photographic-beings.md -Device figure -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'The Membrane Shadow''s converging case'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\plural-minds.md -Device triad -Tint '#16202A' -Accent '#A9C4C9' -Epithet 'An ordinary, lawful arrangement'
@@ -4911,6 +4913,7 @@ Designed cards, not generations: drawn by `scripts/make-emblem-card.ps1` from ea
 .\scripts\make-emblem-card.ps1 -Page src\glossary\the-seanad-draw.md -Device triad -Tint '#16202A' -Accent '#A9C4C9' -Epithet 'Draws its candidates by lot from its own citizens'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\uncommissioned.md -Device shield -Tint '#16202A' -Accent '#A9C4C9' -Epithet 'A statement about paperwork'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\unfounded.md -Device triad -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'Underwritten by no origin condition'
+# Superseded 10 December 2026 (unfounded): the entry is withdrawn from the record (intake-2026-12-10-unfounded-rederived.md); do not regenerate. Kept as history.
 .\scripts\make-emblem-card.ps1 -Page src\glossary\universe-fertility-index-ufi.md -Device rings -Tint '#1A1A2A' -Accent '#B9B4D8' -Epithet 'How effectively its civilizations produce viable seed minds'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\virtual-reality.md -Device sphere -Tint '#221C14' -Accent '#D2BC8E' -Epithet 'A technology in retreat as mass entertainment'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\worldwright.md -Device sphere -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'The Cascade tier that creates primary universes'

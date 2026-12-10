@@ -45,6 +45,10 @@ In the early winter that followed she held the boundary data while the station b
 
 The precision is the one she brought to Counterpane. What is new is the desk, and the Cadet beside her.
 
+## The Withdrawal
+
+In 2832 UCSD she wrote the working paper that withdrew the Survey Archive's classes of sapient monsters and non-sapient incursives, [On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/). She had gone back to the first filing of every name in those classes and found that none began with a reading. She read the four filings they rested on most heavily against the whole record and found that people and physics accounted for each. The paper says in its second section, before anyone else could, that she had worked under those classes for most of her career. The Verification Desk accepted it the same year.
+
 ## The Dock Seven Line
 
 She put a Dock Seven line on the desk's shift sheet on the morning after the account was sent, with no order requiring it ([What the Sheet Carries (S07E07C01)](/star-rangers/seasons/s07/e07/s07e07c01/)). In the spring of 2832 UCSD she found, by a second reading, that she had begun to lean toward an answer from the failure point, and she entered herself in the desk's drift log, which is kept for its instruments ([Turn About (S07E04C01)](/star-rangers/seasons/s07/e04/s07e04c01/)).

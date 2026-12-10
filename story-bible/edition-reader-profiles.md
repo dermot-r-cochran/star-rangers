@@ -1,5 +1,7 @@
 # Edition reader profiles and style guide
 
+*Note, 10 December 2026: this file is history. Its mentions of the Unfounded and the predatory classes record what stood at the time; the 10 December ruling (`intake-2026-12-10-unfounded-rederived.md`) removed them from the record, and nothing here revives them.*
+
 Unpublished authorial note. One profile per edition in `lib/editions.js`: who
 arrives at that domain, what they came for, and what the page owes them —
 palette, posture, copy, cast and sound.

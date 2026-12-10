@@ -22,6 +22,6 @@ A **Membrane Shadow** is the Physical-layer counterpart to [Intermembrane Bleed]
 
 Nothing crosses the gap. The mass responsible stays entirely within its own [Concordant](/star-rangers/glossary/concordant/). What is seen is the shadow of something real, cast from one universe into another it never touches. If it happens to resemble someone the observer knows, that is coincidence or convergent design. It is never an alternate-timeline double, since neighbouring membranes share no common history to have diverged from.
 
-Not to be confused with the Class III non-sapient incursives described in [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/), which have physically entered material space. A Membrane Shadow shows no thermal or mass signature on standard instruments, and only a cross-membrane gravimeter registers it directly. That absence is itself how the two are told apart.
+Once misfiled under a class of non-sapient meta-dimensional incursives that the Survey Archive has since [withdrawn](/star-rangers/codex/withdrawing-the-predatory-classification/). A Membrane Shadow is not a body that has crossed: it shows no thermal or mass signature on standard instruments, and only a cross-membrane gravimeter registers it directly. That absence is itself how it is told from anything physically present.
 
 See: [Membrane Shadows: Gravitational Imprints from Adjacent Membranes](/star-rangers/lore/membrane-shadows/).

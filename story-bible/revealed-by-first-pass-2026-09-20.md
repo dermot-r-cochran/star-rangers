@@ -1,5 +1,7 @@
 # The first pass of `revealed_by` — a proposal, 20 September 2026
 
+*Note, 10 December 2026: this file is history. Its mentions of the Unfounded and the predatory classes record what stood at the time; the 10 December ruling (`intake-2026-12-10-unfounded-rederived.md`) removed them from the record, and nothing here revives them.*
+
 Dermot's word on the offer, verbatim: *Yes please.* This is the mechanical
 first pass the ruling of the same night allows (`CLAUDE.md`, *The Archive is
 open*; `intake-2026-09-20.md`, second section): for every Archive page with

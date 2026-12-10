@@ -5,7 +5,7 @@ irish: "Na Daoine Maithe"
 irish_gloss: "the Good People, the Union's own name since its First Landing; the record's Caomhari is built from the Irish caomh, gentle"
 id: caomhari
 category: "Cosmology"
-short: "The official record's name for the sapient beings native to Tír Tairngire, who cross the Harmonic Membrane at a Conjunction window: Class II, and not predatory. The Celtic Union calls them the Good People; off-world speech calls them elves."
+short: "The official record's name for the sapient beings native to Tír Tairngire, who cross the Harmonic Membrane at a Conjunction window: a founded neighbour, not meta-dimensional in origin. The Celtic Union calls them the Good People; off-world speech calls them elves."
 plain: "The Caomhari are the sapient people native to Tír Tairngire, the neighbouring universe whose membrane opens onto Tír na nÓg. The Celtic Union calls them the Good People; off-world speech calls them elves, a word the record quotes but never adopts. They are not predatory. They are met only at certain thin places on Tír na nÓg where that membrane runs close: as an imprint, as an outline gathered from daylight, or in a body at a Conjunction window."
 related:
   - "Luminescent Ethereal Beings"
@@ -27,6 +27,6 @@ They are **not meta-dimensional in origin**: they are native to their own univer
 
 **Bound to certain thin places.** All three are met only where the [Harmonic Membrane](/star-rangers/lore/universes/tir-tairngire/) runs close to this side, at certain thin places on [Tír na nÓg](/star-rangers/lore/planets/tir-na-nog/), and none has been reported anywhere else. The reason is the one [Membrane Shadows](/star-rangers/lore/membrane-shadows/#the-benevolent-case-the-caomhari-and-the-dryads) gives for the whole category: a projection needs something to project from, and proximity to that membrane is the condition. Away from it there is nothing for them to be on this side, which is why the Union's folk record ties the Good People to particular ground and the survey record ties them to a narrow Interval: the two describe one fact.
 
-They are not [Obligers](/star-rangers/glossary/obligers/). The two share nothing but a history of being called by the same folk word, and that confusion is why both names were settled together.
+They are not the *court-fae* of the old filings, later renamed Obligers: that was a predatory class the Survey Archive has since [withdrawn](/star-rangers/codex/withdrawing-the-predatory-classification/), and the two shared nothing but a folk word. That confusion is why both names were settled together.
 
-**Example:** A Union field note from a Conjunction window records *the Good People at the tree line, three, withdrawing before the close*. Filed, it reads: three Caomhari presentations, Class II, no feeding signature, withdrew before the window closed.
+**Example:** A Union field note from a Conjunction window records *the Good People at the tree line, three, withdrawing before the close*. Filed, it reads: three Caomhari presentations, founded neighbours, no harm recorded, withdrew before the window closed.

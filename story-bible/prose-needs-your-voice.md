@@ -1,5 +1,7 @@
 # Pages needing your own prose
 
+*Note, 10 December 2026: this file is history. Its mentions of the Unfounded and the predatory classes record what stood at the time; the 10 December ruling (`intake-2026-12-10-unfounded-rederived.md`) removed them from the record, and nothing here revives them.*
+
 > **Voice and style approved 2026-07-25 (Dermot's decision):** no longer a
 > voice-review queue. After reading the narrative scenes — particularly the
 > multi-POV scene structure, which he singled out for the mystery it

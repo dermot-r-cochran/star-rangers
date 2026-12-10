@@ -1,5 +1,7 @@
 # Rulings history
 
+*Note, 10 December 2026: this file is history. Its mentions of the Unfounded and the predatory classes record what stood at the time; the 10 December ruling (`intake-2026-12-10-unfounded-rederived.md`) removed them from the record, and nothing here revives them.*
+
 The full original wording of the standing rules in `CLAUDE.md` whose compact form there ends *(History: `story-bible/rulings-history.md`.)*. Moved here verbatim on 2026-10-20, when `CLAUDE.md` was slimmed below Claude Code's size limit at Dermot's direction (*"moving the long histories out and keeping every rule"*). `CLAUDE.md` holds the operative rule; this file holds its history, worked examples and full verbatim quote chains. Where the two seem to differ, the original wording here is the fuller statement of the same rule; neither adds to nor narrows the other. Paths and links are written relative to the repository root, as they were in `CLAUDE.md`. Like the rest of `story-bible/`, this file is never published.
 
 One section per rule, in `CLAUDE.md` order; each heading is the rule's bold lead in `CLAUDE.md`. A later ruling that amends one of these rules is recorded in `CLAUDE.md` and, if it carries history, appended to its section here.

@@ -486,6 +486,8 @@ Recorded in CLAUDE.md's content authoring conventions and in
 
 ## Detective Doctrine: Inevitability, Not Brilliance (settled 2026-08-23)
 
+*Note, 10 December 2026: the Unfounded are withdrawn from the record (`intake-2026-12-10-unfounded-rederived.md`). Where this section calls a lie or a counterfeit "locally Unfounded", read it plainly: a lie is underwritten by nothing and needs continuous upkeep, and nothing outside it feeds on it. The doctrine otherwise stands.*
+
 Dermot's direction, arrived at reading the genre against the cosmology; the
 public half is the journal entry *The Working-Out of Justice*, and this note
 carries the application the journal deliberately doesn't spell out.
@@ -519,6 +521,8 @@ carries the application the journal deliberately doesn't spell out.
   doctrine forbids is the rescue-by-genius, not the unresolved case.
 
 ## The Burnt-Out Leader, Not the Corrupt Politician — Dermot's direction, 26 August 2026
+
+*Note, 10 December 2026: the Unfounded are withdrawn from the record (`intake-2026-12-10-unfounded-rederived.md`). Where this section calls a lie or a counterfeit "locally Unfounded", read it plainly: a lie is underwritten by nothing and needs continuous upkeep, and nothing outside it feeds on it. The doctrine otherwise stands.*
 
 Dermot's direction, in short: **reject the trope of the corrupt politician;
 the burnt-out leader is a figure the story may write from inside.** Recorded with canon
@@ -882,6 +886,8 @@ version is that plurality is never written as pathology, instability, or
 spectacle.
 
 ## Cute Predators and Beautiful Monsters — Gap Survey (2026-08-07)
+
+*Superseded 10 December 2026 (`intake-2026-12-10-unfounded-rederived.md`): there are no cute predators, beautiful monsters, Obligers or threnes in the record, so none of the kinds or instances below is to be written. The survey is kept as history.*
 
 What the corpus already holds, so the gaps are read against it rather than
 guessed: cuteness-as-cover (the agency animals — Knopka's "too adorable to

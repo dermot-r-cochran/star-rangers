@@ -2826,7 +2826,7 @@ point below waits on his read.
   standing rules: plural or shared personhood is written *"never as a
   disorder, a horror or a hive"*, and no people is filed as a plural mind
   (rule 5). The CLAUDE.md alien dilemma ranks *space monsters* the worse
-  failure; the Unfounded are the only villains. So the body is never
+  failure; there are no true villains in the record (the Unfounded were withdrawn 10 December 2026). So the body is never
   menacing, never massed as a swarm in a picture, and has no organ that
   links bodies.
 - **No telepathy and no new physics** (hard SF, CLAUDE.md). The working is
@@ -3448,6 +3448,8 @@ travels the same way is the first open choice below.
 
 **The method for anything proposed.** It is the body note's method, turned on
 the animals.
+
+*Note, 10 December 2026: the Unfounded are withdrawn from the record (`intake-2026-12-10-unfounded-rederived.md`); the comparison below is kept as history.*
 
 1. The creature comes from the people's own biosphere and is built from that
    world's medium and chemistry outward.

@@ -138,11 +138,11 @@ Krenyi resist becoming symbol, omen, or allegory. If someone begins treating the
 
 That resistance to glamour (in the cosmological sense, not the aesthetic one) is part of their coherence-maintenance practice.
 
-## Resistance to Grief-Predation
+## Grief That Finishes
 
-The same structural bound that governs Krenyi fear and fury governs grief, and it is what makes them mostly immune to a [threne](/star-rangers/lore/meta-dimensional-beings/)'s feeding. A threne prospers on despair prevented from closing: the self-doubt that will not settle, the self-loathing kept warm, the useless regret that circles a loss without ever setting it down. The Krenyi do not withhold grief. They mourn, and their mourning is real, and it *resolves*. What they do not do is hold it open. The feeding condition a threne needs is grief that cannot finish, and in a Krenyi it finishes, so the condition never forms.
+The same structural bound that governs Krenyi fear and fury governs grief. A grief can be held open: by the self-doubt that will not settle, the self-loathing kept warm, the useless regret that circles a loss without ever setting it down, and by a settlement's story about its dead that nobody is allowed to finish. The Krenyi do not withhold grief. They mourn, and their mourning is real, and it *resolves*. What they do not do is hold it open, so a story that lives on unresolved grief finds little to stand on in them.
 
-The mechanism is the one that resists glamour generally. A threne's offer is [counterfeit](/star-rangers/glossary/unfounded/), a sorrow that presents as deserved with no founded thing beneath it. The Krenyi read the membership rather than the shape: the despair stops matching its stated terms, registers as pattern drift, and they withdraw relevance from it rather than argue it down. It is not absolute, and *mostly* is the honest word. A Krenyi worn thin, or grieving something the pattern can keep genuinely live, can be reached at the edges. But they make poor provisioning. Where a threne fattens on a settlement that cannot finish mourning, a Krenyi is ground the predator crosses and finds nothing laid in.
+The mechanism is the one that resists glamour generally. A sorrow that presents as deserved, with nothing founded beneath the presentation, is a counterfeit, and the Krenyi read the membership rather than the shape: the despair stops matching its stated terms, registers as pattern drift, and they withdraw relevance from it rather than argue it down. It is not absolute, and *mostly* is the honest word. A Krenyi worn thin, or grieving something genuinely live, can be reached at the edges. The Survey Archive once filed this as resistance to a grief-feeding predator, the *threne*; it has since [withdrawn that classification](/star-rangers/codex/withdrawing-the-predatory-classification/), and nothing feeds on grief in the record. What the Krenyi resist is the holding open itself.
 
 ## Levrils, and the Paradox That Isn't One
 
@@ -186,7 +186,7 @@ The Krenyi are built to attend to what is here and what is coming. The past is n
 
 This is one orientation, not several, and most of what the Quiet-Built are known for falls out of it:
 
-- **Grief that resolves.** Mourning is real and it finishes, because a sorrow held open past its usefulness is exactly the kind of backward attention they are not built to sustain. It is the same bound described under Resistance to Grief-Predation above, seen from its root rather than its effect.
+- **Grief that resolves.** Mourning is real and it finishes, because a sorrow held open past its usefulness is exactly the kind of backward attention they are not built to sustain. It is the same bound described under Grief That Finishes above, seen from its root rather than its effect.
 - **"Nai."** The state-marker means *still relevant here*. A courtesy in the present tense is what a present-tense people would have built.
 - **No interest in being placed.** A homeworld offered as an explanation is the past deployed as a definition, which is the one use of it they refuse outright.
 - **Centuries of patience.** A species that expects to spend a very long time becoming precise has no reason to be in a hurry and no reason to look behind.
@@ -200,7 +200,7 @@ The Quiet-Built take little interest in human fiction, games, team sports or mus
 
 What it is, is a calibration problem. **Human entertainment is tuned, with great skill, to an instrument the Krenyi do not have.**
 
-**Most of it plays on three registers they are structurally without.** Human drama runs on dread and its release. Human sport runs on partisan fury and the fear of losing. A great deal of human music does its work by holding a sorrow open and keeping it warm. Deep fear, fury, and grief that does not resolve are precisely the three things a Krenyi does not experience, the same bounds described under Emotional Range and Resistance to Grief-Predation above. A Krenyi in the audience is not being stoical. The performance is reaching for handholds that are not there.
+**Most of it plays on three registers they are structurally without.** Human drama runs on dread and its release. Human sport runs on partisan fury and the fear of losing. A great deal of human music does its work by holding a sorrow open and keeping it warm. Deep fear, fury, and grief that does not resolve are precisely the three things a Krenyi does not experience, the same bounds described under Emotional Range and Grief That Finishes above. A Krenyi in the audience is not being stoical. The performance is reaching for handholds that are not there.
 
 **Human fiction's method is the one they decline in every other context.** It asks a listener to take an invented account as though it were an account, and to read people as symbol, omen and pattern while doing so. The Quiet-Built name that distortion and return the exchange to material terms when a person does it to them. They are not going to seek it out for an evening. The detail that most often startles a human colleague is that a Krenyi handed a [published work](/star-rangers/lore/narrative-works-and-their-adaptation/) will frequently read it, and read the *apparatus*. The register of terms, the chronology, the sourced documents are measurements, and measurements do work. The scenes they put down without ceremony and without any sense of having missed a point.
 

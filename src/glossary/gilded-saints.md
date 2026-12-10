@@ -3,33 +3,22 @@ layout: glossary-entry.njk
 title: "Gilded Saints"
 irish: "Na Naoimh Óraithe"
 irish_gloss: "the gilded saints"
-revealed_by: s07e01c01
 id: gilded-saints
-category: "Entities"
-short: "Sapient meta-dimensional predators (Class II). Feed on moral labour, sanctified suffering, and closure-prevention. Appear as worthy causes or sacred duties. No Cascade standing."
-plain: "Gilded Saints are sapient meta-dimensional predators, Class II in the record's classification, with no standing in the Cosmic Cascade. They feed on moral labour, on suffering given sacred meaning, and on keeping a situation from ever being resolved. They never look like a threat. They appear as worthy causes, inspiring figures or sacred duties: a cause too important to abandon, structured never quite to finish."
-related:
-  - "Obligers"
-  - "Boundary Zone"
-  - "Etheric"
-tags: [gilded-saints, predatory-entities, virtue, closure, meta-dimensional, sapient-monster]
 image: "glossary/gilded-saints.jpg"
 image_alt: "Designed emblem card on a dark violet-black ground: the category Entities in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Gilded Saints in pale serif capitals, with the line “Appear as worthy causes or sacred duties”"
+category: "Misconception"
+short: "A withdrawn Survey Archive classification: sapient meta-dimensional predators once said to feed on moral labour, sanctified suffering and closure-prevention. No instrument ever registered one, and the Archive withdrew the class in 2832 UCSD."
+plain: "Gilded Saints were a kind of being the Survey Archive once believed in. People thought they fed on good deeds and holy suffering, and kept sad things from ever being finished. The Archive found that nothing like that had ever been measured, and that people explained every case. So it took the name off its list of beings. A comfort that stops a question being answered is still real, but people do it, and nothing feeds on it."
+related:
+  - "Upwelling"
+  - "Levril"
+tags: [meta-dimensional, classification, withdrawn, archive-doctrine, closure]
 ---
 
-**Gilded Saints** are sapient meta-dimensional predators, **Class II** in the [meta-dimensional beings classification](/star-rangers/lore/meta-dimensional-beings/). They have no Cascade standing and are not bound by or protected by Cascade constraints.
+**Gilded Saints** was the Survey Archive's name for a supposed class of sapient meta-dimensional predators, filed in Class II of the [classification of meta-dimensional beings](/star-rangers/lore/meta-dimensional-beings/). They were said to feed on moral labour, on suffering given sacred meaning, and on closure-prevention: keeping a situation from ever being resolved, while presenting as a worthy cause or a sacred duty.
 
-They feed on:
-- **Moral labour** — the sustained effort of being consistently ethical.
-- **Sanctified suffering** — pain or sacrifice given spiritual significance.
-- **Closure-prevention** — maintaining a situation in which resolution never quite arrives.
+**The classification is withdrawn.** In 2832 UCSD the Archive accepted Syra's working paper [On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/). No instrument ever registered a Gilded Saint. The question was last put at Dock Seven in 2831, where the closure was held open by a station's story, a citation and a comfort, and by the ordinary physics of an incomplete transference. Nothing was at the edge but a levril ([The Accurate Account (S07E01C01)](/star-rangers/seasons/s07/e01/s07e01c01/)).
 
-Unlike [Obligers](/star-rangers/glossary/obligers/), Gilded Saints do not appear as threats or predators at all. They manifest as worthy causes, inspiring figures, or sacred duties. The sapience directing that presentation is oriented entirely toward sustaining the emotional conditions they require.
+**What stays is the pattern.** A martyrdom story can keep a file shut. A comfort can settle a question that is not settled. Suffering can be given a meaning that stops anyone asking what caused it. These are things people and institutions do. Nothing feeds on them. The Ranger counter-doctrine is aimed at the pattern: name what you know, discharge the debt, recognise closure-prevention, and accept that enough is enough.
 
-**The name records the counterfeit and its original.** *Gilded* is surface over something else, and what is counterfeited is a holy person's standing. The contrast is exact: [Saint Aoife](/star-rangers/lore/saint-aoife/)'s standing was built on refusal: of honour, of explanation, of any claim she could not support. A Gilded Saint feeds on exactly the honour and the sanctified suffering she refused. The name says nothing about sainthood itself; it describes how the counterfeit runs.
-
-**What starves them:** a closure. They cannot feed on a cause allowed to finish, which is why the doctrine is to recognise the closure-prevention pattern and accept that enough is enough. The absence of suffering is not the abandonment of virtue. That describes what they feed on, not a move that works twice. Each one feeds its own way, and the record promises nothing about the next.
-
-**Example:** A Gilded Saint does not threaten anyone. It presents as a cause too important to abandon and a sacrifice too meaningful to question. It sustains the moral labour of everyone attached to it, indefinitely, because the cause is structured to never quite finish.
-
-See the [Lore article on Predatory Entities](/star-rangers/lore/predatory-entities/) and [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/) for full details.
+The name survives in older Codex sources and devotional usage, and the record files it there as what its users believed.

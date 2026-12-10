@@ -1,5 +1,7 @@
 # The early drafts: critical review and reevaluation
 
+*Note, 10 December 2026: this file is history. Its mentions of the Unfounded and the predatory classes record what stood at the time; the 10 December ruling (`intake-2026-12-10-unfounded-rederived.md`) removed them from the record, and nothing here revives them.*
+
 Dermot's direction, 10 November 2026, verbatim: *"Every in those early drafts
 should be subjected to a critical review and reevaluation"*, and *"Add a desktop
 or Fable task as needed"*. It followed the finding that Threshold's forty

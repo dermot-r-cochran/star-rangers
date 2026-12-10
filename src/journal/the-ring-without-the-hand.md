@@ -3,7 +3,7 @@ layout: journal-entry.njk
 title: "The Ring Without the Hand"
 date: "2026-11-22"
 description: "The Unfounded set beside J. R. R. Tolkien's Rings of Power and the Ringwraiths. They are closer to the Rings than to the wraiths: the same pull, worked through the bearer's own purpose, with no maker, no master and no fire to end it. And the wraiths are the kind of villain this record will not write."
-tags: [craft, editorial, unfounded]
+tags: [craft, editorial]
 image: "the-ring-without-the-hand.jpg"
 image_alt: "Tightly packed clusters of pale yellow fungi, wet and glossy, growing along and around a dark fallen branch on the woodland floor, with a cushion of bright green moss above them and rust-brown beech leaves scattered to the right"
 image_caption: "Yellow Clusters on a Fallen Branch, Massy's Wood, Dublin, Ireland, 2024"
@@ -11,7 +11,9 @@ image_caption: "Yellow Clusters on a Fallen Branch, Massy's Wood, Dublin, Irelan
 
 *A statement of how the work is made, written for readers who study the writing. J. R. R. Tolkien's books and the television series* The Rings of Power*, which draws on them, are discussed below by name and not quoted. Where the series and the books differ in detail, this entry relies only on what they share.*
 
-I was asked whether the [Unfounded](/star-rangers/glossary/unfounded/) are this story's Ringwraiths. It is a fair question, since both are the dark thing at the edge of a hopeful story. My answer is no. The Unfounded are much closer to the Rings themselves than to anyone who wears one. And the Ringwraiths are a useful contrast, because they are exactly the kind of villain this record refuses to write.
+*Note, 10 December 2026: since this entry was written, the Survey Archive has withdrawn the classification of predatory entities, the Unfounded among them ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The record now holds no Unfounded: what this essay describes is what lies, habits and institutions do to people, and nothing feeds on it. The comparison with the Rings still says something about temptation with nobody behind it. The essay is kept as it was written.*
+
+I was asked whether the [Unfounded](/star-rangers/codex/withdrawing-the-predatory-classification/) are this story's Ringwraiths. It is a fair question, since both are the dark thing at the edge of a hopeful story. My answer is no. The Unfounded are much closer to the Rings themselves than to anyone who wears one. And the Ringwraiths are a useful contrast, because they are exactly the kind of villain this record refuses to write.
 
 ## Why not the Ringwraiths
 

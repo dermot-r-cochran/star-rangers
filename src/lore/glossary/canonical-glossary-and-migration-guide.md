@@ -52,7 +52,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 - **Levrils** are cosmic functionaries and super-technicians.
 - Levrils divide into two subclasses — **Higher Levrils** and **Dragons** — ranked by seniority. Both hold full Cascade standing.
 - **Dragons** are low-ranking Levrils, not monsters.
-- **Overbearers, Beautiful Monsters, and Threnes** are meta-dimensional beings ranked below Celestials, like Levrils, but they are **not** Levrils and hold **no Cascade standing** — see Class II under Meta-Dimensional Beings below.
+- **Levrils are the only meta-dimensional beings the record has confirmed.** The Archive once filed Overbearers, Beautiful Monsters, Threnes and other sapient monsters, and non-sapient incursives, as meta-dimensional beings without Cascade standing. Those classes are withdrawn (2832 UCSD; [On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)); see *Withdrawn classifications* below.
 
 ---
 
@@ -60,7 +60,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 
 1. Primary universes are created by **Worldwrights**.
 2. Secondary and tertiary derivative universes emerge through overlap/intersection between primary universes.
-3. Overbearers, monsters, shadow entities, and similar beings arise from overlap distortions. The named entity type **Overbearers** (see Class II under Meta-Dimensional Beings below) is a formalization of this rule's first term, not a separate concept; the rule called them *demons* until 2026-09-23.
+3. Ghost-like and shadow phenomena arise from overlap distortions: echoes, imprints and displaced physics, not beings of their own. Until 2026-12-10 the rule named *Overbearers* (before 2026-09-23, *demons*) and *monsters* first among them; those classes are withdrawn, and the rule now names only what the record holds.
 4. A universe seeded through noögenic transference begins as a **Noögenic Protouniverse** and remains under the jurisdiction of its parent universe's **Telearchs** — and the higher Cascade strata reachable through them — until it stabilizes an independent **Universal Authority** (formerly phrased "Concordant-equivalent governance").
 
 ---
@@ -272,56 +272,32 @@ Levril is a rank in the Cascade, not a single form. Two subclasses are recognize
 - **Definition:** Low-ranking Levrils specialized for constrained high-energy and frontier functions.
 - **Classification Rule:** Not monster-class entities. In Archive voice *dragon* means this rank and nothing else (ruled 2026-09-23). Common speech calls every Levril a dragon because Dragons are the Levrils people see; quote that use as speech, never adopt it.
 
-## Meta-Dimensional Beings (Non-Levril)
+## Beings Met at a Boundary (Non-Levril)
 
-Ranked below Celestials, like Levrils, but holding **no Cascade standing** — see [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/) for the full Class I/II/III framework.
-
-### Overbearers
-- **Layer:** Class II — the Unfounded (sapient monster)
-- **Definition:** Sapient meta-dimensional predators that feed through confrontation, intimidation, and forced submission rather than deception.
-- **Classification Rule:** Not a Levril. A formalization of the first term in World Structure Rule 3, not a Cascade-ranked entity. Filed as *Demons* until 2026-09-23 and renamed because the word brought a theology the record refuses (see the migration map); *demon* is now a devotional word only, as *angel* is.
-
-### Obligers
-- **Layer:** Class II — the Unfounded (sapient monster)
-- **Definition:** Sapient meta-dimensional predators that present as obliging and feed on the obligations that creates: ambiguity, desire loops and undefined social debt.
-- **Classification Rule:** Not a Levril. Filed as *Court-Fae* until 2026-09-23 (see the migration map). No court, rank or coordination: the Unfounded have none.
+See [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/) for the full framework. Levrils are the only meta-dimensional beings the record has confirmed; what follows is the one kind of being filed beside them, and the classes withdrawn.
 
 ### Caomhari
-- **Layer:** Class II — founded neighbour: not meta-dimensional in origin, filed in Class II because it presents as meta-dimensional across the membrane; not predatory
+- **Layer:** Founded neighbour: not meta-dimensional in origin, filed beside the meta-dimensional beings because it presents as one across the membrane
 - **Definition:** The official record's name for the beings native to Tír Tairngire, from Irish *caomh*, gentle, kind. The Celtic Union's own name is *the Good People*; off-world speech says *elves*.
 - **Classification Rule:** Archive voice writes *Caomhari* (named 2026-09-23). *The Good People* is quoted as the Union's word, as *Filinesse* is kept; *elves* is quoted as speech and never adopted. Never give them a body in a description or an image prompt: what is seen is a presentation.
 
-### Beautiful Monsters
-- **Layer:** Class II — the Unfounded (sapient monster)
-- **Definition:** Sapient meta-dimensional predators that feed on desire and vanity, manifesting as objects of attraction or awe to draw victims into dependency.
-- **Classification Rule:** Not a Levril. Distinct from the informal nickname "beautiful monsters" applied to Obligers, Gilded Saints, and Cute Predators as a group (see [Predatory Entities](/star-rangers/lore/predatory-entities/)) — this is one specific named type, not the collective nickname.
-
-### Threnes
-- **Layer:** Class II — the Unfounded (sapient monster)
-- **Definition:** Sapient meta-dimensional predators that feed on unresolved grief and mourning, prolonging loss rather than allowing it to resolve.
-- **Classification Rule:** Not a Levril. Functionally parallel to Gilded Saints' closure-prevention, but keyed to grief rather than virtue.
-
-### Ghost-Witches
-- **Layer:** Class II — the Unfounded (sapient monster)
-- **Definition:** Sapient meta-dimensional predators that feed on unpaid guilt, presenting as the returned dead with a grievance and a remedy whose price is amends that never settle the debt.
-- **Classification Rule:** Not a Levril, and not a [Membrane Shadow](/star-rangers/lore/membrane-shadows/): the Shadow is physics and never speaks; the ghost-witch wears the ghost every tradition promised and speaks. Third member of the closure-prevention family (virtue, grief, guilt). *Witch* names a worn shape and never a person; no body, gender or biography is ever given. Filed 2026-09-27.
-
-### Disavowers
-- **Layer:** Class II — the Unfounded (sapient monster)
-- **Definition:** Sapient meta-dimensional predators that present as charming and harmless, give a reassurance that no harm will come, do harm, and then show an innocent's surprise at the reaction, feeding on the doubt in which the one who was hurt disowns the hurt.
-- **Classification Rule:** Not a Levril. Distinct from the harmlessness framing of Cute Predators, which is non-sapient and has no second half: the mode is named for the disavowal after the hurt, not for the reassurance before it. The surprise is a counterfeit and never a feint; the entry gives it no motive and no choice. Filed 2026-11-19.
+### Withdrawn classifications (ruled 2026-12-10; withdrawn in-world 2832 UCSD)
+- **Terms:** *the Unfounded*; *sapient monsters* (Class II): **Overbearers** (filed as *Demons* until 2026-09-23), **Obligers** (filed as *Court-Fae* until 2026-09-23), **Beautiful Monsters**, **Gilded Saints**, **Threnes**, **Ghost-Witches**, **Disavowers**; *non-sapient incursives* (Class III), **cute predators** (tickle bugs, lamb-masks) among them; and *Class III meta-dimensional fauna*.
+- **Status:** No such beings exist in the record. The Survey Archive withdrew both classes on Syra's working paper, [On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/): no instrument ever registered one, and people and physics accounted for every filed case. The tapers off Threshold, once filed as Class III fauna, are a boundary phenomenon.
+- **Archive voice:** the names appear only as the names of a withdrawn classification, with the withdrawal stated. The patterns they described (an ambiguity kept open, a comfort that blocks a closure, an unnamed debt, guilt or grief held open, a hurt its bearer is brought to disown, the small yes) are written as what people, habits and institutions do. Nothing feeds on them.
+- **Other voices:** a Codex source, a devotional tradition or a character may use the names; quote them as that voice's word, and let an annotation or the surrounding record keep canon settled.
 
 ### Angel (register rule, settled 2026-08-08)
 - **Register:** the word **Angel** appears only in the Codex and in overlay layers (currently `church-space`) — never in Archive voice. Lore, glossary and timeline pages do not use it: the Archive holds no classification and no file under the name, and this entry is a rule about the word, not an entry about a being.
 - **What a source means by it:** within the limits the record already keeps, a source writing *angel* can be referring to exactly two real kinds of thing. **(1) A being of the lower strata: a Levril, or more rarely a Celestial** (extended 2026-10-11, Dermot: *"lower strata may be considered as messengers or ordinary angels in the broader more general sense"*). These are founded Cascade beings with genuine standing and agency, most often encountered on duty at enforcement, maintenance, or boundary interfaces, and the being answers, as the founded do. They are the immanent tiers, the only ones a witness can meet (see the [no-literal-theophany invariant](/star-rangers/lore/cosmic-cascade/#global-invariants)), so a source's *angel* in the broad sense names one of them by its office: something sent, a messenger. It never names a stratum above the Celestials, because those act only through structure, design, avatars, Champions and prophets ([Through, Not As](/star-rangers/lore/cosmic-cascade/#through-not-as)). An *ordinary angel* in this sense is the general category. The ranked orders stay unmapped (see *Practice*). **(2) A messenger from another membrane** — and here the record's limits bind hard: matter crosses only through a transient gravity tunnel, so a messenger in the literal sense is a bodily crosser at one of the rare documented sites, and the dream-and-vision channel carries no dispatch at all — an angel *seen in a dream* is, on the record's terms, not a messenger, because nothing sent it.
-- **The source may be wrong, and the Codex may say so honestly.** Valid-for-its-author covers a witness who names an Unfounded counterfeit an angel — the record's classifications for things that merely wear a founded shape are unchanged, and the one field test is unchanged too: the founded one can answer you.
+- **The source may be wrong, and the Codex may say so honestly.** Valid-for-its-author covers a witness who names a lie, a misreading or a [Membrane Shadow](/star-rangers/lore/membrane-shadows/) an angel. The one field test is unchanged: the founded one can answer you.
 - **Practice:** prospective rule; the word currently appears nowhere in the corpus, so there is no migration to run. Devotional traditions keep their own vocabulary and are not obliged to adopt the Archive's — this rule governs the Archive's voice, not theirs. *Archangel* falls under this rule unchanged (settled 2026-09-18): it is the same word with a rank on it, the record has no instrument for rank inside another tradition's hierarchy, and it files nothing under the name and marks the absence rather than mapping the rank onto a Levril's.
 
 ### Unclean spirit (register rule, settled 2026-09-18)
-- **Register:** the New Testament's *unclean spirit* is not an Archive word and appears only in the Codex and in overlay layers (currently `church-space`), as *angel* does. *Demon* now follows the same rule: the Archive used it in its own voice for one Class II mode until 2026-09-23, when that mode was renamed *Overbearers* (above). This entry is a rule about the scripture's two words, not an entry about a being.
-- **What the tradition means by them:** on the church-space tradition's own reading, its scripture's *demon* and *unclean spirit* are either figurative — which is the tradition's reading to make, and the record does not adjudicate it — or literal, and taken literally they refer to the [Unfounded](/star-rangers/glossary/unfounded/): the class, not the one mode the Archive calls *Overbearers*, since the scripture's word does not say which way the counterfeit runs.
-- **Where the literal reading fits the record.** Three findings line up. An Unfounded thing cannot be addressed, only countered by a clear question, a name and a refusal, and the gospel's pattern is a rebuke and a departure, never a negotiation — *Be quiet, and come out of him!* An Unfounded thing is not destroyed but starved, its structure borrowed against a host's purpose, and the spirit that *passes through waterless places seeking rest, and doesn't find it* and returns with seven others is the class as the record describes it: unfed without a host, recurring wherever a founded form can be counterfeited. And the class has no chief: *by the prince of the demons* is the accusers' phrase in the scripture, not the tradition's doctrine, and the answer it gets — *a kingdom divided against itself cannot stand* — is the record's own finding that the class has never been observed coordinating, put as a question.
-- **Where lore supersedes.** The adversary-in-chief. Mainstream tradition holds a single personal adversary; the record's position is [The Borrowed Silhouette](/star-rangers/codex/the-borrowed-silhouette/)'s, that the description cannot be satisfied, because such a being would have to be founded to command and Unfounded to be the adversary. The overlay yields on mechanism and keeps its promise, and the shape of the yielding is already on file in that paper's annotation: *You have proven that he cannot be filed. We were not asking you to file him.* The speaking spirits are the same yielding in small. The record's class sign is expression with nobody performing the reading, so a literal reading files *I know who you are* as counterfeit — the accurate shape, the absent membership — and reads the refusal to let them speak as the counter the field doctrine describes.
+- **Register:** the New Testament's *unclean spirit* is not an Archive word and appears only in the Codex and in overlay layers (currently `church-space`), as *angel* does. *Demon* now follows the same rule: the Archive used it in its own voice for one Class II mode until 2026-09-23, when that mode was renamed *Overbearers*, a class since withdrawn (above). This entry is a rule about the scripture's two words, not an entry about a being.
+- **What the tradition means by them:** on the church-space tradition's own reading, its scripture's *demon* and *unclean spirit* are either figurative, which is the tradition's reading to make and the record does not adjudicate, or literal. The Archive once offered its class of sapient monsters as the literal referent. That class is withdrawn ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)), so the record now holds nothing to file a literal reading under, and it says so rather than supplying a substitute. A literal reading is the tradition's own, filed as its author's.
+- **Where the record and the tradition meet.** The gospel's pattern is a rebuke and a departure, never a negotiation, and the record's counter to a lie is the same shape: a clear question, a name and a refusal. The overlay may read that likeness as it chooses; the record files only the likeness.
+- **Where lore supersedes.** The adversary-in-chief. Mainstream tradition holds a single personal adversary; the record's position is [The Borrowed Silhouette](/star-rangers/codex/the-borrowed-silhouette/)'s, that the description cannot be satisfied. The overlay yields on mechanism and keeps its promise, and the shape of the yielding is already on file in that paper's annotation: *You have proven that he cannot be filed. We were not asking you to file him.*
 - **Practice:** prospective for *unclean spirit*, which appears nowhere in Archive voice; *demon* was migrated on 2026-09-23, when its Class II use became *Overbearers*. Devotional traditions keep their own vocabulary and are not obliged to adopt the Archive's.
 
 ---
@@ -584,7 +560,7 @@ The word **Etheric** was carrying three jobs at once — a causal layer, a set o
 ### Anomalous Echo Entity
 - **Layer:** Secondary/Tertiary Universe Artifact
 - **Definition:** A partially coherent entity formed when Echo Persistence interacts with overlap zones between universes.
-- **Role in System:** Explains emergence of ghost-like beings, shadow entities, and proto-Unfounded structures.
+- **Role in System:** Explains the emergence of ghost-like and shadow phenomena.
 - **Key Property:** Not a true original mind, but a distortion-amplified fragment.
 - **Related Terms:** Overlap Zones, Secondary Universes
 
@@ -604,9 +580,11 @@ The word **Etheric** was carrying three jobs at once — a causal layer, a set o
 
 ### Incursives (settled 2026-08-21)
 
-**Canonical:** *Incursive* / *Incursives*, formally *Non-Sapient Incursives*, for
-the Class III meta-dimensional beings — non-sapient, predatory or entropic,
-entering Material space opportunistically through boundary instability.
+**Withdrawn (ruled 2026-12-10; in-world 2832 UCSD).** *Incursive* / *Incursives*, formally
+*Non-Sapient Incursives*, named the Class III meta-dimensional beings, non-sapient and
+predatory or entropic, said to enter Material space through boundary instability. The
+class is withdrawn with the sapient monsters ([On Withdrawing the Predatory-Entity
+Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The entry is kept as the record of the 2026-08-21 rename.
 
 **Retired:** *Shadow Being(s)*. Renamed on Dermot's direction because it
 collided with [Membrane Shadows](/star-rangers/lore/membrane-shadows/), and the
@@ -652,7 +630,7 @@ about a pronoun system of their own.
 |---|---|---|
 | “The False Dragon” (as a title or a label for the adversary) | *The Borrowed Silhouette* (the paper); “the adversary of the devotional codices” (the thing) | Retitled 2026-08-21. The paper is unchanged and its doctrinal formulation — that such a being *would be a false dragon, not an actual one* — still stands in the body, where **false** is the word doing the work. What was retired is the title and the bare label, which put *dragon* beside the adversary in indexes and glossary lines and so worked against the argument they introduced. Old URL 301s. |
 | “The Kingdom of the Four Islands” (the Archive’s first rendering of the Kingdom’s name) | *The Kingdom of the Five Islands* | Re-filed 2026-09-19. The Kingdom’s name in its own language is a count of islands; the delegation’s first summary counted the four the Crown holds, and the Long Accounting’s charter-era entries count five. Both counts stand in the Kingdom’s own two records and the Archive files under the written one, first rendering kept beside it and dated, per the archival rule. *The Four Islands* remains correct as the court’s own count and in dated documents that used the first rendering; in Archive voice the realm is the Five Islands. Old URL redirects. |
-| “Shadow Being(s)” / “Non-Sapient Shadow Beings” / “Class III shadow beings” | Incursive(s) / Non-Sapient Incursives | Renamed 2026-08-21. A pure rename with **no change of meaning, class, or property** — Class III membership, non-sapience and behaviour are all unchanged. Adopted to end the collision with **Membrane Shadows**, which are not incursives and never were: nothing has entered material space to produce one. |
+| “Shadow Being(s)” / “Non-Sapient Shadow Beings” / “Class III shadow beings” | Incursive(s) / Non-Sapient Incursives (a withdrawn class since 2026-12-10) | Renamed 2026-08-21. A pure rename with **no change of meaning, class, or property** — Class III membership, non-sapience and behaviour are all unchanged. Adopted to end the collision with **Membrane Shadows**, which are not incursives and never were: nothing has entered material space to produce one. |
 | “Archewright-created universe(s)” | Worldwright-created primary universe set(s) | Replace direct creation language; keep Archewrights as archetype/possibility authors. |
 | “High Celestials” (coordination/jurisdiction context) | Telearchs | The commoner sense of the retired term. |
 | “higher celestials” (force/law governance context) | Mediarchs | The force-governing sense of the retired term. If context cannot disambiguate, flag rather than guess. Note this term has now been migrated twice: “higher celestials” → *Dynarch* → *Mediarch*, and the destination is the current name. |
@@ -669,13 +647,15 @@ about a pronoun system of their own.
 | “Concordant-wide” / “the Concordant period” / “the Concordant” (civil or civilizational sense) | Concord-wide / the Concord period / the Concord | The compact and the era it names both follow the 2790 restyling. Reserve *Concordant* for the cosmological zone alone. |
 | “Concordant-equivalent governance” (protouniverse) | independent Universal Authority | A protouniverse leaves parental Telearch jurisdiction when it stabilizes its own Universal Authority. |
 | “Dragon-class monster” | Dragon (low-ranking Levril) | Reclassify from monster taxonomy to Levril subclass. |
-| “Boundary-State Class I / II / III”, or a bare “Class I / II / III” for a boundary | Type I / II / III (Boundary Types) | Renamed 2026-09-23. A pure rename with **no change of meaning**: *Class* now means only the being classes. The Class I Fold-Proximate Research Platform designation is a facility rating, not a boundary, and keeps its word. |
+| “Boundary-State Class I / II / III”, or a bare “Class I / II / III” for a boundary | Type I / II / III (Boundary Types) | Renamed 2026-09-23. A pure rename with **no change of meaning**: *Class* now means only the being classes, of which only Class I, the Levrils, stands since 2026-12-10. The Class I Fold-Proximate Research Platform designation is a facility rating, not a boundary, and keeps its word. |
 | “Court-Fae” | Obligers (an Obliger) | Renamed 2026-09-23. A pure rename with **no change of meaning**. *Court* claimed a hierarchy the Unfounded cannot have, and *fae* collided with the Union's name for the Caomhari. Old URL 301s. Published prose where a character chooses the word *Court-Fae* stands as that character's word; official language (`canon_facts`, formal classifications, doctrine) says *Obligers*. |
 | “the Good People” / “Elves” (Archive voice) | Caomhari | Named 2026-09-23. *The Good People* stays as the Celtic Union's word and *elves* as off-world speech, both quoted, never adopted. |
-| “Demon(s)” (the Class II mode, Archive voice) | Overbearer(s) | Renamed 2026-09-23. A pure rename with **no change of meaning**: the confrontational predators that feed through intimidation and forced submission. The old word brought a devil-in-chief, a moral cosmology and a kind of being, all of which the record refuses. *Demon* stays in devotional voice, where it means the whole Unfounded class; quote it there as written. |
+| “Demon(s)” (the Class II mode, Archive voice) | Overbearer(s) | Renamed 2026-09-23. A pure rename with **no change of meaning**: the confrontational predators that feed through intimidation and forced submission. The old word brought a devil-in-chief, a moral cosmology and a kind of being, all of which the record refuses. *Demon* stays in devotional voice; quote it there as written. The Overbearers were withdrawn with the rest of Class II on 2026-12-10. |
 | “Meta-dragon(s)” | Meta-Levril(s) | Renamed 2026-09-23. A pure rename with **no change of meaning**: the Concordant-span property, independent of rank. The old word gave *dragon* a meaning that cut across the rank it names. |
 | “dragon(s)” for every Levril, or “dragons and kin” (Archive voice) | Levril(s); *Dragon* for the lower rank only | Ruled 2026-09-23. Witness speech that calls a Levril a dragon is quoted as written. |
-| “Beautiful monster” (unqualified) | Beautiful Monster (named Class II type) *or* the collective nickname for Obligers/Gilded Saints/Cute Predators (see Predatory Entities) | Ambiguous on its own; qualify with specific-type or collective-nickname context on first use. |
+| “Beautiful monster” (unqualified) | Beautiful Monsters (a withdrawn Class II name) | Both senses, the named type and the collective nickname, name a withdrawn classification since 2026-12-10. |
+| Unfounded, sapient monsters, non-sapient incursives, Obligers, Gilded Saints, cute predators, Overbearers, Beautiful Monsters, Threnes, Ghost-Witches, Disavowers (as existing beings, Archive voice) | a withdrawn classification; the pattern itself as what people, habits and institutions do | Withdrawn 2026-12-10 (in-world 2832 UCSD, [Syra's paper](/star-rangers/codex/withdrawing-the-predatory-classification/)). Not a rename: the beings are gone and the patterns stay. Codex, devotional and character voices keep the names as their own. |
+| “Class III meta-dimensional fauna” (the tapers off Threshold Station) | a boundary phenomenon | Ruled 2026-12-10 (*"A, as recommended"*). The tapers are glowing knots the flexure throws off, measured and classed, and not alive. |
 | “Single-seed-only ascension model” | Includes plural ascension pathways | Add Plural Convergence / Synarch thresholds where applicable. |
 | “Unified singular governance mind only” | Plural Universal Authority / Synarch Mind options | Permit distributed cognition with Consensus Field decisioning. |
 | “Etheric dimensions” / “invisible Etheric space” | Compact dimensions | The seven-dimension sense of *Etheric* is retired. Reserve *Etheric* for the Layer 3 causal mode; name the dimensions themselves compact. |

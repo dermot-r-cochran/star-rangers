@@ -74,7 +74,7 @@ Two accounts stand over one observable. *The structures persist.* *You persist.*
 
 ### What Is Recorded Is Not What Is Founded
 
-The Conceptual layer conserves structure, and it does not audit what it conserves. Every coherent pattern that has ever held remains an admissible concept state here — including the patterns of harm. A predatory strategy, once instantiated anywhere, is a real structure at Layer 2 and persists like any other. It can recur, be recognised, and be classified, which is precisely why the [predatory entities](/star-rangers/lore/predatory-entities/) sort into classes at all rather than arriving each time as something new.
+The Conceptual layer conserves structure, and it does not audit what it conserves. Every coherent pattern that has ever held remains an admissible concept state here — including the patterns of harm. A predatory strategy, once instantiated anywhere, is a real structure at Layer 2 and persists like any other. It can recur, be recognised, and be classified, which is why the same patterns of harm turn up again in case after case rather than arriving each time as something new. The Archive once read those recurring patterns as beings, the [predatory entities](/star-rangers/lore/predatory-entities/), and withdrew that classification in 2832 UCSD ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). A pattern of harm is a structure, not a someone.
 
 What such a pattern never acquires is Layer 1.
 
@@ -82,9 +82,9 @@ The Spiritual layer holds **origin conditions**, and a parasitic pattern has no 
 
 Two consequences the record leans on heavily.
 
-**It is why the cute predators are what they are.** Class III, non-sapient, feeding on micro-consent collapses — patterns rather than persons, which is exactly what a Layer-2-only existence produces. They can be catalogued and they cannot be addressed, because there is nobody in there to address. Every attempt in the record to negotiate with one has failed in the same way: not refused, simply unanswered.
+**It is why a pattern of harm is not a being.** A pattern with nothing at Layer 1 is a shape rather than a person. It can be catalogued, and it cannot be addressed, because there is nobody in it to address. It runs only in people who carry it: the small yes given because no would be rude is a habit a deck can learn, and nothing at the galley door was eating it.
 
-**And it gives [the Cosmic Limitation on Evil](/star-rangers/codex/cosmic-limitation-on-evil/) its mechanism.** That law holds that an entity existing in service of evil dissolves and fades once it no longer serves a higher purpose, and it has always been recorded as a finding without an explanation. This is the explanation: such an entity never had grounding of its own. Its structure was borrowed against a host's purpose, and when the purpose goes, the structure has nothing left to be the shape of. It does not die. It stops being instantiated, which is a different thing and looks the same from outside.
+**And it reads [the Cosmic Limitation on Evil](/star-rangers/codex/cosmic-limitation-on-evil/) plainly.** That law, as its author recorded it, holds that an entity existing in service of evil dissolves and fades once it no longer serves a higher purpose. The record has met no such entity. What it holds is the pattern, and the pattern behaves as the law describes: a lie has no grounding of its own. Its structure is borrowed against a host's purpose, and when the purpose goes, the structure has nothing left to be the shape of. It does not die. It stops being instantiated, which is a different thing and looks the same from outside.
 
 ## Layer 3 — Etheric
 
@@ -202,9 +202,9 @@ The Conceptual layer holds types, and it holds minds. A type is an entry but not
 
 ### Membership Without Shape
 
-The [Unfounded](/star-rangers/glossary/unfounded/) supply one half of the vocabulary: shape without membership — the shape accurate, the membership not. The uncounted particular is the exact inverse: **membership without shape**, a genuine member of its kind with nothing at Layer 2 about *it*. Both fail the Archive's one working test — being addressable — from opposite directions, and the difference is diagnostic. A stone's silence is honest: it never wore the shape, and holds no entry that would let it counterfeit one. The Unfounded's silence is a counterfeit of somebody.
+A counterfeit supplies one half of the vocabulary: shape without membership, the shape accurate and the membership not. A lie that wears the shape of a promise, with nobody behind it to keep one, is the plainest case. The uncounted particular is the exact inverse: **membership without shape**, a genuine member of its kind with nothing at Layer 2 about *it*. Both fail the Archive's one working test — being addressable — from opposite directions, and the difference is diagnostic. A stone's silence is honest: it never wore the shape, and holds no entry that would let it counterfeit one. A counterfeit's silence is a counterfeit of somebody.
 
-The two gaps are not morally alike, and the record does not treat them as such. The Unfounded's is pathological. The particular's is the ordinary condition of nearly everything that exists — the register would be an absurdity if it held a row per grain of sand.
+The two gaps are not morally alike, and the record does not treat them as such. The counterfeit's is a lie's. The particular's is the ordinary condition of nearly everything that exists — the register would be an absurdity if it held a row per grain of sand.
 
 ### Two Boundary Cases
 

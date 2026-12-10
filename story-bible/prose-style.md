@@ -38,7 +38,7 @@ dates are exact, nobody exclaims. It is the same register the in-world Survey
 Archive uses, applied to the story itself.
 
 This is also **the horror limiter**. The universe carries cyber-revenants,
-predatory entities, dead children. What keeps it from tipping is that the record
+predatory entities (withdrawn 10 December 2026), dead children. What keeps it from tipping is that the record
 files those calmly and leaves dread to implication. A scene that starts
 *performing* its darkness has left the style.
 

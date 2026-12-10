@@ -38,9 +38,9 @@ The moon is small, dark, and in a place nobody photographs. L5 holds dust, and d
 
 ## Crossings
 
-**Class III incursives have been recorded at the site**, and the site's reputation rests almost entirely on it. They are [non-sapient, meta-dimensional, and sub-Levril in causal authority](/star-rangers/lore/meta-dimensional-beings/): not intelligent and not inert, capable of displacing local physics by being present. A boundary event is the ordinary circumstance in which they are introduced, and a Class III excursion at a narrowing is a boundary event.
+**Crossings have been recorded at the site**, and the site's reputation rests almost entirely on them. Older filings recorded them as Class III incursives, non-sapient meta-dimensional beings that displace local physics by being present. The Archive withdrew that class in 2832 UCSD ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The readings stand, and they are boundary events: local physics displaced at a narrowing, with no being in it.
 
-**They are not the natives of anywhere on the far side**, and the record declines the account that makes them so. A meta-dimensional being extends across higher spatial dimensions rather than living in a universe next door, so *"which realm do they come from"* is a question with the wrong shape, asked of entities that do not have a from. What the flexure supplies is not a door to their country. It is a place where the local physics is thin enough that their presence registers.
+**Nothing comes through from anywhere on the far side**, and the record declines the account that says something does. *"Which realm do they come from"* is a question with the wrong shape, asked of events that are not visitors. What the flexure supplies is not a door to anyone's country. It is a place where the local physics is thin enough to be displaced.
 
 Crossings here are more frequent than at any other documented site inside the Solar System, which is a statement about the Solar System's instruments as much as about the site. The Archive's standing annotation from the [boundary-zone](/star-rangers/lore/boundary-zones/) record applies unchanged: the sites on the books are not the sites that exist, they are the sites that could be stood on — and this one is within a habitat's watch, a short transit from [Eden](/star-rangers/lore/eden-space-habitat/), and closer to the [Kingdom of the Five Islands](/star-rangers/lore/planets/kingdom-of-the-five-islands/) than any other narrowing on file.
 
@@ -49,5 +49,5 @@ Crossings here are more frequent than at any other documented site inside the So
 - [Boundary Zones and Concordant Edges](/star-rangers/lore/boundary-zones/) — the flexure, and the Boundary Types
 - [Concordant Membranes](/star-rangers/lore/concordant-membranes/) — the Interval, and what a transient gravity tunnel actually is
 - [Membrane Shadows](/star-rangers/lore/membrane-shadows/) — far-side mass registering with nothing behind it
-- [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/) — where Class III incursives sit, and do not
+- [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/) — the beings met at boundaries, and the classes withdrawn
 - [New London Space Habitat](/star-rangers/lore/new-london-space-habitat/) — stationed at the same point, and filing it under maintenance

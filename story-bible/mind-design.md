@@ -215,7 +215,9 @@ parts, and a people may have the first without the third.
   read hostility into a wrong note.
 - **The Wrath of the Dragons is the boundary case, and it is not a war.** The
   record names a cause — the Rangers could not physically force a rival
-  organisation to respect the safety of meta-dimensional fauna — and files
+  organisation to respect the safety of meta-dimensional fauna (since 10
+  December 2026 the tapers are a boundary phenomenon, not fauna:
+  `intake-2026-12-10-unfounded-rederived.md`, *Season 5*) — and files
   the losses as fold-transit failure, not as an act. A people that reads it
   as a war has supplied the concept from their own history, and the record
   should notice whose.
