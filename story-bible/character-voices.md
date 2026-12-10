@@ -1,6 +1,6 @@
 # Character voices: how each speaking character sounds, for a video prompt
 
-**Status: a draft by Fable for Dermot's review, 10 December 2026. Nothing here is ruled except his own words of that day, quoted below.** Every description of a voice is offered. Almost none of it is record, because the pages almost never say how anyone sounds, and each field below says which it is. Grok's voices have been clear in three films out of four, so the risk this sheet guards against is not an unclear voice. It is a clear voice that is wrong for the person speaking.
+**Status: drafted by Fable, 10 December 2026, and approved by Dermot the same day, verbatim *"Approved"*, to the pull request that carried it with its eight recommendations (`origin: accepted`). The eight choices are settled as recommended, and *south Dublin* stands.** Each voice is still unheard until he passes a take, except Nuala's. Most fields stay marked offered: almost none of it is record, because the pages almost never say how anyone sounds, and each field below says which it is. Grok's voices have been clear in three films out of four, so the risk this sheet guards against is not an unclear voice. It is a clear voice that is wrong for the person speaking.
 
 This sheet gives each speaking character a voice description short enough to sit in a Grok Imagine prompt beside the sentence to be spoken. It is for explainers, clips, Director briefs and any other spoken sound. It says how voices sound and asserts nothing else about the world: no origin, no body, no birthplace, no species.
 
@@ -20,7 +20,7 @@ This sheet gives each speaking character a voice description short enough to sit
   - *"Sen may also act as a narrator in the videos"*
   - *"Also consider using a voice skill and an artifact of voices for each character"*
 - **`origin: his`**, the same day, on the films already made: *"The voices were all perfectly clear in The Character of the Light"*; *"Voice also very good in the Up People's First Stone"*; *"Voices were fine in The Long White Trail"*.
-- **`origin: extension`**: every voice description below. Each extends his rule that the voice should *"match one of the characters as closely as possible"*, by deriving a sound from what the character's page already says. None has been heard, except where a section says so. *South Dublin* in the narrator's wording is Opus's reading of *posh Irish*, and it is his to correct.
+- **`origin: accepted`**: every voice description below, drafted by Fable and approved with the sheet (his *"Approved"*, 10 December 2026). Each extends his rule that the voice should *"match one of the characters as closely as possible"*, by deriving a sound from what the character's page already says. None has been heard, except where a section says so. *South Dublin* in the narrator's wording is Opus's reading of *posh Irish*, accepted with the sheet.
 
 ## What the sheet guards against
 
@@ -48,7 +48,7 @@ A generator knows accents only by present-day names. Where this sheet says *sout
 |---|---|---|
 | Sex | a woman | [record: his *"Posh Irish female voice"*] |
 | Age as heard | adult, not young, not old | [offered] |
-| Accent and region | refined, educated Irish; south Dublin | *Irish* and *posh* [record: his words]; *south Dublin* is Opus's reading, his to correct |
+| Accent and region | refined, educated Irish; south Dublin | *Irish* and *posh* [record: his words]; *south Dublin* is Opus's reading, accepted with the sheet (his *"Approved"*, 10 December 2026) |
 | Register | a guide speaking to the reader | [record: the explainer bar's open point 1, his *"As recommended"*, 10 December 2026; where Sen narrates, the record speaks instead] |
 | Pace | unhurried | [offered: test 6's wording] |
 | Timbre | clear and warm | [offered: test 6's wording] |
@@ -211,9 +211,9 @@ A voice that passes his ear is entered in this table with the film, the take, th
 
 ---
 
-## Open choices for Dermot
+## Choices, settled as recommended
 
-Each has a recommendation and its basis. None is settled here.
+Each had a recommendation and its basis. All eight were settled as recommended by his *"Approved"*, 10 December 2026 (`origin: accepted`); the alternatives he was offered are kept under each. A take that fails his ear may reopen one.
 
 1. **Sen, Cael and Wyn: how many voices?**
    - (a) One voice for Sen Lovax, whoever fronts, with no audible difference.
