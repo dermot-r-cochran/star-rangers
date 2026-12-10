@@ -1,0 +1,3 @@
+### Added
+
+- **Medical Fabricator** (`src/glossary/medical-fabricator.md`, new; `src/lore/civilisation-comparison.md`; `story-bible/intake-2026-12-10-writing-instruments.md`, 2026-12-10, Opus). This is a new glossary entry, and one extending sentence. A medical fabricator is a built device that repairs most living tissue and corrects most genetic defects. Its ethical limits are repair not enhancement, consent, the body not the line, and the mind untouched. Its practical limits are that ageing is not undone, the dead are not raised, each is built for one people's biology, and none is microscopic. `origin: his` for the device. The limits are `origin: accepted`: he chose all the recommended options.
