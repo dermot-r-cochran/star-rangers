@@ -116,7 +116,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 102 | s12e02c02 | 2271 | 2.4 | it_is_not | #2572 |
 | 103 | s01e02c03 | 1097 | 2.4 | ly, not_open | reviewed — no change |
 | 104 | s04e02c01 | 2168 | 2.4 | ly, dash | #2576 |
-| 105 | s05e06c03 | 3649 | 2.3 | - | queued |
+| 105 | s05e06c03 | 3649 | 2.3 | - | #2577 |
 | 106 | s16e06c01 | 2637 | 2.3 | frag3 | queued |
 | 107 | s00e07c02 | 2503 | 2.3 | pair | queued |
 | 108 | s06e01c02 | 810 | 2.3 | ly | queued |
