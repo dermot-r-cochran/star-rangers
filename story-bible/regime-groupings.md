@@ -32,7 +32,7 @@ Point 10 is the one published hook for this note. *"Need not agree"* allows two 
 
 ### 1. None finer than the floor
 
-Conseleme's floor (`regime-design.md`) binds every regime: non-contradiction, singleness, soundness, permanence and a common core of connectives. That makes all regimes one group. On this candidate there is no other.
+Conseleme's floor (`regime-design.md`) binds every regime: non-contradiction, singleness, soundness, permanence, a common core of connectives and, since 10 December 2026, coherence. That makes all regimes one group. On this candidate there is no other.
 
 - It needs no new cosmology.
 - It matches point 9: the record reads a Metawright only in its work, and a regime's work shows its axioms and no affiliation.
@@ -56,7 +56,7 @@ Three things follow from the table.
 
 - **The classes cross.** This record's regime and the third share the two-valued logic, which the second lacks. The second and the third share potential infinity, which this record's lacks. This record's and the second share a number system with no improper numbers, which the third lacks. Each pair is joined by something the remaining regime does not have.
 - **So the classes are not descent.** Groups formed by descent nest: two members are either in the same branch or not. Three regimes in which each pair shares what the third lacks cannot be drawn as branches. The table is a classification by likeness and nothing more.
-- **All three count alike.** The floor contains no arithmetic, yet both designed regimes were given our finite counting. That is a stipulation made twice by design, and it is the only agreement among all three beyond the floor. Whether a regime could count differently and still pass the floor is not designed and not assumed.
+- **All three count alike.** The floor contains no arithmetic, yet both designed regimes were given our finite counting. That is a stipulation made twice by design, and it is the only agreement among all three beyond the floor. Whether a regime could count differently and still pass the floor is not designed and not assumed. *Answered 10 December 2026:* it could. The floor's point 6, coherence (his *"A, as recommended"*), requires only that any two complete countings of a collection match one to one. A regime may count differently provided no collection has two counts (`regime-design.md`, point 6). No such regime is designed.
 
 Canon permits this reading and no stronger one. Point 10 allows partial agreement. Nothing published says that agreement has a cause.
 
@@ -126,5 +126,5 @@ Each stands on the recommendation unless he overrules.
 
 - How many Metawrights there are. The record says only that they can be counted.
 - Whether two Metawrights could settle the very same axioms, and what would then distinguish their realms.
-- Whether a regime could differ from ours in finite counting and still pass the floor.
+- ~~Whether a regime could differ from ours in finite counting and still pass the floor.~~ Answered 10 December 2026 by the floor's point 6: it could, provided its counting is route-independent. No such regime is designed.
 - How the three regimes stand in the ordering by what each can describe.
