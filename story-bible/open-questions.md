@@ -9013,3 +9013,7 @@ Seven seeds for new characters (a navigator, a relay-station keeper, a broker an
 ## Quiet hours and the person with no answer — `ideas.md`, 9 December 2026 — RECORDED at his *"Yes"*; nothing drafted; RULED 9 December 2026 (*"Yes, merge it"*): kept as ideas only, a seed is chosen when Season 18 closes
 
 Five seeds (a transit-generation habit of counting worth by output, rest by order, play that is counted, a quiet deck kept by custom, talk that costs something), generalised from private material with every personal circumstance left out. **Open, not a decision until a chapter calls for one:** which seeds a season wants, and in whose viewpoint.
+
+## The Unfounded re-derived: no monsters, no emergent meta-dimensional beings — `intake-2026-12-10-unfounded-rederived.md`, 10 December 2026 — RULED by him (*"B, as recommended"*); four choices open (how the record withdraws the classification, Muffin's power draw, Muffin's origin, order of work); the rewrite not started
+
+The worklist is in the intake, in four phases: chapters in Seasons 1, 2 and 7; the Archive; the Codex and the Journal; the story bible.
