@@ -35,7 +35,7 @@ The Archive's own rule is that it does not name what it cannot support. We named
 
 ## 3. The cases, read again
 
-I took the four filings the classes rest on most heavily and read each against the full record that exists now.
+I took the four cases the classes rest on most heavily and read each against the full record that exists now.
 
 **The Marsh Causeway, 2826.** Filed as an Obliger anchored at a dryadic grove. The grove's root overlap was holding a fold of the boundary still, and the static fold pulled the substrate between drawing and activation, so each working failed and left residue for the next. That is a boundary effect and it is now on file as one. The loop around it was kept going by people. The survey office filed the drift as instrument fault. A Ranger filed the sayable version. A question went unasked, and the one witness who could have answered it was not asked. When the fold was released, its signature left the sector with it, and nothing else had been there to leave. Aldera's log had already established *no presence in the causeway sector*, and held it back because nobody had asked her. She was right, and the filing was made without her.
 
