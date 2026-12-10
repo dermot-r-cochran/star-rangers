@@ -35,9 +35,9 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
 <ul>
   <li>
     <strong>A thread is a storyline.</strong> It is a set of whole seasons that read as one
-    story, and every season belongs to exactly one thread. Eight are registered — the
+    story, and every season belongs to exactly one thread. Nine are registered — the
     Founding Era, Tissadelle Shepherd's Arc, Undercover Pets, Orbital Five-O, Young Star
-    Rangers, Below the Roof, The Infinite Castle and the Timeless Library, and Church Space — and the <a href="/star-rangers/threads/">Threads</a> page
+    Rangers, Below the Roof, The Infinite Castle and the Timeless Library, The Quiet Houses, and Church Space — and the <a href="/star-rangers/threads/">Threads</a> page
     lists the ones the address you are on can see.
   </li>
   <li>

@@ -82,7 +82,7 @@ eleventyComputed:
 </section>
 {% endfor %}
 {% else %}
-<p class="page-intro">No locations mapped yet.</p>
+<p class="page-intro">This edition doesn't carry the location entries the Atlas maps.</p>
 {% endif %}
 
 <p class="page-intro">
