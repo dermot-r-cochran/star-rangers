@@ -4,7 +4,7 @@ title: "Environmental Technology Design: Biosphere, Station, and Ritual Space"
 category: "Technology"
 tags: [technology, environment, aesthetics, biosphere, station, elvira, ritual, design]
 description: "How technology reads differently across three recurring settings — biosphere planets, remote stations, and the ritual chamber a Codex chronicle describes, where every object is placed by hand."
-plain: "Technology reads differently in three kinds of place. On biosphere worlds it recedes into the organic setting, so subtly a visitor might miss it. On remote stations it declares itself — decking, recyclers, drones on patrol — because survival depends on systems being visible and maintained. A Codex chronicle of Dún Rí sets a third between them: the chamber where Elvira performs her ritual, with incense rising from a bronze jaguar. Across all three the AI is everywhere and announces almost none of it: lawful systems are the building itself, given a body only when the work needs one, and a drone only for good reason."
+plain: "Technology reads differently in three kinds of place. On biosphere worlds it recedes into the organic setting, so subtly a visitor might miss it. On remote stations it declares itself — decking, recyclers, drones on patrol — because survival depends on systems being visible and maintained. A Codex chronicle of Dún Rí sets a third between them: the chamber where Elvira performs her ritual, with incense rising from a bronze jaguar. Across all three the AI is everywhere and announces almost none of it: lawful systems are the building itself, given a body only when the work needs one, and a drone only for good reason. Displays everywhere are matte, unlit sheets read like books, there are no holograms, and places look old-fashioned because quiet technology does not change their shape."
 known: common
 known_note: "How these places look is everyday knowledge to the people in them; the chamber at Dún Rí is known from a Codex chronicle."
 image: "environmental-technology-design.jpg"
@@ -39,7 +39,7 @@ This is not concealment. Every one of these systems will identify itself plainly
 
 **Banks of screens — refused as an anachronism.** The rectangular glowing panel, in ranks along a wall or arrayed around an operator's head, is the twentieth century's idea of what a control room looks like, and this record is eleven hundred years past it. **Displays here have moved well beyond the VDU.** There are no monitor arrays, no bezels, no wall of flickering readouts, and no operator lit blue from below by the screen they are staring into.
 
-**Holograms are refused with them**, on two grounds that happen to agree. The first is physical: an image standing in mid-air has to be light scattered from something, and air is not something. Every version of the trope quietly assumes a medium that is never specified: a haze that is always exactly dense enough to catch a picture and never dense enough to be breathed, lit from no direction, casting nothing. The second is that **nothing here needs one.** A projected figure does no work a still sheet cannot do better, and it costs the scene its quiet. So there are no projected figures, no volumetric charts turning above a table, no blue schematics hanging in a room, and no message delivered by a flickering knee-high person.
+**Holograms are refused with them**, on two grounds that happen to agree. The first is physical: an image standing in mid-air has to be light scattered from something, and air is not something. Every account of one quietly assumes a medium that is never specified: a haze that is always exactly dense enough to catch a picture and never dense enough to be breathed, lit from no direction, casting nothing. The second is that **nothing here needs one.** A projected figure does no work a still sheet cannot do better, and it costs the room its quiet. So there are no projected figures, no volumetric charts turning above a table, no blue schematics hanging in a room, and no message delivered by a flickering knee-high person.
 
 What replaced the screen went quiet instead. **A display in this era is a matte, still, unlit object**: a thin rigid sheet or a bound set of them, read by whatever light is already in the room, the way a page is read. It holds its content without consuming power to do so, changes it without announcing the change, and looks, when it is not being used, like nothing at all. It has no glow, no bezel, no frame, no visible edge to its picture, and no colour it did not need. A Ranger carrying one is carrying something the size and weight of a slim book. Frequently it *is* bound like a book, because the form turned out to be right the first time and nothing since has improved on holding a stack of leaves and turning them.
 
@@ -47,7 +47,7 @@ What replaced the screen went quiet instead. **A display in this era is a matte,
 
 Three consequences worth keeping straight.
 
-**Nobody's face is ever lit by what they are reading.** There is no under-lit blue glow, no screen-wash across a jawline in a dark room. If a scene has a person and a display in it, the light is coming from a lamp, a window, or the sun, always.
+**Nobody's face is ever lit by what they are reading.** There is no under-lit blue glow, no screen-wash across a jawline in a dark room. Wherever a person and a display are together, the light is coming from a lamp, a window, or the sun, always.
 
 **Light is not a display.** A room that needs illuminating gets it from fixtures, not from instruments. But the fixtures are not exempt from the century either. Light here is **recessed and diffuse**: it arrives from a concealed source, spread soft across a room or pooled gently on a working surface, with no visible fitting and no bulb anywhere to be seen. Most rooms simply have light in them the way they have air. The sprung, jointed, domed desk lamp is as much a period object as a wall of dials, and reads as one.
 
@@ -55,7 +55,7 @@ Three consequences worth keeping straight.
 
 ## Why So Much of This Record Looks Old
 
-That last resemblance is not confined to a desk. It is the reason whole worlds in this record look the way they do, and it is the single most useful thing to understand about the setting's surfaces.
+That last resemblance is not confined to a desk. It is the reason whole worlds in this record look the way they do, and it is the single most useful thing to understand about the record's surfaces.
 
 **Technology that does not announce itself does not reshape what a place looks like.** A civilisation whose displays are matte sheets, whose insignia is a seated tab, whose power plant is a grey box on a concrete pad and whose network is simply present has no reason to look futuristic, because none of it is competing for attention. Strip out the glowing rectangles, the projected light and the machines that need to be seen working, and what is left is a settlement shaped by weather, land, materials to hand, and what people actually like living in.
 

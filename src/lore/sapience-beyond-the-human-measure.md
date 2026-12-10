@@ -12,7 +12,7 @@ image_alt: "Designed cover for Sapience Beyond the Human Measure: three nested a
 
 The record recognises minds. It declines to define them, and the two facts are stated together because the second is what keeps the first honest.
 
-Everything the record holds about sapience in general is already on file at its own tiers: [that mind is a permitted kind of thing at all, independent of what carries it, and that no template anywhere specifies a shape for the carrier](/star-rangers/lore/cross-biosphere-taxonomy/). What this page adds is the operational half: what the Corps and the Concord actually do with a question of the form *is this a person?* The first thing they do is refuse a checklist. Not out of modesty. Out of the [documented failure mode](/star-rangers/story-engine/what-the-record-refuses/): a definition of sapience written by one species is an instrument, and an instrument answers the question it was built from. Every criterion humans have ever proposed turns out, on inspection, to be a human trait promoted to a law — the observer's own shape, mistaken for the thing observed. The record keeps the list of these, deliberately, as the page's working content.
+Everything the record holds about sapience in general is already on file at its own tiers: [that mind is a permitted kind of thing at all, independent of what carries it, and that no template anywhere specifies a shape for the carrier](/star-rangers/lore/cross-biosphere-taxonomy/). What this page adds is the operational half: what the Corps and the Concord actually do with a question of the form *is this a person?* The first thing they do is refuse a checklist. Not out of modesty. Out of the [documented failure mode](/star-rangers/lore/civilisation-comparison/#no-ladder-between-peoples): a definition of sapience written by one species is an instrument, and an instrument answers the question it was built from. Every criterion humans have ever proposed turns out, on inspection, to be a human trait promoted to a law — the observer's own shape, mistaken for the thing observed. The record keeps the list of these, deliberately, as the page's working content.
 
 ## The Markers That Do Not Settle It
 
@@ -28,7 +28,7 @@ Each of the following has been proposed, somewhere in the record's history, as *
 
 **A familiar tempo.** A [cold chemistry runs deliberate](/star-rangers/lore/ilveth/); a [light-limited metabolism cannot force an afternoon](/star-rangers/lore/verdani/); a people may deliberate across seasons and answer once. Speed of response measures metabolism. It was never measuring thought.
 
-**Our kind of cleverness.** Symbolic abstraction, formal mathematics, cumulative external record — these are things humans are good at, and [the record refuses the ladder that would make anyone's strengths the scale](/star-rangers/story-engine/what-the-record-refuses/). A mind may hold, as ordinary competence, capacities no human approaches, while lacking the ones a human test would examine first. Capability is a shape. So is mind.
+**Our kind of cleverness.** Symbolic abstraction, formal mathematics, cumulative external record — these are things humans are good at, and [the record refuses the ladder that would make anyone's strengths the scale](/star-rangers/lore/civilisation-comparison/#no-ladder-between-peoples). A mind may hold, as ordinary competence, capacities no human approaches, while lacking the ones a human test would examine first. Capability is a shape. So is mind.
 
 ## What the Record Does Instead
 

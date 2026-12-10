@@ -52,3 +52,17 @@ The page speaks out of character. It opens *"This is hard science fiction with o
   - The page's image, `src/images/lore/what-the-record-refuses.jpg`, now shows on no page. Its church-space plate was withdrawn, because plates show lore, character and codex pages only.
 - Eight `related:` entries named the page by title, and no longer resolve. Each was dropped, or replaced by the page that holds the fact: Plainmark to Xenolinguistics, Virtual Reality to Performers and Generated Work. That includes four Season 4 chapters (s04e00c02, s04e02c01, s04e03c02, s04e06c01).
 - Living docs updated: `CLAUDE.md` (three places), the `scripts/set-readouts.py` comment, and the living story-bible briefs (the species, contact, language, starship and civilian-dress design docs, `sentience-and-sapience-grades.md`, `story-bible-summary.md`, `images.md`); `starship-design.md`'s *Technology does not announce itself* now cites Environmental Technology and Design. Dated story-bible and changelog files keep the old path as written.
+
+## His ruling on the open points, verbatim
+
+3. *"Approved as recommended"*, answering the eight points in PR #2588's body. **origin: accepted.** #2588 merged, and a follow-up PR carried out points 1 to 7:
+   - the ladder block and the feed moved to Civilisation Comparison;
+   - the interfertile paragraph moved to Krenyi;
+   - the force field moved to the Safety Corps;
+   - out-of-world phrases in the moved text were trimmed;
+   - the Archive and Membrane Shadows clarifications were made;
+   - the sealed-store picture now sits inline in *No Ladder Between Peoples*;
+   - the plain lines were extended;
+   - two Season 4 chapters list Environmental Technology Design.
+
+   The psionics distinctions, the full empathy definition, the inner-world paragraph and the humanoid-frame refinements stay on the Story Engine page, as recommended. The 48 in-world files that still link there mostly cite it as a whole, in *See also*.

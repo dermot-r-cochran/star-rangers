@@ -70,6 +70,10 @@ The Safety Corps' mandate covers four domains.
 
 **Incident investigation.** When an operational incident occurs (equipment failure, boundary-zone exceedance, life-support anomaly, fold-transit deviation), the Safety Corps has independent authority to investigate. Its findings are not subject to review by Star Rangers command before publication. This independence is considered non-negotiable. The institutional memory of what happens to safety culture when investigation findings can be amended by the people being investigated is long.
 
+### No Barrier but Matter
+
+Nothing in this record projects an immaterial barrier: no deflector screens, no shimmering domes, no shield percentages ticking down on a bridge display. Protection is matter and procedure: hull plate, rock, distance, [certification](/star-rangers/lore/fold-transit-catastrophic-failure/), and evacuation. And where the record says a launch site has *shields*, it means structures: mass, bolted down. The only barrier-like things in the cosmos are the [membranes and Intervals](/star-rangers/lore/concordant-membranes/) themselves, which are geography, not equipment, and answer to nobody's console. When something must be kept safe here, someone has to put real matter between it and the danger, or move it, or write the regulation that stops the danger being built. That is how the [Safety Corps](/star-rangers/lore/star-rangers-safety-corps/) actually spends its centuries.
+
 ## Branches and Their Subdivisions
 
 The Corps is organised by hazard, not by function. Its major divisions are **branches**, each holding a domain whose failures have their own physics. **Boundary Safety**, **Fold Transit Safety** and **AI Safety** are the three largest, and none could be run by people trained for either of the others. An interface that shifts class, an aperture that destabilises and a mind that was never lawfully commissioned are all certification failures, and the resemblance ends at the word.
