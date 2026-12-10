@@ -5,7 +5,7 @@ irish: "Na Comaoineoirí"
 irish_gloss: "those who lay a favour on you, from cuir comaoin ar, to put someone under an obligation"
 id: obligers
 image: "glossary/obligers.jpg"
-image_alt: "Designed emblem card on a dark violet-black ground: the category Entities in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Obligers in pale serif capitals, with the line “Feed on ambiguity, desire loops, and social debt”"
+image_alt: "Designed emblem card on a dark violet-black ground: the category Misconception in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Obligers in pale serif capitals, with the line “A class the Survey Archive has withdrawn”"
 category: "Misconception"
 short: "A withdrawn Survey Archive classification: sapient meta-dimensional predators once said to feed on ambiguity, desire loops and social debt. No instrument ever registered one, and the Archive withdrew the class in 2832 UCSD."
 plain: "Obligers were a kind of being the Survey Archive once believed in. People thought they fed on unfinished business and favours nobody had settled. The Archive found that nothing like that had ever been measured, and that people and boundary physics explained every case. So it took the name off its list of beings. Unfinished business and unpaid favours are still real, but people keep them going, and nothing feeds on them."

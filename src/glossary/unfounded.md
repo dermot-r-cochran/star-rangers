@@ -5,7 +5,7 @@ irish: "Na Neamhbhunaithe"
 irish_gloss: "the unfounded, those without a foundation"
 id: unfounded
 image: "glossary/unfounded.jpg"
-image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Unfounded in pale serif capitals, with the line “Underwritten by no origin condition”"
+image_alt: "Designed emblem card on a deep violet-navy ground: the category Misconception in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Unfounded in pale serif capitals, with the line “A class the Survey Archive has withdrawn”"
 category: "Misconception"
 short: "A withdrawn Survey Archive term for a supposed class of predatory pattern-beings with no origin, among them Overbearers, Threnes, Beautiful Monsters and cute predators. No instrument ever registered one, and the Archive withdrew the class in 2832 UCSD."
 plain: "The Unfounded was the Survey Archive's old name for beings it once believed reached into our universe and fed on people's feelings. The Archive found that none had ever been measured, and that people and boundary physics explained every case. So it took the name off its list of beings. The unkind patterns the name described are still real, but people keep them going, and nothing feeds on them."

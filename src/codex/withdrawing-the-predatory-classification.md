@@ -7,6 +7,8 @@ tags: [syra, survey-archive, boundary, threshold-station, meta-dimensional, clas
 description: "Syra's working paper of 2832 UCSD, which withdrew the Survey Archive's classes of sapient monsters and non-sapient incursives: no instrument had ever registered one, and when the filed cases were read again, people and physics accounted for all of them."
 author: "Syra, Boundary Analyst, Threshold Station survey team"
 institution: "Survey Archive, Threshold Station"
+image: "withdrawing-the-predatory-classification.jpg"
+image_alt: "Designed codex title card in the house navy palette, with pale blue accents and a mark of three level lines: the category line Working Papers, ruled lines, and the title On Withdrawing the Predatory-Entity Classification above the line Survey Archive, Threshold Station and the name Syra, Boundary Analyst."
 location: "Survey Archive, Threshold Station — filed through the Verification Desk, 2832 UCSD"
 ---
 
