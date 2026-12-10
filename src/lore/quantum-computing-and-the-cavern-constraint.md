@@ -9,7 +9,7 @@ image_alt: "A sealed rock cavern lined smooth and pale, a tall cylindrical cryos
 plain: "A quantum computer is a special machine that is very fast at a few hard problems. Here they only work well when built deep underground, in sealed caves far from the 'thin places' where universes touch, because the tiniest disturbance ruins them — and near those thin places the disturbance is far from tiny. They are fast, not magic: some people imagine a quantum computer borrows other timelines to do its work, but in this cosmos there are no other timelines to borrow, so a quantum computer can never read the future or reach across worlds. Ordinary computers and the everyday machine minds run on normal hardware and need no cave."
 known: specialist
 related:
-  - "Physics Comparison: Real Cosmos vs. The Fictional Cosmos"
+  - "Physics Comparison: Old Earth's Science and the Record"
   - "Universe Overlap and Folding"
   - "The AI Safety Kernel"
 ---
@@ -53,7 +53,7 @@ The technology is fast, not oracular. It does not read the future, cannot brute-
 
 ## See Also
 
-- [Physics Comparison: Real Cosmos vs. The Fictional Cosmos](/star-rangers/lore/physics-comparison/) — the base quantum layer and the "no time travel" causality rule this entry builds on
+- [Physics Comparison: Old Earth's Science and the Record](/star-rangers/lore/physics-comparison/) — the base quantum layer and the "no time travel" causality rule this entry builds on
 - [A Generalisation of Quantum Mechanics](/star-rangers/lore/generalised-quantum-mechanics/) — the kernel/extension frame in which both decoherence channels are one theory's predictions
 - [Universe Overlap and Folding](/star-rangers/lore/universe-overlap-and-folding/) — the boundary-zone turbulence that supplies the second decoherence channel, and the multiverse that is not a set of timelines
 - [Quantum-Space Harmonics](/star-rangers/lore/quantum-space-harmonics/) — the fold medium the name is often confused with

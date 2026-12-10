@@ -97,7 +97,7 @@ And the record keeps its questions open where they are open. Whether [a boundary
 - [Cross-Biosphere Taxonomy: Frames and Lineages](/star-rangers/lore/cross-biosphere-taxonomy/) — abstract sapience as a formtype, and why no template specifies a carrier
 - [Sapience Beyond the Human Measure](/star-rangers/lore/sapience-beyond-the-human-measure/) — the checklist refused, a familiar substrate among the markers that do not settle it
 - [The Five Layers of Reality](/star-rangers/lore/five-layers/) — a mind as particular and entry, and what the Conceptual layer keeps
-- [Physics Comparison: Real Cosmos vs. The Fictional Cosmos](/star-rangers/lore/physics-comparison/) — consciousness as emergent plus lawful Etheric coupling
+- [Physics Comparison: Old Earth's Science and the Record](/star-rangers/lore/physics-comparison/) — consciousness as emergent plus lawful Etheric coupling
 - [Embodied Cognition](/star-rangers/lore/embodied-cognition/) — a world model paid for against consequence, and one accepted on report
 - [Plural Minds](/star-rangers/glossary/plural-minds/) — one carrier, more than one person
 - [The Shape of a Life](/star-rangers/lore/the-shape-of-a-life/) — persons counted otherwise

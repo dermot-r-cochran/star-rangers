@@ -41,6 +41,6 @@ Filed per [The Scope of Physical Law](/star-rangers/lore/the-scope-of-physical-l
 ## See Also
 
 - [Concordant Membranes and Intermembrane Bleed](/star-rangers/lore/concordant-membranes/) — the carrier band, and what instruments read of it
-- [Physics Comparison: Real Cosmos vs. The Fictional Cosmos](/star-rangers/lore/physics-comparison/) — lawful Etheric coupling of minds, and meaning-field pressure on dreaming states
+- [Physics Comparison: Old Earth's Science and the Record](/star-rangers/lore/physics-comparison/) — lawful Etheric coupling of minds, and meaning-field pressure on dreaming states
 - [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/) — for anything in a dream that engages
 - [Saint Aoife](/star-rangers/lore/saint-aoife/) — the record's discipline about visions it cannot classify
