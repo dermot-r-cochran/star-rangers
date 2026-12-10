@@ -1,0 +1,3 @@
+### Changed
+
+- **The tapers at Dock Seven are a boundary phenomenon, not fauna** (`src/seasons/s05/e06/s05e06c03.md`, 2026-12-10, Fable; the Season 5 step of `story-bible/intake-2026-12-10-unfounded-rederived.md`). **origin: accepted** (his *"A, as recommended"*, 10 December 2026). The tapers are glowing knots the flexure off Threshold Station throws off: described, measured and classed, and not alive. The *Class III* filing, *non-sapient* and *the animals* are gone from the prose, and the `canon_facts` entry now commits to the phenomenon reading. The hazard, the rendering loop, the held aperture and Shepherd's log line stand. Ids, date and `comment_id` are unchanged.
