@@ -28,7 +28,7 @@ The share is a share of a fixed list of eight observed capabilities, so the thre
 
 ## The reading that makes the grades fit the record (settled, his to overrule)
 
-`src/lore/what-the-record-refuses.md` says minds are not ranked. Sapience is *"an observed capability and never as a rank"*, and the Frontier Transformation Protocols' sapience clause is *"a threshold that protects, not a grade"*. So the grades are read this way:
+`src/story-engine/what-the-record-refuses.md` says minds are not ranked. Sapience is *"an observed capability and never as a rank"*, and the Frontier Transformation Protocols' sapience clause is *"a threshold that protects, not a grade"*. So the grades are read this way:
 
 1. **They count columns, not height.** The eight columns below are separate capabilities, taken in any order. Two kinds at the same grade may show entirely different columns, because capability is a shape, not a height. Nothing in a grade implies an order in which minds acquire capabilities.
 2. **They measure what the record has observed.** The Frontier Transformation Protocols page says surveys get sapience wrong. A low grade can mean a kind is under-measured, not that its mind is less. Every grade is the observer's trust, built from partial evidence and never finished, which is the truth-and-trust theme applied to minds.
@@ -120,7 +120,7 @@ His words, 7 December 2026, verbatim: *"super- or hyper- sentience or sapience i
 
 The grades stop at the sapience line by design (reading 3), and no prefix is defined above it (settled on the recommendation, his to overrule). Three reasons, each already in the record:
 
-- **It would rank persons.** A super- or hyper- grade would place one person above another, which `src/lore/what-the-record-refuses.md` forbids: sapience is *"an observed capability and never as a rank"*.
+- **It would rank persons.** A super- or hyper- grade would place one person above another, which `src/story-engine/what-the-record-refuses.md` forbids: sapience is *"an observed capability and never as a rank"*.
 - **A measurer cannot see past itself.** Every test of a mind measures how much the mind resembles the test's writers (`src/lore/sapience-beyond-the-human-measure.md`). A mind beyond its observer would read as under-measured, a low or puzzling result, never as a high one. So such a grade could not be reliably observed even if it were wanted.
 - **Nothing in the record is unbounded.** No character is all-knowing, omnipresent or all-powerful, and no made mind reaches cosmic power (`CLAUDE.md`, rulings of 11 October and 15 November 2026). Where the record does grade beings beyond the human, the Celestials and the Levrils, each ranked within its own stratum (`src/lore/cosmic-cascade.md`, *Ranked within, and flat within*), it grades Cascade standing, never the size of a mind. A Levril's limit is *"one of permission, not power"* (`src/lore/levrils.md`).
 

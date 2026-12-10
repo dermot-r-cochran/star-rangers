@@ -404,7 +404,7 @@ distinct histories, rather than five body plans with the same story attached.
   fluids lying stably on one another**, which is why its people's specialism is
   *fluid-boundary anomalies*, a phrase that means almost nothing on a
   single-ocean world. Now a standing refusal on
-  `src/lore/what-the-record-refuses.md`.
+  `src/story-engine/what-the-record-refuses.md`.
 - **The allegory.** A species designed as a metaphor for a human subgroup
   or country — the Star Trek pattern, rejected by Dermot outright
   (29 August 2026, verbatim in `intake-2026-08-29.md`; theme note in
