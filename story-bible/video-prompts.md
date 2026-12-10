@@ -815,6 +815,74 @@ with the drum, the drum's ends morph, or anything on the hull glows.
 
 None has the title treatment or a score yet, and none has had its sound passed.
 
+## Explainers: a proposed bar, 10 December 2026
+
+**Proposed, not ruled.** Dermot asked for *"Explainer videos"* on 10 December 2026, and then *"Yes, draft them"* for this bar and a first brief. Until now the record had no category and no bar for them. Like the trailer bar, every test below comes from what the record already says, and each one names its source. He decides whether the bar stands. The questions it leaves open are in `open-questions.md`, under *Explainer videos*.
+
+**What an explainer is.** An explainer answers one question a reader might ask of one page, in that page's own words. It is the page's *In short* box, read aloud over pictures. That makes it different from the two kinds of film the record already has:
+
+- **A film** (the Director briefs, the chapter clips) is footage recorded inside the world. Its camera is a witness, and nobody explains anything.
+- **A trailer** is a promise about a thread (*Trailers: the bar*, above).
+- **An explainer** speaks to the reader from outside the story, the way the `plain:` line already does (*"Time in this story is ordinary…"*). It is a guide, and it says so. *The camera is a witness* still governs every generated frame inside an explainer. Only the voice stands outside the story, and it stands where the *In short* box already stands. Whether one voice reading a page *"sounds like the record or like a guide"* was left open by D7's rethink. For an explainer, the answer is a guide, on purpose.
+
+**The tests.** An explainer is filed only when it passes all seven.
+
+1. **One page is its text.** Every spoken sentence is a sentence of one named page, from its `plain:` line or its body, word for word, and each is said once. Whole sentences may be dropped to shorten it. None may be added or reworded, because a new sentence is prose, and prose is Fable's or his (`CLAUDE.md`, *Which model does which work*). This is the trailer bar's first test, made strict: what a reader hears is what a reader finds on the page. Its source is also *The Up-People's First Stone*, which he said *"fit the text as well as being watchable"* (19 November 2026), and whose narration came mostly from the chapter's own words.
+2. **Pictures already filed come first.** These are the page's own image and the images of the pages it links to under *See also*. A generated clip may be added only under *What governs*: the camera rule, light that has a source in the scene, and no text in frame. Nothing is generated for an explainer that a filed picture already shows. A diagram is never generated.
+3. **No number is drawn by a generator.** A number the page turns on is spoken. It is shown on screen only where it must be seen, and then it is set by script (`scripts/set-readouts.py`), as in D7's rethink under *The digits*.
+4. **No title card and no theme.** The late note and the closing title were chosen *"for trailers only"* (`music-prompts.md`, *A theme and title for the trailers*, 6 November 2026). The page's own heading names the explainer.
+5. **No music under the voice.** The sound is the voice, and the room tone of any clip, moved and not replaced, as in D7's rethink under *The voice*. A score under speech competes with the words, as a loop under someone reading *"must not compete with the prose"* (*What governs*, *The target, and the new word*, above). Silence between sentences is part of the cut.
+6. **One voice, and a subtitle track that matches it.** All the sentences are taken from one voice, and laid in the cut. A WebVTT track carries them word for word, as `the-character-of-the-light.en.vtt` does. Whether the voice is right is for his ear, and so is the whole of the sound (trailer test 4).
+7. **The judging lines are written before anything is made, and one of them is about understanding.** Every brief ends with the line *someone who has not read the page can say afterwards …*, completed with the answer to the question the explainer set. That line is D7's line for *watchable*, turned to an explainer's job.
+
+**Offered, not bound** (the 7 November rule, *A brief binds canon; the rest is offered*): the length (about a minute, never longer than the page takes to skim), the order of the pictures, any slow move across a still, and where on the page the explainer sits. Until he rules on placement, it sits under the page's opening paragraph, embedded the way the lore clips are (`src/lore/the-honest-dark.md`), and its caption says what it is. Public text never names him.
+
+**What an explainer is not.** It is not a film of the page's subject. A forty-seconds explainer, for example, would duplicate D7's rethink, which he ruled on 19 November (*Lúnasa*, behind one proof shot) and which already speaks three sentences of `lunasa.md`. So the first explainer is taken from a page that has no film.
+
+## E1. *How the date is kept*, written 10 December 2026, before anything is generated
+
+**Status: a draft brief under the proposed bar above.** Nothing has been generated. It waits on his word on the bar.
+
+**The page.** `src/lore/universal-cosmic-stardate.md`, *Universal Concord Standard Date*. It is `known: common`, so its subject is one every reader meets: every date on the site is written in UCSD. It has no film. Its filed image and the filed image of the page it sends readers to for couriers, `timekeeping-and-the-common-record.md`, between them show both halves of its `plain:` line.
+
+**The question.** *What is the date in this story, and who keeps it?*
+
+**The voice.** The `plain:` line, four sentences, each said once in this order. *200* is spoken as *two hundred* and never shown.
+
+| # | The words | Over |
+|---|---|---|
+| 1 | *Time in this story is ordinary: one real timeline, running one way, no branches.* | Still A |
+| 2 | *The date system is just very careful measurement of it.* | Still A |
+| 3 | *The year count continues old Earth's with 200 added.* | Still A |
+| 4 | *There is no single master clock — many well-kept clocks are compared, corrected, and averaged after the fact, and couriers physically carry time between places because no signal travels faster than a ship.* | Still A to the comma after *after the fact*, then Still B |
+
+**The pictures.** Two filed stills, and nothing generated in the first cut.
+
+- **Still A:** `src/images/lore/universal-cosmic-stardate.jpg`, six identical sealed housings in a pale room, each with a faint violet glow. It is the ensemble the page describes, with no master among them.
+- **Still B:** `src/images/lore/timekeeping-and-the-common-record.jpg`, the sealed capsule in its cradle on a ship's bench. It is time being carried.
+- **Offered:** a slow move across Still A, held still for sentence 3, and a cut to Still B on the word *couriers*. About a second of silence before sentence 1, between sentences, and after the last, ending on Still B. About fifty to seventy seconds in all.
+
+**A second cut, offered only if he wants motion.** One ten-second clip animated from Still A, with its prompt kept here before it is run: the six violet glows come up and fade, each in its own time and none in step, and nothing else moves. It would replace Still A under sentence 4's first half. Its judging lines would be those below, and also: a housing moves, a seventh appears, a glow becomes a beam or lights the room, a person or a display appears.
+
+**The judging lines, written first.** The explainer fails if any one of these is true.
+
+1. A word is added, changed, dropped from within a sentence, or said twice, or the sentences come in more than one voice.
+2. A sentence is laid over the wrong picture: *couriers* is heard before Still B is on screen, or Still B is on screen before sentence 4.
+3. Anything is written on screen: a caption burned in, a title card, the number 200.
+4. Music or any sound but the voice is heard (the second cut may keep its clip's room tone).
+5. The subtitle track differs from the voice by a word.
+
+And the line for understanding: **someone who has not read the page can say afterwards that there is one timeline, that the year is old Earth's with two hundred added, that no single clock keeps the date, and that time is carried between places by couriers.**
+
+**Making it.** The stills are filed, so the first cut needs only the voice, and its source is the one thing still open (`open-questions.md`, *Explainer videos*, point 3). Then the cut and the subtitle track are made by script. It is a desktop step on Opus.
+
+**Versions.**
+
+| Cut | Date | Voice | Verdict | Used |
+|---|---|---|---|---|
+
+Nothing has been made.
+
 ## Director briefs, written 29 October 2026, before anything is generated
 
 Dermot's request, verbatim: *"ask Fable to prepare some video prompts for

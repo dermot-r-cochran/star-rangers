@@ -9029,3 +9029,12 @@ Five seeds (a transit-generation habit of counting worth by output, rest by orde
 ## The Unfounded re-derived: no monsters, no emergent meta-dimensional beings — `intake-2026-12-10-unfounded-rederived.md`, 10 December 2026 — RULED by him (*"B, as recommended"*); four choices RULED the same day, all as recommended (*"All as recommended"*): withdrawn in-story as a classification, Muffin's power draw left uncaused, Muffin an uncertified animal of unknown origin, one season at a time from Season 1; the rewrite not started
 
 The worklist is in the intake, in four phases: chapters in Seasons 1, 2 and 7; the Archive; the Codex and the Journal; the story bible.
+
+## Explainer videos — `video-prompts.md`, *Explainers: a proposed bar* and *E1*, 10 December 2026 — DRAFTED by Opus at his *"Yes, draft them"*; four points open, his
+
+Dermot, verbatim, 10 December 2026: *"Explainer videos"*, then *"Yes, draft them"*. The bar and the first brief are in `video-prompts.md`. Nothing has been generated.
+
+1. **Does the bar stand as drafted?** *Recommended: yes.* Basis: each of its seven tests restates something already in the record (the trailer bar, D7's rethink, the 7 November rule, the trailer-only theme), and it adds one new idea. That idea is that the explainer's voice is a guide's, not a witness's, standing where the *In short* box already stands.
+2. **Is D7 (*Lúnasa*, rethought) an explainer?** *Recommended: no, it stays a film.* Basis: it has an officer, a staged hour and forty seconds waited out in running time. It is footage inside the world that happens to speak three of the page's sentences. Calling it an explainer would bend the bar to fit it. A forty-seconds explainer, if one is ever wanted, comes after D7 has been seen.
+3. **Where does the voice come from?** *Recommended: Grok Imagine's voice, taken from one clip, as D7's rethink plans, and judged by his ear.* Basis: it is the only voice the record has tried. It read the Up-People's narration, which he passed, and its pace is measured: about eight seconds to a sentence. The risk is that it rewords a sentence, and judging line 1 catches that. Any other source, such as a text-to-speech engine, has not been tried here and would need a check of its terms before use.
+4. **Where does an explainer sit on its page?** *Recommended, until he rules: under the page's opening paragraph, embedded as the lore clips are.* Basis: it needs no engine change. A front-matter field that places it beside the *In short* box would be engine work, worth doing only once there are several explainers.
