@@ -118,7 +118,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 104 | s04e02c01 | 2168 | 2.4 | ly, dash | #2576 |
 | 105 | s05e06c03 | 3649 | 2.3 | - | #2577 |
 | 106 | s16e06c01 | 2637 | 2.3 | frag3 | reviewed — no change |
-| 107 | s00e07c02 | 2503 | 2.3 | pair | queued |
+| 107 | s00e07c02 | 2503 | 2.3 | pair | reviewed — no change |
 | 108 | s06e01c02 | 810 | 2.3 | ly | queued |
 | 109 | s09e03c01 | 1898 | 2.2 | it_is_not | queued |
 | 110 | s07e03c01 | 2007 | 2.2 | pair | queued |
