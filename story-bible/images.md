@@ -16357,3 +16357,21 @@ None holds the pull request, which changes nothing a reader sees. Stage 2 draws 
 4. Check `lib/locked-pages.json` before each edit. None of the three pages was locked on 7 December 2026.
 
 **Counter-critic (Opus, 7 December 2026), run on this section's proposals before it landed:** 1 improvement landed (the standing rule in *Conventions*); 4 changes withheld from settlement, of which the Five Layers header, the Five Layers figure and the *Dreams* picture are put to him above and the card's device is left to stage 2; 0 regressions dropped. It found that the galaxy was his own choice of July 2026, which the first draft of this section had called settled by rule, and every quotation here was checked against its page.
+
+### 123. Emblem cards for the three pages split from The Cosmic Cascade (drawn 10 December 2026, Opus)
+
+**Why.** The Cosmic Cascade's sections *Past, Present, and Future*, *The Subtle Influence* and *Translation* moved word for word to their own lore pages on 10 December 2026, at Dermot's ask to subdivide the page. Each new page needs a picture, and like the parent each subject is one nothing may stand in for, so each takes an emblem card in the Cosmology palette (§ 81), not a picture. Each epithet is in its page word for word, capital aside.
+
+```powershell
+.\scripts\make-emblem-card.ps1 -Page src\lore\past-present-and-future.md -Device sundial -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'The future is open'
+.\scripts\make-emblem-card.ps1 -Page src\lore\the-subtle-influence.md -Device rings -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'An influence without an interruption'
+.\scripts\make-emblem-card.ps1 -Page src\lore\kiemeic-translation.md -Device triad -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'Invisible by nature'
+```
+
+| Page | Device, and why |
+|---|---|
+| Past, Present, and Future | sundial: time, as on *Creative Entropy Framework* and *Threnos-Ω* |
+| The Subtle Influence | rings: the plainest device, for a subject the page says leaves *"nothing a Survey record can point to"* |
+| Kiemeic Translation | triad: the page keeps three files apart (conservation, translation, the general resurrection) |
+
+Status: FILED, `src/images/lore/past-present-and-future.jpg`, `the-subtle-influence.jpg`, `kiemeic-translation.jpg`.
