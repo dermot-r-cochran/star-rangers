@@ -4888,7 +4888,7 @@ and rescue.
 
 ## A people who change bodies (working heading; no name yet) — a life from the slope (10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
 
-**Status: proposed; three choices ruled (A, B and C) and one provisional (D), 10 December 2026.** `origin: his` for the direction quoted in
+**Status: proposed; four choices ruled (A, B, C and D), 10 December 2026; E and F open.** `origin: his` for the direction quoted in
 the heading, which is the whole of what he has said. `origin: extension` for
 everything else below: it extends that direction under this file's own method
 (*The questions that actually decide a body*, the world first) and the
@@ -5233,7 +5233,7 @@ allegories of the theme, and no page should say they are.
 - **The wise old.** The returned hold watches because they are free to and
   are in contact, not because they are wiser.
 
-### The body, on paper (ring of five provisional, 10 December 2026; the image sheet is owed)
+### The body: the ring of five (RULED 10 December 2026 as choice D, after a four-round image study)
 
 The skill's step 3 asks for three plans studied in images before any body is
 fixed. This is the paper half only. The life cycle above does not depend on
@@ -5278,6 +5278,40 @@ which plan is taken.
   as kept and visited, in daylight, with a living person near it.
 - **Children.** The young are open. No picture has one as its subject, and a
   grown open person must not be drawn small, round or large-eyed.
+
+#### The image study, 10 December 2026 (four rounds, Gemini 3.1 Flash Image)
+
+Run on Opus under the `people-body-design` loop: the plated stage at work at a
+bench, same room and light every round, two frames a round, no reference
+images. The frames stay in the session's scratchpad and are not filed; only a
+named character's portrait is filed. What each round taught, for the next
+prompt of this people:
+
+- **Round 1, all three plans.** The long body returned a tardigrade or a
+  caterpillar with a face, the insect pull his direction sets the people
+  apart from. The column returned an urn with eyes, or an upright woodlouse
+  with antennae. The ring returned a crab and a tortoise: a domed shell is a
+  tortoise, and eyes in a row are a face.
+- **Round 2, ring only.** A flat disc of small flush tiles lost the tortoise.
+  One eye above each limb root, spaced round the rim, lost most of the face.
+  The legs came out long and thin and lifted the body to hip height: a
+  harvestman.
+- **Round 3.** Short, thick legs lost the spider and brought the tortoise
+  back, with elephant feet. Leg thickness alone swaps one animal for the
+  other.
+- **Round 4.** A camera high and looking steeply down, legs of middling
+  build. The ring showed for the first time: in the nearer frame exactly five
+  limbs, three standing and two working, and five large plates meeting in a
+  five-fold star. Seen side on, a ring shows two or three limbs fore and aft,
+  which is a tortoise or a spider; the five-fold plan is only legible from
+  above.
+
+**What a portrait prompt should carry from this** (proposed). A high view, or
+any view where the limbs are seen radiating; never two eyes framed together;
+legs of middling build; the plates lying flat, never domed; the crab named
+in the negative. The finish read as a latex prop in every frame of every
+plan; that is a rendering problem for the portrait, not a reason to move the
+body.
 
 ### What a Ranger station costs, and the work that followed (proposed; cited where derived)
 
@@ -5384,7 +5418,7 @@ costs and the Earth animal a generator, or a reader, would pull it toward.
    and the body stops needing them. *Pull:* the snake, the same animal in a
    new skin.
 
-**D. The body plan. — PROVISIONAL 10 December 2026: the ring of five,** Dermot's *"Yes, ring provisionally"*, pending the three-plan image sheet, which may confirm it or put another plan forward. Ring of five (recommended on paper only), long body,
+**D. The body plan. — RULED 10 December 2026: the ring of five,** provisional at Dermot's *"Yes, ring provisionally"*, then confirmed after the image study (*The image study, 10 December 2026*, under *The body*) at his *"Yes, confirm ring"*. Ring of five (recommended on paper only), long body,
 or column, as above. *Basis:* reasoning from the slope. No image has tested
 any of them, and the first sheet is expected to fail.
 
