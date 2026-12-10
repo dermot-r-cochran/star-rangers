@@ -4888,7 +4888,7 @@ and rescue.
 
 ## A people who change bodies (working heading; no name yet) — a life from the slope (10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
 
-**Status: proposed; four choices ruled (A, B, C and D), 10 December 2026; E and F open.** `origin: his` for the direction quoted in
+**Status: proposed; five choices ruled (A to E), 10 December 2026; F open.** `origin: his` for the direction quoted in
 the heading, which is the whole of what he has said. `origin: extension` for
 everything else below: it extends that direction under this file's own method
 (*The questions that actually decide a body*, the world first) and the
@@ -5422,7 +5422,7 @@ costs and the Earth animal a generator, or a reader, would pull it toward.
 or column, as above. *Basis:* reasoning from the slope. No image has tested
 any of them, and the first sheet is expected to fail.
 
-**E. Smaller points.** (i) Great cases stood at the cloud's edge
+**E. Smaller points. — RULED 10 December 2026: all three as recommended,** Dermot's *"Yes, all as recommended"*: cases stood at the cloud's edge; a changed Ranger re-sits body-dependent ratings, rank standing; stage lengths in years not given until a character needs one. (i) Great cases stood at the cloud's edge
 (recommended, since it gives the person somewhere to go), kept by the
 watch-holder, or returned to the litter. (ii) Whether a changed Ranger
 re-sits body-dependent ratings (recommended: yes, rank standing; it applies
