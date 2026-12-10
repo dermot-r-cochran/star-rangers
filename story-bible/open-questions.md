@@ -9046,10 +9046,10 @@ Dermot, verbatim, 10 December 2026: *"Explainer videos"*, then *"Yes, draft them
    - **Shown where readers meet them.** An explainer sits on the page it explains (point 4). A trailer sits on its thread's page, and the About page may carry one trailer as the front door.
    - **One wrinkle.** If Sen narrates, the voice is in-world but the words are not. It is still an explainer, because the words decide its class, not the voice.
 
-## Pens, pencils and paper pads — `intake-2026-12-10-writing-instruments.md`, 10 December 2026 — RECORDED at his direction; three choices OPEN; nothing drafted
+## Pens, pencils and paper pads — `intake-2026-12-10-writing-instruments.md`, 10 December 2026 — RECORDED at his direction; three choices RULED the same day, all as recommended (*"All as recommended"*); the sentence in `civilisation-comparison.md` goes in its own pull request
 
 Dermot, verbatim, 10 December 2026: *"29th century pens, pencils and paper pads are actually sophisticated electrochemical devices. The pages can be updated but always keep an audit trail. No paper is wasted or torn or thrown away."*
 
-1. **Every page of the period, or only the everyday kind?** *Recommended: A, the everyday kind.* Plain paper and ink are kept by choice in some houses, as at the bindery in S18E02C01 and the lighthouse log in S01E04C02. Both chapters stand.
-2. **Who can read a page's trail?** *Recommended: unruled until a chapter needs it.*
-3. **Where does it first reach a page?** *Recommended: one sentence in* Enough, and Nothing Wasted *(`src/lore/civilisation-comparison.md`), in its own pull request.*
+1. **Every page of the period, or only the everyday kind?** *Ruled, as recommended: A, the everyday kind.* Plain paper and ink are kept by choice in some houses, as at the bindery in S18E02C01 and the lighthouse log in S01E04C02. Both chapters stand.
+2. **Who can read a page's trail?** *Ruled, as recommended: unruled until a chapter needs it.*
+3. **Where does it first reach a page?** *Ruled, as recommended: one sentence in* Enough, and Nothing Wasted *(`src/lore/civilisation-comparison.md`), in its own pull request.*

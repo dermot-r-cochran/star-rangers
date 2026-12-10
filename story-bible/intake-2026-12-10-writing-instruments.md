@@ -26,12 +26,14 @@ Neither tears or throws away a page. S15E06C01 already agrees with the ruling: *
 
 ## Questions for him
 
-1. **Is every page of the period electrochemical, or only the everyday kind?**
+All three were ruled the same day as recommended. Dermot, verbatim: *"All as recommended"*. Each ruling below is `origin: accepted`, and the alternatives he was offered are kept with it.
+
+1. **Is every page of the period electrochemical, or only the everyday kind?** *Ruled: A.*
    - **A. The everyday kind (recommended).** Pads, pens and pencils in common use are the electrochemical kind. Some houses and offices still make or keep plain paper and ink by choice. That is what the bindery's *"own paper"* and the lighthouse log show. Plain paper is still never wasted, torn or thrown away. Basis: this is the choice rule in `civilisation-comparison.md` (no one who chose hand work is pushed aside) and the 15 November ruling that some manual trades are never replaced. Both chapters stand unchanged.
    - B. Every page. The bindery's paper and the lighthouse log are electrochemical too. The house's *"own paper"* is its own make of the device, and *"ink that had gone brown"* is how an old entry shows in the trail. The chapters stand, read this way, but the bindery scene loses some of its point.
    - C. Every page, and the two chapters are revised to say so. Not recommended: neither chapter is a contradiction that makes no sense, so the canon rule does not call for a revision.
-2. **Can anyone read the trail, or only the writer?** Not ruled. The record needs no answer until a chapter turns on one. *Recommended: leave it unruled until then.*
-3. **Where does the ruling first reach a page?**
+2. **Can anyone read the trail, or only the writer?** *Ruled: left unruled until a chapter needs it.* The record needs no answer until a chapter turns on one. *Recommended: leave it unruled until then.*
+3. **Where does the ruling first reach a page?** *Ruled: A, in its own pull request.*
    - **A. One sentence in *Enough, and Nothing Wasted*, `civilisation-comparison.md`, as an extension (recommended).** The sentence would state the ruling and nothing about the mechanism. It lands in its own pull request.
    - B. A lore page on the devices, drafted by Fable with the mechanism designed.
    - C. Nothing in `src/` until a chapter shows one.
