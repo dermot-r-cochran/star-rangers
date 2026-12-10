@@ -109,7 +109,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 95 | s14e03c01 | 2926 | 2.6 | frag3, not_open | #2564 |
 | 96 | s14e02c03 | 3294 | 2.6 | frag3 | reviewed — no change |
 | 97 | s08e03c01 | 2871 | 2.6 | it_is_not, dash | #2566 |
-| 98 | s01e00c02 | 990 | 2.5 | not_open | queued |
+| 98 | s01e00c02 | 990 | 2.5 | not_open | reviewed — no change |
 | 99 | s03e01c03 | 1271 | 2.5 | ly | queued |
 | 100 | s09e08c02 | 2852 | 2.5 | pair | queued |
 | 101 | s16e07c02 | 3110 | 2.5 | frag3 | queued |
