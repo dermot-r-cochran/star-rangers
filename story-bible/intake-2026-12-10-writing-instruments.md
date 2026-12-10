@@ -1,0 +1,39 @@
+# Intake, 10 December 2026: pens, pencils and paper pads
+
+Unpublished. Nothing here reaches `src/`.
+
+## His message, verbatim
+
+*"29th century pens, pencils and paper pads are actually sophisticated electrochemical devices. The pages can be updated but always keep an audit trail. No paper is wasted or torn or thrown away."*
+
+## Decisions
+
+- **The 29th century's pens, pencils and paper pads are electrochemical devices.** `origin: his`. They look and handle like the old things, and they are not.
+- **A page can be updated, and it always keeps an audit trail.** `origin: his`. A change does not erase what stood before it. The earlier marks stay recoverable, in order.
+- **No paper is wasted, torn or thrown away.** `origin: his`. A page is updated, never discarded. This fits *Enough, and Nothing Wasted* in `src/lore/civilisation-comparison.md` (*"Nothing is wasted on purpose"*) and the core theme, where the record changes by revision and never by erasure.
+- **"The 29th century" means 2801 to 2900 UCSD**, by the standing dating rule (`src/glossary/ucsd.md`). `origin: extension`, of the 6 September 2026 dating rule. So the ruling does not reach earlier scenes. The torn counterfoil in S00E07C01 (2723 UCSD, *"tore him his half"*) and Voss's ink bottle stand as they were written.
+
+Nothing about the mechanism is designed yet: what the page is made of, how it is written, how the trail is read, and who can read it. Designing a made object is world-building design, so a page that states the mechanism is Fable's to draft, with Opus checking any computed part (`CLAUDE.md`, *Which model does which work*). No page in `src/` states the ruling yet.
+
+## The published chapters it meets
+
+Opus searched `src/` for paper, pens, ink, tearing and discarding. Two chapters set in the 29th century show paper and ink that read as the old kind:
+
+1. **S01E04C02, *A Receipt for It*** (2826 UCSD). A lighthouse keeper's log holds a margin note *"in a hand that was not hers and ink that had gone brown"*. The keeper is asked whether she will *"write beside him"*. Writing beside an earlier note, instead of over it, is already an audit trail kept by hand. Brown ink reads as old ink that has aged.
+2. **S18E02C01, *The House Listens*** (2836 UCSD). A Celtic Union bindery writes letters *"on the house's own paper, in the brown ink, since the house wrote on what it bound"*, and the letter is folded and sewn into a wrapper.
+
+Neither tears or throws away a page. S15E06C01 already agrees with the ruling: *"He had not torn it out."*
+
+## Questions for him
+
+All three were ruled the same day as recommended. Dermot, verbatim: *"All as recommended"*. Each ruling below is `origin: accepted`, and the alternatives he was offered are kept with it.
+
+1. **Is every page of the period electrochemical, or only the everyday kind?** *Ruled: A.*
+   - **A. The everyday kind (recommended).** Pads, pens and pencils in common use are the electrochemical kind. Some houses and offices still make or keep plain paper and ink by choice. That is what the bindery's *"own paper"* and the lighthouse log show. Plain paper is still never wasted, torn or thrown away. Basis: this is the choice rule in `civilisation-comparison.md` (no one who chose hand work is pushed aside) and the 15 November ruling that some manual trades are never replaced. Both chapters stand unchanged.
+   - B. Every page. The bindery's paper and the lighthouse log are electrochemical too. The house's *"own paper"* is its own make of the device, and *"ink that had gone brown"* is how an old entry shows in the trail. The chapters stand, read this way, but the bindery scene loses some of its point.
+   - C. Every page, and the two chapters are revised to say so. Not recommended: neither chapter is a contradiction that makes no sense, so the canon rule does not call for a revision.
+2. **Can anyone read the trail, or only the writer?** *Ruled: left unruled until a chapter needs it.* The record needs no answer until a chapter turns on one. *Recommended: leave it unruled until then.*
+3. **Where does the ruling first reach a page?** *Ruled: A, in its own pull request.*
+   - **A. One sentence in *Enough, and Nothing Wasted*, `civilisation-comparison.md`, as an extension (recommended).** The sentence would state the ruling and nothing about the mechanism. It lands in its own pull request.
+   - B. A lore page on the devices, drafted by Fable with the mechanism designed.
+   - C. Nothing in `src/` until a chapter shows one.
