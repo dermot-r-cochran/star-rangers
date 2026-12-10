@@ -3,9 +3,9 @@ layout: lore-entry.njk
 title: "The Hyperfold Yield Combine"
 revealed_by: s05e06c03
 category: "Factions"
-tags: [hyperfold, combine, dock-seven, commercial, fold-drive, boundary, class-iii, threshold-station, factions, defunct]
-description: "A licensed commercial concern that harvested boundary fauna for fold-transit stabiliser, and held an aperture open for four months to do it. Everything about it was lawful. It ended at Dock Seven in 2831, and the parts of it that are still unresolved are not the parts anybody expected."
-plain: "The Hyperfold Yield Combine was a licensed company that harvested boundary animals to make fold-transit stabiliser, holding an aperture open for four months off Threshold Station to do it. Everything it did was lawful: the animals had no legal standing, the permit never required the aperture to close, and the Star Rangers could judge it but not stop it. Its platform was destroyed at Dock Seven in 2831. What destroyed it is disputed; who stood behind it, and where its product went, were never established."
+tags: [hyperfold, combine, dock-seven, commercial, fold-drive, boundary, threshold-station, factions, defunct]
+description: "A licensed commercial concern that harvested a boundary phenomenon for fold-transit stabiliser, and held an aperture open for four months to do it. Everything about it was lawful. It ended at Dock Seven in 2831, and the parts of it that are still unresolved are not the parts anybody expected."
+plain: "The Hyperfold Yield Combine was a licensed company that harvested the glowing knots the boundary throws off, called tapers, to make fold-transit stabiliser, holding an aperture open for four months off Threshold Station to do it. Everything it did was lawful: the tapers are not alive and nobody owns them, the permit never required the aperture to close, and the Star Rangers could judge it but not stop it. Its platform was destroyed at Dock Seven in 2831. What destroyed it is disputed; who stood behind it, and where its product went, were never established."
 known: learned
 known_note: "The Dock Seven event has a public account; the permits and the product are held by the Corps and the Institute."
 era: recent
@@ -21,9 +21,9 @@ The **Hyperfold Yield Combine** — trading as **Hyperfold** — was a commercia
 
 The Combine's business was **fold-transit stabiliser**: a consumable that reduces the coherence debt accumulated by a fold aperture, making apertures cheaper to open, cheaper to hold, and survivable at margins that would otherwise be refused. There is nothing exotic about the market. Every hull that folds wants it, and the Combine's grade was, by the account of operators who bought it, unusually good.
 
-The feedstock was [Class III meta-dimensional fauna](/star-rangers/lore/meta-dimensional-beings/) — the boundary-native aggregates that Threshold's dock crews called *tapers*, and that two generations of the station's own boundary handbooks classify, correctly, as a navigational hazard.
+The feedstock was the boundary-native aggregates that Threshold's dock crews called *tapers*: glowing knots that the [flexure](/star-rangers/lore/boundary-zones/) off the station throws off, a physical effect in the way ball lightning is one. They are measured and classed, and they are not alive. Two generations of the station's own boundary handbooks classify them, correctly, as a navigational hazard, because a drift through a docking approach has killed people.
 
-The method was to hold an aperture open and let them come to it. Class III behaviour is instinctive pattern-matching rather than strategy, which is the whole of why it worked: the animals were not caught, and did not have to be. They went toward the aperture the way a thing goes toward what it is built to go toward, and what came out the far side went into holds.
+The method was to hold an aperture open and let them come to it. A held aperture is the steepest gradient in the flexure, and tapers drift down a gradient as water runs downhill, which is the whole of why it worked: nothing was caught, and nothing had to be. They went toward the aperture the way a thing goes toward where the slope leads, and what came out the far side went into holds.
 
 **The economics closed on themselves, and this is the part worth understanding.** Stabiliser made apertures cheaper to hold. Cheaper apertures made more of the boundary reachable. More reachable boundary meant more feedstock, which made more stabiliser. Each turn of it lowered the cost of the next, and the Combine's own filings project the curve out four decades without ever remarking on it.
 
@@ -35,7 +35,7 @@ The Combine held transit rights, a survey exemption, and a rendering permit, iss
 
 Three things made the operation untouchable, and none of them was a loophole in the ordinary sense:
 
-**The fauna had no standing.** Class III beings hold no position in the [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/) and are not protected by its constraints. Nothing in Concord law, Ranger doctrine, or the Cascade itself prohibits taking them, and any argument built on their behalf fails at the first line. The boundary analyst who reviewed the case said so flatly at the time and instructed her junior not to soften it.
+**The tapers had no standing.** A phenomenon is not anyone: it holds no position in the [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/), and nothing in Concord law, Ranger doctrine or the Cascade itself prohibits taking it. Any argument built on the tapers' behalf fails at the first line. The boundary analyst who reviewed the case said so flatly at the time and instructed her junior not to soften it.
 
 **The aperture was a filing question, not a crime.** The permit was silent on collapse. An inner-system counsel's opinion, appended to the licence in full confidence, held that no clause required an aperture to close once opened, and as a reading of the document this was correct. That holding an aperture open past its transit is a breach of boundary integrity is a matter of physics and of Cascade law, and neither of those issues permits.
 
