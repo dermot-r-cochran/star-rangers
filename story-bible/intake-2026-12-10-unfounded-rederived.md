@@ -5,7 +5,7 @@
 1. **origin: his.** *"The cosmology would work without any Unfounded, monsters or emergent meta-dimensional beings and the related prose could be dropped or rewritten"*
 2. **origin: accepted.** *"B, as recommended"*, choosing among three shapes Opus put to him: **A**, keep them; **B**, re-derive them as people and physics, not beings; **C**, remove them outright and retire the villain rulings with nothing in their place.
 
-**Status.** RULED 10 December 2026. The rewrite has not started. The worklist below is the plan, and the choices at the end are open.
+**Status.** RULED 10 December 2026. The four choices at the end were RULED the same day, all (a) (his *"All as recommended"*). The rewrite has not started.
 
 ## What was ruled
 
@@ -39,7 +39,7 @@ Counted by a search for the mode names, *Unfounded*, *incursive*, *sapient monst
 
 **Phase 4: the story bible**, about 44 files, swept as each phase touches them.
 
-## Choices for him
+## Choices for him (all RULED (a), 10 December 2026: *"All as recommended"*)
 
 1. **How the record stops believing in them.** **(a) Recommended:** in-story, as a withdrawn classification. The Survey Archive's earlier filings become a Codex working paper by a named author, and the record says what finding withdrew them. The URLs of `predatory-entities`, `unfounded`, `obligers` and `gilded-saints` stay and point there. **(b)** Silently: the pages become stubs and nothing in the story mentions that the classification ever existed. (b) breaks *explain gaps in-story*.
 2. **Muffin's power draw at the galley wall** (S02E10C01, a binding `canon_fact`). **(a) Recommended:** leave it as the file already leaves it, recorded and joined to no cause. **(b)** Give it a cause in boundary physics, which would put a boundary zone on Eden.
