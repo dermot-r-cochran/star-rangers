@@ -815,6 +815,77 @@ with the drum, the drum's ends morph, or anything on the hull glows.
 
 None has the title treatment or a score yet, and none has had its sound passed.
 
+## Explainers: the bar, 10 December 2026
+
+**Standing since 10 December 2026.** Dermot asked for *"Explainer videos"* on 10 December 2026, and then *"Yes, draft them"* for this bar and a first brief. Until then the record had no category and no bar for them. He ruled the sound and the voice himself (tests 5 and 6), and the same evening ruled the remaining open points *"As recommended"*: the guide's voice, the place on the page and the section (`open-questions.md`, *Explainer videos*, points 1, 4 and 6). With every open point on it settled, the bar stands, his to overrule. Most tests below come from what the record already says, and each names its source. Where a test is a new choice rather than a restatement, it says so.
+
+**What an explainer is.** An explainer answers one question a reader might ask of one page, in that page's own words. It is the page's *In short* box, read aloud over pictures. That makes it different from the two kinds of film the record already has:
+
+- **A film** (the Director briefs, the chapter clips) is footage recorded inside the world. Its camera is a witness, and nobody explains anything.
+- **A trailer** is a promise about a thread (*Trailers: the bar*, above).
+- **An explainer** speaks to the reader from outside the story, the way the `plain:` line already does (*"Time in this story is ordinary…"*). It is a guide, and it says so. *The camera is a witness* still governs every generated frame inside an explainer. Only the voice stands outside the story, and it stands where the *In short* box already stands. Whether one voice reading a page *"sounds like the record or like a guide"* was left open by D7's rethink. For an explainer, the answer is a guide, on purpose. **This is a new choice:** it departs from reading in the Archive's voice, and he ruled it *"As recommended"* on 10 December 2026 (open-questions point 1). The one exception is Sen as narrator (test 6).
+
+**The tests.** An explainer is filed only when it passes all seven.
+
+1. **One page is its text.** Every spoken sentence is a sentence of one named page, from its `plain:` line or its body, word for word, and each is said once. Whole sentences may be dropped to shorten it. None may be added or reworded, because a new sentence is prose, and prose is Fable's or his (`CLAUDE.md`, *Which model does which work*). This is the trailer bar's first test, made strict: what a reader hears is what a reader finds on the page. Its source is also *The Up-People's First Stone*, which he said *"fit the text as well as being watchable"* (19 November 2026), and whose narration came mostly from the chapter's own words.
+2. **Pictures already filed come first** (a new choice, made to give a generator the least room to invent). These are the page's own image and the images of the pages it links to. A generated clip may be added only under *What governs*: the camera rule, light that has a source in the scene, and no text in frame. Nothing is generated for an explainer that a filed picture already shows. A diagram is never generated.
+3. **No number is drawn by a generator.** A number the page turns on is spoken. It is shown on screen only where it must be seen, and then it is set by script (`scripts/set-readouts.py`), as in D7's rethink under *The digits*.
+4. **No title card and no theme.** The late note and the closing title were chosen for use on trailers only (`music-prompts.md`, *A theme and title for the trailers*, 6 November 2026). The page's own heading names the explainer.
+5. **Grok makes the sound, and Stable Audio fixes it as needed** (ruled by Dermot, 10 December 2026, verbatim: *"Let Grok make the sound and use Stable Audio to fix it as needed"*). The voice and any sound under it come from Grok, moved and not replaced, as in D7's rethink under *The voice*. Where a take's sound has a fault, Stable Audio repairs or replaces the part that is not the voice: the music, the room tone, a gap. It cannot repair the voice itself, because it makes no vocals, so a fault in the voice means a new Grok take. Nothing is added to the sound that he has not heard. Whether a take carries music under the voice at all is for his ear, take by take. The draft's first proposal, no music under the voice, gives way to this. Silence between sentences is part of the cut.
+6. **One voice, and a subtitle track that matches it.** **The voice matches a character where one fits, and otherwise is the narrator's** (ruled by Dermot, 10 December 2026, verbatim: *"The voice should match one of the characters as closely as possible or else default to the Posh Irish female as narrator"*, after *"Posh Irish female voice"* the same day). A character fits when the page is that character's subject or their own field, and the brief names the character and the reason. Where none fits, the voice is a narrator's: by default a **posh Irish female voice**, or **Sen Lovax**, the Senior Archivist (ruled by Dermot the same day, verbatim: *"Sen may also act as a narrator in the videos"*). Sen narrating is the Archive's own voice, so where Sen reads, the explainer speaks as the record rather than as a guide, the one exception to the guide's voice. Sen is a plural mind, Cael, Wyn and Sen in one body, and which of them speaks, and in what voice, is not on the record yet. A character's voice is taken from the character voice sheet once one exists, and until then is described in the brief from the character's page. Every explainer's prompt names the voice in full, because the generators default to American: D7's four narrators were all one low male voice with an American accent, and MyTunes sang Irish with American vowels (`music-prompts.md`, 10 November 2026). The wording offered for the prompt, with *south Dublin* as Opus's reading of *posh Irish*, his to correct: *a woman's voice with a refined, educated Irish accent, south Dublin, clear, warm and unhurried; not American, not English, not stage-Irish.* The sentences may come from separate takes, since Grok's voice runs about eight seconds to a sentence (D7's rethink, *Voice*), but every take is the same voice. A WebVTT track carries the words exactly, as `the-character-of-the-light.en.vtt` does. Whether the voice is right is for his ear, and so is the whole of the sound (trailer test 4). **The voice is made first and judged alone, before anything else is made.** D7's rethink was cut to the end with its clocks exact, and was then withdrawn on 19 November 2026 because none of four Grok narrators was right to his ear. An explainer cannot drop its voice the way that film did, so the voice is its proof shot. Grok's voices can pass: of D5, *The Character of the Light*, he said on 10 December 2026, *"The voices were all perfectly clear"*, of *The Up-People's First Stone* the same day, *"Voice also very good"*, and of *The Long White Trail*, *"Voices were fine"*. So clarity is not the risk; the risk is a voice that is clear but wrong for who is speaking.
+7. **The judging lines are written before anything is made, and one of them is about understanding.** Every brief ends with the line *someone who has not read the page can say afterwards …*, completed with the answer to the question the explainer set. That line is D7's line for *watchable*, turned to an explainer's job.
+
+**Offered, not bound** (the 7 November rule, *A brief binds canon; the rest is offered*): the length (about a minute, never longer than the page takes to skim), the order of the pictures, and any slow move across a still. Public text never names him.
+
+**Where it sits** (ruled *"As recommended"*, 10 December 2026, open-questions points 4 and 6). An explainer sits on the page it explains, under the page's opening paragraph, embedded the way the lore clips are (`src/lore/the-honest-dark.md`), and its caption says what it is. A front-matter field to place it beside the *In short* box waits until there are several. Neither an explainer nor a trailer is Codex or a chapter. Their record goes under the Story Engine, the site's out-of-character section, as the Journal's films do. A trailer is shown on its thread's page, and the About page may carry one as the front door. An explainer read by Sen is still an explainer, because its words decide its class, not its voice.
+
+**What an explainer is not.** It is not a film of the page's subject. D7's rethink was the nearest thing to an explainer the record has: a room with an officer and an hour waited out, with three sentences of `lunasa.md` spoken over it. It was withdrawn and kept as a negative example (*"Both are negative examples for future reference"*, 19 November 2026). So the first explainer is not on the forty seconds. It is taken from a page that has no film and has never had one.
+
+## E1. *How the date is kept*, written 10 December 2026, before anything is generated
+
+**Status: ready, under the bar above.** Nothing has been generated. It waits on Hester Quaile's voice from the character voice sheet, or on his word to use a narrator instead.
+
+**The page.** `src/lore/universal-cosmic-stardate.md`, *Universal Concord Standard Date*. It is `known: common`, so its subject is one every reader meets: every date on the site is written in UCSD. It has no film. Its filed image and the filed image of the page it sends readers to for couriers, `timekeeping-and-the-common-record.md`, between them show both halves of its `plain:` line.
+
+**The question.** *What is the date in this story, and who keeps it?*
+
+**The voice.** Recommended: **Hester Quaile**, of the ephemeris desk of the Survey Corps Standards Office (`src/characters/hester-quaile.md`). Hers is the nearest character whose own field is this page's subject: standards of time, kept on Earth. Her page says nothing of how she sounds, so her voice is taken from the character voice sheet once it gives her one. Until then, or if he prefers, the fallback is the narrator's default, the posh Irish female voice, or Sen as narrator. Whichever is chosen is named in full in every take's prompt, as in test 6. The `plain:` line, four sentences, each said once in this order. *200* is spoken as *two hundred* and never shown.
+
+| # | The words | Over |
+|---|---|---|
+| 1 | *Time in this story is ordinary: one real timeline, running one way, no branches.* | Still A |
+| 2 | *The date system is just very careful measurement of it.* | Still A |
+| 3 | *The year count continues old Earth's with 200 added.* | Still A |
+| 4 | *There is no single master clock — many well-kept clocks are compared, corrected, and averaged after the fact, and couriers physically carry time between places because no signal travels faster than a ship.* | Still A to the comma after *after the fact*, then Still B |
+
+**The pictures.** Two filed stills, and nothing generated in the first cut.
+
+- **Still A:** `src/images/lore/universal-cosmic-stardate.jpg`, six identical sealed housings in a pale room, each with a faint violet glow. It is the ensemble the page describes, with no master among them.
+- **Still B:** `src/images/lore/timekeeping-and-the-common-record.jpg`, the sealed capsule in its cradle on a ship's bench. It is time being carried.
+- **Offered:** a slow move across Still A, held still for sentence 3, and a cut to Still B on the word *couriers*. About a second of silence before sentence 1, between sentences, and after the last, ending on Still B. About fifty to seventy seconds in all.
+
+**A second cut, offered only if he wants motion.** One ten-second clip animated from Still A, with its prompt kept here before it is run: the six violet glows come up and fade, each in its own time and none in step, and nothing else moves. It would replace Still A under sentence 4's first half. Its judging lines would be those below, and also: a housing moves, a seventh appears, a glow becomes a beam or lights the room, a person or a display appears.
+
+**The judging lines, written first.** The explainer fails if any one of these is true.
+
+1. A word is added, changed, dropped from within a sentence, or said twice, or the sentences come in more than one voice.
+2. A sentence is laid over the wrong picture: *couriers* is heard before Still B is on screen, or Still B is on screen before sentence 4.
+3. Anything is written on screen: a caption burned in, a title card, the number 200.
+4. The voice is not the one the brief names, to his ear: for the narrator's default, it is not a woman's, or not Irish, or reads as American, English or stage-Irish.
+5. A sound is in the cut that he has not heard and passed: a Stable Audio repair included.
+6. The subtitle track differs from the voice by a word.
+
+And the line for understanding: **someone who has not read the page can say afterwards that there is one timeline, that the year is old Earth's with two hundred added, that no single clock keeps the date, and that time is carried between places by couriers.**
+
+**Making it.** The stills are filed, so the first cut needs only the sound. The voice is made first, on Grok Imagine: one take a sentence, each a ten-second clip animated from Still A with the sentence to be spoken and the voice named in the prompt, and only the clip's sound kept. Each take is transcribed against the page and judged on lines 1 and 4. Then he hears the four together, with no pictures. If no voice passes, E1 stops there and nothing else is made. Where a passed take's sound has a fault other than the voice (a hum, a music bed he does not want, a gap), Stable Audio repairs that part, and he hears the repair. Then the cut and the subtitle track are made by script. It is a desktop step on Opus.
+
+**Versions.**
+
+| Cut | Date | Voice | Verdict | Used |
+|---|---|---|---|---|
+
+Nothing has been made.
+
 ## Director briefs, written 29 October 2026, before anything is generated
 
 Dermot's request, verbatim: *"ask Fable to prepare some video prompts for
