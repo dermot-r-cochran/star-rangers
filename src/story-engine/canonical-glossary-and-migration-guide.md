@@ -1,17 +1,13 @@
 ---
-layout: lore-entry.njk
+layout: base.njk
 title: "Canonical Glossary and Terminology Migration Guide"
-category: "Reference"
-tags: [glossary, terminology, migration, canon, hierarchy, ranks, archwarden, concordants, worldwrights, telearchs, protouniverse, dimensions, compact-dimensions, interval, common-manifold]
-description: "Central canonical glossary for Star Rangers terminology, including migration mappings and plural Universal Authority/collective ascension additions."
-plain: "The Canonical Glossary and Terminology Migration Guide is the editor's reference, not a page of the Archive: the master list of the words Star Rangers cosmology uses, and of how they have changed, with the real-world dates of the rulings that settled them. It lists the Cosmic Cascade from the Hyperomnium down to the Levrils, defines its lower tiers and the terms for universes, membranes and boundaries, and records rulings on in-world institutions, ranks and languages. A migration table maps retired or ambiguous terms to their current forms, usually with the date and reason. New writing uses the canonical terms; a period document keeps a name that was correct in its day and is quoted as written, while the Archive's own corrections are migrated on sight."
-known: specialist
-known_note: "The editor's working list; the things its terms name range from everyday to specialist."
+description: "The editor's terminology reference for the story: canonical terms, the rulings that settled them, and the legacy terms each replaced."
+permalink: /story-engine/canonical-glossary-and-migration-guide/
 ---
 
 # Canonical Glossary and Terminology Migration Guide
 
-> **Editor's reference.** This page is written by the story's editor, not by the Archive. It records the terms the story uses, the rulings that settled them with their real-world dates, and the older terms each replaced, so that new writing stays consistent. The Archive's own definitions, in its in-world voice, are in the [Glossary](/star-rangers/glossary/).
+> **Editor's reference.** This page is written by the story's editor, not by the Archive. It records the terms the story uses, the rulings that settled them with their real-world dates, and the older terms each replaced, so that new writing stays consistent. The Archive's own definitions, in its in-world voice, are in the [Glossary](/star-rangers/glossary/). This page belongs to the [Story Engine](/star-rangers/story-engine/), the site's out-of-world section.
 
 This page is the authoritative terminology reference for Star Rangers cosmology.
 Use canonical terms in new writing and migrate legacy terms according to the mapping tables below.
@@ -95,7 +91,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 
 ### Union Irish, the Union's Irish (settled 2026-09-24; wording 2026-10-05)
 - **Layer:** Language (In-Universe, Celtic Union of Planets)
-- **Definition:** **Union Irish** is the modern Gaelic of the Celtic Union in the 29th century: an in-story language, not the Irish of any real century. It descends from the Irish the Currach Fleet carried, three centuries on, and is its own language: the spoken tongue was partly lost in the transit generations and rebuilt after landfall from the surviving texts and from linguistic principles (the comparative method against the Fleet's other Celtic languages, internal reconstruction, analogy), which is why it is regular where the old language was irregular and why its coinages follow principle (Dermot, 2026-10-05; the account is on the [Celtic Union](/star-rangers/lore/celtic-union-of-planets/) page). The glossary labels each entry's line *In Union Irish* and links it here, so a reader who knows the living language is not told that this is theirs. It is not the Irish of the arks' century, and it is not the old language. Every glossary entry carries the Union's term for it, with a literal sense, on one line under the title.
+- **Definition:** **Union Irish** is the modern Gaelic of the Celtic Union in the 29th century: an in-story language, not the Irish of any real century. It descends from the Irish the Currach Fleet carried, three centuries on, and is its own language: the spoken tongue was partly lost in the transit generations and rebuilt after landfall from the surviving texts and from linguistic principles (the comparative method against the Fleet's other Celtic languages, internal reconstruction, analogy), which is why it is regular where the old language was irregular and why its coinages follow principle (Dermot, 2026-10-05; the account is on the [Celtic Union](/star-rangers/lore/celtic-union-of-planets/) page). The glossary labels each entry's line *In Union Irish* and links it to the [Union Irish](/star-rangers/glossary/union-irish/) entry, so a reader who knows the living language is not told that this is theirs. It is not the Irish of the arks' century, and it is not the old language. Every glossary entry carries the Union's term for it, with a literal sense, on one line under the title.
 - **Rules:** Translate where the English coined, and borrow where the English borrowed. A people's own name is kept. Where the Union already had a word (*Na Daoine Maithe*), it is the Union's word that is used. *Ilchruinne* and *fian* are never used.
 - **Notes:** A register, not multi-language support: there are no translated pages. The rule against conlangs governs non-human languages only.
 

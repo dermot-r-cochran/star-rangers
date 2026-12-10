@@ -39,7 +39,7 @@ I assumed I was doing one job twice. I wasn't, and the difference is worth writi
 
 Which decided something I'd otherwise have blundered into: [the Dock Seven chapter](/star-rangers/seasons/s05/e06/s05e06c03/) stays exactly as published. Shepherd convenes her Field Triumvirate in 2831 and the officer who goes out on the last shuttle is her Starwarden First Officer, because in 2831 that is what he was. I dated the restyling after every chapter I've published on purpose, so the rename cost me no prose. This site has done that once before, with the Solar System Concordant becoming [the Solar System Concord](/star-rangers/lore/solar-system-concord/) in 2790 — the 2723 charter preamble still carries the founding name and is quoted as written.
 
-Both migration rows went into the [canonical glossary](/star-rangers/lore/glossary/canonical-glossary-and-migration-guide/), and they now sit next to each other saying opposite things about the past, which is correct. One row has a dating rule. The other can't have one.
+Both migration rows went into the [canonical glossary](/star-rangers/story-engine/canonical-glossary-and-migration-guide/), and they now sit next to each other saying opposite things about the past, which is correct. One row has a dating rule. The other can't have one.
 
 There's a small archaeological joke in the cosmology row: that tier has now been renamed twice. It was *higher celestials* before it was *Dynarch*. So the row has to point a legacy reading at the current name rather than at the intermediate one, or a reader migrating carefully lands one stop short.
 

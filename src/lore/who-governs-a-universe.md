@@ -12,7 +12,7 @@ image_alt: "An abstract diagram of nested translucent spheres and rings drawn in
 
 Asked once to explain the Cascade, [Asteria the Sage](/star-rangers/characters/asteria-the-sage/) sighed and said, "Where do I even begin?" The Archive's answer, after long practice with the same question, is: begin with two distinctions, because nearly every confusion about the Cascade turns out to be one of them wearing a costume.
 
-**Who governs a universe** depends on what you mean by *universe*, and on which of three very different kinds of authority you are actually asking about. This entry fixes both distinctions in one place. The [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/) entry gives the full tier-by-tier hierarchy, and the [Canonical Glossary](/star-rangers/lore/glossary/canonical-glossary-and-migration-guide/) gives the terminology law. This entry gives the map.
+**Who governs a universe** depends on what you mean by *universe*, and on which of three very different kinds of authority you are actually asking about. This entry fixes both distinctions in one place. The [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/) entry gives the full tier-by-tier hierarchy, and the [Canonical Glossary](/star-rangers/story-engine/canonical-glossary-and-migration-guide/) gives the terminology law. This entry gives the map.
 
 ## The First Distinction: A Universe Is Not a Zone
 
@@ -42,11 +42,11 @@ Here the second distinction nearly collapses back into the first, and it is wort
 
 That composition answers the question the previous paragraph raises. If the Principals answer to the Authority, and the Authority *is* the Principals, what exactly is being obeyed? A council, which is an ordinary enough thing to obey. The Council's remit is universe-wide where any single Harmonarch's ends at a zone boundary, and a Harmonarch outvoted in council is bound by the decision inside its own zone regardless. The body holds powers no member holds alone. That is the whole point of constituting one.
 
-It also disposes of an apparent oddity in the record: Authorities described sometimes as single minds and sometimes as plural ones, with Synarch Minds and Consensus Fields documented in the [Canonical Glossary](/star-rangers/lore/glossary/canonical-glossary-and-migration-guide/). Both descriptions are of the same institution. A Consensus Field is how the Council decides. A founder is who presides while it does. A plural formation descended from a seed mind takes the presiding seat as one member, not as a second council.
+It also disposes of an apparent oddity in the record: Authorities described sometimes as single minds and sometimes as plural ones, with Synarch Minds and Consensus Fields documented in the [Canonical Glossary](/star-rangers/story-engine/canonical-glossary-and-migration-guide/). Both descriptions are of the same institution. A Consensus Field is how the Council decides. A founder is who presides while it does. A plural formation descended from a seed mind takes the presiding seat as one member, not as a second council.
 
 One thing a Universal Authority is not: supra-universal. Its writ ends at its own universe's edge as surely as a Principal's ends at a zone boundary.
 
-**A terminology caution.** Legacy records use the bare word "Concordant" for these governance minds as well as for the zones: one word, two offices. That usage is deprecated. In current canon, *Concordant* (or *Concordant Zone*) names the region; *Universal Authority* names the universe-level governing **body**; *Concordant Principal* names the zone-level governing mind. Note the asymmetry, because it is the point: a Principal is a mind, and the Authority those minds constitute is not a larger mind but a council. Migrating a legacy document? The [migration guide](/star-rangers/lore/glossary/canonical-glossary-and-migration-guide/) has the mapping.
+**A terminology caution.** Legacy records use the bare word "Concordant" for these governance minds as well as for the zones: one word, two offices. That usage is deprecated. In current canon, *Concordant* (or *Concordant Zone*) names the region; *Universal Authority* names the universe-level governing **body**; *Concordant Principal* names the zone-level governing mind. Note the asymmetry, because it is the point: a Principal is a mind, and the Authority those minds constitute is not a larger mind but a council. Migrating a legacy document? The [migration guide](/star-rangers/story-engine/canonical-glossary-and-migration-guide/) has the mapping.
 
 ### The Founder
 
@@ -93,7 +93,7 @@ Asteria's sigh was fair: the Cascade is a long ladder. But the two distinctions 
 ## See Also
 
 - [The Cosmic Cascade](/star-rangers/lore/cosmic-cascade/) — the full hierarchy
-- [Canonical Glossary and Terminology Migration Guide](/star-rangers/lore/glossary/canonical-glossary-and-migration-guide/) — the terminology law and legacy mappings
+- [Canonical Glossary and Terminology Migration Guide](/star-rangers/story-engine/canonical-glossary-and-migration-guide/) — the terminology law and legacy mappings
 - [Concordant](/star-rangers/glossary/concordant/), [Universal Authority](/star-rangers/glossary/universal-authority/), [Concordant Principal](/star-rangers/glossary/concordant-principal/), [Telearch](/star-rangers/glossary/telearch/), [Mediarch](/star-rangers/glossary/mediarch/), [Worldwright](/star-rangers/glossary/worldwright/)
 - [Universe Overlap and Folding](/star-rangers/lore/universe-overlap-and-folding/) — how secondary universes arise
 - [Noögenic Seeding System](/star-rangers/lore/noogenic-seeding-system/) — how new universes are seeded, and why their governance starts vacant

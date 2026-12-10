@@ -74,7 +74,7 @@ The same shape has its costs on the record. Humans built war, which the record n
 
 ## In the Corps
 
-[Humans are not privileged in the Corps](/star-rangers/lore/glossary/canonical-glossary-and-migration-guide/), and a human Ranger's culture is one case among the cases. The field uniform is a modular shell fitted per body plan, the rank tab is a shape and not a word, and [certification is examined on grounds that credit no one's physiology](/star-rangers/lore/star-rangers-academy/). The three ages that bound a Ranger's service are the human case because the medicine behind them is human, and a Ranger of another people serves to her own people's equivalents, set by the Medical Corps. The [Celtic Union](/star-rangers/lore/celtic-union-of-planets/) supplies the largest share of the Corps' officers from beyond the Concord.
+[Humans are not privileged in the Corps](/star-rangers/story-engine/canonical-glossary-and-migration-guide/), and a human Ranger's culture is one case among the cases. The field uniform is a modular shell fitted per body plan, the rank tab is a shape and not a word, and [certification is examined on grounds that credit no one's physiology](/star-rangers/lore/star-rangers-academy/). The three ages that bound a Ranger's service are the human case because the medicine behind them is human, and a Ranger of another people serves to her own people's equivalents, set by the Medical Corps. The [Celtic Union](/star-rangers/lore/celtic-union-of-planets/) supplies the largest share of the Corps' officers from beyond the Concord.
 
 ## The Words
 

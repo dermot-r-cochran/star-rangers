@@ -34,4 +34,4 @@ The record gives no date of death, and places her on no particular world of the 
 
 - [The Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/), for the crossing and the rebuilding of the language
 - [The Generation-Ark Era](/star-rangers/lore/the-generation-ark-era/)
-- [The Canonical Glossary](/star-rangers/lore/glossary/canonical-glossary-and-migration-guide/), which sets out the record's rules for the Union's Irish
+- [The Canonical Glossary](/star-rangers/story-engine/canonical-glossary-and-migration-guide/), which sets out the record's rules for the Union's Irish

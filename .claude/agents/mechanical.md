@@ -10,7 +10,7 @@ Rules:
 
 - Run `npm ci` first in a fresh checkout, then `npm test` before and after your change. Report the before/after result honestly, including any warnings.
 - Stay inside the brief. If a fix would need you to assert anything about the world (a new fact, a reworded canon sentence, a chosen title, an image prompt, prose), stop and report it back rather than doing it.
-- A terminology sweep applies only a rename already listed in `src/lore/glossary/canonical-glossary-and-migration-guide.md`'s migration map. Don't invent a rename.
+- A terminology sweep applies only a rename already listed in `src/story-engine/canonical-glossary-and-migration-guide.md`'s migration map. Don't invent a rename.
 - Never touch released sections of `CHANGELOG.md`; add to `[Unreleased]` only.
 - Don't commit, push or merge unless the brief says to. Your parent session reviews the diff.
 - End with a short report: files changed, commands run and their results, and anything you left for judgement.

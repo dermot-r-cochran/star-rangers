@@ -54,6 +54,11 @@ permalink: /story-engine/
   ones — for the vocabulary the <em>setting</em> uses, see the
   <a href="/star-rangers/glossary/">Glossary</a>, which is a different kind of reference entirely.
 </p>
+<p>
+  The rules behind the setting's own words live here too, in the
+  <a href="/star-rangers/story-engine/canonical-glossary-and-migration-guide/">Canonical Glossary and Terminology Migration Guide</a>:
+  the editor's list of canonical terms, the dated rulings that settled them, and the older terms each one replaced.
+</p>
 
 <h3>Seasons, episodes, chapters</h3>
 <p>
