@@ -62,5 +62,5 @@ threadId: church-space
 {% if hasThreadChapters %}
   </ul></div>
 {% else %}
-  <p class="page-intro">This edition carries no chapters of this thread.</p>
+  {% include "thread-empty.njk" %}
 {% endif %}

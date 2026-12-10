@@ -25,7 +25,14 @@ permalink: /seasons/
 
 {% set allChapters = collections.chapters %}
 {% if allChapters.length %}
-  {%- for thread in storylineThreads -%}
+  {#- An edition's own thread first (readingPlan.startThreadId), the rest in
+    registry order: starquest.site listed the pets before Orbital Five-O
+    (weekly unit review, 10 Dec 2026, Dermot's "All as recommended"). -#}
+{%- set firstId = edition.readingPlan.startThreadId if edition.readingPlan else null -%}
+{%- set orderedThreads = [] -%}
+{%- for thread in storylineThreads -%}{%- if thread.id == firstId %}{% set _pushed = orderedThreads.push(thread) %}{% endif -%}{%- endfor -%}
+{%- for thread in storylineThreads -%}{%- if thread.id != firstId %}{% set _pushed = orderedThreads.push(thread) %}{% endif -%}{%- endfor -%}
+  {%- for thread in orderedThreads -%}
     {%- set hasChapters = false -%}
     {%- for chapter in allChapters -%}
       {%- if (chapter.data.season | threadForSeason).id == thread.id %}{% set hasChapters = true %}{% endif -%}

@@ -24,6 +24,7 @@ const {
   isTopicPageIncluded,
   gatedThreadForPage,
   threadForPage,
+  threadHasCarriedChapters,
   getRelatedContentUrls
 } = require("./lib/content-filter");
 const { resolveRelatedTerm, resolvedRelatedTerms } = require("./lib/related-terms");
@@ -32,7 +33,7 @@ const {
   isRelatedTopicPageIncluded,
   isContentIncluded
 } = require("./lib/classify-content");
-const { threadForSeason, DEFAULT_REFERENCE_DOMAIN } = require("./lib/storyline-threads");
+const { threadForSeason, DEFAULT_REFERENCE_DOMAIN, STORYLINE_THREADS } = require("./lib/storyline-threads");
 const { findMeanwhile, pickArchiveOption } = require("./lib/reading-options");
 const { statusKey } = require("./lib/status-key");
 const { byTitle, groupCharacters, groupLore, groupTimeline } = require("./lib/index-grouping");
@@ -1016,8 +1017,26 @@ module.exports = function(eleventyConfig) {
     // a general-tier domain showed the contemplative board) and lets a
     // reader comment on a page they never saw. Weekly unit review, 12 Nov 2026.
     comments: (data) => (isContentIncluded(data, contentFilter) ? data.comments : false),
-    robots: (data) => (isContentIncluded(data, contentFilter) ? data.robots : "noindex, follow")
+    robots: (data) => {
+      if (!isContentIncluded(data, contentFilter)) return "noindex, follow";
+      const t = emptyThreadLanding(data);
+      return t ? "noindex, follow" : data.robots;
+    },
+    // A thread landing page (src/threads/<id>/index.md) on an edition that
+    // carries none of the thread's chapters: the domain that does, for the
+    // page's one onward link (src/_includes/thread-empty.njk), or undefined.
+    // Weekly unit review of starquest.site, 10 Dec 2026, his "All as recommended".
+    emptyThread: (data) => emptyThreadLanding(data)
   });
+
+  function emptyThreadLanding(data) {
+    const m = /[\\/]threads[\\/]([a-z0-9-]+)[\\/]index\.md$/.exec((data.page && data.page.inputPath) || "");
+    if (!m) return undefined;
+    if (threadHasCarriedChapters(m[1], contentFilter)) return undefined;
+    const thread = STORYLINE_THREADS.find((t) => t.id === m[1]);
+    if (!thread) return undefined;
+    return { id: thread.id, domain: (thread.tier && thread.homeDomain) || DEFAULT_REFERENCE_DOMAIN };
+  }
 
   return {
     dir: {

@@ -32,7 +32,7 @@ eleventyExcludeFromCollections: true
 -#}
 {%- if not site.ranksAt and not site.noindex %}
 {%- for entry in collections.all %}
-{%- if entry.data.layout != "excluded.njk" and (not entry.data.item or entry.data.item.included) and entry.outputPath and entry.outputPath.endsWith(".html") %}
+{%- if entry.data.layout != "excluded.njk" and not entry.data.emptyThread and (not entry.data.item or entry.data.item.included) and entry.outputPath and entry.outputPath.endsWith(".html") %}
   <url><loc>{{ entry.url | absoluteUrl(site.url) }}</loc>
   {%- for img in entry.data.pageImages %}<image:image><image:loc>{{ img.src | absoluteUrl(site.url) }}</image:loc></image:image>{%- endfor %}</url>
 {%- endif %}
