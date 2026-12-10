@@ -4888,7 +4888,7 @@ and rescue.
 
 ## A people who change bodies (working heading; no name yet) — a life from the slope (10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
 
-**Status: proposed; one choice ruled (B, 10 December 2026).** `origin: his` for the direction quoted in
+**Status: proposed; two choices ruled (B and C, 10 December 2026).** `origin: his` for the direction quoted in
 the heading, which is the whole of what he has said. `origin: extension` for
 everything else below: it extends that direction under this file's own method
 (*The questions that actually decide a body*, the world first) and the
@@ -5069,7 +5069,7 @@ The stage names are plain working words, not the people's own and not final.
   the lengths of the stages in years, and how a life ends are **not
   established**.
 
-**What crosses a change, and what does not** (proposed; the biology derived).
+**What crosses a change, and what does not** (RULED 10 December 2026 as choice C1; the biology derived).
 A change rebuilds much of the body, the nerves included. On Earth, a moth can
 keep an aversion it learned as a caterpillar if it learned it late and
 firmly, so a rebuilt nervous system can carry what was well laid down. The
@@ -5367,9 +5367,9 @@ costs and the Earth animal a generator, or a reader, would pull it toward.
    coming-of-age ceremony with new nouns, the trap this file names. *Pull:*
    the butterfly as a symbol.
 
-**C. Whether the self is continuous.**
+**C. Whether the self is continuous. — RULED 10 December 2026: 1,** Dermot's *"1, one person"*. *What crosses a change, and what does not* (above) is settled; 2 and 3 are kept as the record of what was weighed.
 1. *One person; the settled crosses, the feel does not* (as drafted).
-   **Recommended.** *Basis:* it gives each change a real cost without making
+   **Recommended; ruled.** *Basis:* it gives each change a real cost without making
    it a death, and it is where the trust theme fits unforced. *Pull:* the
    moth that keeps what it learned as a caterpillar.
 2. *An heir:* the one who comes out is a new person who inherits the name,
