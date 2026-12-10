@@ -1,5 +1,7 @@
 # Intake: devotional traditions without fear-preaching or full-time clergy — 6 December 2026
 
+*Note, 10 December 2026: Dermot ruled that there are no Unfounded, sapient monsters or non-sapient incursives in the record (`intake-2026-12-10-unfounded-rederived.md`). Where this record mentions Obligers, Gilded Saints, Cute Predators, Overbearers, Threnes, Beautiful Monsters, Ghost-Witches, Disavowers or Class III meta-dimensional fauna, read it as superseded: his words are kept verbatim as what he said on the day, and no longer bind on those points.*
+
 **The direction.** Raised in a desktop session that began as a general question about real-world traditions whose devotional life is warm while their preaching runs on fear (Irish parish missions beside holy wells and pattern days; friars' sermons on judgement beside carols and Marian shrines). Asked whether the pattern bore on the story, Dermot answered *"Yes"*, then gave the direction in two messages, verbatim:
 
 - *"without negative preaching"*, correcting his opening line, *"positive devotional traditions with negative preaching"*, to *positive devotional traditions without negative preaching*.

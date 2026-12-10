@@ -1996,6 +1996,8 @@ memory, and want checking before a page leans on them.
 
 ### Traps
 
+*Note, 10 December 2026: the Unfounded are withdrawn (`intake-2026-12-10-unfounded-rederived.md`); read the mention below as history.*
+
 - **The Highland postcard.** Purple moor to the horizon is Scotland, and the
   page's glens have sides of bare granite under the cover. Heather is the
   sown hill inside the fence and a hem above it, and nothing more. The cover

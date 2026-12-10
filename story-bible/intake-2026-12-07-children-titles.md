@@ -1,5 +1,7 @@
 # Intake: Predatory Entities for a young child, and a page's own title on the children's tier — 7 December 2026
 
+*Note, 10 December 2026: Dermot ruled that there are no Unfounded, sapient monsters or non-sapient incursives in the record (`intake-2026-12-10-unfounded-rederived.md`). Where this record mentions Obligers, Gilded Saints, Cute Predators, Overbearers, Threnes, Beautiful Monsters, Ghost-Witches, Disavowers or Class III meta-dimensional fauna, read it as superseded: his words are kept verbatim as what he said on the day, and no longer bind on those points.*
+
 **Status.** Built and in a pull request for his review. The title is the point he singled out, so it waits on him. Two alternatives are offered in the PR.
 
 ## His words

@@ -1,5 +1,7 @@
 # Intake: defence systems and the taking of a life — 7 December 2026
 
+*Note, 10 December 2026: Dermot ruled that there are no Unfounded, sapient monsters or non-sapient incursives in the record (`intake-2026-12-10-unfounded-rederived.md`). Where this record mentions Obligers, Gilded Saints, Cute Predators, Overbearers, Threnes, Beautiful Monsters, Ghost-Witches, Disavowers or Class III meta-dimensional fauna, read it as superseded: his words are kept verbatim as what he said on the day, and no longer bind on those points.*
+
 **Status.** RULED by Dermot on 7 December 2026, in two messages, verbatim below. Story bible only: nothing is written to `src/` until a page or chapter needs it. Five readings are settled here by Opus on precedent and named so that he can overrule any of them. None is a genuine dilemma, so nothing is put to him as a choice.
 
 ## His words

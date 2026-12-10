@@ -1,5 +1,7 @@
 # Tissadelle Shepherd — Season 6-7 Arc Treatment ("The Last Stand" and After)
 
+*Note, 10 December 2026: Season 7 was revised on the ruling that there are no Unfounded (`intake-2026-12-10-unfounded-rederived.md`). No Gilded Saint or Obliger is present or was; closure-prevention is what people do, the stall is the physics of an incomplete transference, and the Ranger counter-doctrine is aimed at the pattern. Where this treatment says otherwise, including the Unfounded counterfeits of the siege, the published chapters are right and this note is background.*
+
 Draft treatment, not yet dramatized. Written to slot cleanly into existing canon: the
 [Noögenic Seeding System](/star-rangers/lore/noogenic-seeding-system/), the
 [Seed Mind Lifecycle](/star-rangers/lore/seed-mind-lifecycle/), and the

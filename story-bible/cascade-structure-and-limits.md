@@ -938,6 +938,8 @@ What follows from that:
 - In the church-space overlay, *grace* is read in generic Christian terms, as that thread's rule requires.
 - The clinical and plural guards above apply here too.
 
+*Note, 10 December 2026: the Unfounded are withdrawn from the record (`intake-2026-12-10-unfounded-rederived.md`). His words below stay verbatim as what he said; read the attachment as a person's attachment to lies and habits, which nothing outside them feeds on. The Obliger and its residue are gone.*
+
 **Evil and the Unfounded.** His words, the same day, verbatim: *"A person who behaves in evil ways is probably already strongly attached to the Unfounded"*. It is a tendency (*probably*), not a law, and it fits the published class. Per `src/glossary/unfounded.md`, nobody can strike a bargain with one, and *"The way to stop one is not to feed it."* An attachment is fed, and a person feeds it by their own conduct over time. It also joins the conservation ruling above. What the Unfounded leave behind, the Obligers' *"value drift"* and *"faint loop of obsession"*, wears a mind's coherence down. So a strong attachment tends to leave less of a mind to be kept intact. That is a consequence, never a sentence passed. Three guards:
 - **Not an excuse.** The attachment is fed by the person's own conduct, and the way out is the published one: stop feeding it. No page may present an evil act as the Unfounded's act instead of the person's.
 - **Not the converse.** Being preyed on is not being attached. A person an Obliger works on, or who carries its residue, is not thereby evil, and no page may read them as such.
@@ -951,6 +953,8 @@ What follows from that:
 **Where it shows.** Story bible only, until a chapter shows it. The public glossary page is unchanged. It agrees with what is already on the page: what feeds on ambiguity (the Obligers' residue, the shadow-seed Rook-7 filed as *non-viable*) is the opposite of a mind that holds.
 
 ## Folk devils: popular names for what is not Unfounded (Dermot, 27 November 2026)
+
+*Note, 10 December 2026: with the Unfounded and the incursives withdrawn (`intake-2026-12-10-unfounded-rederived.md`), the folk names now attach to Membrane Shadows and other things seen across a membrane only. The ruling otherwise stands.*
 
 **His words, verbatim:** *"A membrane shadow or incursive could be labelled as a Devil or Dark Lord in popular culture without actually being one of the Unfounded"*.
 
