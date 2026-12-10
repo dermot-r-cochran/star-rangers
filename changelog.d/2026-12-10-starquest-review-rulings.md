@@ -1,0 +1,3 @@
+### Changed
+
+- **starquest.site: the five findings from the weekly unit review, as recommended** (2026-12-10, Opus; origin: accepted, Dermot's *"All as recommended"*, with options (b) and (c) offered for each). The newest-lore pick is limited to Five-O's own lore (`newestTopics`). The edition has its own Seasons intro, and `/seasons/` lists an edition's start thread first, on every edition (`src/seasons/index.md`). An empty thread page now links to the domain that carries the thread, or stays plain text on the children's editions, and is noindex and out of the sitemap (`src/_includes/thread-empty.njk`, `threadHasCarriedChapters`). Iklix Varn joins the hero cast, second. Antariksha is tagged `orbital-five-o`.

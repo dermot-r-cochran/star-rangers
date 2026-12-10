@@ -1,0 +1,11 @@
+{#- A thread landing page on an edition that carries none of the thread's
+    chapters (emptyThread, computed in .eleventy.js; the page is noindex there).
+    Off-domain link only where the edition may link off it: the children's
+    editions, which carry an excludedNotice, never do, so the sentence stands
+    alone there. Weekly unit review of starquest.site, 10 Dec 2026, Dermot's
+    "All as recommended", after his 7 Dec ruling on links that go nowhere. -#}
+{%- if emptyThread and not edition.excludedNotice -%}
+  <p class="page-intro">This edition carries no chapters of this thread. They are on <a class="offsite-link" href="https://{{ emptyThread.domain }}/threads/{{ emptyThread.id }}/" title="Not in this edition. Read it on {{ emptyThread.domain }}">{{ emptyThread.domain }}</a>.</p>
+{%- else -%}
+  <p class="page-intro">This edition carries no chapters of this thread.</p>
+{%- endif -%}
