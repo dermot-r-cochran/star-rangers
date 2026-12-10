@@ -1,3 +1,0 @@
-### Fixed
-
-- **Daily flaw check, 10 December: the tapers and the four cases** (2026-12-10, Opus). After the predatory-classification withdrawal, Syra's page built her Dock Seven finding on *"the animals taken through it"* and *The Hyperfold Yield Combine* spoke of *"a harvest of boundary fauna"*, though S05E06C03 now has the tapers a boundary phenomenon, not alive; both now say so. The withdrawal paper and Syra's page said *"the four filings"* when one of the four, Dock Seven, had no filing; both now say *"cases"*. Three seams that need a choice are put to him in `story-bible/open-questions.md`. `origin: extension` of the 10 December ruling.

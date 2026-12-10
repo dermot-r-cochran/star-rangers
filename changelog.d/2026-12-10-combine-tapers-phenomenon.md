@@ -1,3 +1,0 @@
-### Changed
-
-- *The Hyperfold Yield Combine* now files the tapers it harvested as a boundary phenomenon rather than Class III meta-dimensional fauna. They are glowing knots thrown off by the flexure off Threshold Station, measured and classed but not alive, and still a navigational hazard. They drift toward a held aperture the way water runs downhill, and a phenomenon has no standing to protect, so the Combine's wrong is still the aperture it held open. Origin: accepted (Dermot's "A, as recommended", 10 December 2026); the gradient account is an extension of the flexure as the record already describes it.

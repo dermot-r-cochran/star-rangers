@@ -1,3 +1,0 @@
-### Changed
-
-- The Survey Archive's classes of sapient monsters (the Unfounded) and non-sapient incursives are withdrawn, in-story, by Syra's new Codex working paper *On Withdrawing the Predatory-Entity Classification* (2832 UCSD). *Predatory Entities*, *Unfounded*, *Obligers* and *Gilded Saints* stay at their URLs as withdrawn classifications that point to the paper. *Meta-Dimensional Beings* now holds only the Levrils and the founded neighbours. *Five Layers*, *Levrils*, *Levril*, *Umbral Moon* and the canonical glossary, with new migration-map rows, follow. CLAUDE.md loses its interim note. Origin: accepted (Dermot's "All as recommended" and "Approved", 10 December 2026).

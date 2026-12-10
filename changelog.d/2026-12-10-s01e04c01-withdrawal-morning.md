@@ -1,3 +1,0 @@
-### Fixed
-
-- **Delveyne counts the mornings as the chapters before him do** (`src/seasons/s01/e04/s01e04c01.md`, 2026-12-10, Fable; the phrase owed by the 8 December ruling on *The One He Did Not Name*). In *The Third Response* he said the survey's model was withdrawn *"the next morning"*. The advisory went out before dawn on the Tuesday (S01E02C03) and Rook-7 withdrew the model at 09:02 on the Thursday (S01E03C02), so the line now reads *"two mornings later"*. A clarification: one phrase, no `canon_facts` line changes, and the page is not locked. `origin: extension`, under the canon rule's clarification clause; he has not ruled on it directly.

@@ -1,3 +1,0 @@
-### Fixed
-
-- **Four framing slips found by the weekly unit review of starquest.site** (2026-12-10, Opus; weekly Benevolent Critic, mechanical findings only). The Threads page named the edition's brand as the work that "runs independent storylines" (`src/threads/index.md`, now *Fian Ilchruinne*, as `excluded.njk` already does); `/tiers/` counted eight threads where nine are registered and now names The Quiet Houses (`src/tiers/index.md`); the Atlas told a narrowed edition "No locations mapped yet" and now says the edition doesn't carry the location entries, as the Archive Desk does (`src/atlas/index.md`); `/official/` listed starquest.site under its pre-rebrand name and now says Orbital Five-O (`src/official/index.md`).
