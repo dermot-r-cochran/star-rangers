@@ -4883,3 +4883,692 @@ Left open and not put as choices, because the record already holds them open:
 the corps of Mira of Brine, Qiren Tal, Sethka Ru and Suvra Kel; the Veyr,
 Serephine and Ilveth peoples' own role-marks; and which corps holds search
 and rescue.
+
+---
+
+## Clivari, the Ensemble, of Clivane — a life from the slope (working names, at his *"Take both names"* and *"The Ensemble"*; 10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
+
+**Status: proposed; all six choices ruled (A to F), 10 December 2026; the two working names passed the language-design check and an outside-collision search the same day (*The name check*, under choice F), and their own name was then changed to *the Ensemble*, his own (choice F, revised).** `origin: his` for the direction quoted in
+the heading, which is the whole of what he has said. `origin: extension` for
+everything else below: it extends that direction under this file's own method
+(*The questions that actually decide a body*, the world first) and the
+`people-body-design` loop, and he has ruled on none of it. Drafted on Fable.
+Every point is marked **derived** (it follows from a page cited, or from real
+physics or biology applied to the proposal), **proposed** (a choice that fits,
+his to overrule) or **not established** (left open on purpose). A people's
+designed body is on the never-without-Dermot list (`CLAUDE.md`), so the open
+choices are gathered at the end as a lettered list, each with a
+recommendation and its basis. Nothing here is written to `src/`, no image was
+generated, and no word is given in the people's own speech.
+
+**Earth words.** *Metamorphosis*, *moult*, *shed*, *case* and *skin* are used
+below as `cross-biosphere-taxonomy.md` uses *exoskeleton*: an Earth word for a
+thing that does a similar job, asserting nothing about what it is made of.
+
+### What the rulings and pages force (derived)
+
+- **Not on the human frame.** The Krenyi are the only other people on it (*A
+  singular exception stays singular*). Nothing below is a human with stages
+  applied.
+- **Not the Prismeri a second time.** The Prismeri have one irreversible
+  change between two adult forms, *"one body at two hardnesses"*, not
+  universal, set off by mineral intake and exposure, and the page records
+  no change of memory or self across it (`prismeri.md`; the Prismeri section above). The
+  Spiralite section declined stages as *"the Prismeri's device a second
+  time"*. This proposal is not that device, because his direction asks for
+  something the Prismeri do not have: several changes, each waiting on the
+  person. It differs on every axis:
+
+  | | Prismeri | This people (proposed) |
+  | --- | --- | --- |
+  | Changes in a life | one | three, and ordinary sheds between |
+  | What changes | hardness, wings and one added sense (the tendrils); one body plan | the covering, the breathing, every sense and the channel of speech |
+  | What starts it | mineral intake and exposure; nobody can predict it | the person's own settledness; nobody can will it or schedule it |
+  | The mind across it | no change on the page | settled memory crosses; the feel of the old body does not |
+  | Where the forms live | together | in three bands of one slope, some kilometres apart in height |
+
+  The Prismeri life cycle is not one of the named singular exceptions, so a
+  second people with stages adds no second instance to one. `prismeri.md`
+  says the Prismeri are *"distinguished from every other catalogued
+  Federation species by an unusually dramatic single metamorphosis"*. That
+  stands, since theirs is single and this people's are several, but it is the
+  sentence a reader would set beside a page for this people. Any clarifying
+  clause is Opus's when a page lands and is not written here.
+- **The Cerebraun stay one form** (ruled 31 October 2026). Nothing here
+  touches them.
+- **Not plurality.** `ideas.md` (*Plurality Beyond the Human Case*) warns
+  that a people who change bodies and a plural mind *"sit close enough to be
+  confused if neither is stated clearly"*. Stated clearly: this is one person
+  who has several bodies in sequence, never several persons in one body.
+  Open choice C keeps a reading that would move it, flagged there.
+- **No ladder.** Minds are not ranked (`CLAUDE.md`, the cast principles), and
+  the Prismeri page already gives no lesser standing to those who never
+  change. So no stage here is higher than another, each change costs an
+  ability as well as giving one, and a person who stays in a stage for life
+  has failed at nothing.
+- **A peaceable present.** Natural suffering is minimal (`CLAUDE.md`, 23
+  November 2026). A change is not an ordeal, a danger or a death, and an
+  unresolved matter is not an illness.
+- **Pictures.** No child is an image subject, age reads healthy, and a
+  non-human person must look sapient (`CLAUDE.md`, *A child is pictured
+  grown*, 15 November 2026; `images.md`, his words of 30 November and 10
+  November 2026). So every stage must hold grown, vigorous persons, and each
+  needs a sign of mind a picture can show.
+
+### The world, written for the body (proposed; physics derived)
+
+The world has no page. Its working name, *Clivane*, is the survey's
+(choice F). This is the Ilenne pattern: every fact is
+here because the life cycle needs it.
+
+1. **A world whose seas have drawn down** (proposed). It is poor in water.
+   What remains lies in its deepest basins, about ten kilometres below the
+   high plateaus. That is about as far as Earth's deepest trenches lie below
+   its continents, and roughly twice the usual depth of its ocean floors.
+2. **Ten kilometres of air** (derived, from the scale height; figures at the
+   end). The air at a basin floor is at about three times the pressure of
+   the plateau's, nearly two and a half times as dense, and about
+   seventy-five degrees warmer. The floor is near one bar and hot. The
+   plateau is near a third of a bar, about forty degrees below
+   freezing, dry, and under hard light. The air does not cool evenly with
+   height. It cools fastest under the cloud, where it is dry, and slowest
+   inside the cloud, where condensing water gives its heat back.
+3. **A standing cloud partway up** (derived; the heights proposed). Air
+   carrying water from the basin's lakes rises up the slopes, cools, and
+   condenses where it reaches saturation. So each basin wears a belt of
+   cloud on its slopes, from about three to about six kilometres above the
+   floor. A base that high means the open air at the floor is hot and fairly
+   dry, at about a quarter of saturation, and wet only in the layer by the
+   ground, the litter and the water. The belt is about ten degrees above
+   freezing at its base and a few degrees below at its top, so freezing
+   falls inside it, about five kilometres up. Below that height the cloud
+   drips. In the top kilometre it lays rime, and a wet breathing surface
+   open to the air would ice (derived). The life of the world sorts into three
+   bands: **under the cloud** (hot, dense, hazed, wet only near the ground),
+   **in the cloud** (cool, dripping, rimed at its top, lit without shadows) and **above the
+   cloud** (cold, thin, dry, bright).
+4. **What pays for life** (derived, `ecology-design.md`, starlight). Light
+   makes the food. Producers do best in the cloud, where there is both light
+   and fresh water. Everything loose runs downhill: water, silt, and the dead.
+   So what producers are built from collects at the floor, and the floor is
+   rich in litter and poor in light. The recycler is the floor itself and the
+   small soft life in its litter (proposed).
+5. **Why no one body serves a whole life** (derived). A small body loses
+   water and heat fast, because it has a great deal of surface for its
+   volume. Only the warm, dense air of the floor will hold one, and there
+   only in the wet layer by the ground. A body that takes its air through a
+   wet skin there would dry and chill quickly above the cloud. A body sealed tightly enough to keep its water on the
+   plateau cannot lose heat fast enough at the floor. Each band wants a
+   different bargain between what the covering keeps in and what it lets
+   through.
+6. **Why the old covering is thrown off and not altered** (derived). The
+   outer covering is hardened, unliving material, laid down for one bargain.
+   It cannot be re-plumbed while it is being lived in. A grown body can only
+   lay a new one beneath and leave the old.
+7. **Why it happens more than once** (derived). There are three bands, and
+   the young can start only in the lowest. A life that uses the cloud's food
+   must leave the floor once. A life that crosses the plateau to another
+   basin must change again, and the plateau is the only road between basins.
+   A life that returns to where the young are must change a third time,
+   because the sealed body cannot live there.
+8. **What kills a large animal there** (proposed, from point 4). The slope
+   itself. After rain in the cloud, mud and rock run down the same way
+   everything else does, and an animal that has sealed itself in to change
+   cannot move for weeks. The body's answer shapes the whole people: **it
+   will not begin a change while it is on watch** (below).
+
+**How this differs from the nearest worlds on record.** Kharis Belt IV seals
+the Serephine against thin air and hard light twice a day, in one body, for
+life (`kharis-belt-iv.md`); here the seal is one stage in one band, and a
+person leaves it. Thavren is shadowless under haze over its whole surface
+(`thavren.md`); here that light is one band of three. Cirrane's bands are
+air moving at different speeds round a world with no ground (`cirrane.md`);
+these bands are stacked on a slope and walked through in one life. The
+drivers already used elsewhere (Aphel's orbit, Solsta's tilt, Trígrian's
+suns, Ilenne's droughts, Caldra's vents) are not used.
+
+### The life: four stages on three bands (RULED 10 December 2026 as choice A2)
+
+The stage names are plain working words, not the people's own and not final.
+
+| Stage | Band | Covering | Knows the world by | Speaks by |
+| --- | --- | --- | --- | --- |
+| **Open** | under the cloud | a thin moist skin, shed often | touch and taste over the whole skin; sound | contact; low sound |
+| **Plated** | in the cloud | plates with soft seams; the whole case shed every few years | eyes made for near, shadowless light; touch at the seams and limb tips | sound; posture |
+| **Sealed** | above the cloud | one closed case, never shed while worn | far sight in hard light; almost no touch | posture read at a distance; a knock on the ground |
+| **Returned** | under the cloud again | the open skin once more, full grown | touch and taste again; the eyes kept, and of little use in the haze | contact; low sound |
+
+- **The open.** A soft body that takes its air through its skin, in air dense
+  enough to allow it. It lives in the floor's litter and by its water, where
+  the air is wet, eats and tends the litter, and rests in contact with
+  others, which also saves water (derived: bodies packed together expose
+  less surface). The young are open
+  from the start. The stage is long and lasts well past growing up, so most
+  open persons are grown, and the floor's skilled work is theirs: the litter
+  beds, the water, and the raising of the young.
+- **The plating** is the first change, made at the cloud's lower edge. The
+  outer skin hardens into a chamber and the body is rebuilt inside it over
+  some weeks (proposed). It emerges with plates, with breathing folds under
+  the plate edges that stay wet in thinner air, and with eyes. **Shed:** the
+  hardened skin, whole. **Cost:** the skin's sense. A plated person can no
+  longer know another by contact.
+- **The plated.** The long middle of a life, and the stage most of the
+  people's made things come from, since the cloud has the water, the light
+  and the mildest air of the three bands. The plated grow, so the case is shed whole every few
+  years, a matter of some days' quiet.
+- **The sealing** is the second change, at the cloud's upper edge. The plates
+  fuse into one closed case with clear hard windows over the eyes, and the
+  breathing is rebuilt as a pumped inner chamber that can be shut to keep
+  water. **Shed:** the last plated case. **Cost:** nearly all touch, the
+  voice (derived: thin air takes up little of a voice and carries it a
+  short way), and growth. The sealed do not grow and do not shed.
+- **The sealed.** The walkers of the plateau, who cross to other basins and
+  keep the roads between them. They carry a season's water inside the case
+  and need nobody for long stretches. They are the only stage that sees a
+  horizon, a shadow, or the stars. To the open and the plated the sky is a
+  report.
+- **The opening** is the third change, at the lower edge of some basin's
+  cloud, not always the basin of birth. The sealed case is left whole and
+  the body comes out of it soft. **Shed:** the sealed case. **Cost:** far
+  sight, the sky, the plateau for good, and needing nobody.
+- **The returned.** The open body's plan at full size, heavy and strong, with
+  the scars of the seams. They live in contact again, among the open and the
+  young. There is no further change. Reproduction, how the young come to be,
+  the lengths of the stages in years, and how a life ends are **not
+  established**.
+
+**What crosses a change, and what does not** (RULED 10 December 2026 as choice C1; the biology derived).
+A change rebuilds much of the body, the nerves included. On Earth, a moth can
+keep an aversion it learned as a caterpillar if it learned it late and
+firmly, so a rebuilt nervous system can carry what was well laid down. The
+same rule is proposed here.
+
+- **Kept:** who one is, who the others are, what happened, what one knows
+  and has decided. Whatever was settled.
+- **Lost:** the feel of the old body's world. A plated person knows that they
+  once knew their kin by taste, as one knows a thing reliably told. They
+  cannot call the taste back. The old body's skills go with its limbs and
+  senses, and the old channel of speech is understood but can no longer be
+  made.
+- **Crosses badly:** whatever was neither settled nor keeping the person
+  awake. It arrives as a habit without its reason: a liking, a flinch, a
+  path avoided. The person works out what it was afterwards, with those who
+  knew them (below).
+- **Regained, once:** the returned have the open skin again, and the feel of
+  their first life comes back with it (derived: memory returns most readily
+  in the state it was laid down in). The plated and sealed feels stay lost.
+  So the returned hold more of their own life than anyone else does, and
+  still not all of it.
+- **Names** (proposed). A person has a name in each stage's channel, since a
+  name said by contact cannot be made by a body in plates. Earlier names stay
+  with those who can still say them. One name, knocked on the ground, crosses
+  every change, because every stage has limbs and ground.
+
+### The gate: why a change waits on the mind (derived; RULED 10 December 2026)
+
+This is the centre of his direction, so the functional route is stated.
+
+- **The route** (derived from the world, point 8, and from Earth biology as
+  a likeness only). An animal that seals itself in while something still has
+  its attention is caught by that thing. On Earth, crustaceans carry a
+  hormone that holds a moult off, stress delays the moult, and many insects
+  will not settle to change until they have wandered and found a safe place.
+  So a body-wide signal of alertness that holds the change off is an old and
+  ordinary arrangement, and on this world the slope selects for it hard.
+- **In a person** (proposed). The body cannot tell a mudslide from a quarrel.
+  Whatever keeps the mind on watch keeps the signal up: a charge nobody else
+  is minding, a thing unsaid, a grief still open, fear of the change itself.
+  When nothing does, the change comes. It cannot be willed and it cannot be
+  put on a calendar, as sleep cannot: one can only lie down, and it does not
+  come while something is keeping one awake.
+- **An ordinary shed has the same gate, in small.** A shed that is overdue
+  means something minor is unsettled. The people's everyday question to a
+  friend whose case has gone dull is, in translation, *what are you
+  watching?* (proposed).
+
+### What each stage must settle (proposed; each derived from its senses)
+
+Each task follows from two things: what that body's senses make certain and
+what they cannot check (`mind-design.md`, question 1), and what the coming
+change will take away. None is a human age's task with the nouns changed. A
+test for each: could it be said of a human of that age? Where it could, the
+reason it differs is given.
+
+1. **The open: to rest out of reach.** An open person is never wrong about
+   who is beside them, and has never known anyone they were not touching.
+   Past the skin there is only report. The plating ends contact for good, so
+   the body will not begin while being apart still reads as being on watch.
+   *The emotional task* is to rest with nobody against the skin. *The mental
+   task* is to hold a person as still themselves while out of reach, which
+   for this body is a belief on partial evidence and the first one of its
+   life. *Not a human child leaving home:* the open are grown, and what ends
+   is a sense, not a household.
+2. **The plated: to hand the work on with a true account.** The plated see a
+   short way in shadowless light, so they live by inference and know it.
+   They are also the builders, and what they have built needs them. The
+   sealing takes them out of the basin for years. *The emotional task* is to
+   let the work stand without them. *The mental task* is the account: to
+   say exactly what is finished, what is not, and what was done badly, to
+   the one who takes it over. A softened account does not work, because the
+   one who gave it knows it was softened and stays on watch. *Not a human
+   retirement:* the person is at the height of their strength and goes on to
+   a harder trade.
+3. **The sealed: to be known again.** The sealed see further than anyone and
+   touch nothing. They are certain of the shape of the whole basin, which
+   nobody below has seen, and they have needed nobody. The opening returns
+   them to a soft body in contact, perhaps among strangers. *The emotional
+   task* is to accept being read and depended upon, and depending. *The
+   mental task* is to accept that what they saw cannot be shown below, only
+   told, and that those who hear it are right to weigh it as one person's
+   word. *Not a human homecoming:* it may not be home, and what is given up
+   is a way of perceiving.
+4. **The returned: to hold the watch.** No change is left to wait for. The
+   returned have been every body, need releasing from nothing, and are in
+   contact with everyone on the floor. So they are the people's usual
+   watch-holders (below), and their task has no gate and no end: to hold
+   other people's charges as described and hand them back as they are.
+
+**If a task is not settled** (proposed). Three outcomes, none of them dark.
+
+- **The change waits, and the person stays.** They stay in full health, for
+  years or for life. In every band many do, and some by preference. Much
+  of each band's long work is theirs, because they are the ones who remain.
+  The people have no word for this that means *behind* (proposed).
+- **Something crosses unsettled**, and turns up later as a habit without its
+  reason. It is worked out afterwards, at leisure, with those who knew the
+  person.
+- **A change is not pushed.** Whether medicine can hold one off or bring one
+  on is **not established**. The proposed custom is that nobody hurries
+  another person's change, and nobody is asked why theirs has not come.
+
+**How the customs carry a person** (proposed).
+
+- **Watch-holding.** A person nearing a change names what they are still
+  watching, and someone they trust takes each thing over, aloud. The gate
+  eases when the person believes it. Belief is the working part: a watch
+  handed to someone the person does not trust stays on their own mind, and a
+  holder who was given a softened account cannot be trusted to hold it. So
+  the custom requires the truth from the one leaving and steadiness from the
+  one staying. Nobody is a watch-holder by trade. It is done beside ordinary
+  work (in keeping with the 6 December 2026 ruling on roles carried beside
+  work, though this is a custom and not a devotion).
+- **Sitting by.** During a change, the watch-holder and others stay near the
+  chamber. They cannot be felt through it. A knock on the ground can.
+- **The asking.** After a change the person asks those who knew them what a
+  given thing was to them. The rule for answering is strict: say what you
+  saw, say separately what you suppose, and do not flatter the one who is
+  gone. (This sits close to Sen's genera in `src/codex/standing-claims.md`.
+  It is a likeness of practice and claims no link.)
+- **Saying again.** A promise crosses a change only when it is made again in
+  the new body, to the same person. What happened does not change. What
+  each can rely on in the other is rebuilt.
+
+**Former selves** (proposed). A shed great case keeps the outer shape of the
+body that left it, with its wear and its mended places. Ordinary sheds are
+sent downslope to the litter, where the young grow on them. The three great
+cases are stood at the place of the change, at the cloud's edges, and a
+person can go and look at the body they were. It is not a grave, since the
+person is alive and standing beside it. They speak of an earlier stage as
+themselves, earlier (*when I was open*), and treat its case as evidence
+about a life they remember only in outline.
+
+**Where the core theme fits, and where it is not pushed.** *Truth stays
+absolute, but trust is what the observer builds from partial evidence, and
+it's never finished* (his words, 23 November 2026). Three places meet it
+without being bent toward it. A changed person is an observer of their own
+earlier life, with partial evidence: an outline, a case, and other people's
+accounts. Two people who knew each other by one sense must build their trust
+again by another after one of them changes, and again after the other does.
+And the body will not change until a watch is truly handed over, so trust is
+a working part of the biology and not an ornament on it. The stages are not
+allegories of the theme, and no page should say they are.
+
+**Traps** (proposed).
+
+- **The human life stages with new nouns.** The test is under each task
+  above.
+- **The ugly young and the splendid adult.** The Earth story of the
+  caterpillar and the butterfly ranks the stages. Nothing here does.
+- **Death and rebirth.** A change is not a death, the chamber is not a tomb,
+  and the cases are not remains. No custom here teaches fear.
+- **A cure.** Settling is not treatment, and being unsettled is not a
+  disorder. It is the ordinary condition of someone with something on their
+  mind.
+- **The Told again.** The Told cannot know their roof, and come into their
+  people by being told the tellings (`mind-design.md`). The open take the sky on report, which is near enough
+  to watch. The difference to keep: among this people every teller was once
+  a listener in the same body, and every listener may go and see.
+- **The wise old.** The returned hold watches because they are free to and
+  are in contact, not because they are wiser.
+
+### The body: the ring of five (RULED 10 December 2026 as choice D, after a four-round image study)
+
+The skill's step 3 asks for three plans studied in images before any body is
+fixed. This is the paper half only. The life cycle above does not depend on
+which plan is taken.
+
+- **Plan 1, the ring of five** (recommended on paper). A body with a top and
+  an underside and no front. Five limbs are set evenly round its rim, and
+  any three stand while any two work. *From the world:* three points hold
+  on any ground, and the slope is never level. *Hold and work:* one limb
+  holds a thing steady while another acts on it, which is this file's test
+  for making. The body has no face at any stage, so a picture must show
+  attention or work. *Attractors:* open, an octopus or a starfish; plated,
+  a crab or a tortoise; sealed, a crab, a helmet or a landing probe. The
+  three-point stance is near the Mnemari's three legs and should be said
+  differently.
+- **Plan 2, the long body.** Bilateral, low, with limbs along both flanks and
+  two working limbs at the leading end. *Attractors:* open, a salamander, a
+  caterpillar or a slug; plated, a lobster, a pangolin or a centipede;
+  sealed, a beetle. This is the plan nearest the insects his direction sets
+  the people apart from.
+- **Plan 3, the column.** An upright trunk on a broad gripping base, with
+  the working limbs in a ring at the top. *Attractors:* open, an anemone or
+  a tube worm; plated, a barnacle or a chess piece; sealed, a made object.
+- **Frame** (derived, `cross-biosphere-taxonomy.md`). On any plan, the open
+  and the returned are held up by fluid pressure and the dense air
+  (Hydrostata), and the plated and sealed by an outer shell (Cataphracta).
+  So a medic must ask which stage before which people. The Corps would
+  hold two frame entries for one people, by stage. (The Verdani are filed
+  twice as well, but by lineage. This would be the first double filing by
+  frame.)
+- **Size** (proposed). A grown open person is about a metre across the body.
+  The returned are the largest, perhaps half as wide again, and heavy.
+- **Signs of mind for a picture** (proposed). Open: several grown persons at
+  work on a litter bed, limbs on the work and on one another. Plated: one
+  person fitting a made part, two limbs working and three standing. Sealed:
+  one person on a ridge, turned toward something far off, a limb raised in a
+  sign. Returned: one large person with a limb laid on a sealed chamber,
+  sitting by. A person beside their own shed case is the people's own
+  picture and belongs to any stage after the first.
+- **The shed case as a picture.** *Attractors:* the cast husk of a cicada, a
+  crab's moult, a snakeskin, a suit of armour, a mummy case. It should read
+  as kept and visited, in daylight, with a living person near it.
+- **Children.** The young are open. No picture has one as its subject, and a
+  grown open person must not be drawn small, round or large-eyed.
+
+#### The image study, 10 December 2026 (four rounds, Gemini 3.1 Flash Image)
+
+Run on Opus under the `people-body-design` loop: the plated stage at work at a
+bench, same room and light every round, two frames a round, no reference
+images. The frames stay in the session's scratchpad and are not filed; only a
+named character's portrait is filed. What each round taught, for the next
+prompt of this people:
+
+- **Round 1, all three plans.** The long body returned a tardigrade or a
+  caterpillar with a face, the insect pull his direction sets the people
+  apart from. The column returned an urn with eyes, or an upright woodlouse
+  with antennae. The ring returned a crab and a tortoise: a domed shell is a
+  tortoise, and eyes in a row are a face.
+- **Round 2, ring only.** A flat disc of small flush tiles lost the tortoise.
+  One eye above each limb root, spaced round the rim, lost most of the face.
+  The legs came out long and thin and lifted the body to hip height: a
+  harvestman.
+- **Round 3.** Short, thick legs lost the spider and brought the tortoise
+  back, with elephant feet. Leg thickness alone swaps one animal for the
+  other.
+- **Round 4.** A camera high and looking steeply down, legs of middling
+  build. The ring showed for the first time: in the nearer frame exactly five
+  limbs, three standing and two working, and five large plates meeting in a
+  five-fold star. Seen side on, a ring shows two or three limbs fore and aft,
+  which is a tortoise or a spider; the five-fold plan is only legible from
+  above.
+
+**What a portrait prompt should carry from this** (proposed). A high view, or
+any view where the limbs are seen radiating; never two eyes framed together;
+legs of middling build; the plates lying flat, never domed; the crab named
+in the negative. The finish read as a latex prop in every frame of every
+plan; that is a rendering problem for the portrait, not a reason to move the
+body.
+
+### What a Ranger station costs, and the work that followed (proposed; cited where derived)
+
+This assumes the people are known to the Corps and that some serve. Where
+the world is, how it was reached, and whether it belongs to the Federation
+are **not established**.
+
+- **Who serves.** Mostly the plated, whose band is nearest a station's
+  conditions, and some of the sealed. Whether an open or returned person has
+  ever served is not established. Their speech needs contact.
+- **The station holds one band.** A plated Ranger's seams dry in station air
+  and need wetting on a schedule, which is the Pelagene's hydration cycle in
+  another body (`species-design.md`, question 6). A sealed Ranger is built
+  to keep heat at some forty degrees below freezing, and a station is sixty
+  degrees warmer, so they work in short spells and keep cold, thin, dry
+  quarters, as the Ilveth keep chilled ones.
+- **The daily cost is the watch.** A Ranger is on watch for a living, and
+  the body reads duty as it reads everything else. A plated Ranger's
+  ordinary sheds stall aboard. They come when a crewmate says *I have it*
+  and is believed. So how overdue a shed is shows, to anyone who knows the
+  people, how far that Ranger trusts the crew they are with, and it cannot
+  be faked in either direction.
+- **A great change never comes on a station.** It needs the next band, and
+  a station has one. A Ranger who feels one nearing takes long leave and
+  goes home. The Corps' own principle covers it: it fits its provision to
+  the Ranger and never its standard (*In the Corps*, above).
+- **Coming back.** The quartermaster record is made again for the new body
+  plan, and the tab moves to the new shell *"without re-issue"*
+  (`rank-insignia-and-uniform.md`), so rank stands. Certification credits
+  nobody's physiology (`star-rangers-academy.md`; `krenyi.md`), so a rating
+  that depends on the body is sat again. The same Ranger returns to the same
+  crew in a body they have not met, speaking by a different channel, and
+  both sides do the saying-again. Whether ratings are re-sat is a Corps
+  rule and so his (choice E).
+- **What is missing** (`mind-design.md`, question 6). Height. At home,
+  everyone a person has known is somewhere above or below them. A station
+  is all one band.
+- **What the biology made them good at.** First, the handover. A people who
+  cannot change until a watch is truly passed are practised at saying what
+  is open, what is closed and what was done badly. Aboard, that is the
+  relief of the watch and the turnover of a posting. Second, thin air. A
+  sealed person works unaided where a human needs a mask: cold, dry worlds
+  at a third of a bar. That is thin air and never vacuum.
+- **The materials bottleneck** (this file's design instruction). No one body
+  can do the whole of any craft, because ore, water and a good fire are in
+  three different bands. Every made thing changes hands at a band's edge.
+  Their engineering is the engineering of the join: common fittings, stated
+  tolerances, and an honest tally at each handover.
+- **The concepts of `mind-design.md`, question 8, in brief.** *Family* is
+  who one rests beside in a band, and changes with the band. *Career* is a
+  band's trade, ended by a change, so nobody is a master for life. *Legacy*
+  is handed over three times while alive. *Status* does not follow stage.
+  *Individuality* is one person in sequence. *Death* is not established.
+
+### Open choices, his
+
+Each key choice has two or three shapes that differ in kind, with what each
+costs and the Earth animal a generator, or a reader, would pull it toward.
+
+**A. How many bodies. — RULED 10 December 2026: 2,** Dermot's *"2, four stages"*. *The life: four stages on three bands* (above) is settled; 1 and 3 are kept as the record of what was weighed.
+1. *Three stages, two changes:* open, plated, sealed, with the young raised
+   in the cloud. Cheapest to draw. The life becomes a one-way climb, which
+   is the ladder this section argues against. *Pull:* the frog and the
+   dragonfly, water to land to air.
+2. *Four stages on three plans, with the return* (as drafted).
+   **Recommended; ruled.** *Basis:* the world derives it, since the young need the
+   floor and the sealed body cannot live there. It also puts the oldest
+   beside the youngest in the same kind of body, and it needs no fourth body
+   plan. *Pull:* the salmon and the eel, which also change body to go back.
+3. *No fixed number:* no great changes, only sheds, each altering the body a
+   little, for as long as the person lives. Nearest to *never finished*, and
+   one body to draw. It gives up metamorphosis proper, which his direction
+   names. *Pull:* the lobster and the snake.
+
+**B. What starts a change. — RULED 10 December 2026: 1,** Dermot's *"1, body waits"*. The gate (*The gate: why a change waits on the mind*, above) is settled; 2 and 3 are kept as the record of what was weighed.
+1. *The body waits on the mind* (as drafted: the gate). **Recommended; ruled.**
+   *Basis:* it is his direction taken literally, it has a functional route
+   from the world, and it makes an unsettled person a person who stays and
+   never one who is harmed. *Pull:* the butterfly, its chrysalis read as a
+   decision.
+2. *The world times it:* a change comes at an age or a season, settled or
+   not, and the customs prepare a person for it. A whole year-group changes
+   together. What is unsettled crosses as loss, so the tone is more
+   wistful, and the body no longer cares what the mind has done. *Pull:*
+   the cicada's brood.
+3. *The person chooses it,* with a rite. Simple to write. It is a human
+   coming-of-age ceremony with new nouns, the trap this file names. *Pull:*
+   the butterfly as a symbol.
+
+**C. Whether the self is continuous. — RULED 10 December 2026: 1,** Dermot's *"1, one person"*. *What crosses a change, and what does not* (above) is settled; 2 and 3 are kept as the record of what was weighed.
+1. *One person; the settled crosses, the feel does not* (as drafted).
+   **Recommended; ruled.** *Basis:* it gives each change a real cost without making
+   it a death, and it is where the trust theme fits unforced. *Pull:* the
+   moth that keeps what it learned as a caterpillar.
+2. *An heir:* the one who comes out is a new person who inherits the name,
+   the promises and the memory as a record. This is the slot `the-shape-of-a-life.md`
+   leaves open (*"a continuation that is neither the same individual nor a
+   new one"*). It makes every change a parting, which is hard to keep free
+   of grief, and it moves toward *Persons, Counted Otherwise* and the
+   plurality question, so it would need its own ruling. *Pull:* the small
+   jellyfish that reverts to its young form and begins again, and behind it
+   the phoenix, which is no animal.
+3. *Whole memory crosses.* Lowest stakes. The tasks become customs only,
+   and the body stops needing them. *Pull:* the snake, the same animal in a
+   new skin.
+
+**D. The body plan. — RULED 10 December 2026: the ring of five,** provisional at Dermot's *"Yes, ring provisionally"*, then confirmed after the image study (*The image study, 10 December 2026*, under *The body*) at his *"Yes, confirm ring"*. Ring of five (recommended on paper only), long body,
+or column, as above. *Basis:* reasoning from the slope. No image has tested
+any of them, and the first sheet is expected to fail.
+
+**E. Smaller points. — RULED 10 December 2026: all three as recommended,** Dermot's *"Yes, all as recommended"*: cases stood at the cloud's edge; a changed Ranger re-sits body-dependent ratings, rank standing; stage lengths in years not given until a character needs one. (i) Great cases stood at the cloud's edge
+(recommended, since it gives the person somewhere to go), kept by the
+watch-holder, or returned to the litter. (ii) Whether a changed Ranger
+re-sits body-dependent ratings (recommended: yes, rank standing; it applies
+two rules already on pages). (iii) Whether the stage lengths are ever given
+in years (recommended: not until a character needs one).
+
+**F. Names. — RULED 10 December 2026: 1 and 3 side by side, as working names,** Dermot's *"Take both names"*: *Clivari* of *Clivane* (the survey's name) and *the Watch-Held* (their own, in translation). **Checked 10 December 2026: both pass** the `language-design` check and a search for outside collisions (*The name check*, below), with one echo inside the record noted there for him. The heading
+now carries both. They stay working names until a page lands; 2 is kept as
+the record of what was weighed.
+
+**Revised 10 December 2026: *the Ensemble*,** Dermot's own name (*"The Ensemble"*), replaces *the Watch-Held* after he ruled *"Change the name"* on the echo with *Ollune (the Held)* (*The name check*, below). It is their own name in translation and stands beside *Clivari*, the survey's. It reads with choice C: one person across an ensemble of bodies, and a people among whom nobody changes alone; it does not make them plural. Three replacements were offered first and are kept as the record of what was weighed: *the Waited-For* (from the gate), *the Sat-By* (from sitting by a change) and *the Knock-Named* (from the one name knocked on the ground). **One echo inside the record, stated for him:** the lore page *Ensemble Multiverse* (`src/lore/ensemble-multiverse.md`) uses the word for the cosmology, so a first mention on a page should give *the Ensemble of Clivane* in full. Mentions of *the Watch-Held* below are the record of the first ruling and are superseded.
+1. ***Clivari*, of a world *Clivane*.** A survey coinage from Latin *clivus*,
+   a slope, in the pattern of *Mnemari* and *Chthonari*. It says where they
+   are from, as *Solstavi* does. It is an exonym and describes the surveyors.
+2. ***Anabari*.** From Greek *anabasis*, a going up. It says the climb, and
+   only the climb. *Anabar* is a real river and plateau in Siberia, which
+   may rule it out.
+3. ***The Watch-Held*** (superseded by *the Ensemble*, above). Their own name in translation, in the pattern of
+   *the Told* and *the Convened*. It says the custom. It would be a third
+   translated name of that shape. Taken with 1, the world has the survey's
+   name, and what the people call it themselves is not established.
+
+*Recommendation:* 1 and 3 side by side, as `language-design.md` asks that a
+survey's name and a people's own name be kept together and neither stand in
+for the other. *Basis:* that rule only; the choice of words is his.
+
+**The name check, 10 December 2026** (Fable; the rules are the
+`language-design` skill's section 5 and `language-design.md`, question 6 and
+failure mode 7).
+
+- **Each name means what it says.** *Clivari* and *Clivane* say the slope,
+  which is the fact the whole life is derived from. *The Watch-Held* says
+  the custom, and it is true read either way: a person whose watch another
+  holds, and a body held where it is for as long as it is on watch.
+- **No trope, no animal, no word in their own speech.** Neither name is a
+  stock name of the genre, and neither borrows an Earth animal, so neither
+  licenses a wrong body. *The Watch-Held* is a rendering in translation,
+  and the people's own word is not given.
+- **Survey's name and people's name stand side by side,** and neither
+  replaces the other. *Clivari* describes the surveyors, who saw a slope.
+  *Clivane* is likewise the survey's, and the people's own name for their
+  world is not established.
+- **Inside the record.** Neither name was in use anywhere in `src/` or
+  `story-bible/`. *-ari* is shared with the *Mnemari*, the *Chthonari* and
+  the *Caomhari*, and with *Freyari*, which is a band of air and not a
+  people. *-ane* is shared with *Drithane* and *Cirrane*. **One echo, his
+  to overrule:** the Ollune's name renders as *the held* and their page is
+  titled *Ollune (the Held)*, of Cirrane, so *the Watch-Held* of *Clivane*
+  would sit beside *the Held* of *Cirrane*. No rule in `CLAUDE.md`,
+  `language-design.md` or the canonical guide bars a shared word. The
+  guide's renames for collision (*Meridian* to *Halcyon*; *Shadow Beings*)
+  each ended one word naming two things, which this is not. The senses
+  also differ: an Ollune is held up bodily by others while asleep, and
+  here it is a charge that is held. So it is entered as a pass, with the
+  echo stated for him.
+- **Outside the record.** Six web searches on 10 December 2026 found no
+  exact match for *Clivari*, *Clivane* or *the Watch-Held* as a place, a
+  product, a people or a title. Near misses, none of them the same word:
+  CLIVAR, a climate research programme, which the search engine offered in
+  place of *Clivari*; Clivarin, a brand of an anticoagulant; *Clivia* and
+  *Clivina*, a plant genus and a beetle genus; and Annea Clivana, a goddess
+  once worshipped in the Veneto. A search engine correcting to a
+  nearer word is what retired *Drithane* as a title
+  (`the-title-and-its-risk.md`). That was a title, and *Drithane* stands as
+  a planet's name, so it is noted here and not counted as a failure.
+- **Union Irish.** No form is written here. A glossary entry, when one
+  lands, owes its *In Union Irish* line (Opus).
+
+### Figures (checked on Opus, 10 December 2026)
+
+*Changed at the check:* the draft cooled the air at 6 K per km all the way
+up, which gave 60 K and a plateau near 250 K. Under the cloud the air is
+unsaturated and the dry rate applies, so the column is now worked in three
+layers. It cools by about 76 K, and the plateau is near 234 K. The floor
+stays at 310 K, and the prose above carries the new figures.
+
+- **Gravity and air** (proposed): g = 9.0 m/s², M = 0.029 kg/mol, and a
+  floor at 1.0 bar and 310 K.
+- **Lapse, in three layers.** Under the cloud, 0 to 3 km, the dry rate:
+  g/cp = 9.0 / 1.004 ≈ 9.0 K per km, so 27 K. In the cloud, 3 to 6 km, a
+  moist rate of about 5 K per km, so 15 K. Above the cloud, 6 to 10 km, air
+  the cloud has dried, at about 8.5 K per km, so 34 K. The total is about
+  76 K.
+- **Temperatures.** Floor 310 K, cloud base about 283 K, cloud top about
+  268 K, plateau about 234 K. Freezing (273 K) falls inside the cloud, about
+  5 km above the floor.
+- **Scale height** H = RT / (Mg). The column's mean temperature is about
+  272 K, so H ≈ 8.67 km.
+- **Pressure.** Over 10 km it falls by e^(10/8.67) ≈ 3.17. A floor at 1.0
+  bar gives a plateau near 0.32 bar, a little under the pressure at the top
+  of Earth's highest mountain.
+- **Density** goes as pressure over temperature: 3.17 × (234 / 310) ≈ 2.4.
+- **Cloud base** by the lifting condensation level, about 125 m for each
+  kelvin between the air's temperature and its dew point. A base at 3 km
+  needs a gap of about 24 K: at a floor of 310 K, a dew point near 286 K,
+  which is a relative humidity of about a quarter (saturation pressures of
+  roughly 1.5 and 6.3 kPa). That rule assumes the dry rate below the cloud,
+  which is now the rate used there, so the two agree.
+- **A sealed Ranger** on a station at about 293 K is some 59 K above the
+  plateau's 234 K.
+- **Why the floor was kept and the plateau moved** (the choice was made on
+  Fable, with the arithmetic in hand). The other consistent
+  profile keeps the plateau at 250 K and puts the floor near 326 K, which
+  is 53 °C. The open body takes its air through a thin moist skin and the
+  young start there (*The life*, above). At 53 °C the air holds more than
+  twice the water it holds at 37 °C before it is full, so at the same
+  relative humidity it dries a wet skin more than twice as fast. A floor at
+  37 °C keeps the open stage as drafted. The colder plateau costs the sealed
+  stage nothing it was not already built for: the case is closed and
+  carries its own water.
+
+Not part of Opus's check:
+
+- **The cloud belt's pressures** were worked on Fable, layer by layer with
+  each layer's own mean temperature (296.5 K, 275.5 K and 251 K): about
+  0.73 bar at the base and 0.52 bar at the top. The same sum gives 0.31 bar
+  at the plateau, which agrees with the single scale height above.
+- **Ten kilometres of relief** is taken from Earth's own: continental
+  surface to ocean floor is commonly 5 to 6 km, and to the deepest trench
+  about 11. Whether a world of this gravity holds 10 km as a common figure
+  still wants a check.
+
+### What this section does not say
+
+Reproduction and the young beyond *open from the start*; lifespan and the
+length of any stage; how a life ends; gender, kinship beyond the one line
+above, and any pronoun system (a per-species canon decision, `CLAUDE.md`);
+whether the air is one a human can breathe; other life on the world beyond
+the producers and the litter; the people's polity, devotions, machines and
+dress; the world's place and star, and the people's own name for it;
+whether they fly; and whether
+anyone has met them.
+
+### Where this goes
+
+Nowhere until he rules. If he takes a shape: the world gets a planet page
+first (Fable, figures checked on Opus), then the three-plan image sheet in
+the scratchpad, then this section is superseded in place with his words,
+then a lore page for the people. A mind note in `mind-design.md` and an
+entry in `ecology-design.md` would follow the planet page. Pointer from
+`ideas.md`, *Plurality Beyond the Human Case*.
