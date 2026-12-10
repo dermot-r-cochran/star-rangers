@@ -5,7 +5,7 @@ irish: "Na Naoimh Óraithe"
 irish_gloss: "the gilded saints"
 id: gilded-saints
 image: "glossary/gilded-saints.jpg"
-image_alt: "Designed emblem card on a dark violet-black ground: the category Entities in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Gilded Saints in pale serif capitals, with the line “Appear as worthy causes or sacred duties”"
+image_alt: "Designed emblem card on a dark violet-black ground: the category Misconception in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Gilded Saints in pale serif capitals, with the line “A class the Survey Archive has withdrawn”"
 category: "Misconception"
 short: "A withdrawn Survey Archive classification: sapient meta-dimensional predators once said to feed on moral labour, sanctified suffering and closure-prevention. No instrument ever registered one, and the Archive withdrew the class in 2832 UCSD."
 plain: "Gilded Saints were a kind of being the Survey Archive once believed in. People thought they fed on good deeds and holy suffering, and kept sad things from ever being finished. The Archive found that nothing like that had ever been measured, and that people explained every case. So it took the name off its list of beings. A comfort that stops a question being answered is still real, but people do it, and nothing feeds on it."

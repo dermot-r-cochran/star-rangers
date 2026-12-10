@@ -7,7 +7,7 @@ description: "The meta-dimensional beings the record has met, all within its own
 plain: "Some beings exist in more dimensions than the four we can reach, and they sometimes reach into our space at boundary zones. The only ones the record has found are the Levrils: intelligent beings who follow the laws of the Cosmic Cascade, so they can be lawfully dealt with. A few beings from a neighbouring universe, such as the Caomhari, can look the same from here without being so. The Archive once filed two more classes, of monsters that fed on people. It has withdrawn them: everything filed under them turned out to be people, or physics."
 known: specialist
 image: "meta-dimensional-beings.jpg"
-image_alt: "Designed title card on a dark violet star field: the category ENTITIES in spaced capitals at the top, three concentric circles held in a soft glow, and below a short rule the title META-DIMENSIONAL BEINGS: CLASSIFICATION in pale serif capitals, subtitled 'Three Classes of Being' and 'Sorted by whether talking is possible at all'."
+image_alt: "Designed title card on a dark violet star field: the category ENTITIES in spaced capitals at the top, three concentric circles held in a soft glow, and below a short rule the title META-DIMENSIONAL BEINGS: CLASSIFICATION in pale serif capitals, subtitled 'The Levrils and the Founded Neighbours' and 'The older classes of predator withdrawn'."
 ---
 
 A boundary sensor can register the breach before anyone sees a face, claw, or shadow. Classification begins there, with structure first and fear second.
