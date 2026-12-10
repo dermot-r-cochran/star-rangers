@@ -4886,9 +4886,9 @@ and rescue.
 
 ---
 
-## A people who change bodies (working heading; no name yet) — a life from the slope (10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
+## Clivari, the Watch-Held, of Clivane — a life from the slope (working names, at his *"Take both names"*; 10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
 
-**Status: proposed; all six choices ruled (A to F), 10 December 2026; the names await the language-design check.** `origin: his` for the direction quoted in
+**Status: proposed; all six choices ruled (A to F), 10 December 2026; the two working names passed the language-design check and an outside-collision search the same day (*The name check*, under choice F).** `origin: his` for the direction quoted in
 the heading, which is the whole of what he has said. `origin: extension` for
 everything else below: it extends that direction under this file's own method
 (*The questions that actually decide a body*, the world first) and the
@@ -4957,7 +4957,8 @@ thing that does a similar job, asserting nothing about what it is made of.
 
 ### The world, written for the body (proposed; physics derived)
 
-The world has no page and no name. This is the Ilenne pattern: every fact is
+The world has no page. Its working name, *Clivane*, is the survey's
+(choice F). This is the Ilenne pattern: every fact is
 here because the life cycle needs it.
 
 1. **A world whose seas have drawn down** (proposed). It is poor in water.
@@ -5429,10 +5430,9 @@ re-sits body-dependent ratings (recommended: yes, rank standing; it applies
 two rules already on pages). (iii) Whether the stage lengths are ever given
 in years (recommended: not until a character needs one).
 
-**F. Names. — RULED 10 December 2026: 1 and 3 side by side, as working names,** Dermot's *"Take both names"*: *Clivari* of *Clivane* (the survey's name) and *the Watch-Held* (their own, in translation), each still owed the `language-design` check
-and a search for outside collisions.** The heading stays descriptive until he
-names them, as with Caldra's people; the Solstavi precedent is that the name
-was his own.
+**F. Names. — RULED 10 December 2026: 1 and 3 side by side, as working names,** Dermot's *"Take both names"*: *Clivari* of *Clivane* (the survey's name) and *the Watch-Held* (their own, in translation). **Checked 10 December 2026: both pass** the `language-design` check and a search for outside collisions (*The name check*, below), with one echo inside the record noted there for him. The heading
+now carries both. They stay working names until a page lands; 2 is kept as
+the record of what was weighed.
 1. ***Clivari*, of a world *Clivane*.** A survey coinage from Latin *clivus*,
    a slope, in the pattern of *Mnemari* and *Chthonari*. It says where they
    are from, as *Solstavi* does. It is an exonym and describes the surveyors.
@@ -5441,12 +5441,54 @@ was his own.
    may rule it out.
 3. ***The Watch-Held*.** Their own name in translation, in the pattern of
    *the Told* and *the Convened*. It says the custom. It would be a third
-   translated name of that shape, and the world would need a name of its
-   own.
+   translated name of that shape. Taken with 1, the world has the survey's
+   name, and what the people call it themselves is not established.
 
 *Recommendation:* 1 and 3 side by side, as `language-design.md` asks that a
 survey's name and a people's own name be kept together and neither stand in
 for the other. *Basis:* that rule only; the choice of words is his.
+
+**The name check, 10 December 2026** (Fable; the rules are the
+`language-design` skill's section 5 and `language-design.md`, question 6 and
+failure mode 7).
+
+- **Each name means what it says.** *Clivari* and *Clivane* say the slope,
+  which is the fact the whole life is derived from. *The Watch-Held* says
+  the custom, and it is true read either way: a person whose watch another
+  holds, and a body held where it is for as long as it is on watch.
+- **No trope, no animal, no word in their own speech.** Neither name is a
+  stock name of the genre, and neither borrows an Earth animal, so neither
+  licenses a wrong body. *The Watch-Held* is a rendering in translation,
+  and the people's own word is not given.
+- **Survey's name and people's name stand side by side,** and neither
+  replaces the other. *Clivari* describes the surveyors, who saw a slope.
+  *Clivane* is likewise the survey's, and the people's own name for their
+  world is not established.
+- **Inside the record.** Neither name was in use anywhere in `src/` or
+  `story-bible/`. *-ari* is shared with the *Mnemari*, the *Chthonari* and
+  the *Caomhari*, and with *Freyari*, which is a band of air and not a
+  people. *-ane* is shared with *Drithane* and *Cirrane*. **One echo, his
+  to overrule:** the Ollune's name renders as *the held* and their page is
+  titled *Ollune (the Held)*, of Cirrane, so *the Watch-Held* of *Clivane*
+  would sit beside *the Held* of *Cirrane*. No rule in `CLAUDE.md`,
+  `language-design.md` or the canonical guide bars a shared word. The
+  guide's renames for collision (*Meridian* to *Halcyon*; *Shadow Beings*)
+  each ended one word naming two things, which this is not. The senses
+  also differ: an Ollune is held up bodily by others while asleep, and
+  here it is a charge that is held. So it is entered as a pass, with the
+  echo stated for him.
+- **Outside the record.** Six web searches on 10 December 2026 found no
+  exact match for *Clivari*, *Clivane* or *the Watch-Held* as a place, a
+  product, a people or a title. Near misses, none of them the same word:
+  CLIVAR, a climate research programme, which the search engine offered in
+  place of *Clivari*; Clivarin, a brand of an anticoagulant; *Clivia* and
+  *Clivina*, a plant genus and a beetle genus; and Annea Clivana, a goddess
+  once worshipped in the Veneto. A search engine correcting to a
+  nearer word is what retired *Drithane* as a title
+  (`the-title-and-its-risk.md`). That was a title, and *Drithane* stands as
+  a planet's name, so it is noted here and not counted as a failure.
+- **Union Irish.** No form is written here. A glossary entry, when one
+  lands, owes its *In Union Irish* line (Opus).
 
 ### Figures for an Opus check
 
@@ -5481,7 +5523,8 @@ length of any stage; how a life ends; gender, kinship beyond the one line
 above, and any pronoun system (a per-species canon decision, `CLAUDE.md`);
 whether the air is one a human can breathe; other life on the world beyond
 the producers and the litter; the people's polity, devotions, machines and
-dress; the world's place, star and name; whether they fly; and whether
+dress; the world's place and star, and the people's own name for it;
+whether they fly; and whether
 anyone has met them.
 
 ### Where this goes

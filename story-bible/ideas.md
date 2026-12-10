@@ -876,7 +876,7 @@ Worth deciding before it gets written:
 - Does the Prismeri two-form lifecycle bear on this? A people who metamorphose
   into a structurally different body is a different question from plurality,
   but the two sit close enough to be confused if neither is stated clearly.
-  *Pointer, 10 December 2026:* `species-design.md`, *A people who change bodies*, proposes such a people at his direction and states it as one person in several bodies in sequence, not plurality. Nothing in it is ruled.
+  *Pointer, 10 December 2026:* `species-design.md`, *Clivari, the Watch-Held, of Clivane* (working names; first headed *A people who change bodies*), proposes such a people at his direction and states it as one person in several bodies in sequence, not plurality. He ruled its six choices the same day, the one-person reading among them (choice C).
 - Tissadelle's own complexity is what qualifies her for a noögenic seed mind.
   If alien minds run more complex still, the qualification is not a human
   distinction, and the seeding system's selection criteria need to say so.
