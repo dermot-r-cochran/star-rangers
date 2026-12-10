@@ -182,6 +182,18 @@ the 30 November triage left.
 
 ---
 
+## Three seams the 10 December withdrawal left in swept pages — daily flaw check, 10 December 2026 — OPEN, his to choose
+
+Found reading the day's rewrites against the pages swept after them. Applied in the same PR, as one-word repairs: Syra's page *"the animals taken through it"* → *"the tapers drawn into it"*; *The Hyperfold Yield Combine* *"A harvest of boundary fauna"* → *"A harvest of a boundary phenomenon"*; *"the four filings"* → *"the four cases"* in the withdrawal paper and Syra's page (one of the four, Dock Seven, had *"No Class II or III filing"*). Three need a choice:
+
+1. **When the tapers stopped being fauna.** The paper (`src/codex/withdrawing-the-predatory-classification.md:46`, repeated in the canonical guide) has them *"Filed for two generations as Class III fauna"* until 2832. S05E06C03, set in 2831, has *"Survey had classed them years ago … a boundary phenomenon … not alive"* (`:61`, canon_fact `:21`). Options: **(a)** the paper reads *"Listed under Class III, though Survey's own measurements had long since classed them as a boundary phenomenon"*; the chapter stays as ruled; **(b)** the chapter's *"Survey had classed them years ago"* becomes *"Survey's measurements had settled it years ago"*, leaving the formal class to 2832 (Fable-grade prose). Recommended: (a), since it leaves today's ruled chapter alone.
+2. **Acting on the tapers' behalf.** `src/lore/hyperfold-yield-combine.md:44` (*"on behalf of animals with none"*) and `:74` (*"the safety of animals the law gave no standing"*) against S05E06C03:126 (*"The thing the decision was meant to save was not the tapers … There was no one there to act for"*) and the page's own `:38`. Options: **(a)** `:44` *"over an aperture no clause required to close"* and `:74` *"the integrity of a boundary the permit never mentioned"*; **(b)** strike the two clauses and leave the sentences shorter. Recommended: (a).
+3. **What the drift's survival proves.** `src/lore/dryadic-trees.md:91` says the drift *"did not resolve when the loop broke"* and that concluding *"the grove was never the cause, is the error"*. S01E03C02 has the drift unchanged by the grove intervention, the severance included (canon_fact `:18`), and Rook-7 holds *"The grove was never a contributing cause"* as one of two readings and *"decline[s] to pick"* (`:138`, `:142`). Options: **(a)** *"when the anchor was severed"* and *"is a conclusion the record declines to draw"*; **(b)** leave the page, read as the Corps' guidance rather than the record's finding. Recommended: (a).
+
+Noted, not raised: Aldera's page (`characters/aldera.md:42`) has her file *"nothing was feeding"* before Galahad came, loosely against S01E02C01:93; read as having the loop before, it stands. S01E02C02:77's *"I was feeding it"* is Elvira's metaphor. S01E03C03:133 and S01E04C01:54 follow the 8 December settlement and were not reopened.
+
+---
+
 ## A universe's structure is a formtype; the Cascade is invariant — `intake-2026-12-09-universe-structure-formtype.md`, 9 December 2026 — his sentence is canon; RULED 9 December 2026, all eight as recommended; merged
 
 His *"The structure of a universe is itself a form-type, but the overall cascade is invariant."* is written into Who Governs a Universe, the Formtype glossary entry, the Cascade's Global Invariants and CLAUDE.md. Ruled 9 December 2026, all as recommended (his *"All as recommended"*), (a) in each: where the line falls for the native authority (office Cascade, composition formtype); the zones; the Mediarchs; what "invariant" spans (every formcluster); other formclusters never drawn; the Worldwright sentence kept; where it lives; the spelling *formtype*.
