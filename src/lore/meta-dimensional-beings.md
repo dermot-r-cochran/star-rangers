@@ -90,6 +90,8 @@ Meta-dimensional beings enter Material space through:
 
 Levrils (Class I) translate into Material space through lawful dimensional channels and produce measurable instrument effects on entry. Class II and III beings usually enter without lawful channel use and do not always leave the same clean signature.
 
+Entry is not residence. An [Unfounded](/star-rangers/glossary/unfounded/) thing that has entered is held in place afterwards by what it borrows, not by the boundary it came through. It can persist far from any boundary zone for as long as the borrowing goes on, and what it costs at the Physical layer is drawn from its surroundings ([The Five Layers](/star-rangers/lore/five-layers/#what-is-recorded-is-not-what-is-founded)).
+
 ## Detection
 
 - **Class I (Levrils):** Instrument anomalies consistent with extra-dimensional field intrusion. Clean signature. Identifiable by trained observers.

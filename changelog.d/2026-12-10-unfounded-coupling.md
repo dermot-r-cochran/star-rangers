@@ -1,0 +1,3 @@
+### Added
+
+- **How an Unfounded thing stays present below Layer 2** (`src/lore/five-layers.md`, `src/lore/meta-dimensional-beings.md`, 2026-12-10, Opus; origin: accepted, Dermot's *"Option 1"*, chosen over the meta-dimensional extension as the coupling and over marking the absence). An Unfounded pattern has no lower-layer presence of its own. The form it counterfeits lends the template and the people producing its disturbance lend the occasion. A boundary zone is where it first finds a footing, not what keeps it there, and its physical presence costs energy drawn from its surroundings. Entry is not residence. Closes the coherence gap left open by the Predatory Entities review (#2517). Muffin's page is unchanged.

@@ -80,11 +80,13 @@ What such a pattern never acquires is Layer 1.
 
 The Spiritual layer holds **origin conditions**, and a parasitic pattern has no origin — it has a host. That is a category fact rather than a moral one, and the distinction matters, because it is what keeps this consistent with the Cascade's [no-moral-cosmology invariant](/star-rangers/lore/cosmic-cascade/). Nothing is being weighed and found wanting. Evil is simply not the kind of thing an origin condition can be: it is a shape that collapse takes, and a shape needs something to be the shape *of*.
 
-Two consequences the record leans on heavily.
+Three consequences the record leans on heavily.
 
 **It is why the cute predators are what they are.** Class III, non-sapient, feeding on micro-consent collapses — patterns rather than persons, which is exactly what a Layer-2-only existence produces. They can be catalogued and they cannot be addressed, because there is nobody in there to address. Every attempt in the record to negotiate with one has failed in the same way: not refused, simply unanswered.
 
 **And it gives [the Cosmic Limitation on Evil](/star-rangers/codex/cosmic-limitation-on-evil/) its mechanism.** That law holds that an entity existing in service of evil dissolves and fades once it no longer serves a higher purpose, and it has always been recorded as a finding without an explanation. This is the explanation: such an entity never had grounding of its own. Its structure was borrowed against a host's purpose, and when the purpose goes, the structure has nothing left to be the shape of. It does not die. It stops being instantiated, which is a different thing and looks the same from outside.
+
+**And it says what holds such a pattern below Layer 2.** An Unfounded thing has no lower-layer presence of its own, since Layer 2 acts on nothing physical without coupling. What it has below Layer 2 is lent. The founded form it counterfeits supplies the template, and the people producing the disturbance it exploits supply the occasion. A [boundary zone](/star-rangers/lore/boundary-zones/) is where such a pattern first finds a footing, not what keeps it standing. It stays instantiated wherever the lending goes on. It draws whatever a physical presence costs from what is around it, since nothing at the Physical layer is free. When the lending stops, nothing holds it up, which is the Limitation's starvation seen from below.
 
 ## Layer 3 — Etheric
 
