@@ -14,7 +14,7 @@ make-codex-cover.ps1 sets the words on a card over a wordless underlay. The
 digits are drawn from a small stroke font defined below, so the result is the
 same on every machine and needs no installed font.
 
-The readouts in this record are matte and unlit (what-the-record-refuses.md),
+The readouts in this record are matte and unlit (environmental-technology-design.md, Displays and Light),
 so the digits are drawn flat in a colour taken from the panel itself, a step
 lighter or darker than it, with no glow. Grain matching the frame is added over
 them so they sit in the photograph rather than on it. Run it on the generated

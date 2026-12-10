@@ -59,6 +59,12 @@ permalink: /story-engine/
   <a href="/star-rangers/story-engine/canonical-glossary-and-migration-guide/">Canonical Glossary and Terminology Migration Guide</a>:
   the editor's list of canonical terms, the dated rulings that settled them, and the older terms each one replaced.
 </p>
+<p>
+  So does the setting's design stance, in
+  <a href="/star-rangers/story-engine/what-the-record-refuses/">What the Record Refuses</a>:
+  the conveniences of popular soft science fiction and fantasy that the story declines, the real-world physics it keeps instead,
+  and where the Archive records each refusal as a fact about the world.
+</p>
 
 <h3>Seasons, episodes, chapters</h3>
 <p>

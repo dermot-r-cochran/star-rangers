@@ -9,7 +9,6 @@ short: "The record's stipulated word for Earth's non-human primates — a subtra
 plain: "In the record, a simian is any Earth primate that is not a human — monkeys, apes, lemurs, and their relatives. Old Earth languages never had one clean word for this, because scientifically humans are primates too, so every word either included people or left some animals out. The record simply picked the closest word and stated exactly what it means here. It is a word about family descent, not about shape: the Krenyi look far more human than any monkey does, and are not simian at all."
 related:
   - "Cross-Biosphere Taxonomy: Frames and Lineages"
-  - "What the Record Refuses"
   - "Krenyi (Quiet-Built)"
   - "Smart Pet"
   - "The Crisis Centuries: Terran Wildlife from Collapse to Stewardship"
@@ -26,7 +25,7 @@ Earth's own languages never settled a single word for this group, and the failur
 
 ## A Lineage Word, Not a Shape Word
 
-The stipulation earns its keep at exactly one boundary: **simian answers a question of descent, and *humanoid* answers a question of silhouette**, and the record [keeps the two questions apart on principle](/star-rangers/lore/cross-biosphere-taxonomy/). A chimpanzee is simian and shares humanity's actual ancestry. A [Krenyi](/star-rangers/lore/krenyi/) is humanoid (the Krenyi are the [record's one other people on the human frame](/star-rangers/lore/what-the-record-refuses/)) and is no kind of simian, sharing with humanity no ancestor, no biosphere and no molecule of common descent. The two words cross cleanly and neither implies the other, which is the whole of their usefulness.
+The stipulation earns its keep at exactly one boundary: **simian answers a question of descent, and *humanoid* answers a question of silhouette**, and the record [keeps the two questions apart on principle](/star-rangers/lore/cross-biosphere-taxonomy/). A chimpanzee is simian and shares humanity's actual ancestry. A [Krenyi](/star-rangers/lore/krenyi/) is humanoid (the Krenyi are the [record's one other people on the human frame](/star-rangers/lore/krenyi/#the-nearest-frame-is-the-strangest)) and is no kind of simian, sharing with humanity no ancestor, no biosphere and no molecule of common descent. The two words cross cleanly and neither implies the other, which is the whole of their usefulness.
 
 Worth noticing, because the record so rarely gets to say it: this is the one register in which a resemblance-word is legitimately a fact about descent. The standing caution, that *a name borrowed from an Earth animal describes the observers, never the ancestry*, exists for lineages outside Earth's biosphere. Inside a biosphere, the caution inverts. A simian genuinely is humanity's near kin, the family word is for once doing honest genealogical work, and within Earth's file "they resemble us" and "they are related to us" are the same sentence.
 

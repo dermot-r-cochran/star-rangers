@@ -51,4 +51,4 @@ Shift 382 was the last ([*Who Was There* (S16E07C01)](/star-rangers/seasons/s16/
 
 Aravena is the one in the party who looks for the unit first, feels its absence in the stomach, and kneels. The party's fondness for the small one it named for a toy is Egede's on the page; Aravena's is quieter and is not fondness, exactly. It is the sense of having been answered by something that is not a person, and of owing the same courtesy to something that is.
 
-See also: [Fliade](/star-rangers/lore/planets/fliade/), [Teddy](/star-rangers/characters/teddy/), [Hesper Nakagawa](/star-rangers/characters/nakagawa/), [A Proposal to Collar the Anstolik, Refused at Countersign](/star-rangers/codex/proposal-to-collar-the-anstolik/), [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/).
+See also: [Fliade](/star-rangers/lore/planets/fliade/), [Teddy](/star-rangers/characters/teddy/), [Hesper Nakagawa](/star-rangers/characters/nakagawa/), [A Proposal to Collar the Anstolik, Refused at Countersign](/star-rangers/codex/proposal-to-collar-the-anstolik/), [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/).

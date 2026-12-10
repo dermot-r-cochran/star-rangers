@@ -48,4 +48,4 @@ Everything after that is inference. The Archive's position is that New Cotswolds
 
 A fifth crossing has been proposed four times and staged once. That entry is also in the file and it is also not being extended.
 
-See also: [New London Space Habitat](/star-rangers/lore/new-london-space-habitat/), [Winterbourne](/star-rangers/lore/planets/winterbourne/), [FTL Mechanics](/star-rangers/lore/ftl-mechanics/), [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/), [Marked Absences](/star-rangers/codex/marked-absences/).
+See also: [New London Space Habitat](/star-rangers/lore/new-london-space-habitat/), [Winterbourne](/star-rangers/lore/planets/winterbourne/), [FTL Mechanics](/star-rangers/lore/ftl-mechanics/), [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/), [Marked Absences](/star-rangers/codex/marked-absences/).

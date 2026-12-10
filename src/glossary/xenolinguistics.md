@@ -24,6 +24,14 @@ There is no universal translator in this record, and there is not going to be on
 
 So first contact is measured in years of translation work, not in an afternoon. What the school teaches past the technique is a temperament. A mistranslation entered confidently into a record costs more than an admission of not knowing, and the correction will usually come from the other side of the table.
 
+## A call across species
+
+**What a cross-species call looks like, since the translator is refused.** Two Star Rangers of different species speaking at distance get an interpretive layer alongside the picture, generated in real time and doing the one job the kernel permits: rendering *environment, posture and signal* into terms the other officer's own body would recognise. Ambient conditions are the easy part: a note that the room is at a pressure and temperature that would put a human on the floor, or that the light the speaker is comfortable in is nearly dark. The valuable part is the harder one. A Verdani's colour shift, a Cerebraun's three-part answer arriving seconds apart, a Krenyi's withdrawal of relevance, a Serephine's stillness: each is legible to its own people and invisible or actively misleading to everyone else, and the layer says so.
+
+**What it never does is smooth them out.** It does not redraw the speaker as a human, does not supply an expression they are not wearing, and does not resolve an ambiguity to spare anyone the trouble. Its readings arrive as readings (*this posture is consistent with attention rather than deference, confidence moderate*), with the confidence stated and the underlying behaviour still visible behind it, because a layer that quietly normalised its subject would be the same lie as the earpiece pretending to be the other party, told in pictures instead of in words. The officer decides. The officer owns the error.
+
+The practical consequence is that Rangers who work across species learn to read the annotation *and* the person, and to notice when the two disagree. That is a skill, is taught, and is the whole reason the calls are worth having rather than merely possible.
+
 ## The cases it teaches from
 
 The school's two standing case studies are failures of patience rather than of method. Xenolinguists spent a decade filing the [Cerebraun](/star-rangers/lore/cerebraun/)'s three-part answers as evasion before admitting that they were simply how the species thinks. On Vellamar, in the [Kingdom of the Five Islands](/star-rangers/lore/planets/kingdom-of-the-five-islands/), the delegation is still working through a language every Solar System register had presumed extinct. [Abbess Ilsabet Marrowtide](/star-rangers/characters/ilsabet-marrowtide/) corrects it slowly and without visible impatience. Her first correction was of [Ernesto Strozzi](/star-rangers/characters/ernesto-strozzi/)'s confidently filed *tribute*, which stood in the Survey Archive for nine months.

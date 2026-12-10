@@ -52,4 +52,4 @@ It was finished in the third chapter, after [Went-Round](/star-rangers/character
 
 **Whether keeping the margin is an office.** The chapter shows one person doing it. Whether the people have a word for the doing, or a rule about who does it, the record has not been told.
 
-See also: [Teddy](/star-rangers/characters/teddy/), [Fliade](/star-rangers/lore/planets/fliade/), [Below the Roof](/star-rangers/threads/below-the-roof/), [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/).
+See also: [Teddy](/star-rangers/characters/teddy/), [Fliade](/star-rangers/lore/planets/fliade/), [Below the Roof](/star-rangers/threads/below-the-roof/), [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/).

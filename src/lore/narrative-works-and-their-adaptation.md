@@ -35,7 +35,7 @@ Three pressures, none of them artistic in origin, and the form is the place they
 
 Works carry considerably more image and sound than the printed forms they descend from, and it is worth being exact about what that does and does not mean.
 
-Imagery arrives on the same [matte, unlit surfaces](/star-rangers/lore/what-the-record-refuses/) as everything else. They are reflective, read by whatever light is in the room, changing without announcing the change. Nothing glows. Nothing is projected, and no figure stands in the air. Sound is present and is not theatre: a room does not darken and no one's face is lit by what they are attending to.
+Imagery arrives on the same [matte, unlit surfaces](/star-rangers/lore/environmental-technology-design/#displays-and-light) as everything else. They are reflective, read by whatever light is in the room, changing without announcing the change. Nothing glows. Nothing is projected, and no figure stands in the air. Sound is present and is not theatre: a room does not darken and no one's face is lit by what they are attending to.
 
 The result is closer to a scored and illustrated record than to a film, and it is unmistakably a thing you *read* rather than a thing that plays at you. A viewpoint may carry its own visual register, showing what that character actually looked at, and the discipline runs the same way as everywhere else in this culture: the image is evidence about the viewpoint, not a fact about the room.
 
@@ -57,7 +57,7 @@ Adapters cite this more often than any other case when explaining the trade to n
 
 ## See Also
 
-- [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/) — the universal translator, and the surfaces a work is read on
+- [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/) — the universal translator, and the surfaces a work is read on
 - [Virtual Reality](/star-rangers/glossary/virtual-reality/) — rendering a structure a sense cannot reach, and where the instrument stops
 - [Performers and Generated Work](/star-rangers/lore/performers-and-generated-work/) — the performed scene under every generated work, the videocast, and who is credited
 - [Creative Entropy Index (CEI)](/star-rangers/glossary/creative-entropy-index-cei/) — what novelty credit is actually looking for

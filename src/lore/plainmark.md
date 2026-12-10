@@ -11,7 +11,7 @@ known: common
 known_note: "Common in the Compact's habitats, where it is on every door; the Celtic Union letters its corridors in its own languages."
 related:
   - "The Orbital Habitats Compact"
-  - "What the Record Refuses"
+  - "Xenolinguistics"
   - "The Generation-Ark Era"
   - "Timekeeping and the Common Record"
 ---
@@ -51,7 +51,7 @@ That, in the end, is what a marked corridor tells you. The schedule requires tha
 
 ## What It Cannot Say
 
-The record [refuses the universal translator](/star-rangers/lore/what-the-record-refuses/): language is learned, and translations carry error bars. The plainmark is not an exception to that discipline. It is the same discipline arrived at from the other side. A notation that needs no translation is only honest if it carries far less than language does, and the plainmark's entire design is the paying of that price in full.
+The record [refuses the universal translator](/star-rangers/glossary/xenolinguistics/#no-universal-translator): language is learned, and translations carry error bars. The plainmark is not an exception to that discipline. It is the same discipline arrived at from the other side. A notation that needs no translation is only honest if it carries far less than language does, and the plainmark's entire design is the paying of that price in full.
 
 It cannot name. No person, no vessel, no company, no world can be written in it; a berth count is not the ship lying in the berth. It has no verbs, so it cannot instruct, request, forbid or promise. It has no tenses, so it speaks only of now: no *was*, no *will be*, no *unless*. It can mark a hazard and cannot say why the hazard is there; it can strike a refuge and cannot say where the people went. And it cannot coin. The figure set is closed, a new sign is a schedule revision through the Compact's own deliberate process, and the years that takes are treated as a feature, because a notation you can improvise in is a notation strangers can no longer trust.
 

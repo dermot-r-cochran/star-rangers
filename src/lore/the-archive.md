@@ -44,7 +44,7 @@ Two things its voice does not do. It holds no classification under another tradi
 
 ## What It Is Not
 
-It is not the Corps' record, though the Corps keeps a branch of it. It is not a classifier: [the Sentinel sat in the archive for generations](/star-rangers/lore/star-rangers-survey-corps/) as unclassifiable EM noise because every instrument asked whether the signal matched a known protocol and none asked whether it had phrasing. The record keeps that humiliation deliberately, as the case every Survey school now teaches. And it is not a guide that is sometimes wrong and leaves the wrong entry standing. Where it was wrong, the superseded reading sits beside the corrected one, dated and signed, with the dates between them on the shelf; and where it does not know, it says less rather than guessing. What it refuses to carry at all, it [lists in its own voice](/star-rangers/lore/what-the-record-refuses/).
+It is not the Corps' record, though the Corps keeps a branch of it. It is not a classifier: [the Sentinel sat in the archive for generations](/star-rangers/lore/star-rangers-survey-corps/) as unclassifiable EM noise because every instrument asked whether the signal matched a known protocol and none asked whether it had phrasing. The record keeps that humiliation deliberately, as the case every Survey school now teaches. And it is not a guide that is sometimes wrong and leaves the wrong entry standing. Where it was wrong, the superseded reading sits beside the corrected one, dated and signed, with the dates between them on the shelf; and where it does not know, it says less rather than guessing. What it refuses to carry at all, it [lists in its own voice](/star-rangers/story-engine/what-the-record-refuses/).
 
 ## What the Record Has Not Established
 

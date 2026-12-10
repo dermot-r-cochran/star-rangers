@@ -54,4 +54,4 @@ Ilyare's age, and the span of an Ollune life, neither stated anywhere. The shoal
 - [The Ladder in Other Tongues](/star-rangers/lore/the-ladder-in-other-tongues/#ollune-what-an-officer-holds-up), for what an officer holds up
 - [The Star Rangers Safety Corps](/star-rangers/lore/star-rangers-safety-corps/), for the separation of a reported concern from a signed finding
 - [Krenyi](/star-rangers/lore/krenyi/), the pairing the people's page expected to fail, and [Chthonari](/star-rangers/lore/chthonari/), the opposite solution to low gravity
-- [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/), for the declined rendering
+- [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/), for the declined rendering
