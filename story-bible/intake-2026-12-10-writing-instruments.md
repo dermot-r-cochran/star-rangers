@@ -80,3 +80,10 @@ Dermot, verbatim: *"Prescription medicines can be uniquely customized as needed 
 - **Medicines.** One sentence in *Enough, and Nothing Wasted* (`src/lore/civilisation-comparison.md`), as an extension, after the sentence on medical fabricators. It fits the section's own line about budgeting: things are plentiful, but they are planned.
 - **Krenyi healing.** One sentence in `src/lore/krenyi.md`, *In the Corps*, as an extension of *"a Krenyi heals fast and heals whole"*. The page already says their body is quick to repair. What is new is what the healing needs: food, water and light. Light as a need for healing is a fact about a designed body, and it is his. The record does not say how light enters into it, and this sentence does not either. The page is not locked.
 - **Still not ruled:** whether a fabricator built for humans serves the Krenyi. *"Mostly self healing"* means a Krenyi needs one less often. It does not say what happens when one is needed, and the page's existing line stands: a Krenyi hurt past what their body can repair *"cannot be helped by the means a human would be"*.
+
+## Later the same day: what the Krenyi eat
+
+Dermot, verbatim: *"Krenyi can absorb similar foods to humans but other kinds of food also for balance"*. `origin: his`. Added as one bullet in `src/lore/krenyi.md`, *Physical and Social Characteristics*, as an extension. A search found no chapter that shows a Krenyi eating, so nothing conflicts.
+
+- **Not ruled:** which other kinds of food they need, and what *balance* means for their body. The page names neither.
+- **Not a conflict:** the page's rule that Krenyi immunity takes foreign genetic material apart governs blood, grafts and interbreeding, and food is digested. No page says otherwise, and this ruling needs no sentence on it.
