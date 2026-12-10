@@ -86,7 +86,7 @@ sense that would let it try.
 
 **The difference is also one of scale of attention.** A Higher Levril's work is cross-Concordant, and its attention moves the way its work does: across systems and across Concordant boundaries, resting on a person where a Champion is being taught and on a place almost never. The record holds no Higher Levril whose presence is inferred at one world alone. The Turquoise Dove's is read from field logs at boundary stations across at least two Concordants, which is what a Higher Levril's trail looks like. A Levril that stays with one planet, one station or one clearing for as long as a duty takes is doing a Dragon's work, which is frontier work and is local by design. A witness who believes a senior Levril has taken an interest in their world should expect to be wrong in one of two ways: it is a Dragon, or the interest is in someone, not somewhere.
 
-**Overbearers, Beautiful Monsters, and Threnes** are also meta-dimensional beings ranked below Celestials, but they are **not** Levrils and hold **no Cascade standing**. They are Class II Sapient Monsters, alongside Obligers and Gilded Saints. See [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/).
+**Overbearers, Beautiful Monsters, and Threnes** were once filed as meta-dimensional beings ranked below Celestials without Cascade standing, Class II sapient monsters beside Obligers and Gilded Saints. The Archive withdrew that class in 2832 UCSD ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). See [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/).
 
 ## Lineage
 
