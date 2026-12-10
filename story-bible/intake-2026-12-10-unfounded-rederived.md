@@ -57,3 +57,7 @@ Fable revised S01E02C01, S01E02C02, S01E03C01 and S01E03C02; Opus checked the ca
 ## Season 2: drafted 10 December 2026
 
 Fable revised S02E03C01 to C03, S02E10C01 and its index, and one line of S02E13C01; Opus reviewed them and swept Muffin's character page, Barsik's Codex paper (unchanged, with a later Verification Desk annotation) and Thrum's page. Muffin is an animal of Smart Pet grade, uncertified, of a kind and origin the record does not know. The small yes is the deck's habit. The power draw and the stopped units stay recorded with no cause. Eden's hazard register keeps its Class III entry, unamended: an institution's stale filing, which the Survey Archive's withdrawal does not reach. Season 5 also uses *Class III* (S05E06C03, the tapers at Dock Seven); that is for the Season 5 step.
+
+## Season 5: the tapers, ruled 10 December 2026
+
+Put to him as choices: **(a)** the tapers at Dock Seven become a boundary phenomenon, glowing knots the flexure off Threshold Station throws off, measured and classed but not alive, recommended; **(b)** they stay as boundary-native animals of the physical layer; **(c)** Season 5 stays as written, the tapers the one exception. **RULED (a)** (*"A, as recommended"*); **origin: accepted**. Fable revised S05E06C03; Opus revised *The Hyperfold Yield Combine* and Toval's page. That the tapers drift down the gradient a held aperture makes is an extension of the flexure as the record describes it (**origin: extension**).
