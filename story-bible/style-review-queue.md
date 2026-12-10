@@ -89,7 +89,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 75 | s02e01c02 | 1802 | 3.2 | ly | #2541 |
 | 76 | s01e00c13 | 1581 | 3.2 | it_is_not, pair | reviewed — no change |
 | 77 | s13e05c01 | 2589 | 3.1 | it_is_not, frag3 | reviewed — no change |
-| 78 | s15e06c02 | 3321 | 3.1 | pair | queued |
+| 78 | s15e06c02 | 3321 | 3.1 | pair | reviewed — no change |
 | 79 | s12e01c04 | 2367 | 3.1 | pair, not_open | queued |
 | 80 | s10e01c04 | 1388 | 3.1 | it_is_not | queued |
 | 81 | s00e01c02 | 1293 | 3.0 | ly, dash | queued |
