@@ -105,7 +105,7 @@ const DESIGNS = [
   },
   {
     id: "hyperfold-platform", name: "Hyperfold Yield Combine rendering platform", kind: "platform", sheet: "C", principles: [8],
-    owner: { text: "the Hyperfold Yield Combine, a licensed commercial concern", quote: "A licensed commercial concern that harvested boundary fauna for fold-transit stabiliser" },
+    owner: { text: "the Hyperfold Yield Combine, a licensed commercial concern", quote: "A licensed commercial concern that harvested a boundary phenomenon for fold-transit stabiliser" },
     era: { text: "ended at Dock Seven, 2831 UCSD", quote: "It ended at Dock Seven in 2831" },
     sources: [["src/lore/hyperfold-yield-combine.md", "Everything about it was lawful"]],
     page: true,
