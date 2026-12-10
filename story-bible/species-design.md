@@ -4888,7 +4888,7 @@ and rescue.
 
 ## A people who change bodies (working heading; no name yet) — a life from the slope (10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
 
-**Status: proposed; five choices ruled (A to E), 10 December 2026; F open.** `origin: his` for the direction quoted in
+**Status: proposed; all six choices ruled (A to F), 10 December 2026; the names await the language-design check.** `origin: his` for the direction quoted in
 the heading, which is the whole of what he has said. `origin: extension` for
 everything else below: it extends that direction under this file's own method
 (*The questions that actually decide a body*, the world first) and the
@@ -5429,7 +5429,7 @@ re-sits body-dependent ratings (recommended: yes, rank standing; it applies
 two rules already on pages). (iii) Whether the stage lengths are ever given
 in years (recommended: not until a character needs one).
 
-**F. Names: all proposed, none taken, each owed the `language-design` check
+**F. Names. — RULED 10 December 2026: 1 and 3 side by side, as working names,** Dermot's *"Take both names"*: *Clivari* of *Clivane* (the survey's name) and *the Watch-Held* (their own, in translation), each still owed the `language-design` check
 and a search for outside collisions.** The heading stays descriptive until he
 names them, as with Caldra's people; the Solstavi precedent is that the name
 was his own.
