@@ -22,6 +22,7 @@ The Krenyi, also called the Quiet-Built, are a long-lived humanoid people who ar
 - Physically attractive by most humanoid standards, and to humans emotionally unreadable. See [Humans, and the Attachment That Does Not Form](#humans-and-the-attachment-that-does-not-form).
 - Females outnumber males about three to one, at birth and across a lifetime.
 - Cannot interbreed with humans or any other species.
+- Fed much as a human is: a Krenyi takes nourishment from much the same foods as a human, and eats other kinds of food as well, for balance.
 - Finely tuned sensitivity, reflexes and awareness: low-light acuity, motion caught at the edge of vision, balance and righting, and a reaction that closes before a human has finished registering that something happened. **There is no sensory organ to point at: the whole body is the instrument.** See the two sections below.
 - Free by structure: no physical, social, or metaphysical mechanism exists within the story's cosmology by which a Krenyi could be owned or compelled. The older filings said *unenslavable*, which names the thing by its absence. The freedom is the fact.
 
