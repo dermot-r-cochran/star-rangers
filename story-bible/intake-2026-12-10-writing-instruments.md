@@ -54,3 +54,17 @@ Dermot, verbatim: *"Refabrication as craft and engineering"*. Opus put two quest
 - **It first appears as one sentence in *Enough, and Nothing Wasted*.** `origin: accepted`. He chose *"One sentence (Recommended)"*. The alternatives were: a glossary entry, a lore page drafted by Fable, or nothing yet.
 - **The glossary sentence of the earlier Reclaimers ruling is corrected to match.** `origin: extension`, of the hand-off. It had said the Reclaimers *"take back and make into new pads"*. It now says they take the material back, and refabrication makes the pads. The earlier ruling, *"reclaimed into new pads by the Reclaimers"*, still holds: the Reclaimers' part is the reclaiming. The lore sentence (*"goes to the Reclaimers, and it comes back as new pads"*) already fitted and is unchanged.
 - **Not yet ruled:** whether refabrication has a guild or a corps of its own, what it is called in Union Irish, and whether made minds practise it too. None is needed until a page or a chapter turns on it.
+
+## Later the same day: medical fabricators
+
+Dermot, verbatim: *"Medical fabricators can repair most living tissue and genetic defects, but there are ethical and practical limits."* `origin: his`, for the device, what it can do, and that it has limits.
+
+Opus put three questions to him as choices, each limit drawn from a page already published. He chose every recommended option. So each limit below is `origin: accepted`:
+
+- **Ethical:** repair, not enhancement (Smart Pet certification); consent, with animals under welfare certification; the body, not the line (germline correction goes through the Heritable Modification Protocols and only restores a documented sequence); memory and identity untouched (*What a Mind Is Carried By*).
+- **Practical:** ageing not undone, held off into the eleventh decade as `planetary-liaisons-and-recruiters.md` already says; the dead not raised; each fabricator built for one lineage's biochemistry; built and visible, never microscopic, working with surgical microdrones (the 15 November ruling).
+- **Placement:** a glossary entry, `src/glossary/medical-fabricator.md`, drafted by Opus as a definition, plus one sentence in *Enough, and Nothing Wasted*. He was offered: a sentence only, a lore page drafted by Fable, or the story bible only.
+
+**Extensions settled by Opus:** the Union Irish line, *Déantóir Leighis*, made by the canonical guide's rules (translate where the English coined). Like all Union Irish, it waits on a fluent speaker's check before the page locks. The borrowed image is the Heritable Modification Protocols' bench of sealed cylinders, which its alt describes truthfully.
+
+**Not ruled:** whether a fabricator built for humans serves the Krenyi, who share the human frame (a singular exception, so his to decide); how a fabricator works; and what it is called on the wards.
