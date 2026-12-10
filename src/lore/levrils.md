@@ -3,7 +3,7 @@ layout: lore-entry.njk
 title: "Levrils: Dragons and Constraint Literacy"
 category: "Entities"
 tags: [levrils, dragons, constraint-literacy, cascade, celestials, meta-dimensional, higher-dimensional]
-description: "Levrils are sapient meta-dimensional beings — the only meta-dimensional entities with a place in the Cosmic Cascade. Distinguished from sapient and non-sapient monsters by Cascade standing and constraint literacy."
+description: "Levrils are sapient meta-dimensional beings — the only meta-dimensional entities with a place in the Cosmic Cascade. Distinguished from every other being met at a boundary by Cascade standing and constraint literacy."
 plain: "Levrils are sapient beings who extend into higher dimensions than the four that Material-layer beings can reach, and the only meta-dimensional beings with a place in the Cosmic Cascade. They have no shape of their own: the witness supplies one, and at high-energy events every witness renders the same shape, which people call a dragon. Dragon is in fact the junior subclass, below Higher Levrils. Levrils may preserve coherence, contain, and teach constraint literacy; they may not rewrite rules, judge morality or reach past what they are permitted. That limit is one of permission, not power."
 known: learned
 known_note: "People speak of dragons, the Levrils they see; the subclasses, the lineage and the limit on intervention are specialist knowledge."
@@ -123,20 +123,16 @@ Whether the Dragon called [the Kept Line](/star-rangers/characters/the-kept-line
 
 ## Where Levrils Sit Among Meta-Dimensional Beings
 
-Meta-dimensional existence is not unique to Levrils, and the distinction that
-matters is not dimensional reach but **Cascade standing**. Levrils have it.
-The [Unfounded](/star-rangers/glossary/unfounded/), sapient monsters and
-incursives alike, under names like Obligers, Gilded Saints, Overbearers, Beautiful
-Monsters and Threnes, are equally meta-dimensional and have none, which means
-they are neither bound by Cascade constraints nor protected by them. Note that
-those names are **modes of failure rather than kinds**: nothing among the
-Unfounded exists by design, so there is no decision for a category to record.
-That is the sharpest available contrast with this page's subject. *Higher
-Levril* and *Dragon* are real subclasses of a real tier, because something
-above decided what a Levril would be. Non-sapient incursives
-have neither standing nor sapience.
+Levrils are the only meta-dimensional beings the record has confirmed, and the distinction that
+matters among the beings met at a boundary is not dimensional reach but **Cascade standing**. Levrils have it.
+A founded neighbour such as the [Caomhari](/star-rangers/glossary/caomhari/) can present as meta-dimensional
+without being so, and holds no standing here. The Archive once also filed sapient monsters and non-sapient
+incursives as meta-dimensional beings without standing, under names like Obligers, Gilded Saints,
+Overbearers, Beautiful Monsters and Threnes. It withdrew those classes in 2832 UCSD: no instrument had
+ever registered one ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). *Higher Levril* and
+*Dragon* are real subclasses of a real tier, because something above decided what a Levril would be.
 
-That three-class scheme is set out in full, with entry conditions and detection,
+The classification is set out in full, with entry conditions and detection,
 at [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/).
 It is not restated here.
 
@@ -144,7 +140,7 @@ It is not restated here.
 
 - "Dragons can override physics." (False: they operate *inside* physics+Etheric constraints, from a higher-dimensional vantage.)
 - "Levrils are moral judges." (False: enforcement tiers are structural, not moral.)
-- "All higher-dimensional beings are Levrils." (False: monsters and incursives are also meta-dimensional but lack Cascade standing.)
+- "Anything seen at a boundary is a Levril." (False: a founded neighbour can present as meta-dimensional, and a [Membrane Shadow](/star-rangers/lore/membrane-shadows/) is no being at all.)
 - "A Levril appearing in Material space is a miracle." (False: it is dimensional translation with measurable field effects.)
 - "The witness saw what it really looks like." (False — see *What a Levril Looks Like* above, which is the whole of the answer.)
 - "Levrils choose to appear to the faithful." (False: below enforcement salience, noticing is rendering work done by the witness, and the clustering of reports among the contemplative is practice, not election — see *Who Notices* above.)
