@@ -1,0 +1,3 @@
+### Changed
+
+- **Season 7's first episode holds no entity** (`src/seasons/s07/e01/s07e01c01.md` to `s07e01c03.md`, 2026-12-10, Fable; Phase 1, Season 7 of `story-bible/intake-2026-12-10-unfounded-rederived.md`). **origin: accepted** (his *"All as recommended"* to the intake's four choices). The process at Dock Seven has not resolved because an incomplete transference does not finish itself. What kept the account from being told was people: the Council's citation, comfort settling an unsettled question, a debt nobody named. Syra weighs physics against paperwork, and nothing else was ever at the edge but the levril. The counter-doctrine stays, aimed at the pattern. The `canon_facts`, tags and `related:` follow; ids, dates and `comment_id`s are unchanged.
