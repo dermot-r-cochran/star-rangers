@@ -1280,7 +1280,7 @@ valid-for-its-author: a rendering by someone who never saw the subject, worked
 from a description, or had reasons to flatter. A grey-alien bust is wrong as
 lore and *interesting* as a popular-press impression by an illustrator who never
 met one — and it then illustrates the very refusal
-[What the Record Refuses](../src/lore/what-the-record-refuses.md) makes. Test an
+[What the Record Refuses](../src/story-engine/what-the-record-refuses.md) makes. Test an
 image the way the boundary already tests prose: not *is this true?* but *could
 someone in this world have made it, and would they have made it this way?*
 
@@ -1349,7 +1349,7 @@ physically in the frame.
   is a claim about what the world could manufacture. An artist working in 2826
   does not put a twenty-first-century desk lamp in a 2826 scene, so the codex
   frame has nothing to explain it with. The record already holds the doctrine
-  this rests on: [What the Record Refuses](../src/lore/what-the-record-refuses.md)
+  this rests on: [What the Record Refuses](../src/story-engine/what-the-record-refuses.md)
   treats the sprung, jointed, domed desk lamp as *"as much a period object as a
   wall of dials,"* and sets out what light, displays and surfaces actually look
   like here.
@@ -3047,7 +3047,7 @@ has to change. Two tests before generating:
 **What a display actually looks like** (Dermot, 13 August: *"I don't believe in
 holograms — the displays would be more like a Kindle, less glowing lights and
 more like a static object, or even a book that is not a book"*). This is now
-canon on `src/lore/what-the-record-refuses.md`, and it is the positive answer
+canon on `src/story-engine/what-the-record-refuses.md`, and it is the positive answer
 every prompt in this file should reach for:
 
 - **Matte, still and unlit.** A thin rigid sheet, or a bound stack of them,

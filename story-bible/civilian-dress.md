@@ -52,7 +52,7 @@ and the record now holds no character who dresses old. See* Ashcombe, ruled
 
 2. **No names, no words on cloth.** *No Ranger's name is written on their
    clothing … the era has no use for them* (`rank-insignia-and-uniform.md`;
-   `src/lore/what-the-record-refuses.md`). The plainmark carries no letters or
+   `src/story-engine/what-the-record-refuses.md`). The plainmark carries no letters or
    numerals (`src/lore/plainmark.md`). DERIVED: the habit is the era's, not the
    Corps' alone, so civilian clothes carry no names, slogans, logos or lettering.
 

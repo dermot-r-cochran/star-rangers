@@ -16,7 +16,7 @@ Ask a Mnemari mediator how they can quote both sides of a two-century-old bounda
 
 The **Mnemari** are a sapient people native to **[Ilenne](/star-rangers/lore/planets/ilenne/)**. Two linked traits distinguish them from every other catalogued Federation species. Mnemari biology sets no natural upper bound on lifespan. Mnemari cognition does not naturally lose episodic memory to time the way every other known sapient mind does. Neither trait makes a Mnemari hard to kill. Both make a Mnemari hard to finish knowing.
 
-The first Federation filing called the Mnemari *humanoid*, and the word meant what it still means in the name of the facilities standard below: that a Mnemari shares a room, an atmosphere and a table with a human without special arrangement. It was never a description of the body. That body was built by Ilenne's dry uplands, is filed in the [frame](/star-rangers/lore/cross-biosphere-taxonomy/) Endoskelia, and is not on the human frame. The [standing refusal](/star-rangers/lore/what-the-record-refuses/) names the Mnemari among the peoples none should describe, draw or imagine as a human silhouette.
+The first Federation filing called the Mnemari *humanoid*, and the word meant what it still means in the name of the facilities standard below: that a Mnemari shares a room, an atmosphere and a table with a human without special arrangement. It was never a description of the body. That body was built by Ilenne's dry uplands, is filed in the [frame](/star-rangers/lore/cross-biosphere-taxonomy/) Endoskelia, and is not on the human frame. The [standing refusal](/star-rangers/story-engine/what-the-record-refuses/) names the Mnemari among the peoples none should describe, draw or imagine as a human silhouette.
 
 ## Indefinite, Not Immortal
 

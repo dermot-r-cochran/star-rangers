@@ -32,7 +32,7 @@ So suppose a fold joins two places at a moment that is simultaneous in *some* st
 
 Now suppose the return is also by fold, through a second fold whose shared moment belongs to a *different* state of motion. Both legs are faster than light, so the protection in Q1, a return leg slower than light, is gone. The two offsets can add, and the round trip can close with the hull arriving home before it left, by up to roughly *2v·d/c²*.
 
-The argument is old. Richard Tolman set it out for signals faster than light in 1917 CE (2117 UCSD), and Matt Visser gave the form for a ring of shortcuts, each harmless alone, in 1997 CE (2197 UCSD). The record refuses every retrocausal influence and every visit to the past ([What the Record Refuses](/star-rangers/lore/what-the-record-refuses/)), so the case must not arise. The question is only how it is kept from arising.
+The argument is old. Richard Tolman set it out for signals faster than light in 1917 CE (2117 UCSD), and Matt Visser gave the form for a ring of shortcuts, each harmless alone, in 1997 CE (2197 UCSD). The record refuses every retrocausal influence and every visit to the past ([What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/)), so the case must not arise. The question is only how it is kept from arising.
 
 The scale of the danger, at a relative speed of one hundred kilometres a second between the two shared moments:
 

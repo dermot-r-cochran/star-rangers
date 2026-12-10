@@ -9,7 +9,7 @@ goes wrong. Written 8 September 2026 at Dermot's line, verbatim:
 > alien linguistic patterns and common failure modes for translation
 
 Nothing here is new canon. Every claim below is derived from
-`src/lore/what-the-record-refuses.md`, `src/lore/star-rangers-academy.md`
+`src/story-engine/what-the-record-refuses.md`, `src/lore/star-rangers-academy.md`
 (the Xenolinguistics Branch), the species and planet pages it cites, and the
 *Below the Roof* chapters, and says so; where the derivation runs out the line
 says **open** and the decision is Dermot's. Written unasked, as a draft, on

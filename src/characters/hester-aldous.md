@@ -34,7 +34,7 @@ Everything in her care came off the ship. The world supplied air, water and chal
 
 The streams she grew up beside are winterbournes: they run from midwinter to early summer while the water table stands high, then fall back to dry gravel by late summer and stay that way until the rain returns. Nobody on the planet finds this remarkable, which is why the world is named for it. The high down has no stream at any season, and where the flock drinks in the dry half of the year, the record does not say; the one water on the high down the record describes is Winnow Hanger's dew pond, four kilometres from any spring and fed by mist combed out of a hillside wood, and that is Winnow Hanger's, not Marlbrook's. What the flock does on the arable, if it comes down to it at all, the record does not say either.
 
-None of this is quaint in the sense of being backward. The thatch on the Marlbrook houses is certified and periodically recertified, the medicine is current, and the fold route is a day away. [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/) says of places like hers that technology which does not announce itself does not reshape what a place looks like, and nothing about the last several centuries has made a sheep stop keeping a hillside.
+None of this is quaint in the sense of being backward. The thatch on the Marlbrook houses is certified and periodically recertified, the medicine is current, and the fold route is a day away. [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/) says of places like hers that technology which does not announce itself does not reshape what a place looks like, and nothing about the last several centuries has made a sheep stop keeping a hillside.
 
 ## Character Notes
 
@@ -55,6 +55,6 @@ Her kin. What the name owes to the register of the world's place-names, or to th
 - [Winterbourne](/star-rangers/lore/planets/winterbourne/), the world, its spring line, its villages and the question it will not settle
 - [The Forest Is Waiting](/star-rangers/lore/the-forest-is-waiting/) and [The Thin Inheritance](/star-rangers/lore/the-thin-inheritance/), for why the turf needs the flock and the soil needs the turf
 - [Rivers Old, Lakes Young](/star-rangers/lore/rivers-old-lakes-young/), for the water under the down and where it comes out
-- [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/), for why a certified thatch and a day's fold route leave a village looking like a village
+- [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/), for why a certified thatch and a day's fold route leave a village looking like a village
 - [New Cotswolds](/star-rangers/lore/new-cotswolds/), the record's other downland country, where the intent is a filed document with a date on it
 - [The Kingdom of the Five Islands](/star-rangers/lore/planets/kingdom-of-the-five-islands/) and [The Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/), for the administrative category Winterbourne shares with the one and the membership it has never pressed with the other

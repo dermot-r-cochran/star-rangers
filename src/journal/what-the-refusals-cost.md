@@ -9,7 +9,7 @@ image_alt: "A family of elephants walking away along a track into open plains at
 image_caption: "Elephant Family at Dusk, Maasai Mara, Kenya, 2025"
 ---
 
-A refusal is usually written up as a virtue. [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/) lists every shortcut this setting declines and the physics it keeps instead, and [Special Pleading](/star-rangers/journal/special-pleading/) says why I hold the line on magic and petitionary prayer: an exception made on request is the one thing the whole system is built to refuse. Both pages are about what the rules are for. Neither asks what they cost. That is the other column of the ledger, and a writer who never fills it in has not really chosen anything, only preferred something.
+A refusal is usually written up as a virtue. [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/) lists every shortcut this setting declines and the physics it keeps instead, and [Special Pleading](/star-rangers/journal/special-pleading/) says why I hold the line on magic and petitionary prayer: an exception made on request is the one thing the whole system is built to refuse. Both pages are about what the rules are for. Neither asks what they cost. That is the other column of the ledger, and a writer who never fills it in has not really chosen anything, only preferred something.
 
 So, plainly: two refusals, each of which closed off a whole family of stories.
 

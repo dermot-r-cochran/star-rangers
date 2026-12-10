@@ -43,7 +43,7 @@ blueprint figure not cited is a derivation from real physics and is marked
    design figure: the Lee-class carries **eighteen months without resupply**
    (`src/lore/kalypsis-dawn.md`, canon).
 
-5. **Technology does not announce itself** (`src/lore/what-the-record-refuses.md`
+5. **Technology does not announce itself** (`src/lore/environmental-technology-design.md`
    and `the-honest-dark.md`, canon): matte displays, grey-box plant, nothing
    that glows for effect. *So:* a hull is dull, patched where it has been
    repaired, and lit almost nowhere. A lit flank is the stock image and is

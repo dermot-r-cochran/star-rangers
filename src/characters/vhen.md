@@ -21,7 +21,7 @@ The account is of humans, and is fair to them by its own repeated insistence. Hu
 
 - Keeper of the meeting-chorus of Thavren, undated. The record fixes neither the contact between Thavren and the [Federation](/star-rangers/lore/federation-of-sentient-beings/) nor the recital more closely than that. [The Two Songs of the Loud People](/star-rangers/codex/the-two-songs-of-the-loud-people/).
 - Holds the chorus's corrected error about human aggression — the once a human body stayed quiet all the way to the end of a thing — as a mark and a change of practice, not a scene, as the old keepers ruled. The chorus confirmed that passage in full unison, which the translation desk is advised is rare.
-- The receiving desk's filing note holds the account valid for its keeper and notes one asymmetry: it measures humans against Thavren's baseline throughout, as [every record does that has not yet noticed it is doing it](/star-rangers/lore/what-the-record-refuses/).
+- The receiving desk's filing note holds the account valid for its keeper and notes one asymmetry: it measures humans against Thavren's baseline throughout, as [every record does that has not yet noticed it is doing it](/star-rangers/story-engine/what-the-record-refuses/).
 - The first Ovruhn individual the record names; [Mhoren](/star-rangers/characters/mhoren/), keeper of the oldest chorus, is the second.
 
 ## Character Notes
@@ -36,4 +36,4 @@ Vhen is *they* in the record's translation register, as every Ovruhn individual 
 - [The Ovruhn (Deep-Sung)](/star-rangers/lore/ovruhn/) — Thavren, the under-song, and chorus-keeping
 - [Mhoren](/star-rangers/characters/mhoren/), keeper of the oldest chorus, whose history of the Ovruhn, [The Quiet Has No Far Side](/star-rangers/codex/the-quiet-has-no-far-side/), defers to Vhen on the loud people
 - [The Federation of Sentient Beings](/star-rangers/lore/federation-of-sentient-beings/)
-- [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/)
+- [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/)

@@ -68,7 +68,7 @@ The record has found the same requirement met in at least three other shapes, an
 
 ## What the Survey Does With This
 
-The practical content is the same as the taxonomy file's and the page states it to be exhaustive rather than novel. A medic treats the requirement, not the molecule: a boundary that is failing, a metabolism that is starved, a record that is being miscopied, an organisation that has lost a part it cannot replace. Each is recognisable in a life whose chemistry the medic has never seen, and each has a treatment logic that does not depend on it. A life-support officer provisions for the metabolism as filed. A first-contact specialist looks for the four requirements and the finding about the mind, [never for a body plan](/star-rangers/lore/what-the-record-refuses/), and never for a chemistry.
+The practical content is the same as the taxonomy file's and the page states it to be exhaustive rather than novel. A medic treats the requirement, not the molecule: a boundary that is failing, a metabolism that is starved, a record that is being miscopied, an organisation that has lost a part it cannot replace. Each is recognisable in a life whose chemistry the medic has never seen, and each has a treatment logic that does not depend on it. A life-support officer provisions for the metabolism as filed. A first-contact specialist looks for the four requirements and the finding about the mind, [never for a body plan](/star-rangers/story-engine/what-the-record-refuses/), and never for a chemistry.
 
 **And nobody argues from substrate to standing.** That a people's record is a composition, or a partner, or a telling, says nothing about the people. The [Ilveth](/star-rangers/lore/ilveth/), running cold in a solvent that is not water, are in the Corps. The four requirements are what a life does. What it is made of is a fact about its world, and the record files it as one.
 
@@ -78,5 +78,5 @@ The practical content is the same as the taxonomy file's and the page states it 
 - [The Shape of a Life](/star-rangers/lore/the-shape-of-a-life/) — the arc, gender, winnowing and the person, generalised the same way
 - [Formtype](/star-rangers/glossary/formtype/) — life as grammar, DNA as neither grammar nor vocabulary
 - [Habitable for Whom](/star-rangers/lore/habitable-for-whom/) — the same discipline applied to worlds
-- [What the Record Refuses](/star-rangers/lore/what-the-record-refuses/) — the human frame, and why no archetype specifies a body
+- [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/) — the human frame, and why no archetype specifies a body
 - [What a Mind Is Carried By](/star-rangers/lore/what-a-mind-is-carried-by/) — the same move on the other formtype: what any carrier of a mind has to do, and the carriers the record has met

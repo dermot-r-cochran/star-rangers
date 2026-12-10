@@ -42,7 +42,7 @@ What the round does is quieter than the table suggests. A member's work is looke
 
 **The yearly showing** puts the season on a public wall, usually a concourse the habitat lends for the purpose. The works are chosen by a selector from outside. By a custom most societies keep, every member who entered has at least one work hung.
 
-**Prints and sheets** are entered separately. A print is a made object: the picture set down on a surface, mounted, and passed from hand to hand. A sheet entry is shown on a sheet large enough for the room to read. It is [matte and unlit like every display of the period](/star-rangers/lore/what-the-record-refuses/), and it is read in the room's ordinary light. A **relief print** carries its tones as depth and is read by the hand, the way [a guild plate](/star-rangers/lore/guild-distinctions/) is.
+**Prints and sheets** are entered separately. A print is a made object: the picture set down on a surface, mounted, and passed from hand to hand. A sheet entry is shown on a sheet large enough for the room to read. It is [matte and unlit like every display of the period](/star-rangers/lore/environmental-technology-design/#displays-and-light), and it is read in the room's ordinary light. A **relief print** carries its tones as depth and is read by the hand, the way [a guild plate](/star-rangers/lore/guild-distinctions/) is.
 
 ## The Honest Capture
 

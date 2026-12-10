@@ -50,7 +50,7 @@ before a chapter asks.
    *"never loses a morpheme"*; the linguist decides what a word means *"and
    own[s] the error"*; the machine's output is *"candidate readings with
    confidence stated, never a voice in your ear pretending to be the alien"*
-   (`src/lore/what-the-record-refuses.md`, *Signal and Distance*;
+   (`src/story-engine/what-the-record-refuses.md`, *Signal and Distance*;
    `src/codex/xenolinguistics-handbook-failure-modes.md`).
 3. **Nothing carries faster than a hull.** *"FTL channels transit matter; they
    do not carry standalone information"* (`src/lore/ftl-mechanics.md`). So a
