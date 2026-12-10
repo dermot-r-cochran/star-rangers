@@ -80,7 +80,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 66 | s10e02c01 | 2236 | 3.5 | pair, not_open | reviewed — no change |
 | 67 | s14e04c01 | 2503 | 3.5 | frag3 | reviewed — no change |
 | 68 | s14e01c04 | 3029 | 3.5 | it_is_not | reviewed — no change |
-| 69 | s02e13c01 | 2560 | 3.5 | frag3 | queued |
+| 69 | s02e13c01 | 2560 | 3.5 | frag3 | reviewed — no change |
 | 70 | s05e05c01 | 2756 | 3.4 | not_x_but | queued |
 | 71 | s00e02c01 | 1107 | 3.4 | ly | queued |
 | 72 | s11e05c01 | 2310 | 3.3 | frag3 | queued |
