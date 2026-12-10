@@ -68,3 +68,7 @@ Opus put three questions to him as choices, each limit drawn from a page already
 **Extensions settled by Opus:** the Union Irish line, *Déantóir Leighis*, made by the canonical guide's rules (translate where the English coined). Like all Union Irish, it waits on a fluent speaker's check before the page locks. The borrowed image is the Heritable Modification Protocols' bench of sealed cylinders, which its alt describes truthfully.
 
 **Not ruled:** whether a fabricator built for humans serves the Krenyi, who share the human frame (a singular exception, so his to decide); how a fabricator works; and what it is called on the wards.
+
+## Later the same day: how long a repair takes
+
+Dermot, verbatim: *"This process can often take months for severe or critical injuries"*. `origin: his`. Added to `src/glossary/medical-fabricator.md` as an extension: in the body, in the *plain:* line, and as its own practical limit, *Time*. A search of the chapters found no injury that heals faster than this ruling allows, so no chapter conflicts with it.
