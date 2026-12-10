@@ -99,7 +99,7 @@ const STRANDS = [
         evidence: [SUMMARY, "Strand A — the Threshold Station survey team (Galahad, Syra, Rook-7) investigating the forty-second chronometer discrepancy."] },
       { label: "B", name: "Elvira and Aldera at the Marsh Causeway", cast: ["elvira", "aldera"],
         chapters: ["s01e00c00", "s01e00c01", "s01e00c02", "s01e00c03", "s01e02c00"],
-        evidence: [SUMMARY, "Strand B — Elvira and Aldera at the Marsh Causeway, working an Obliger feeding pattern alone."] },
+        evidence: [SUMMARY, "Strand B — Elvira and Aldera at the Marsh Causeway, working an obligation loop kept going by people alone"] },
     ],
   },
   { seasons: [3, 5], none: [SUMMARY, "Season 3 and Season 5, as published, each run a single dominant POV (Tissadelle) paired with one contrasting local POV (Sohrel; Órla) rather than two fully independent strands"] },
