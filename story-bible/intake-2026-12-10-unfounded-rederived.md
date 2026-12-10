@@ -61,3 +61,7 @@ Fable revised S02E03C01 to C03, S02E10C01 and its index, and one line of S02E13C
 ## Season 5: the tapers, ruled 10 December 2026
 
 Put to him as choices: **(a)** the tapers at Dock Seven become a boundary phenomenon, glowing knots the flexure off Threshold Station throws off, measured and classed but not alive, recommended; **(b)** they stay as boundary-native animals of the physical layer; **(c)** Season 5 stays as written, the tapers the one exception. **RULED (a)** (*"A, as recommended"*); **origin: accepted**. Fable revised S05E06C03; Opus revised *The Hyperfold Yield Combine* and Toval's page. That the tapers drift down the gradient a held aperture makes is an extension of the flexure as the record describes it (**origin: extension**).
+
+## Season 7: drafted 10 December 2026
+
+Fable revised S07E01C01 to C03: closure-prevention is something people do (a martyrdom narrative, comfort settling an unsettled question, an unnamed debt), nothing at the edge held it, and the Ranger counter-doctrine is aimed at the pattern. Opus swept Syra's page and put a dated note on the Journal entry. The glossary page *Gilded Saints* (whose `revealed_by` is S07E01C01), *Levril*, *Levrils*, *Upwelling* and Sorcha's page still carry the old classes and wait for the cross-season withdrawal.
