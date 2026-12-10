@@ -1,3 +1,0 @@
-### Changed
-
-- **The Marsh Causeway chapters hold no entity** (`src/seasons/s01/e02/s01e02c01.md`, `s01e02c02.md`, `src/seasons/s01/e03/s01e03c01.md`, `s01e03c02.md`, 2026-12-10, Fable; Phase 1, Season 1 of `story-bible/intake-2026-12-10-unfounded-rederived.md`). **origin: accepted** (his *"B, as recommended"*, over A, keep them, and C, remove them outright). The loop is now wholly human: the boundary's own oscillation shifts the substrate, the survey office filed it as instrument fault, and nobody asked. The anchor is a piece of the boundary held still at the grove's root plate, an **origin: extension** of Rook-7's static perturbation. The `canon_facts`, tags and descriptions follow; ids, dates and `comment_id`s are unchanged.
