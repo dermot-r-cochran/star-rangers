@@ -23,13 +23,13 @@ She is a [Smart Pet](/star-rangers/glossary/smart-pet/), a field observer for th
 
 Her designation is the ordinary one. The certified subsystem rides in her collar, as every Smart Pet's does, and nothing is fitted to her body: a Smart Pet is not a [cyborg](/star-rangers/glossary/cyborg/), and Aldera is not one either. Her welfare sits under the same certification and re-certification as Barsik's and [Bubochka](/star-rangers/characters/bubochka/)'s, and under nothing more.
 
-Aldera experiences the [boundary zone](/star-rangers/glossary/boundary-zone/) as texture. A particular wrongness in the air pressure. A microvibration in the reeds with a rhythm nothing biological produces. She knows when something is feeding before she can name what it is feeding on.
+Aldera experiences the [boundary zone](/star-rangers/glossary/boundary-zone/) as texture. A particular wrongness in the air pressure. A microvibration in the reeds with a rhythm nothing biological produces. She knows when something in a place is wrong before she can name what it is.
 
-She knows this because she was trained to know it. And because she is a cat. Cats have always been better at detecting predators than their companions tend to believe.
+She knows this because she was trained to know it. And because she is a cat. Cats have always been better at noticing what is wrong in a place than their companions tend to believe.
 
 ## What the Collar Is For
 
-Not for noticing. Her sensitivity to boundary phenomena is natural, predates the collar, and is the trait the agency selected her for; the wild cat Nessa reads the same signal with nothing fitted at all. The certified subsystem and its harness do carry sensors, which is how a figure reaches her log: a ratio between two frequencies, a fall of four percent in air pressure. And the collar is the channel. Aldera's entire method is filed logs, and the subsystem she wears is what carries them into the agency's file, so that what she logs is what she saw and not a handler's account of it. What she notices, she notices herself. The collar measures it, and makes it reach the file.
+Not for noticing. Her sensitivity to boundary phenomena is natural, predates the collar, and is the trait the agency selected her for; the wild cat Nessa reads the same signal with nothing fitted at all. The certified subsystem and its harness do carry sensors, which is how a figure reaches her log: a ratio between two frequencies, a change in air pressure. And the collar is the channel. Aldera's entire method is filed logs, and the subsystem she wears is what carries them into the agency's file, so that what she logs is what she saw and not a handler's account of it. What she notices, she notices herself. The collar measures it, and makes it reach the file.
 
 A collar is also the one thing about her a stranger might notice, which is why the agency posts its observers where a cat in a collar is ordinary: a habitat's research deck, a station desk, a rail on a causeway outpost. A mascot gets left alone with the paperwork. A cat on a rail gets left alone with the marsh.
 
@@ -39,9 +39,9 @@ Aldera communicates through filed logs. She does not volunteer information that 
 
 She is aware of Rook-7 through the wider inter-agency channels the detective agency and the police department both draw on, not through any shared chain of command — Rook-7 answers to Threshold Station's police department, not to the agency. Direct contact within the story has not yet occurred. Whether their shared log format is a common protocol or a convergent development is not yet established.
 
-She identified the Obliger feeding signature before Galahad arrived at the causeway. She noted the loop structure — attempt, failure, confusion, renewed attempt — and classified it correctly as a feeding mechanism rather than a boundary problem.
+She had the loop before Galahad arrived at the causeway. She noted its structure (attempt, failure, confusion, renewed attempt) and filed that nothing was feeding on it: no presence in the sector, only people who did not know why the circles failed.
 
-Her recommendation is precise: name what is known. Clarity breaks the loop. Ambiguity is the food source.
+Her recommendation is precise: name what is known. Clarity breaks the loop, because the loop was only ever kept by not knowing.
 
 She filed, and she waited, for three years. Elvira asked in the end — on the record, in [The Right Question](/star-rangers/seasons/s01/e03/s01e03c01/) — and Aldera answered.
 

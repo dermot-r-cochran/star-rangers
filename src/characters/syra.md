@@ -29,7 +29,7 @@ Syra is a Fellow of the Survey Corps, the guild's highest [distinction](/star-ra
 
 ## Character Notes
 
-Syra resists ambiguity not because she dislikes uncertainty but because ambiguity is a feeding condition for certain kinds of entities. She keeps her models explicit. When she does not know something, she says so.
+Syra resists ambiguity not because she dislikes uncertainty but because a question left vague is where a loop begins: people go on acting without knowing why, and nobody asks. She keeps her models explicit. When she does not know something, she says so.
 
 She detects pattern drift — the moment a social situation stops matching its stated terms — and withdraws relevance from it. She does not make scenes. She simply stops participating. This tends to communicate more than a scene would have.
 

@@ -45,3 +45,11 @@ Counted by a search for the mode names, *Unfounded*, *incursive*, *sapient monst
 2. **Muffin's power draw at the galley wall** (S02E10C01, a binding `canon_fact`). **(a) Recommended:** leave it as the file already leaves it, recorded and joined to no cause. **(b)** Give it a cause in boundary physics, which would put a boundary zone on Eden.
 3. **Where Muffin comes from.** **(a) Recommended:** an uncertified animal of Smart Pet grade whose origin the record does not know, a marked absence. **(b)** A named origin, which needs a chapter.
 4. **Order of work.** **(a) Recommended:** one season at a time, Season 1 first, each season one PR with its Archive pages, so every merge leaves the record consistent. **(b)** All chapters first, then the Archive.
+
+## Season 1: drafted 10 December 2026
+
+Fable revised S01E02C01, S01E02C02, S01E03C01 and S01E03C02; Opus checked the canon and every `canon_facts` line, and swept the Season 1 Archive pages (`src/lore/dryadic-trees.md`, `src/timeline/year-0-causeway-convergence.md`, `src/seasons/s01/e02/index.md`, S01E06C01's list, `src/lore/physics-comparison.md`, and the Aldera, Elvira, Rook-7, Syra and Galahad Thorne pages; `src/journal/everyone-holds-a-piece.md` keeps its text under a dated note).
+
+- **The loop** is wholly human: the survey office filed the drift as instrument fault, Thorne filed the sayable version, Elvira did not ask and Aldera was not asked. Aldera's withheld finding is now *no presence in the sector* (**origin: accepted**, the ruling's shape B).
+- **The anchor** is a fold of the boundary caught on the grove's joined root extensions and held still, the static component Rook-7 already measured (**origin: extension** of Rook-7's static-perturbation line in S01E03C02, Fable's). Put to him as a choice: (a) as drafted, recommended; (b) leave what was held wholly unnamed, a marked absence. **RULED (a)**, 10 December 2026 (*"Yes, option A, as recommended"*); this part is now **origin: accepted**.
+- **Left for the cross-season step**, as interim-superseded under CLAUDE.md: `src/glossary/obligers.md`, `src/glossary/court-fae.njk`, the Obliger sections of `src/lore/predatory-entities.md` and `src/lore/meta-dimensional-beings.md`, and `src/lore/umbral-moon.md`.

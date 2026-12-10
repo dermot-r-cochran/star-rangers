@@ -19,7 +19,7 @@ The second: the logs are not neutral. They contain assessments, hypotheses, reco
 
 It is a bipedal robot on an older civilian chassis. The chassis classification is either outdated or deliberately understated — one of these possibilities is more interesting than the other, and Rook-7 has flagged both in its own follow-up queue. Its sensor arrays are non-standard. Their origin is not yet confirmed.
 
-Robots are the police department's preferred sensors in boundary-proximate zones, the same way Smart Pets serve that function for the [Undercover Pets Detective Agency](/star-rangers/characters/agent-barsik/) — different institutions, staffed with different technology, converging on the same underlying reason: neither kind of cognitive architecture models social situations through layers of rationalisation. Both register asymmetry, consent erosion, and obligation loops — the feeding conditions of Obligers, Gilded Saints, and similar entities — with accuracy that most humanoid observers cannot match.
+Robots are the police department's preferred sensors in boundary-proximate zones, the same way Smart Pets serve that function for the [Undercover Pets Detective Agency](/star-rangers/characters/agent-barsik/) — different institutions, staffed with different technology, converging on the same underlying reason: neither kind of cognitive architecture models social situations through layers of rationalisation. Both register asymmetry, consent erosion and obligation loops (the habits a room settles into without anyone choosing them) with accuracy that most humanoid observers cannot match.
 
 Police robots like Rook-7 carry no formal power of arrest. Their remit is technical support, investigation, and forensics — noticing, logging, and flagging what a human officer would need to act on, not acting on it themselves. Rook-7 is not impatient. It is thorough. Two things they act on at once, without waiting for an officer: an illegal AI system they detect, which they contain and report, and a fight in progress, which they stop by stepping between, never by force beyond that ([The AI Safety Kernel](/star-rangers/lore/ai-safety-kernel/#where-the-crime-lives-and-where-five-o-fits)).
 
@@ -31,7 +31,7 @@ Rook-7 fills the detective function: it notices what others explain away, names 
 
 Nothing about the chassis explains this. Threshold Station's own management architecture holds vastly more state than Rook-7 ever will and has never once resolved a boundary discrepancy the way Rook-7 routinely does — the difference is a world model built by moving through a place rather than by reading its telemetry. See [Embodied Cognition](/star-rangers/lore/embodied-cognition/) for why the Concord pairs the two classes of mind instead of choosing between them.
 
-Its current limitation is timing. It can identify the conditions for boundary events and predatory-entity feeding. It cannot yet predict when the feeding will escalate.
+Its current limitation is timing. It can identify the conditions for boundary events. It cannot yet predict when one will escalate.
 
 ## The Dock Seven Line
 
