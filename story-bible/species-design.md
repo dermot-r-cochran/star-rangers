@@ -4888,7 +4888,7 @@ and rescue.
 
 ## A people who change bodies (working heading; no name yet) — a life from the slope (10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
 
-**Status: proposed; three choices ruled (A, B and C, 10 December 2026).** `origin: his` for the direction quoted in
+**Status: proposed; three choices ruled (A, B and C) and one provisional (D), 10 December 2026.** `origin: his` for the direction quoted in
 the heading, which is the whole of what he has said. `origin: extension` for
 everything else below: it extends that direction under this file's own method
 (*The questions that actually decide a body*, the world first) and the
@@ -5233,7 +5233,7 @@ allegories of the theme, and no page should say they are.
 - **The wise old.** The returned hold watches because they are free to and
   are in contact, not because they are wiser.
 
-### The body, on paper (proposed; the image sheet is owed)
+### The body, on paper (ring of five provisional, 10 December 2026; the image sheet is owed)
 
 The skill's step 3 asks for three plans studied in images before any body is
 fixed. This is the paper half only. The life cycle above does not depend on
@@ -5384,7 +5384,7 @@ costs and the Earth animal a generator, or a reader, would pull it toward.
    and the body stops needing them. *Pull:* the snake, the same animal in a
    new skin.
 
-**D. The body plan.** Ring of five (recommended on paper only), long body,
+**D. The body plan. — PROVISIONAL 10 December 2026: the ring of five,** Dermot's *"Yes, ring provisionally"*, pending the three-plan image sheet, which may confirm it or put another plan forward. Ring of five (recommended on paper only), long body,
 or column, as above. *Basis:* reasoning from the slope. No image has tested
 any of them, and the first sheet is expected to fail.
 
