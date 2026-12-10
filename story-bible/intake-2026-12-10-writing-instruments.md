@@ -87,3 +87,17 @@ Dermot, verbatim: *"Krenyi can absorb similar foods to humans but other kinds of
 
 - **Not ruled:** which other kinds of food they need, and what *balance* means for their body. The page names neither.
 - **Not a conflict:** the page's rule that Krenyi immunity takes foreign genetic material apart governs blood, grafts and interbreeding, and food is digested. No page says otherwise, and this ruling needs no sentence on it.
+
+## Later the same day: Krenyi energy from light and from Levrils
+
+Dermot, verbatim: *"Kyreni can absorb energy from light or directly from Levrils"* (*Kyreni* is his spelling of Krenyi, as in the 17 October 2026 intake). `origin: his`.
+
+Opus put three questions to him as choices. He chose the recommended option on each, so each is `origin: accepted`:
+
+- **Freely, never a lever.** A Krenyi can draw energy from a Levril that is present and allows it. Neither owes it, and it is never exchanged for cooperation, so the Krenyi page's floor stands. The alternatives offered: the Krenyi draws it alone, or the Levril gives it.
+- **Alongside food.** Food and water stay their nourishment. Light also feeds them, as his earlier healing ruling already needed. Energy from a Levril is rare and never needed. The alternatives offered: light is a need for staying well, or either source can sustain a Krenyi without food.
+- **The fact, not the why.** The record states the ability and nothing about how or why it works. It is never a clue to their origin, which stays shut (`CLAUDE.md`, *Evolved minds*: their maker is not on the record). The alternatives offered: the record files it as something Krenyi say of themselves, or it stays in the story bible only.
+
+On the page (`src/lore/krenyi.md`, not locked), as extensions: the diet bullet adds light, and a new paragraph in *Levrils, and the Paradox That Isn't One* states the Levril channel under the three rulings.
+
+**Not ruled:** how much energy it is; whether any other people can do the same, which would be a second instance of a singular exception, so his to decide; and what a Levril experiences when it happens.
