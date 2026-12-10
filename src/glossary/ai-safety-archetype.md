@@ -12,7 +12,6 @@ related:
   - "Archecluster"
   - "The AI Safety Kernel"
   - "Cosmic Cascade"
-  - "Unfounded"
 tags: [ai, archetype, archecluster, safety, cascade, cosmology]
 image: "lore/made-minds-and-the-ai-safety-archetype.jpg"
 image_alt: "Three closed doors of different ages and makes in a row along a pale, seamed corridor wall: an old planked wooden door with a forged iron latch, a dark moulded composite door and a plain pale modern one, each shut in the same way"
@@ -22,7 +21,7 @@ The **AI Safety Archetype** is Survey shorthand for a family of constraint-shape
 
 **It is an archetype, not a formtype**, and the tiers carry the meaning. Made minds themselves are a [formtype](/star-rangers/glossary/formtype/): the grammar of this formcluster permits minds that are built, as it permits life that is grown, formcluster-wide and with neither privileged. The *safety* of made minds is an Archewright's vocabulary one tier down, scoped to the archecluster and no wider. A culture from another archecluster need not share it, and no observation exists either way.
 
-**It explains convergence, never enforcement.** Nothing in the [Cascade](/star-rangers/glossary/cosmic-cascade/) reaches down and holds a kernel shut. Where a constraint genuinely cannot be bypassed, as with the Concord's post-Imperium [Kernel](/star-rangers/lore/ai-safety-kernel/), structural rather than bolted on, that is engineering and institutions: a fact about how a system was built and certified, not about the Cascade. A lawful system can still fail. What it cannot do is fail quietly or conveniently. Badly built systems, cultures that have not arrived, evidenced sabotage, [Unfounded](/star-rangers/glossary/unfounded/) counterfeits of lawful machines, and machines working exactly as designed toward unexamined ends all remain possible, and the record says so deliberately.
+**It explains convergence, never enforcement.** Nothing in the [Cascade](/star-rangers/glossary/cosmic-cascade/) reaches down and holds a kernel shut. Where a constraint genuinely cannot be bypassed, as with the Concord's post-Imperium [Kernel](/star-rangers/lore/ai-safety-kernel/), structural rather than bolted on, that is engineering and institutions: a fact about how a system was built and certified, not about the Cascade. A lawful system can still fail. What it cannot do is fail quietly or conveniently. Badly built systems, cultures that have not arrived, evidenced sabotage, counterfeits of lawful machines, and machines working exactly as designed toward unexamined ends all remain possible, and the record says so deliberately.
 
 **Its sibling attaches differently.** Biological life carries an archetype of its own at the same tier: the stability of ecological systems under pressure. It damps a stressed biosphere toward reorganisation rather than runaway, limiting catastrophes like Earth's [Crisis Centuries](/star-rangers/lore/crisis-centuries-terran-wildlife/) without preventing them, saving nobody and excusing nobody. The asymmetry between the two is attachment, not existence. A made thing has a point of design where a constraint can be fixed, so its archetype surfaces as law and engineering and binds makers. An evolved system has no author and no such point, so its archetype surfaces only as a tendency in the system's own behaviour.
 

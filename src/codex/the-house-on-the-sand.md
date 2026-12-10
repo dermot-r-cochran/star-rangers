@@ -6,7 +6,7 @@ library: "Survey Archive, Threshold Station"
 author: "Theorist Emrys Kade, Doctrinal Division"
 institution: "Survey Archive — Doctrinal Division"
 location: "Survey Archive, Threshold Station — doctrinal working-paper series; filed 2824 UCSD"
-tags: [cosmology, unfounded, archive-doctrine, devotional-traditions, terran-scripture, cascade]
+tags: [cosmology, archive-doctrine, devotional-traditions, terran-scripture, cascade]
 description: "A Survey Archive doctrinal note reading the old Terran parable of the two builders — the house on rock and the house on sand — as the scriptures' most exact statement of the Unfounded: patterns whose shape is complete and whose foundation is absent."
 image: "the-house-on-the-sand.jpg"
 image_alt: "Designed codex title card in the house navy palette, with pale blue accents and a mark of three level lines: the category line Doctrinal Record, ruled lines, and the title The House on the Sand above the line Survey Archive · Doctrinal Division and the name Theorist Emrys Kade."
@@ -14,7 +14,7 @@ image_alt: "Designed codex title card in the house navy palette, with pale blue 
 
 Among the parables the older Terran scriptures preserve, one describes two builders. Each builds a house, and the text is careful about what it does not say: it does not say one house was smaller, or meaner, or worse made. The houses differ in nothing a visitor could inspect. One stands on rock and one stands on sand, and then the same weather arrives for both — *the rain descended, and the floods came, and the winds blew* — and one house stands, and the other falls, *and great was the fall of it.*
 
-The Doctrinal Division files this note because the parable states, more compactly than the Archive has ever managed, the ontology of the [Unfounded](/star-rangers/glossary/unfounded/).
+The Doctrinal Division files this note because the parable states, more compactly than the Archive has ever managed, the ontology of the [Unfounded](/star-rangers/codex/withdrawing-the-predatory-classification/).
 
 **The difference between the houses is not a property of the houses.** Inventory the sand-house room by room and nothing is missing. A foundation is not a component; it is a relation to something beneath the structure, and it cannot be found by inspecting the structure. This is the Archive's whole difficulty with the predatory patterns, stated a millennium and more before the taxonomy: an Unfounded thing is not a defective specimen of the kind it resembles. Feature by feature it may lack nothing. What it lacks is not a feature — the shape is accurate, and nothing underwrites the shape.
 
@@ -31,3 +31,5 @@ One of the Arilonian annotations on the working copy reads: *"It was not written
 The Division has entered no reply. The annotation is correct, and a doctrine office that could not recognise a correct annotation would be building on sand.
 
 *Companion filing: [The Borrowed Silhouette](/star-rangers/codex/the-borrowed-silhouette/).*
+
+*Verification Desk annotation, Survey Archive: since this note was filed, the Archive has withdrawn the classification of predatory entities, the Unfounded among them ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The patterns this note reads the parable against are not beings of any kind: they are what lies, habits and institutions do to people. That leaves the Arilonian annotation above standing as the plainer reading. The parable was addressed to the builders, and the record now agrees that the sand is something builders choose. The note is filed as written, as the Division's reading in its year.*

@@ -28,7 +28,7 @@ Nobody on Deck 7 was harmed. Everybody on Deck 7 got easier to ask. The animal a
 
 ## The Filing, and What Is Wrong With It
 
-Muffin was entered on Eden's hazard register as a **lamb-mask**: Class III, non-sapient, instinctive pattern-matching against vulnerability signals and nothing more. That filing was made from a description, by a duty officer, on the strength of what the deck was doing around it, and read the deck's habit as the animal's feeding. Nine months of continuous observation did not fit it, and the Survey Archive has since withdrawn the classification of predatory entities that the filing drew on. The entry on Eden's register was never amended.
+Muffin was entered on Eden's hazard register as a **lamb-mask**: Class III, non-sapient, instinctive pattern-matching against vulnerability signals and nothing more. That filing was made from a description, by a duty officer, on the strength of what the deck was doing around it, and read the deck's habit as the animal's feeding. Nine months of continuous observation did not fit it, and the Survey Archive has since [withdrawn the classification of predatory entities](/star-rangers/codex/withdrawing-the-predatory-classification/) that the filing drew on. The entry on Eden's register was never amended.
 
 Class III meant no goals beyond the immediate feed, no learning, no preferences. What the log holds instead:
 

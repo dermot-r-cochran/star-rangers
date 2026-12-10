@@ -52,7 +52,7 @@ On [Tír na nÓg](/star-rangers/lore/planets/tir-na-nog/) the infection half hol
 
 Within one biosphere, predators and diseases are as ordinary as they are on Earth: Prismere's [umbral ray](/star-rangers/lore/planets/prismere/) hunts in the Prismeri's own sky. And what stays possible between biospheres is injury, never infection or predation. A compound from one world can still harm a body from another as chemistry does, as an irritant, a toxin or a trigger of an allergic response, as [Krenyi blood on human skin](/star-rangers/lore/krenyi/) does. A large animal can still hurt someone who startles it or stands in its way.
 
-The predators the record does name across worlds are not biological. The [Unfounded](/star-rangers/glossary/unfounded/) feed on patterns, not bodies, and are filed as [meta-dimensional](/star-rangers/lore/meta-dimensional-beings/). Nothing on this page reaches them.
+The record names no predator across worlds of any other kind either. The Survey Archive once filed meta-dimensional predators that fed on patterns rather than bodies, and has [withdrawn that classification](/star-rangers/codex/withdrawing-the-predatory-classification/). Nothing on this page needed them, and nothing in the record feeds across the line.
 
 ## The Body Without the Cell
 

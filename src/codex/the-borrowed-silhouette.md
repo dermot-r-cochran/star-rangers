@@ -6,7 +6,7 @@ library: "Survey Archive, Threshold Station"
 author: "Theorist Emrys Kade, Doctrinal Division"
 institution: "Survey Archive — Doctrinal Division"
 location: "Survey Archive, Threshold Station — doctrinal working-paper series; filed 2823 UCSD"
-tags: [cosmology, unfounded, dragons, levrils, devil, archive-doctrine, devotional-traditions, cascade]
+tags: [cosmology, dragons, levrils, devil, archive-doctrine, devotional-traditions, cascade]
 description: "A Survey Archive doctrinal note on the devil-figure of the devotional codices: why the Archive holds that any such being, if it existed even as metaphor, would be an Unfounded pattern wearing a Levril's shape — a silhouette borrowed from the largest real thing the old scriptures remembered, and no dragon at all."
 image: "the-borrowed-silhouette.jpg"
 image_alt: "Designed codex title card in the house navy palette, with pale blue accents and a mark of three level lines: the category line Doctrinal Record, a faint ring fading round its circumference, and the title The Borrowed Silhouette above the line Survey Archive · Doctrinal Division and the name Theorist Emrys Kade."
@@ -20,7 +20,7 @@ The doctrinal position, held since this paper's first filing, is this:
 
 **There is no adversary-in-chief, and there could not be one. The description does not pick anything out.**
 
-Note what that does *not* say. It is not that the Archive has looked and failed to find him, nor that he is unattested, nor that he would turn out on inspection to be something lesser. It is that the words *chief of the [Unfounded](/star-rangers/glossary/unfounded/)* do not describe a possible thing, in the way that *the largest integer* does not.
+Note what that does *not* say. It is not that the Archive has looked and failed to find him, nor that he is unattested, nor that he would turn out on inspection to be something lesser. It is that the words *chief of the [Unfounded](/star-rangers/codex/withdrawing-the-predatory-classification/)* do not describe a possible thing, in the way that *the largest integer* does not.
 
 Three requirements, and the class cannot meet any of them.
 
@@ -51,3 +51,5 @@ position on file now is that the category cannot be occupied at all. What the
 title names is accordingly the borrowing, not the borrowed.*
 
 *Companion filing: [The House on the Sand](/star-rangers/codex/the-house-on-the-sand/).*
+
+*Verification Desk annotation, Survey Archive: since this note was filed, the Archive has withdrawn the classification of predatory entities, the Unfounded among them ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The record now holds no such patterns at all: what the class described is what lies, habits and institutions do to people, and nothing feeds on it. The note's conclusion is not weakened by the withdrawal but made shorter. There is no class for an adversary to be chief of, and the dragons are owed the distinction on the same terms as before. The note is filed as written, as the Division's argument in 2823.*

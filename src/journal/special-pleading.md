@@ -29,8 +29,10 @@ whether by a character or by the author, is the one thing the whole system is
 designed to refuse. The writing discipline and the belief turn out to be the
 same commitment.
 
+*Note, 10 December 2026: since this entry was written, the Survey Archive has withdrawn the classification of predatory entities, the Unfounded among them ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The record no longer holds a class of beings that carries the doctrine named below; evil in it is what lies, choices and habits make. The essay is kept as it was written.*
+
 But look at what I didn't refuse, because it's the more interesting half. The
-[Unfounded](/star-rangers/glossary/unfounded/) doctrine is faith in ultimate
+[Unfounded](/star-rangers/codex/withdrawing-the-predatory-classification/) doctrine is faith in ultimate
 goodness stated as ontology: in this universe, **good is founded and evil is
 not**. Evil has no origin condition, no design behind it, no membership in any
 kind — counterfeit all the way down, grounded in nothing, dissolving the

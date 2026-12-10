@@ -8,7 +8,7 @@ status: Active
 aliases:
   - "Sorcha"
   - "the Quiet Woman (local usage, several settlements)"
-tags: [healer, constraint-literacy, boundary, etheric, conceptual-layer, itinerant, threnes, central-fatigue, medical]
+tags: [healer, constraint-literacy, boundary, etheric, conceptual-layer, itinerant, central-fatigue, medical]
 description: "An itinerant healer who works boundary-proximate settlements, treating the body by ordinary medicine and the pattern by constraint-literate craft. She is not a mystic, she is precise about which of the two she is doing, and she is running down a reserve nobody is screening."
 image: "sorcha.jpg"
 image_alt: "An older woman with grey-fair hair tied back, in plain homespun, leaning over a blanketed figure in a candlelit stone room, one hand resting on the blanket and a worn leather satchel at her hip."
@@ -28,11 +28,11 @@ The mechanism is the same and lawful. Pattern persists after the physical trigge
 
 ## Why She Goes Toward the Bad Places
 
-Her reason is not compassion in the abstract, though she has that too. It is that unresolved pain is a **feeding condition**, and she learned this before she had the vocabulary for it.
+Her reason is not compassion in the abstract, though she has that too. It is that unresolved pain **does not stay where it started**, and she learned this before she had the vocabulary for it.
 
-[Threnes](/star-rangers/lore/meta-dimensional-beings/) feed on grief that is prevented from resolving. [Gilded Saints](/star-rangers/glossary/gilded-saints/) work the same trick keyed to virtue rather than sorrow. Both prosper exactly where mourning is held open and never closed — which means a settlement that cannot finish grieving is not merely sad. It is *provisioned*.
+Grief that is prevented from resolving gets used. A settlement's story about its dead hardens into something it cannot set down; a comfort settles a question that is not settled; a debt nobody names goes on being paid in silence; and somebody's standing, or an institution's tidy file, comes to rest on the mourning staying open. Nothing feeds on it. People do it, mostly without meaning to, and it holds — which means a settlement that cannot finish grieving is not merely sad. It is *kept that way*.
 
-Sorcha's practice, whatever else it is, is closure work. That puts her in direct functional opposition to an entire class of meta-dimensional predator, and she has been doing it for years without filing a single report that uses any of those words. Survey Corps has no record of her. Nothing about her method requires knowing what she is starving.
+Sorcha's practice, whatever else it is, is closure work. That puts her in direct functional opposition to every story, comfort and interest that profits from a mourning held open, and she has been doing it for years without filing a single report that names one. Survey Corps has no record of her. Nothing about her method requires knowing whose story she is finishing.
 
 ## Character Notes
 
@@ -58,9 +58,9 @@ What this looks like from outside is a woman who works until she is grey and the
 
 **She has no institutional standing at all.** No Survey Corps certification, no guild, no charter, no chain of command. This makes her useful in places those institutions cannot reach and completely unprotected in every other respect. Nothing has yet tested what happens when her practice meets an authority that wants an accounting from her.
 
-**She has never been told what she is counter to.** She has read enough boundary literature to have a working model of Etheric expression, and none at all of the entities that profit from it. What happens the first time something she is starving notices her is unwritten.
+**She has never been told what she is counter to.** She has read enough boundary literature to have a working model of Etheric expression, and none at all of the doctrine on closure-prevention the Rangers keep. What happens the first time someone whose story she is finishing notices her is unwritten.
 
-**The two facts above multiply, and nothing in the record has tested it.** Her practice starves a class of predator that feeds on prevented closure. Her practice also spends down a reserve that rest does not fully replace. Which means the hours when she is least able to read what is in a room are, precisely, the hours she has earned by working — and a thing that feeds on unresolved grief has every reason to prefer a closure practitioner who has run herself empty. Whether anything has ever waited for that is not established. Only that the arithmetic permits it.
+**The two facts above multiply, and nothing in the record has tested it.** Her practice finishes what a settlement's habits would keep open. Her practice also spends down a reserve that rest does not fully replace. Which means the hours when she is least able to read what is in a room are, precisely, the hours she has earned by working — and a story that lives on unresolved grief is hardest to see past for a closure practitioner who has run herself empty. Whether that has ever cost a case is not established. Only that the arithmetic permits it.
 
 **Where she is from is not established here**, deliberately. She works boundary-proximate settlements across more than one world, and no page yet places her origin, her training, or her arrival.
 

@@ -26,16 +26,18 @@ the first act precisely so that brilliance is beside the point — the pleasure
 is watching the inevitable arrive slowly, through patience, and one more
 thing.
 
+*Note, 10 December 2026: since this entry was written, the Survey Archive has withdrawn the classification of predatory entities, the Unfounded among them ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The record now holds no beings that feed on anyone; what the class described is what lies, habits and institutions do to people. The paragraphs below read the detective's method against the old class. Their argument about lies, that a lie must be maintained and the truth need not, does not depend on it. The essay is kept as it was written.*
+
 Having [written down what I believe](/star-rangers/journal/special-pleading/),
 I can see this setting was always going to choose the second tradition. But
 the discovery that startled me is that the lore already contains its method,
 filed under a different heading. The
-[countermeasures against the Unfounded](/star-rangers/lore/predatory-entities/)
+[countermeasures against the Unfounded](/star-rangers/codex/withdrawing-the-predatory-classification/)
 — *a clear question insisted upon, naming and closure, asymmetry detection* —
 are detective techniques, item for item. Asymmetry detection is spotting the
 flaw in the alibi. The clear question insisted upon is the interrogation.
 Naming and closure is the denouement. And the
-[false-empathy tell](/star-rangers/glossary/unfounded/) — warmth that plays
+[false-empathy tell](/star-rangers/codex/withdrawing-the-predatory-classification/) — warmth that plays
 on, beautifully, to a listener it is not listening to — is exactly how
 detectives catch liars: never by the performance, which can be superb, but by
 its failure to *update*.

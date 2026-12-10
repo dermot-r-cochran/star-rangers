@@ -25,7 +25,7 @@ The **Cosmic Limitation on Evil** is a law attributed to [Kieme](/star-rangers/g
 
 ## The Constraint, as Filed
 
-No entity, institution, pattern, or persistent effect that exists in service of evil can outlast the higher purpose it was bent toward. Once that purpose is exhausted — once the harm stops serving whatever end justified the Cascade tolerating it at all — the entity dissolves and fades. Predatory and parasitic beings that feed on suffering are the clearest documented case; see [Predatory Entities](/star-rangers/lore/predatory-entities/) for the classification this division cross-checks against. This paper does not commit to when or how that exhaustion occurs in any specific case — see the closing note.
+No entity, institution, pattern, or persistent effect that exists in service of evil can outlast the higher purpose it was bent toward. Once that purpose is exhausted — once the harm stops serving whatever end justified the Cascade tolerating it at all — the entity dissolves and fades. Predatory and parasitic beings that feed on suffering are the clearest documented case; see the Survey Archive's classification of predatory entities, which this division cross-checks against. This paper does not commit to when or how that exhaustion occurs in any specific case — see the closing note.
 
 The dissolution is not swift, and it is not merciful. It is owed.
 
@@ -41,4 +41,6 @@ The [Cascade's Global Invariants](/star-rangers/lore/cosmic-cascade/) state, fla
 
 ---
 
-*Archivist's note (S., Survey Archive): Filed as doctrinal record, not settled canon — the Doctrinal Division revises this paper every few cycles and it has never once gotten shorter. Read it for the shape of the argument, not as a prediction of how or when any specific matter resolves; cross-check against [Predatory Entities](/star-rangers/lore/predatory-entities/) and, where one exists, the case's own record.*
+*Archivist's note (S., Survey Archive): Filed as doctrinal record, not settled canon — the Doctrinal Division revises this paper every few cycles and it has never once gotten shorter. Read it for the shape of the argument, not as a prediction of how or when any specific matter resolves; cross-check against the case's own record where one exists.*
+
+*A later annotation, Survey Archive: since this paper's current revision, the Archive has withdrawn the classification of predatory entities it cross-checks against ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The record now holds no beings that feed on suffering, so the paper's "clearest documented case" is not a case. The Limitation's reach over institutions, patterns and persistent effects, which the paper names first, is untouched, and so is the question the paper keeps open.*
