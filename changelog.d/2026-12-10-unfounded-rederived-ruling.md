@@ -1,0 +1,3 @@
+### Changed
+
+- **The Unfounded are re-derived** (`CLAUDE.md`, `story-bible/intake-2026-12-10-unfounded-rederived.md`, `story-bible/open-questions.md`, 2026-12-10, Opus; origin: his, *"The cosmology would work without any Unfounded, monsters or emergent meta-dimensional beings and the related prose could be dropped or rewritten"*, and accepted, *"B, as recommended"*, over keeping them or removing them outright). The record will hold no Unfounded, sapient monsters or incursives; the patterns they were filed for become what lies, habits and institutions do to people. The 20 October *only true villains* ruling is superseded. This change records the ruling and the worklist; no published page changes yet.

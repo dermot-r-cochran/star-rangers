@@ -1,0 +1,47 @@
+# Intake: the Unfounded are re-derived; no monsters, no emergent meta-dimensional beings (10 December 2026)
+
+**The direction.** Given in a cloud session on 10 December 2026, after a coherence review of [Predatory Entities](/star-rangers/lore/predatory-entities/) and Fable's advice to keep that page and leave Muffin undecided. Verbatim:
+
+1. **origin: his.** *"The cosmology would work without any Unfounded, monsters or emergent meta-dimensional beings and the related prose could be dropped or rewritten"*
+2. **origin: accepted.** *"B, as recommended"*, choosing among three shapes Opus put to him: **A**, keep them; **B**, re-derive them as people and physics, not beings; **C**, remove them outright and retire the villain rulings with nothing in their place.
+
+**Status.** RULED 10 December 2026. The four choices at the end were RULED the same day, all (a) (his *"All as recommended"*). The rewrite has not started.
+
+## What was ruled
+
+- The record holds **no Unfounded, no sapient monsters (Class II predators) and no non-sapient incursives (Class III)**. *Emergent meta-dimensional beings* covers all three.
+- **The patterns stay real.** An ambiguity kept open, a comfort that blocks closure, a grief kept from ending, a guilt kept unpaid, a hurt its bearer is brought to disown, the small yes given because no feels rude: these are what lies, habits and institutions do to people. Nothing feeds on them, and nobody is behind them who is not a person.
+- **Untouched:** the Levrils and every stratum above them; the founded neighbours (the Caomhari, and the Sí Gaoithe crossers, whose case was never settled); the Membrane Shadows; the Five Layers and the Cascade; the boundary zones.
+- **Superseded:** the 20 October 2026 ruling that the Unfounded are the only true villains, and the clauses of CLAUDE.md that rest on it (`CLAUDE.md`, *The Unfounded are re-derived*). The 23 November theme stands and now holds without exception: the villain is falsehood, and falsehood has no form of its own in the record (**origin: extension** of his 23 November words, Opus's reading).
+- No page is locked (`lib/locked-pages.json` is empty), so rewriting published chapters is allowed by his 10 November rule (*"Once I get readers I will not have that freedom, the current work is development"*).
+
+## The record before
+
+Fable's read of the same afternoon (Opus's session, 10 December 2026) found the mode names bound by chapter `canon_facts` in S01E02C01, S01E03C01, S01E03C02, S07E01C01 and S07E01C02, and the Muffin dispute held as load-bearing by his ruling of 5 August 2026 (`story-bible-summary.md`, *Muffin: a character page about a disputed mind*). Those chapters are the first part of the worklist. PR #2518, which would have added canon on how an Unfounded thing stays present below Layer 2, was closed unmerged the same day.
+
+## Worklist
+
+Counted by a search for the mode names, *Unfounded*, *incursive*, *sapient monster*, *predatory entit* and *feeding condition*. Re-run it before each phase; the search finds names, not every sentence that leans on the idea.
+
+**Phase 1: chapters (Fable drafts, Opus checks canon and the `canon_facts`).** Each is rewritten so the pattern is carried by people, a habit or boundary physics, and its `canon_facts` follow.
+- Season 1, the Marsh Causeway: `s01/e02/s01e02c01.md`, `s01/e02/s01e02c02.md`, `s01/e03/s01e03c01.md`, `s01/e03/s01e03c02.md`. The two-cause structure (a loop and an anchor) already exists; the loop becomes wholly human and the anchor stays boundary physics.
+- Season 2, Muffin: `s02/e03/s02e03c01.md` to `c03`, `s02/e10/index.md`, `s02/e10/s02e10c01.md`, `s02/e13/s02e13c01.md`. Muffin becomes an animal; the deck's habit of the small yes stays as written.
+- Season 7: `s07/e01/s07e01c01.md` to `c03` (the Gilded Saint arc).
+
+**Phase 2: the Archive (Opus).**
+- Lore: `predatory-entities.md`, `meta-dimensional-beings.md`, `five-layers.md` (*What Is Recorded Is Not What Is Founded*), `what-the-record-refuses.md`, `levrils.md`, `membrane-shadows.md`, `dryadic-trees.md`, `cosmic-cascade.md`, `physics-comparison.md`, `star-rangers-science-corps.md`, `umbral-moon.md`, `krenyi.md`, `made-minds-and-the-ai-safety-archetype.md`, `what-a-life-is-built-from.md`, `what-a-mind-is-carried-by.md`, `universes/si-gaoithe.md`, `universes/tir-tairngire.md`, and the canonical guide (migration-map rows for every retired name).
+- Glossary: `unfounded.md`, `obligers.md`, `gilded-saints.md`, `upwelling.md` (defined against the Unfounded; it survives on its own), `court-fae.njk`, `levril.md`, `ai-safety-archetype.md`, `caomhari.md`, `conseleme.md`, `krenyi.md`, `membrane-shadow.md`, `noogenic-protouniverse.md`, `photographic-beings.md`.
+- Timeline: `year-0-causeway-convergence.md`.
+- Characters: `muffin.md`, `emrys-kade.md`, `sorcha.md`, `syra.md`, `aldera.md`, `galahad-thorne.md`, `rook-7.md`, `thrum.md`.
+- Engine: `src/_includes/lore-entry.njk` (a comment naming the page), `lib/plates.js` and `src/_data/provenance.json` if a page's image changes.
+
+**Phase 3: the Codex and the Journal (Opus; a Codex entry in a narrative mode is Fable's).** Codex entries are valid for their authors and may keep a belief the record has dropped, but the reader test still holds. `the-borrowed-silhouette.md`, `the-house-on-the-sand.md`, `the-apparition-at-cill-aoife.md`, `the-better-side-of-intervention.md`, `filing-of-the-galley-door-specimen.md`, `cosmic-limitation-on-evil.md`, `called-permitted-forbidden.md`, `the-cat-who-would-not-say.md`, `the-elves-of-wood-sky-and-water.md`. Journal entries are essays on how the work was made: `the-ring-without-the-hand.md` and the six others the search finds get a note or a follow-up entry, not a silent rewrite.
+
+**Phase 4: the story bible**, about 44 files, swept as each phase touches them.
+
+## Choices for him (all RULED (a), 10 December 2026: *"All as recommended"*)
+
+1. **How the record stops believing in them.** **(a) Recommended:** in-story, as a withdrawn classification. The Survey Archive's earlier filings become a Codex working paper by a named author, and the record says what finding withdrew them. The URLs of `predatory-entities`, `unfounded`, `obligers` and `gilded-saints` stay and point there. **(b)** Silently: the pages become stubs and nothing in the story mentions that the classification ever existed. (b) breaks *explain gaps in-story*.
+2. **Muffin's power draw at the galley wall** (S02E10C01, a binding `canon_fact`). **(a) Recommended:** leave it as the file already leaves it, recorded and joined to no cause. **(b)** Give it a cause in boundary physics, which would put a boundary zone on Eden.
+3. **Where Muffin comes from.** **(a) Recommended:** an uncertified animal of Smart Pet grade whose origin the record does not know, a marked absence. **(b)** A named origin, which needs a chapter.
+4. **Order of work.** **(a) Recommended:** one season at a time, Season 1 first, each season one PR with its Archive pages, so every merge leaves the record consistent. **(b)** All chapters first, then the Archive.
