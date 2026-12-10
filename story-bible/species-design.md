@@ -4888,7 +4888,7 @@ and rescue.
 
 ## A people who change bodies (working heading; no name yet) — a life from the slope (10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
 
-**Status: proposed, nothing ruled.** `origin: his` for the direction quoted in
+**Status: proposed; one choice ruled (B, 10 December 2026).** `origin: his` for the direction quoted in
 the heading, which is the whole of what he has said. `origin: extension` for
 everything else below: it extends that direction under this file's own method
 (*The questions that actually decide a body*, the world first) and the
@@ -5096,7 +5096,7 @@ same rule is proposed here.
   with those who can still say them. One name, knocked on the ground, crosses
   every change, because every stage has limbs and ground.
 
-### The gate: why a change waits on the mind (derived, then proposed)
+### The gate: why a change waits on the mind (derived; RULED 10 December 2026)
 
 This is the centre of his direction, so the functional route is stated.
 
@@ -5352,8 +5352,8 @@ costs and the Earth animal a generator, or a reader, would pull it toward.
    one body to draw. It gives up metamorphosis proper, which his direction
    names. *Pull:* the lobster and the snake.
 
-**B. What starts a change.** Advised as the first choice to make.
-1. *The body waits on the mind* (as drafted: the gate). **Recommended.**
+**B. What starts a change. — RULED 10 December 2026: 1,** Dermot's *"1, body waits"*. The gate (*The gate: why a change waits on the mind*, above) is settled; 2 and 3 are kept as the record of what was weighed.
+1. *The body waits on the mind* (as drafted: the gate). **Recommended; ruled.**
    *Basis:* it is his direction taken literally, it has a functional route
    from the world, and it makes an unsettled person a person who stays and
    never one who is harmed. *Pull:* the butterfly, its chrysalis read as a
