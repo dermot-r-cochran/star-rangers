@@ -1,0 +1,3 @@
+### Changed
+
+- **Predatory Entities clarified** (`src/lore/predatory-entities.md`, `src/glossary/unfounded.md`, 2026-12-10, Opus; origin: accepted, Dermot's *"A"* to a coherence review, the alternatives being a coupling sentence as well or no change). The page no longer reads as a remedy: the counter headings became accounts of what a recorded case needed, and a paragraph says no counter is a procedure, since the sapient modes learn. The plain lines no longer say these beings come from outside our universe, which a meta-dimensional being with no *from* does not. The description says *modes*, as the body does, and *Conceptual↔Etheric band* replaces *layer*. Clarifications only; nothing added to canon.
