@@ -7,8 +7,8 @@ id: unfounded
 image: "glossary/unfounded.jpg"
 image_alt: "Designed emblem card on a deep violet-navy ground: the category Misconception in spaced capitals at the top, three nested arcs in a soft glow at the centre, and below a short rule the title Unfounded in pale serif capitals, with the line “A class the Survey Archive has withdrawn”"
 category: "Misconception"
-short: "A withdrawn Survey Archive term for a supposed class of predatory pattern-beings with no origin, among them Overbearers, Threnes, Beautiful Monsters and cute predators. No instrument ever registered one, and the Archive withdrew the class in 2832 UCSD."
-plain: "The Unfounded was the Survey Archive's old name for beings it once believed reached into our universe and fed on people's feelings. The Archive found that none had ever been measured, and that people and boundary physics explained every case. So it took the name off its list of beings. The unkind patterns the name described are still real, but people keep them going, and nothing feeds on them."
+short: "A withdrawn Survey Archive term for a supposed class of predatory pattern-beings with no origin, withdrawn in 2832 UCSD because no instrument ever registered one. As a description, unfounded still applies to any pattern of evil or suffering: nothing in the Cosmic Cascade founded it."
+plain: "The Unfounded was the Survey Archive's old name for beings it once believed reached into our universe and fed on people's feelings. The Archive found that none had ever been measured, and that people and boundary physics explained every case. So it took the name off its list of beings. The unkind patterns the name described are still real, but people keep them going, and nothing feeds on them. The word is still used to describe them: any pattern of evil or suffering is unfounded, because nothing made it on purpose and nothing holds it up."
 related:
   - "Cosmic Cascade"
   - "Levril"
@@ -22,4 +22,8 @@ tags: [meta-dimensional, classification, withdrawn, archive-doctrine, undercover
 
 **What stays is the pattern.** The things the Unfounded were said to feed on are real: an ambiguity kept open, a comfort that blocks a closure, a grief or guilt held open and paid again, a hurt its bearer has been brought to disown, the small yes given because no would be rude. They are what lies, habits and institutions do to people. Nothing feeds on them.
 
-The word survives in older Codex sources, and the record files it there as what their authors believed.
+**What the word still means.** *Unfounded* has stopped naming a kind of being and still describes a pattern. In the Archive's own voice, any pattern of evil or suffering that occurs is unfounded: nothing in the Cascade founded it, it was designed by no tier, and it has no standing to answer from. Every founded thing exists by design, and none was made for evil ([Cosmic Cascade](/star-rangers/lore/cosmic-cascade/#global-invariants)). A pattern of evil or suffering is carried instead, by a lie, a habit, an institution or a person who has been misled, and it lasts only as long as it is carried.
+
+*Unfounded* does not mean unreal. The suffering in such a pattern is real and is answered as real, and a person who suffers is never told that their pain has no ground. What has no ground is the pattern's claim on them: its claim to be owed, to be necessary, or to be part of how things are made. The Archive uses the word as an adjective only. It never makes the word a noun again, and never writes *an Unfounded* or *the Unfounded* for anything that exists.
+
+The noun survives in older Codex sources, and the record files it there as what their authors believed.
