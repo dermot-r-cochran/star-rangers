@@ -1,0 +1,3 @@
+### Added
+
+- **Refabrication** (`src/lore/civilisation-comparison.md`, `src/glossary/reclaimers.md`, `story-bible/intake-2026-12-10-writing-instruments.md`, 2026-12-10, Opus). This is an extension. Refabrication is the craft and engineering discipline, practised by people, that makes new things from what the Reclaimers take back. The Reclaimers entry is clarified to match: Reclaimers take material back, and refabrication makes the new pads. `origin: accepted`, Dermot's *"Refabrication as craft and engineering"*, then the recommended reading and placement. What a Reclaimer is stays unestablished.

@@ -45,3 +45,12 @@ Dermot, verbatim: *"Paper waste is reclaimed into new pads by the Reclaimers"*.
 - **Paper waste goes to the Reclaimers and comes back as new pads.** `origin: his`. This is how *"No paper is wasted"* holds.
 - **"Paper waste" is read as what use leaves behind, such as a pad at the end of its working life.** `origin: extension`, of his earlier ruling that no page is torn or thrown away: so the waste can't be torn-out pages. The glossary entry still states nothing about how a pass reclaims what it takes, and nothing about what a Reclaimer is.
 - The ruling is an extension of `src/lore/civilisation-comparison.md` (*Enough, and Nothing Wasted*) and `src/glossary/reclaimers.md`, one sentence in each. Neither page is locked.
+
+## Later the same day: refabrication
+
+Dermot, verbatim: *"Refabrication as craft and engineering"*. Opus put two questions to him as choices. He chose the recommended option on each.
+
+- **Refabrication is the craft and engineering discipline that makes new things from what the Reclaimers take back. People practise it.** `origin: accepted`. He chose *"Hand-off (Recommended)"*. The alternatives were: refabrication as the Reclaimers' own work, which would have partly established what a Reclaimer is, and recording it only as an idea for later. The Reclaimers take the material back, and refabricators make the new pad. What a Reclaimer is stays unestablished.
+- **It first appears as one sentence in *Enough, and Nothing Wasted*.** `origin: accepted`. He chose *"One sentence (Recommended)"*. The alternatives were: a glossary entry, a lore page drafted by Fable, or nothing yet.
+- **The glossary sentence of the earlier Reclaimers ruling is corrected to match.** `origin: extension`, of the hand-off. It had said the Reclaimers *"take back and make into new pads"*. It now says they take the material back, and refabrication makes the pads. The earlier ruling, *"reclaimed into new pads by the Reclaimers"*, still holds: the Reclaimers' part is the reclaiming. The lore sentence (*"goes to the Reclaimers, and it comes back as new pads"*) already fitted and is unchanged.
+- **Not yet ruled:** whether refabrication has a guild or a corps of its own, what it is called in Union Irish, and whether made minds practise it too. None is needed until a page or a chapter turns on it.
