@@ -22,7 +22,7 @@ The Krenyi, also called the Quiet-Built, are a long-lived humanoid people who ar
 - Physically attractive by most humanoid standards, and to humans emotionally unreadable. See [Humans, and the Attachment That Does Not Form](#humans-and-the-attachment-that-does-not-form).
 - Females outnumber males about three to one, at birth and across a lifetime.
 - Cannot interbreed with humans or any other species.
-- Fed much as a human is: a Krenyi takes nourishment from much the same foods as a human, and eats other kinds of food as well, for balance.
+- Fed much as a human is: a Krenyi takes nourishment from much the same foods as a human, and eats other kinds of food as well, for balance. Light feeds them too, alongside food and water. See [Levrils](#levrils-and-the-paradox-that-isnt-one) for the one other source.
 - Finely tuned sensitivity, reflexes and awareness: low-light acuity, motion caught at the edge of vision, balance and righting, and a reaction that closes before a human has finished registering that something happened. **There is no sensory organ to point at: the whole body is the instrument.** See the two sections below.
 - Free by structure: no physical, social, or metaphysical mechanism exists within the story's cosmology by which a Krenyi could be owned or compelled. The older filings said *unenslavable*, which names the thing by its absence. The freedom is the fact.
 
@@ -158,6 +158,8 @@ The mechanism is the one that resists glamour generally. A sorrow that presents 
 **And that is precisely the perceptual condition subtle influence requires.** Levrilic action is a sculpted gradient rather than an altered outcome. It is subtle by construction, and it has to be *noticed* before it can be answered. A witness occupied with being amazed is a witness not reading the gradient. The Quiet-Built read pattern drift for a living: they register when a situation stops matching its stated terms, quietly and without announcement, which is the same instrument tilted at a different object. **The clarity that refuses the glamour is the clarity that catches the gradient**, and it is running on the apparatus described under [What the Body Notices](#what-the-body-notices), an instrument already tuned fine enough to catch a change nobody announced. They are not more obedient than other peoples. They are earlier, because nothing happens in them first.
 
 **Cooperative should not be read as deferential, and the floor is worth stating.** A Krenyi extends good faith first, to a Levril as to anyone, and does what a legible request warrants because it is worth doing. Nothing compels them: they are unenslavable in the strict sense the cosmology gives that word, and Cascade standing is not a lever. A Levril whose dealings began to drift from their stated terms would meet exactly what a person does: the drift registers, relevance is withdrawn quietly, and there is no argument about it. Their cooperation is not owed and is not obtained. It is extended, and it can be spent.
+
+**A Krenyi can also draw energy directly from a Levril**, where one is present and allows it. Neither owes it to the other. It is never given or taken in exchange for anything, so it leaves the floor where it stands: Cascade standing is still not a lever. Levrils are seldom present, and no Krenyi needs this. What they live on is food, water and light. How the drawing works, and why a Krenyi body can do it, the record has not established.
 
 ## Champions, and the Outcome They Would Refuse
 
