@@ -42,4 +42,4 @@ This is the same gap that leaves Barsik's and Bubochka's welfare formally outsid
 
 One consequence is worth stating plainly, because it is the only clean measurement anyone on Deck 7 has. Where a Smart Pet's non-response to [Muffin](/star-rangers/characters/muffin/) is a refusal, and can be argued about, Thrum's is not a response at all. Nothing is attempted on it and nothing is recorded — which makes it, in a file otherwise built entirely out of what people did not do, the one entry that could never have gone the other way.
 
-See also: [Agent Barsik](/star-rangers/characters/agent-barsik/), [Bubochka](/star-rangers/characters/bubochka/), [Muffin](/star-rangers/characters/muffin/), [Chthonari](/star-rangers/lore/chthonari/), [Smart Pet](/star-rangers/glossary/smart-pet/), [Predatory Entities](/star-rangers/lore/predatory-entities/).
+See also: [Agent Barsik](/star-rangers/characters/agent-barsik/), [Bubochka](/star-rangers/characters/bubochka/), [Muffin](/star-rangers/characters/muffin/), [Chthonari](/star-rangers/lore/chthonari/), [Smart Pet](/star-rangers/glossary/smart-pet/).

@@ -3,7 +3,7 @@ layout: codex.njk
 title: "On the Filing of the Galley Door Specimen"
 category: "Working Papers"
 library: "Survey Archive, Threshold Station"
-tags: [agent-barsik, muffin, cute-predators, predatory-entities, eden, detective-agency, smart-pet, undercover-pets.com]
+tags: [agent-barsik, muffin, eden, detective-agency, smart-pet, undercover-pets.com]
 description: "Agent Barsik's working paper disputing Eden's Class III filing of the Deck 7 galley door specimen — an argument that the thing is about as clever as he is, made by the only available instrument for measuring that, who is aware of the problem."
 author: "Agent Barsik, Undercover Pets Detective Agency (Eden posting)"
 institution: "Undercover Pets Detective Agency"
@@ -61,4 +61,6 @@ The observational record in section 2 is, in substance, the trainee's log. I hav
 
 *One observation the Archive will make, having no standing to do more than make it. The evidence base of this paper is another agent's log across the whole of section 2, and section 5 credits it. The trainee is not named, is not asked what she concluded, and does not appear anywhere in the paper as a witness — only as a record. Whether that is the ordinary economy of a senior officer's working note or something the paper is about without knowing it, this desk cannot say, and does not need to in order to file it.*
 
-See also: [Muffin](/star-rangers/characters/muffin/), [Agent Barsik](/star-rangers/characters/agent-barsik/), [Bubochka](/star-rangers/characters/bubochka/), [Predatory Entities](/star-rangers/lore/predatory-entities/), [Meta-Dimensional Beings](/star-rangers/lore/meta-dimensional-beings/), [Smart Pet](/star-rangers/glossary/smart-pet/), [The Cat Who Would Not Say](/star-rangers/codex/the-cat-who-would-not-say/).
+*A later annotation, Survey Archive. The Archive has since withdrawn the classification of predatory entities on which the specimen's Class III filing rested: on the record as it now stands, nothing on Deck 7 fed on anyone, and the small yes the deck gave was the deck's own habit. The paper's argument about the class therefore stands on firmer ground than its author claimed for it, and its first section, which accepts the feeding pattern, keeps the premise of the desk it was written against. The Archive files the paper unchanged, as its author's account in 2830. What kind of animal the specimen is, and where it came from, the record does not know.*
+
+See also: [Muffin](/star-rangers/characters/muffin/), [Agent Barsik](/star-rangers/characters/agent-barsik/), [Bubochka](/star-rangers/characters/bubochka/), [Smart Pet](/star-rangers/glossary/smart-pet/), [The Cat Who Would Not Say](/star-rangers/codex/the-cat-who-would-not-say/).
