@@ -4886,9 +4886,9 @@ and rescue.
 
 ---
 
-## Clivari, the Watch-Held, of Clivane — a life from the slope (working names, at his *"Take both names"*; 10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
+## Clivari, the Ensemble, of Clivane — a life from the slope (working names, at his *"Take both names"* and *"The Ensemble"*; 10 December 2026, Dermot's *"A people whose lifecycle involves metamorphosis and shedding but also more complex than insects since they have to resolve emotional and mental growth issues at each stage of development and transformation"*)
 
-**Status: proposed; all six choices ruled (A to F), 10 December 2026; the two working names passed the language-design check and an outside-collision search the same day (*The name check*, under choice F).** `origin: his` for the direction quoted in
+**Status: proposed; all six choices ruled (A to F), 10 December 2026; the two working names passed the language-design check and an outside-collision search the same day (*The name check*, under choice F), and their own name was then changed to *the Ensemble*, his own (choice F, revised).** `origin: his` for the direction quoted in
 the heading, which is the whole of what he has said. `origin: extension` for
 everything else below: it extends that direction under this file's own method
 (*The questions that actually decide a body*, the world first) and the
@@ -5440,13 +5440,15 @@ in years (recommended: not until a character needs one).
 **F. Names. — RULED 10 December 2026: 1 and 3 side by side, as working names,** Dermot's *"Take both names"*: *Clivari* of *Clivane* (the survey's name) and *the Watch-Held* (their own, in translation). **Checked 10 December 2026: both pass** the `language-design` check and a search for outside collisions (*The name check*, below), with one echo inside the record noted there for him. The heading
 now carries both. They stay working names until a page lands; 2 is kept as
 the record of what was weighed.
+
+**Revised 10 December 2026: *the Ensemble*,** Dermot's own name (*"The Ensemble"*), replaces *the Watch-Held* after he ruled *"Change the name"* on the echo with *Ollune (the Held)* (*The name check*, below). It is their own name in translation and stands beside *Clivari*, the survey's. It reads with choice C: one person across an ensemble of bodies, and a people among whom nobody changes alone; it does not make them plural. Three replacements were offered first and are kept as the record of what was weighed: *the Waited-For* (from the gate), *the Sat-By* (from sitting by a change) and *the Knock-Named* (from the one name knocked on the ground). **One echo inside the record, stated for him:** the lore page *Ensemble Multiverse* (`src/lore/ensemble-multiverse.md`) uses the word for the cosmology, so a first mention on a page should give *the Ensemble of Clivane* in full. Mentions of *the Watch-Held* below are the record of the first ruling and are superseded.
 1. ***Clivari*, of a world *Clivane*.** A survey coinage from Latin *clivus*,
    a slope, in the pattern of *Mnemari* and *Chthonari*. It says where they
    are from, as *Solstavi* does. It is an exonym and describes the surveyors.
 2. ***Anabari*.** From Greek *anabasis*, a going up. It says the climb, and
    only the climb. *Anabar* is a real river and plateau in Siberia, which
    may rule it out.
-3. ***The Watch-Held*.** Their own name in translation, in the pattern of
+3. ***The Watch-Held*** (superseded by *the Ensemble*, above). Their own name in translation, in the pattern of
    *the Told* and *the Convened*. It says the custom. It would be a third
    translated name of that shape. Taken with 1, the world has the survey's
    name, and what the people call it themselves is not established.
