@@ -65,8 +65,16 @@ This replaces point 8 of the 4 December intake.
 3. **Soundness.** A proof never leads from truths to a non-truth.
 4. **Permanence.** What is settled stays settled. No further proof unsettles it or reverses it.
 5. **Common core.** Where statements have values, negation, conjunction, disjunction and the quantifiers behave identically in every regime.
+6. **Coherence.** A term has at most one value, and any two derivations the regime's own laws allow, each law applied only under its own condition, reach the same value. Where a collection is counted to the end, any two complete countings of it can be matched one to one, whatever their order or notation.
 
-**Bivalence is not on the floor.** It is our Metawright's own axiom: this record's regime is the one where the gap is empty. The floor contains no arithmetic.
+**Bivalence is not on the floor.** It is our Metawright's own axiom: this record's regime is the one where the gap is empty. The floor contains no arithmetic. Point 6's counting clause is a matching, not a number, so it adds none.
+
+**Point 6, added 10 December 2026** (Dermot, *"A, as recommended"*; `intake-2026-12-10-floor-coherence.md`). Points 1 to 5 speak of statements. Point 6 speaks of terms and counts: whatever route reaches a value or a count, the result is the same. Three things follow.
+- **A regime may count differently from ours and still pass the floor.** Its finite may be wider than ours, or a very long count may be gapped. What it may not do is give one collection two counts.
+- **"Its own laws", never ours.** The third regime's (1 + 1) · ∞ = ∞ while 1 · ∞ + 1 · ∞ = ⊥. That breaches nothing, because distributivity there holds only for proper ratios, and a law applied outside its condition is not a derivation.
+- **"At most one value".** This regime lets a term fail to denote, and such a term has no value. Point 6 asks only that a term with a value has one.
+
+**This regime against point 6.** It passes. A term that denotes has one value, since identity is always settled and its functions are partial, never many-valued. Every law the K3 tables keep (commutativity, associativity, both distributive laws, absorption and De Morgan's laws) gives the same value by either route on all 27 valuations of three statements (`scripts/regime-check.py`, section `coherence`). Counting is ours wherever both regimes settle it (choice 3), so a set with settled membership counted to the end has one count. A set whose membership is gapped is never counted to the end, and the clause does not reach it.
 
 **Why a gap does not breach the core theme.** *Truth is absolute* stands. A gap is an absence of value, and the fact that a statement has no value is itself one fact, the same for every observer. Three things must never be confused with it:
 - *it depends*, because a gap is not relative to anything;

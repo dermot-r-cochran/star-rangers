@@ -345,11 +345,160 @@ def check_projective(trials=3000):
     return bad
 
 
+# ------------------------------------------------------- floor point 6: coherence
+# "A term has at most one value, and any two derivations the regime's own laws
+# allow, each law applied only under its own condition, reach the same value.
+# Where a collection is counted to the end, any two complete countings of it can
+# be matched one to one, whatever their order or notation." (regime-design.md,
+# point 6, 10 December 2026.) Checked as route-independence: rewriting a term by
+# the regime's own laws never changes its value, and a count does not depend on
+# the order of counting or on how the things counted are written.
+
+def _k3_coherence():
+    bad = []
+    V = (T, F, G)
+    for a, b, c in product(V, repeat=3):
+        routes = {
+            "and associative": (k3_and(k3_and(a, b), c), k3_and(a, k3_and(b, c))),
+            "or associative": (k3_or(k3_or(a, b), c), k3_or(a, k3_or(b, c))),
+            "and commutative": (k3_and(a, b), k3_and(b, a)),
+            "or commutative": (k3_or(a, b), k3_or(b, a)),
+            "and over or": (k3_and(a, k3_or(b, c)), k3_or(k3_and(a, b), k3_and(a, c))),
+            "or over and": (k3_or(a, k3_and(b, c)), k3_and(k3_or(a, b), k3_or(a, c))),
+            "absorption": (k3_and(a, k3_or(a, b)), a),
+            "De Morgan (or)": (k3_not(k3_or(a, b)), k3_and(k3_not(a), k3_not(b))),
+        }
+        for name, (x, y) in routes.items():
+            if x != y:
+                bad.append(f"k3 route {name} at {a},{b},{c}: {x} vs {y}")
+    return bad
+
+
+def _wheel_terms(rnd, S, depth):
+    if depth == 0 or rnd.random() < 0.25:
+        return rnd.choice(S)
+    op = rnd.choice("+*/-")
+    if op in "/-":
+        return (op, _wheel_terms(rnd, S, depth - 1))
+    return (op, _wheel_terms(rnd, S, depth - 1), _wheel_terms(rnd, S, depth - 1))
+
+
+def _wheel_eval(t):
+    if isinstance(t[0], int):
+        return t
+    if t[0] == "+":
+        return w_add(_wheel_eval(t[1]), _wheel_eval(t[2]))
+    if t[0] == "*":
+        return w_mul(_wheel_eval(t[1]), _wheel_eval(t[2]))
+    if t[0] == "/":
+        return w_inv(_wheel_eval(t[1]))
+    return w_neg(_wheel_eval(t[1]))
+
+
+def _proper(t):
+    return _wheel_eval(t)[1] != 0
+
+
+# The third regime's laws as rewrites of one node. Each returns the rewritten
+# node or None. A conditional law tests its condition (regime-design-third.md,
+# *Laws that hold only under a condition*) and declines when it fails.
+def _wheel_rewrites(t):
+    out = []
+    if isinstance(t[0], int):
+        return out
+    op = t[0]
+    if op in "+*":
+        out.append((op, t[2], t[1]))                                   # commutativity
+        if not isinstance(t[1][0], int) and t[1][0] == op:            # associativity
+            out.append((op, t[1][1], (op, t[1][2], t[2])))
+    if op == "/" and not isinstance(t[1][0], int) and t[1][0] == "/":
+        out.append(t[1][1])                                            # law 3: //x = x
+    if op == "/" and not isinstance(t[1][0], int) and t[1][0] == "*":
+        out.append(("*", ("/", t[1][1]), ("/", t[1][2])))              # law 3: /(xy) = /x /y
+    if op == "*" and not isinstance(t[1][0], int) and t[1][0] == "+":
+        x, y, z = t[1][1], t[1][2], t[2]
+        if _proper(x) and _proper(y) and _proper(z):                   # distributivity, conditional
+            out.append(("+", ("*", x, z), ("*", y, z)))
+    if op == "+" and not isinstance(t[2][0], int) and t[2][0] == "-" and t[2][1] == t[1]:
+        if _proper(t[1]):                                              # x - x = 0, conditional
+            out.append(ZERO)
+    return out
+
+
+def _wheel_positions(t, path=()):
+    yield path
+    if not isinstance(t[0], int):
+        for i in range(1, len(t)):
+            yield from _wheel_positions(t[i], path + (i,))
+
+
+def _wheel_at(t, path):
+    for i in path:
+        t = t[i]
+    return t
+
+
+def _wheel_put(t, path, new):
+    if not path:
+        return new
+    i = path[0]
+    return t[:i] + (_wheel_put(t[i], path[1:], new),) + t[i + 1:]
+
+
+def _wheel_coherence(trials=4000, steps=6):
+    bad = []
+    rnd = random.Random(1210)
+    S = ratios(3)
+    for _ in range(trials):
+        t = _wheel_terms(rnd, S, 4)
+        if rnd.random() < 0.3:  # seed the shapes the conditional laws act on
+            x = _wheel_terms(rnd, S, 2)
+            t = rnd.choice([("+", x, ("-", x)),
+                            ("*", ("+", x, _wheel_terms(rnd, S, 1)), _wheel_terms(rnd, S, 1))])
+        v = _wheel_eval(t)
+        for _ in range(steps):
+            moves = [(p, r) for p in _wheel_positions(t) for r in _wheel_rewrites(_wheel_at(t, p))]
+            if not moves:
+                break
+            p, r = rnd.choice(moves)
+            t = _wheel_put(t, p, r)
+            if _wheel_eval(t) != v:
+                bad.append(f"wheel route changes a value: {v} became {_wheel_eval(t)}")
+                break
+    return bad
+
+
+def _count_coherence(trials=3000):
+    """A count depends on neither the order of counting nor the notation."""
+    bad = []
+    rnd = random.Random(612)
+    for _ in range(trials):
+        nums = [canon(rnd.randint(-5, 5), rnd.randint(-5, 5)) for _ in range(rnd.randint(1, 8))]
+        written = []
+        for a, b in nums:  # each number written with a random representative
+            k = rnd.choice([1, 2, 3, -1, -2])
+            written.append((k * a, k * b))
+        order1, order2 = written[:], written[:]
+        rnd.shuffle(order1)
+        rnd.shuffle(order2)
+        c1 = {canon(*x) for x in order1}
+        c2 = {canon(*x) for x in order2}
+        if len(c1) != len(c2) or c1 != c2 or len(c1) != len(set(nums)):
+            bad.append(f"count of {nums} depends on route: {len(c1)} vs {len(c2)}")
+    return bad
+
+
+def check_coherence():
+    """Floor point 6, coherence: rewriting by a regime's own laws, and counting, are route-independent."""
+    return _k3_coherence() + _wheel_coherence() + _count_coherence()
+
+
 SECTIONS = {
     "k3": check_k3,
     "wheel": check_wheel,
     "gaussian": check_gaussian,
     "projective": check_projective,
+    "coherence": check_coherence,
 }
 
 

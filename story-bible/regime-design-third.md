@@ -281,7 +281,7 @@ A **point** is a triad (a : b : c) of line wholes, and a **line** is a triad [l 
 
 ### Against Conseleme's floor
 
-Nothing in this section touches the logic, so the five points hold as before. The one point that needs saying is singleness. An approach's identity with another is one fact, true or false, and is indexed to no observer and to no proof. That some such facts cannot be found by calculation is a limit on finding, which the floor does not mention.
+Nothing in this section touches the logic, so the five points hold as before. (Point 6, coherence, was added on 10 December 2026 and is taken under *Against Conseleme's floor* below; an approach is a term, and its identity with another is one fact.) The one point that needs saying is singleness. An approach's identity with another is one fact, true or false, and is indexed to no observer and to no proof. That some such facts cannot be found by calculation is a limit on finding, which the floor does not mention.
 
 ### What a cycle set there would show (structure only)
 
@@ -348,8 +348,11 @@ The floor is in `regime-design.md`. This regime passes each point.
 3. **Soundness.** The rules of inference are the classical ones, which never lead from truths to a falsehood. A habit of our arithmetic, such as cancelling x − x to 0, is not a rule of inference. Here it is a conditional law, and using it without its condition is an error in arithmetic and not a failure of the logic.
 4. **Permanence.** A classical proof is never undone by a further proof.
 5. **Common core.** The connectives and quantifiers are ours exactly, on every statement.
+6. **Coherence** (added to the floor on 10 December 2026). Every term has exactly one value, as point 2 here already said. Every law listed under *Number*, applied only under its own condition, keeps a term's value, so any two routes the laws allow reach the same number. (1 + 1) · ∞ = ∞ against 1 · ∞ + 1 · ∞ = ⊥ is not two routes, since distributivity is a law here only for proper ratios. Sets are finite and extensional and identity is by canonical form, so a count does not depend on the order of counting or on which pair writes each ratio.
 
 The floor contains no arithmetic, so the changed laws of number do not touch it.
+
+**Point 6 as checked** (Opus, 10 December 2026; `scripts/regime-check.py`, section `coherence`). 4,000 random terms over the 19 ratios with members from −3 to 3, each rewritten up to six times by commutativity, associativity, law 3, conditional distributivity and conditional x − x = 0, at a random position, with no change of value. Then 3,000 random collections of up to eight ratios, each written with random representatives and counted in two random orders, with the same count every time. The check was shown to fail on four planted errors: distributivity without its condition, x − x = 0 without its condition, a canonical form that does not reduce, and a K3 disjunction changed at one cell. A finite check is not a proof.
 
 **The core theme.** *Truth is absolute* holds here in its plainest form: every statement is true or false, once and for everyone. ⊥ takes nothing from that, because ⊥ is a number.
 
