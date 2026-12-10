@@ -1,0 +1,3 @@
+### Changed
+
+- Muffin's character page now files Muffin as an animal of Smart Pet order, uncertified, whose kind and origin the record does not know, and no longer as a cute predator. The small yes the deck gave is the deck's own habit. The Class III lamb-mask filing is kept as history, with the Survey Archive's withdrawal of the classification noted beside it. Barsik's working paper *On the Filing of the Galley Door Specimen* is filed unchanged, as his account in 2830, with a later Verification Desk annotation saying what the withdrawal settles. Thrum's page drops its link to the predatory-entities page. Origin: accepted (Dermot's "All as recommended", 10 December 2026).
