@@ -4912,8 +4912,8 @@ thing that does a similar job, asserting nothing about what it is made of.
   applied.
 - **Not the Prismeri a second time.** The Prismeri have one irreversible
   change between two adult forms, *"one body at two hardnesses"*, not
-  universal, set off by mineral intake and exposure, and the mind is the same
-  on both sides of it (`prismeri.md`; the Prismeri section above). The
+  universal, set off by mineral intake and exposure, and the page records
+  no change of memory or self across it (`prismeri.md`; the Prismeri section above). The
   Spiralite section declined stages as *"the Prismeri's device a second
   time"*. This proposal is not that device, because his direction asks for
   something the Prismeri do not have: several changes, each waiting on the
@@ -4922,9 +4922,9 @@ thing that does a similar job, asserting nothing about what it is made of.
   | | Prismeri | This people (proposed) |
   | --- | --- | --- |
   | Changes in a life | one | three, and ordinary sheds between |
-  | What changes | hardness and wings; one body plan | the covering, the breathing, the senses and the channel of speech |
+  | What changes | hardness, wings and one added sense (the tendrils); one body plan | the covering, the breathing, every sense and the channel of speech |
   | What starts it | mineral intake and exposure; nobody can predict it | the person's own settledness; nobody can will it or schedule it |
-  | The mind across it | unchanged | settled memory crosses; the feel of the old body does not |
+  | The mind across it | no change on the page | settled memory crosses; the feel of the old body does not |
   | Where the forms live | together | in three bands of one slope, some kilometres apart in height |
 
   The Prismeri life cycle is not one of the named singular exceptions, so a
@@ -4950,9 +4950,10 @@ thing that does a similar job, asserting nothing about what it is made of.
   November 2026). A change is not an ordeal, a danger or a death, and an
   unresolved matter is not an illness.
 - **Pictures.** No child is an image subject, age reads healthy, and a
-  non-human person must look sapient (`CLAUDE.md`; his rulings of 10, 15 and 30
-  November 2026). So every stage must hold grown, vigorous
-  persons, and each needs a sign of mind a picture can show.
+  non-human person must look sapient (`CLAUDE.md`, *A child is pictured
+  grown*, 15 November 2026; `images.md`, his words of 30 November and 10
+  November 2026). So every stage must hold grown, vigorous persons, and each
+  needs a sign of mind a picture can show.
 
 ### The world, written for the body (proposed; physics derived)
 
@@ -4960,21 +4961,24 @@ The world has no page and no name. This is the Ilenne pattern: every fact is
 here because the life cycle needs it.
 
 1. **A world whose seas have drawn down** (proposed). It is poor in water.
-   What remains lies in its deepest basins, which are as deep below the high
-   plateaus as Earth's ocean floors would be below its continents if the
-   oceans were emptied: about ten kilometres.
+   What remains lies in its deepest basins, about ten kilometres below the
+   high plateaus. That is about as far as Earth's deepest trenches lie below
+   its continents, and roughly twice the usual depth of its ocean floors.
 2. **Ten kilometres of air** (derived, from the scale height; figures at the
-   end). The air at a basin floor is about three times as dense as on the
-   plateau, and about sixty degrees warmer. The floor is near one bar,
-   hot and wet. The plateau is near a third of a bar, well below freezing,
-   dry, and under hard light.
-3. **A standing cloud partway up** (derived). Damp air from the basins rises
-   up the slopes, cools, and condenses where it reaches saturation. So each
-   basin wears a belt of cloud on its slopes, three to six kilometres above
-   the floor (proposed heights), and the life of the world sorts into three
-   bands: **under the cloud** (hot, dense, hazed, wet), **in the cloud**
-   (cool, dripping, lit without shadows) and **above the cloud** (cold, thin,
-   dry, bright).
+   end). The air at a basin floor is at about three times the pressure of
+   the plateau's, about two and a half times as dense, and about sixty
+   degrees warmer. The floor is near one bar and hot. The plateau is near a
+   third of a bar, well below freezing, dry, and under hard light.
+3. **A standing cloud partway up** (derived; the heights proposed). Air
+   carrying water from the basin's lakes rises up the slopes, cools, and
+   condenses where it reaches saturation. So each basin wears a belt of
+   cloud on its slopes, from about three to about six kilometres above the
+   floor. A base that high means the open air at the floor is hot and fairly
+   dry, at about a quarter of saturation, and wet only in the layer by the
+   ground, the litter and the water. The life of the world sorts into three
+   bands: **under the cloud** (hot, dense, hazed, wet only near the ground),
+   **in the cloud** (cool, dripping, lit without shadows) and **above the
+   cloud** (cold, thin, dry, bright).
 4. **What pays for life** (derived, `ecology-design.md`, starlight). Light
    makes the food. Producers do best in the cloud, where there is both light
    and fresh water. Everything loose runs downhill: water, silt, and the dead.
@@ -4983,9 +4987,9 @@ here because the life cycle needs it.
    small soft life in its litter (proposed).
 5. **Why no one body serves a whole life** (derived). A small body loses
    water and heat fast, because it has a great deal of surface for its
-   volume. Only the wet, warm, dense air under the cloud will hold one. A
-   body that takes its air through a wet skin there would dry out quickly
-   above the cloud. A body sealed tightly enough to keep its water on the
+   volume. Only the warm, dense air of the floor will hold one, and there
+   only in the wet layer by the ground. A body that takes its air through a
+   wet skin there would dry and chill quickly above the cloud. A body sealed tightly enough to keep its water on the
    plateau cannot lose heat fast enough at the floor. Each band wants a
    different bargain between what the covering keeps in and what it lets
    through.
@@ -5027,9 +5031,10 @@ The stage names are plain working words, not the people's own and not final.
 | **Returned** | under the cloud again | the open skin once more, full grown | touch and taste again; the eyes kept, and of little use in the haze | contact; low sound |
 
 - **The open.** A soft body that takes its air through its skin, in air dense
-  and wet enough to allow it. It lives in the floor's litter, which it eats
-  and tends, and rests in contact with others, which also saves water
-  (derived: bodies packed together expose less surface). The young are open
+  enough to allow it. It lives in the floor's litter and by its water, where
+  the air is wet, eats and tends the litter, and rests in contact with
+  others, which also saves water (derived: bodies packed together expose
+  less surface). The young are open
   from the start. The stage is long and lasts well past growing up, so most
   open persons are grown, and the floor's skilled work is theirs: the litter
   beds, the water, and the raising of the young.
@@ -5256,7 +5261,9 @@ which plan is taken.
   and the returned are held up by fluid pressure and the dense air
   (Hydrostata), and the plated and sealed by an outer shell (Cataphracta).
   So a medic must ask which stage before which people. The Corps would
-  file this people under two frames, as it files the Verdani twice.
+  hold two frame entries for one people, by stage. (The Verdani are filed
+  twice as well, but by lineage. This would be the first double filing by
+  frame.)
 - **Size** (proposed). A grown open person is about a metre across the body.
   The returned are the largest, perhaps half as wide again, and heavy.
 - **Signs of mind for a picture** (proposed). Open: several grown persons at
@@ -5349,7 +5356,8 @@ costs and the Earth animal a generator, or a reader, would pull it toward.
 1. *The body waits on the mind* (as drafted: the gate). **Recommended.**
    *Basis:* it is his direction taken literally, it has a functional route
    from the world, and it makes an unsettled person a person who stays and
-   never one who is harmed. *Pull:* the chrysalis read as a decision.
+   never one who is harmed. *Pull:* the butterfly, its chrysalis read as a
+   decision.
 2. *The world times it:* a change comes at an age or a season, settled or
    not, and the customs prepare a person for it. A whole year-group changes
    together. What is unsettled crosses as loss, so the tone is more
@@ -5362,15 +5370,19 @@ costs and the Earth animal a generator, or a reader, would pull it toward.
 **C. Whether the self is continuous.**
 1. *One person; the settled crosses, the feel does not* (as drafted).
    **Recommended.** *Basis:* it gives each change a real cost without making
-   it a death, and it is where the trust theme fits unforced.
+   it a death, and it is where the trust theme fits unforced. *Pull:* the
+   moth that keeps what it learned as a caterpillar.
 2. *An heir:* the one who comes out is a new person who inherits the name,
    the promises and the memory as a record. This is the slot `the-shape-of-a-life.md`
    leaves open (*"a continuation that is neither the same individual nor a
    new one"*). It makes every change a parting, which is hard to keep free
    of grief, and it moves toward *Persons, Counted Otherwise* and the
-   plurality question, so it would need its own ruling. *Pull:* the phoenix.
+   plurality question, so it would need its own ruling. *Pull:* the small
+   jellyfish that reverts to its young form and begins again, and behind it
+   the phoenix, which is no animal.
 3. *Whole memory crosses.* Lowest stakes. The tasks become customs only,
-   and the body stops needing them.
+   and the body stops needing them. *Pull:* the snake, the same animal in a
+   new skin.
 
 **D. The body plan.** Ring of five (recommended on paper only), long body,
 or column, as above. *Basis:* reasoning from the slope. No image has tested
@@ -5414,6 +5426,13 @@ for the other. *Basis:* that rule only; the choice of words is his.
   near 310 K and a plateau near 250 K, whose mean is the 280 K used above.
 - The cloud belt at 3 to 6 km above the floor lies between about 0.71 and
   0.51 bar, and about 292 K and 274 K.
+- Cloud base by the lifting condensation level, about 125 m for each kelvin
+  between the air's temperature and its dew point. A base at 3 km needs a
+  gap of about 24 K: at a floor of 310 K, a dew point near 286 K, which is a
+  relative humidity of about a quarter (saturation pressures of roughly 1.5
+  and 6.3 kPa). The 6 K per km above is used below the cloud as well, where
+  the dry rate would be nearer; that wants reconciling.
+- Density goes as pressure over temperature: 3.1 × (250 / 310) ≈ 2.5.
 - Ten kilometres of relief is taken from Earth's own: continental surface
   to ocean floor is commonly 5 to 6 km, and to the deepest trench about 11.
   Whether a world of this gravity holds 10 km as a common figure wants a
