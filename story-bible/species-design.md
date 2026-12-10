@@ -4967,18 +4967,25 @@ here because the life cycle needs it.
    its continents, and roughly twice the usual depth of its ocean floors.
 2. **Ten kilometres of air** (derived, from the scale height; figures at the
    end). The air at a basin floor is at about three times the pressure of
-   the plateau's, about two and a half times as dense, and about sixty
-   degrees warmer. The floor is near one bar and hot. The plateau is near a
-   third of a bar, well below freezing, dry, and under hard light.
+   the plateau's, nearly two and a half times as dense, and about
+   seventy-five degrees warmer. The floor is near one bar and hot. The
+   plateau is near a third of a bar, about forty degrees below
+   freezing, dry, and under hard light. The air does not cool evenly with
+   height. It cools fastest under the cloud, where it is dry, and slowest
+   inside the cloud, where condensing water gives its heat back.
 3. **A standing cloud partway up** (derived; the heights proposed). Air
    carrying water from the basin's lakes rises up the slopes, cools, and
    condenses where it reaches saturation. So each basin wears a belt of
    cloud on its slopes, from about three to about six kilometres above the
    floor. A base that high means the open air at the floor is hot and fairly
    dry, at about a quarter of saturation, and wet only in the layer by the
-   ground, the litter and the water. The life of the world sorts into three
+   ground, the litter and the water. The belt is about ten degrees above
+   freezing at its base and a few degrees below at its top, so freezing
+   falls inside it, about five kilometres up. Below that height the cloud
+   drips. In the top kilometre it lays rime, and a wet breathing surface
+   open to the air would ice (derived). The life of the world sorts into three
    bands: **under the cloud** (hot, dense, hazed, wet only near the ground),
-   **in the cloud** (cool, dripping, lit without shadows) and **above the
+   **in the cloud** (cool, dripping, rimed at its top, lit without shadows) and **above the
    cloud** (cold, thin, dry, bright).
 4. **What pays for life** (derived, `ecology-design.md`, starlight). Light
    makes the food. Producers do best in the cloud, where there is both light
@@ -5047,7 +5054,7 @@ The stage names are plain working words, not the people's own and not final.
   longer know another by contact.
 - **The plated.** The long middle of a life, and the stage most of the
   people's made things come from, since the cloud has the water, the light
-  and the mild air. The plated grow, so the case is shed whole every few
+  and the mildest air of the three bands. The plated grow, so the case is shed whole every few
   years, a matter of some days' quiet.
 - **The sealing** is the second change, at the cloud's upper edge. The plates
   fuse into one closed case with clear hard windows over the eyes, and the
@@ -5326,7 +5333,7 @@ are **not established**.
 - **The station holds one band.** A plated Ranger's seams dry in station air
   and need wetting on a schedule, which is the Pelagene's hydration cycle in
   another body (`species-design.md`, question 6). A sealed Ranger is built
-  to keep heat at some twenty degrees below freezing, and a station is forty
+  to keep heat at some forty degrees below freezing, and a station is sixty
   degrees warmer, so they work in short spells and keep cold, thin, dry
   quarters, as the Ilveth keep chilled ones.
 - **The daily cost is the watch.** A Ranger is on watch for a living, and
@@ -5490,31 +5497,59 @@ failure mode 7).
 - **Union Irish.** No form is written here. A glossary entry, when one
   lands, owes its *In Union Irish* line (Opus).
 
-### Figures for an Opus check
+### Figures (checked on Opus, 10 December 2026)
 
-- Scale height H = RT / (Mg). With T = 280 K, M = 0.029 kg/mol and g = 9.0
-  m/s² (all proposed), H ≈ 8.9 km.
-- Over 10 km of height, pressure falls by e^(10/8.9) ≈ 3.1. A floor at 1.0
-  bar gives a plateau near 0.33 bar, about the pressure at the top of
-  Earth's highest mountain.
-- At a lapse of 6 K per km (proposed, between the moist and the dry rate;
-  the dry rate g/cp is about 9 K per km), ten kilometres is 60 K: a floor
-  near 310 K and a plateau near 250 K, whose mean is the 280 K used above.
-- The cloud belt at 3 to 6 km above the floor lies between about 0.71 and
-  0.51 bar, and about 292 K and 274 K.
-- Cloud base by the lifting condensation level, about 125 m for each kelvin
-  between the air's temperature and its dew point. A base at 3 km needs a
-  gap of about 24 K: at a floor of 310 K, a dew point near 286 K, which is a
-  relative humidity of about a quarter (saturation pressures of roughly 1.5
-  and 6.3 kPa). The 6 K per km above is used below the cloud as well, where
-  the dry rate would be nearer; that wants reconciling.
-- Density goes as pressure over temperature: 3.1 × (250 / 310) ≈ 2.5.
-- Ten kilometres of relief is taken from Earth's own: continental surface
-  to ocean floor is commonly 5 to 6 km, and to the deepest trench about 11.
-  Whether a world of this gravity holds 10 km as a common figure wants a
-  check.
-- A sealed Ranger on a station at about 293 K is some 40 K above the
-  plateau's 250 K.
+*Changed at the check:* the draft cooled the air at 6 K per km all the way
+up, which gave 60 K and a plateau near 250 K. Under the cloud the air is
+unsaturated and the dry rate applies, so the column is now worked in three
+layers. It cools by about 76 K, and the plateau is near 234 K. The floor
+stays at 310 K, and the prose above carries the new figures.
+
+- **Gravity and air** (proposed): g = 9.0 m/s², M = 0.029 kg/mol, and a
+  floor at 1.0 bar and 310 K.
+- **Lapse, in three layers.** Under the cloud, 0 to 3 km, the dry rate:
+  g/cp = 9.0 / 1.004 ≈ 9.0 K per km, so 27 K. In the cloud, 3 to 6 km, a
+  moist rate of about 5 K per km, so 15 K. Above the cloud, 6 to 10 km, air
+  the cloud has dried, at about 8.5 K per km, so 34 K. The total is about
+  76 K.
+- **Temperatures.** Floor 310 K, cloud base about 283 K, cloud top about
+  268 K, plateau about 234 K. Freezing (273 K) falls inside the cloud, about
+  5 km above the floor.
+- **Scale height** H = RT / (Mg). The column's mean temperature is about
+  272 K, so H ≈ 8.67 km.
+- **Pressure.** Over 10 km it falls by e^(10/8.67) ≈ 3.17. A floor at 1.0
+  bar gives a plateau near 0.32 bar, a little under the pressure at the top
+  of Earth's highest mountain.
+- **Density** goes as pressure over temperature: 3.17 × (234 / 310) ≈ 2.4.
+- **Cloud base** by the lifting condensation level, about 125 m for each
+  kelvin between the air's temperature and its dew point. A base at 3 km
+  needs a gap of about 24 K: at a floor of 310 K, a dew point near 286 K,
+  which is a relative humidity of about a quarter (saturation pressures of
+  roughly 1.5 and 6.3 kPa). That rule assumes the dry rate below the cloud,
+  which is now the rate used there, so the two agree.
+- **A sealed Ranger** on a station at about 293 K is some 59 K above the
+  plateau's 234 K.
+- **Why the floor was kept and the plateau moved** (the choice was made on
+  Fable, with the arithmetic in hand). The other consistent
+  profile keeps the plateau at 250 K and puts the floor near 326 K, which
+  is 53 °C. The open body takes its air through a thin moist skin and the
+  young start there (*The life*, above). At 53 °C the air holds more than
+  twice the water it holds at 37 °C before it is full, so at the same
+  relative humidity it dries a wet skin more than twice as fast. A floor at
+  37 °C keeps the open stage as drafted. The colder plateau costs the sealed
+  stage nothing it was not already built for: the case is closed and
+  carries its own water.
+
+Not part of Opus's check:
+
+- **The cloud belt's pressures** were worked on Fable, layer by layer with
+  each layer's own mean temperature (296.5 K, 275.5 K and 251 K): about
+  0.73 bar at the base and 0.52 bar at the top. The same sum gives 0.31 bar
+  at the plateau, which agrees with the single scale height above.
+- **Ten kilometres of relief** is taken from Earth's own: continental
+  surface to ocean floor is commonly 5 to 6 km, and to the deepest trench
+  about 11. Whether a world of this gravity holds 10 km as a common figure
+  still wants a check.
 
 ### What this section does not say
 
