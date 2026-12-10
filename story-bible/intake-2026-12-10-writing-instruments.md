@@ -72,3 +72,11 @@ Opus put three questions to him as choices, each limit drawn from a page already
 ## Later the same day: how long a repair takes
 
 Dermot, verbatim: *"This process can often take months for severe or critical injuries"*. `origin: his`. Added to `src/glossary/medical-fabricator.md` as an extension: in the body, in the *plain:* line, and as its own practical limit, *Time*. A search of the chapters found no injury that heals faster than this ruling allows, so no chapter conflicts with it.
+
+## Later the same day: prescription medicines, and Krenyi healing
+
+Dermot, verbatim: *"Prescription medicines can be uniquely customized as needed but manufacture requires time and planning"* and *"Krenyi are mostly self healing with sufficient food, water and light"*. Both are `origin: his`.
+
+- **Medicines.** One sentence in *Enough, and Nothing Wasted* (`src/lore/civilisation-comparison.md`), as an extension, after the sentence on medical fabricators. It fits the section's own line about budgeting: things are plentiful, but they are planned.
+- **Krenyi healing.** One sentence in `src/lore/krenyi.md`, *In the Corps*, as an extension of *"a Krenyi heals fast and heals whole"*. The page already says their body is quick to repair. What is new is what the healing needs: food, water and light. Light as a need for healing is a fact about a designed body, and it is his. The record does not say how light enters into it, and this sentence does not either. The page is not locked.
+- **Still not ruled:** whether a fabricator built for humans serves the Krenyi. *"Mostly self healing"* means a Krenyi needs one less often. It does not say what happens when one is needed, and the page's existing line stands: a Krenyi hurt past what their body can repair *"cannot be helped by the means a human would be"*.
