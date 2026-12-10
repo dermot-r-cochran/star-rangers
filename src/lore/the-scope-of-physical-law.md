@@ -48,5 +48,5 @@ Older filings, and ordinary working prose, say *everywhere*. Read such a claim a
 
 - [A Generalisation of Quantum Mechanics](/star-rangers/lore/generalised-quantum-mechanics/) — the kernel/extension frame, with the kernel now stated at archecluster scope
 - [FTL Mechanics](/star-rangers/lore/ftl-mechanics/) — the Cascade Scope of the two transit channels, one rung apart
-- [Physics Comparison: Real Cosmos vs. The Fictional Cosmos](/star-rangers/lore/physics-comparison/) — the layer-by-layer record this page supplies the scope column for
+- [Physics Comparison: Old Earth's Science and the Record](/star-rangers/lore/physics-comparison/) — the layer-by-layer record this page supplies the scope column for
 - [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/) — the tiers the six levels hang from

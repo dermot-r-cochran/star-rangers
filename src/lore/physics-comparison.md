@@ -1,29 +1,29 @@
 ---
 layout: lore-entry.njk
-title: "Physics Comparison: Real Cosmos vs. The Fictional Cosmos"
+title: "Physics Comparison: Old Earth's Science and the Record"
 category: "Cosmology"
 tags: [cosmology, physics, meaning-field, probability, entropy, consciousness, dimensional-topology, causality, information-theory, five-layers]
-description: "A structured hard-SF comparison of real-world physics against the layered physics of the Star Rangers fictional cosmos, grounded in the Five Layers and the full Cosmic Cascade hierarchy."
-plain: "The Star Rangers cosmos keeps real physics at its lower layers and changes the architecture above them. Within any Concordant, matter, causality, entropy and quantum randomness behave much as they do in the real universe; the difference is that the constants were chosen by Worldwrights, the laws are kept by Mediarchs, Celestials and Levrils, and a third, conceptual channel of information runs beside the quantum and thermodynamic ones. Probability can be nudged within strict bounds, entropy is slowed but not stopped, and minds couple lawfully to meaning-fields. None of it is magic. It is architecture."
+description: "A structured comparison of the physics old Earth's science described against the layered physics the record holds, grounded in the Five Layers and the full Cosmic Cascade hierarchy."
+plain: "The Star Rangers cosmos keeps the physics old Earth's science described at its lower layers and changes the architecture above them. Within any Concordant, matter, causality, entropy and quantum randomness behave much as old Earth's science described them; the difference is that the constants were chosen by Worldwrights, the laws are kept by Mediarchs, Celestials and Levrils, and a third, conceptual channel of information runs beside the quantum and thermodynamic ones. Probability can be nudged within strict bounds, entropy is slowed but not stopped, and minds couple lawfully to meaning-fields. None of it is magic. It is architecture."
 known: specialist
 image: "physics-comparison.jpg"
-image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, three nested arcs, one above another in a soft glow at the centre, and below a short rule the title Physics Comparison: Real Cosmos vs. The Fictional Cosmos in pale serif capitals, with the line “No physics in this universe is supernatural”"
+image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, three nested arcs, one above another in a soft glow at the centre, and below a short rule the title Physics Comparison: Old Earth's Science and the Record in pale serif capitals, with the line “No physics in this universe is supernatural”"
 ---
 
-A sensor at Threshold Station can report ordinary physics and impossible drift in the same hour. The contradiction is only apparent. The fictional cosmos keeps the familiar lower down and changes the architecture above it.
+A sensor at Threshold Station can report ordinary physics and impossible drift in the same hour. The contradiction is only apparent. The cosmos keeps the familiar lower down and changes the architecture above it.
 
-The fictional cosmos superficially mimics real-world physics at the Material and Physical layers within any given [Concordant](/star-rangers/glossary/concordant/). The differences emerge from the Etheric layer upward: conceptual fields, multiversal overlap, and ongoing cosmic maintenance produce a richer and sometimes perceivable physics. Every claim in the fictional column below carries a [scope](/star-rangers/lore/the-scope-of-physical-law/): a realm, a zone, a membrane, a cluster, or a mathematical regime. None is universal.
+The cosmos the record describes matches the physics of old Earth's science at the Material and Physical layers within any given [Concordant](/star-rangers/glossary/concordant/). The differences emerge from the Etheric layer upward: conceptual fields, multiversal overlap, and ongoing cosmic maintenance produce a richer and sometimes perceivable physics. Every claim in the record's column below carries a [scope](/star-rangers/lore/the-scope-of-physical-law/): a realm, a zone, a membrane, a cluster, or a mathematical regime. None is universal.
 
 ---
 
 ## 1. Foundational Laws
 
-### Real Cosmos
+### Old Earth's Science
 - Governed by physical constants that, as far as science can tell, arise without external supervision.
 - No higher-dimensional entities are known to maintain stability.
-- Information, per current physics, is quantum and thermodynamic.
+- Information, per that physics, is quantum and thermodynamic.
 
-### Fictional Cosmos
+### The Record
 - Physical constants are selected by Worldwrights to produce stable, fertile [Concordants](/star-rangers/glossary/concordant/).
 - [Mediarchs](/star-rangers/glossary/mediarch/) administer the physical forces themselves. Celestials and [Levrils](/star-rangers/lore/levrils/) perform ongoing maintenance at the Etheric and Conceptual layers, inside mandates defined from the higher strata.
 - Three parallel information channels exist: quantum, thermodynamic, and conceptual.
@@ -36,11 +36,11 @@ Physical constants are engineered, not merely unexplained. Some events carry a f
 
 ## 2. Causality
 
-### Real Cosmos
+### Old Earth's Science
 - Strictly forward in time.
 - Randomness appears irreducible. Apparent retrocausality is observed in delayed-choice experiments, and no retrocausal influence has ever been scientifically verified: the sorted interference appears only in coincidence with a result that arrives forward in time.
 
-### Fictional Cosmos
+### The Record
 - Causality is stable by design.
 - Levrils can sculpt probability gradients without altering outcomes directly.
 - Secondary-universe overlap produces localised causal tension, measurable as future-probability stress by trained Champions such as Galahad Thorne or Rook-7.
@@ -55,14 +55,14 @@ Causal structure is maintained rather than merely emergent. Flexion exists; viol
 
 ## 3. Probability and Quantum Behavior
 
-### Real Cosmos
+### Old Earth's Science
 - Quantum randomness is, as far as physics can measure, fundamental and uninfluenced.
 - No known layer above the physical modifies quantum outcomes.
 
-### Fictional Cosmos
+### The Record
 Probability operates across three layers:
 
-1. **Quantum randomness**: identical to the real universe at base, an [archecluster-scoped](/star-rangers/lore/the-scope-of-physical-law/) identity.
+1. **Quantum randomness**: identical to old Earth's description at base, an [archecluster-scoped](/star-rangers/lore/the-scope-of-physical-law/) identity.
 2. **Macro-probability fields**: emergent statistical gradients.
 3. **Meaning-field overlays**: partially readable and minutely adjustable by Levrils.
 
@@ -77,11 +77,11 @@ Randomness is real, but it carries a faint Etheric texture that can be sculpted 
 
 ## 4. Dimensional Topology
 
-### Real Cosmos
+### Old Earth's Science
 - One spacetime continuum.
 - Extra dimensions are hypothetical and unmeasurable in daily life.
 
-### Fictional Cosmos
+### The Record
 - Primary universes are created by Worldwrights and contain [Concordants](/star-rangers/glossary/concordant/).
 - Secondary and subsequent universes are derived from primary ones through overlap and folding processes.
 - Overlaps manifest as:
@@ -99,11 +99,11 @@ Any given [Concordant](/star-rangers/glossary/concordant/) is one coherence zone
 
 ## 5. Energy and Entropy
 
-### Real Cosmos
+### Old Earth's Science
 - Entropy increases monotonically, with no external regulation scientifically verified.
-- Heat death is the long-term terminal state predicted by current models.
+- Heat death is the long-term terminal state predicted by its models.
 
-### Fictional Cosmos
+### The Record
 - Entropy still increases, but several mechanisms slow and soften its progression:
   - Levrils conduct periodic conceptual maintenance sweeps.
   - [Mediarch](/star-rangers/glossary/mediarch/)-administered force coherence prevents catastrophic entropy spirals at the Etheric layer, under continuity mandates the Telearchs define.
@@ -118,12 +118,12 @@ Entropy is real and inevitable, but actively stabilised. Catastrophic collapse r
 
 ## 6. Matter and Biology
 
-### Real Cosmos
+### Old Earth's Science
 - Carbon-based life arises through natural chemical and evolutionary processes.
 - Evolution follows physical and biological law.
 - No metaphysical influence on DNA, instinct, or consciousness has been scientifically demonstrated.
 
-### Fictional Cosmos
+### The Record
 - Carbon-based life still dominates, because Worldwrights optimise [Concordants](/star-rangers/glossary/concordant/) for chemical stability.
 - Evolution follows physical law, but meaning-fields exert subtle Material-layer pressure on:
   - Intuition and dreaming states.
@@ -137,18 +137,18 @@ Life evolves normally but is not perfectly sealed from Etheric influence. Biolog
 
 ## 7. Information Theory
 
-### Real Cosmos
+### Old Earth's Science
 - Information = physical state changes.
 - Entangled information cannot be destroyed.
 - No metaphysical information channels have been identified.
 
-### Fictional Cosmos
+### The Record
 Three information channels operate in parallel:
 
 | Channel | Layer | Properties |
 |---|---|---|
-| Thermodynamic | Physical / Material | Identical to real-universe thermodynamics |
-| Quantum | Physical | Identical to real-universe quantum information, within the local archecluster |
+| Thermodynamic | Physical / Material | Identical to the thermodynamics old Earth's science described |
+| Quantum | Physical | Identical to the quantum information old Earth's science described, within the local archecluster |
 | Conceptual | Conceptual / Etheric | Meaning pressure; cross-[Concordant](/star-rangers/glossary/concordant/) resonance; Levril-readable |
 
 Emotional intensity produces conceptual information vibration, a diagnostic channel the Telearch stratum's continuity mandates are defined to read. Constraint-literate practitioners like Elvira approximate read access to this third channel through trained observational methods.
@@ -160,11 +160,11 @@ Information has a third metaphysical channel. Standard instruments cannot detect
 
 ## 8. Natural Disasters
 
-### Real Cosmos
+### Old Earth's Science
 - Disasters follow physical law without exception.
 - No external intervention has ever been scientifically verified. Interventions are reported, and none has survived verification.
 
-### Fictional Cosmos
+### The Record
 - Disasters unfold naturally and are not suppressed by default.
 - Levril intervention occurs only when an event risks:
   - [Concordant](/star-rangers/glossary/concordant/)-level structural collapse.
@@ -179,11 +179,11 @@ Collapse of the [Concordant](/star-rangers/glossary/concordant/) itself may be p
 
 ## 9. Sentience and Consciousness
 
-### Real Cosmos
-- Consciousness is understood, per current science, as emergent from neural complexity.
+### Old Earth's Science
+- Consciousness is understood, per that science, as emergent from neural complexity.
 - No metaphysical properties or meaning-field interface have been demonstrated, though the deeper nature of consciousness remains an open scientific question.
 
-### Fictional Cosmos
+### The Record
 Consciousness is emergent **plus**:
 - A baseline sensitivity to meaning-fields.
 - Emotional states that produce measurable conceptual resonance.
@@ -199,13 +199,13 @@ Sentient minds, organic or artificial, are not purely physical. They interact wi
 
 ## 10. Higher-Dimensional Physics
 
-### Real Cosmos
+### Old Earth's Science
 - Extra dimensions are hypothetical (string theory).
 - In M-theory spacetime has eleven dimensions and nothing lies above them. Brane-world models, in which a universe is a membrane in a larger bulk and several may share one, are untested hypotheses.
 - No measurable influence on daily life.
 - No origin tiers, design tiers, or operational hierarchy above spacetime are known to exist.
 
-### Fictional Cosmos
+### The Record
 - Higher dimensions are real, inhabited, and causally active at every scale.
 - The full [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/) spans from non-anthropomorphic origin tiers down to material-layer Champions:
   - **Origin tiers** (Hyperomnium, Kieme, Conseleme): establish existence boundary conditions without agency, dialogue, or selective intervention.
@@ -224,22 +224,22 @@ Higher-dimensional space is not hypothetical. It is populated, hierarchical, and
 
 ## Summary
 
-| Domain | Real Cosmos | Fictional Cosmos |
+| Domain | Old Earth's Science | The Record |
 |---|---|---|
 | Physical constants | No known external selection | Engineered by Worldwrights |
 | Causality | Strict | Maintained; marginally flexible |
 | Quantum randomness | Fundamental, as far as physics can tell | Real but Etheric-textured |
 | Dimensional topology | Single continuum | Primary universes with derived secondaries |
 | Entropy | Unmanaged | Actively stabilised |
-| Biology | Physical, per current science | Etheric-influenced at the margin |
+| Biology | Physical, per that science | Etheric-influenced at the margin |
 | Information | Two channels | Three channels |
 | Disasters | Unrestricted | Unrestricted below collapse threshold |
-| Consciousness | Emergent, per current science | Emergent plus lawful Etheric coupling |
+| Consciousness | Emergent, per that science | Emergent plus lawful Etheric coupling |
 | Higher dimensions | Hypothetical | Populated and causally active |
 | Above the bulk | Nothing (M-theory has eleven dimensions in all) | The Common Manifold, seating many bulks of many membranes |
 
-No physics in this universe is supernatural. Every cross-layer effect requires lawful coupling through the Five Layers. The difference from the real cosmos is not magic. It is architecture.
+No physics in this universe is supernatural. Every cross-layer effect requires lawful coupling through the Five Layers. The difference from the cosmos old Earth's science described is not magic. It is architecture.
 
 ---
 
-*A note from outside the Archive: this page's "Real Cosmos" column was revised for tone in July 2026.*
+*A note from outside the Archive: the column headed "Old Earth's Science" was headed "Real Cosmos", and the record's column "Fictional Cosmos", until December 2026; the first was revised for tone in July 2026.*

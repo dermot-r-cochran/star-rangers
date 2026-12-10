@@ -221,4 +221,4 @@ None of this says what lies past the record's neighbours. The four are neighbour
 
 ---
 
-See: [Levrils: Dragons and Constraint Literacy](/star-rangers/lore/levrils/), [Physics Comparison: Real Cosmos vs. The Fictional Cosmos](/star-rangers/lore/physics-comparison/), [The Five Layers](/star-rangers/lore/five-layers/), [The Cosmic Cascade](/star-rangers/lore/cosmic-cascade/)
+See: [Levrils: Dragons and Constraint Literacy](/star-rangers/lore/levrils/), [Physics Comparison: Old Earth's Science and the Record](/star-rangers/lore/physics-comparison/), [The Five Layers](/star-rangers/lore/five-layers/), [The Cosmic Cascade](/star-rangers/lore/cosmic-cascade/)
