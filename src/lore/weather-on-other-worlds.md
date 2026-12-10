@@ -7,7 +7,7 @@ description: "The record's doctrine on weather on other worlds and remote ones: 
 plain: "Weather on any world is the same physics run on that world's own numbers: rotation, sunlight, tilt, air, ocean and terrain. Every strange sky in the record follows from its figures, from the Five Islands' permanent storms to Winterbourne's spring-line villages. Because nothing travels faster than light, no world can forecast another's weather; each keeps its own records, and the Corps' rule on arrival is that the local record outranks the file. In other Mediarch realms the constants differ but the physics does not. And no storm anywhere is sent: weather does not respond to anyone's conduct or merit, and managed weather is still weather."
 known: specialist
 image: "weather-on-other-worlds.jpg"
-image_alt: "Three acacia trees standing on dry savannah grass under a dark storm sky, in flat grey light with the rain not yet arrived; one of Dermot's own frames, standing in for weather on any world"
+image_alt: "Three acacia trees standing on dry savannah grass under a dark storm sky, in flat grey light with the rain not yet arrived; a photograph standing in for weather on any world"
 ---
 
 The Survey Corps does not invent new storm-severity classifications happily, and the [Kingdom of the Five Islands](/star-rangers/lore/planets/kingdom-of-the-five-islands/) made it do so anyway. The scales the survey arrived with were calibrated on Terran hurricanes. The archipelago's permanent storm belts sat above the top of them, and a scale a world's ordinary weather exceeds is not a scale. The new classification was filed with a covering note whose first sentence survey meteorologists still quote: *the sky was not being dramatic; our instrument was being provincial.*

@@ -53,8 +53,4 @@ What produces the forty seconds is not established. The comparison is.
 
 Lúnasa's size and crew, its shape beyond the docking spine, its place along the ring, the year it entered service, and why it bears the Irish name of the old harvest month are not on file. Nor is the ring's age, its exact count of stations, or who built it.
 
-## Provenance
-
-The station's name first appeared in the film *[The Long White Trail](/star-rangers/journal/the-long-white-trail/)*, and it entered the record from there on 13 November 2026. On 19 November 2026 the ring, the docking spine, the repeater on Lúnasa's wall and the violet light of its clock followed, at Dermot's word. The film's narrator and her fifty years did not: they are reserved for a later thread. The film itself remains an impression, filed in the Journal.
-
 See also: [Threshold Station](/star-rangers/lore/threshold-station/), [The Habitat Threshold](/star-rangers/lore/habitat-threshold/), [Ascent Javelins](/star-rangers/lore/ascent-javelins/), [Universal Concord Standard Date](/star-rangers/lore/universal-cosmic-stardate/), [Timekeeping and the Common Record](/star-rangers/lore/timekeeping-and-the-common-record/), [Boundary Zones](/star-rangers/lore/boundary-zones/), [Incident Report 001](/star-rangers/codex/incident-report-001/).

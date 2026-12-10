@@ -7,7 +7,7 @@ description: "Soils on habitable worlds: the one substance that needs stone, wat
 plain: "Soil is the one substance that needs rock, water, life and time together, and the slowest-made infrastructure any world has: an inch a century, lost faster wherever anyone is careless. Read strictly it is the mountain on its way to the sea, paused, and farming is the art of holding it still. Trígrian, the most violent world on file, has the deepest soils, because its burning seasons and dust storms bring minerals up; but minerals alone are not soil, and Fliade's lifeless rock flour shows it. Soil is a natural archive like ice and tree rings, except that its keepers eat it."
 known: specialist
 image: "the-thin-inheritance.jpg"
-image_alt: "A dense cluster of pale yellow fungi growing from a fallen branch among moss and brown leaf litter on a woodland floor; one of Dermot's own frames, the soil being made"
+image_alt: "A dense cluster of pale yellow fungi growing from a fallen branch among moss and brown leaf litter on a woodland floor; a photograph of the soil being made"
 ---
 
 Everything this set has covered meets in the top half-metre of the ground. Soil is stone ground fine by [mountains losing their argument](/star-rangers/lore/stone-fire-and-ice/), wetted by [the water ledger](/star-rangers/lore/rivers-old-lakes-young/), and worked through with the dead of [every forest and grassland](/star-rangers/lore/the-forest-is-waiting/) that ever stood on it. It is the only substance in the record that requires rock, water, life and time *together*, and the slowest-made infrastructure any world has. The usual rate is an inch a century. The usual rate of loss, where anyone is careless, is faster.

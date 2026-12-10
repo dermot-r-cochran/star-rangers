@@ -1,0 +1,3 @@
+### Fixed
+
+- Lore and glossary pages keep the Archive's in-world voice again. Real-world attributions to Dermot that had entered five pages on 8 and 9 December (Avatar, Champions and Heroes, Levril, the Cosmic Cascade, Levrils), Lúnasa's Provenance section and four image descriptions are removed; the rulings themselves stay on file in the story bible. The Canonical Glossary and Terminology Migration Guide is now labelled as the editor's reference rather than an Archive page, so its dated rulings no longer read as the Archive speaking. Dermot's decision, 10 December 2026, verbatim *"Yes, open the PR"*, after he asked why the glossary *"seems to include real world dates and editorial notes"* (`story-bible/intake-2026-12-10-archive-voice.md`).
