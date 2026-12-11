@@ -182,6 +182,18 @@ the 30 November triage left.
 
 ---
 
+## The Communion of the Called on soul and spirit — `intake-2026-12-11-communion-soul-and-spirit.md`, 11 December 2026 — DESIGNED by Fable at his *"Hand the soul and spirit design to Fable"*; five choices OPEN for him, each with (a) recommended and written
+
+His question, verbatim: *"How does the Communion understand or explain the concept of Soul and Spirit?"*, then *"Yes, add it"*. The section *Soul and Spirit* on `src/lore/communion-of-the-called.md` is written to the (a) of each:
+
+1. **One thing or two:** (a) two words for one person, each church's count of parts left alone; (b) two distinct parts; (c) plain synonyms.
+2. **A plural system:** (a) one soul to a person, never to a body; (b) one soul to a body; (c) the Communion declines to count.
+3. **A made mind:** (a) received the same way, no ruling either way, prayed for by name; (b) affirmed outright as a living soul; (c) nothing said; (d) denied. The one most likely to be a genuine call of his.
+4. **A person of another people:** (a) received as a person, allied traditions keep their own words; (b) *soul* reserved to humans; (c) a stated equivalence of terms.
+5. **Beside Conservation and Translation:** (a) the soul placed at no layer; (b) soul as the conserved structure, spirit as what is translated; (c) Conservation read as the Spirit's keeping.
+
+Left unstated and not asked: animals and the graded kinds, and what a rite done once to a shared body means for each of its people.
+
 ## Three seams the 10 December withdrawal left in swept pages — daily flaw check, 10 December 2026 — all three SETTLED BY FABLE 11 December 2026 (his to overrule): each (a), applied
 
 Found reading the day's rewrites against the pages swept after them. Applied in the same PR, as one-word repairs: Syra's page *"the animals taken through it"* → *"the tapers drawn into it"*; *The Hyperfold Yield Combine* *"A harvest of boundary fauna"* → *"A harvest of a boundary phenomenon"*; *"the four filings"* → *"the four cases"* in the withdrawal paper and Syra's page (one of the four, Dock Seven, had *"No Class II or III filing"*). Three needed a choice.
