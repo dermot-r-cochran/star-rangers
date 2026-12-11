@@ -91,3 +91,7 @@ The Communion's position, filed as the Communion's on an overlay page. No canon 
 ## Noticed in passing
 
 `src/lore/resurrection-and-the-life.md` has *has passed from death to life* in italics. The WEB at John 5:24 reads *has passed out of death into life*. Not changed here; a note for the next review of that page.
+
+## His ruling (11 December 2026)
+
+Asked *"Shall I settle all five choices as recommended and merge PR 2647?"*, Dermot answered, verbatim: *"Yes, merge it"*. Each of the five choices is settled as its (a), now `origin: accepted`, with the alternatives kept as offered and not taken.
