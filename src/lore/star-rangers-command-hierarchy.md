@@ -174,6 +174,12 @@ Two features of the policy are deliberate and easy to miss.
 
 Nothing in the policy prevents an officer from also keeping an advisor of their own choosing outside the chain of command entirely, and the ones who do tend to be the ones who understand what the formal pairing cannot cover.
 
+## What Service Provides
+
+The Corps pays its Rangers no formal salary. A Ranger is given equipment, accommodation, access to travel, access to scientific facilities, and training.
+
+None of it is a wage, and nobody joins to earn one. Survival needs are met everywhere in settled space ([Enough, and Nothing Wasted](/star-rangers/lore/civilisation-comparison/#enough-and-nothing-wasted)), so a vocation is not needed for a living, and the age does not call it one. A Ranger chooses the work for what it offers, as anyone now chooses a career. Volunteers are often the majority in the present's institutions, the Corps among them.
+
 ## Leaving, and Coming Back
 
 Three ages bound a Ranger's service, and only the last of them is a rule rather than an option. The recommended floor for [a Liaison Corps posting](/star-rangers/lore/planetary-liaisons-and-recruiters/) is about **fifty-five**. A full pension becomes available at about **seventy-five**, at the officer's own choosing. And **about a hundred and ten is the maximum retirement age** — the one figure nobody negotiates, set where it is because it is roughly where the eleventh decade's borrowed capability runs out, and deliberately not set at the lifespan ceiling. A Ranger who serves to the limit still has years in front of her; the Corps simply stops being where she spends them. Between the second age and the third lies the longest optional stretch in the service, and officers use all of it: [Asteria](/star-rangers/characters/asteria-the-sage/) left at about a hundred, holding Star Captain.
