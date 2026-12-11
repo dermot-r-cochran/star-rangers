@@ -152,7 +152,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 138 | s01e06c01 | 3075 | 1.4 | - | reviewed — no change |
 | 139 | s09e04c01 | 2250 | 1.4 | pair | #2639 |
 | 140 | s07e04c01 | 2281 | 1.4 | - | reviewed — no change |
-| 141 | s06e02c01 | 2153 | 1.4 | - | queued |
+| 141 | s06e02c01 | 2153 | 1.4 | - | #2642 |
 | 142 | s07e06c01 | 1974 | 1.4 | - | queued |
 | 143 | s10e05c01 | 2179 | 1.3 | pair | queued |
 | 144 | s09e01c02 | 1446 | 1.3 | it_is_not | queued |
