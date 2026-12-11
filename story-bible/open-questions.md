@@ -6630,6 +6630,11 @@ and not tracked publicly. They are not dropped; this file is where they live.
   *the whole overlay*, and the 18 September *unclean spirit* register rule
   was filed there on the same ground. A Codex entry is one named in-world
   author's account, which a scripture reference is not.
+  **11 December 2026:** his request for a Codex document accepted by the
+  Communion (verbatim in `intake-2026-12-11-rota-bible.md`) is met by
+  *The Rota Bible: Preface and Rule of Reading*, a named source's account
+  (the rota's preface, not scripture itself) tagged into the overlay, so this
+  settlement stands beside it.
 - ~~**Whether the Overlay canon-status is needed at all**; it covers one page —
   `src/threads/church-space/index.md`, confirmed 18 August 2026.~~ —
   **dissolved, settled by Fable 19 Oct 2026, his to overrule.** There is no such field in the schema: the
