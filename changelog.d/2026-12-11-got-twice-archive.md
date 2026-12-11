@@ -1,3 +1,0 @@
-### Changed
-
-- **The Archive catches up with *Got Twice* (S15E08C01)** (2026-12-11, `origin: extension` of the accepted choices in `story-bible/intake-2026-12-11-council-seated.md`). *Council of Harmonarchs*, *Noögenic Protouniverse* and *Seed Mind Lifecycle* are revised for the one seating on record (`revised_by: [s15e08c01]`). Tobble's page gains *The seating*. Lucene-9000, Xenon and Lumbarian each gain *Dock Seven*: aboard the *Sufficient Cause*, offered the lift and declining, and the place each holds. Asteria gains *Past the wall*, and Tissadelle Shepherd's members section says where the crossed members went, naming none but Asteria, as the chapter does.

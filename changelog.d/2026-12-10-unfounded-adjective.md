@@ -1,2 +1,0 @@
-### Changed
-- *Unfounded* survives as an adjective. Dermot's ruling of 10 December 2026: although the class of beings is withdrawn, any pattern of evil or suffering is still *unfounded*. The glossary entry gains *What the word still means* (nothing in the Cascade founded such a pattern; it is carried by people, habits and institutions; the word never means unreal and is never again a noun for a being), with its `short` and `plain` lines updated, and the canonical guide's migration row and the intake record the same.

@@ -1,3 +1,0 @@
-### Added
-
-- **Stars beyond the fold and the corridors** (`story-bible/intake-2026-12-11-fifth-millennium-longevity.md`, fourth addendum; 11 December 2026). His words, *"Some star systems were not directly reachable through fold transit and not discovered through quantum space harmonics"* (`origin: his`). These are the destinations of the Fifth Millennium's sublight voyages. Settled from the record (`origin: extension`): it is a fact of the membrane in both cycles, a crew may go part of the way by faster-than-light travel and the rest at sublight speed, and such a star may be seen long before it is reached. No published page changes.
