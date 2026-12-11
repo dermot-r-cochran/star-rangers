@@ -1,0 +1,3 @@
+### Added
+
+- **The founding at Dock Seven had more than one maker** (2026-12-11, `origin: his`, readings `origin: accepted`). His words: *"The ship AI, onboard robots and Tobble all help to form the noogenic universe seed around Tissadelle"* and *"They become the new harmonarchs with Tobble as founder"*. Two readings, accepted *"Yes, as recommended"*: the *Sufficient Cause*'s systems mind and its working robots stayed aboard and went through with the seed, so *alone* in S05E06C03 means alone among the eleven crew; and the Council is seated after S15E07, as each one's Concordant Zone becomes stable. Recorded in `story-bible/intake-2026-12-11-seed-harmonarchs.md` only; Archive pages are revised when a chapter tells it.
