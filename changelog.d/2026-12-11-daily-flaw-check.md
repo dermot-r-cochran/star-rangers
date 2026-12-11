@@ -1,0 +1,3 @@
+### Fixed
+
+- **Daily flaw check, 11 December** (clarifications of arithmetic and terminology; no canon added). S02E01C03 counts the side door *four days* before, not three, on the chapter's own day chain (S02E01C01 day 0, C02 two days later, C03 the next morning, then the next day). *Fold-Transit Catastrophic Failure* no longer calls the tapers *fauna* in its Wrath of the Dragons section; it takes the wording of 11 December's *Hyperfold Yield Combine*. S02E02C01's *filing cabinet* is Barsik's *records cabinet*, as everywhere else in the thread, after his ruling of 29 November (Fable's word). Elsha Rootkin's page no longer says it has no portrait, since one is filed.
