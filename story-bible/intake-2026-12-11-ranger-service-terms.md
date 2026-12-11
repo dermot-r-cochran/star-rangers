@@ -1,33 +1,64 @@
-# Intake: the terms of Ranger service (11 December 2026)
+# Intake: the terms of Ranger service, money, and four words (11 December 2026)
 
-**Where it came from.** In a session on 11 December 2026 he asked why the 29th century needs no full-time clergy. An Opus answer slipped into treating a vocation as a *living*. He corrected it from his standing ruling that the present is post-scarcity for survival needs (repo `CLAUDE.md`, *Natural suffering is minimal*: *"29th century is post scarcity"*), and then stated the Corps' terms of service.
+**Where it came from.** In a session on 11 December 2026 he asked why the 29th century needs no full-time clergy. An Opus answer slipped into treating a vocation as a *living*. He corrected it from his standing ruling that the present is post-scarcity for survival needs (repo `CLAUDE.md`, *Natural suffering is minimal*: *"29th century is post scarcity"*), and then ruled on the Corps' terms of service, on money and on four words. They were relayed to this session by the session that heard them.
 
 ## His words (`origin: his`)
 
-Verbatim, 11 December 2026:
+Verbatim, 11 December 2026, in the order he gave them:
 
 1. *"Post scarcity means that a vocation is no longer needed for or called a 'living'."*
 2. *"So volunteers are often the majority. Star Rangers get equipment accommodation, access to travel, access to scientific facilities and training rather than a formal salary."*
+3. *"There is no physical coinage or other physical form of money in the 29th century, nor any need to carry a payment card or bank account."*
+4. *"Volunteer does not imply casual, untrained, amateur or unprofessional in this context."*
+5. *"The word "volunteer" or "laity" is implied but never or hardly used. It is replaced by novice or cadet. Similar to how people are never labelled as "aliens". There is no concept of "unemployed" or "poor", instead people are "free" or "exploring their interests"."*
+6. *"The practical reality is that most "involuntary" work has been automated, but some resources are scarce or such that only highly trained and highly qualified people are trusted to use and care for them."*
 
-The recommendation that the ruling go on the rank page as a short section, with this note and a changelog fragment, was put to him. He answered *"Yes, start it"* (`origin: accepted` for the placement; the ruling itself is his).
+The recommendation that the service terms go on the rank page as a short section, with this note and a changelog fragment, was put to him. He answered *"Yes, start it"* (`origin: accepted` for the placement; the rulings are his).
 
 ## What landed
 
-`src/lore/star-rangers-command-hierarchy.md` gains **What Service Provides**, before *Leaving, and Coming Back*:
+**1. `src/lore/star-rangers-command-hierarchy.md` gains *What Service Provides*,** before *Leaving, and Coming Back* (rulings 1, 2, 4, 5, 6):
 
 > The Corps pays its Rangers no formal salary. A Ranger is given equipment, accommodation, access to travel, access to scientific facilities, and training.
 >
-> None of it is a wage, and nobody joins to earn one. Survival needs are met everywhere in settled space ([Enough, and Nothing Wasted](/star-rangers/lore/civilisation-comparison/#enough-and-nothing-wasted)), so a vocation is not needed for a living, and the age does not call it one. A Ranger chooses the work for what it offers, as anyone now chooses a career. Volunteers are often the majority in the present's institutions, the Corps among them.
+> None of it is a wage, and nobody joins to earn one. Survival needs are met everywhere in settled space, so a vocation is not needed for a living, and the age does not call it one ([Enough, and Nothing Wasted](/star-rangers/lore/civilisation-comparison/#enough-and-nothing-wasted)). A Ranger chooses the work for what it offers, as anyone now chooses a career.
+>
+> Most work that nobody would choose is done by machines. What the Corps holds is of another kind. Some of its resources are scarce, and some are such that only highly trained and highly qualified people are trusted to use and care for them: its hulls, its scientific facilities and its equipment. Pay does not buy access to them. Training and certification on [the ladder](#the-ladder) earn it.
+>
+> So serving without a salary makes no Ranger casual, untrained or less than professional. A Novice or a Cadet is in training, and every rank above is held to the standards the ladder sets for it.
 
-**Direction check:** an **extension**. It adds what the page did not state and moves nothing that stood. These are institutional facts the Corps itself would know, so the Archive may state them now under the 20 September revelation ruling.
+Ruling 5 keeps *volunteer* out of the section: the Rangers are named by rank. The section cites the ladder rather than restating it. *Machines* is the civilisation page's word for who does unchosen work (*"Routine or hazardous work that nobody wants to do can be done by machines"*), and a machine in the record is a frame without a mind (`src/glossary/robot.md`), so no made mind is cast as conscripted labour. *Its hulls* is an extension from the civilisation page's *hull time* (finite and budgeted); his own nouns are the facilities and the equipment.
 
-**Grounding.** `src/lore/civilisation-comparison.md`, *Enough, and Nothing Wasted*: survival needs met everywhere, past scarcity but not past budgeting, and a career chosen for what it offers. *The Fusion Ceiling* is untouched: it refuses limitless energy, not met needs.
+**2. `src/lore/civilisation-comparison.md`, *Enough, and Nothing Wasted*, gains one paragraph** (ruling 3), after *nobody is made to do it*:
 
-**Kept to his words.** No pay scale, allowance, stipend or share of volunteers is stated. *"Often the majority"* stays unquantified.
+> Money has no physical form in the present. There are no coins, no notes and nothing else of the kind, and nobody needs to carry a payment card or a bank account.
 
-## A reading, for him to confirm (`origin: extension`)
+This was a choice between two homes. The civilisation page was taken because it already holds the present's economy (survival met, not past budgeting). The rank page was the other option, but money is not the Corps' business alone. How payment does work is not stated: he said nothing on it.
 
-His second sentence says *"volunteers are often the majority"* and the next one names the Star Rangers. The section reads the first as a statement about the present's institutions with the Corps among them. It does not say that most Rangers are volunteers in so many words. If he meant the Corps specifically (*most Rangers are volunteers*), the last sentence becomes: *Most Rangers are volunteers.*
+**3. `src/story-engine/canonical-glossary-and-migration-guide.md` gains *Volunteer, laity, unemployed, poor*** (rulings 4 and 5), beside the *alien* usage rule it already carries under *Music Corps*. The repo `CLAUDE.md` holds the *alien* rule too (*the usage rule*, under *aliens*); a matching line there is offered to him, not made, since `CLAUDE.md` is changed only at his word in the session.
+
+**4. `story-bible/images.md`, Conventions, gains *No money is drawn*** (ruling 3), so prompts stop drawing coins, notes, wallets, cards, readers and tills. The `twenty-ninth-century-look` skill (outside this repo) had no such rule; a matching line there is offered, not made.
+
+**Direction check:** all four are **extensions**. They add and move nothing. The service terms and the money are facts the Corps and anyone in the present would know, so the Archive may state them now under the 20 September revelation ruling.
+
+**Grounding.** `src/lore/civilisation-comparison.md`, *Enough, and Nothing Wasted*: survival needs met everywhere, past scarcity but not past budgeting (*materials, energy, hull time and skilled hands are still finite*), a career chosen for what it offers, unchosen work done by machines. *The Fusion Ceiling* is untouched: it refuses limitless energy, not met needs.
+
+**Kept to his words.** No pay scale, allowance, stipend, means of payment or share of Rangers is stated.
+
+## Readings, for him to confirm (`origin: extension`)
+
+- **"Volunteers are often the majority."** With ruling 5, the word stays out of `src/`, so the section no longer says who the majority is. It says what follows from it: no salary, and no lesser standing for it.
+- **Money as a ledger.** The record already has money that is not physical: the Compact's bonded settlement returns a payment four times in S04E06C01, priced against *"supper for two"*; the Cairn Trust holds money in trust; the Navigation and Safety Corps pages speak of what things cost. All agree with ruling 3. Whether everyday goods such as a supper are paid for at all, and how, is open; the record does not say and nothing here invents it.
+
+## Seams: the four words in `src/` (open for him; nothing swept)
+
+| Where | What it says | Recommended |
+|---|---|---|
+| `src/characters/arashobal.md`, line 18 | *"She came as a volunteer, with the approval of her elders and mentors"* | **Reword:** *She came of her own choosing, with the approval of her elders and mentors.* The noun is the one ruling 5 retires; the sense is kept. |
+| `src/characters/mireille-achterberg.md`, line 18 | *"the few consenting human volunteers who carried it"* | **Keep** (recommended) or reword to *the few consenting human carriers*. It is a medical trial's word, not unsalaried service. |
+| `src/codex/krenyi-longevity-repair-agent.md`, line 25 | *"the few consenting human volunteers who have carried it"* | **Keep:** a Codex source in its author's voice, and the trial sense as above. |
+
+Verbs (*did not volunteer an assessment*, *the volunteered word*, *had volunteered to hold the desk*) stay under ruling 5's own scope. No hit for *laity*, *unemployed* or *poverty*; every *poor* in `src/` is of a thing (*a poor substitute*, *poor keepers of*), never of a person. Coins appear in `story-bible/images.md` only as a measure (*the size of a coin*), which the new convention allows.
 
 ## Seams: the record already says Rangers are paid (`origin: extension`, open for him)
 
