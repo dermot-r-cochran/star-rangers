@@ -885,7 +885,7 @@ And the line for understanding: **someone who has not read the page can say afte
 |---|---|---|---|---|
 | Voice, sentence 1 (`e1-hester-s1-take1`) | 10 Dec 2026 | Hester Quaile, the sheet's wording | Passed, his *"Passed, do 2 to 4"* | yes |
 | Voice, sentences 2 to 4 (`e1-hester-s2-take1` to `s4-take1`) | 10 Dec 2026 | the same | Passed, his *"All four pass"* | yes |
-| First cut (`e1-how-the-date-is-kept-cut1`) | 11 Dec 2026 | the four passed takes | waits for his eye and ear | — |
+| First cut (`e1-how-the-date-is-kept-cut1`) | 11 Dec 2026 | the four passed takes | Passed, his *"Passes, file it"* (11 Dec) | yes: filed as `src/video/universal-cosmic-stardate.mp4`, with its poster and subtitle track, under the page's opening paragraph |
 
 **The voice takes.** One take a sentence, each run once, image-to-video from Still A on Grok Imagine at 720p with audio on, with the prompt below and only the quoted sentence changed. Sentence 3 adds *The number 200 is said as "two hundred".* Sentence 4 runs past ten seconds at Grok's pace, so it was made at 15 seconds, the longest offered, and kept whole. The prompts were recorded on PR #2573 before each run.
 

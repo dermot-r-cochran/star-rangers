@@ -14,6 +14,14 @@ era: historical
 
 Time in the Grand Ensemble is linear, one-dimensional, and real. There is one history and it runs one way: [no branches, no retrocausal editing](/star-rangers/lore/physics-comparison/), [no parallel timelines to consult](/star-rangers/lore/quantum-computing-and-the-cavern-constraint/), no second axis, and no place to stand outside it. Every difficulty in the record's dating, and the record has difficulties, is a difficulty of *measurement*, never of metaphysics. That premise governs the whole discipline, and it is why the discipline is engineering rather than philosophy. The quantity is simple. Reading it precisely, across distances no signal can beat a ship over, is not.
 
+<video controls preload="none" poster="/star-rangers/video/universal-cosmic-stardate-poster.jpg" style="width:100%;max-width:40rem;display:block;margin:1.5rem 0;background:#000">
+  <source src="/star-rangers/video/universal-cosmic-stardate.mp4" type="video/mp4">
+  <track kind="subtitles" srclang="en" label="English" src="/star-rangers/video/universal-cosmic-stardate.en.vtt" default>
+  Your browser does not support the video element. <a href="/star-rangers/video/universal-cosmic-stardate.mp4">Download the explainer</a>.
+</video>
+
+*How the date is kept: an explainer, 35 seconds. This page in short, read aloud in the voice of Hester Quaile of the Standards Office ephemeris desk, over this page's picture and that of [Timekeeping and the Common Record](/star-rangers/lore/timekeeping-and-the-common-record/). The words are the page's own.*
+
 **[Universal Concord Standard Date (UCSD)](/star-rangers/glossary/ucsd/)** is the civil answer. What follows is what the standard actually is, one layer at a time.
 
 ## The Count
