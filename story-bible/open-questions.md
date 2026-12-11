@@ -9063,3 +9063,7 @@ Dermot, verbatim, 10 December 2026: *"29th century pens, pencils and paper pads 
 1. **Every page of the period, or only the everyday kind?** *Ruled, as recommended: A, the everyday kind.* Plain paper and ink are kept by choice in some houses, as at the bindery in S18E02C01 and the lighthouse log in S01E04C02. Both chapters stand.
 2. **Who can read a page's trail?** *Ruled, as recommended: unruled until a chapter needs it.*
 3. **Where does it first reach a page?** *Ruled, as recommended: one sentence in* Enough, and Nothing Wasted *(`src/lore/civilisation-comparison.md`), in its own pull request.*
+
+## The Council seated: S15E08C01 *Got Twice* — `intake-2026-12-11-council-seated.md`, 11 December 2026 — DRAFTED by Fable at his five directions of the day; the pull request AWAITS him; twenty-one points listed, each with a recommendation, none ruled
+
+The chapter is drafted at S15E08C01 as a coda episode. Open for him, in the intake's numbering: the slot (1), the title (2), whether the founder is still a character once seated (3), whether the ship's mind keeps the ship's name (7), how Xenon, Lumbarian and Lucene-9000 came to be aboard (8, 9), which members crossed and which office each took (15), Asteria's entry (16), the reading of a member becoming a Mediarch (17), and what ends *proto* (19). The Archive pages owed a revision once it lands are listed in the intake under *Not revised in this PR*.

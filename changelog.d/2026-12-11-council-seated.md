@@ -1,0 +1,3 @@
+### Added
+
+- **S15E08C01 *Got Twice*: the Council is seated** (2026-12-11, Fable; `origin: his` for the five directions, `origin: extension` for every choice in the draft; all 21 choices accepted *"Yes, as recommended"*). A coda episode to Season 15. Tobble's count of seats changes when a figure taken past the wall comes the same twice. Lumbarian, Xenon, Lucene-9000 and the ship's mind, who stayed aboard at Dock Seven, hold the first places. Members who crossed with the house take seats, become Mediarchs, or go out as Celestials or Levrils; only Asteria is named. No published chapter changes; the Season 15 and Episode 7 index pages each gain a clause. Choices are in `story-bible/intake-2026-12-11-council-seated.md`; Archive pages follow later.
