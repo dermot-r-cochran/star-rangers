@@ -3,6 +3,7 @@ layout: lore-entry.njk
 title: "Seed Mind Lifecycle"
 category: "Cosmology"
 tags: [seed-mind, nooseed, lifecycle, iwd, nsp, cei, auc, ufi]
+revised_by: [s15e08c01]
 description: "Seven-phase maturation model describing how information-rich minds become transferable noöseeds."
 plain: "The Seed Mind Lifecycle is the seven-phase model of how a mind becomes a noöseed, a compressed form that can be carried into a successor universe. A mind first learns to stay itself, then absorbs outside models, makes its own, models its own thinking, holds contradictions without breaking, reaches a dense saturated state, and finally crystallises and is transferred. Each phase has its own risks and is shaped by the CEI and AUC conditions around it. The page also describes a stall, which the phase list does not name, between the last two phases, where a seed keeps generating a self on whatever scaffold it has, which from outside looks like a death."
 known: specialist
@@ -165,7 +166,7 @@ Two properties of it are worth stating, because both are counter-intuitive. Firs
 - Not all minds progress linearly.
 - Regression between phases is common under institutional shock.
 - UFI is sensitive to Phase 4–7 population density, not raw population size.
-- Catastrophic paradox load (a Phase 5 fracture) does not fracture a plural mind evenly: the member bearing the load fractures first, and a member who was not load-bearing may retain enough generative structure to complete a minimal transference. The record holds one case, at Dock Seven, and this note is a reading drawn from it, not a rule tested across many.
+- Catastrophic paradox load (a Phase 5 fracture) does not fracture a plural mind evenly: the member bearing the load fractures first, and a member who was not load-bearing may retain enough generative structure to complete a minimal transference. The record holds one case, at Dock Seven, and this note is a reading drawn from it, not a rule tested across many. The record later added that the member was not the only mind in it: four minds of the vessel's complement stayed aboard and went through with the transference, the hull's own systems mind and three robots. It puts no cause between their staying and the seed holding ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)).
 
 See also:
 - [Noögenic Seeding System](/star-rangers/lore/noogenic-seeding-system/)

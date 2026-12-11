@@ -15,6 +15,7 @@ related:
   - "Worldwright"
   - "Concordant"
 tags: [noogenic, protouniverse, nooseed, telearch, cascade, jurisdiction, hierarchy]
+revised_by: [s15e08c01]
 image: "glossary/noogenic-protouniverse.jpg"
 image_alt: "Designed emblem card on a dark blue-violet ground: the category Noögenics in spaced capitals at the top, a single plain circle in a soft glow at the centre, and below a short rule the title Noögenic Protouniverse in pale serif capitals, with the line “The nascent universe-state”"
 ---
@@ -26,6 +27,8 @@ It is not yet a fully governed universe. A protouniverse has not stabilized enou
 ## What It Grows Into
 
 *Proto* is a **stage, not a class.** Once the zones settle and a Council forms around the originating seed mind, which then presides as **founder**, the protouniverse has a [Universal Authority](/star-rangers/glossary/universal-authority/) of its own, and parent jurisdiction ends.
+
+The entry gives no number of zones or seats for this. In the one worked case the founder read it as a Council of more than one seat with the founder at the head. He entered that ground past the Council had not yet held, and dropped *proto* from the universe's name on his own figures, which he could not support that the parent side would log the same way. The sign he took that the ground under the founder's house held was an instrument in its stores taking a time that agreed with the hour from outside ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)).
 
 **What it becomes is the adult child of its parent universe:** grown, fully independent, and answerable to it in nothing. The kinship is permanent and carries no authority. The authority was temporary and is finished. It never acquires a Worldwright (only primary universes have those), and it never needed one, because what it was owed was a *start*, not an author.
 

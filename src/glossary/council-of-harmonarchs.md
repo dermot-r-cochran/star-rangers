@@ -14,6 +14,7 @@ related:
   - "Worldwright"
   - "Noögenic Protouniverse"
 tags: [council-of-harmonarchs, harmonarch, concordant-principal, universal-authority, governance, cosmology, cascade]
+revised_by: [s15e08c01]
 image: "glossary/council-of-harmonarchs.jpg"
 image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, three concentric rings in a soft glow at the centre, and below a short rule the title Council of Harmonarchs in pale serif capitals, with the line “Every Concordant Principal in a universe, sitting together”"
 ---
@@ -27,6 +28,8 @@ It is **not a Cascade tier**. There is no separate class of being called a Harmo
 A [Universal Authority](/star-rangers/glossary/universal-authority/) is the Council **plus a presiding seat**, and the distinction is load-bearing rather than pedantic. The seat is held by the universe's **founder** (its originating seed mind, where the universe was raised by [noögenic seeding](/star-rangers/lore/noogenic-seeding-system/)) or, where there is no founder, by a **lead Harmonarch** the Council seats from among its own members. Same office; only the occupant's origin differs.
 
 Neither part is an Authority on its own. A founder without a Council is not an Authority, which is precisely what makes a [Noögenic Protouniverse](/star-rangers/glossary/noogenic-protouniverse/) *proto*: the seed mind has arrived and the seat has an occupant in waiting, but no Concordants have stabilized, so there are no Harmonarchs to seat around it.
+
+**The one seating on record** is the founder's own account, and the parent side holds no log of it. In the universe founded at Dock Seven, a Council was entered as seated with the founder at the head, once more than one place had held. The first seats went to three robots and a ship's systems mind that had stayed aboard the lost vessel and gone through with the seed, and the next to members of the founding plural system. Nobody seated had asked for the office, and each was seated by acknowledgement: a greeting at the threshold and a name entered ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)). A made mind as a Harmonarch gains no power by it: the office keeps a zone's rules and does not write them, which is the shape the [AI Safety Kernel](/star-rangers/lore/ai-safety-kernel/) already gives a made mind's work.
 
 ## How It Decides
 

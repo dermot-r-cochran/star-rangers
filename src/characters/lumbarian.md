@@ -3,7 +3,7 @@ layout: character.njk
 title: "Lumbarian"
 id: lumbarian
 species: AI (Kernel-Compliant Heavy Repair Robot — EVA class)
-role: Exterior Repair, stations and starships; ship's complement, Karla Wender's command
+role: Exterior Repair, stations and starships; ship's complement, Karla Wender's command; from 2831 a berth on the Sufficient Cause; since Dock Seven, of the Council of the universe founded there
 status: Active
 aliases: []
 tags: [ai, kernel-compliant, robot, eva, maintenance, star-rangers, season-1]
@@ -19,6 +19,12 @@ The berth explains itself. In enough kinds of emergency, a machine that can work
 His scale is also the one thing it costs him. His smallest manipulator is too coarse for fine work — there is no part of [Xenon](/star-rangers/characters/xenon/), or of any of the ship's smaller machines, that Lumbarian could safely touch with a tool — so his own upkeep falls to a vessel-scale intelligence, or to Xenon. The care between the two runs one way and cannot run the other: the doctor can reach everything in Lumbarian worth reaching, and Lumbarian can repair a station and not his own repairman. Whether a machine notices which direction the care flows is not a field the maintenance manifest carries.
 
 There is nothing humanoid about him. No face to read, no hand-sized anything, nothing built to be held — and the crew's affection went and found its form anyway. They pat his manipulator housings on the way past, at the height they can reach. Visitors get shown him the way you show off something enormous that works. Deck crews who would not dream of saluting him will argue his precedence at an airlock without being asked. In reports he is respected, at length and in a technical vocabulary; on the deck he is adored, in a different register altogether, and no one aboard has ever felt a need to reconcile the two.
+
+## Dock Seven
+
+When Wender took the *Fel Trohen* in 2831, he did not go across with her. He took a berth on [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/)'s *Sufficient Cause*, with [Xenon](/star-rangers/characters/xenon/). On the morning of Dock Seven the ship's log has him still aboard after the fourth lift, offered the lift by the Line Captain and declining it, on grounds stated with the figure: he boarded as cargo boards, and no lift on the water could take him. The vessel was not recovered.
+
+What the parent side has of him ends there. The record has more, on the founder's own account: he went through with the seed, and in a later year held the first place of the young universe to become lawful, a place whose rule was that nothing in it should bear more than it could. He was known by what he did. The unsettled ground held under a cat's weight where the cat walked, and nowhere else ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)).
 
 ## Character Notes
 

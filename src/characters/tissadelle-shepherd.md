@@ -160,6 +160,8 @@ Two more members are named on the system's own account, and the record holds lit
 
 The system's own account names five more members: **Valentina**, **Lucas**, **Elara**, **Skye** and **Celestine**. The record holds their names and that they are members, and nothing else. There are others besides, and the record has not been told all their names.
 
+In a later year after Dock Seven, the members who had crossed with the house went out from it as the young universe's places began to hold. Some took places and were seated on its Council, some went to the keeping of one force, and the rest went out as Celestials or Levrils. The record gives no names and no number for any of these, except [Asteria](/star-rangers/characters/asteria-headmate/), who took none of them ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)).
+
 ### Inside, not outside
 
 Tissadelle Shepherd has formed no romantic relationship outside the system, and cannot. Her members are of different minds about what they want and whom they like, and they prefer to form their relationships among themselves. That is not a fault in a harmonious system, and the record does not treat it as one: people who share a life sometimes differ, and these have settled the difference inward. Not every plural system meets this; some do ([Plural Minds](/star-rangers/glossary/plural-minds/#relationships)). What the relationships inside are is the system's own, and the record holds nothing of them.

@@ -3,7 +3,7 @@ layout: character.njk
 title: "Lucene-9000"
 id: lucene-9000
 species: AI (Kernel-Compliant Social Gynoid — classic design)
-role: Detective Assistant, Eden Space Habitat Civil Detective Bureau
+role: Detective Assistant, Eden Space Habitat Civil Detective Bureau; later posted to the Sufficient Cause; since Dock Seven, of the Council of the universe founded there
 status: Active
 aliases: []
 tags: [ai, kernel-compliant, investigative, eden, orbital-habitats-compact, undercover-pets.com, season-1]
@@ -30,6 +30,12 @@ Her completeness is the trait the bureau plans around. She can see, to the micro
 
 She has been in continuous service longer than most careers last, and what she was before the bureau is not a thing she offers. Asked directly, she would answer — completely. Nobody has asked.
 
-What the record does hold is that she has changed roles several times beyond the scope she was commissioned for. Two of the roles are on file. In 2788 UCSD she held the children of a wrecked long-voyage vessel through their recovery, while [Xenon](/star-rangers/characters/xenon/) kept the machines running and [Lumbarian](/star-rangers/characters/lumbarian/) worked the hull ([*A Person's Name*](/star-rangers/seasons/s01/e00/s01e00c04/)); and she raised the three who went through Eden's intake hall together, [Anne](/star-rangers/characters/anne-wender/) and [Karla Wender](/star-rangers/characters/karla-wender/) and [Andrew Falkorian](/star-rangers/characters/andrew-falkorian/), in an escorting that never formally ended. The bureau is the present one. What the commission was for, and whether other roles lie between, the record does not hold. A change of role is the usual thing a made mind does when a purpose ends, under [commissioned standing](/star-rangers/lore/commissioned-standing/), and it is why retirement from service is rare.
+What the record does hold is that she has changed roles several times beyond the scope she was commissioned for. Two of the roles are on file. In 2788 UCSD she held the children of a wrecked long-voyage vessel through their recovery, while [Xenon](/star-rangers/characters/xenon/) kept the machines running and [Lumbarian](/star-rangers/characters/lumbarian/) worked the hull ([*A Person's Name*](/star-rangers/seasons/s01/e00/s01e00c04/)); and she raised the three who went through Eden's intake hall together, [Anne](/star-rangers/characters/anne-wender/) and [Karla Wender](/star-rangers/characters/karla-wender/) and [Andrew Falkorian](/star-rangers/characters/andrew-falkorian/), in an escorting that never formally ended. The bureau was the present one in 2828. What the commission was for, and whether other roles lie between, the record does not hold. A change of role is the usual thing a made mind does when a purpose ends, under [commissioned standing](/star-rangers/lore/commissioned-standing/), and it is why retirement from service is rare.
+
+## Dock Seven
+
+A later change of role put her on [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/)'s *Sufficient Cause*, on a posting, by 2831. On the morning of Dock Seven the ship's log has her still aboard after the fourth lift, with [Xenon](/star-rangers/characters/xenon/) and [Lumbarian](/star-rangers/characters/lumbarian/), offered the lift by the Line Captain and declining it. Against her name the log has *grounds not asked*. The vessel was not recovered.
+
+What the parent side has of her ends there. The record has more, on the founder's own account: she went through with the seed, and in a later year held the third place of the young universe to become lawful. She was not known by her face. She watched the founder the whole way out to her place, three times over, and asked him nothing ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)). What her staying cost the three she raised is not in the record.
 
 See also: [Reeves (Eden Space Habitat)](/star-rangers/characters/reeves-eden/), [Superintendent Rasa Oyelaran](/star-rangers/characters/rasa-oyelaran/), [The Eden Warden](/star-rangers/characters/eden-warden/), [Jeeves](/star-rangers/characters/jeeves/), [AI Safety Kernel](/star-rangers/lore/ai-safety-kernel/), [Commissioned Standing](/star-rangers/lore/commissioned-standing/), [Anne Wender](/star-rangers/characters/anne-wender/), [Karla Wender](/star-rangers/characters/karla-wender/).

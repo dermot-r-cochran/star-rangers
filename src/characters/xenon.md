@@ -3,7 +3,7 @@ layout: character.njk
 title: "Xenon"
 id: xenon
 species: AI (Kernel-Compliant Maintenance Robot — classic design)
-role: Robot-Maintenance Specialist, ship's complement, Karla Wender's command
+role: Robot-Maintenance Specialist, ship's complement, Karla Wender's command; from 2831 a berth on the Sufficient Cause; since Dock Seven, of the Council of the universe founded there
 status: Active
 aliases: []
 tags: [ai, kernel-compliant, robot, maintenance, star-rangers, season-1]
@@ -21,6 +21,12 @@ What he may not do is also on the record, and it reads, in [the Accords'](/star-
 He is an old machine, from a period that expected its work to outlive it, and he is his own best evidence for the period's premise: well designed, durable, still in service decades past his production era. The maintenance manifests file him — the same shelf of the catalogue as Eden's [Lucene-9000](/star-rangers/characters/lucene-9000/) — as a *classic* design. Nobody makes his line any more, and under [commissioned standing](/star-rangers/lore/commissioned-standing/) that is a fact about the catalogue and not about him: a commissioned mind is not scrapped when its era ends, and is not anybody's to sell. The robot doctor is kept running by exactly the kind of maintenance he provides, which is either an irony or a proof of concept, depending on which manifest you ask.
 
 His own upkeep falls to peer units of his kind, where a posting has them, or to the small number of human specialists still certified on his generation. Aboard Wender's ship it falls to Dr. Andrew Falkorian, who keeps Xenon's schedule personally and cares for him — the phrase carries both of its senses, and nobody aboard has ever needed to pick one. What Xenon is to Falkorian is not on any roster. It is nonetheless understood, in the way of things that are never announced, that the regard runs in the direction of father and son, and that the father in it is the machine.
+
+## Dock Seven
+
+When Wender took the *Fel Trohen* in 2831, he did not go across with her. He took a berth on [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/)'s *Sufficient Cause*, with [Lumbarian](/star-rangers/characters/lumbarian/). On the morning of Dock Seven the ship's log has him still aboard after the fourth lift, offered the lift by the Line Captain and declining it. His grounds are on file: he held Lumbarian's file, and no lift on the water could take Lumbarian. The vessel was not recovered.
+
+What the parent side has of him ends there. The record has more, on the founder's own account: he went through with the seed, and in a later year held the second place of the young universe to become lawful. He was known by his work, since nothing in the place stopped that had been going and nothing started, and he was talking as he worked, not to the founder. He was seated by a greeting, and did not leave off ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)). What his staying cost Falkorian is not in the record.
 
 ## Character Notes
 
