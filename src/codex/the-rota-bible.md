@@ -94,6 +94,14 @@ Every warning in the book is printed in full. None is softened, and none is prin
 
 The Communion reads judgment as the light showing what each person has become, and not as a sentence added afterward ([The Communion of the Called](/star-rangers/lore/communion-of-the-called/#judgment-debt-and-forgiveness)). On that reading, the warnings are told as a warning against a lie is told: plainly, so that someone can turn in time. No chaplain on the rota reads them to frighten a congregation, and a chaplain who did would be reading them against the page they stand on.
 
+## The Reading Plan
+
+A book kept whole can still go unheard. A church may accept every page and, by long habit, read aloud only some of them, and the pages it passes over drop out of its hearing without anyone deciding to drop them. The rota's reading plan is written against that habit.
+
+The plan is one cycle through the whole edition, the books printed apart included under their own heading. At one gathering a week it takes seven years, at about four chapters a sitting, and no page is left off it. A congregation may read more than the plan sets, never less. A passage is read where the plan reaches it, a hard saying together with the promise that faces it. A chaplain who would rather pass over a page reads it, and may say why it is hard.
+
+The flyleaf of every copy carries the cycle's log: the date, the place and the last chapter read. A chaplain posted on follows the log, not the calendar, and begins where the last one stopped, so the cycle runs on across postings and no change of chaplain ends it. A gathering that keeps the plan for seven years has heard every word of the book read aloud.
+
 ## What This Book Does Not Claim
 
 It does not claim to be the Archive's. Nothing in it asks an instrument to confirm a verse, and no verse is offered as a reading of an instrument. Where the record and the book meet, the notes say where, and the record's position stays as the record states it.
