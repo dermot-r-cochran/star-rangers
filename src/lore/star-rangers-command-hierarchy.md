@@ -180,7 +180,7 @@ The Corps pays its Rangers no formal salary. A Ranger is given equipment, accomm
 
 None of it is a wage, and nobody joins to earn one. Survival needs are met everywhere in settled space, so a vocation is not needed for a living, and the age does not call it one ([Enough, and Nothing Wasted](/star-rangers/lore/civilisation-comparison/#enough-and-nothing-wasted)). A Ranger chooses the work for what it offers, as anyone now chooses a career.
 
-Most work that nobody would choose is done by machines. What the Corps holds is of another kind. Some of its resources are scarce, and some are such that only highly trained and highly qualified people are trusted to use and care for them: its hulls, its scientific facilities and its equipment. Pay does not buy access to them. Training and certification on [the ladder](#the-ladder) earn it.
+Most work that nobody would choose is done by machines, and much of it by machines and systems that are not minds at all. An ordinary machine falls below any classification as a mind, and [a commissioned pump is still a pump](/star-rangers/glossary/robot/). What the Corps holds is of another kind. Some of its resources are scarce, and some are such that only highly trained and highly qualified people are trusted to use and care for them: its hulls, its scientific facilities and its equipment. Pay does not buy access to them. Training and certification on [the ladder](#the-ladder) earn it.
 
 So serving without a salary makes no Ranger casual, untrained or less than professional. A Novice or a Cadet is in training, and every rank above is held to the standards the ladder sets for it.
 

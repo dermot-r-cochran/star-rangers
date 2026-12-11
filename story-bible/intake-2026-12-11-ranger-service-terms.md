@@ -12,18 +12,21 @@ Verbatim, 11 December 2026, in the order he gave them:
 4. *"Volunteer does not imply casual, untrained, amateur or unprofessional in this context."*
 5. *"The word "volunteer" or "laity" is implied but never or hardly used. It is replaced by novice or cadet. Similar to how people are never labelled as "aliens". There is no concept of "unemployed" or "poor", instead people are "free" or "exploring their interests"."*
 6. *"The practical reality is that most "involuntary" work has been automated, but some resources are scarce or such that only highly trained and highly qualified people are trusted to use and care for them."*
+7. *"Not all automation implies sentient or even semi-sentient AI."*
+8. *"An ordinary machine could be below the hemidemisemi-sentient or sapient classification."*
+9. *"Some very limited uses of 21st century "AI" are not really advanced intelligence AI as recognized in the 29th century."*
 
 The recommendation that the service terms go on the rank page as a short section, with this note and a changelog fragment, was put to him. He answered *"Yes, start it"* (`origin: accepted` for the placement; the rulings are his).
 
 ## What landed
 
-**1. `src/lore/star-rangers-command-hierarchy.md` gains *What Service Provides*,** before *Leaving, and Coming Back* (rulings 1, 2, 4, 5, 6):
+**1. `src/lore/star-rangers-command-hierarchy.md` gains *What Service Provides*,** before *Leaving, and Coming Back* (rulings 1, 2, 4 to 8):
 
 > The Corps pays its Rangers no formal salary. A Ranger is given equipment, accommodation, access to travel, access to scientific facilities, and training.
 >
 > None of it is a wage, and nobody joins to earn one. Survival needs are met everywhere in settled space, so a vocation is not needed for a living, and the age does not call it one ([Enough, and Nothing Wasted](/star-rangers/lore/civilisation-comparison/#enough-and-nothing-wasted)). A Ranger chooses the work for what it offers, as anyone now chooses a career.
 >
-> Most work that nobody would choose is done by machines. What the Corps holds is of another kind. Some of its resources are scarce, and some are such that only highly trained and highly qualified people are trusted to use and care for them: its hulls, its scientific facilities and its equipment. Pay does not buy access to them. Training and certification on [the ladder](#the-ladder) earn it.
+> Most work that nobody would choose is done by machines, and much of it by machines and systems that are not minds at all. An ordinary machine falls below any classification as a mind, and [a commissioned pump is still a pump](/star-rangers/glossary/robot/). What the Corps holds is of another kind. Some of its resources are scarce, and some are such that only highly trained and highly qualified people are trusted to use and care for them: its hulls, its scientific facilities and its equipment. Pay does not buy access to them. Training and certification on [the ladder](#the-ladder) earn it.
 >
 > So serving without a salary makes no Ranger casual, untrained or less than professional. A Novice or a Cadet is in training, and every rank above is held to the standards the ladder sets for it.
 
@@ -44,6 +47,19 @@ This was a choice between two homes. The civilisation page was taken because it 
 **Grounding.** `src/lore/civilisation-comparison.md`, *Enough, and Nothing Wasted*: survival needs met everywhere, past scarcity but not past budgeting (*materials, energy, hull time and skilled hands are still finite*), a career chosen for what it offers, unchosen work done by machines. *The Fusion Ceiling* is untouched: it refuses limitless energy, not met needs.
 
 **Kept to his words.** No pay scale, allowance, stipend, means of payment or share of Rangers is stated.
+
+## Machines, the grades, and 21st-century "AI" (rulings 7 to 9)
+
+**What the record already holds, cited.**
+- The grades exist: `story-bible/sentience-and-sapience-grades.md` (7 December 2026) defines semi-, demisemi- and hemidemisemi- as a half, a quarter and an eighth of eight observed columns, for advanced animals, with *below the scale* for a kind that shows none (rabbits, dogs and cats on clear evidence). Ruling 8 places an ordinary machine below that scale too. The grades file does not mention machines; nothing was added to it here.
+- `src/glossary/robot.md` already separates frame from mind: commissioned standing goes only to a system commissioned as a mind, *"a commissioned pump is still a pump, a machine is disposed of and a mind is not"*. The section links that line; ruling 7 says the same from the other side.
+- On 21st-century "AI" (ruling 9) the record holds nothing directly. *The Twelve Sultans of AI* is Imperium-era, not 21st-century. *What the Record Refuses* names the twenty-first century only for the metaverse. No page says what the present would call a 21st-century system.
+
+**Kept to his words.** The public section says only that an ordinary machine falls below any classification as a mind. It names no grade, and it says nothing of the 21st century.
+
+**Open for him (world-building design, Fable's work; not done here):**
+- Whether the grades, written for animals, are also how the present files machines and systems, and where Kernel-compliance and commissioned standing sit against them. The record now holds two lines: *below the scale* for ordinary machines (ruling 8), and *above the line, nothing is graded* for persons (the grades file, reading 3).
+- Whether ruling 9 belongs on an Archive page, for example *Made Minds and the AI-Safety Archetype*, and how the present names what our century called AI. Nothing is written until he says.
 
 ## Readings, for him to confirm (`origin: extension`)
 
