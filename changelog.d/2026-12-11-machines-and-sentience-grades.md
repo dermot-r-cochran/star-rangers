@@ -1,0 +1,3 @@
+### Added
+
+- **A design note on machines and the sentience and sapience grades, awaiting Dermot's ruling** (`story-bible/design-2026-12-11-machines-and-sentience-grades.md`, `story-bible/open-questions.md`, 2026-12-11, Fable). His three sentences of 11 December on automation, ordinary machines and twenty-first-century "AI" are `origin: his`. The note is `origin: extension`. It offers options on three questions: whether the grades class machines, where Kernel-compliance and commissioned standing sit against them, and which Archive page carries the twenty-first-century point. Each has a recommendation. Nothing in `src/` changes, and the grades note is untouched.
