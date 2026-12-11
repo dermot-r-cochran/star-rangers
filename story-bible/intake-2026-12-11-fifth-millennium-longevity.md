@@ -1,6 +1,6 @@
 # Intake: longevity and repair in the Fifth Millennium (11 December 2026)
 
-**Status.** RULED in his own words (below). Four readings are settled here by precedent and named so he can overrule them. One question, on the 24 November psychopathy ruling, is open for him. Nothing in `src/` changes: the second cycle is story-bible only until a first season is planned (`intake-2026-12-11-new-metacycle-4275.md`).
+**Status.** RULED in his own words (below). The four readings settled by precedent and the recommendation on the psychopathy question were accepted by him on 11 December 2026, verbatim: *"Agreed"*. Nothing in `src/` changes: the second cycle is story-bible only until a first season is planned (`intake-2026-12-11-new-metacycle-4275.md`).
 
 ## His words (`origin: his`)
 
@@ -45,6 +45,12 @@ These follow from rules he has already made. Each is named so he can overrule it
 - when in the Fifth Millennium the treatment begins, and who first gave it;
 - whether it reaches other peoples who share the human frame, or humans only;
 - which disabilities fall outside *most*.
+
+## Ruled, 11 December 2026 (`origin: accepted`, his *"Agreed"*)
+
+1. **The 2826 psychopathy line holds in the second cycle, and "no one is forced" covers repair only.** A person may refuse the treatment or a repair. Where a risk to others remains, the measure is monitoring or a restriction as care, as in 2826, never a forced repair. Offered beside (b), repair refusable by all with the 2826 monitoring left behind, and (c), psychopathy outside "disability".
+2. **The four readings above stand as his:** no plural system is offered repair; the treatment is somatic, not heritable; a treated adult is pictured at about 40; refusing repair is never written as a loss.
+3. **Still open:** the design questions under *Open for him*, 2, when a chapter needs them.
 
 ## Who wrote it
 

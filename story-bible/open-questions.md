@@ -12,7 +12,7 @@ His words, verbatim: *"A new story thread and metacycle starting around 4275 UCS
 
 Ruled: a second cycle in the first membrane, with its own record. Nothing in `src/` or `lib/storyline-threads.js` changes until a first season is planned and the thread is named.
 
-## Longevity and repair in the Fifth Millennium — `intake-2026-12-11-fifth-millennium-longevity.md`, 11 December 2026 — 1 OPEN
+## Longevity and repair in the Fifth Millennium — `intake-2026-12-11-fifth-millennium-longevity.md`, 11 December 2026 — 1 RULED 11 December 2026, (a) (*"Agreed"*); 2 OPEN
 
 His words, verbatim: *"In the Fifth Millennium humans start to become much longer lived and age much slower. The first anti ageing treatment starts at age 30 and the final stage around age 50, with an apparent age of about 40. Most physically and mental disabilities can be repaired using similar technologies. Some neurodivergent people would not even want to be repaired. They would refuse and prefer to be different. No one is forced or coerced."*
 
