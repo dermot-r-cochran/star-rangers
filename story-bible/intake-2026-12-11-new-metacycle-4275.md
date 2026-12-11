@@ -47,7 +47,8 @@ No name is coined here. The thread is registered in `lib/storyline-threads.js` o
 
 1. **The 4275 story is set in the first universe-membrane, 1,449 years after the record's present, as the second cycle of the first metacycle.** The date means what it says: a year in the Concord's count of the one shared history. Because the axis groups cycles by membrane and never by timeline, it is a new cycle and not a new metacycle, and his word *metacycle* is read that way. Every scope ruling of the first metacycle holds in it.
 2. **The second cycle keeps its own record, through an institution of its own time.** The Survey Archive of 2826 is its distant past, and it cites that Archive as a later author cites an earlier one. The first cycle's pages are unchanged and know nothing of 4275.
-3. **Still open:** what of the first cycle survives into 4275 (Fable's design, when a chapter needs it), and the thread's name and id (his).
+3. **Still open:** what of the first cycle survives into 4275 (Fable's design, when a chapter needs it).
+4. **The thread is named *The Fifth Millennium*** (his *"The Fifth Millennium"*, 11 December 2026), id `fifth-millennium`, reserved. 4275 UCSD falls in the fifth millennium of the count (4001 to 5000), so the name says what it means. His first suggestion was *"Millennium Five unless it sounds too much like Babylon 5 or Millennium Falcon"*. Opus judged each echo faint alone but the pair audible together, and noted that a third thread with *Five* in its name would stand beside *Orbital Five-O* and *Five Islands*; he chose the ordinal form. The thread is registered in `lib/storyline-threads.js` only once a first season is planned.
 ## Settled by precedent, not put to him (`origin: extension`)
 
 - **Story-bible only until a season exists.** No thread entry, no `src/` page and no timeline entry are added by this note, under the revelation ruling of 20 September 2026.

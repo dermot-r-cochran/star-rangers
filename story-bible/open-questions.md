@@ -1,14 +1,14 @@
 # Open questions — the index
 The chapter is drafted at S15E08C01 as a coda episode. Open for him, in the intake's numbering: the slot (1), the title (2), whether the founder is still a character once seated (3), whether the ship's mind keeps the ship's name (7), how Xenon, Lumbarian and Lucene-9000 came to be aboard (8, 9), which members crossed and which office each took (15), Asteria's entry (16), the reading of a member becoming a Mediarch (17), and what ends *proto* (19). The Archive pages owed a revision once it lands are listed in the intake under *Not revised in this PR*.
 
-## A new story thread and metacycle, starting around 4275 UCSD — `intake-2026-12-11-new-metacycle-4275.md`, 11 December 2026 — RULED 11 December 2026, all as recommended (*"All as recommended"*): 1 (a) and 2 (a); 3 and 4 stay OPEN
+## A new story thread and metacycle, starting around 4275 UCSD — `intake-2026-12-11-new-metacycle-4275.md`, 11 December 2026 — RULED 11 December 2026, all as recommended (*"All as recommended"*): 1 (a) and 2 (a); 4 NAMED 11 December 2026, *The Fifth Millennium*; 3 stays OPEN
 
 His words, verbatim: *"A new story thread and metacycle starting around 4275 UCSD"*. A UCSD date places a story in the first universe-membrane's history, while a new metacycle needs another membrane (the 27 November axis), so the two halves pull apart.
 
 1. **Where it is set:** (a) the first membrane, 1,449 years on, as a second *cycle* in the first metacycle, every scope ruling holding; (b) another membrane as a new metacycle, the date an authorial bearing only; (c) amend the axis so eras sort cycles.
 2. **Whose record:** (a) its own record and institution of 4275, the 2826 Archive its distant past; (b) the same Archive with a second present.
 3. **What of the first cycle survives into 4275:** design, Fable's when a chapter needs it.
-4. **The thread's name and id:** his; nothing registered until a first season is planned.
+4. **The thread's name and id:** NAMED by him, 11 December 2026: *The Fifth Millennium*, id `fifth-millennium`, reserved; nothing registered until a first season is planned.
 
 Ruled: a second cycle in the first membrane, with its own record. Nothing in `src/` or `lib/storyline-threads.js` changes until a first season is planned and the thread is named.
 
