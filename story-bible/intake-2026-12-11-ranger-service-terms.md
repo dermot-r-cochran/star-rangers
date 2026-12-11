@@ -40,6 +40,12 @@ This was a choice between two homes. The civilisation page was taken because it 
 
 **3. `src/story-engine/canonical-glossary-and-migration-guide.md` gains *Volunteer, laity, unemployed, poor*** (rulings 4 and 5), beside the *alien* usage rule it already carries under *Music Corps*. The repo `CLAUDE.md` holds the *alien* rule too (*the usage rule*, under *aliens*); a matching line there is offered to him, not made, since `CLAUDE.md` is changed only at his word in the session.
 
+  **RULED, 11 December 2026: option A** (`origin: accepted`; verbatim *"Yes, option A"*). The ruling is to add the line to `CLAUDE.md` beside the *alien* usage rule. The session that wrote this PR received the ruling relayed from another session, not from him directly. Its standing rule is not to edit `CLAUDE.md` on a relayed request, so the line is drafted here and goes in when he confirms it in the session that lands it, or adds it himself:
+
+  > **"Volunteer" and "laity" are implied, never or hardly used; nobody is "unemployed" or "poor"** (Dermot, 2026-12-11, verbatim: *"The word "volunteer" or "laity" is implied but never or hardly used. It is replaced by novice or cadet. Similar to how people are never labelled as "aliens". There is no concept of "unemployed" or "poor", instead people are "free" or "exploring their interests"."*, and *"Volunteer does not imply casual, untrained, amateur or unprofessional in this context."* — `story-bible/intake-2026-12-11-ranger-service-terms.md`). Unsalaried service is the ordinary case, so a Ranger is named by rank, *Novice* or *Cadet* and up the ladder, never singled out as a volunteer. A person who takes no trade is *free*, or *exploring their interests*. *Volunteer* as a verb and the medical-trial sense (*consenting human volunteers*) are outside the rule. A historical Codex source keeps its own age's words. The editor's entry is in the canonical glossary, *Volunteer, laity, unemployed, poor*.
+
+  The `twenty-ninth-century-look` skill's money line lives outside this repository and is left to the session that relayed the ruling.
+
 **4. `story-bible/images.md`, Conventions, gains *No money is drawn*** (ruling 3), so prompts stop drawing coins, notes, wallets, cards, readers and tills. The `twenty-ninth-century-look` skill (outside this repo) had no such rule; a matching line there is offered, not made.
 
 **Direction check:** all four are **extensions**. They add and move nothing. The service terms and the money are facts the Corps and anyone in the present would know, so the Archive may state them now under the 20 September revelation ruling.
@@ -61,10 +67,18 @@ This was a choice between two homes. The civilisation page was taken because it 
 - Whether the grades, written for animals, are also how the present files machines and systems, and where Kernel-compliance and commissioned standing sit against them. The record now holds two lines: *below the scale* for ordinary machines (ruling 8), and *above the line, nothing is graded* for persons (the grades file, reading 3).
 - Whether ruling 9 belongs on an Archive page, for example *Made Minds and the AI-Safety Archetype*, and how the present names what our century called AI. Nothing is written until he says.
 
+**RULED, 11 December 2026: option A** (`origin: accepted`; verbatim *"Yes, option A"*). The design is **queued for Fable as a separate design PR**: one item on the Waiting for Fable list in the working folder's `TODO.md`, covering the grades for machines, where Kernel-compliance and commissioned standing sit, and ruling 9's place on an Archive page. This PR keeps its single public line as it stands: *"An ordinary machine falls below any classification as a mind."*
+
 ## Readings, for him to confirm (`origin: extension`)
 
 - **"Volunteers are often the majority."** With ruling 5, the word stays out of `src/`, so the section no longer says who the majority is. It says what follows from it: no salary, and no lesser standing for it.
 - **Money as a ledger.** The record already has money that is not physical: the Compact's bonded settlement returns a payment four times in S04E06C01, priced against *"supper for two"*; the Cairn Trust holds money in trust; the Navigation and Safety Corps pages speak of what things cost. All agree with ruling 3. Whether everyday goods such as a supper are paid for at all, and how, is open; the record does not say and nothing here invents it.
+
+  **RULED, 11 December 2026: option A** (`origin: accepted`; verbatim *"Yes, option A"*). The option as put to him: *"What survival needs (food, water, shelter, warmth, care) is provided without payment. Money is an account-only ledger for what is scarce or chosen beyond need, such as a supper out, a luxury, hull time or materials. This fits 'supper for two' as a small sum spent on something chosen, and it fits 'not past budgeting'."* Offered beside it:
+  - **B:** everything is priced, and accounts cover needs.
+  - **C:** no money for individuals. This conflicts with S04E06C01 and the Cairn Trust.
+
+  Applied to the money paragraph on *Civilisation Comparison*: *"What survival needs is provided without payment: food, water, shelter, warmth and care. Money exists only as entries in a ledger, kept for what is scarce or chosen beyond need, such as a supper out, a luxury, hull time or materials."* No currency name, unit, rate or mechanism is given.
 
 ## Seams: the four words in `src/` (open for him; nothing swept)
 
@@ -73,6 +87,8 @@ This was a choice between two homes. The civilisation page was taken because it 
 | `src/characters/arashobal.md`, line 18 | *"She came as a volunteer, with the approval of her elders and mentors"* | **Reword:** *She came of her own choosing, with the approval of her elders and mentors.* The noun is the one ruling 5 retires; the sense is kept. |
 | `src/characters/mireille-achterberg.md`, line 18 | *"the few consenting human volunteers who carried it"* | **Keep** (recommended) or reword to *the few consenting human carriers*. It is a medical trial's word, not unsalaried service. |
 | `src/codex/krenyi-longevity-repair-agent.md`, line 25 | *"the few consenting human volunteers who have carried it"* | **Keep:** a Codex source in its author's voice, and the trial sense as above. |
+
+**RULED, 11 December 2026: as recommended** (`origin: accepted`; verbatim *"Yes, as recommended"*). Arashobal's line now reads *"She came of her own choosing, with the approval of her elders and mentors"*. Achterberg's line and the Krenyi Codex entry keep *consenting human volunteers*. The migration-guide entry now says that the medical-trial sense is outside the rule.
 
 Verbs (*did not volunteer an assessment*, *the volunteered word*, *had volunteered to hold the desk*) stay under ruling 5's own scope. No hit for *laity*, *unemployed* or *poverty*; every *poor* in `src/` is of a thing (*a poor substitute*, *poor keepers of*), never of a person. Coins appear in `story-bible/images.md` only as a measure (*the size of a coin*), which the new convention allows.
 
