@@ -5009,3 +5009,37 @@ Devised 11 December 2026, weekly task; not run; awaits his pick.
 | 2 | The stone comes out at about 1.5 s and smears at 2.25 s; from 2.5 s two stones are in frame at once, one drops out of the bottom edge, and at about 4 s another appears by the crack. | Fails: stones multiply and vanish |
 
 Dermot saw take 1 as it played (*"In the first take the three rocks seem to merge"*), and the frames agree. Neither take drew a figure, a hand, a face or a light coming out of the crack. **What it shows:** Grok cannot hold one rigid object through a bounce. Asked for three strikes, it draws three stones, the same failure as the hands it puts on freight. No third take was run. What happens next is his call: shelve it, so the chapter keeps its still; re-stage it once with a single strike and no bounce, which gives up *It had bounced*; or set the motion in post, cutting the stone from the filed still and moving it along a path frame by frame over the start frame, with the knocks laid as sound. The takes and contact sheets are in `image-out/video/it-fell/`.
+
+**Set in post, 11 December 2026, at his word (*"Set it in post"*): one composite, passes the judging lines; filing waits on his eye.** No Grok take is used. The stone is cut from the filed still (`chapters/s11e05c01.jpg`) along a hand-traced outline, and it is moved frame by frame over v1 of the start frame (the stone-free plate) along a simulated path. Then a made track is laid under it. Nothing was generated for this step, and no quota was spent.
+
+- **Path.** One stone is let fall at 2.0 s from inside the crack at knee height (0.30 m in the frame's scale). It is hidden by the crack's walls until it clears the mouth, measured row by row from the plate. It strikes the bare rock at 2.25 s, 2.49 s and 2.62 s, at 2.4, 1.2 and 0.6 m/s, which is half the speed each time. After the first strike it is thrown right, tumbles through about a third of a turn, rocks, and slides to rest at 2.96 s. It ends at exactly the place and angle the still shows. It is lit dimly while in the dark of the crack. It carries a soft contact shadow and motion blur from eight sub-frames per frame. The plate never sits perfectly still: there is grain heavier in the shadows and a sub-pixel tremble of the mount. The glow in the crack does not change.
+- **Sound.** Made, not recorded:
+  - cavern air (pink noise between 120 and 900 Hz, peak about −46 dB)
+  - a faint scrape inside the crack from 0.5 to 1.8 s
+  - an unpitched knock of stone on stone at each strike, its level set by the impact speed
+  - a short grate as it settles, then one tiny tock
+  - a short cave reverb over all of it.
+  
+  The first trial knocks were built from ringing partials, and the tagger heard them as music (0.48). They were remade as short noise bursts. Tagger on the final track: Music 0.10 over the clip, Bang up to 0.12 at the knocks, and no speech. Its last half-second window reads *Burst, pop* 0.5. That second is the air fading out, peak −47 dB, with no transient in it, so this is the short window and not a sound. The spectrogram shows three transients 0.25 s and 0.12 s apart, each smaller, at the strike frames.
+- **Against the judging lines.** It passes:
+  - one stone, from the crack's mouth at knee height
+  - three strikes, each smaller and further right
+  - it ends on the bare rock right of the crack
+  - no figure, hand, face or light from the crack
+  - no lettering
+  - a fixed camera
+  - by ear, no voice or music, and the knocks fall.
+- **Where it falls short.**
+  - The stone is a flat cut. Its light turns with it while it tumbles, though at that speed, under blur, it reads as a stone.
+  - The bounce is quick: 0.7 s from first knock to rest. That is true to the scale, and easily missed at a first viewing.
+  - The still's three pale chips are not drawn, so the last frame matches the still except for them.
+  - Seven seconds of rest follow the knocks.
+- **Filing, if he takes it.** `--source composite-ai` (a composite with generated material), not `generated`. The poster should be at 4 s rather than 2 s, because at 2 s the stone has not yet come out. Everything else is as *When it is filed* above.
+
+The clip (`image-out/video/it-fell/composite.mp4`) and everything that rebuilds it are in the working folder, outside the repository:
+- `render.py`, `sound.py`, `cut_poly.py`
+- the outline, `poly.json`
+- the cut and the plate
+- the contact sheets and the spectrogram
+
+Whether it goes on the page is his call on the clip as it plays.
