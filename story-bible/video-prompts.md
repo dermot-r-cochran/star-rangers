@@ -5043,3 +5043,5 @@ The clip (`image-out/video/it-fell/composite.mp4`) and everything that rebuilds 
 - the contact sheets and the spectrogram
 
 Whether it goes on the page is his call on the clip as it plays.
+
+**Filed, 11 December 2026, at his word on the playing clip (*"File it"*).** `src/video/it-fell.mp4` (re-encoded for the web, 3.6 MB) and `it-fell-poster.jpg` at 4 s are tagged `composite-ai` in their own metadata and listed in `src/_data/provenance.json`. The clip sits on *It Fell* in Stone-First's opening scene after *gone where it liked*, with the caption *Ten seconds from a small record camera low on the silt of the line: the mouth of the crack, a stone out of the dark of it, a knock on the bare rock, a smaller knock, a smaller one, and the stone where it came to rest.* It also has a line in `lib/videos.js` for its watch page, and a line in `src/video/README.md`.
