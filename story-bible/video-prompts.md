@@ -883,8 +883,17 @@ And the line for understanding: **someone who has not read the page can say afte
 
 | Cut | Date | Voice | Verdict | Used |
 |---|---|---|---|---|
+| Voice, sentence 1 (`e1-hester-s1-take1`) | 10 Dec 2026 | Hester Quaile, the sheet's wording | Passed, his *"Passed, do 2 to 4"* | yes |
+| Voice, sentences 2 to 4 (`e1-hester-s2-take1` to `s4-take1`) | 10 Dec 2026 | the same | Passed, his *"All four pass"* | yes |
+| First cut (`e1-how-the-date-is-kept-cut1`) | 11 Dec 2026 | the four passed takes | waits for his eye and ear | — |
 
-Nothing has been made.
+**The voice takes.** One take a sentence, each run once, image-to-video from Still A on Grok Imagine at 720p with audio on, with the prompt below and only the quoted sentence changed. Sentence 3 adds *The number 200 is said as "two hundred".* Sentence 4 runs past ten seconds at Grok's pace, so it was made at 15 seconds, the longest offered, and kept whole. The prompts were recorded on PR #2573 before each run.
+
+> Animate the attached image as its first frame and change nothing in it. The six sealed housings do not move, none opens, and no seventh appears; the room stays exactly as it is, and the camera is fixed and never moved: no pan, no tilt, no zoom. Footage recorded inside the world by a fixed camera on a stand in a pale, quiet room. The one motion, small and slow: the faint violet glow in each housing rises and fades, each in its own time and none in step. No person is seen. Sound: the quiet of the room, and one voice off screen that says once, exactly: "[the sentence]" The voice is a younger woman's voice, early thirties, with a soft, educated Irish accent, light, dry and exact, level and a little brisk, each figure placed with care; not American, not English, not stage-Irish, not a presenter. No other voice, no other words, and the sentence is not shown as a caption. No on-screen text, letters, numbers, signage, subtitles or watermarks. No holograms or glowing interfaces. No lens flares, no light streaks.
+
+By tool, before his ear: each take holds one voice, its fundamental at roughly 180 to 250 Hz, with the AudioSet tagger at Speech 0.94 to 0.97 and *Male speech* 0.01. Each carries a faint music-like bed (Music 0.1 to 0.2, 0.39 at the end of sentence 1), which he heard and passed, so no Stable Audio repair was made. No local transcriber was available, so the words were checked by his ear, not by a transcript. The takes, their voice tracks and spectrograms, and a joined listening copy of the four (`e1-hester-all-four-voice.mp3`) are in `image-out/video/`.
+
+**The first cut**, made by script on 11 December 2026 (ffmpeg): 34.8 seconds, 1280×720, 24 fps. Each take's speech is cut from it with its own room sound, with one second of silence before sentence 1, between sentences and after the last. Still A runs to 27.7 s. Still B comes on in the pause after *after the fact* (silence 27.69 to 28.03 s), so it is on screen before *couriers*. Both stills are held still: the offered slow move is not made. The subtitle track, `e1-how-the-date-is-kept-cut1.en.vtt`, carries the four sentences word for word as spoken, *two hundred* in words, with sentence 4 in three cues at its pauses. The times are read from the cut's silences, not by ear. It is about half the length the brief offered, because the takes were spoken faster than a minute's reading allows.
 
 ## Director briefs, written 29 October 2026, before anything is generated
 

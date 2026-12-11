@@ -1,6 +1,6 @@
 # Character voices: how each speaking character sounds, for a video prompt
 
-**Status: drafted by Fable, 10 December 2026, and approved by Dermot the same day, verbatim *"Approved"*, to the pull request that carried it with its eight recommendations (`origin: accepted`). The eight choices are settled as recommended, and *south Dublin* stands.** Each voice is still unheard until he passes a take, except Nuala's. Most fields stay marked offered: almost none of it is record, because the pages almost never say how anyone sounds, and each field below says which it is. Grok's voices have been clear in three films out of four, so the risk this sheet guards against is not an unclear voice. It is a clear voice that is wrong for the person speaking.
+**Status: drafted by Fable, 10 December 2026, and approved by Dermot the same day, verbatim *"Approved"*, to the pull request that carried it with its eight recommendations (`origin: accepted`). The eight choices are settled as recommended, and *south Dublin* stands.** Each voice is still unheard until he passes a take, except Nuala's and, since E1, Hester's. Most fields stay marked offered: almost none of it is record, because the pages almost never say how anyone sounds, and each field below says which it is. Grok's voices have been clear in three films out of four, so the risk this sheet guards against is not an unclear voice. It is a clear voice that is wrong for the person speaking.
 
 This sheet gives each speaking character a voice description short enough to sit in a Grok Imagine prompt beside the sentence to be spoken. It is for explainers, clips, Director briefs and any other spoken sound. It says how voices sound and asserts nothing else about the world: no origin, no body, no birthplace, no species.
 
@@ -62,19 +62,19 @@ A generator knows accents only by present-day names. Where this sheet says *sout
 
 ## Hester Quaile
 
-Ephemeris desk, Survey Corps Standards Office, Earth (`src/characters/hester-quaile.md`). E1 recommends her voice.
+Ephemeris desk, Survey Corps Standards Office, Earth (`src/characters/hester-quaile.md`). **Her voice has passed his ear**: E1's four takes, 10 December 2026 (*"Passed, do 2 to 4"*, then *"All four pass"*).
 
 | Field | | |
 |---|---|---|
 | Sex | a woman | [record: her page, *"Her working paper"*] |
-| Age as heard | early thirties | [offered: the page gives *"no birthplace, no age"*; early thirties is the reading Fable took for her portrait on 31 October 2026, `images.md`, never written to the page] |
-| Accent and region | soft, educated Irish, lighter and younger than the narrator's | [offered: open choice 4] |
-| Register | a working officer stating her own figures: exact, modest, no flourish | [offered; derived from how her page describes her paper: *"a timekeeper's paper"*; *"with the plain note that it has not been made"*] |
-| Pace | level, a shade brisk, a small stop before each number | [offered] |
-| Timbre | light, dry, close | [offered] |
-| Never sounds like | a presenter, a lecturer, the narrator | [offered] |
+| Age as heard | early thirties | [record: E1 takes 1 to 4, passed his ear 10 Dec 2026]; the page itself gives *"no birthplace, no age"* |
+| Accent and region | soft, educated Irish, lighter and younger than the narrator's | [record: E1 takes 1 to 4, passed his ear 10 Dec 2026]; choice 4 |
+| Register | a working officer stating her own figures: exact, modest, no flourish | [record: E1 takes 1 to 4, passed his ear 10 Dec 2026]; derived from how her page describes her paper: *"a timekeeper's paper"*; *"with the plain note that it has not been made"*] |
+| Pace | level, a shade brisk, a small stop before each number | [record: E1 takes 1 to 4, passed his ear 10 Dec 2026] |
+| Timbre | light, dry, close | [record: E1 takes 1 to 4, passed his ear 10 Dec 2026] |
+| Never sounds like | a presenter, a lecturer, the narrator | [record: E1 takes 1 to 4, passed his ear 10 Dec 2026] |
 
-**Prompt wording:** *a younger woman's voice, early thirties, with a soft, educated Irish accent, light, dry and exact, level and a little brisk, each figure placed with care; not American, not English, not stage-Irish, not a presenter.*
+**Prompt wording, as passed:** *a younger woman's voice, early thirties, with a soft, educated Irish accent, light, dry and exact, level and a little brisk, each figure placed with care; not American, not English, not stage-Irish, not a presenter.*
 
 **Basis.** Her paper is short declaratives that hedge exactly once and stop (*"The record does not say … and this paper does not claim to know"*). The voice is that prose said aloud. It must differ from the narrator's by ear, or choosing her chooses nothing: she is younger, lighter, drier and quicker.
 
@@ -118,7 +118,7 @@ Each line below stands alone in a prompt, and each takes whatever sex wording ch
 
 ## Nuala Beirne
 
-Attendant of the Sceir Light (`src/characters/nuala-beirne.md`). **Hers is the one voice on this sheet that has been made and heard by him.** His word for the film's voices was *clear*.
+Attendant of the Sceir Light (`src/characters/nuala-beirne.md`). **Hers was the first voice on this sheet to be made and heard by him** (Hester's followed, in E1). His word for the film's voices was *clear*.
 
 | Field | | |
 |---|---|---|
@@ -204,6 +204,7 @@ What the record holds about voices already made. Only wording the record carries
 | D6, *The Up-People's First Stone* | a narrator reading a translation | no voice named; *"the narration is the only voice, calm, slow and unhurried"* | *"Voice also very good"* (10 Dec) |
 | *The Long White Trail* | Director's own narrator | no voice wording is on record; the prompts were the site's address and a request to reread it | *"Voices were fine"* (10 Dec) |
 | D7, the *Lúnasa* rethink | a narrator, four tried | the takes came back as *"one low, measured male voice with an American accent"* | none right, 19 Nov; withdrawn |
+| E1, *How the date is kept* | Hester Quaile, four sentences | the sheet's wording for her, verbatim, one take a sentence | *"Passed, do 2 to 4"*, then *"All four pass"* (10 Dec) |
 
 Claude has heard none of these, and the audio of the two Director films was never transcribed here. The two passed films whose wording is on record each asked for a plain delivery in two or three words and named no accent. An unnamed narrator passed in D6 and failed in D7, so the record does not show why D7 failed, only how its takes sounded. His word for D5 was *clear*; whether a voice is right for its speaker is a separate judgement, made voice by voice.
 

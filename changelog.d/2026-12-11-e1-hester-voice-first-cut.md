@@ -1,0 +1,3 @@
+### Changed
+
+- E1, *How the date is kept*: Hester Quaile's voice is made, four Grok takes from the character voice sheet's wording, and passed by Dermot on 10 December 2026, verbatim *"Passed, do 2 to 4"* and *"All four pass"*; a first cut (34.8 seconds, the two filed stills, held still) and its subtitle track were made by script on 11 December and wait for his eye and ear. `story-bible/video-prompts.md` records the prompts, the checks by tool and the cut under E1's *Versions*; `story-bible/character-voices.md` marks Hester's fields as record and adds E1 to its reference takes. Nothing is filed under `src/` yet.
