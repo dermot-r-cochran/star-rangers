@@ -96,6 +96,20 @@ So a body that would have lived to 80 or 90 untreated lives to about 210 to 250.
 
 **Against the record.** Two treatments with a hard stop keep the line in `what-the-record-refuses.md` intact: life is longer, but no treatment makes it endless, and death stays real.
 
+## Third addendum: differences, not defects (`origin: his`)
+
+His words, the same day:
+
+> Some disabilities are differences rather than defects
+
+**What it settles.** Some conditions called disabilities are not faults to be fixed. They are ways of being different. *Repair* is the right word only for a defect.
+
+**Readings settled by precedent** (`origin: extension`, named so he can overrule them):
+- **The person decides which their condition is.** The record never sorts people's conditions into defects and differences on their behalf. This extends his *"No one is forced or coerced"* and Andrew Falkorian's refusal to be defined by a label (13 August 2026).
+- **A difference is not offered as a repair.** Where a treatment exists for a difference, it is a choice like any other, never presented as fixing a fault. Choosing it is no more a loss than declining it.
+- **The record's own voice never calls a difference a defect.** A character may, in their own voice; the Archive of the second cycle does not. This follows the species and mind notes' rule that *difference written only as difficulty reads as disability* (`species-design.md`, `mind-design.md`), and his 21 October ruling that plurality is never a disorder.
+- **It narrows "most".** His first words said *most* disabilities can be repaired. This addendum explains part of what falls outside *most*: the differences, which are not defects to begin with. Which other conditions cannot be repaired is still open.
+
 ## Who wrote it
 
 Opus recorded his directions, checked them against the record, and settled what precedent answers. No prose and no design were written.
