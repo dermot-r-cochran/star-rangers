@@ -174,7 +174,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 160 | s07e07c02 | 2363 | 1.0 | pair | #2672 |
 | 161 | s03e06c01 | 2184 | 1.0 | - | reviewed — no change |
 | 162 | s13e08c01 | 2551 | 1.0 | - | #2678 |
-| 163 | s01e03c06 | 3046 | 1.0 | - | queued |
+| 163 | s01e03c06 | 3046 | 1.0 | - | #2680 |
 | 164 | s01e00c11 | 1945 | 0.9 | - | queued |
 | 165 | s17e05c01 | 4144 | 0.9 | - | queued |
 | 166 | s00e07c01 | 2288 | 0.9 | - | queued |
