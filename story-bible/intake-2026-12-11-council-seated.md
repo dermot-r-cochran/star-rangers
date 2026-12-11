@@ -10,11 +10,11 @@
 
 The two readings he accepted on directions 1 and 2 are in `intake-2026-12-11-seed-harmonarchs.md` (`origin: accepted`, *"Yes, as recommended"*) and are the brief: the ship's mind and robots stayed aboard and went through; the Council is seated after S15E07, each seat as its zone becomes stable; Season 15 stands as written.
 
-**His ruling on the draft** (11 December 2026, verbatim): *"Yes, as recommended"*, answering *"Shall I settle all 21 choices as recommended and merge PR 2628?"*. Every choice below is settled as its recommended option and now counts as `origin: accepted`, with its alternatives kept as offered and not taken. That includes the members' offices, which may now reach the Archive pages with `revised_by`.
+**His ruling on the draft** (11 December 2026, verbatim): *"Yes, as recommended"*, answering *"Shall I settle all 21 choices as recommended and merge PR 2628?"*. Every choice below is settled as its recommended option and now counts as `origin: accepted`, with its alternatives kept as offered and not taken. That includes the members' offices (choice 15b), which are settled as the author's record but stay in this note: the chapter's canon fact says the record gives their names in none of the offices, so no Archive page names them (corrected 11 December 2026 by the Archive revision PR; the first version of this line said they could reach the pages).
 
 A sixth ruling of the same day, *"Those would have been existing dragons protecting the tapers"*, concerns Dock Seven. It is recorded in its own intake by another session. This chapter and this note do not touch Dock Seven's dragons, the tapers, or what answered there.
 
-**This PR is a draft awaiting him.** Canon prose is his to merge. Every choice below is `origin: extension` of the five directions above unless it says otherwise, and each is his to overrule.
+**Merged 11 December 2026 (PR #2628) at his ruling above.** Every choice below is `origin: extension` of the five directions above unless it says otherwise, and each is his to overrule.
 
 ## What was read in the record
 
@@ -118,6 +118,8 @@ Also in the PR: `src/seasons/s15/e08/index.md` (new), one sentence changed in `s
 21. **Places that hold go out of reach.** (a) **Recommended, and drafted:** a zone spans at least a visible universe, so a place that becomes lawful is no longer at a distance a cat can take. (b) The places stay near.
 
 ## Not revised in this PR
+
+*Done 11 December 2026, after the merge, in the Archive revision PR:* `revised_by: [s15e08c01]` on *Council of Harmonarchs*, *Noögenic Protouniverse* and *Seed Mind Lifecycle*. Character pages take no `revised_by` field, so Tobble, Lucene-9000, Xenon, Lumbarian, Asteria and Tissadelle Shepherd cite the chapter in the text. The robots' pages record their Dock Seven berth and posting (choices 8a and 9a) and their staying (10a), and say that the cost to Falkorian and to the three Lucene raised is not in the record (choice 14). No page names a member's office. The chapter image is still owed.
 
 Under the 20 September revelation ruling these pages are owed a revision once the chapter lands, each with `revised_by: s15e08c01`: **Tobble** (role, description, a section for the seating), ***Council of Harmonarchs***, ***Noögenic Protouniverse***, ***Seed Mind Lifecycle*** (the single-member note), and, new with directions 3 to 5, **Lucene-9000**, **Xenon**, **Lumbarian**, **Asteria (headmate)** and the members section of **Tissadelle Shepherd**. Only what an institution of the record could know may go on them, which for the three robots is very little, since nobody on the parent side knows they went through. They are left to a follow-up, after he has ruled on the choices above, since most of what they would say depends on them.
 

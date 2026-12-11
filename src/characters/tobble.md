@@ -3,11 +3,11 @@ layout: character.njk
 title: "Tobble"
 id: tobble
 species: "Cat (a nonhuman member of a human plural system)"
-role: "Member of Tissadelle Shepherd's plural system; since the founding, founder of a universe still called proto, with no council seated"
+role: "Member of Tissadelle Shepherd's plural system; founder of the universe the kept house stands in, at the head of its Council since the seating"
 system: tissadelle
 status: Active
 tags: [tobble, plural-mind, tissadelle-shepherd, season-2, season-5, season-6, season-15]
-description: "A member of Tissadelle Shepherd's plural system: a ginger cat, he/him, sharing her body as a person on the Concord's ordinary terms. Fronts with cats. Keeps the deeper, more ordered layer of the system's inner world, and was what was left with structure to spend at Dock Seven. The kept house passed to him on the morning the Dock Seven file closed on a founding, and the universe it stands in is still called proto."
+description: "A member of Tissadelle Shepherd's plural system: a ginger cat, he/him, sharing her body as a person on the Concord's ordinary terms. Fronts with cats. Keeps the deeper, more ordered layer of the system's inner world, and was what was left with structure to spend at Dock Seven. The kept house passed to him on the morning the Dock Seven file closed on a founding. In a later year he entered a Council as seated, with himself at the head, and wrote the name of the universe without its first half."
 image: tobble.jpg
 image_alt: "Painted impression of a ginger tabby cat sitting upright on the flat top of a low dry-stone wall on an open hillside before sunrise, wearing a short night-blue mantle over his shoulders, closed at the throat with one small silver clasp and edged with silver leaf embroidery; seen in three-quarter view with his gaze fixed on something far off to the right, a grey sky with gold at the horizon, heavy brushwork, the hillside dissolving into bare canvas at the edges."
 image_caption: "An impression painted from the system's description, not a likeness"
@@ -65,9 +65,21 @@ One morning someone stood at that edge with Shepherd's face. The record does not
 
 Some mornings on, it was still at the edge, and he had moved to the far end of the wall. Reading his own entry, he judged it a finding about Shepherd: of what stood on his ground it said only what it was not. He took the matter up from the other end, by what the thing had and what it lacked. It was not made up from her file, which has the coat right and holds no dress, and it was not of the world she kept, where anyone would have known the use of the first rung's name. In the stores he read again the sentence of the entry on a forming universe that names seeds shed by a compression that fails, and he went by the log of the break without opening it. He entered, as his finding and as one case, that what stands at the edge is consistent with a seed shed at the dock, got from the look of what went through there, and that it came from nowhere else. He marked against it that the thing knew of the smoothed leaves, which are later than the dock, and did not account for that. He gave it no name and entered no figure for whether it leaves. The finding is his; the record does not say what stands at the edge ([Consistent With (S15E07C02)](/star-rangers/seasons/s15/e07/s15e07c02/)).
 
+## The seating
+
+In a later year again he still counted the seats from the wall, and had not gone out among the places of the young ground. His grounds were entered: the ground acknowledges what he acknowledges, and to greet the holder of an office not yet lawful would be to seat it by greeting. His test for a place that holds was the head of his own first leaf. A figure taken on it comes the same twice.
+
+The first place to hold was held by [Lumbarian](/star-rangers/characters/lumbarian/), the second by [Xenon](/star-rangers/characters/xenon/) and the third by [Lucene-9000](/star-rangers/characters/lucene-9000/). He had their names for years, on a line of the *Sufficient Cause*'s log at 0531 on the morning of Dock Seven: after the fourth lift, four minds of the ship's complement were still aboard, each offered the lift and each declining, the fourth being the hull's own mind. He had counted them among what had not come across, and had got that figure twice. It was out by four. He set the line beside what he had held since the first morning, that the small thing he made had held, and entered no cause between them. He knew each holder by what it did, never by its look, greeted each at its threshold, entered the name, and raised the count by one.
+
+After the third, the members of the system who had crossed with the house went out from it. Some took places and were seated in their turn, some went to the keeping of one force, and the rest went out as Celestials or Levrils. The book has their names. The record does not, except for [Asteria](/star-rangers/characters/asteria-headmate/), who took none of the offices and is entered by what she does.
+
+On a later night an instrument in the stores took a time, the first since 0551, and it agreed with the hour he had from above. He greeted the stores as *Ship*, the crew's word for the hull's mind, and not by the hull's name. Then he entered a Council as seated, with himself at the head, neither asked for nor declined, and entered that ground past it had not yet held. At the head of the next leaf he wrote what the thing he was sitting in was, with the first half of the word left off. He could not support that the parent side would log it so ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)).
+
 ## What the record does not hold
 
-The record does not say what any of the things at the break is, or what stood at the edge, or whether it ever leaves.
+The record does not say what any of the things at the break is, or what stood at the edge, or whether it ever leaves. It was still there on the morning the first place held.
+
+Nor does it say whether he can still be met since the seating. Nobody in the house ever established when he was on the wall.
 
 The record holds no account of when he came, and has not been asked for one. It holds no photograph of him, and never will: a member of a system has no body of his own for a camera to take. An impression has been painted from the system's description, as one was for [Asteria](/star-rangers/codex/asteria-the-sage-impression/), and the record files it as an impression and not a likeness, which is the only kind of picture he can have.
 

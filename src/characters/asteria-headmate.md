@@ -31,6 +31,10 @@ She came down again on the third night after Shepherd went through. One of the t
 
 When something with Shepherd's face stood at the edge of the young ground, she looked at it once, from the window, and kept indoors after that, unasked. Some mornings on, Tobble turned the book to her place and she read his finding. She agreed that it was not Shepherd. She would not put her hand to what it is, on a ground of her own: findings about what a person is were made of people like her for a long time, on forms, and those findings were consistent too. She turned the book back to the chair it is kept to, and Tobble entered her reading and that the finding stands as his ([Consistent With (S15E07C02)](/star-rangers/seasons/s15/e07/s15e07c02/)).
 
+## Past the wall
+
+When the young ground's places began to hold, the members who had crossed with the house went out from it to offices, and she was the last to go. She declined a place on the Council and the keeping of a force, and would not be entered under either of the remaining words, on the ground she had given before: she does not put her hand to what a thing is, and would not begin with herself. At her asking Tobble entered what she does instead. She sits where the held ground stops, with what has not held yet, and comes down for the watch on some nights with no word ahead. On a morning after the seating she said good morning to the wall in full, which was not a thing she said ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)).
+
 ## What the record does not hold
 
 The record does not say when she came, or why a mind would take a mentor's mentor for a member, and has not been asked to. She says herself that she does not know the whole of it. There is something she says at first light that came to her with the hill; what it is belongs to her, and the record does not have it.
