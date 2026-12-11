@@ -18,7 +18,7 @@ permalink: /seasons/s15/e07/
   A later morning on the hill. There is a holding, a low wall with the third course shifted, a kettle, a flock somewhere below, a book, and an edge that Tobble has walked. The morning comes up grey, then gold, and then there is someone at the edge. On Threshold Station the file is closed, and the arrays have gone on listening. Some mornings on, Tobble takes the day up again in the book, and hands the page to a reader.
 </p>
 <p class="page-intro">
-  Two chapters, in a later year that the record does not number: the hill, and then the station, and then the hill again some mornings on. They are the last chapters of the season, and they are read after the six episodes before them.
+  Two chapters, in a later year that the record does not number: the hill, and then the station, and then the hill again some mornings on. They are read after the six episodes before them, and one coda episode follows.
 </p>
 
 {% set seasonNumber = "15" %}
