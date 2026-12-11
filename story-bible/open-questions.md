@@ -206,7 +206,7 @@ His question, verbatim: *"Why the 29th century has less need of full time clergy
 3. **An all-traditions line at the general tier** (*Enough, and Nothing Wasted*): (a) recommended, held in the design file until a page needs it; (b) landed with the section; (c) never published.
 4. **The sentence giving the Communion's routine upkeep to systems that are not minds:** (a) recommended, kept; (b) cut.
 5. **What a crew gives a chaplain it invites:** (a) recommended, unstated; (b) a berth and passage, in one sentence.
-6. **A seam, *for a living* said of present-day work in the Archive's voice** (14 lines in `src/lore` and `src/characters`, listed in the design file): (a) recommended, a separate small sweep of lore and character pages, chapters standing; (b) the idiom stands; (c) chapters too.
+6. **A seam, *for a living* said of present-day work in the Archive's voice** (14 lines in `src/lore` and `src/characters`, listed in the design file): (a) recommended, a separate small sweep of the 11 that say it of a person's work, chapters standing; (b) the idiom stands; (c) chapters too.
 
 ## The Communion of the Called on soul and spirit — `intake-2026-12-11-communion-soul-and-spirit.md`, 11 December 2026 — DESIGNED by Fable at his *"Hand the soul and spirit design to Fable"*; five choices OPEN for him, each with (a) recommended and written
 
