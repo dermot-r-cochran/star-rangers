@@ -22,17 +22,17 @@ image_alt: "Designed codex title card in the house navy palette, with muted gold
 
 This is the scripture the churches carried off Earth, in the plain modern translation called the World English Bible. Its text was free to copy, so it travelled further than any other, and a rota that moves with postings needs a book that every congregation on the route already knows.
 
-**Nothing has been taken out of it, and nothing has been rewritten.** We say this first because the book is sometimes described, by people who have only heard of it, as a Bible with the contradictions removed. That is half right. What has been removed is the habit of reading the book against itself. The text stands as the translators left it. The work of this edition is in the order of its pages and in the notes beneath them, and every note is marked as ours.
+**Nothing has been taken out of it, and nothing has been rewritten.** We say this first because the book is sometimes described, by people who have only heard of it, as a Bible with the contradictions removed. That is true, though not in the way it is usually meant. Every apparent contradiction has gone from the reading, and no word has gone from the text. What has been removed is the habit of reading the book against itself. The text stands as the translators left it. The work of this edition is in the order of its pages and in the notes beneath them, and every note is marked as ours.
 
 A congregation whose own church keeps another translation goes on reading its own. This edition is for the gathering where several churches sit in one room, on a ship or a station, and need one book open on the table.
 
 ## The Order of the Books
 
-The books every church holds come first, in the order the churches share. The books that some churches hold as scripture and others read only for instruction follow the Old Testament, as the churches that keep them have always placed them, under a heading that says plainly what they are. The rota does not decide between the churches on this. It prints the books, says whose they are, and leaves the deciding where it was.
+The books every church holds come first, in the order the churches share. The churches do not agree on a handful of older books: some hold them as scripture and some do not. This edition prints them together in a section of their own after the Old Testament, under a heading that says whose they are. The churches that keep them read them among the other books in their own copies. The rota prints them apart only so that a mixed room can find the same page, and the arrangement settles nothing. The deciding stays where it was.
 
 ## The Rule of Reading
 
-The rota holds one conviction about the whole book, and the rest of this preface follows from it. **The truth the book bears witness to is one, and it does not move.** Where two passages seem to disagree, at least one of us is reading badly. The fault is never left in the text by default, and it is never settled by striking one passage out. The two are read together until the reader finds where both stand. Where no reader has yet found that place, the page says so and keeps both, because the reader is what is unfinished:
+The rota holds one conviction about the whole book, and the rest of this preface follows from it. **The truth the book bears witness to is one, and it does not move.** Where two passages seem to disagree, at least one of us is reading badly. The fault is never left in the text by default, and it is never settled by striking one passage out. The two are read together until the reader finds where both stand. Where the place cannot be put in a sentence, the two are set on one page so that neither can be read alone, and each corrects the misreading the other would invite. That is what this edition means by cancelling. The reader, not the text, is what is unfinished:
 
 > *For now we see in a mirror, dimly, but then face to face. Now I know in part, but then I will know fully, even as I was also fully known.*
 
@@ -46,13 +46,21 @@ The writing over the cross is the example every new reader is shown. Mark has *"
 
 ### 2. Set the pair on one page
 
-Where two writers seem to answer one question in opposite ways, their words are printed facing each other, and neither is ever printed alone. The pair most often raised is this one:
+Where two passages seem to answer one question in opposite ways, their words are printed facing each other, and neither is ever printed alone. The book teaches the method itself, in two proverbs set side by side by their own collector:
+
+> *Don’t answer a fool according to his folly, lest you also be like him.*
+>
+> *Answer a fool according to his folly, lest he be wise in his own eyes.*
+
+No one who reads them together thinks the collector forgot what he had written a line before. Each names a different danger, and the pair asks the reader to judge which one is present.
+
+The pair most often raised by new readers is Paul and James:
 
 > *We maintain therefore that a man is justified by faith apart from the works of the law.* (Romans)
 >
 > *You see then that by works a man is justified, and not only by faith.* (James)
 
-The note under them is short. Paul is speaking of what makes a person right, and he answers that nothing earned does. James is speaking of what shows it, and he answers that a faith which does nothing is not the faith Paul meant. Each needs the other to be read as he meant it. Set on one page, they cancel each other's misreadings, and the two passages remain.
+The note under them states only what every church holds: that no one earns being made right with God, and that a living faith acts. The churches put the two halves together in different words, and the note gives each church's words beside the others. It does not choose among them. Set on one page, the two passages keep each other from being read alone, and both remain.
 
 ### 3. Where the book seems to say God was seen
 
@@ -62,7 +70,7 @@ In one chapter of Exodus, *Yahweh spoke to Moses face to face, as a man speaks t
 
 So *face to face* is read as the old readers read it: nearness and plain speech, as between friends, and not sight. The many appearances in the older books are read as the book itself reads a great number of them, as a messenger sent.
 
-The rota notes, without leaning on it, that the Survey Archive's [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/#global-invariants) holds the same line by its own method. Nothing above the Celestials has ever appeared to a time-bound witness as itself. What witnesses meet is a being of the lower strata, sent on the Cascade's business. The Archive keeps one standing exception, the [Avatar](/star-rangers/glossary/avatar/), a limited person whose record cannot be told apart from a Champion's. The gospels record that many took him for a prophet. The Archive files our reading of that exception as ours, and the rota asks for no other filing.
+The rota notes, without leaning on it, that the Survey Archive's [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/#global-invariants) holds the same line by its own method. Nothing above the Celestials has ever appeared to a time-bound witness as itself. What witnesses meet is a being of the lower strata, sent on the Cascade's business. The Archive keeps two standing exceptions, and says neither breaks the line. A Levril sent to represent a higher stratum is still met as a Levril. An [Avatar](/star-rangers/glossary/avatar/) is a limited person, like the stratum it proceeds from without being the same person as it, and its record cannot be told apart from a Champion's. The Communion holds that Christ is that second exception, and the gospels record that many took him for a prophet. The Archive files our reading of the second exception as ours, and the rota asks for no other filing.
 
 ### 4. The writers' sky
 
@@ -76,7 +84,7 @@ What the rota does align is the order of the telling. The book begins with a beg
 
 > *In the beginning was the Word, and the Word was with God, and the Word was God. The same was in the beginning with God. All things were made through him. Without him, nothing was made that has been made.*
 
-The Communion reads the Cascade's Upper Structure as the record's account of the three the creeds confess, and the notes say so wherever the book names one of them. [Hyperomnium](/star-rangers/glossary/hyperomnium/), the peak of sight and not of action, is the Father whom *no one has seen at any time*. [Kieme](/star-rangers/glossary/kieme/), the one tier through which every constraint below is set, is the Word *through whom all things were made*; the Communion's own name for that tier is the First Word. [Conseleme](/star-rangers/glossary/conseleme/), whose layer conserves every coherent mind, is the Spirit over the waters, *the Lord and giver of life*. The Archive adopts neither the persons nor the count. It files the names as the tradition's, beside its own, and this edition asks for nothing more. The longer argument is [The Things That Are Made](/star-rangers/lore/things-that-are-made/).
+The Communion reads the Cascade's Upper Structure as the record's account of the three the creeds confess, and the notes say so wherever the book names one of them. [Hyperomnium](/star-rangers/glossary/hyperomnium/), the peak of sight and not of action, is the Father, of whom John writes that *No one has seen God at any time*. [Kieme](/star-rangers/glossary/kieme/), the one tier through which every constraint below is set, is the Word, of whom John writes that *All things were made through him*; the Communion's own name for that tier is the First Word. [Conseleme](/star-rangers/glossary/conseleme/), whose layer conserves every coherent mind, is the Spirit over the waters, the Lord and giver of life in the creed's words. The Archive adopts neither the persons nor the count. It files the names as the tradition's, beside its own, and this edition asks for nothing more. The longer argument is [The Things That Are Made](/star-rangers/lore/things-that-are-made/).
 
 ### 5. The hard sayings and the light
 
@@ -92,7 +100,7 @@ It does not claim to be the Archive's. Nothing in it asks an instrument to confi
 
 It does not settle a quarrel between churches. Where they differ, the note says how each reads the passage and lets both readings stand under one cover.
 
-It does not claim that every reader will be satisfied by every note. It claims only that no apparent contradiction in the book has been left unread. Each one is resolved in a note, set against its pair, or marked as a place where readers are still looking. The notes are revised when a better reading is found, and the revision is dated. The text beneath them is not revised.
+It does not claim that every reader will be satisfied by every note. It claims that no apparent contradiction in the book has been left standing. Each one is either resolved in a note or set against its pair until the two cancel. The notes are revised when a better reading is found, and the revision is dated. The text beneath them is not revised.
 
 A chaplain on the rota once said of forgiveness that the record is kept, and so is the person. This edition holds the same rule for its own pages. The text is kept whole, and so is the reader.
 
