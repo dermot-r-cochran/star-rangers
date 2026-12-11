@@ -64,7 +64,7 @@ And in every tier: **say what you did.** A session that drafts narrative, change
 - his words are recorded verbatim;
 - it lands through an ordinary PR.
 
-A meta-skill for designing skills waits for the rule of three to apply to skill design itself. The third skill or agent definition, `grade-a-kind`, was built on 7 December 2026. It repeated these steps, and he was offered one and chose to wait, verbatim *"Wait until a fourth skill is wanted"*. So the offer is not repeated now. When a fourth skill is wanted, that session builds it to this standard and offers him the meta-skill again before it starts.
+A meta-skill for designing skills waits for the rule of three to apply to skill design itself. The third skill or agent definition, `grade-a-kind`, was built on 7 December 2026. It repeated these steps, and he was offered one and chose to wait, verbatim *"Wait until a fourth skill is wanted"*. The fourth, `record-a-ruling` with `scripts/ruling-check.py`, was built on 11 December 2026 after five rulings on *The Fifth Millennium* were recorded the same way. He was offered the meta-skill again and chose *"Recording skill only (Recommended)"*, so it was built by hand to this standard. When a fifth skill is wanted, that session offers him the meta-skill again before it starts.
 
 ### Which model does which work
 
@@ -136,6 +136,7 @@ node scripts/link-glossary-terms.js     # report every glossary and lore entry's
 python scripts/photo-finish.py --measure src/images/lore/x.jpg   # a generated image's tones and grain beside Dermot's own photographs (scripts/photo-profile.json); import-image.ps1 runs the finish itself, -Finish 0 for cards and plates
 python scripts/regime-check.py           # re-checks the computed claims of the mathematical regimes in story-bible/regime-design*.md (stdlib; `--list` for sections); used by the regime-design skill, never a gate (5 Dec 2026)
 python scripts/grade-check.py            # re-checks the yardstick table in story-bible/sentience-and-sapience-grades.md: clear columns counted, grade from the 4, 2 and 1 of 8 thresholds (stdlib; `--file` for a copy); used by the grade-a-kind skill, never a gate (7 Dec 2026)
+python scripts/ruling-check.py <intake>  # checks a recorded ruling's structure: origin labels in the house vocabulary, his words quoted for `his` and `accepted`, alternatives named, open items indexed in open-questions.md, a changelog entry naming the intake (stdlib; `--changed` for intakes changed against origin/main); used by the record-a-ruling skill, never a gate (11 Dec 2026)
 python scripts/set-readouts.py IN.png OUT.png --box X,Y,W,H --text 03:10:01   # sets exact digits on a generated frame's blank readout panels, a stroke font the script draws, so a still never asks a generator for numerals (13 Nov 2026)
 python scripts/set-readouts.py video TAKE.mp4 OUT.mp4 --box X,Y,W,H --start 03:59:52 --track   # the same, frame by frame on a clip, the reading advancing with running time; --track fails a take whose panel creeps (19 Nov 2026); `--stabilise --crop 20,11` holds a take whose camera crept
 ```
