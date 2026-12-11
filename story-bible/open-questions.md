@@ -197,6 +197,17 @@ the 30 November triage left.
 
 ---
 
+## Why the present keeps no full-time clergy — `design-2026-12-11-no-full-time-clergy-reason.md`, 11 December 2026 — DESIGNED by Fable; six choices OPEN for him, each with a recommendation; nothing in `src/` changed
+
+His question, verbatim: *"Why the 29th century has less need of full time clergy for administration"*. His reasons (`origin: his`): *"Post scarcity means that a vocation is no longer needed for or called a 'living'."* and *"So volunteers are often the majority. Star Rangers get equipment accommodation, access to travel, access to scientific facilities and training rather than a formal salary."* The design file holds the record lines, the options and the proposed section text. *"All as recommended"* answers all six:
+
+1. **The reason:** (A) recommended, his two sentences leading, then two derived parts: no living, little left to administer, and the role held from inside the congregation; (B) his two sentences alone; (C) the institutional reading (nothing to run, no paying body), which holds for the Communion only.
+2. **The shape:** (a) recommended, a short section, *Who the Chaplains Are*, on `src/lore/communion-of-the-called.md`, read at the contemplative tier and speaking for the Communion; (b) the Fellowship's page; (c) a note in the 6 December intake only.
+3. **An all-traditions line at the general tier** (*Enough, and Nothing Wasted*): (a) recommended, held in the design file until a page needs it; (b) landed with the section; (c) never published.
+4. **The sentence giving the Communion's routine upkeep to systems that are not minds:** (a) recommended, kept; (b) cut.
+5. **What a crew gives a chaplain it invites:** (a) recommended, unstated; (b) a berth and passage, in one sentence.
+6. **A seam, *for a living* said of present-day work in the Archive's voice** (14 lines in `src/lore` and `src/characters`, listed in the design file): (a) recommended, a separate small sweep of lore and character pages, chapters standing; (b) the idiom stands; (c) chapters too.
+
 ## The Communion of the Called on soul and spirit — `intake-2026-12-11-communion-soul-and-spirit.md`, 11 December 2026 — DESIGNED by Fable at his *"Hand the soul and spirit design to Fable"*; five choices OPEN for him, each with (a) recommended and written
 
 His question, verbatim: *"How does the Communion understand or explain the concept of Soul and Spirit?"*, then *"Yes, add it"*. The section *Soul and Spirit* on `src/lore/communion-of-the-called.md` is written to the (a) of each:
