@@ -15,7 +15,7 @@ permalink: /seasons/s15/e08/
 
 <h1 class="page-title">Season 15 · Episode 8</h1>
 <p class="page-intro">
-  A later year again, on the hill. Tobble still counts the seats from the wall, and enters the count. Past the wall the young ground lies in named places, and he has kept out of them on a ground of his own. Then a figure taken at the gold comes the same on ten mornings. He goes out to see who holds the nearest place, and then down to the stores, for a line of the ship's log that he has read on a great many nights.
+  A later year again, on the hill. Tobble still counts the seats from the wall, and enters the count. Past the wall the young ground lies in named places, and he has kept out of them on a ground of his own. Then a figure taken at the gold comes the same on nine mornings. He goes out to see who holds the nearest place, and then down to the stores, for a line of the ship's log that he has read on a great many nights.
 </p>
 <p class="page-intro">
   One chapter, in a year the record does not number: the wall and the young ground, the table, and the stores. It is a coda to the season, and it is read after the seven episodes before it.
