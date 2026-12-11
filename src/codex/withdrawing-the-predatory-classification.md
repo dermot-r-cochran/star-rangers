@@ -43,7 +43,7 @@ I took the four cases the classes rest on most heavily and read each against the
 
 **Dock Seven, 2831.** No Class II or III filing was ever made, but the question was put to me, and I answered it. The closure at Dock Seven was held open by a station's story, a citation and a comfort, and by the ordinary physics of an incomplete transference. I found nothing at the edge but the levril.
 
-**The tapers off Threshold.** Filed for two generations as Class III fauna. They are a boundary phenomenon, glowing knots thrown off by the flexure, and they are not alive.
+**The tapers off Threshold.** Listed under Class III, though Survey's own measurements had long since classed them as a boundary phenomenon. They are a boundary phenomenon, glowing knots thrown off by the flexure, and they are not alive.
 
 Every other filing in Classes II and III rests on testimony of the same kind. I read all of them. I found none that people and physics did not account for, and none that needed a being.
 

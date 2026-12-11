@@ -1,0 +1,3 @@
+### Fixed
+
+- **Three seams left by the 10 December withdrawal, settled by Fable** (2026-12-11, his to overrule; `origin: extension` of his *"A, as recommended"* on the tapers and the canon rule's clarification clause). Syra's withdrawal paper and the canonical guide now have the tapers *listed under Class III* while Survey's measurements had long since classed them as a boundary phenomenon, as S05E06C03 has it. *The Hyperfold Yield Combine* no longer calls the tapers *animals* in two clauses; both now name the aperture and the boundary. *Dryadic Trees* dates the unchanged station drift to the severing of the anchor, and says the record declines to conclude that the grove was never the cause. No chapter changes. Recorded in `story-bible/open-questions.md`.
