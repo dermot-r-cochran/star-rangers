@@ -204,7 +204,7 @@ Two consequences are worth naming.
 
 ## The Third Path: The Liaison Corps
 
-There is one more non-command career path, and it belongs to a specialist corps like any other. The **Liaison Corps**, whose members are **Planetary Representatives**, runs on the same logic as the technical ladder — deepening specializations, certifications, and decorations in place of promotion. Its members are serving Rangers holding a posting and paid by the Corps, not veterans on a retainer.
+There is one more non-command career path, and it belongs to a specialist corps like any other. The **Liaison Corps**, whose members are **Planetary Representatives**, runs on the same logic as the technical ladder — deepening specializations, certifications, and decorations in place of promotion. Its members are serving Rangers holding a posting and provided for by the Corps, not veterans on a retainer.
 
 Two routes lead onto it, and they are not the same route.
 

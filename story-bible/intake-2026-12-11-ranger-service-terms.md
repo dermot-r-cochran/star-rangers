@@ -98,6 +98,14 @@ Not seams: Sildron Drey's *"let her be paid"* is the MSC's history before the Co
 - **B: clarify both.** As A, and also restate *full pension* as *full provision in retirement* on every page that says it. More change, and *pension* is his word in the three-ages ruling, so this would edit his wording.
 - **C: leave all of it.** Read *paid* loosely as *provided for*. Cheapest, but a reader meets *no formal salary* and *paid by the Corps* on one page.
 
+**RULED, 11 December 2026: option A** (`origin: accepted`; his words, verbatim, *"Yes, option A"*; offered beside B and C above). Applied in this PR as a clarification:
+
+- `src/lore/planetary-liaisons-and-recruiters.md`, *The Ages*: *pay and pension alike* became *provision and pension alike*, and *is paid by the Corps* became *is provided for by the Corps*. The clause *on the same terms as anyone else in uniform* is kept.
+- Same page, *A Career Path, and Not a Rank*: *is paid from* became *is provided for by the Corps from*.
+- `src/lore/star-rangers-command-hierarchy.md`, *The Third Path*: *paid by the Corps* became *provided for by the Corps*.
+
+The funding source (data-licensing and fold-route revenue, never a government appropriation) is unchanged in every line. *Pension* stays everywhere. *No pay freeze to wait out* on the rank page was left as it was, since it agrees with the ruling: there is no pay to freeze. A later critic should not propose putting *paid* back, nor rewording *pension*. Both are settled by this ruling.
+
 ## Not done here
 
 The related Fable item, why the present keeps no full-time clergy (Waiting for Fable list), rests on this ruling and is left for Fable.

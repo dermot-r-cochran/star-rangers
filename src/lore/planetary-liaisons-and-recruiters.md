@@ -69,7 +69,7 @@ Set that beside human medicine and the fitness culture that goes with it, which 
 
 The Corps did not design this. The charter's drafters set out to solve a jurisdictional problem and produced, as a side effect, a standing body the size of every cohort that has ever finished active service. The three roles above were not invented to occupy them. They were invented because the work was already being done and there was no name for it.
 
-One consequence worth stating plainly: **pay and pension alike are drawn from data-licensing and fold-route revenue, never from a government appropriation.** A representative is paid by the Corps for as long as she serves it, on the same terms as anyone else in uniform. A world cannot defund its own representative, and neither can the Oversight Council.
+One consequence worth stating plainly: **provision and pension alike are drawn from data-licensing and fold-route revenue, never from a government appropriation.** A representative is provided for by the Corps for as long as she serves it, on the same terms as anyone else in uniform. A world cannot defund its own representative, and neither can the Oversight Council.
 
 ## A Career Path, and Not a Rank
 
@@ -89,7 +89,7 @@ So the third path is genuinely a path for most of the Corps and closed to the to
 
 Below that bound, rank still does not transfer. Two Chiefs who take up postings on the same world start level with each other, and whatever separates them twenty years later will have been earned in front of the world that watched it happen rather than in a service record it never sees. The appointment answers to what a world needs from its own native daughter, not to what she arrived holding.
 
-Funding follows the charter's existing self-funding logic. A representative is paid from the same data-licensing and fold-route-fee structure that funds everything else, never from a government appropriation, for the same reason the charter forbids that everywhere else: nobody gets to buy leverage over what a liaison reports.
+Funding follows the charter's existing self-funding logic. A representative is provided for by the Corps from the same data-licensing and fold-route-fee structure that funds everything else, never from a government appropriation, for the same reason the charter forbids that everywhere else: nobody gets to buy leverage over what a liaison reports.
 
 Being a corps, the Liaison Corps carries the rest of what that word means here. It elects its own [chapter leaders and corps president](/star-rangers/lore/star-rangers-command-hierarchy/), holds its own certification standards, and runs its own [college at the Academy](/star-rangers/lore/star-rangers-academy/), which means, as with every other corps, that no command officer outside it gets to decide what its certifications are worth.
 
