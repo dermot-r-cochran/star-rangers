@@ -1,6 +1,6 @@
 # Intake: a new story thread and metacycle, starting around 4275 UCSD (11 December 2026)
 
-**Status.** OPEN. Dermot's direction is recorded below; the readings it needs are put to him with a recommendation on each, and none is ruled yet. Nothing in `src/` and nothing in `lib/storyline-threads.js` is changed by this note.
+**Status.** RULED by Dermot on 11 December 2026, verbatim: *"All as recommended"*. So 1 (a) and 2 (a) are taken, and points 3 and 4 stay open as recorded. Nothing in `src/` and nothing in `lib/storyline-threads.js` is changed by this note.
 
 ## His words (`origin: his`)
 
@@ -43,10 +43,15 @@ Which institutions, peoples and long-lived characters are still there (the Kreny
 
 No name is coined here. The thread is registered in `lib/storyline-threads.js` only once it has a name and a first season planned.
 
+## Ruled, 11 December 2026 (`origin: accepted`, his *"All as recommended"*)
+
+1. **The 4275 story is set in the first universe-membrane, 1,449 years after the record's present, as the second cycle of the first metacycle.** The date means what it says: a year in the Concord's count of the one shared history. Because the axis groups cycles by membrane and never by timeline, it is a new cycle and not a new metacycle, and his word *metacycle* is read that way. Every scope ruling of the first metacycle holds in it.
+2. **The second cycle keeps its own record, through an institution of its own time.** The Survey Archive of 2826 is its distant past, and it cites that Archive as a later author cites an earlier one. The first cycle's pages are unchanged and know nothing of 4275.
+3. **Still open:** what of the first cycle survives into 4275 (Fable's design, when a chapter needs it), and the thread's name and id (his).
 ## Settled by precedent, not put to him (`origin: extension`)
 
 - **Story-bible only until a season exists.** No thread entry, no `src/` page and no timeline entry are added by this note, under the revelation ruling of 20 September 2026.
-- **No metacycle is counted on the strength of the date alone.** Until reading 1 is ruled, the record's wording *"While the first cycle is the only one, no metacycle exists yet"* in `CLAUDE.md` and `story-bible-summary.md` stands unchanged; it is revised in the PR that lands his ruling.
+- **No metacycle is counted on the strength of the date alone.** The cycle paragraph in `CLAUDE.md` and `story-bible-summary.md` now names the second cycle; its sentence that no second metacycle exists yet still holds.
 
 ## Who wrote it
 
