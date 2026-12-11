@@ -174,6 +174,16 @@ Two features of the policy are deliberate and easy to miss.
 
 Nothing in the policy prevents an officer from also keeping an advisor of their own choosing outside the chain of command entirely, and the ones who do tend to be the ones who understand what the formal pairing cannot cover.
 
+## What Service Provides
+
+The Corps pays its Rangers no formal salary. A Ranger is given equipment, accommodation, access to travel, access to scientific facilities, and training.
+
+None of it is a wage, and nobody joins to earn one. Survival needs are met everywhere in settled space, so a vocation is not needed for a living, and the age does not call it one ([Enough, and Nothing Wasted](/star-rangers/lore/civilisation-comparison/#enough-and-nothing-wasted)). A Ranger chooses the work for what it offers, as anyone now chooses a career.
+
+Most work that nobody would choose is done by machines, and much of it by machines and systems that are not minds at all. An ordinary machine falls below any classification as a mind, and [a commissioned pump is still a pump](/star-rangers/glossary/robot/). What the Corps holds is of another kind. Some of its resources are scarce, and some are such that only highly trained and highly qualified people are trusted to use and care for them: its hulls, its scientific facilities and its equipment. Pay does not buy access to them. Training and certification on [the ladder](#the-ladder) earn it.
+
+So serving without a salary makes no Ranger casual, untrained or less than professional. A Novice or a Cadet is in training, and every rank above is held to the standards the ladder sets for it.
+
 ## Leaving, and Coming Back
 
 Three ages bound a Ranger's service, and only the last of them is a rule rather than an option. The recommended floor for [a Liaison Corps posting](/star-rangers/lore/planetary-liaisons-and-recruiters/) is about **fifty-five**. A full pension becomes available at about **seventy-five**, at the officer's own choosing. And **about a hundred and ten is the maximum retirement age** — the one figure nobody negotiates, set where it is because it is roughly where the eleventh decade's borrowed capability runs out, and deliberately not set at the lifespan ceiling. A Ranger who serves to the limit still has years in front of her; the Corps simply stops being where she spends them. Between the second age and the third lies the longest optional stretch in the service, and officers use all of it: [Asteria](/star-rangers/characters/asteria-the-sage/) left at about a hundred, holding Star Captain.
@@ -194,7 +204,7 @@ Two consequences are worth naming.
 
 ## The Third Path: The Liaison Corps
 
-There is one more non-command career path, and it belongs to a specialist corps like any other. The **Liaison Corps**, whose members are **Planetary Representatives**, runs on the same logic as the technical ladder — deepening specializations, certifications, and decorations in place of promotion. Its members are serving Rangers holding a posting and paid by the Corps, not veterans on a retainer.
+There is one more non-command career path, and it belongs to a specialist corps like any other. The **Liaison Corps**, whose members are **Planetary Representatives**, runs on the same logic as the technical ladder — deepening specializations, certifications, and decorations in place of promotion. Its members are serving Rangers holding a posting and provided for by the Corps, not veterans on a retainer.
 
 Two routes lead onto it, and they are not the same route.
 

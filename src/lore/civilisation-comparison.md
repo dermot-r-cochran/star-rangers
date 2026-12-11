@@ -200,6 +200,8 @@ Because survival is not what a working life is for, a career is chosen for what 
 
 Nothing is owed for living, so someone who takes no trade owes nothing for it. A life goes to what the person chooses: a trade, study, a household, a custom kept, rest. None of them ranks below another. That has not made work a pastime nothing depends on. Skilled hands are among the things still finite and still budgeted, and a settlement short of a trade says so and is glad of whoever takes it up. The work is wanted, and nobody is made to do it.
 
+Money has no physical form in the present. There are no coins, no notes and nothing else of the kind, and nobody needs to carry a payment card or a bank account. What survival needs is provided without payment: food, water, shelter, warmth and care. Money exists only as entries in a ledger, kept for what is scarce or chosen beyond need, such as a supper out, a luxury, hull time or materials.
+
 ## Quieter Politics
 
 Politics in the 29th century is quieter and less reactionary than in the centuries before it. Public opinion still matters, and it is still asked for. What has changed is how it is read. It is not taken from the loudest voices, from the size of a crowd or from the mood of a single day. Made minds measure it, carefully, across the whole of the people a question concerns. How strongly a view is held is recorded beside how widely it is held, and strength of feeling counts as feeling, not as extra weight. The [Solstavi](/star-rangers/lore/solstavi/#the-fans-raised) are the plainest case: a hall with its fans raised is recorded as feeling strongly, and it is not a vote.
