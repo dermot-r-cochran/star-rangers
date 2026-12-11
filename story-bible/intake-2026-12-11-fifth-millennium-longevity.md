@@ -1,0 +1,51 @@
+# Intake: longevity and repair in the Fifth Millennium (11 December 2026)
+
+**Status.** RULED in his own words (below). Four readings are settled here by precedent and named so he can overrule them. One question, on the 24 November psychopathy ruling, is open for him. Nothing in `src/` changes: the second cycle is story-bible only until a first season is planned (`intake-2026-12-11-new-metacycle-4275.md`).
+
+## His words (`origin: his`)
+
+> In the Fifth Millennium humans start to become much longer lived and age much slower. The first anti ageing treatment starts at age 30 and the final stage around age 50, with an apparent age of about 40. Most physically and mental disabilities can be repaired using similar technologies. Some neurodivergent people would not even want to be repaired. They would refuse and prefer to be different. No one is forced or coerced.
+
+Given in a cloud session on 11 December 2026, the same day as the thread was named *The Fifth Millennium*.
+
+## What it settles
+
+1. **Humans of the second cycle live much longer and age much more slowly.** It *starts* in the Fifth Millennium, so it is new in that cycle and absent from the first cycle's present.
+2. **The treatment runs in stages:** the first at about 30, the last at about 50. After the last stage a person looks about 40 and keeps that look.
+3. **Most physical and mental disabilities can be repaired**, with technology of the same kind.
+4. **Repair is offered, never imposed.** Some neurodivergent people refuse it and prefer to stay different. No one is forced or coerced, into repair or into the treatment.
+
+## Measured against the record
+
+- **The first cycle is untouched.** In 2826 humans have no such treatment: *humans never adopted* long life (`src/lore/humans.md`), and the Corps retires a Ranger at about 110 (`src/lore/star-rangers-command-hierarchy.md`). Those pages describe their own present and know nothing of 4275 (ruling 2 of the 4275 intake). Nothing changes on them.
+- **It is not the universal immortality the record refuses.** `src/story-engine/what-the-record-refuses.md` refuses *universal immortality* and says death stays real. A treatment that slows ageing and fixes an apparent age is a longer life, not an endless one, so it fits inside the refusal. His words give no lifespan ceiling, and none is assumed.
+- **It is not the Krenyi agent.** The one proposed mechanism for Krenyi longevity is a Codex hypothesis whose own conclusion is that it does not transfer to humans (`src/codex/krenyi-longevity-repair-agent.md`). The Krenyi are the singular exception on the human frame (17 October 2026), so a human treatment that borrowed their biology would make a second instance. The 4275 treatment is the second cycle's own.
+- **The 2826 present has already solved chronic pain** (23 November 2026). The Fifth Millennium carries the same line further, from pain to ageing and disability.
+- **Refusing repair has a precedent.** Andrew Falkorian *"refuses to be defined by a label, a diagnosis or a stereotype"* (13 August 2026, `intake-2026-07-28.md`), and the species and mind notes hold that *difference written only as difficulty reads as disability* (`species-design.md`, `mind-design.md`). His new words make the same stance a right in the second cycle.
+
+## Settled by precedent (`origin: extension`)
+
+These follow from rules he has already made. Each is named so he can overrule it.
+
+- **A plural system is never something to repair.** His 21 October 2026 ruling says plurality is never a disorder of any kind. So nothing in the second cycle offers to repair a plural system, and a plural person is never in the position of having to refuse. This follows from the 21 October rule.
+- **The treatment is somatic, not heritable.** It is given to a person in stages from 30, so it changes that person's body and nothing passed to their children (`src/lore/heritable-modification-protocols.md`). This follows from the stated stages.
+- **A treated person's portrait reads about 40.** The portrait rule pictures a child grown at about thirty (15 November 2026). An adult of the second cycle past the last stage is pictured at the apparent age his words give. This follows from the portrait rule and his words.
+- **Refusing is never written as a loss or a mistake.** A person who keeps their difference is not someone the story waits to see change their mind. This follows from his *"prefer to be different"*, from the cast principles and from the rule that no real reader is mocked or feared on the page.
+
+## Open for him (`origin: recommendation`)
+
+**1. The 24 November psychopathy ruling in the Fifth Millennium.** In 2826, psychopathy and sociopathy are *"detected at an early age and monitored or restricted in some way if they could not otherwise be cured or helped"*. His new words say *"No one is forced or coerced."* The two meet if psychopathy counts as a mental condition that can be repaired.
+
+- **(a) Recommended: the 2826 line holds in the second cycle, and "no one is forced" covers repair only.** A person may refuse the treatment. Where a risk to others remains, the measure is still monitoring or a restriction as care, never a forced repair. This keeps both rulings standing with the least change.
+- (b) Repair is offered to everyone and refused by anyone, psychopathy included, and the 2826 monitoring is a first-cycle practice that the second cycle has left behind.
+- (c) Psychopathy falls outside "disability" altogether, and the second cycle meets it as 2826 does.
+
+**2. Still open, no question put yet.** These are design, so they are Fable's or his when a chapter needs them:
+- how long a treated life lasts, and whether there is a ceiling;
+- when in the Fifth Millennium the treatment begins, and who first gave it;
+- whether it reaches other peoples who share the human frame, or humans only;
+- which disabilities fall outside *most*.
+
+## Who wrote it
+
+Opus recorded his direction, checked it against the record, and settled what precedent answers. No prose and no design were written.

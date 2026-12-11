@@ -1,0 +1,3 @@
+### Added
+
+- **Longevity and repair in the Fifth Millennium** (`story-bible/intake-2026-12-11-fifth-millennium-longevity.md`; 11 December 2026). In the second cycle, humans age much more slowly through a staged treatment from about 30 to about 50, after which they look about 40. Most physical and mental disabilities can be repaired, and repair is never forced: some neurodivergent people refuse it and prefer to stay different (`origin: his`). Four readings are settled by precedent (`origin: extension`), including that a plural system is never offered repair. One question, on the 24 November psychopathy ruling, is open for him. No first-cycle page changes.
