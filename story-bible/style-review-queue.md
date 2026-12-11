@@ -2,7 +2,7 @@
 
 Planning note; not rendered on the site. Started 8 December 2026. Dermot asked whether the story, openly AI-crafted, would *otherwise* show patterns a detector would catch, and then asked for every chapter to be put on a review queue.
 
-**What a review is.** A style-critic phrase pass (the `style-critic` skill, section 6). The pass varies a habit and invents nothing. It never reopens tone and never rewrites a passage, because the voice of published prose is approved. Anything distinctive stays. Settled repairs land as one small PR per chapter. Changing a fact counts as canon, so it goes to Dermot instead.
+**What a review is.** A style-critic phrase pass (the `style-critic` skill, section 6). The pass varies a habit and invents nothing. It never reopens tone and never rewrites a passage, because the voice of published prose is approved. Anything distinctive stays. Settled repairs land as one small PR per chapter. Changing a fact counts as canon, so it goes to Dermot instead. Since 11 December 2026 each review's PR also adds the chapter's three *What lands* lines to `what-lands.md`, quoted as they stand after the PR's edits.
 
 **The order.** Chapters of 200 words or more, ranked by a tell score. The score adds up the positive z-scores, measured against all chapters, for these habits: the dash, sentences opening *Not*, *not X, but Y*, *it is not*, -ly adverbs, matched short sentence pairs and runs of three short fragments. It tells the reviewer where to look first; it is not a verdict on any chapter. Ranked from `origin/main` on 8 December 2026 with `style-critic/scripts/tell-rank.py`.
 

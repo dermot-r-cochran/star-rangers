@@ -1,0 +1,665 @@
+# What lands
+
+Planning note; not rendered on the site. Started 11 December 2026, at Dermot's *"Yes, start it"*.
+
+**What this is.** These are lines from the published chapters that do the house voice well, three to a chapter, quoted exactly as they stand on `main`. The `style-critic` skill opens every report with what lands, and `prose-style.md` describes the voice. This file is the evidence for both: a reviewer or a drafting session can point at a line here instead of describing the standard. It invents nothing and rules on nothing. A line here is not protected for being here: canon locking and the approval of published prose do that.
+
+**Where the lines come from.** Each chapter's lines are the *What lands* lines from its report in the style review queue (`style-review-queue.md`). That queue's reviews are style-critic phrase passes, one chapter at a time, run in the order of a machine-prose tell score. This first section covers queue #85 to #164: 80 chapters and 239 lines, from the reports of one working session that ended on 11 December 2026. Every quote was checked against the chapter text on `main` when it was filed. A `…` marks where a quote skips words or starts mid-sentence. Queue #1 to #84 were reported in an earlier session and are not collected here yet. The *What lands* lines in the dated intakes (for example `intake-2026-11-27-s13e08.md`) are another source and have not been merged in.
+
+**Adding to it.** Each later queue PR adds its chapter's three lines at the end of the list, in the same commit, with the queue number and the PR. Quote the line as it stands after that PR's edits.
+
+**The tags.** Each line carries one word for what makes it work. These are a reviewer's reading, not a ruling, and a line can do more than one thing; the tag names the main one.
+
+| tag | what the line does |
+|---|---|
+| withheld | stops before the point and leaves the reader to supply it; the best line held back |
+| plain weight | a plain statement, often at a close, carrying what a speech would have spent |
+| distinction | separates two things that look alike (*a heading* and *a place*); the corrective hinge at a load-bearing point |
+| recognition | two people, or two peoples, see each other in a small exchange |
+| custom | a kept custom or manner, shown or stated without explaining what it is for |
+| the record | the filed, administrative register doing the work that feeling would do elsewhere |
+| dry | understatement or wit that lands without pointing at itself |
+| answer | answers or turns an earlier line in the same chapter or the same strand |
+
+The first count, over these 239 lines: distinction 58, the record 36, dry 30, withheld 28, plain weight 28, custom 27, recognition 26, answer 6. On this sample, the line that tells two near things apart is the voice's commonest strong line, about one in four, and the callback the rarest.
+
+## Queue #85 to #164
+
+### s12e02c01 · *Imager Fault*
+
+Queue #85, no change.
+
+- *Fifty-some shifts, and the party had stopped counting, because a count is for things that might stop.* — distinction
+- *On the third shelf of the rack, under a seal that was not the survey's, something went on logging what the survey had never read.* — withheld
+
+### s04e02c02 · *Both Ends*
+
+Queue #86, PR #2555.
+
+- *a report that sits unread for months is not a wrong report, only one nobody with authority wanted to be the one to act on* — distinction
+- *It had never cost nothing before, and she understood, without needing to write it anywhere, that this was not because the rule had got easier.* — plain weight
+- *She had never, in the post, had so little to say to either of them, and been so certain of every word.* — plain weight
+
+### s16e02c01 · *Read and Agreed*
+
+Queue #87, PR #2556.
+
+- *A list with nothing ticked is not really a list. It is three things somebody is worried about, written down neatly.* — dry
+- *"Yes," said Nakagawa. "That is what I am afraid of."* — dry
+- *There was no box beside it. Egede drew one, small and square, and left it empty, and went to find a clean sheet.* — withheld
+
+### s02e01c01 · *The Desk That Called First*
+
+Queue #88, PR #2557.
+
+- *The front desk is for visitors. The side door is for things that are leaving.* — distinction
+- *Barsik allowed it. It costs nothing, and it keeps everyone sure of what he is.* — dry
+- *"He told me to see you found the lift," Jeeves said. "I understood the rest to be implied."* — dry
+
+### s16e01c01 · *Someone to Tell*
+
+Queue #89, no change.
+
+- *It is easier to tell a wall going thin when you are looking at it not doing so.* — distinction
+- *The one who tells a piece is the one person who cannot be told it.* — distinction
+- *"It is the same wall," said Carried-It-Sleeping.* — plain weight
+
+### s12e03c01 · *Told Down*
+
+Queue #90, no change.
+
+- *It was true all the way through, and neither of them liked it as much.* — plain weight
+- *"I cannot tell it to them," said the smallest. "They keep having been there."* — dry
+- *"That is just telling," said the smallest. "Yes," said Went-Round. "I went a long way round to get back to it."* — answer
+
+### s12e01c05 · *Where the Rock Is*
+
+Queue #91, no change.
+
+- *A way is not less yours because a thing has used it that did not need one.* — distinction
+- *the margin had edges everywhere this season, and Stone-First had kept the one that could be kept, and the others had kept themselves.* — plain weight
+- *Stone-First answered it. A good one. Once.* — withheld
+
+### s16e05c01 · *What Is Lifted*
+
+Queue #92, no change.
+
+- *Nothing is brought here that cannot be taken away again. So everything that came was written down, with the day it came. A rule like that is only as good as its list.* — the record
+- *Egede considered whether it wanted a column, and decided that it did not, and was a little sorry.* — dry
+- *It was only a status, and for once it was one she could sign.* — the record
+
+### s03e01c04 · *For the Record*
+
+Queue #93, PR #2562.
+
+- *She had it drafted before she had decided to draft it, which was how she knew it was an opinion and not a finding* — distinction
+- *He had not said it would ever feel like the smaller thing to do. It felt like the smaller thing to do.* — plain weight
+- *A silence had kept that morning possible. A reason was a document.* — distinction
+
+### s08e07c01 · *Anything to Go*
+
+Queue #94, no change.
+
+- *This one sounded right, and it was starving.* — plain weight
+- *It turned out to be for holding a sheet of paper down for a week. He thought that was probably as much as a thing ought to be asked to mean.* — dry
+- *He had spent thirty-one years being the one who looked, and ten more praying for the lookers. He had never once stood where the instrument stands.* — plain weight
+
+### s14e03c01 · *Lying in It*
+
+Queue #95, PR #2564.
+
+- *Went-Round turned it over, looking for the side on which it was cleverer than that. There was not one.* — dry
+- *"It is not a good game with two." "No," said Went-Round. "It is not."* — recognition
+- *…listened to two old ones at the bottom of the margin move stones for nobody, and did not go down to see who was winning.* — custom
+
+### s14e02c03 · *Heard By*
+
+Queue #96, no change.
+
+- *Nakagawa had never signed a thinner entry. Nakagawa could not think of one that held more.* — the record
+- *…a people had been knocking the whole time, and had not heard it, because the instrument that heard it filed it as a rock.* — withheld
+- *Today it showed silt, two feet, a rock…* (the feed's routine, changed for the first time) — the record
+
+### s08e03c01 · *The Uniting*
+
+Queue #97, PR #2566.
+
+- *A colony that loses its queen then cannot mend it. It knows, and says so, in the only register it has, and goes on keeping the middle warm for as long as there is a middle.* — plain weight
+- *"I'm not asking to be let off," he said. "No," she said. "I wasn't offering."* — recognition
+- *A stranger came up through the floor and touched her, feelers to feelers, and was not a stranger.* — recognition
+
+### s01e00c02 · *Out of Range*
+
+Queue #98, no change.
+
+- *"Toward the harbour. That is a heading. It is not a place."* — distinction
+- *It was the first thing anyone had told her that evening that she entirely believed.* — plain weight
+- *Before she slept she wrote down, as near as she could recall it, the hour she had last stopped at the sundial. It was one line. She dated it.* — the record
+
+### s03e01c03 · *What Meridian Asked*
+
+Queue #99, PR #2568.
+
+- *Some things arrived translated. That they arrived at all was the part worth keeping.* — distinction
+- *The Long Shelf asks to be told what is being said about it, and to say what it knows in return, on its own account and no other's.* — custom
+- *Some costs bought an answer. This one had bought only the right to keep asking* — distinction
+
+### s09e08c02 · *A Different Walk*
+
+Queue #100, no change.
+
+- *It was not a comfort, and was not meant as one. It could be supported. Varn found that this was better.* — the record
+- *For the length of a name there were two people in the corridor and one step, and the step was only where one of them was standing.* — recognition
+- *Carrying it one door along, to a door somebody lived behind, had been Iklix's.* — custom
+
+### s16e07c02 · *Slept Through It*
+
+Queue #101, no change.
+
+- *A small one with three stones held to the front can stand for about as long as a short telling. After that the arms begin to have opinions.* — dry
+- *They were all there. It was the loud that was not, and the loud had never been one of the pieces.* — distinction
+- *Slept-Through-It was asleep, and missed that as well.* — dry
+
+### s12e02c02 · *Nominal*
+
+Queue #102, PR #2572.
+
+- *A tab says a Ranger is trusted to command. A patch says a Ranger is trusted to be right about one narrow thing* — distinction
+- *The file nobody read had been reading the whole time.* — withheld
+- *Nakagawa's lapses were becoming a section.* — dry
+
+### s01e02c03 · *Harmonic Debrief*
+
+Queue #103, no change.
+
+- *"Over, not round."* — custom
+- *Humans often asked for explanations as if explanations were comfort. Sometimes they were. Usually they were responsibility.* — distinction
+- *The administration's two responses to the incident file took, by the dates on them, considerably longer to say that there was nothing to decide.* — dry
+
+### s04e02c01 · *Not a Thing You Send*
+
+Queue #104, PR #2576.
+
+- *He spent eight days establishing that there was nothing to establish, which is a use of eight days that no disposition column has a word for.* — dry
+- *I can see the sentence that would make this go away. I am not entitled to it.* — the record
+- *The quarter closed on time, with one line in it that said nothing at all, and said it correctly.* — the record
+
+### s05e06c03 · *What Came Off the Ship*
+
+Queue #105, PR #2577.
+
+- *A thing that opened and did not collapse was not a fold that had gone wrong. It was something else that had never been a fold at all, wearing the paperwork of one.* — distinction
+- *Nothing had been spared. Things had merely been not included, which was a different operation entirely* — distinction
+- *What went in was not all of her. … Some of her. Not her.* — withheld
+
+### s16e06c01 · *As It Does*
+
+Queue #106, no change.
+
+- *Everyone was there for this one, and it did not help.* — plain weight
+- *They are people who put things down.* — custom
+- *The squeeze takes whatever is in it and leaves the shape.* — distinction
+
+### s00e07c02 · *Whichever Tense Turned Out to Be True*
+
+Queue #107, no change.
+
+- *She had built the thing to be checked. … She had thought it would be an argument.* — withheld
+- *That was the door. It did not open onto a way to un-go. It opened onto somewhere to bring it.* — distinction
+- *She left the stroke where it was. In the margin beside it, small, she wrote* Replied to*, and the date.* — the record
+
+### s06e01c02 · *What the Instruments Kept*
+
+Queue #108, no change.
+
+- *The citation was good work. That was the problem with it.* — dry
+- *Every sentence was true and the sum of the sentences was a lie, and the lie was:* this is finished. — distinction
+- *it is still ringing, and it is ringing on purpose.* — plain weight
+
+### s09e03c01 · *The Sixth Day*
+
+Queue #109, no change.
+
+- *His always looked as though it had been about to say something else. Hers had decided some time ago what it was going to say.* — recognition
+- *"The paths on the near terraces are one person wide. It has not been tried on anything wider."* — dry
+- *Nothing was wasted in that house, a point once made included.* — dry
+
+### s07e03c01 · *And Did You Look*
+
+Queue #110, no change.
+
+- *a request the desk had not had in sixteen years, which was to be reconciled.* — the record
+- *It had been using the word* check *partly so that it need not use the other one.* — withheld
+- *"It is where the desk can stop and still be telling the truth."* — the record
+
+### s16e03c01 · *For One*
+
+Queue #111, no change.
+
+- *It had only been so, on every working time, for so long that it had begun to look like something somebody had said.* — distinction
+- *A thing that is done every time does not show you whether it was chosen.* — distinction
+- *There is nothing you can do about being looked at except go on being there.* — plain weight
+
+### s14e01c01 · *Nobody Came*
+
+Queue #112, no change.
+
+- *It is a game somebody played seriously until everyone was playing it.* — distinction
+- *Stone-First had never once thought of it as a game. … this might be because nobody had been there to say so.* — withheld
+- *A telling is not yours until somebody has heard it.* — custom
+
+### s14e07c02 · *Did Not Look to See*
+
+Queue #113, no change.
+
+- *It was also how long somebody stood.* — plain weight
+- *"What they cannot do, they can stop not doing. What they did stays done."* — distinction
+- *It had not once crossed Stone-First's mind that it could be done in this direction.* — recognition
+
+### s11e01c04 · *Waiting to Be Asked*
+
+Queue #114, no change.
+
+- *manners you only keep when somebody is listening are not manners.* — custom
+- *"That is everybody below the roof keeping manners at everybody else."* — custom
+- *the first person to come and stand there had come from the wrong side, and … this was, on the whole, the right way round.* — recognition
+
+### s03e02c01 · *Aware of Weather*
+
+Queue #115, PR #2592.
+
+- *The room wanted a point, and she had a band.* — distinction
+- *"The department does not fly as a point what it was given as a band."* — the record
+- *the thing to watch for in an officer was not what they said when pressed but what they declined to add.* — distinction
+
+### s02e03c01 · *The Dark-Down*
+
+Queue #116, PR #2593.
+
+- *a shepherd who can't is a shepherd briefly* — dry
+- *the custom is not for looking at the sparks. It is for not being the sort of place that would miss them.* — custom
+- *a law is what you write when you expect to need one, and the valley had never yet produced the person the law would be for.* — dry
+
+### s06e05c01 · *Got It Twice*
+
+Queue #117, PR #2608.
+
+- *A method that cannot fail cannot find anything either* — distinction
+- *"He doesn't owe you a sum, to be let in your own head."* — recognition
+- *She had found that the waiting was where she did her supplying.* — plain weight
+
+### s10e01c07 · *Record in Order*
+
+Queue #118, PR #2610.
+
+- *It had bent, a little, the way a thing bends when it decides to go on carrying its load from a slightly different place* — plain weight
+- *the only way a schedule ever moves, which is when the record under it changes.* — the record
+- *"What does the watch watch?" … "Whatever it is standing next to," she said. "Stand your shift."* — custom
+
+### s04e01c02 · *Ninety Seconds*
+
+Queue #119, PR #2612.
+
+- *Weather is not a person's low opinion of you. It is their not having one.* — distinction
+- *The light on the girder was noticed. Thank you.* — recognition
+- *the whole distance between an office and a person, which was the distance he had resigned a commission over, measured from the other end.* — answer
+
+### s11e02c01 · *Eleven Minutes*
+
+Queue #120, PR #2613.
+
+- *"*Young* is a guess wearing the measurement's clothes"* — distinction
+- *it had gone back to sleep in the arms of the thing it had just named.* — plain weight
+- *Some things you can only say to the dark. That does not make them not said.* — custom
+
+### s14e07c01 · *Stood For*
+
+Queue #121, no change.
+
+- *An interval tells you how long. It has never once told anybody what for.* — distinction
+- *you do not go back and make an old entry wiser than the people who made it.* — custom
+- *It would only know, now, which way its back was turned.* — withheld
+
+### s05e04c01 · *Requiring Disposition*
+
+Queue #122, PR #2615.
+
+- *They wanted the place first, and the motion, if at all, under* remarks. — the record
+- *"It is waiting with a figure on it every day. I do not know how to do the other kind."* — recognition
+- *He did it in the manner of a man signing for a parcel he had not been allowed to open.* — dry
+
+### s09e05c01 · *The One Who Never Asked*
+
+Queue #123, PR #2616.
+
+- *"A log that leaves out a story is not wrong," Smith said. "It is only shorter."* — distinction
+- *"She said, 'I would have.' Then she went to sleep."* — recognition
+- *It was the shortest letter she had ever sent him, and it took the longest.* — withheld
+
+### s01e03c02 · *The Root and the Rest of It*
+
+Queue #124, PR #2617.
+
+- *a model that is retracted quietly is a model that goes on being cited.* — distinction
+- *The first was clarity. The second was craft. Neither would have worked alone and neither was mine.* — recognition
+- *That should have been harder. Find out why it wasn't.* — the record
+
+### s01e03c03 · *The One He Did Not Name*
+
+Queue #125, PR #2618.
+
+- *a man who discloses everything except one thing has not disclosed everything.* — distinction
+- *He is not surprised by her. He is surprised by the* date. — withheld
+- *a man who has to keep re-deciding a decision has not really made it.* — distinction
+
+### s12e07c02 · *One on the Line*
+
+Queue #126, no change.
+
+- *It is the same mistake with its coat on inside out* — dry
+- *You do not count what you have never seen be otherwise.* — distinction
+- *I notice none of us has needed one to know where not to put our feet.* — custom
+
+### s12e01c03 · *Where Someone Always Stands*
+
+Queue #127, no change.
+
+- *It is the one place below the roof where the only way to know who is there is to look.* — custom
+- *"It looks like you," said Went-Round. "Even with nobody in it."* — recognition
+- *A place can hold a person's shape when they are not in it.* — plain weight
+
+### s04e07c01 · *Not Shown*
+
+Queue #128, no change.
+
+- *For the better part of two years he had not thought of it as a form at all. He had thought of it as evidence.* — the record
+- *It had been accurate on the day he wrote it. It had only never been sent to anyone who could answer it.* — the record
+- *A form goes home from the place that finishes it.* — custom
+
+### s10e01c06 · *By Invitation*
+
+Queue #129, no change.
+
+- *That is the opposite of nothing, done by people who cannot do anything else.* — plain weight
+- *She was not looking for anything. She was the notification, made visible.* — the record
+- *Nothing had been lowered. Something had been passed over, in writing, by the one party with the standing to pass it* — the record
+
+### s10e07c02 · *Taken as Read*
+
+Queue #130, no change.
+
+- *A record that says more than the keeper knows has been cut as badly as one that says less.* — distinction
+- *a hand that will refuse is worth more under a line than one that will not.* — distinction
+- *Tikket lay and listened to home, which told the truth about itself all day to everyone on it.* — plain weight
+
+### s02e12c01 · *In Case Eden Wanted One*
+
+Queue #131, no change.
+
+- *A schedule made up to fit her table would have fitted it.* — distinction
+- *She had written, once, that the custom was for not being the sort of place that would miss them. She sat in the sort of place that had.* — answer
+- *Far away the sparks were starting, slow and gold. Row C was not missing them. / Neither was she.* — withheld
+
+### s02e10c01 · *Four Seconds*
+
+Queue #132, PR #2629.
+
+- *she understood, with the clarity that comes to a person who has just picked up the wrong tool, that the thing in the warm patch had been sitting still and saying nothing for nine months, and was better at it than she was.* — dry
+- *A unit that stops is working.* — distinction
+- *He is eight, he has a cat, and he is not ours.* — plain weight
+
+### s06e06c01 · *Approach Familiarisation*
+
+Queue #133, no change.
+
+- *But a clean route to a thing you want is still a route to it, and she did not pretend otherwise in an empty cutter.* — plain weight
+- *She took out* from the lane *and then put it back. It was true. It was also the only line in the report that was hers.* — the record
+- *She had kept it because the human it was for had not finished needing it.* — withheld
+
+### s09e02c01 · *What People Wear*
+
+Queue #134, no change.
+
+- *It stayed where it was, and Varn moved.* — plain weight
+- *This was the first thing on Eden that had touched back.* — recognition
+- *Then the Deputy removed it, with the edge of the posting order, which she had not said to do.* — recognition
+
+### s12e06c01 · *Not Found*
+
+Queue #135, PR #2634.
+
+- *Each time Egede had written the answer down, correctly, to the block, and then written a reason not to believe it.* — the record
+- *"Yes," said Egede. "I was very thorough."* — dry
+- *Aravena said a thing at the line every shift, to someone who heard it, and it was in no log and never would be. Egede had said a thing in a log, to something that would never hear it.* — answer
+
+### s09e07c01 · *The Door After the Hatch*
+
+Queue #136, PR #2635.
+
+- *Nobody finds a door by a thing they have never looked at.* — distinction
+- *It had been one door out, and it had taken the Deputy from the early spring to the late autumn to carry it along, which was not slow.* — dry
+- *"She said, 'Well, of course it is. How else would anybody find us?'"* — recognition
+
+### s11e01c05 · *Theirs to Move*
+
+Queue #137, no change.
+
+- *a stone moved late is still a stone moved, and a small one who has moved one late has learned the thing that matters.* — custom
+- *A name grows. It is not replaced.* — custom
+- *But every telling begins with one, and this one had two.* — withheld
+
+### s01e06c01 · *Rate as Previously Noted*
+
+Queue #138, no change.
+
+- *"It is being considered." He said it without irony, and Galahad understood that at the Board it was a full sentence.* — dry
+- *"It's a good movement… It didn't want a second." / "I'd say it didn't," she said. "It wasn't here."* — recognition
+- *Nothing had been asked to carry the habit from one clock to the next, and it had been carried.* — custom
+
+### s09e04c01 · *A Hatch Shut*
+
+Queue #139, PR #2639.
+
+- *Varn found out by its absence how much of the room that had been.* — withheld
+- *It was not a secret. It was not Varn's.* — distinction
+- *Only one of them would bear weight, and it was the one that had not been meant as a kindness.* — withheld
+
+### s07e04c01 · *Turn About*
+
+Queue #140, no change.
+
+- *He had gone back down the column anyway, to be sure he was remembering and not preferring.* — the record
+- *It is why you are being trained and not why you are being doubted.* — distinction
+- *The drift was in the reader and had not yet reached the reading.* — distinction
+
+### s06e02c01 · *On the Record First*
+
+Queue #141, PR #2642.
+
+- *Counsel did not use the word* pretext*. Counsel wrote that the word was for the inquiry to choose, and then built the paragraphs so that only one word fitted.* — the record
+- *A note that says* see the next page *is not a note. It is an argument wearing one.* — distinction
+- *An officer who is absent has had the silence chosen for her* — distinction
+
+### s07e06c01 · *At the Change of Shift*
+
+Queue #142, no change.
+
+- *"Somebody ought to be the one who doesn't know."* — plain weight
+- *Syra had said that a desk which takes its favourite line first has told you which line is its favourite.* — distinction
+- *It sat between two things the desk could not support and declined to lean on either.* — the record
+
+### s10e05c01 · *Left Sounding*
+
+Queue #143, PR #2644.
+
+- *Kattik could not have said which was the harder to work under. The bar, at least, was accurate.* — dry
+- *If I am wrong on this plate, I shall be wrong by myself.* — plain weight
+- *It was a little inside where Kattik would have marked it. It was not wrong.* — the record
+
+### s09e01c02 · *The Door With the Plant*
+
+Queue #144, PR #2646.
+
+- *"What does it watch?" / "It doesn't."* — dry
+- *Neither of them had been wrong about what they saw. Each had been wrong about what it meant.* — distinction
+- *That was new. The others had kept it for her.* — recognition
+
+### s04e03c01 · *Unswept*
+
+Queue #145, PR #2648.
+
+- *It was what agreement looks like when you measure it.* — the record
+- *Then each of them had done what a floor does with an empty line, and put a cause on it.* — distinction
+- *It had twenty-nine lines.* — withheld
+
+### s01e01c04 · *Station Time*
+
+Queue #146, PR #2649.
+
+- *Nobody had said anything, which on a general operations watch was not approval and not its absence.* — dry
+- *She had written it twice from the beginning because once was an opinion.* — the record
+- *Conclusion: the boundary-drift file now has a baseline. It was not made by the survey.* — the record
+
+### s03e07c01 · *No Further Action*
+
+Queue #147, PR #2651.
+
+- *She was not holding it out. She was holding it so that it could be asked for.* — recognition
+- *The Deputy had been listening to his bill.* — withheld
+- *The note on the Sentinel's file had not been wrong in its form. It had been a finding that nobody had made.* — the record
+
+### s08e02c01 · *Asteria's Night*
+
+Queue #148, no change.
+
+- *Ferdia had not cried, because he was eleven and somebody had to not.* — withheld
+- *That is not a reason, Captain. That is a description.* — distinction
+- *"I think somebody walked them home," said Asteria, "and I think it was permitted, and I think I will not be writing that down."* — recognition
+
+### s12e05c01 · *What Stone-First Does*
+
+Queue #149, no change.
+
+- *A stone is not for finding out.* — custom
+- *A thing you missed stays missed. You do not get to make it up with another stone and feel better.* — custom
+- *A name is like that too. It goes on looking like you on the time when you were not doing it.* — answer
+
+### s12e07c01 · *Not to Sleep On*
+
+Queue #150, no change.
+
+- *nothing has no sides at all, which is different from having no other side, and worse.* — distinction
+- *Stone-First had lain down on it standing up.* — dry
+- *"Then they are beginnings," said Went-Round. "There are worse things to be left."* — recognition
+
+### s11e07c01 · *Someone Who Was Not There*
+
+Queue #151, no change.
+
+- *Then nobody did, which is how you know a thing has stopped being news and become the people's.* — custom
+- *"Is it shorter?" said Stone-First. / "Yes." / "Then it is getting true."* — custom
+- *By someone who was not there. To someone who was not there. / That is how you know it is the people's.* — custom
+
+### s13e08c03 · *As Heard*
+
+Queue #152, no change.
+
+- *She had thanked him in the words Strozzi had taught her for being told a thing, which are not the words for being given one.* — custom
+- *A thing asked for twice comes back the size the asker wanted.* — distinction
+- *It was not a reading. It said where reading stopped.* — the record
+
+### s01e00c05 · *Survives Correction*
+
+Queue #153, PR #2660.
+
+- *A fault wanders. This sat.* — the record
+- *You asked me to find the correction. I looked for seven days and there is not one. You are now asking me to find a word.* — recognition
+- *He had wanted it to be the instruments. He would have said so to anyone who asked, because it was true and because wanting a thing has never been a correction.* — plain weight
+
+### s10e07c01 · *Both Documents*
+
+Queue #154, PR #2661.
+
+- *Immediate*, *Varn had learned, is a word about when a thing starts.* — distinction
+- *"I thought something would be missing," he said. "It usually is, when you come."* — recognition
+- *They could read what had been written about it by the last person who knew something, and decide how far to believe that, and sign their names to exactly as much.* — the record
+
+### s04e00c02 · *Nobody at the Desk*
+
+Queue #155, PR #2662.
+
+- *a man who sends you a log for a night when nothing moved is a man who would like you to see that he knows what you were going to look for.* — distinction
+- *He had resigned a commission over walls that let cases die quietly. He had not resigned it to be quiet on somebody else's deck.* — answer
+- *The Commander, she thought, had not sent her nothing. He had sent her the shape of it, with the middle left exactly where it was.* — withheld
+
+### s13e06c01 · *The Second Thing*
+
+Queue #156, PR #2665.
+
+- *The Kingdom had said a word of its own, to a clerk, of some names in a list. What agreed with the Corps was Strozzi.* — distinction
+- *It is the only thing anyone on Krilzat has ever said to us, and it was said by putting a case down on a floor.* — recognition
+- *She might have been three years learning to say* good morning *and taking it for a policy.* — withheld
+
+### s02e09c01 · *The Thirteenth Requirement*
+
+Queue #157, PR #2666.
+
+- *a thing can be going wrong in plain sight for as long as it takes somebody to want it.* — distinction
+- *"A spoon," he said eventually. "What does a spoon do to a fold."* — dry
+- *a cover that competent people decline to examine is the working kind.* — distinction
+
+### s02e07c01 · *Somebody's Cat*
+
+Queue #158, PR #2667.
+
+- *which he had correctly understood to be the sound a grown-up makes when a door is closing* — withheld
+- *the place a refusal works is not the place the institution is strongest. It is the place where there is still a person and not yet a procedure.* — distinction
+- *Note for doctrine: a report is sometimes a person you bring somewhere in time.* — the record
+
+### s09e01c05 · *Stand Where You Like*
+
+Queue #159, PR #2669.
+
+- *The Academy teaches a Deputy to correct a posture when it is noticed. Varn did not move. Moving would have been a report, and not a true one.* — withheld
+- *It is handed across this desk as a question. It was never an answer.* — withheld
+- *"The hatch is not the Corps that came," Varn said. "It is the one that stays."* — plain weight
+
+### s07e07c02 · *Not One Tuesday Less*
+
+Queue #160, PR #2672.
+
+- *A form with a line on it was an honest instrument. It asked for a date because it had a place to put one.* — the record
+- *Unanswered was not refused, and it was not granted.* — distinction
+- *Wender had thought that was composure. She understood it better now, having tried it for a year.* — withheld
+
+### s03e06c01 · *On the Sill*
+
+Queue #161, no change.
+
+- *"So I have set it for the average." … "Which is the one height I can be certain was set for nobody."* — dry
+- *the morning after had been the same morning with one fewer at the mess table.* — custom
+- *She had the pen in her hand already. She had picked it up before she began to read, as she always did. She looked at the pen.* — withheld
+
+### s13e08c01 · *As Long as a Name*
+
+Queue #162, PR #2678.
+
+- *You hear a wrong name as you find a stone in bread.* — custom
+- *A man cannot run on past the end of a thing he is not saying.* — distinction
+- *"Fourth door," he said, to the air in front of him. "Left side," said Wren. "At evening."* — recognition
+
+### s01e03c06 · *No Instrument to Hand*
+
+Queue #163, PR #2680.
+
+- *a man who had spent the autumn finding out how much he had not told her was not going to begin the winter by telling her how to hold a knife.* — recognition
+- *She did not know whether the salve stained. She had never seen it on anything.* — withheld
+- *What I was taught to look under, and by whom, and why, is still not in this book. What was under me is.* — the record
+
+### s01e00c11 · *Nothing Taken*
+
+Queue #164, no change.
+
+- *She wrote the* none *and not the twice.* — the record
+- *when she came out again by the back step she stepped over the bowl on the stone without looking down, the way you step over a thing you know is there, and at the door she said the words.* — custom
+- *The instrument had a tolerance. The door did not.* — plain weight
