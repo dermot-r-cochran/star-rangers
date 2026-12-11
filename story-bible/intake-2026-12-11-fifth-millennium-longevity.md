@@ -110,6 +110,21 @@ His words, the same day:
 - **The record's own voice never calls a difference a defect.** A character may, in their own voice; the Archive of the second cycle does not. This follows the species and mind notes' rule that *difference written only as difficulty reads as disability* (`species-design.md`, `mind-design.md`), and his 21 October ruling that plurality is never a disorder.
 - **It narrows "most".** His first words said *most* disabilities can be repaired. This addendum explains part of what falls outside *most*: the differences, which are not defects to begin with. Which other conditions cannot be repaired is still open.
 
+## Fourth addendum: stars beyond the fold and the corridors (`origin: his`)
+
+His words, the same day, following the voyages addendum:
+
+> Some star systems were not directly reachable through fold transit and not discovered through quantum space harmonics
+
+**What it settles.** Some star systems are out of reach of both faster-than-light channels. No fold route reaches them directly, and no harmonic corridor led to their discovery. They are the places the long sublight voyages of the second cycle are for.
+
+**Against the record.** The record already holds the first half. Fold transit needs an admissible corridor and a compatible destination, so *"a neighbouring star with no admissible geometry is unreachable"* (`src/lore/new-cotswolds.md`). The corridor structure *"runs no further than its own cluster"* (`src/lore/ftl-mechanics.md`). In Deadwater, every crossing between stars is sublight (`src/lore/universes/deadwater.md`). His words carry the same fact into this membrane's ordinary space: there are systems that neither channel reaches. Nothing on a published page changes. It is an extension, and it contradicts nothing.
+
+**Readings settled by precedent** (`origin: extension`, named so he can overrule them):
+- **It is a fact of the membrane, so it holds in 2826 too.** Physics is the same in both cycles. The first cycle's pages need not name any such system, and none is added.
+- **"Not directly reachable" leaves the indirect way open.** A crew may fold or ride a corridor to the nearest reachable star, then go on at sublight speed. That is the usual shape of a Fifth Millennium voyage of discovery.
+- **Such a system may be seen before it is reached.** Ordinary astronomy can see a star at any distance light allows. What neither channel gives is a way there, and what a sublight crew brings back is what no telescope can: the system itself, close up. Whether a given system was known from afar before its voyage is a matter for each chapter.
+
 ## Who wrote it
 
 Opus recorded his directions, checked them against the record, and settled what precedent answers. No prose and no design were written.
