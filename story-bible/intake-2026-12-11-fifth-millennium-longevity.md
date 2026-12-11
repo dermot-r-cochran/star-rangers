@@ -52,6 +52,21 @@ These follow from rules he has already made. Each is named so he can overrule it
 2. **The four readings above stand as his:** no plural system is offered repair; the treatment is somatic, not heritable; a treated adult is pictured at about 40; refusing repair is never written as a loss.
 3. **Still open:** the design questions under *Open for him*, 2, when a chapter needs them.
 
+## Addendum: longer journeys (`origin: his`)
+
+His words, the same day:
+
+> This enables much longer journeys of discovery even at sublight speeds
+
+**What it settles.** In the second cycle a treated life is long enough for a person to make a sublight voyage of discovery, and to come back from it, within their own lifetime. Those journeys are longer than any one crew could make in 2826.
+
+**Measured against the record.**
+- **First-cycle sublight crossings took generations.** In the sublight centuries, crossings were made by generation arks, and cold sleep never once worked (`src/lore/the-generation-ark-era.md`, `src/lore/humans.md`). In Deadwater every journey between stars is sublight and *takes generations* (`src/lore/universes/deadwater.md`). His words change none of that for 2826. They give the second cycle a third way to cross, alongside an ark and a fold route: one crew, slowed ageing, and time.
+- **Faster-than-light transit still exists**, so a sublight journey is a choice or a necessity, never the only way to travel. Where it is needed is already on the record: a membrane like Deadwater, ground beyond any certified corridor, and a route nobody has certified (`src/story-engine/what-the-record-refuses.md`). This follows from the record (`origin: extension`). Which of these the second cycle uses is design for a chapter to decide.
+- **The physics is unchanged.** A crew at sublight speed still meets light-lag and relativity as the record states them. Slower ageing lets a crew outlast the trip; it does not shorten the trip.
+
+**How far such a journey reaches** depends on how long a treated life lasts, which is still open (*Open for him*, 2). As a bearing only: at a tenth of light speed, a 150-year voyage crosses about 15 light-years. That is roughly 7.5 light-years out and back, with no time allowed at the destination. This is arithmetic, not a ruling on speed or lifespan.
+
 ## Who wrote it
 
-Opus recorded his direction, checked it against the record, and settled what precedent answers. No prose and no design were written.
+Opus recorded his directions, checked them against the record, and settled what precedent answers. No prose and no design were written.
