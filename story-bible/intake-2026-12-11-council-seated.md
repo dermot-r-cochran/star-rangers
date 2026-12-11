@@ -10,6 +10,8 @@
 
 The two readings he accepted on directions 1 and 2 are in `intake-2026-12-11-seed-harmonarchs.md` (`origin: accepted`, *"Yes, as recommended"*) and are the brief: the ship's mind and robots stayed aboard and went through; the Council is seated after S15E07, each seat as its zone becomes stable; Season 15 stands as written.
 
+**His ruling on the draft** (11 December 2026, verbatim): *"Yes, as recommended"*, answering *"Shall I settle all 21 choices as recommended and merge PR 2628?"*. Every choice below is settled as its recommended option and now counts as `origin: accepted`, with its alternatives kept as offered and not taken. That includes the members' offices, which may now reach the Archive pages with `revised_by`.
+
 A sixth ruling of the same day, *"Those would have been existing dragons protecting the tapers"*, concerns Dock Seven. It is recorded in its own intake by another session. This chapter and this note do not touch Dock Seven's dragons, the tapers, or what answered there.
 
 **This PR is a draft awaiting him.** Canon prose is his to merge. Every choice below is `origin: extension` of the five directions above unless it says otherwise, and each is his to overrule.
