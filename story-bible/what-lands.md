@@ -799,3 +799,11 @@ Queue #181, no change.
 - *A scout is only a scout until there is comb to build.* — custom
 - *I don't know if the person who asked for it is the one who'd be going.* — recognition
 - *It had the longer wait.* — withheld
+
+### s13e08c02 · *The Day's Line*
+
+Queue #182, no change.
+
+- *A day is entered when it has finished being so.* — custom
+- *It was not what was wrong with the write-up. It was a good deal of what the write-up had to say.* — recognition
+- *She could still tell which was hers.* — withheld
