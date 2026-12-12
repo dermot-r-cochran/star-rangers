@@ -11,7 +11,7 @@ Dermot, 12 December 2026, verbatim: *"All as recommended for both"*. Each decisi
 3. **The all-traditions line, (a):** held in this file until a general-tier page needs it. Offered beside (b) land it now and (c) never publish it.
 4. **The machines sentence, (a):** kept. Offered beside (b) cut it.
 5. **What a crew gives a chaplain, (a):** left unstated. Offered beside (b) a berth and passage.
-6. **The *for a living* seam, (a):** a separate small sweep of the 11 Archive-voice lines that say it of a person's present-day work, with a migration-map row; chapters, the Codex and the Journal stand. Offered beside (b) the idiom stands and (c) chapters too.
+6. **The *for a living* seam, (a):** a separate small sweep of the 11 Archive-voice lines that say it of a person's present-day work, with a migration-map row; chapters, the Codex and the Journal stand. Offered beside (b) the idiom stands and (c) chapters too. **Done 12 December 2026**, with a row in the canonical glossary's migration map.
 
 ## His words (`origin: his`)
 
