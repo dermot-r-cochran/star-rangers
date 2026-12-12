@@ -1,0 +1,3 @@
+### Added
+
+- **A design for why the present keeps no full-time clergy** (`story-bible/design-2026-12-11-no-full-time-clergy-reason.md`, 2026-12-11, Fable). His two sentences of that day lead (`origin: his`): a vocation is no longer needed for, or called, a living, and Rangers are provided for without a formal salary. The design adds two derived parts (`origin: extension`): little is left to administer, and the role is held from inside the congregation. It recommends a short section on *The Communion of the Called* and gives the text as a proposal. Six choices are open for him, indexed in `story-bible/open-questions.md`. Nothing in `src/` changes.

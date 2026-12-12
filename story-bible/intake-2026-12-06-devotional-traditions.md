@@ -41,3 +41,5 @@ Prose, character pages, the Codex's settled ground about the present, the overla
 ## Work owed
 
 None. If a chapter later shows a chaplain at their ordinary work, `src/lore/communion-of-the-called.md` may take one sentence saying that the rota's chaplains keep their own trades, as an extension.
+
+**Done 12 December 2026**, more fully than that: the section *Who the Chaplains Are*, from `design-2026-12-11-no-full-time-clergy-reason.md`, ruled *"All as recommended for both"* (`origin: accepted`).
