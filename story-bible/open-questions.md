@@ -225,7 +225,7 @@ His words, verbatim (`origin: his`; `intake-2026-12-11-ranger-service-terms.md`,
 
 The paragraph proposed in the design is now added to `sentience-and-sapience-grades.md`; the twenty-first-century paragraph is on *Civilisation Comparison*.
 
-## The Communion of the Called on soul and spirit — `intake-2026-12-11-communion-soul-and-spirit.md`, 11 December 2026 — DESIGNED by Fable at his *"Hand the soul and spirit design to Fable"*; five choices OPEN for him, each with (a) recommended and written
+## The Communion of the Called on soul and spirit — `intake-2026-12-11-communion-soul-and-spirit.md`, 11 December 2026 — DESIGNED by Fable at his *"Hand the soul and spirit design to Fable"*; RULED: *"Yes, merge it"* (11 December 2026), confirmed *"All as recommended"* (12 December 2026), (a) in each, `origin: accepted`
 
 His question, verbatim: *"How does the Communion understand or explain the concept of Soul and Spirit?"*, then *"Yes, add it"*. The section *Soul and Spirit* on `src/lore/communion-of-the-called.md` is written to the (a) of each:
 
