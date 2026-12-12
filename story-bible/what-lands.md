@@ -807,3 +807,11 @@ Queue #182, no change.
 - *A day is entered when it has finished being so.* — custom
 - *It was not what was wrong with the write-up. It was a good deal of what the write-up had to say.* — recognition
 - *She could still tell which was hers.* — withheld
+
+### s01e05c01 · *What the File Wants*
+
+Queue #183, no change.
+
+- *So the clinic had written, for the first time in Iona's knowledge of it, a receipt for blood.* — the record
+- *It is not cheap. It is only all.* — distinction
+- *They're issued for the second person in the room.* — recognition
