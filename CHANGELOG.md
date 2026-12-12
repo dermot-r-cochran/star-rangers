@@ -8,6 +8,24 @@ The format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 Entries for the next release are in [`changelog.d/`](changelog.d/), one file per change, and are gathered here when a release is cut (`scripts/gather-changelog.js`). Nothing is written under this heading.
 
+## [1.97.0] — 2026-12-12
+
+Two designs of 11 December, on why the present keeps no full-time clergy and on machines against the sentience and sapience grades, are recorded and ruled as recommended. The Communion of the Called gains *Who the Chaplains Are*, *Civilisation Comparison* gains a paragraph on twenty-first-century "AI", eleven lore lines stop calling present-day work a living, and the soul-and-spirit choices leave the open-questions index.
+
+### Added
+
+- **A design for why the present keeps no full-time clergy** (`story-bible/design-2026-12-11-no-full-time-clergy-reason.md`, 2026-12-11, Fable). His two sentences of that day lead (`origin: his`): a vocation is no longer needed for, or called, a living, and Rangers are provided for without a formal salary. The design adds two derived parts (`origin: extension`): little is left to administer, and the role is held from inside the congregation. It recommends a short section on *The Communion of the Called* and gives the text as a proposal. Six choices are open for him, indexed in `story-bible/open-questions.md`. Nothing in `src/` changes.
+
+- **A design note on machines and the sentience and sapience grades, awaiting Dermot's ruling** (`story-bible/design-2026-12-11-machines-and-sentience-grades.md`, `story-bible/open-questions.md`, 2026-12-11, Fable). His three sentences of 11 December on automation, ordinary machines and twenty-first-century "AI" are `origin: his`. The note is `origin: extension`. It offers options on three questions: whether the grades class machines, where Kernel-compliance and commissioned standing sit against them, and which Archive page carries the twenty-first-century point. Each has a recommendation. Nothing in `src/` changes, and the grades note is untouched.
+
+### Changed
+
+- The open-questions index no longer lists the Communion's five soul-and-spirit choices as open. Dermot ruled them on 11 December (*"Yes, merge it"*) and confirmed them on 12 December with *"All as recommended"* (`origin: accepted`), as recorded in `story-bible/intake-2026-12-11-communion-soul-and-spirit.md`. Nothing on the page changes.
+
+- Eleven lines in lore and character pages no longer say *for a living* of a person's present-day work. They say *by trade* or *as her work* instead, following Dermot's ruling of 12 December, *"All as recommended for both"* (`origin: accepted`, choice 6 (a) in `story-bible/design-2026-12-11-no-full-time-clergy-reason.md`). The reason is his earlier ruling that the age does not call a vocation a living. The canonical glossary's migration map gains a row recording the change. Chapters, the Codex and the Journal stand as written.
+
+- Dermot ruled both designs of 11 December with *"All as recommended for both"* (`origin: accepted`). The Communion of the Called gains *Who the Chaplains Are*, on why no chaplain is one full-time: no office is a living, and the Communion has little to administer. Its `plain:` line gains one sentence on the same. The extension readings inside are listed in `story-bible/design-2026-12-11-no-full-time-clergy-reason.md`. *Civilisation Comparison* gains one paragraph saying that some of what the twenty-first century called artificial intelligence the present does not recognise as a made mind (`origin: extension` of his words, recorded in `story-bible/design-2026-12-11-machines-and-sentience-grades.md`). The grades note now places ordinary machines below the scale by design.
+
 ## [1.96.0] — 2026-12-11
 
 A new chapter, Got Twice (S15E08C01), seats the Council, and a second cycle opens about 4275 UCSD as The Fifth Millennium, with its first rulings recorded: longevity and repair, longer sublight voyages, the stars beyond the fold, and differences rather than defects. Ranger service gains its terms (no salary, needs provided, money only as ledger entries), and new lore covers refabrication, the medical fabricator, reclaimed paper and 29th-century pens, and how the Krenyi eat, draw energy and heal. The Rota Bible gets its preface and reading plan, Dock Seven's founding gains its makers, the It Fell clip and the first explainer, E1, are filed, and a record-a-ruling skill joins the tools.
