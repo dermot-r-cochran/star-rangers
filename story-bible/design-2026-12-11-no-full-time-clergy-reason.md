@@ -1,6 +1,17 @@
 # Design, 11 December 2026: why the present keeps no full-time clergy
 
-Unpublished. World-building design, Fable's. **Awaiting his ruling: six choices, each with a recommendation. *"All as recommended"* is a complete answer.** Nothing in `src/` is changed by this file; the section below is PROPOSED text only. Indexed in `open-questions.md`, *Why the present keeps no full-time clergy*.
+Unpublished. World-building design, Fable's. **RULED 12 December 2026**: Dermot, verbatim, *"All as recommended for both"* (`origin: accepted`), so A for choice 1 and (a) for choices 2 to 6. See *Ruling* below. The section and the `plain:` sentence are now on `src/lore/communion-of-the-called.md`. Indexed in `open-questions.md`, *Why the present keeps no full-time clergy*.
+
+## Ruling
+
+Dermot, 12 December 2026, verbatim: *"All as recommended for both"*. Each decision is `origin: accepted`, with the alternatives he was offered; the readings inside the section stay `origin: extension` as listed under *Proposed text for (a)*.
+
+1. **The reason, A:** his two sentences, then no living, little left to administer, and the role carried beside a trade. Offered beside B (his sentences alone) and C (the institutional reading).
+2. **The shape, (a):** the section *Who the Chaplains Are* on the Communion page, applied as proposed. Offered beside (b) the Fellowship's page and (c) a note in the 6 December intake only.
+3. **The all-traditions line, (a):** held in this file until a general-tier page needs it. Offered beside (b) land it now and (c) never publish it.
+4. **The machines sentence, (a):** kept. Offered beside (b) cut it.
+5. **What a crew gives a chaplain, (a):** left unstated. Offered beside (b) a berth and passage.
+6. **The *for a living* seam, (a):** a separate small sweep of the 11 Archive-voice lines that say it of a person's present-day work, with a migration-map row; chapters, the Codex and the Journal stand. Offered beside (b) the idiom stands and (c) chapters too.
 
 ## His words (`origin: his`)
 
@@ -90,7 +101,7 @@ Its first and last points survive inside A, the first as the Communion's own cas
 
 ## Proposed text for (a)
 
-PROPOSED. Not applied. For `src/lore/communion-of-the-called.md`, as a new section between *Why the Corps Leaves It Alone* and *Judgment, Debt and Forgiveness*.
+APPLIED 12 December 2026, as below. For `src/lore/communion-of-the-called.md`, as a new section between *Why the Corps Leaves It Alone* and *Judgment, Debt and Forgiveness*.
 
 > ## Who the Chaplains Are
 >

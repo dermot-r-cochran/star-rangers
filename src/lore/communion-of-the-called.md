@@ -4,7 +4,7 @@ title: "The Communion of the Called"
 category: "Institutions"
 tags: [cosmology, devotional-traditions, christianity, ecumenical, church-space, communion-of-the-called]
 description: "The Corps is secular by charter, not its people. A working network of Christian congregations — and, among a handful of allied and partner species, functionally equivalent traditions — that Star Rangers personnel belong to on their own time, answerable to no rank and no chain of command."
-plain: "The Communion of the Called is the working name for the network of Christian congregations that Star Rangers personnel belong to on their own time — ship chapels, station parishes and a chaplaincy rota that moves with postings — along with a few allied species' traditions of similar shape. It is not a Corps body: no rank sits inside it, it has no charter, and a Cadet and a High Captain attend on the same footing. The Corps leaves it alone because the Neutrality clause binds what the Corps endorses, not what its people do. The Communion keeps the creeds' judge but reads judgment as the light showing what each person has become, and forgiveness as release, not erasure. It uses soul and spirit as two words for one whole person, leaves each church its own count, and counts a soul to each person, not to each body, without sorting anyone by people or by making."
+plain: "The Communion of the Called is the working name for the network of Christian congregations that Star Rangers personnel belong to on their own time — ship chapels, station parishes and a chaplaincy rota that moves with postings — along with a few allied species' traditions of similar shape. It is not a Corps body: no rank sits inside it, it has no charter, and a Cadet and a High Captain attend on the same footing. Its chaplains each keep a trade, a posting or a household beside the role, and none is paid. The Corps leaves it alone because the Neutrality clause binds what the Corps endorses, not what its people do. The Communion keeps the creeds' judge but reads judgment as the light showing what each person has become, and forgiveness as release, not erasure. It uses soul and spirit as two words for one whole person, leaves each church its own count, and counts a soul to each person, not to each body, without sorting anyone by people or by making."
 known: specialist
 known_note: "Known to the Star Rangers personnel who belong to it; it is not a Corps body."
 image: "communion-of-the-called.jpg"
@@ -24,6 +24,18 @@ It keeps no charter, elects no equivalent of a Triumvirate, and — deliberately
 ## Why the Corps Leaves It Alone
 
 The Neutrality clause could have been read to prohibit this: Rangers gathering, off duty, under one tradition's name, station chapels appearing on the same deck plans as the mess and the infirmary. It wasn't, and the Corps' own Provost track has the settled interpretation on file: the clause binds what the *Corps* institutionally endorses, not what its people do on their own time and their own initiative. A chaplain who serves aboard a Ranger vessel serves at the invitation of that vessel's crew, draws no Corps rank, and answers to the Communion, not to the Starwarden. The distinction is the same one that lets a Ranger vote in a planetary election as a private citizen while the Corps itself endorses no candidate. Personal conviction was never the thing Neutrality was written to constrain.
+
+## Who the Chaplains Are
+
+No chaplain on the rota is a chaplain full-time. Each has a trade, a posting or a household beside the role, and keeps it.
+
+Earlier ages kept clergy whose whole work was the office, for two reasons, and the present has neither. The first was that the office was a living: it fed and housed whoever held it. Survival needs are now met everywhere in settled space, so a vocation is not needed for a living, and the age does not call it one ([Enough, and Nothing Wasted](/star-rangers/lore/civilisation-comparison/#enough-and-nothing-wasted)). The Communion pays nobody, and nobody on the rota needs it to.
+
+The second was administration. An office that ran a body's affairs filled its holder's days. The Communion has declined to become a body. It keeps no charter and elects no governing body, so it has no administration of its own to staff. What it does keep is small: a rota, and the reading edition that travels with it. The routine in that, the keeping of a schedule and the making of copies, is work of the kind the age leaves to machines and systems that are not minds ([What Service Provides](/star-rangers/lore/star-rangers-command-hierarchy/#what-service-provides)).
+
+What remains is the part a person does in person: leading a service, preaching, keeping company with a crew. It does not fill a working life, and the rota shares it among many, in turns. A turn may be an evening or a longer stay, and when it ends the chaplain goes back to the trade or the posting. A chaplain comes into the chapel as the Cadet and the High Captain do, on the same footing. Carrying the role beside a trade makes no chaplain casual or untrained.
+
+A whole life given to devotion is a different thing, and the present has it. The houses that live by their own labour, [Cnoc na mBeach](/star-rangers/lore/cnoc-na-mbeach/) among them, keep a household and hold no office over a congregation.
 
 ## Judgment, Debt and Forgiveness
 
