@@ -783,3 +783,11 @@ Queue #179, no change.
 - *It read as a return reads for a sweep she had flown herself, with each figure right and none of the weather.* — recognition
 - *He had not hidden that there was something. He had kept back what.* — distinction
 - *He did not enter it. One reading is an opinion, and she had never read anything once.* — dry
+
+### s13e04c01 · *Who Counted*
+
+Queue #180, PR #2705.
+
+- *That was why the stick had to have mud on it.* — custom
+- *A thing said twenty-six times by one mouth was not twenty-six people saying it.* — distinction
+- *She had come to this room and written what was so, and she had written it so well that there was no one there.* — recognition
