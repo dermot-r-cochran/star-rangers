@@ -727,3 +727,11 @@ Queue #172, PR #2693.
 - *It did not lean.* — plain weight
 - *His father had cut none, and said that a keeper who has nothing to add has kept the count honest.* — custom
 - *She had been sent to learn her house's half and had found the other half holding a door.* — recognition
+
+### s08e01c02 · *The Morning Watch*
+
+Queue #173, no change.
+
+- *He went up to wait for noon, and found at the lodge door that he was still carrying the smoker.* — withheld
+- *Nobody stayed in the warm and nobody stayed out of it.* — custom
+- *A keeper who goes in after an answer on a morning like this one will have his answer, and it will be one he made.* — distinction
