@@ -719,3 +719,11 @@ Queue #171, no change.
 - *They are telling us in great detail about a bracket.* — dry
 - *It said, in a form that could be checked, that the watch could not at present see.* — the record
 - *She had made a list of everyone who could have stopped it and had left off the desk she was sitting at.* — recognition
+
+### s13e01c01 · *The Names Go By*
+
+Queue #172, PR #2693.
+
+- *It did not lean.* — plain weight
+- *His father had cut none, and said that a keeper who has nothing to add has kept the count honest.* — custom
+- *She had been sent to learn her house's half and had found the other half holding a door.* — recognition
