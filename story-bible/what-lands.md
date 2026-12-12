@@ -671,3 +671,11 @@ Queue #165, no change.
 - *In nineteen years she had not held an item that waited for the store to leave.* — plain weight
 - *A finder who signs for what he found has made the find worth what he would like it to be worth.* — distinction
 - *The petition had one name on it now, and it was not the petitioner's.* — withheld
+
+### s00e07c01 · *One Word of Three*
+
+Queue #166, no change.
+
+- *He had said so to himself often enough, over the years, that the sentence had stopped sounding like a complaint and had become a description.* — distinction
+- *She struck two and left the first, dated it, and tore him his half.* — withheld
+- *He thought, for the first time, that somebody had been given the means to find out, and that it was not him, and that this was correct.* — plain weight
