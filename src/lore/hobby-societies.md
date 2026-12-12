@@ -20,7 +20,7 @@ A **hobby society** is a voluntary fellowship of people who do one thing for the
 
 **Membership is by turning up.** A person joins by coming to a meeting, and remains a member for as long as she goes on coming. Dues are small. They go on the visiting judge's travel and on the yearly showing. The offices are few and unpaid: someone to chair, someone to keep the roll, someone to run the rounds. In most societies the same few members do most of the work for years, and the yearly meeting thanks them by name.
 
-**Nobody's living depends on it.** In settled space a working life is [chosen for what it offers, not for survival](/star-rangers/lore/civilisation-comparison/), and the same page records that a machine is never set to push aside someone who does a thing by hand for the pleasure of it. The societies are where that pleasure is kept in company. A member who works with a camera for her living, a survey imager for instance, enters on the same terms as a member who picked one up last season, and her profession is not asked.
+**Nobody's living depends on it.** In settled space a working life is [chosen for what it offers, not for survival](/star-rangers/lore/civilisation-comparison/), and the same page records that a machine is never set to push aside someone who does a thing by hand for the pleasure of it. The societies are where that pleasure is kept in company. A member who works with a camera by trade, a survey imager for instance, enters on the same terms as a member who picked one up last season, and her profession is not asked.
 
 ## The Round
 
