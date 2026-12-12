@@ -33,3 +33,23 @@ Each reading below is `origin: extension`, with the rule it extends named.
 - `story-bible/prose-style.md`, §12, *A hero drops the bag*, and a sixth line in *For a drafter*.
 - `story-bible/open-questions.md`, an index line, all ruled.
 - Nothing under `src/`. No published chapter is read against it here.
+
+## Addendum, 12 December 2026: does every fumble mean a gap in the safety standards?
+
+Dermot asked, verbatim: *"Does every fumble, fall or accident imply a gap or omission in the safety protocols and standards?"* Opus answered no, with the reading below, and he answered *"Yes, add it to the intake"*. So the reading is `origin: accepted`. His acceptance is quoted above. No alternatives were put to him: it was offered as a reading to record or leave out, and he chose to record it.
+
+**No.** The record's own answer is in `src/lore/star-rangers-safety-corps.md`, *The Voluntary Standard*. The Safety Corps can certify but cannot compel anyone outside the Rangers, and of the gap that let the Hyperfold Yield Combine decline certification before Dock Seven it says: *"That gap is not an oversight in the design. It *is* the design"*. Its president gives the reason it is kept: *"a corps that acquires the power to prevent this acquires, in the same motion, the power to permit it."* So even the record's worst accident is filed as the cost of a choice made openly at the founding, not as a missing protocol.
+
+**Three places a "why" can sit.** When a hero works out why the bag was dropped, the answer lies in one of three places, and only one of them is a gap in a standard:
+
+1. **In the person.** A misreading, a sign walked past, a call made too early. The standard was sound and the judgement slipped. This is the usual case, and the one the rule above is mostly about.
+2. **In the standard.** The procedure missed something, and the working-out ends in a better standard. Threshold Station's eleven years of real anomalies filed as calibration error is the model case.
+3. **At the edge of what is known.** No protocol could have covered it, because nobody knew the thing was there. It is filed as marked, not fixed, by the shadow rule.
+
+**Why it cannot be every fumble.** Three standing rules would break if it were. These readings are `origin: extension`, each extending the rule named:
+
+- **The peaceable present** (`CLAUDE.md`). Safety systems quietly prevent serious harm. They do not prevent every mistake, and a system that tried to would read as the surveillance state that rule refuses. People stay free to get ordinary things wrong.
+- **Nothing acquires a repeatable answer** (the corollary of *Vary the way in*). If every fall yielded a fix, harm would end up with a remedy.
+- **The fumble rule itself.** The hero owns the mistake. If every mistake were the system's, the hero would never really have fumbled.
+
+Nothing under `src/` changes.

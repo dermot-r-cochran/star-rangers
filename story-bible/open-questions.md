@@ -9128,3 +9128,5 @@ The chapter is drafted at S15E08C01 as a coda episode. Open for him, in the inta
 ## Heroes who fumble — `intake-2026-12-12-heroes-who-fumble.md`, 12 December 2026 — RULED by him: a standing rule (*"Standing rule + style (Recommended)"*), reaching new work plus the weekly unit review (*"New work, plus a review (Recommended)"*)
 
 Dermot, verbatim: *"The heroes who never fumble are the ones nobody believes in - they're written to be admired, not recognised. A hero who drops the bag and then works out why is someone a reader can actually stand next to."* Nothing is open. The rule is in `CLAUDE.md` and the craft is `prose-style.md`, §12. The weekly unit review reports a hero who never fumbles across an episode, and nothing published is rewritten unless he asks.
+
+Addendum, same day: does every fumble mean a gap in the safety standards? No. The *why* sits in the person, in the standard, or at the edge of what is known, and the Safety Corps page already files Dock Seven's gap as the design. Recorded at his *"Yes, add it to the intake"*.
