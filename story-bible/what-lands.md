@@ -711,3 +711,11 @@ Queue #170, no change.
 - *A board that needed more than the material part from a Chief had been examining the Chief.* — dry
 - *…Shepherd heard the word go somewhere it had not been before and did not correct it, because it was correct.* — distinction
 - *Nothing she had been handed in the summer had been the dock. It had been the length of time the dock was hers.* — recognition
+
+### s10e06c01 · *Unless Otherwise Advised*
+
+Queue #171, no change.
+
+- *They are telling us in great detail about a bracket.* — dry
+- *It said, in a form that could be checked, that the watch could not at present see.* — the record
+- *She had made a list of everyone who could have stopped it and had left off the desk she was sitting at.* — recognition
