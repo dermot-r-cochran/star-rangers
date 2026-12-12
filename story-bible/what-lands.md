@@ -759,3 +759,11 @@ Queue #176, PR #2700.
 - *She had never needed one, which is how baselines fail to get taken.* — dry
 - *It was owed if he was there. If he was not, it had cost her two words.* — answer
 - *She let both be true. She put the kettle on.* — plain weight
+
+### s03e01c05 · *Standing Practice*
+
+Queue #177, PR #2701.
+
+- *…that was the whole of the interval the Corps gave a person between one rank and the next: the length of a dock.* — custom
+- *…and the nothing was not an omission. It had edges.* — distinction
+- *Tonight she was entitled to an initial.* — plain weight
