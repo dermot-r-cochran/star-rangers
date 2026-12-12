@@ -687,3 +687,11 @@ Queue #167, no change.
 - *in the absence of manners you do the one thing that is always manners, which is nothing.* — custom
 - *With nothing but a light, they had told apart the one who could answer from the one who could not, and had asked the right one.* — recognition
 - *Above, the amber was where it always was. Went-Round looked at it anyway.* — withheld
+
+### s10e03c01 · *Not Felt*
+
+Queue #168, PR #2689.
+
+- *Kattik had gone to the ceiling and come back with more foam.* — dry
+- *It was a person who had been told that there was a thing they could not perceive, and who had done the one small thing the telling allowed.* — recognition
+- *It was half of all the grammar there is for a person.* — plain weight
