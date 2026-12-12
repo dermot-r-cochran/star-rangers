@@ -663,3 +663,11 @@ Queue #164, no change.
 - *She wrote the* none *and not the twice.* — the record
 - *when she came out again by the back step she stepped over the bowl on the stone without looking down, the way you step over a thing you know is there, and at the door she said the words.* — custom
 - *The instrument had a tolerance. The door did not.* — plain weight
+
+### s17e05c01 · *A Name at the Foot*
+
+Queue #165, no change.
+
+- *In nineteen years she had not held an item that waited for the store to leave.* — plain weight
+- *A finder who signs for what he found has made the find worth what he would like it to be worth.* — distinction
+- *The petition had one name on it now, and it was not the petitioner's.* — withheld
