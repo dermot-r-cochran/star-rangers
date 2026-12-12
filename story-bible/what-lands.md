@@ -791,3 +791,11 @@ Queue #180, PR #2705.
 - *That was why the stick had to have mud on it.* — custom
 - *A thing said twenty-six times by one mouth was not twenty-six people saying it.* — distinction
 - *She had come to this room and written what was so, and she had written it so well that there was no one there.* — recognition
+
+### s08e04c01 · *The Going Out*
+
+Queue #181, no change.
+
+- *A scout is only a scout until there is comb to build.* — custom
+- *I don't know if the person who asked for it is the one who'd be going.* — recognition
+- *It had the longer wait.* — withheld
