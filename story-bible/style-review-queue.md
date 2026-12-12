@@ -189,7 +189,7 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 175 | s01e00c09 | 2103 | 0.7 | - | #2699 |
 | 176 | s06e01c01 | 1365 | 0.7 | - | #2700 |
 | 177 | s03e01c05 | 2606 | 0.7 | - | #2701 |
-| 178 | s15e04c01 | 2676 | 0.6 | - | queued |
+| 178 | s15e04c01 | 2676 | 0.6 | - | reviewed — no change |
 | 179 | s15e03c01 | 2111 | 0.6 | - | queued |
 | 180 | s13e04c01 | 2944 | 0.6 | - | queued |
 | 181 | s08e04c01 | 2876 | 0.6 | - | queued |
