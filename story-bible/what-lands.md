@@ -735,3 +735,11 @@ Queue #173, no change.
 - *He went up to wait for noon, and found at the lodge door that he was still carrying the smoker.* — withheld
 - *Nobody stayed in the warm and nobody stayed out of it.* — custom
 - *A keeper who goes in after an answer on a morning like this one will have his answer, and it will be one he made.* — distinction
+
+### s04e05c01 · *Landing Short*
+
+Queue #174, no change.
+
+- *Custos had them brought back, and logged them again under her service number, because it does not file part of a person as sweepings.* — the record
+- *She stayed on the rail, which that day was a clear day, and would be counted as one.* — dry
+- *It lit both.* — answer
