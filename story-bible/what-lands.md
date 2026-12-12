@@ -695,3 +695,11 @@ Queue #168, PR #2689.
 - *Kattik had gone to the ceiling and come back with more foam.* — dry
 - *It was a person who had been told that there was a thing they could not perceive, and who had done the one small thing the telling allowed.* — recognition
 - *It was half of all the grammar there is for a person.* — plain weight
+
+### s03e05c01 · *Statement of Use*
+
+Queue #169, no change.
+
+- *She had wanted it very much. That was the thing she knew about that evening, and it was the only thing.* — plain weight
+- *A user less careful would have left it out, and one less honest would have left it in differently.* — distinction
+- *Hiss. The grain of a thing doing nothing in particular, honestly, for sixty seconds.* — dry
