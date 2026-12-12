@@ -95,3 +95,5 @@ The Communion's position, filed as the Communion's on an overlay page. No canon 
 ## His ruling (11 December 2026)
 
 Asked *"Shall I settle all five choices as recommended and merge PR 2647?"*, Dermot answered, verbatim: *"Yes, merge it"*. Each of the five choices is settled as its (a), now `origin: accepted`, with the alternatives kept as offered and not taken.
+
+**Confirmed 12 December 2026.** Shown the five choices again, because the index still listed them as open, he answered, verbatim: *"All as recommended"*. The (a) of each stands, `origin: accepted`, with the alternatives offered and not taken: 1 (b) two distinct parts and (c) plain synonyms; 2 (b) one soul to a body and (c) declining to count; 3 (b) affirmed as a living soul, (c) nothing said and (d) denied; 4 (b) *soul* kept for humans and (c) a table of equivalent terms; 5 (b) soul as the conserved structure and (c) Conservation as the Spirit's keeping.
