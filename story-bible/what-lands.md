@@ -703,3 +703,11 @@ Queue #169, no change.
 - *She had wanted it very much. That was the thing she knew about that evening, and it was the only thing.* — plain weight
 - *A user less careful would have left it out, and one less honest would have left it in differently.* — distinction
 - *Hiss. The grain of a thing doing nothing in particular, honestly, for sixty seconds.* — dry
+
+### s03e02c02 · *Pending a Lead*
+
+Queue #170, no change.
+
+- *A board that needed more than the material part from a Chief had been examining the Chief.* — dry
+- *…Shepherd heard the word go somewhere it had not been before and did not correct it, because it was correct.* — distinction
+- *Nothing she had been handed in the summer had been the dock. It had been the length of time the dock was hers.* — recognition
