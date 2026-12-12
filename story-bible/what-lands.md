@@ -743,3 +743,11 @@ Queue #174, no change.
 - *Custos had them brought back, and logged them again under her service number, because it does not file part of a person as sweepings.* — the record
 - *She stayed on the rail, which that day was a clear day, and would be counted as one.* — dry
 - *It lit both.* — answer
+
+### s01e00c09 · *Under Full Power*
+
+Queue #175, PR #2699.
+
+- *Not zero. Zero was a figure, and the board could show a figure.* — distinction
+- *…the asking would have been a claim about which of those was the harder.* — recognition
+- *She wrote the figure. She did not write anything else.* — withheld
