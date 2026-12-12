@@ -211,6 +211,34 @@ ruled the same day (`intake-2026-09-24.md`).
 - **Tier.** It is allowed at every rung. On the children's rung the context
   glosses the word in the same breath.
 
+## 12. A hero drops the bag
+
+*This is a direction, not a finding from the corpus.* Dermot, 2026-12-12, verbatim:
+*"The heroes who never fumble are the ones nobody believes in - they're written to
+be admired, not recognised. A hero who drops the bag and then works out why is
+someone a reader can actually stand next to."* The rule and its readings are in
+`intake-2026-12-12-heroes-who-fumble.md`.
+
+- **The fumble is the hero's own.** A reading taken a rung too high, a sign walked
+  past, a call made a day early. It is never bad luck dressed as a mistake, and
+  never someone else's error the hero is blamed for.
+- **It is filed, not staged.** The register of §1 holds. The mistake is set down as
+  plainly as anything else in the record, without a sting of music, and the prose
+  does not wince for the reader.
+- **The working-out is the scene.** What the reader stands next to is the hero
+  finding out why: going back over what they read, what they assumed, what they
+  wanted to be true. §9's *Find out why it wasn't* is the same move run the other
+  way. The answer is understanding. It is not an apology speech, and it is not a
+  punishment.
+- **Others may see it first.** A second POV block may see the dropped bag before the
+  hero does. That is §5's withholding put to work, and it is never used to make the
+  hero look foolish.
+- **Not a pratfall, not a quota.** The record does not laugh at the fumble (the tone
+  rule), and it does not ration one per chapter. Across an episode, the reader
+  should have seen the hero wrong at least once and then understood why.
+- **Integrity holds.** A disciplined person who fumbles is not emptied by it, and the
+  mistake is never written as pathology or as a mask slipping.
+
 ---
 
 ## For a drafter, in order of importance
@@ -220,6 +248,7 @@ ruled the same day (`intake-2026-09-24.md`).
 3. Say who someone is by **what they decline**.
 4. Give the theme to the **reader**, never to a character.
 5. **Short, short, long.** End on a plain sentence.
+6. Let the hero **drop the bag**, then show them working out why.
 
 ## The tonal target this serves
 
