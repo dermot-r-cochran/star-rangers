@@ -679,3 +679,11 @@ Queue #166, no change.
 - *He had said so to himself often enough, over the years, that the sentence had stopped sounding like a complaint and had become a description.* — distinction
 - *She struck two and left the first, dated it, and tore him his half.* — withheld
 - *He thought, for the first time, that somebody had been given the means to find out, and that it was not him, and that this was correct.* — plain weight
+
+### s12e01c06 · *The Light Went Round It*
+
+Queue #167, no change.
+
+- *in the absence of manners you do the one thing that is always manners, which is nothing.* — custom
+- *With nothing but a light, they had told apart the one who could answer from the one who could not, and had asked the right one.* — recognition
+- *Above, the amber was where it always was. Went-Round looked at it anyway.* — withheld
