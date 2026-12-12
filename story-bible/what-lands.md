@@ -823,3 +823,11 @@ Queue #184, PR #2711.
 - *Aravena had stopped expecting to stop expecting it.* — dry
 - *It arrives with the measurement's clothes already on.* — distinction
 - *Two years is a long time to be knocked for.* — plain weight
+
+### s04e07c02 · *Struck Late*
+
+Queue #185, no change.
+
+- *Nobody looks twice at a rabbit in a tray.* — dry
+- *The stamp had not gone anywhere. A stamp lives in a drawer at the place it belongs to, and waits for the form to come. It was the form that had gone.* — distinction
+- *He had held the opinion all the same, and had put it in a drawer with a form on top of it.* — recognition
