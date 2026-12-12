@@ -751,3 +751,11 @@ Queue #175, PR #2699.
 - *Not zero. Zero was a figure, and the board could show a figure.* — distinction
 - *…the asking would have been a claim about which of those was the harder.* — recognition
 - *She wrote the figure. She did not write anything else.* — withheld
+
+### s06e01c01 · *First Light, Off the Record*
+
+Queue #176, PR #2700.
+
+- *She had never needed one, which is how baselines fail to get taken.* — dry
+- *It was owed if he was there. If he was not, it had cost her two words.* — answer
+- *She let both be true. She put the kettle on.* — plain weight
