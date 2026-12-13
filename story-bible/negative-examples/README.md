@@ -277,3 +277,13 @@ Adobe Stock, licence unrecorded: eleven of the twelve lore pictures of commit `9
 | `threnos-omega-2026-11-22.jpg` | Threnos-Ω | Adobe Stock, licence unrecorded, and the site’s image data named him as its creator. A ring of blue light round a dark disc: a look the record never gave the universe. | Emblem card (sundial). |
 | `universe-overlap-and-folding-2026-11-22.jpg` | Universe Overlap and Folding; glossary Universe Overlap | Adobe Stock, licence unrecorded, and the site’s image data named him as its creator. A glowing red sphere caged in cyan lines: a universe drawn as a ball. | Emblem card (fold). |
 | `teleportation-limitations-2026-11-25.jpg` | Teleportation Constraints | Adobe Stock, licence unrecorded, credited to Adobe Stock in the image data from 22 November. A tangle of multicoloured light trails: a long-exposure abstract for a page whose first rule is a line of sight. | Replaced on 25 November by the transit bay's inspection port with the lane open through it: `lore/teleportation-sightline-port.jpg`, the third round, generated with no reference image. |
+
+## Against the record, 13 December 2026
+
+Found by the weekly flaw read of 13 December 2026 and edited at Dermot's *"Yes, agreed"* and *"do the two image edits"*. Each fault is a picture that contradicts canon.
+
+| File | Page | What failed | Replaced by |
+|---|---|---|---|
+| `s04e00c01-2026-12-13.jpg` | S04E00C01 | A round port with black space and stars in the hood. The fold-approach watch's compartment *"has no window"* (`s09e07c02.md:17`). | The same frame with the hood plain, the port's box only laid back from a Gemini edit. |
+| `s09e01c05-2026-12-13.jpg` | S09E01C05 | The same port, at the top left. | The same frame with the ceiling plain, the port's box only laid back. |
+| `s08e08c01-2026-12-13.jpg` | S08E08C01 | Weathered timber box hives with dovetailed corners, on a timber stand, with a timber cover. The 17 November ruling gives the Cnoc na mBeach hives one look: pale seamless composite on a grey composite stand. | The same frame with hives, stand and cover in that look, in two edit rounds laid back, then a veil and gloves on the Keeper at Dermot's word. Everything else is the filed frame's pixels. |
