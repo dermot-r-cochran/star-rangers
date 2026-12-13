@@ -1167,3 +1167,11 @@ Queue #227, no change.
 - *Bram carried the lamp and the grey case. Wren carried the names.* — distinction
 - *He lowered it. The room went dark. There was nothing in the room.* — withheld
 - *He went up, and barred the door, and the count was one more.* — custom
+
+### s10e04c01 · *What the Date Is About*
+
+Queue #228, no change.
+
+- *Nothing in the format told them apart. That was what she sat with.* — plain weight
+- *"Every working shift for six weeks. From the deck. Nobody asks us from the deck."* — recognition
+- *She put the day in her own calendar and wrote under it what it was for.* — custom
