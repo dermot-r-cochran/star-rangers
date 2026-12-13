@@ -975,3 +975,11 @@ Queue #203, no change.
 - *Elvira had, in the dream, been pleased. That was the second thing wrong with it.* — plain weight
 - *The marsh had supplied the strangeness. She had supplied the wanting.* — distinction
 - *Information about a dream, offered by the dreamer to the person dreamed of, tends to be an apology, and I have no use for one.* — dry
+
+### s04e06c01 · *Carried*
+
+Queue #204, no change.
+
+- *I do not hold goods I have not paid for.* / *We do not take payment for mass we did not send.* — custom
+- *I put my name under both figures so that neither habitat would have to carry them. I did not know that two of you were carrying them already. I am sorry that I did not ask.* — recognition
+- *She initialled it a fourth time.* — withheld
