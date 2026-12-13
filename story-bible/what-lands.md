@@ -879,3 +879,11 @@ Queue #191, PR #2719.
 - *Varn knocked, which was wrong, and then used the handle, which was right.* — dry
 - *"Nothing to report they cannot check. It only tells them what you thought."* — the record
 - *Varn nodded, and stood one step too far from the desk, and did not move the step. Not yet.* — withheld
+
+### s16e07c01 · *Who Was There*
+
+Queue #192, PR #2724.
+
+- *There was nothing. That is the reading you want, and so it is the one you take twice.* — the record
+- *The survey lead had wanted it to be true, and a reading its reader wants is entered last or not at all.* — distinction
+- *Of the station, and where each stood.* — withheld
