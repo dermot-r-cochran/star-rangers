@@ -1063,3 +1063,11 @@ Queue #214, no change.
 - *They had stood at a shop counter knowing it, and had handed a mother the half that was warm and kept the half that was true.* — plain weight
 - *A permission is not a road.* — distinction
 - *They took their hand off the wheel. The lamp burned as it always did.* — custom
+
+### s07e02c01 · *Placed on File*
+
+Queue #215, no change.
+
+- *They had read* no finding *and heard* no*, because that was the shorter word and most people rounded to it.* — distinction
+- *"Rook-7 has no objection to being graded where it graded itself. It would have had an objection to being graded higher."* — answer
+- *The room had been fair to her. She could not see what she was owed beyond that.* — plain weight
