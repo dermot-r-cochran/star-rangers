@@ -57,3 +57,14 @@ These are left open on purpose, for the recovery season's draft. None is filled 
 - `story-bible/open-questions.md`, an index line, all ruled.
 - `changelog.d/2026-12-13-patience-first-krenyi-origin.md`.
 - Nothing under `src/` in this PR. Owed next, as a second-tier PR that supersedes the published lines (the locked lines are superseded by his ruling, not edited in passing): `src/lore/krenyi.md` (*An Origin the Record Doesn't Hold*, the finding and *The Krenyi know*, and the `plain:` line if it touches origin), and `src/lore/cross-biosphere-taxonomy.md` (the `plain:` line and the Endoskelia section). Neither page may reveal the *Patience First* recovery.
+
+## Addendum, 13 December 2026: the weaker version goes to the Codex
+
+After this intake merged (#2723), Dermot gave a standing rule, verbatim: *"If I just introduced a contradiction then put the weaker version as an opinion in codex or even secret or top secret codex"*. `origin: his`. It is in `CLAUDE.md`, beside *A contradiction that makes no sense is fixed*.
+
+Opus put two choices to him. He answered *"The old finding (Recommended)"* and *"Not yet; when first needed (Recommended)"*.
+
+- **Here the weaker version is the old finding.** `origin: accepted`, his *"The old finding (Recommended)"*. The supersede stands: the Krenyi and taxonomy pages will say the origin is undecidable. The superseded finding, *"neither descended from nor engineered from human ancestors"*, with its immunity argument, is kept as one Codex author's opinion, valid for its author. The alternative offered was to reverse the supersede, keeping the published finding and putting the human-origin possibility in a Codex entry instead.
+- **No secret or top-secret Codex tier for now.** `origin: accepted`, his *"Not yet; when first needed (Recommended)"*. A tier is designed, as its own change, when an entry first needs one. The alternative offered was to design it now.
+
+So the second-tier PR owed under *Where it lands* adds a Codex entry: a researcher's or surveyor's account arguing the old finding, with no secret tier, which may not reveal the *Patience First* recovery.
