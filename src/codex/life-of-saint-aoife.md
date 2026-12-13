@@ -31,6 +31,8 @@ The sick she treated with that well-water in the days following recovered at a r
 
 ### Her Later Years
 
+*In a later hand, after the death this section records: the unnamed continuator of [What Was Carried](/star-rangers/codex/what-was-carried/), whose leaves follow Brother Daire's in every copy.*
+
 She died in the winter of 1241, having refused three offers to enter a formal religious house, tending the well and its petitioners to the end. Her recognition as a saint followed the slow, informal path common to local devotions of the period: no process from any higher authority, no official decree that survives in any archive this community keeps — only a persistence of the title *Saint* in common usage, granted by the townland long before any higher authority troubled itself to confirm or deny it.
 
 Her feast is kept locally on the anniversary of the vision, not of her death — a choice the community made without recorded debate, as though the answer required none.

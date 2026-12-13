@@ -1112,3 +1112,27 @@ Verbatim, in two turns of one conversation: *"Why the Hyperomnium does not need 
 5. **Talk that costs something.** One character finds small talk expensive and speaks in short, exact messages; another learns to read what sits between them. A relationship built on precision rather than charm, and trust that is built and never finished, shown in what each one risks saying.
 
 **Decisions for him** (indexed in `open-questions.md`): which seeds, if any, a season wants, and in whose viewpoint. None is needed before a chapter calls for one.
+
+## An immersion custom for linguists — parked from Sudowrite, ruled 13 December 2026, nothing drafted
+
+From #2792 (ruling 13 in `intake-2026-12-13-open-questions.md`). Dermot's old Sudowrite story bible had a culture of linguists whose central custom was a long immersion: a young linguist lives inside another people's language for a full cycle before being recognised. It is parked here until a chapter needs it. It may become a custom of the Star Rangers' linguists or of one habitat's, not a separate people. Checks before use:
+- *xeno-* names a comparison across peoples, never a class of being;
+- a ranking by translation skill must not slide into ranking minds or peoples;
+- see `src/lore/kiemeic-translation.md`.
+
+`origin: extension` once used. Sudowrite's wording is not used.
+
+## A name and temperament pool for unnamed crew — from Sudowrite, ruled 13 December 2026, nothing drafted
+
+From #2794 (ruling 15 in `intake-2026-12-13-open-questions.md`). The pool is for crew the record leaves unnamed, for example on the *Kalypsis Dawn* or at Eden. It holds names and temperaments only. Sudowrite's ranks and prose are dropped.
+
+- **Jaro Mekk**: helm and navigation; calm in a crisis, clipped at work.
+- **Vesh'kari**: contemplative, patient.
+- **Lira Den'Tal**: soft-spoken, measured.
+- **Kesh-Varu**: technical; methodical, proud of making unusual systems talk.
+- **Nira Sol**: medical; eager, compassionate.
+- **Ral-Vesh** (they): treats every problem as a harmonic equation.
+- **Helion-3**: a made mind; calm and neutral under pressure. It must fit the AI rules: standing is custom, not law.
+- **Siraen Thol**: a doctor; calm, methodical.
+
+Before any name is used, check it against the language-design rules for the person's people (respelling is Fable's), give it no rank from the Sudowrite list, and treat no one as "supporting". Mark the result `origin: extension`.

@@ -544,7 +544,7 @@ The word **Etheric** was carrying three jobs at once — a causal layer, a set o
 ### Plural Absorption
 - **Layer:** Collective Outcome
 - **Definition:** The process by which multiple Partial-Seed Minds merge into a unified plural system.
-- **Role in System:** Forms Telearch Collectives and Plural Concordants.
+- **Role in System:** Forms Telearch Collectives and Universal Authorities.
 - **Key Property:** Identity becomes distributed rather than singular.
 - **Related Terms:** Synarch Mind, Plural Ascendant Kernel
 
