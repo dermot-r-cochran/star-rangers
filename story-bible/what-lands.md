@@ -927,3 +927,11 @@ Queue #197, PR #2732.
 - *A house that sweeps round what it has lost can generally hold a list.* — custom
 - *They did not think she was lying. That would have been easier. They thought she was fifteen.* — plain weight
 - *That morning she had carried a line with nothing at the end of it. Tonight she was carrying one with something missing.* — distinction
+
+### s01e00c06 · *The Time the Study Needs*
+
+Queue #198, PR #2733.
+
+- *Not a trick, then; a trick fills the hole.* — distinction
+- *"I don't have a reason I could write down," she said. "If I give you one I'll be defending it in a year. I would rather not have to."* — withheld
+- *He found, counting it through on the drum, that he had never once heard her try; and that it was not the same thing; and that he had not, before tonight, had any reason to tell the two apart.* — recognition
