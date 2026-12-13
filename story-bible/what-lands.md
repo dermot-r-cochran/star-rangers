@@ -1095,3 +1095,11 @@ Queue #218, PR #2764.
 - *She had read the second sentence as a sentence about when the work began. It had been a sentence about this door.* — recognition
 - *"Departments were never in the count," Tobble said. … "If you want that counted you will have to tell me what unit it comes in."* — dry
 - *She did not know whose question it was. She had begun to think that the not knowing was the reading.* — withheld
+
+### s06e07c01 · *Matters Outstanding*
+
+Queue #219, no change.
+
+- *She had spent most of them assuming the two documents were the same document at different lengths. They were not. One of them knew where it ended.* — distinction
+- *Sixteen years of notes had gone under dates in that column. This was the first of the dates the desk believed.* — the record
+- *The hill changed who said it. It did not change what was said.* — custom
