@@ -919,3 +919,11 @@ Queue #196, PR #2731.
 - *He'd be climbing all those steps to find out whether the book agrees with the book.* — distinction
 - *She would have put it more plainly now: you kept your part, and you said where it stopped.* — answer
 - *And at the bottom of the watch's post there was room.* — withheld
+
+### s13e03c01 · *Said Back*
+
+Queue #197, PR #2732.
+
+- *A house that sweeps round what it has lost can generally hold a list.* — custom
+- *They did not think she was lying. That would have been easier. They thought she was fifteen.* — plain weight
+- *That morning she had carried a line with nothing at the end of it. Tonight she was carrying one with something missing.* — distinction
