@@ -1007,3 +1007,11 @@ Queue #207, PR #2752.
 - *Nothing in the Academy had said that it would arrive in the body like the moment before a laugh.* — plain weight
 - *"Everybody on every car. It's the only one." He glanced at Varn, and then back. "Nobody minds it. It's just where we are."* — recognition
 - *Varn was three doors beyond it before noticing that there had been nothing to decide.* — withheld
+
+### s03e03c02 · *On Assumption*
+
+Queue #208, no change.
+
+- *He had expected to feel it go. He felt the desk under his hand, as before.* — plain weight
+- *The form had no line for what it had cost one of the twenty to keep it true, and he had not written it in the margin.* — the record
+- *She had stood four hours of this log, and she put her initial under four hours.* — answer
