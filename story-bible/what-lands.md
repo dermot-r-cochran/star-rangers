@@ -1055,3 +1055,11 @@ Queue #213, PR #2758.
 - *"I do not sign what I cannot stand behind. I signed the smaller word."* — distinction
 - *You set a sound test and kept no instrument that could fail it.* — the record
 - *The reports had been careful. The responses had been brief. He had taken that, on his first night, for a finding.* — recognition
+
+### s08e05c01 · *No Brighter*
+
+Queue #214, no change.
+
+- *They had stood at a shop counter knowing it, and had handed a mother the half that was warm and kept the half that was true.* — plain weight
+- *A permission is not a road.* — distinction
+- *They took their hand off the wheel. The lamp burned as it always did.* — custom
