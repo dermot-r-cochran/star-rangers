@@ -9,6 +9,8 @@ aliases:
   - "Assessor Sarpong"
 tags: [safety-corps, sssa, eden, certification, founding, charter, history, human]
 description: "A Safety Standards Authority assessor of twenty-six years, absorbed into the Star Rangers by a charter she was not asked about, who chaired the first certification board at Eden and found that the founding transit could not be passed because it could not have failed."
+image: "mette-sarpong.jpg"
+image_alt: "Mette Sarpong, a woman of about fifty-five with light-brown skin and close-cropped grey hair, in a slate-blue band-collared work jacket, kneeling in a plain pale passage and touching a slim instrument to the seal of a round hatch set flush in the floor."
 ---
 
 Mette Sarpong had never, in twenty-six years, been stopped at the first step of the method. At Eden she was, and the finding she wrote there is a leaf and a half.

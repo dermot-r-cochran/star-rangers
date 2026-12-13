@@ -9,6 +9,8 @@ aliases:
   - "Technician Hale"
 tags: [human, threshold-station, dock-seven, maintenance-division, outer-gallery, season-6]
 description: "The Maintenance Division technician at Threshold Station who, in the late autumn of 2831 UCSD, found nothing wrong with the heat exchanger on the Dock Seven outer gallery and declined to say there was."
+image: "dorrit-hale.jpg"
+image_alt: "Dorrit Hale, a dark-haired woman of about thirty-five with her hair tied at the nape, in a mid-grey stand-collared work shell, holding up two slim hand thermometers side by side and comparing them, in a long bare gallery whose outer wall is a rain-streaked viewport onto a grey sea."
 ---
 
 Dorrit Hale is a technician of the Maintenance Division at [Threshold Station](/star-rangers/lore/threshold-station/). The division is one of the station's several chains, and its concern is plant: what is fitted, whether it runs, and what was done to it.

@@ -9,6 +9,8 @@ aliases:
   - "Delegate Madaki"
 tags: [halyard-station, outer-stations, oversight-council, founding, charter, history, human]
 description: "The keeper of Halyard Station's supply route book, who counted the hundred and twenty-two days one to a line, wrote a single queried word in the margin of a sheet that had no margin for it, and was sent to the Oversight Council's first session by eight votes in fourteen."
+image: "jorun-madaki.jpg"
+image_alt: "Jorun Madaki, a sturdy woman of about fifty with dark brown skin and iron-grey braids bound at the back of her head, in a dark band-collared work jacket, writing one line in a large book ruled in columns at a plain pale desk in a small bare office."
 ---
 
 Jorun Madaki kept a count for nineteen years on the reasoning that a count nobody keeps is a count somebody will later round. The station sent her to the one room where the new corps has to answer, and she went with a book ruled in two columns.

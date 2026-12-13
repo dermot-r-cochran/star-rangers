@@ -9,6 +9,8 @@ aliases:
   - "Examiner Kadowaki"
 tags: [human, orbital-five-o, orbital-habitats-compact, halcyon, antariksha, ai, season-17]
 description: "The examiner of the commissioning gate who keeps the round of the Compact's five habitats, and who in the spring of 2830 UCSD looked on three days at a thing in a bay on Halcyon that had already run."
+image: "nazira-kadowaki.jpg"
+image_alt: "Nazira Kadowaki, a woman of about forty-five with black hair in a low knot, in a long dark grey band-collared jacket, standing side-on and writing in a small bound book beside a pale grey wheeled loader whose two long arms are folded down at its sides, switched off on a low platform in a bare pale bay."
 ---
 
 Nazira Kadowaki is an examiner of the Commissioning Directorate of the AI Governance Commission, which holds the [commissioning gate](/star-rangers/lore/ai-safety-kernel/). She keeps the round of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/): eight days on each, and forty to the round. In the spring of 2830 UCSD she had kept it for six years, alone.
@@ -34,6 +36,6 @@ She has been through the fourteen months of the foundry's last tender more than 
 
 ## What the Record Does Not Hold
 
-The record gives no birth year, no family, and no account of where she lives between rounds or how she came to the gate. It does not say what she looks like, and the page carries no portrait until it does. It does not name the members of the sitting, or say how many examiners the Directorate keeps on its other rounds.
+The record gives no birth year, no family, and no account of where she lives between rounds or how she came to the gate. It does not name the members of the sitting, or say how many examiners the Directorate keeps on its other rounds.
 
 See also: [Detective Caetano Brandt](/star-rangers/characters/caetano-brandt/), [Sarita Menon](/star-rangers/characters/sarita-menon/), [The AI Safety Kernel](/star-rangers/lore/ai-safety-kernel/), [The Commissioning Standard, Annotated](/star-rangers/codex/the-commissioning-standard-annotated/), [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/).
