@@ -887,3 +887,11 @@ Queue #192, PR #2724.
 - *There was nothing. That is the reading you want, and so it is the one you take twice.* — the record
 - *The survey lead had wanted it to be true, and a reading its reader wants is entered last or not at all.* — distinction
 - *Of the station, and where each stood.* — withheld
+
+### s15e02c01 · *None Held*
+
+Queue #193, no change.
+
+- *Not asked was not excused. It was not asked.* — distinction
+- *An error with a direction can be corrected for.* — dry
+- *The room had asked her one question this winter, and it had been a question she could answer. She did not expect that of every winter.* — withheld
