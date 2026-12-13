@@ -1,7 +1,9 @@
 # Open questions — the index
 The chapter is drafted at S15E08C01 as a coda episode. Open for him, in the intake's numbering: the slot (1), the title (2), whether the founder is still a character once seated (3), whether the ship's mind keeps the ship's name (7), how Xenon, Lumbarian and Lucene-9000 came to be aboard (8, 9), which members crossed and which office each took (15), Asteria's entry (16), the reading of a member becoming a Mediarch (17), and what ends *proto* (19). The Archive pages owed a revision once it lands are listed in the intake under *Not revised in this PR*.
 
-## Weekly flaw read, S05–S10 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 13 December 2026* — five choices and one proposal OPEN
+## Weekly flaw read, S05–S10 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 13 December 2026* — RULED 13 December 2026, all six as recommended (*"Yes, agreed"*); 1–4 and 6 applied, 5 owed as image work
+
+**RULED 13 December 2026, all six as recommended** (his *"Yes, agreed"*; `origin: accepted`, each with the alternatives listed below). Applied the same day: 1 (a), 2 (a), 3 (a), 4 (a), and 6 (a), worded as proposed. 5 (a) is ruled but owed: the round port is to be edited out of `chapters/s04e00c01.jpg` and `chapters/s09e01c05.jpg`, and the S04 alt clause struck once the picture changes. The owed hive edit below stands as before.
 
 Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus checked each finding against the text. Three single repairs were applied (record, *Applied*). Each item below either has two or more shapes or moves a line that works, so it is his.
 
