@@ -895,3 +895,11 @@ Queue #193, no change.
 - *Not asked was not excused. It was not asked.* — distinction
 - *An error with a direction can be corrected for.* — dry
 - *The room had asked her one question this winter, and it had been a question she could answer. She did not expect that of every winter.* — withheld
+
+### s01e04c02 · *A Receipt for It*
+
+Queue #194, no change.
+
+- *It was the best receipt she had ever been given, and the Board had once sent her a clock.* — dry
+- *"The book's for the clock," Nuala Beirne said, without his having asked. "The receipt's for the book. That goes with the forms."* — the record
+- *Nobody was out there. It was lit.* — custom
