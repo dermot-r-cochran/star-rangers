@@ -6985,7 +6985,7 @@ Drawn, not generated. These are the cards' commands of record. Both entries come
 
 ```powershell
 .\scripts\make-codex-cover.ps1 -TitleLines "THE TETRAHEDRAL","SOUL THEORY" -Category "DOCTRINAL RECORD" -Subtitle "Of the Four Corners" -Institution "Fellowship of Light, contemplative chapters" -Author "A KEEPER OF THE HOUSE" -Stamp "SUPERSEDED" -Motif rules -Accent "#CFAE6E" -Symbol arch -Out src\images\codex\tetrahedral-soul-theory.jpg
-.\scripts\make-codex-cover.ps1 -TitleLines "THE CANDLEWARD","CONGREGATIONS" -Category "CULTURAL RECORD" -Subtitle "The galley watch at the Hesketh yards" -Institution "Fellowship of Light, contemplative chapter" -Author "EDDA LINDHOLM" -Motif rules -Accent "#CFAE6E" -Symbol arch -Out src\images\codex\the-candleward-congregations.jpg
+.\scripts\make-codex-cover.ps1 -TitleLines "THE CANDLEWARD","CONGREGATIONS" -Category "CULTURAL RECORD" -Subtitle "The galley watch at the Hesketh yards" -Institution "Fellowship of Light, contemplative chapter" -Author "GRETA ALMGREN" -Motif rules -Accent "#CFAE6E" -Symbol arch -Out src\images\codex\the-candleward-congregations.jpg
 ```
 
 Each was then tagged and listed with `node scripts/tag-provenance.js <file> --source card --tool "scripts/make-codex-cover.ps1"`.

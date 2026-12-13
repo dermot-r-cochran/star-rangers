@@ -4,16 +4,16 @@ title: "The Candleward Congregations"
 category: "Cultural Record"
 tags: [fellowship-of-light, imperium, contemplative, vigil, thin-places, history, cultural-record]
 description: "A hull fitter's account of how one contemplative house of the Fellowship of Light kept its watch in a station galley for sixty-one years, after the Imperium's monitoring service ruled that a boundary log needed a service credential, and of the night the service came and asked for the books."
-author: "Edda Lindholm, hull fitter and keeper of the watch book at the Hesketh yards"
+author: "Greta Almgren, hull fitter and keeper of the watch book at the Hesketh yards"
 institution: "Fellowship of Light — the galley watch at the Hesketh yards"
 location: "Written at the Hesketh yards, 2634 UCSD; copies held by contemplative houses of the Fellowship of Light"
 image: "the-candleward-congregations.jpg"
-image_alt: "Designed codex title card on a dark navy ground with warm gold accents and a mark of a plain arch: the category line Cultural Record, ruled lines, and the title The Candleward Congregations above the subtitle The galley watch at the Hesketh yards, the line Fellowship of Light, contemplative chapter, and the name Edda Lindholm."
+image_alt: "Designed codex title card on a dark navy ground with warm gold accents and a mark of a plain arch: the category line Cultural Record, ruled lines, and the title The Candleward Congregations above the subtitle The galley watch at the Hesketh yards, the line Fellowship of Light, contemplative chapter, and the name Greta Almgren."
 ---
 
 **THE CANDLEWARD CONGREGATIONS**
 **An account of the galley watch at the Hesketh yards, 2551 to 2612 UCSD**
-**Set down by Edda Lindholm, hull fitter, in 2634 UCSD**
+**Set down by Greta Almgren, hull fitter, in 2634 UCSD**
 
 ---
 

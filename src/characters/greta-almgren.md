@@ -1,7 +1,7 @@
 ---
 layout: character.njk
-title: "Edda Lindholm"
-id: edda-lindholm
+title: "Greta Almgren"
+id: greta-almgren
 species: Human
 role: "Hull fitter and keeper of the watch book, the Hesketh yards"
 status: Historical
@@ -10,7 +10,7 @@ description: "A hull fitter of the Hesketh yards who kept her house's watch book
 known_codex: [the-candleward-congregations]
 ---
 
-Edda Lindholm was a hull fitter at the Hesketh yards, as her mother was before her. The record knows her from one document, which she wrote herself.
+Greta Almgren was a hull fitter at the Hesketh yards, as her mother was before her. The record knows her from one document, which she wrote herself.
 
 ## Known History
 

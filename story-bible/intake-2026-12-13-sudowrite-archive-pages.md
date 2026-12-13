@@ -27,7 +27,7 @@ Each choice below is his to overrule.
 ## #2793, The Candleward Congregations (`src/codex/the-candleward-congregations.md`)
 
 - **The pages leave room.** `src/lore/fellowship-of-light.md` says nothing of the Imperium's years. `src/lore/the-imperium.md` says the Imperium re-established the boundary-monitoring service, recognised expertise only under a service credential, and re-filed what did not fit its categories. The entry's hardship is built from those three facts and adds no ban, arrest or penalty.
-- **Author and place.** Edda Lindholm, a hull fitter at the Hesketh yards, writing in 2634 UCSD. Both names are new. The Archive note says the Archive has not established a boundary zone at the yards. Her character page, `src/characters/edda-lindholm.md`, lands in the same change.
+- **Author and place.** Greta Almgren, a hull fitter at the Hesketh yards, writing in 2634 UCSD. Both names are new. The Archive note says the Archive has not established a boundary zone at the yards. Her character page, `src/characters/greta-almgren.md`, lands in the same change.
 - **"Congregation" is the monitoring service's filing word.** The Fellowship is not a faith and holds no worship ceremony, so the name is made the Imperium's category, which the households then kept.
 - **The devotional rules (6 December 2026).** Nobody comes out of fear, and the author says so. The candleward is a turn on a rota beside a trade. The quiet is circumstance, and the author refuses to have it made a discipline.
 - **"The hidden parishes" is declined in the author's voice.** She says they were not hidden.
