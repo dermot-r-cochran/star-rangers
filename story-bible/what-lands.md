@@ -967,3 +967,11 @@ Queue #202, no change.
 - *He wrote* none shown*, and his handwriting did not change.* — the record
 - *"Rounding down is still rounding." "Yes," said Rook-7. "It is the kind that sounds like discipline."* — dry
 - *"It is so that if anything does come, the people who wanted it are not the only evidence that it did."* — answer
+
+### s01e02c00 · *A Working That Worked*
+
+Queue #203, no change.
+
+- *Elvira had, in the dream, been pleased. That was the second thing wrong with it.* — plain weight
+- *The marsh had supplied the strangeness. She had supplied the wanting.* — distinction
+- *Information about a dream, offered by the dreamer to the person dreamed of, tends to be an apology, and I have no use for one.* — dry
