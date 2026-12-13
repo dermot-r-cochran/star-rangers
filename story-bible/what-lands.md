@@ -1103,3 +1103,11 @@ Queue #219, no change.
 - *She had spent most of them assuming the two documents were the same document at different lengths. They were not. One of them knew where it ended.* — distinction
 - *Sixteen years of notes had gone under dates in that column. This was the first of the dates the desk believed.* — the record
 - *The hill changed who said it. It did not change what was said.* — custom
+
+### s15e06c01 · *None Further*
+
+Queue #220, no change.
+
+- *They stood today over nothing, and they were exactly as accurate as before. For all that time most of the station had read those two as the news.* — recognition
+- *"Did you want to?" / "Yes. That is the reason there is a rule about when."* — answer
+- *Shepherd, / It had the three. I looked. / Kane* — plain weight
