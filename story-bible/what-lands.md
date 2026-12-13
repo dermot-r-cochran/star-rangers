@@ -847,3 +847,11 @@ Queue #187, PR #2714.
 - *They announced themselves every single time, and then they left the place to the party, every single time.* — recognition
 - *Held low so it did not throw anything.* — custom
 - *Nobody answers a question you ask from behind their back.* — answer
+
+### s01e00c10 · *Correction Applied*
+
+Queue #188, PR #2715.
+
+- *a column that had asked the same five things for better than two centuries was not improved by a sixth.* — the record
+- *He had not known until his first inspection here that it was a sentence in a margin. He had assumed it was a fact.* — distinction
+- *It would keep it for a while.* — withheld
