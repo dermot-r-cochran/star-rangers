@@ -991,3 +991,11 @@ Queue #205, PR #2750.
 - *"It means witness." He said it without apology.* — distinction
 - *She says that on the wall it is the witness's record, and she would not like to find she had said something tidier.* — the record
 - *It did not say* tension *anywhere. It said that glass comes back.* — plain weight
+
+### s09e08c01 · *The Same Day*
+
+Queue #206, no change.
+
+- *Varn had thought at the time that it was a sentence about the Corps. It had also been a sentence about a Deputy, with the Deputy left out.* — recognition
+- *"I said the same day. I did not want to find out how much of a day I had meant."* — answer
+- *Somebody had told them. It had taken one shift.* — plain weight
