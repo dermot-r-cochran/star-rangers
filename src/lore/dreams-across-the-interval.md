@@ -24,7 +24,7 @@ Whether such a dream carries *content* or only strangeness is an [archecluster](
 
 ## The Shared-Telearch Condition
 
-The channel runs strongest where one [Telearch](/star-rangers/glossary/telearch/) holds continuity across both membranes, within the same archecluster. This is doctrine restated, not a new power. Continuity is what a Telearch substantially *is*, and its mandate spans multiple Concordants. Two membranes held by one continuity office have their template-fields kept mutually coherent, and coherence is the difference between a channel that carries structure and one that carries hiss. Where the record's clearest dream-adjacency accounts cluster, the working expectation is a shared continuity office behind the pair. Where the offices differ, the accounts thin toward the formless kind even inside one cluster.
+The channel runs strongest where one [Telearch](/star-rangers/glossary/telearch/) holds continuity across both membranes, within the same archecluster. This is doctrine restated, not a new power. Continuity is what a Telearch substantially *is*, and its mandate spans multiple Concordant Zones. Two membranes held by one continuity office have their template-fields kept mutually coherent, and coherence is the difference between a channel that carries structure and one that carries hiss. Where the record's clearest dream-adjacency accounts cluster, the working expectation is a shared continuity office behind the pair. Where the offices differ, the accounts thin toward the formless kind even inside one cluster.
 
 ## What This Is Not
 

@@ -30,7 +30,7 @@ Centuries later, as human infrastructure extends into orbital, cislunar, and lun
 
 The merger is not driven by ambition. It is driven by a practical problem: operators deploying hardware in space need certified safety assessments that their insurers and regulators will recognise across jurisdictions. A unified body is the only workable solution.
 
-The expansion into boundary-proximate environments — where adjacent Concordants produce divergent local physical constants that break standard certification frameworks — defines the organisation's technical identity for the next four centuries.
+The expansion into boundary-proximate environments — where adjacent Concordant Zones produce divergent local physical constants that break standard certification frameworks — defines the organisation's technical identity for the next four centuries.
 
 **Canon facts:**
 - The core methodology — define what failure looks like, test for it, certify those that pass — carries unbroken from 1894 CE (2094 UCSD) to the 2826 UCSD present.

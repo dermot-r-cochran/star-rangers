@@ -23,7 +23,7 @@ Hyperomnium
 → Formwrights  
 → [Archewrights](/star-rangers/lore/archewright/)  
 → Worldwrights  
-→ Universes with Concordant Zones (Concordance)  
+→ Universes with Concordant Zones (the Universal Concordance)  
 → Telearchs  
 → Mediarchs  
 → Celestials  
@@ -35,7 +35,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 
 - **Archewrights** define archetypes and possibility spaces.
 - **Worldwrights** create primary universe sets. The universe is the unit of creation; the Concordant Zone is the unit of consistency within it.
-- **Concordant Zones** (Concordants) are bounded regions within a universe where one internally consistent rule-set holds. They are places, not minds.
+- **Concordant Zones** (one is a *Concordant*) are bounded regions within a universe where one internally consistent rule-set holds. They are places, not minds.
 - **Universal Authorities** (formerly "Concordants" in the governance sense) are the native governance **bodies** of each universe, maintaining CEI and systemic balance. They are not supra-universal, and they are **not a separate tier**: an Authority is the universe's **Council of Harmonarchs** plus a presiding **founder** (its seed mind) or, failing one, a **lead Harmonarch**.
 - **Concordant Principals** (commonly **Harmonarchs** — both canonical, Principal the formal title) are the governing minds of individual Concordant Zones, stewarding each zone's rule-set under the universe's Universal Authority — which is the council they themselves sit in. Every Harmonarch holds two seats: its own zone, and the Council.
 - **Telearchs** coordinate large-scale operational activity inside and across governed systems. They are a Cascade tier, native to no universe — distinct in kind from both Universal Authorities and Concordant Principals, and a parallel branch with the Worldwrights under the Archewrights. See [Who Governs a Universe](/star-rangers/lore/who-governs-a-universe/).
@@ -71,7 +71,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 
 ### Concordant Zones
 - **Layer:** Universe Structure (In-Universe)
-- **Definition:** Bounded regions within a universe where one internally consistent physical and Etheric rule-set holds. *Concordance* is the plural; *Concordant* alone always means the zone.
+- **Definition:** Bounded regions within a universe where one internally consistent physical and Etheric rule-set holds. *Concordant Zones* is the plural, never *Concordants* (ruled 13 Dec 2026). All the zones of one universe together are its *Universal Concordance*, in the same sense as its Universal Authority. *Concordant* alone always means one zone.
 - **Synonyms, by register (settled 2026-07-28):** **Coherent cosmic region** — the Survey Corps' plain-language gloss, for first mention and cross-species records; exact, and clumsy in running prose. **Megaexpanse** — popular, non-specialist, and imprecise: it names the scale and drops the internal consistency, which is the whole content of the term. Both are legitimate in the mouths of the people who use them; neither replaces *Concordant Zone*, and the Archive's own voice uses the canonical term.
 - **Notes:** Places, not minds. A Concordant Zone exists only inside a universe a Worldwright made.
 
@@ -187,7 +187,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 - **Definition:** The native governance **body** of a universe as a whole — its Concordant Principals in council, plus a presiding seat — regulating CEI, entropy behavior, and continuity constraints. **Not an "intelligence" or a mind:** the Principals who constitute it are minds, and the body they constitute is not a larger one. Earlier definitions read "the native governance intelligence," which is the singular-mind reading this term's own migration row retires (phrasing corrected 2026-07-28).
 - **Composition (settled 2026-07-26):** A **body**, not a separate mind installed above the zones — the **Council of Harmonarchs** (every Concordant Principal in the universe, sitting together) plus a presiding seat held by the universe's **founder**, its originating **seed mind** where the universe was noögenically seeded. Where there is no founder, the Council seats a **lead Harmonarch** from among its own members. Same office; different occupant.
 - **Notes:** This resolves the "singular or plural mind" phrasing in earlier records — both describe one institution. A Consensus Field is *how the Council decides*; a founder is *who presides while it does*. A plural formation descended from a seed mind (a Synarch Mind among them) occupies the presiding seat as one member, not as a second council. Formerly recorded as "Concordants" in the governance sense — that usage is deprecated. Universal Authorities are not supra-universal: their writ ends at their own universe's edge.
-- **Consequence:** An Authority cannot predate its universe's zones. No Concordants → no Harmonarchs → no Council → no Authority, which is precisely what makes a Noögenic Protouniverse *proto*: **a founder without a Council is not an Authority.**
+- **Consequence:** An Authority cannot predate its universe's zones. No Concordant Zones → no Harmonarchs → no Council → no Authority, which is precisely what makes a Noögenic Protouniverse *proto*: **a founder without a Council is not an Authority.**
 - **On "answer to":** Principals answer to their universe's Authority, and that Authority is the body they sit in — subordination to a council, not to a superior being. The Council's writ is universe-wide where a Principal's ends at its zone boundary, and a Harmonarch outvoted in council is bound by the decision inside its own zone regardless.
 
 ### Council of Harmonarchs

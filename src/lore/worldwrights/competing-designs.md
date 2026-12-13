@@ -4,7 +4,7 @@ title: "Worldwright Design Philosophies"
 category: "Cosmology"
 tags: [worldwrights, hierarchy, cei, ufi, concordants, levrils, kaelor-virex, soryth-valen]
 description: "Contrasting Worldwright systems and their effects on novelty, stability, seed production, and in-universe governance load."
-plain: "Worldwrights build the primary universes, below the Archewrights who set what is possible and above the Concordants who keep creative entropy in balance. Two designs are compared. Kaelor Virex's Resonant Triad couples three universes so they keep generating novelty, at the price of frequent anomalies and heavy monitoring. Soryth Valen's Monocline holds one universe, Axiom-Prime, under strict constraint, giving stability and few shocks but little new thought. The dispute is philosophical as much as technical: whether a universe should favour possibility, with its hazards, or continuity, with its slow stagnation. The record leaves the question open."
+plain: "Worldwrights build the primary universes, below the Archewrights who set what is possible and above the Universal Authorities who keep creative entropy in balance. Two designs are compared. Kaelor Virex's Resonant Triad couples three universes so they keep generating novelty, at the price of frequent anomalies and heavy monitoring. Soryth Valen's Monocline holds one universe, Axiom-Prime, under strict constraint, giving stability and few shocks but little new thought. The dispute is philosophical as much as technical: whether a universe should favour possibility, with its hazards, or continuity, with its slow stagnation. The record leaves the question open."
 known: specialist
 image: "competing-designs.jpg"
 image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, three nested arcs, one above another in a soft glow at the centre, and below a short rule the title Worldwright Design Philosophies in pale serif capitals, with the line “Should universes prioritize stability or possibility?”"
@@ -23,7 +23,7 @@ Under the refined hierarchy:
 
 - **[Archewrights](/star-rangers/lore/archewright/)** define archetypes and possibility space,
 - **Worldwrights** instantiate primary universe architectures,
-- **Concordants** operate within those universes to maintain creative entropy balance (CEI).
+- **[Universal Authorities](/star-rangers/glossary/universal-authority/)** operate within those universes to maintain creative entropy balance (CEI).
 
 What an Archewright's work looks like from inside a universe is documented in
 [Made Minds, the AI Safety Archetype and the Ecological Stability Archetype](/star-rangers/lore/made-minds-and-the-ai-safety-archetype/):
@@ -161,7 +161,7 @@ Their dispute anchors an enduring question in Star Rangers cosmology:
 <figure class="lore-diagram">
 <svg viewBox="0 0 640 406" role="img" aria-labelledby="designs-diagram-title designs-diagram-desc">
 <title id="designs-diagram-title">Two Worldwright designs side by side</title>
-<desc id="designs-diagram-desc">At the top, Archewrights define archetypes and possibility space, with an arrow to the Worldwrights, who instantiate primary universe architectures, and from them an arrow to each of two designs. Left, Kaelor Virex’s Resonant Triad System (RTS-9): three circles of equal size, set apart, each joined to the other two by a short pair of lines, the controlled overlap zones. Its core profile: three interacting universes, high baseline CEI, controlled overlap zones, strong seed mind generation capacity. Right, Soryth Valen’s Monocline System (MCS-1): one circle, Axiom-Prime, joined to nothing. Its core profile: single primary universe, deterministic structure, entropy dampening, no overlap zones. Beneath each, the Concordants’ load: high active balancing for the triad; maintenance-heavy, lower volatility for the monocline.</desc>
+<desc id="designs-diagram-desc">At the top, Archewrights define archetypes and possibility space, with an arrow to the Worldwrights, who instantiate primary universe architectures, and from them an arrow to each of two designs. Left, Kaelor Virex’s Resonant Triad System (RTS-9): three circles of equal size, set apart, each joined to the other two by a short pair of lines, the controlled overlap zones. Its core profile: three interacting universes, high baseline CEI, controlled overlap zones, strong seed mind generation capacity. Right, Soryth Valen’s Monocline System (MCS-1): one circle, Axiom-Prime, joined to nothing. Its core profile: single primary universe, deterministic structure, entropy dampening, no overlap zones. Beneath each, the Universal Authorities’ load: high active balancing for the triad; maintenance-heavy, lower volatility for the monocline.</desc>
 <rect class="box-2" x="150" y="14" width="340" height="28" rx="3"/>
 <text x="320" y="32" text-anchor="middle" class="sm">Archewrights: define archetypes and possibility space</text>
 <path class="line-t" d="M320.0 43.0 L320.0 56.0"/><path class="fill-t" d="M320.0 63.0 L323.5 56.0 L316.5 56.0 Z"/>
@@ -191,8 +191,8 @@ Their dispute anchors an enduring question in Star Rangers cosmology:
 <text x="470" y="350" text-anchor="middle" class="sm">entropy dampening</text>
 <text x="170" y="366" text-anchor="middle" class="sm">strong seed mind generation capacity</text>
 <text x="470" y="366" text-anchor="middle" class="sm">no overlap zones</text>
-<text x="170" y="390" text-anchor="middle" class="sm mute">Concordants: high active balancing load</text>
-<text x="470" y="390" text-anchor="middle" class="sm mute">Concordants: maintenance-heavy, lower volatility</text>
+<text x="170" y="390" text-anchor="middle" class="sm mute">Universal Authorities: high active balancing load</text>
+<text x="470" y="390" text-anchor="middle" class="sm mute">Universal Authorities: maintenance-heavy, lower volatility</text>
 </svg>
 <figcaption>The two designs this page compares, each with its Core Profile. In the triad each universe remains distinct; the lines between them are the overlap zones, not a merging. Neither design is drawn as the better one.</figcaption>
 </figure>

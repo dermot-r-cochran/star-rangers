@@ -17,15 +17,15 @@ image_alt: "Designed codex title card in the house navy palette, with bone-colou
 
 ## 1. The observation
 
-The record's comparison of its physics with the real universe's states that carbon-based life still dominates, "because Worldwrights optimise Concordants for chemical stability" ([Physics Comparison](/star-rangers/lore/physics-comparison/), *Matter and Biology*). The observation is sound as far as this unit's data go. The Concordants it has data for are stable enough for chemistry, and in most of them chemistry has gone on to biology, by the [several unrelated routes](/star-rangers/lore/what-a-life-is-built-from/) the survey has filed.
+The record's comparison of its physics with the real universe's states that carbon-based life still dominates, "because Worldwrights optimise Concordant Zones for chemical stability" ([Physics Comparison](/star-rangers/lore/physics-comparison/), *Matter and Biology*). The observation is sound as far as this unit's data go. The Concordant Zones it has data for are stable enough for chemistry, and in most of them chemistry has gone on to biology, by the [several unrelated routes](/star-rangers/lore/what-a-life-is-built-from/) the survey has filed.
 
 The question this paper asks is whether the observation is evidence for the explanation attached to it.
 
 ## 2. The selection effect
 
-Every Concordant that has been measured was measured by someone standing in one. A survey party, an instrument and an archive all require a region stable enough for matter to hold together, for instruments to keep their calibration and for people to live long enough to read them. The sample of Concordants anyone has measured is therefore the sample of Concordants that could hold their measurers. Boundary zones are measured too, and their instability is filed at length, but they are measured from inside stable regions, by parties who came from one and go back to one.
+Every Concordant that has been measured was measured by someone standing in one. A survey party, an instrument and an archive all require a region stable enough for matter to hold together, for instruments to keep their calibration and for people to live long enough to read them. The sample of Concordant Zones anyone has measured is therefore the sample of Concordant Zones that could hold their measurers. Boundary zones are measured too, and their instability is filed at length, but they are measured from inside stable regions, by parties who came from one and go back to one.
 
-A sample drawn that way would show stability whatever the population of Concordants was like. If most possible regions were unstable, the measured ones would still be stable, because the unstable ones hold no one to measure them. The physicist Robert Dicke made this argument about the age of the universe in 1961 CE (2161 UCSD), and Brandon Carter gave it its general form in 1974 CE (2174 UCSD): what we can observe is restricted by the conditions necessary for our presence as observers. Applied here, the stability of measured Concordants is a fact about the sample before it is a fact about the population, and a fact about the sample needs no one to have chosen it.
+A sample drawn that way would show stability whatever the population of Concordant Zones was like. If most possible regions were unstable, the measured ones would still be stable, because the unstable ones hold no one to measure them. The physicist Robert Dicke made this argument about the age of the universe in 1961 CE (2161 UCSD), and Brandon Carter gave it its general form in 1974 CE (2174 UCSD): what we can observe is restricted by the conditions necessary for our presence as observers. Applied here, the stability of measured Concordant Zones is a fact about the sample before it is a fact about the population, and a fact about the sample needs no one to have chosen it.
 
 ## 3. The measurement that would tell them apart
 
@@ -39,7 +39,7 @@ So the measurement is this: express each surveyed Concordant's stability as a ma
 
 ## 4. What this paper cannot settle
 
-**Selection explains the sample, not the population.** Even if every measured Concordant sits near the threshold, that would say why the regions we see are stable. It would not say why there are Concordants at all, or why the population includes any stable enough to hold anyone. This paper has nothing to say about that, and the record's own file on intent says the same in fewer words: *insufficient basis for any finding*.
+**Selection explains the sample, not the population.** Even if every measured Concordant sits near the threshold, that would say why the regions we see are stable. It would not say why there are Concordant Zones at all, or why the population includes any stable enough to hold anyone. This paper has nothing to say about that, and the record's own file on intent says the same in fewer words: *insufficient basis for any finding*.
 
 **Selection and design are not rivals.** A sample shaped by selection may also have been shaped by a selector. Showing that one observation does not require design is not showing that there was none. The Institute's position on dragons has been criticised for treating a successful compression as a completed debunking, and the criticism is fair. This paper does not make that step. It shows that one observation offered for the design account does not need the design account, and it stops there.
 

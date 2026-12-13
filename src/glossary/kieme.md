@@ -59,7 +59,7 @@ What survives translation is the striking part. The names agree about almost not
 **Key constraints:**
 - No direct dialogue with time-bound entities.
 - No selective intervention at the Material layer.
-- Only inferable through invariants that persist across all [Concordants](/star-rangers/glossary/concordant/).
+- Only inferable through invariants that persist across all [Concordant Zones](/star-rangers/glossary/concordant/).
 
 Kieme is also credited with one contested law, argued at length in the Survey Archive's own doctrinal record rather than settled here: [the Cosmic Limitation on Evil](/star-rangers/codex/cosmic-limitation-on-evil/), which holds that every entity existing in service of evil dissolves and fades once it no longer serves a higher purpose. Where Kieme's other constraints are inferred purely from the absence of a documented counterexample, this one is treated as *designed*: a deliberate act, not a passive boundary condition. That is exactly what keeps it contested rather than settled.
 

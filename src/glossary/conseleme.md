@@ -29,6 +29,6 @@ Worth noting where the marker stops. [Hyperomnium](/star-rangers/glossary/hypero
 **Key constraints:**
 - No direct dialogue with time-bound entities.
 - No selective intervention.
-- Only inferable through invariants that persist across all [Concordants](/star-rangers/glossary/concordant/).
+- Only inferable through invariants that persist across all [Concordant Zones](/star-rangers/glossary/concordant/).
 
 **Example:** No record exists of Conseleme addressing a crisis, negotiating with a [Worldwright](/star-rangers/glossary/worldwright/), or expressing intent. What can be inferred is only the invariant: every Concordant, regardless of local physical law, obeys the same handful of nonlocal constraints. That silent consistency, never a message and always a pattern, is the only evidence Conseleme leaves.

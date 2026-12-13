@@ -18,7 +18,7 @@ The five do not all reach equally far. Layers 1 and 2 are multiverse-wide — ne
 
 Multiverse-wide is not the same as uniform, and Layer 2 is where that distinction bites. The Conceptual layer divides into **conceptual realms**: each [Metawright](/star-rangers/lore/cosmic-cascade/) holds one, and settles within it its own system of mathematical axioms and foundations — bounded by the existence constraints Conseleme sets, but not determined by them. Conseleme fixes what any mathematics must satisfy; a Metawright settles which mathematics there is. Two universes authored beneath different Metawrights therefore do not merely run on different physical law. They differ in what can be proved.
 
-The consequence for the Survey Archive is unglamorous and daily, and it has three settings rather than two. A Layer 1 invariant may be quoted as universal. A Layer 2 invariant may be quoted only as far as its own conceptual realm extends — further than one universe, and a great deal less than everywhere. A Layer 3 or lower invariant may not be quoted past this universe's boundary at all, however many Concordants agree.
+The consequence for the Survey Archive is unglamorous and daily, and it has three settings rather than two. A Layer 1 invariant may be quoted as universal. A Layer 2 invariant may be quoted only as far as its own conceptual realm extends — further than one universe, and a great deal less than everywhere. A Layer 3 or lower invariant may not be quoted past this universe's boundary at all, however many Concordant Zones agree.
 
 ## Layer 1 — Spiritual
 
@@ -32,7 +32,7 @@ Provides existence boundary conditions for all lower expressions.
 - No dialogue, intention, or intervention semantics.
 
 ### Observable Effects
-- Only inferred through invariants that persist across all [Concordants](/star-rangers/glossary/concordant/).
+- Only inferred through invariants that persist across all [Concordant Zones](/star-rangers/glossary/concordant/).
 
 ### Translation (devotional)
 

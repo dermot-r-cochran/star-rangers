@@ -20,6 +20,6 @@ image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosm
 
 It is an origin-level constraint condition: the structural ceiling from which all lower tiers ultimately derive their authority. It is not a character, a will, or a moral position.
 
-Hyperomnium does not communicate with time-bound entities. It is only inferable through downstream invariants, the patterns that remain consistent across all [Concordants](/star-rangers/glossary/concordant/), regardless of local variation.
+Hyperomnium does not communicate with time-bound entities. It is only inferable through downstream invariants, the patterns that remain consistent across all [Concordant Zones](/star-rangers/glossary/concordant/), regardless of local variation.
 
 **Example:** No account exists of Hyperomnium acting, speaking, or intervening anywhere. What every Concordant shares, however different their local physics or [Etheric](/star-rangers/glossary/etheric/) conditions are, is treated as the closest thing to observable evidence of Hyperomnium's constraint.

@@ -40,7 +40,7 @@ The Undercover Pets working files include a specimen that the record, as of this
 
 An audio recording in this Archive's own stock — [the transcript is filed](/star-rangers/codex/hall-of-quiet-instruments-dialogue/) — recovered with speaker tags reconstructed from voiceprint, a location given only as "Hall of Quiet Instruments" that no station manifest has yet confirmed, and an attribution — to this desk — with a match confidence listed as *provisional*. It was filed anyway, on the doctrine that a provisional record is still a record. I include it here for the sake of the part I can add: the Archive's own rules do not permit the subject of a provisional attribution to be the one who confirms it, and I decline to be the first exception. So the mark is **provisional**, it is about me, and it stays exactly as filed. If that strikes the reader as an archivist protecting a mystery about their own desk, I can only answer that the alternative is an archivist certifying one, which is worse.
 
-## The number of Concordants — unverifiable
+## The number of Concordant Zones — unverifiable
 
 The [glossary states the position](/star-rangers/glossary/concordant/) more carefully than I can improve on: the design account on file gives an answer, and the Archive still cannot, because no instrument can reach the question. This is the strangest genus on the list — an **unverifiable** absence, where the gap is not in the record but in the reachable universe. The honest filing is both halves together: the account, and the statement that nothing can audit it. I keep it on this list as a standing reminder that verification has an edge, and that pretending otherwise would be the least archival thing this desk could do.
 

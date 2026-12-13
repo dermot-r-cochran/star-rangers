@@ -30,7 +30,7 @@ What the pair demonstrates is the claim the lore entry makes and cannot otherwis
 
 ## Known History
 
-- Signature logged at a small number of boundary-integrity events across at least two [Concordants](/star-rangers/glossary/concordant/), identified retroactively in each case from anomaly registers rather than at the time.
+- Signature logged at a small number of boundary-integrity events across at least two [Concordant Zones](/star-rangers/glossary/concordant/), identified retroactively in each case from anomaly registers rather than at the time.
 - Never recorded speaking, signalling, or acknowledging a Material-layer presence. No account exists of it responding to anything a person did.
 - Never recorded selecting or mentoring a Champion. Constraint-literacy mentorship is a permitted Levril function; there is no evidence this one has ever performed it.
 - Withdraws on completion rather than on the event ending — in two logs the flat trace ends while the incident is still in progress, which the Archive reads as the permitted task being finished rather than the emergency being over.

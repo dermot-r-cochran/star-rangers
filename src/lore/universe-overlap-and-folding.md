@@ -19,7 +19,7 @@ Worldwrights create primary universes only. Secondary and subsequent universes a
 ## Primary and Derived Universes
 
 ### Definition
-A **primary universe** is created directly by a Worldwright and contains one or more [Concordants](/star-rangers/glossary/concordant/).
+A **primary universe** is created directly by a Worldwright and contains one or more [Concordant Zones](/star-rangers/glossary/concordant/).
 
 A **secondary universe** (and all subsequent derived universes) arises from the interaction of two or more primary universes through overlap or folding. Secondary universes are not independently authored by a Worldwright.
 
@@ -27,7 +27,7 @@ A **secondary universe** (and all subsequent derived universes) arises from the 
 - Only primary universes possess a Worldwright.
 - Derived universes do not receive a new Worldwright assignment.
 - Derived universes are structurally subordinate: their physics is a function of their source primaries' [Concordant](/star-rangers/glossary/concordant/) constraints.
-- A derived universe that becomes stable enough to support [Concordants](/star-rangers/glossary/concordant/) does so under inherited, not original, Worldwright authority.
+- A derived universe that becomes stable enough to support [Concordant Zones](/star-rangers/glossary/concordant/) does so under inherited, not original, Worldwright authority.
 
 ### Noögenic descent is a different axis
 

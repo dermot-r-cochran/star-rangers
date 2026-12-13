@@ -48,7 +48,7 @@ anything.
 
 **This is exactly what the Five Layers call the Spiritual layer** — "origin
 condition, no agency; only inferred through invariants persisting across all
-Concordants". An invariant holding in every Concordant, in every era, that no
+Concordant Zones". An invariant holding in every Concordant, in every era, that no
 tier authored and none can alter, is that description word for word. Which also
 explains how anyone in the setting could come to suspect it: not by being told,
 but by noticing it never fails anywhere.
