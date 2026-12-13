@@ -863,3 +863,11 @@ Queue #189, PR #2716.
 - *He had the watch enter it as a figure and not as a word.* — the record
 - *It was the kind of name a watch gives a thing on a long night and then cannot take back.* — custom
 - *He noted that he had no procedure for telling whether it mattered, and that the absence of one was not evidence either way, and that both sentences were correctly formed.* — dry
+
+### s01e01c03 · *The Character of the Light*
+
+Queue #190, PR #2717.
+
+- *Eleven years was not a depth. It was a floor.* — distinction
+- *"Everyone writes that down," she said. "It's a maintenance record. That's the whole job." Then, after a pause that was not quite hesitation: "Nobody's ever asked for it."* — the record
+- *"A light you only put on when you know someone's out there isn't a light. It's a favour."* — custom
