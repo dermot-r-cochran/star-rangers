@@ -999,3 +999,11 @@ Queue #206, no change.
 - *Varn had thought at the time that it was a sentence about the Corps. It had also been a sentence about a Deputy, with the Deputy left out.* — recognition
 - *"I said the same day. I did not want to find out how much of a day I had meant."* — answer
 - *Somebody had told them. It had taken one shift.* — plain weight
+
+### s09e07c02 · *The Light Way Round*
+
+Queue #207, PR #2752.
+
+- *Nothing in the Academy had said that it would arrive in the body like the moment before a laugh.* — plain weight
+- *"Everybody on every car. It's the only one." He glanced at Varn, and then back. "Nobody minds it. It's just where we are."* — recognition
+- *Varn was three doors beyond it before noticing that there had been nothing to decide.* — withheld
