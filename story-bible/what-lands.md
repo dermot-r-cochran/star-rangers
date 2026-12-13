@@ -943,3 +943,11 @@ Queue #199, PR #2735.
 - *Once is an animal. Twice is a coincidence you are allowed to note.* — distinction
 - *Six days. She had not known that a rabbit could be tired from sitting still.* — plain weight
 - *A cover is never in danger from an enemy, who wants a particular answer and will find it whether or not it is there.* — dry
+
+### s13e02c02 · *Always There*
+
+Queue #200, PR #2741.
+
+- *The Abbess, who had come out with the book, which was not the Accounting, waited.* — dry
+- *The court said the door was new and the one in it had no name. The book said the door was always there and the one in it was Orrin.* — distinction
+- *She did not pick one. She was learning not to.* — answer
