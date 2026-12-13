@@ -15,7 +15,7 @@ When witnesses say a dragon changed fate, the archives ask a colder question fir
 
 The Cosmic Cascade is the fixed ordering of causal authority in the Grand Ensemble Multiverse. It is ontological, not political. Causality resolves from higher tier to lower tier and does not reverse.
 
-> Hyperomnium → Kieme → Conseleme → Metawrights → Formwrights → Archewrights → Worldwrights → Universes with Concordants (Concordance) → Telearchs → Mediarchs → Celestials (Frenar) → [Levrils](/star-rangers/lore/levrils/) → Champions / Heroes
+> Hyperomnium → Kieme → Conseleme → Metawrights → Formwrights → Archewrights → Worldwrights → Universes with Concordant Zones (the Universal Concordance) → Telearchs → Mediarchs → Celestials (Frenar) → [Levrils](/star-rangers/lore/levrils/) → Champions / Heroes
 
 ## Global Invariants
 
@@ -26,7 +26,7 @@ The Cosmic Cascade is the fixed ordering of causal authority in the Grand Ensemb
 - Dragons are low-ranking Levrils.
 - Only primary universes possess Worldwrights.
 - **The Cascade is invariant; the structure of a universe is a formtype.** The tiers, their order and their obligations are the same above every universe in every formcluster. The shape a universe takes inside, Concordant Zones kept by Principals who sit in council under one presiding seat, is a Formwright's [formtype](/star-rangers/glossary/formtype/) and holds across its formcluster. See [Who Governs a Universe](/star-rangers/lore/who-governs-a-universe/#the-shape-is-a-formtype-the-cascade-is-not).
-- Concordance is the plural form of Concordant.
+- The plural of Concordant is Concordant Zones. All the zones of one universe together are its Universal Concordance, in the same sense as its Universal Authority.
 - Champions/Heroes are sentient material beings (organic or artificial) chosen by Levrils or by Celestials. Levrils have Champions, never avatars; Celestials may have either. Champions are not superheroes, whoever chose them: being chosen confers no power, protection or standing.
 - **Past, present and future are not three regions of one uniform thing.** The **future is open** in the quantum sense: many possible continuations, genuinely branching, none of them yet actual. Those possibilities **resolve at the present moment**. Behind that moment the **past is static**: one settled sequence, admitting no revision. What changes about the past is how it is remembered, interpreted and understood, and that changes in the present, because the present is where everything changes.
 - **No time travel, in any register.** Nothing in the Cascade, the Common Manifold, the fold channels or the Grand Ensemble permits a journey to another time. It follows from the invariant above rather than being an additional rule: there is nothing behind the present to alter, and nothing ahead of it yet actual to visit. See [Past, Present, and Future](/star-rangers/lore/past-present-and-future/).
@@ -95,7 +95,7 @@ Many traditions hold that **Kieme** may elect to translate the essence of a pers
 
 The spine above reads as a single chain, and for most tiers it is one. Two places in the structure are matrixed rather than linear:
 
-- **Worldwrights and Telearchs are parallel branches under the Archewrights** — the creation branch and the continuity branch respectively. Both are created and defined by the Archewrights as peer functions, deliberately not subordinated to one another. The spine lists the Telearchs after "Universes with Concordants" because that is their theatre of operation, not their line of descent: a Telearch does not derive from a Worldwright, nor a Worldwright from a Telearch.
+- **Worldwrights and Telearchs are parallel branches under the Archewrights** — the creation branch and the continuity branch respectively. Both are created and defined by the Archewrights as peer functions, deliberately not subordinated to one another. The spine lists the Telearchs after "Universes with Concordant Zones" because that is their theatre of operation, not their line of descent: a Telearch does not derive from a Worldwright, nor a Worldwright from a Telearch.
 - **The Mediarchs are co-created** (brought into being jointly by both branches of the matrix rather than defined by a single parent tier), and they stand under both the [Telearchs](/star-rangers/glossary/telearch/) and the [Concordant Principals](/star-rangers/glossary/concordant-principal/). Day-to-day operation of a force within a zone runs with the zone's Principal. Continuity of that force across zones and universes runs up the Telearch line. Where the two obligations conflict, continuity prevails, consistent with the standing Telearch constraint that continuity outranks local preference.
 
 Neither exception weakens the one-way flow of causality. They describe how the layers derive and to whom they are obligated, not which direction causality resolves.
@@ -107,7 +107,7 @@ Neither exception weakens the one-way flow of causality. They describe how the l
 <figure class="lore-diagram">
 <svg viewBox="0 0 640 540" role="img" aria-labelledby="cascade-diagram-title cascade-diagram-desc">
 <title id="cascade-diagram-title">The Cosmic Cascade: the spine and its two matrix exceptions</title>
-<desc id="cascade-diagram-desc">Boxes in rows from top to bottom, with arrows pointing down only. Hyperomnium, Kieme and Conseleme form the Upper Structure; a dashed line under Conseleme marks where number begins. Metawrights, Formwrights and Archewrights form the Design Structure. Under the Archewrights the chain splits into two peer boxes with no arrow between them: Worldwrights, the creation branch, and Telearchs, the continuity branch. Under the Worldwrights are the Universes with Concordants, with the Concordant Principals inside. The Mediarchs take one arrow from the Telearchs and one from the Universes with Concordants: co-created, they stand under both. Below them, in a single line, the Celestials (Frenar), the Levrils and the Champions / Heroes; only the Celestials and Levrils are graded within. A bracket on the right gives the three registers of time: eternal outright from the Upper Structure to the Archewrights, conceptual time from the Worldwrights and Telearchs to the Mediarchs, and Material time from the Celestials down.</desc>
+<desc id="cascade-diagram-desc">Boxes in rows from top to bottom, with arrows pointing down only. Hyperomnium, Kieme and Conseleme form the Upper Structure; a dashed line under Conseleme marks where number begins. Metawrights, Formwrights and Archewrights form the Design Structure. Under the Archewrights the chain splits into two peer boxes with no arrow between them: Worldwrights, the creation branch, and Telearchs, the continuity branch. Under the Worldwrights are the Universes with Concordant Zones, with the Concordant Principals inside. The Mediarchs take one arrow from the Telearchs and one from the Universes with Concordant Zones: co-created, they stand under both. Below them, in a single line, the Celestials (Frenar), the Levrils and the Champions / Heroes; only the Celestials and Levrils are graded within. A bracket on the right gives the three registers of time: eternal outright from the Upper Structure to the Archewrights, conceptual time from the Worldwrights and Telearchs to the Mediarchs, and Material time from the Celestials down.</desc>
 <rect class="box-2" x="215" y="30" width="170" height="26" rx="3"/>
 <text x="300" y="47.5" text-anchor="middle">Hyperomnium</text>
 <rect class="box-2" x="215" y="68" width="170" height="26" rx="3"/>
@@ -136,7 +136,7 @@ Neither exception weakens the one-way flow of causality. They describe how the l
 <path class="line-t" d="M280.0 247.0 L226.7 263.0"/><path class="fill-t" d="M220.0 265.0 L227.7 266.3 L225.7 259.6 Z"/>
 <path class="line-t" d="M320.0 247.0 L388.2 263.4"/><path class="fill-t" d="M395.0 265.0 L389.0 260.0 L387.4 266.8 Z"/>
 <rect class="box-1" x="130" y="318" width="180" height="36" rx="3"/>
-<text x="220" y="333" text-anchor="middle">Universes with Concordants</text>
+<text x="220" y="333" text-anchor="middle">Universes with Concordant Zones</text>
 <text x="220" y="347" text-anchor="middle" class="sm mute">Concordant Principals inside</text>
 <path class="line-t" d="M220.0 303.0 L220.0 310.0"/><path class="fill-t" d="M220.0 317.0 L223.5 310.0 L216.5 310.0 Z"/>
 <rect class="box-1" x="215" y="380" width="170" height="26" rx="3"/>
@@ -205,17 +205,17 @@ Archetypal patterns enter the Etheric as rule templates, then become physical ad
 - Archetypal interference events during high-coherence stress.
 - Recurring pattern classes across distinct civilizations, the record's best-documented instance being the [AI Safety Archetype](/star-rangers/lore/made-minds-and-the-ai-safety-archetype/), the constraint-shape for made minds that unrelated cultures keep arriving at without contact.
 
-## Worldwrights and Concordant / Concordance
+## Worldwrights and Concordant Zones
 
 ### Definition
-Worldwrights create primary universes. Within each universe, the coherence zones are called Concordants, with Concordance as the plural. The universe is the unit of creation, the zone the unit of consistency. See [Who Governs a Universe](/star-rangers/lore/who-governs-a-universe/) for this distinction and for how zone-level, universe-level, and cross-universe authority differ.
+Worldwrights create primary universes. Within each universe, the coherence zones are called Concordant Zones (one is a Concordant), and all of them together are the universe's Universal Concordance. The universe is the unit of creation, the zone the unit of consistency. See [Who Governs a Universe](/star-rangers/lore/who-governs-a-universe/) for this distinction and for how zone-level, universe-level, and cross-universe authority differ.
 
 ### Mechanism
 A Concordant enforces a bounded physics+Etheric rule set with measurable edge behavior.
 
 ### Constraints
 - Worldwright authority exists only in primary universes.
-- Adjacent Concordants can differ. Boundary zones cannot be made globally uniform by local technology.
+- Adjacent Concordant Zones can differ. Boundary zones cannot be made globally uniform by local technology.
 
 ### Observable Effects on Time-Bound Entities
 - Instrument disagreement without device failure.
@@ -227,7 +227,7 @@ A Concordant enforces a bounded physics+Etheric rule set with measurable edge be
 Supervisory agency tier for cross-Concordant continuity and enforcement delegation. The commoner sense of the retired legacy designation "High Celestials", a term that also loosely covered the Mediarchs, and was retired for exactly that ambiguity.
 
 ### Mechanism
-Telearchs allocate enforcement scope and continuity budgets across multiple Concordants.
+Telearchs allocate enforcement scope and continuity budgets across multiple Concordant Zones.
 
 ### Constraints
 - Do not bypass Concordant law.
@@ -272,7 +272,7 @@ Celestials execute rule-integrity actions at boundary and overlap interfaces.
 A Celestial's attention is never smaller than a galaxy and is usually wider. The tier exists to keep a Concordant's boundaries whole, and a Concordant's boundaries are not drawn around worlds. An enforcement action reaches exactly as far as the unlawful operation it addresses, and operations that reach a Celestial's threshold are the kind whose edges run through systems, not settlements. A single planet enters a Celestial's scope only as part of a process that crosses it, and is left untouched the moment the process ends. Material-layer witnesses who report a Celestial attending *to them* have, without exception, been standing inside something much larger.
 
 ### Internal Order
-The Celestials are graded within their tier, as the Levrils are, and the grade is **delegation from the Mediarchs**: how broad a scope the Mediarchs entrust a Celestial to act within. The Telearchs allocate enforcement scope across Concordants. Inside a universe it reaches the Celestials through the Mediarchs, who are the Telearch line's proxies there, so the grade is the Telearch line's trust as a Mediarch hands it down. It is a grade of authority, not of reach. What one enforcement action reaches is still set by the operation it addresses and nothing else (see *Scale*), so a Celestial of wide delegation acting on a narrow unlawful operation reaches exactly as far as that operation does. The grade says what a Celestial may be sent to. The operation says how far it goes when it arrives. The record holds no names for the grades and has not established how many there are. Two names it may be tempting to reach for are not available, because both are retired and both meant other tiers: *High Celestials* (the Telearchs) and *higher celestials* (the Mediarchs). See [High Celestials](/star-rangers/glossary/high-celestials/).
+The Celestials are graded within their tier, as the Levrils are, and the grade is **delegation from the Mediarchs**: how broad a scope the Mediarchs entrust a Celestial to act within. The Telearchs allocate enforcement scope across Concordant Zones. Inside a universe it reaches the Celestials through the Mediarchs, who are the Telearch line's proxies there, so the grade is the Telearch line's trust as a Mediarch hands it down. It is a grade of authority, not of reach. What one enforcement action reaches is still set by the operation it addresses and nothing else (see *Scale*), so a Celestial of wide delegation acting on a narrow unlawful operation reaches exactly as far as that operation does. The grade says what a Celestial may be sent to. The operation says how far it goes when it arrives. The record holds no names for the grades and has not established how many there are. Two names it may be tempting to reach for are not available, because both are retired and both meant other tiers: *High Celestials* (the Telearchs) and *higher celestials* (the Mediarchs). See [High Celestials](/star-rangers/glossary/high-celestials/).
 
 ### Lineage
 The delegation that sets a Celestial's grade comes from one Mediarch, not from the tier at large, and it carries that Mediarch's force-domain with it. A Celestial of the gravitational lineage keeps rule-integrity where gravity's operation crosses a boundary. One of the electromagnetic lineage keeps it where that force's operation does. The Levrils hold their delegation the same way (see *Levrils* below). The record calls this a being's **lineage**, and keeps it as a second axis beside the grade, never folded into it.

@@ -28,7 +28,7 @@ Worldwright authority is bounded: it exists only in primary universes. Secondary
 Though the Cascade spine lists them in sequence, Worldwrights and [Telearchs](/star-rangers/glossary/telearch/) are **parallel branches under the Archewrights**: creation and continuity respectively, created and defined as peer functions with neither subordinated to the other.
 
 Key constraints:
-- Adjacent [Concordants](/star-rangers/glossary/concordant/) can differ; the boundary zones between them cannot be made globally uniform by Material-layer technology.
+- Adjacent [Concordant Zones](/star-rangers/glossary/concordant/) can differ; the boundary zones between them cannot be made globally uniform by Material-layer technology.
 - Worldwright does not override the upper-structure tiers: [Hyperomnium](/star-rangers/glossary/hyperomnium/), [Kieme](/star-rangers/glossary/kieme/), and [Conseleme](/star-rangers/glossary/conseleme/).
 
 **Example:** A Worldwright establishing a new Concordant cannot guarantee it will match its neighbours' physical constants, and does not try to. The boundary zone that results where the two meet is an accepted cost of primary-universe creation, not a defect to be engineered away.

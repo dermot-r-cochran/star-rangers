@@ -22,7 +22,7 @@ Material-layer accounts converge on one detail across otherwise irreconcilable d
 
 ## Known History
 
-- No confirmed first contact with a Material-layer Concordant is on record; her presence is inferred retroactively from field-anomaly logs at multiple boundary stations across at least two Concordants.
+- No confirmed first contact with a Material-layer Concordant is on record; her presence is inferred retroactively from field-anomaly logs at multiple boundary stations across at least two Concordant Zones.
 - Consistently associated with post-instability advisory contact rather than active intervention — consistent with a Higher Levril's Cascade-permitted role, not a Dragon's.
 - No recorded case of the Turquoise Dove selecting a Champion directly; several cases exist of her mentoring a Champion selected by another Levril.
 - Cascade standing and subclass confirmed by field-signature analysis; no Material-layer archive holds a first-person account of an actual meeting.

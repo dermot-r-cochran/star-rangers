@@ -24,7 +24,7 @@ The cosmos the record describes matches the physics of old Earth's science at th
 - Information, per that physics, is quantum and thermodynamic.
 
 ### The Record
-- Physical constants are selected by Worldwrights to produce stable, fertile [Concordants](/star-rangers/glossary/concordant/).
+- Physical constants are selected by Worldwrights to produce stable, fertile [Concordant Zones](/star-rangers/glossary/concordant/).
 - [Mediarchs](/star-rangers/glossary/mediarch/) administer the physical forces themselves. Celestials and [Levrils](/star-rangers/lore/levrils/) perform ongoing maintenance at the Etheric and Conceptual layers, inside mandates defined from the higher strata.
 - Three parallel information channels exist: quantum, thermodynamic, and conceptual.
 - Events near boundary zones or anomalies are subject to meaning-field resonance.
@@ -82,7 +82,7 @@ Randomness is real, but it carries a faint Etheric texture that can be sculpted 
 - Extra dimensions are hypothetical and unmeasurable in daily life.
 
 ### The Record
-- Primary universes are created by Worldwrights and contain [Concordants](/star-rangers/glossary/concordant/).
+- Primary universes are created by Worldwrights and contain [Concordant Zones](/star-rangers/glossary/concordant/).
 - Secondary and subsequent universes are derived from primary ones through overlap and folding processes.
 - Overlaps manifest as:
   - Conceptual turbulence.
@@ -109,7 +109,7 @@ Any given [Concordant](/star-rangers/glossary/concordant/) is one coherence zone
   - [Mediarch](/star-rangers/glossary/mediarch/)-administered force coherence prevents catastrophic entropy spirals at the Etheric layer, under continuity mandates the Telearchs define.
   - Derived universes absorb conceptual excess from primary ones.
   - Meaning-fields act as a temporary entropy buffer.
-- [Concordants](/star-rangers/glossary/concordant/) eventually decay, but more slowly and less chaotically than an unmanaged universe.
+- [Concordant Zones](/star-rangers/glossary/concordant/) eventually decay, but more slowly and less chaotically than an unmanaged universe.
 
 ### Key Difference
 Entropy is real and inevitable, but actively stabilised. Catastrophic collapse requires an intervention failure.
@@ -124,7 +124,7 @@ Entropy is real and inevitable, but actively stabilised. Catastrophic collapse r
 - No metaphysical influence on DNA, instinct, or consciousness has been scientifically demonstrated.
 
 ### The Record
-- Carbon-based life still dominates, because Worldwrights optimise [Concordants](/star-rangers/glossary/concordant/) for chemical stability.
+- Carbon-based life still dominates, because Worldwrights optimise [Concordant Zones](/star-rangers/glossary/concordant/) for chemical stability.
 - Evolution follows physical law, but meaning-fields exert subtle Material-layer pressure on:
   - Intuition and dreaming states.
   - Archetypal fears and pattern recognition.
@@ -210,7 +210,7 @@ Sentient minds, organic or artificial, are not purely physical. They interact wi
 - The full [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/) spans from non-anthropomorphic origin tiers down to material-layer Champions:
   - **Origin tiers** (Hyperomnium, Kieme, Conseleme): establish existence boundary conditions without agency, dialogue, or selective intervention.
   - **Design tiers** (Metawrights, Formwrights, [Archewrights](/star-rangers/lore/archewright/)): define possible forms and maintain archetypal integrity.
-  - **Worldwrights**: author primary universes and their Concordants.
+  - **Worldwrights**: author primary universes and their Concordant Zones.
   - **Telearchs**: govern cross-Concordant continuity from a higher-dimensional supervisory tier.
   - **Celestials (Frenar)**: operational enforcement at boundary and overlap interfaces.
   - **Levrils**: sapient meta-dimensional beings at the lowest Cascade tier with higher-dimensional extension.

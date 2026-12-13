@@ -27,7 +27,7 @@ A **Concordant Principal**, commonly called a **Harmonarch** (plural: **Harmonar
 The office is stewardship, not legislation. The rules a Principal administers are the [Worldwright](/star-rangers/glossary/worldwright/)'s design. The Principal keeps them running and does not author or amend them.
 
 **Key constraints:**
-- A Principal's writ ends at its zone's boundary, which is why boundary zones between Concordants fall to no single Principal's tidy jurisdiction.
+- A Principal's writ ends at its zone's boundary, which is why boundary zones between Concordant Zones fall to no single Principal's tidy jurisdiction.
 - Subordinate to the Universal Authority of its universe; distinct in kind from [Telearchs](/star-rangers/glossary/telearch/), who supervise continuity from outside the universe rather than governing within it.
 - Co-defines, with the Telearch line, the [Mediarchs](/star-rangers/glossary/mediarch/) of its zone's forces: zone-local operation of a force runs with the Principal, while continuity across boundaries runs up the Telearch line and prevails where the two conflict.
 
