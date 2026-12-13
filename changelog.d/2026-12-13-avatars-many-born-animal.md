@@ -1,0 +1,3 @@
+### Added
+
+- **Avatars: any number above the Celestials, born naturally, possibly animals** (`story-bible/intake-2026-12-13-avatars-many-born-animal.md`, 2026-12-13, Opus). A stratum above the Celestials can have any number of avatars; a Celestial with more than one might lose track of them. An avatar is born or made in the natural way of its kind, and may be an animal. `origin: his` for all three. An avatar in animal form is still a person, with a mind in it: `origin: accepted`, his *"A person in animal form (Recommended)"*. The readings that follow are `origin: extension`. Nothing under `src/` changes.
