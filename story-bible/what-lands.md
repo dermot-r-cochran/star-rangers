@@ -871,3 +871,11 @@ Queue #190, PR #2717.
 - *Eleven years was not a depth. It was a floor.* — distinction
 - *"Everyone writes that down," she said. "It's a maintenance record. That's the whole job." Then, after a pause that was not quite hesitation: "Nobody's ever asked for it."* — the record
 - *"A light you only put on when you know someone's out there isn't a light. It's a favour."* — custom
+
+### s09e01c01 · *Nothing to Report*
+
+Queue #191, PR #2719.
+
+- *Varn knocked, which was wrong, and then used the handle, which was right.* — dry
+- *"Nothing to report they cannot check. It only tells them what you thought."* — the record
+- *Varn nodded, and stood one step too far from the desk, and did not move the step. Not yet.* — withheld
