@@ -1175,3 +1175,11 @@ Queue #228, no change.
 - *Nothing in the format told them apart. That was what she sat with.* — plain weight
 - *"Every working shift for six weeks. From the deck. Nobody asks us from the deck."* — recognition
 - *She put the day in her own calendar and wrote under it what it was for.* — custom
+
+### s07e01c04 · *Not Under a Name*
+
+Queue #229, PR #2775.
+
+- *A note nobody had signed was a note nobody could be ordered to withdraw.* — distinction
+- *"The note is true," Sen said. "It is true unsigned."* — answer
+- *"I want the line left because a name is not evidence."* — the record
