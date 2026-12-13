@@ -1199,3 +1199,11 @@ Queue #231, no change.
 - *A mean is an honest thing to say about eleven numbers. It was only that nobody was going to fly out into the mean.* — distinction
 - *She struck it, and the line that replaced it had no figure at all, and looked weaker, and was the correct one.* — plain weight
 - *She left the two words where they were, without a sentence after them, and closed the day.* — withheld
+
+### s05e02c01 · *Returned to Its Terms*
+
+Queue #232, no change.
+
+- *"She will fly it exactly. That is the difficulty."* — distinction
+- *Four lines and a paragraph. It had taken her five times as long as the first.* — plain weight
+- *She looked at it beside the reply. It was still better written than the order that had gone.* — dry
