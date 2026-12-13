@@ -1,0 +1,3 @@
+### Changed
+
+- **The Krenyi origin is now undecidable on the published pages** (`src/lore/krenyi.md`, `src/lore/cross-biosphere-taxonomy.md`, `src/lore/humans.md`, `src/characters/mireille-achterberg.md`, 2026-12-13, Opus). The Archive no longer finds that the Krenyi are not of human descent. It files two accounts side by side, an early human crew rescued by Levrils or a separate arrival at the human frame, and says the Krenyi do not know for sure. This was his decision: `origin: accepted`, his *"Supersede: undecidable (Recommended)"*, carried out at his *"Yes, do it here"* (`story-bible/intake-2026-12-13-patience-first-krenyi-origin.md`).

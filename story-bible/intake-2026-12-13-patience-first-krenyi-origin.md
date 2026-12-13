@@ -68,3 +68,19 @@ Opus put two choices to him. He answered *"The old finding (Recommended)"* and *
 - **No secret or top-secret Codex tier for now.** `origin: accepted`, his *"Not yet; when first needed (Recommended)"*. A tier is designed, as its own change, when an entry first needs one. The alternative offered was to design it now.
 
 So the second-tier PR owed under *Where it lands* adds a Codex entry: a researcher's or surveyor's account arguing the old finding, with no secret tier, which may not reveal the *Patience First* recovery.
+
+## Addendum, 13 December 2026: Elvira, and the pages superseded
+
+While the pages were being revised, Dermot added, verbatim: *"It would explain why Elvira was genuinely unaware or unsure about being Kyreni"*. `origin: his`.
+
+- **Elvira's not knowing fits the uncertainty.** `src/characters/elvira.md` already has it: *"She is Krenyi. She did not know; nobody at Dún Rí had told her"*, with *"What stays open: her origin, how a Krenyi child came to be warden-heir of Dún Rí, and what the household knew."* A people who do not know their own origin for sure gave a Krenyi child raised among humans no certainty to inherit. Her page does not change, and her origin stays open. `origin: extension` of his message, for this reading of it.
+- **A model already on file points the same way.** Dr. Mireille Achterberg's working paper (`src/codex/krenyi-longevity-repair-agent.md`) argues that Krenyi longevity points to *"a people engineered for long enclosed transit"*. It stays valid for its author and is not adopted. It now sits beside the human-vessel account rather than against the record. `origin: extension` of the Codex rule, *valid for its author*.
+
+**The supersede, done in the second-tier PR** (his *"Yes, do it here"*, after the PR was offered):
+
+- `src/lore/krenyi.md`, *An Origin the Record Doesn't Hold*: the finding is replaced by the two accounts side by side, and the Krenyi do not know for sure. *The Krenyi know* becomes *whether the Krenyi know is itself uncertain*.
+- `src/lore/cross-biosphere-taxonomy.md`: the `plain:` line and the Endoskelia section now say nobody can say whether humans and Krenyi are related.
+- `src/lore/humans.md` and `src/characters/mireille-achterberg.md`: one line each, which repeated *independent origin* as fact, brought into line.
+- `src/codex/the-frame-and-the-immunity.md`, new: the older finding kept as a taxonomist's filing, valid for its author, under the standing rule. Drafted by Fable.
+
+None of them mentions the *Patience First*.

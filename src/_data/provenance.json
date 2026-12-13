@@ -550,6 +550,7 @@
     {"path":"src/images/codex/where-the-tellings-run-out.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/why-two-hundred.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/withdrawing-the-predatory-classification.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-codex-cover.ps1","record":"story-bible/image-prompts.md, 2026-12-10 cards for the predatory-entity withdrawal (#2525)","tagged":false},
+    {"path":"src/images/codex/the-frame-and-the-immunity.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-codex-cover.ps1","record":"story-bible/image-prompts.md, 2026-12-13 card for The Frame and the Immunity","tagged":false},
     {"path":"src/images/codex/xenolinguistics-handbook-failure-modes.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/glossary/ashwardens.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
     {"path":"src/images/glossary/avatar.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 81","tagged":false},
