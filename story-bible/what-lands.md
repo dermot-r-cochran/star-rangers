@@ -1087,3 +1087,11 @@ Queue #217, PR #2763.
 - *What a Starwarden answered for out there was mostly what she did not sign.* — distinction
 - *The officer's readiness and my mark are two facts. Neither is a reason for the other.* — the record
 - *And she did not go out to the post.* — withheld
+
+### s03e02c04 · *Received*
+
+Queue #218, PR #2764.
+
+- *She had read the second sentence as a sentence about when the work began. It had been a sentence about this door.* — recognition
+- *"Departments were never in the count," Tobble said. … "If you want that counted you will have to tell me what unit it comes in."* — dry
+- *She did not know whose question it was. She had begun to think that the not knowing was the reading.* — withheld
