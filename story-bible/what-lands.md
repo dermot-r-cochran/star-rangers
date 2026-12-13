@@ -935,3 +935,11 @@ Queue #198, PR #2733.
 - *Not a trick, then; a trick fills the hole.* — distinction
 - *"I don't have a reason I could write down," she said. "If I give you one I'll be defending it in a year. I would rather not have to."* — withheld
 - *He found, counting it through on the drum, that he had never once heard her try; and that it was not the same thing; and that he had not, before tonight, had any reason to tell the two apart.* — recognition
+
+### s02e08c01 · *The Control Group*
+
+Queue #199, PR #2735.
+
+- *Once is an animal. Twice is a coincidence you are allowed to note.* — distinction
+- *Six days. She had not known that a rabbit could be tired from sitting still.* — plain weight
+- *A cover is never in danger from an enemy, who wants a particular answer and will find it whether or not it is there.* — dry
