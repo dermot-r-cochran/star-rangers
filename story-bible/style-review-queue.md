@@ -248,6 +248,6 @@ Planning note; not rendered on the site. Started 8 December 2026. Dermot asked w
 | 234 | s05e00c02 | 2569 | 0.0 | - | #2780 |
 | 235 | s04e03c02 | 2462 | 0.0 | - | #2781 |
 | 236 | s01e00c12 | 2313 | 0.0 | - | reviewed — no change |
-| 237 | s01e00c08 | 2792 | 0.0 | - | queued |
+| 237 | s01e00c08 | 2792 | 0.0 | - | reviewed — no change |
 | 238 | s00e06c01 | 2510 | 0.0 | - | queued |
 | 239 | s00e04c01 | 2509 | 0.0 | - | queued |
