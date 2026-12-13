@@ -1191,3 +1191,11 @@ Queue #230, no change.
 - *This notice gave eleven people a condition. It gave the twelfth a position and a moment.* — distinction
 - *He took a sheet from his own book and wrote* Shepherd, *and stopped. The next thing a letter wants is somewhere to go.* — withheld
 - *A hundred and sixty agreements, and one initial at the close.* — the record
+
+### s05e03c01 · *Assume Stable*
+
+Queue #231, no change.
+
+- *A mean is an honest thing to say about eleven numbers. It was only that nobody was going to fly out into the mean.* — distinction
+- *She struck it, and the line that replaced it had no figure at all, and looked weaker, and was the correct one.* — plain weight
+- *She left the two words where they were, without a sentence after them, and closed the day.* — withheld
