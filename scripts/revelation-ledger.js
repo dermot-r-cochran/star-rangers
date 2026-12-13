@@ -25,9 +25,10 @@
 // the prose). A warning is not a failure: the matcher cannot tell a passing
 // mention from one that establishes the subject, and that call is the
 // author's. Settle a warning by moving `revealed_by` or, where the earlier
-// naming is passing and the declared chapter stands, by adding the page to
-// ACCEPTED below with the earlier chapter and the reason. An accepted page
-// warns again if a still earlier naming appears.
+// naming is passing and the declared chapter stands, by adding that chapter
+// to the page's entry in ACCEPTED below, with the reason. Acceptance is per
+// chapter: any other chapter before the declared one that names the page
+// still warns.
 //
 // Usage:
 //   node scripts/revelation-ledger.js            # the ledger, story order
@@ -43,39 +44,31 @@
 const fs = require("fs");
 const path = require("path");
 const matter = require("gray-matter");
-const { prepareBody, findNaming } = require("../lib/first-naming");
+const { prepareBody, findNaming, firstLag } = require("../lib/first-naming");
 
-// Pages whose prose names the subject before the declared chapter, where the
-// earlier naming was checked and the declared chapter kept. Keyed by the
-// page's path under src/; `before` is the earlier chapter accepted, so a
-// still earlier naming warns again.
+// Chapters that name a page before its declared chapter, each read and judged
+// a passing naming that does not establish the subject (13 Dec 2026, #2738).
+// Keyed by the page's path under src/; `chapters` lists the accepted ids.
 const ACCEPTED = {
   "lore/counterpane-archecluster.md": {
-    before: "s03e02c02",
+    chapters: ["s03e02c02"],
     why: "S03E02C02 names it in passing (the order posting Shepherd to the seventh Counterpane revisit). The 5 Oct 2026 ruling (story-bible/intake-2026-10-05.md, point 5) keeps revealed_by on the Honest Clocks chapter, renumbered C02 to C03 on 18 Oct (822863af). S01E00C05 is about Counterpane, but its body never names it.",
   },
-  // Accepted 13 Dec 2026 (#2738): each earlier naming is a passing one, on a
-  // form, a manifest or in a list, and the declared chapter is where the
-  // prose first treats the subject.
   "glossary/concordant.md": {
-    before: "s01e00c05",
-    why: "S01E00C05 quotes the record's qualifiers (\"Within any given Concordant.\"); S01E01C02 names and links it.",
-  },
-  "lore/planets/tir-na-nog.md": {
-    before: "s01e00c06",
-    why: "S01E00C06 names it on a registration line (\"Shepherd, Tissadelle. Tír na nÓg. Arrived 2824.\"); S02E02C01 is set there.",
+    chapters: ["s01e00c05"],
+    why: "S01E00C05 quotes the record's qualifier (\"Within any given Concordant.\"); S01E00C07 is the first to name and link it.",
   },
   "glossary/etheric.md": {
-    before: "s01e00c11",
-    why: "S01E00C11 names an instrument channel (\"the Etheric line, which was hers\"); S01E02C02 explains the layer.",
+    chapters: ["s01e00c11"],
+    why: "S01E00C11 names an instrument channel (\"the Etheric line, which was hers\").",
   },
   "lore/planets/pelagos-minor.md": {
-    before: "s01e03c03",
-    why: "S01E03C03 names it as a manifest destination (\"Destination: Pelagos Minor.\"); S01E03C04 arrives there.",
+    chapters: ["s01e03c03"],
+    why: "S01E03C03 names it as a manifest destination (\"Destination: Pelagos Minor.\"); S01E03C04 is set there.",
   },
   "glossary/smart-pet.md": {
-    before: "s02e03c03",
-    why: "S02E03C03:80 uses it as a grade (\"of about a Smart Pet's grade\"); S02E05C01 is the first chapter to link and explain it (#2801).",
+    chapters: ["s02e03c03"],
+    why: "S02E03C03:80 uses it as a grade (\"of about a Smart Pet's grade\"); S02E05C01 is the first chapter to link it (#2801).",
   },
 };
 
@@ -158,11 +151,12 @@ if (checkOnly) {
   let accepted = 0;
   for (const p of pages) {
     if (!p.revealed || !order.has(p.revealed)) continue;
-    const m = firstNaming(p);
-    if (!m || order.get(m.id) >= order.get(p.revealed)) continue;
     const ok = ACCEPTED[p.key];
-    if (ok && order.has(ok.before) && order.get(m.id) >= order.get(ok.before)) { accepted++; continue; }
-    lagging.push({ p, m });
+    const lag = firstLag(chapters, { title: p.title, section: p.sectionPath, slug: p.slug }, p.revealed, ok ? ok.chapters : []);
+    accepted += lag.accepted;
+    if (!lag.hit) continue;
+    const c = lag.chapter;
+    lagging.push({ p, m: { id: c.id, file: c.file, line: c.offset + lag.hit.line, kind: lag.hit.kind, text: lag.hit.text, at: lag.hit.at } });
   }
   lagging.sort((a, b) => order.get(a.m.id) - order.get(b.m.id) || a.p.file.localeCompare(b.p.file));
   for (const { p, m } of lagging) {
@@ -170,7 +164,7 @@ if (checkOnly) {
     const snip = m.text.slice(from, from + 130).trim();
     console.warn(`warning: ${p.file}: revealed_by ${p.revealed}, but ${m.kind === "link" ? "linked" : "named"} earlier at ${m.file}:${m.line}: "${snip}"`);
   }
-  if (lagging.length || accepted) console.log(`revelation ledger: ${lagging.length} page(s) named in the prose before their declared chapter (warning only, issue #2738)${accepted ? `; ${accepted} accepted` : ""}.`);
+  if (lagging.length || accepted) console.log(`revelation ledger: ${lagging.length} page(s) named in the prose before their declared chapter (warning only, issue #2738)${accepted ? `; ${accepted} earlier naming(s) accepted as passing` : ""}.`);
   console.log(failures ? `revelation ledger: ${failures} problem(s)` : `revelation ledger: every declared chapter exists (${pages.filter((p) => p.revealed).length} of ${pages.length} Archive pages revealed).`);
   process.exit(failures ? 1 : 0);
 }

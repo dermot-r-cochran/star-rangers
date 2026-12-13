@@ -4,7 +4,7 @@
 const test = require("node:test");
 const assert = require("node:assert/strict");
 const matter = require("gray-matter");
-const { namesFor, prepareBody, findNaming } = require("../lib/first-naming");
+const { namesFor, prepareBody, findNaming, firstLag } = require("../lib/first-naming");
 
 const interval = { title: "The Interval", section: "glossary", slug: "interval" };
 
@@ -57,4 +57,18 @@ test("names: title, before the colon and the parenthesis, without 'The', singula
   assert.deepEqual(namesFor("The Oversight Council").includes("Oversight Council"), true);
   assert.deepEqual(namesFor("Pandoids").includes("Pandoid"), true);
   assert.deepEqual(namesFor("the"), []);
+});
+
+test("acceptance is per chapter: a later unaccepted naming before the declared chapter still warns", () => {
+  const page = { title: "Etheric", section: "glossary", slug: "etheric" };
+  const chapters = [
+    { id: "a", body: "and the Etheric line, which was hers" },
+    { id: "b", body: "because Etheric structure expressed through the substrate" },
+    { id: "c", body: "down through the Etheric fault line" },
+  ];
+  const lag = firstLag(chapters, page, "c", ["a"]);
+  assert.equal(lag.chapter.id, "b");
+  assert.equal(lag.accepted, 1);
+  assert.equal(firstLag(chapters, page, "c", ["a", "b"]).hit, null);
+  assert.equal(firstLag(chapters, page, "a").hit, null);
 });
