@@ -1231,3 +1231,11 @@ Queue #235, PR #2781.
 - *Nobody had corrected a figure. The figures stood exactly where two instruments had put them. A metrologist had corrected three words.* — distinction
 - *She filed the count as a count. Then she left the hall the way she had come, obviously.* — dry
 - *The last time he stood here it had been nine.* — withheld
+
+### s01e00c12 · *Left Blank*
+
+Queue #236, no change.
+
+- *She looked at the line for the length of time the line deserved, which was not long, and did not fill it.* — withheld
+- *He sat with it for the better part of an hour, which the line did not deserve and the file did.* — distinction
+- *Against the Deputy's name, the initials. Against hers, nothing.* — the record
