@@ -1207,3 +1207,11 @@ Queue #232, no change.
 - *"She will fly it exactly. That is the difficulty."* — distinction
 - *Four lines and a paragraph. It had taken her five times as long as the first.* — plain weight
 - *She looked at it beside the reply. It was still better written than the order that had gone.* — dry
+
+### s05e00c03 · *At Its Ends*
+
+Queue #233, no change.
+
+- *He sat at the back. He had sat at the back of fourteen.* — custom
+- *He read it through and made no fair copy. Nothing in it was crossed out. If anything had been, she would have been entitled to see what.* — the record
+- *"Forty lines," Tobble said. "Thirty-nine are how."* — dry
