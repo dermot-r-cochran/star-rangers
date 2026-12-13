@@ -1,3 +1,0 @@
-### Fixed
-
-- **Weekly flaw read, S05–S10: three repairs** (`src/seasons/s07/index.md`, `src/seasons/s06/e06/s06e06c01.md`, `src/seasons/s06/e04/s06e04c01.md`, 2026-12-13, Opus; the prose by Fable). Season 7's page no longer calls it *"the final published season"*. Arashobal's label in S06E06C01 is *Chief*, not *Chief Ranger*, now that she is chief of staff. In S06E04C01 the exchanger panel is *"at the near end"*, not *"behind the bench"*, so that Hale's walk from the panel reads true. No canon changes. Five choices and one proposal are put to Dermot in `story-bible/open-questions.md`; the record is in `story-bible/critic-read-2026-11-20-whole-story.md`.
