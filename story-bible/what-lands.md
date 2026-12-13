@@ -1215,3 +1215,11 @@ Queue #233, no change.
 - *He sat at the back. He had sat at the back of fourteen.* — custom
 - *He read it through and made no fair copy. Nothing in it was crossed out. If anything had been, she would have been entitled to see what.* — the record
 - *"Forty lines," Tobble said. "Thirty-nine are how."* — dry
+
+### s05e00c02 · *Asked Across*
+
+Queue #234, PR #2780.
+
+- *The tab came off with a thumbnail in the flagship's lock, because there was no ceremony in the order and she had read the order.* — custom
+- *What the order had given her … was a hull built not to get anywhere first.* — recognition
+- *Last, because it was where her feet went, the flight deck.* — withheld
