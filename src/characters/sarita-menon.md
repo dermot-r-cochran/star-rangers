@@ -8,6 +8,8 @@ status: Active
 aliases: []
 tags: [human, orbital-five-o, orbital-habitats-compact, antariksha, season-17]
 description: "The holder of a repair bench on the freight levels of Antariksha's second cylinder. In the late winter of 2830 UCSD the room was described on every wall of the habitat, and the habitat's bureau took the bench's record into its store."
+image: "sarita-menon.jpg"
+image_alt: "Sarita Menon, a lean woman of about fifty with brown skin and short grey-streaked black hair, in a charcoal top and an olive canvas apron, bent over a small wheeled cargo machine on a work cradle, a fine tool in one hand and the other inside its open body, its lifted top panel leaning against the cradle, in a plain pale room with a tall window at one side."
 ---
 
 Sarita Menon holds a bench on the ninth lane of the third freight level of the second cylinder of [Antariksha](/star-rangers/lore/antariksha/), one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). The licence on its wall reads *repair, dock class and below*, and carries the name twice, in two scripts.
@@ -36,6 +38,6 @@ The Governor has since asked the gate how much of a machine may be replaced unde
 
 ## What the Record Does Not Hold
 
-The record gives no birth year, no family, and no account of how Menon came to the bench or how long she has held it. It does not say what was decided on the fourth morning. It does not say who was to present the counterfoil on Halcyon, or whether anyone was. It does not name the language the bench's record is kept in. It carries no portrait.
+The record gives no birth year, no family, and no account of how Menon came to the bench or how long she has held it. It does not say what was decided on the fourth morning. It does not say who was to present the counterfoil on Halcyon, or whether anyone was. It does not name the language the bench's record is kept in.
 
 See also: [Detective Gauri Kulkarni](/star-rangers/characters/gauri-kulkarni/), [Commander Kai Larsen](/star-rangers/characters/kai-larsen/), [Antariksha](/star-rangers/lore/antariksha/), [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/).

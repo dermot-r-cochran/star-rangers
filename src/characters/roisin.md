@@ -8,6 +8,8 @@ status: Active
 aliases: []
 tags: [human, quiet-houses, civilian, baker, season-18]
 description: "The baker who raised Ailbhe over her bakehouse, and who in the late autumn of 2836 UCSD asked her daughter, across the bench on the last night of a visit home, what a night of the house's watch is for."
+image: "roisin.jpg"
+image_alt: "Róisín, a woman of nearly sixty with fair, flushed skin and grey hair pinned up, in a linen apron and floured to the wrist, smiling as she shapes dough at a long wooden bench at night, rows of shaped loaves before her, a plain sealed oven with one amber light set into the wall behind her and a machine under a cloth beside it."
 ---
 
 Róisín keeps a bakehouse in a town a day by the post from the settlement below Teach na Faire. She has it from her own mother, and keeps it with her husband, Colm. In 2836 UCSD she had worked its oven at night for forty-one years. The town could have its bread in any way that it chooses, and a good part of it walks to her door at six.
@@ -34,6 +36,6 @@ She holds that a person can be honest and be wrong.
 
 ## What the Record Does Not Hold
 
-The record gives no family name for her, no age, and no name for her town. It does not say what she made of the watch afterwards, beyond that the answer settled nothing for her, or what she made of the glass. The page carries no portrait.
+The record gives no family name for her, no age, and no name for her town. It does not say what she made of the watch afterwards, beyond that the answer settled nothing for her, or what she made of the glass.
 
 See also: [Ailbhe](/star-rangers/characters/ailbhe/).
