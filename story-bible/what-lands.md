@@ -855,3 +855,11 @@ Queue #188, PR #2715.
 - *a column that had asked the same five things for better than two centuries was not improved by a sixth.* — the record
 - *He had not known until his first inspection here that it was a sentence in a margin. He had assumed it was a fact.* — distinction
 - *It would keep it for a while.* — withheld
+
+### s01e00c07 · *Which One First*
+
+Queue #189, PR #2716.
+
+- *He had the watch enter it as a figure and not as a word.* — the record
+- *It was the kind of name a watch gives a thing on a long night and then cannot take back.* — custom
+- *He noted that he had no procedure for telling whether it mattered, and that the absence of one was not evidence either way, and that both sentences were correctly formed.* — dry
