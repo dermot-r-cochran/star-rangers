@@ -831,3 +831,11 @@ Queue #185, no change.
 - *Nobody looks twice at a rabbit in a tray.* — dry
 - *The stamp had not gone anywhere. A stamp lives in a drawer at the place it belongs to, and waits for the form to come. It was the form that had gone.* — distinction
 - *He had held the opinion all the same, and had put it in a drawer with a form on top of it.* — recognition
+
+### s08e08c01 · *If There's Anything*
+
+Queue #186, PR #2713.
+
+- *It had sounded well in the autumn, starving.* — plain weight
+- *A man who does not ask is not thereby a man who is not listening for the cart.* — distinction
+- *It had gone back to not being a question.* — answer
