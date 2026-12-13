@@ -7,6 +7,8 @@ aliases:
   - "Marchant"
 tags: [threshold-station, season-6]
 description: "The assessor who asked a liability board at Threshold three times which of a plural rigger's four members cut an interlock, and offered assessment as a kindness that was declined."
+image: "marchant.jpg"
+image_alt: "Assessor Marchant, a person of about sixty with short silver-white hair swept back, in a long bottle-green band-collared jacket, seated at the end of a long plain table in a small hearing annex with a pen and an open book, looking up across the table toward someone out of frame with a gentle expression."
 ---
 
 Marchant is an assessor who sat with a liability board at [Threshold Station](/star-rangers/lore/threshold-station/), in a hearing the record carries in a year it does not give ([One Warmth in the Room (S06E00C02)](/star-rangers/seasons/s06/e00/s06e00c02/)). The record gives only the name Marchant and the office.
@@ -24,6 +26,6 @@ Marchant's voice went kind when the offer was made. Suvra Kel saw the brightness
 
 ## What the Record Does Not Hold
 
-The record gives no first name, no species, no birth year and no family. It does not say whom Marchant assesses for, the yard or the board, or how they came to the office. It does not say what they look like, and the page carries no portrait until it does.
+The record gives no first name, no species, no birth year and no family. It does not say whom Marchant assesses for, the yard or the board, or how they came to the office.
 
 See also: [Plural Minds](/star-rangers/glossary/plural-minds/), [Dail Coppen](/star-rangers/characters/dail-coppen/).

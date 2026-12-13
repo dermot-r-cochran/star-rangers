@@ -6954,3 +6954,20 @@ Prompts of record: `images.md` § 125. Menon's and Kadowaki's prompts were revis
 - **Retouch:** soot above the oven and label marks on two crocks removed by a local heal (Pillow), no generator.
 - **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.
 
+
+## 2026-12-13 — Dail Coppen and Marchant, bodies stated Human (Opus, desktop)
+
+Prompts of record: `images.md` § 126.
+
+### characters/dail-coppen.jpg — filed 13 December 2026
+
+- **Type:** text-to-image generation.
+- **Tool:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only dail-coppen,marchant --variations 4`; take 3 of four, at Dermot's *"File both picks"*. Verdicts in `images.md` § 126.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.
+
+### characters/marchant.jpg — filed 13 December 2026
+
+- **Type:** text-to-image generation.
+- **Tool:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only dail-coppen,marchant --variations 4`; take 1 of four, at Dermot's *"File both picks"*. Verdicts in `images.md` § 126.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.
+
