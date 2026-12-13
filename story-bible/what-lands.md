@@ -1047,3 +1047,11 @@ Queue #212, PR #2757.
 - *Wender read it standing, because a thing read sitting down has already been agreed to.* — custom
 - *"Then they are yours," said Wender, "and I have not asked, and I will not."* — answer
 - *One could order her, which made its silences binding. One could not, which made its answers free.* — distinction
+
+### s01e04c01 · *The Third Response*
+
+Queue #213, PR #2758.
+
+- *"I do not sign what I cannot stand behind. I signed the smaller word."* — distinction
+- *You set a sound test and kept no instrument that could fail it.* — the record
+- *The reports had been careful. The responses had been brief. He had taken that, on his first night, for a finding.* — recognition
