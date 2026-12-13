@@ -1111,3 +1111,11 @@ Queue #220, no change.
 - *They stood today over nothing, and they were exactly as accurate as before. For all that time most of the station had read those two as the news.* — recognition
 - *"Did you want to?" / "Yes. That is the reason there is a rule about when."* — answer
 - *Shepherd, / It had the three. I looked. / Kane* — plain weight
+
+### s03e04c01 · *The Carry*
+
+Queue #221, no change.
+
+- *It looked very small. He read it back for a word that claimed more than he knew, and for one that claimed less, and found neither, and that was all the comfort there was in it.* — plain weight
+- *It was the first line in six winters of custody logs that she could say had been written by somebody who would have written the other thing if the other thing had been so.* — recognition
+- *Bill amended from the midnight watch: no custody watch in this department is stood alone. The bill was the Chief's.* — the record
