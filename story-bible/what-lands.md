@@ -911,3 +911,11 @@ Queue #195, PR #2728.
 - *"I never decided it wasn't the exchanger. I ran out of ways to go on thinking it was."* — recognition
 - *A desk that logged what it was no longer asked would soon be logging what it was pleased about.* — the record
 - *"He was not waiting. He was changing an exchanger. It is a different occupation, and more tiring."* — dry
+
+### s13e07c02 · *More Than the Names*
+
+Queue #196, PR #2731.
+
+- *He'd be climbing all those steps to find out whether the book agrees with the book.* — distinction
+- *She would have put it more plainly now: you kept your part, and you said where it stopped.* — answer
+- *And at the bottom of the watch's post there was room.* — withheld
