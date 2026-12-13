@@ -24,7 +24,7 @@ Opus put one question to him as a choice. He answered *"A person in animal form 
 
 ## What it meets in the record, and the readings that follow
 
-Each reading below is `origin: extension`, with the rule it extends named.
+Each reading below was first `origin: extension`, with the rule it extends named. He approved them all the same day, so each is now `origin: accepted` (see the addendum below).
 
 - **"Upper strata" means every stratum above the Celestials.** It covers the middle strata, in conceptual time, and the eternal strata above the Worldwrights. This extends the record's own line, drawn at the Celestials (`src/lore/cosmic-cascade.md`, *Through, Not As*: *"The strata above the Celestials are not characters in the usual sense"*). None of them lives on the Material clock, so none of them has to divide its attention among avatars the way a time-bound being would. If he meant only the Upper Structure, the middle strata's count is open again.
 - **Why a Celestial might lose track.** A Celestial is the highest tier that is a character. It lives in Material time and is bounded (*Through, Not As*: *"Below the line the same holds of everyone the record can meet"*). Each avatar is a separate, limited person living its own life (`src/glossary/avatar.md`: *"like its source without being the same person"*). So a Celestial follows its avatars the way one bounded mind follows others, and with several it can lose the thread of one. Nothing in the record makes an avatar's life report back to its source.
@@ -41,3 +41,7 @@ Each reading below is `origin: extension`, with the rule it extends named.
 - `story-bible/open-questions.md`, an index line, all ruled.
 - `changelog.d/2026-12-13-avatars-many-born-animal.md`.
 - Nothing under `src/`. Owed later, as second-tier drafts when a chapter needs them: `src/glossary/avatar.md` and `src/lore/cosmic-cascade.md`, *The Avatar Exception*, could each gain a sentence on number, birth and form.
+
+## Addendum, 13 December 2026: the readings approved
+
+Once the readings above were merged (#2718), each was offered to him to overrule. He answered, verbatim: *"Approved"*. So every reading in *What it meets in the record* is `origin: accepted`. No alternatives were put to him: each reading was offered to keep or overrule, and he kept them all. "Upper strata" therefore means every stratum above the Celestials, and the middle strata's count is not open.
