@@ -241,3 +241,73 @@ The record leaf is *"stiff"* (`src/glossary/record-leaf.md:18`), and its plain l
   - 29 + 19 + 14 = 62.
   - E07's eight closes and stamps.
 - **Throughout:** names, ranks and pronouns.
+
+## Weekly read, 13 December 2026 — S05–S10
+
+The third weekly flaw read of the rotation, on `origin/main` at `5d7365ba`. Three Opus readers each read two seasons in full, with the lore, glossary, codex and character pages they lean on: S05–S06, S07–S08 and S09–S10. They left out everything already applied, ruled or left above, in `critic-read-2026-11-26-loose-ends.md`, in the seams intake and in the S08E08 and S09E08 intakes. Opus checked every finding against the text. Fable was at 28% of its weekly allowance and made the one prose repair. The refusals page now lives at `src/story-engine/what-the-record-refuses.md`.
+
+**Applied.**
+
+| # | Where | Before → after |
+|---|---|---|
+| 1 | `s07/index.md:20` (page intro) | *"The final published season, and the one this site works hardest not to spoil"* → *"The season this site works hardest not to spoil"*. Seasons 8 to 18 are published, and S15 carries the Dock Seven line on. |
+| 2 | `s06e06c01.md:24` (fm pov label) | *"Chief Ranger Arashobal"* → *"Chief Arashobal"*. In late autumn 2831 she is the High Captain's chief of staff. *Chief Ranger* is the working title of a Chief who commands a general operations department (`lore/star-rangers-command-hierarchy.md:42`), and she gave hers up in S05E00C02 (*"The rank stays Chief."*, `:83`). This matches the S05E02C01 label. |
+| 3 | `s06e04c01.md:50`, `:232` (Fable) | *"The panel is behind the bench"* → *"The panel is at the near end"*; *"Behind the bench the exchanger"* → *"At the near end the exchanger"*. Hale's walk starts at the panel, which reads setpoint to thirty paces, and the warm comes at about thirty-six of forty. The bench is at the far end, inside the warm (`:110`). `:64` stands. |
+
+**Put to him** (`open-questions.md`, *Weekly flaw read, S05–S10*):
+- Wender's audit carries Syra's name before Syra signs it (S07E07).
+- The final certification is not the first one's words *"to the stroke"* (S10E07).
+- *"Every one of"* the fourteen against Shepherd in S04E00C01 (S09E01).
+- *"Six lines"* against the page's *"four"* (S09E01C03).
+- The window port in two pictures, against *"no window"*.
+- The week's improvement, as a proposal.
+- Recorded as owed image work, already ruled: the timber hives of `s08e08c01.jpg`.
+
+**Dropped**, each on an in-story reading:
+- S05E03C01's unaccounted hour at the standoff: the far face is wanted *"in clean light"*.
+- *"Four clean lines"* of grounds (S05E06, S06E02): loose phrasing.
+- The marking cloth *"on the wood above"* (S08E01): the bee's own sense of direction.
+- Smith's *"Four"* notified works (S10E02C01:81) against the contractor's notice of S10E06C01:94: the fifth is the one she *"had read, and filed"*, and that is S10E06's point.
+- *"certified something and filed it"* (S09E01C01:66): it reads as general.
+- *"could tell nobody"* on the eighth day (S10E01C06:87): written, but not heard.
+
+The readers' own drops are in their reports, not repeated here.
+
+**Outside the block, noted:** the *Life of Saint Aoife* codex is headed *"IN THE YEAR 1216"* as Brother Daire's account, yet it records her death in 1241. This is for the read that covers the codex.
+
+**The improvement** (next-improvement, Opus, on the block).
+- **Good and must not move:**
+  - The Season 6 day chain (19, 34, 53, 63), with its weekdays.
+  - Rook-7's counts on the S07 sheet (41 lines; 1,096 delivered and 1,095 copied).
+  - Hale's four readings, *"no two alike"* (`s06e04c01.md:230`).
+  - The S10 crossing arithmetic (40 + 90 + 10 = 140 against 131).
+  - S09's Aoife count, fourteen before Varn.
+- **Lacking:** a way on from Season 7. Season 15 opens *"in the years after Season 7"* and links back, but Season 7's page does not link forward, and its season-nav leads into Season 8, another thread.
+- **The one improvement:** one sentence and a link on the S07 page. It is reader-facing copy, not prose, and it is put to him as proposal (a), not applied (the 6 December precedent).
+- **Runners-up:**
+  - The no-window pictures, item 5.
+  - The final certification's words, item 2: it is the S05–S10 closing passage, and it should read true.
+
+**Found clean.**
+- **S05–S06:**
+  - Wender's rank chain.
+  - Kane's fifteen hearings and forty lines.
+  - The S06 day and weekday chain.
+  - 0538 + 11 = 0549, with 0551 outside the terms.
+  - The 160 agreements.
+  - S06E04's 21 to 57 days and its readings.
+- **S07–S08:**
+  - The funeral's 1349 to 1412.
+  - 41 lines kept, struck and flagged.
+  - 1,096 and 1,095.
+  - Rook-7's five and six years.
+  - The candles (260), hives and children's night.
+  - Ages 110 and 31 years.
+  - The WEB scripture.
+- **S09–S10:**
+  - Days 1 to 31 and 87 to 96.
+  - The Aoife count and 1241 AD.
+  - Nine of fourteen above Field Officer.
+  - The crossing's 140 against 131.
+  - The light and heavy ways round the ring.
+- **Throughout:** names, ranks and pronouns.
