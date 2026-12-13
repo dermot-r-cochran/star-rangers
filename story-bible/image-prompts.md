@@ -6978,3 +6978,91 @@ Drawn, not generated. This is the card's command of record. The entry is a Surve
 ```powershell
 .\scripts\make-codex-cover.ps1 -TitleLines "THE FRAME AND","THE IMMUNITY" -Category "SURVEY RECORDS" -Subtitle "The Krenyi and the human frame" -Institution "Survey Corps Xenobiology Office" -Author "TAXONOMIST AIDEEN FARRANT" -Stamp "SUPERSEDED" -Motif rules -Accent "#8FA8D8" -Symbol shelf -Out src\images\codex\the-frame-and-the-immunity.jpg
 ```
+
+## 2026-12-13 — The Chthonari impressions repainted in earth tones (Opus, desktop)
+
+Record: `images.md` § 127. Every take used `node scripts/image-edit.js --prompt <file> --out <dir> --n 2 --provenance generated <reference>`, Gemini `gemini-3.1-flash-image`, 2K, 16:9. The reference is the character's render from `scripts/blockouts/chthonari-b.py` (`blender -b -P scripts/blockouts/chthonari-b.py -- <out.png> <scene>`), except for Akkit, whose reference is its filed plate.
+
+**Round-2 prompts (Kattik, Tekka, Tsikk, Tikket).** Each is four paragraphs: the opening, the character's scene, the body with the character's tone, and the negatives. The opening and the negatives are word for word the same in all four:
+
+> A natural-history reconstruction plate, painted in gouache and watercolour on warm cream paper by a Survey Archive scientific illustrator working from survey records: realistic and anatomically careful, painted with the naturalism of the finest museum wildlife painting, believable weight, form and texture, light and shadow modelled as in life, never stylised. Fine confident brushwork, visible paper grain, one soft light and a soft cast shadow, the painted surroundings fading into bare cream paper toward the edges. 16:9 landscape. The attached grey image is a shape and pose study only: copy from it the body's plan, the pose of every limb and the viewpoint; take nothing else from it, not its smooth grey finish, its plain boxes or its lighting.
+
+> No crab, spider, tick, turtle, beetle, woodlouse, starfish or octopus; no domed shell, no carapace plates, no legs beneath the body, no pointed tips, no claws, no fingers, no hands. No metal finish, no rivets, no studs, no bolts, no pipes, no tubes, no ball joints, no robot, no machine, no toy, no plush, no clay. Not a cartoon, comic, anime, clip art, children's book, mascot, cute style or outline-and-flat-fill drawing; no exaggerated proportion. No text, labels, numerals, scale bar, lettering or signature anywhere.
+
+The body paragraph reads as follows, then the character's tone, then *It is plainly alive, never metal, never stone carving.*:
+
+> The being is a Chthonari, a small sapient person about the length of a human forearm. The whole body is one low, broad, flat oval disc, nearly flat on top, lying flat on its underside with no gap and no legs beneath it. There is no head, no face, no neck, no eyes and no mouth, and the disc is one single piece: no segments, no plates, no seam or groove round its rim. Six living limbs leave the rim like spokes, each one continuous limb under one skin, thick where it grows out of the disc's edge and tapering a little, ending in a flat round sole pressed to the surface like a coin, thin-edged, a little wider than the limb, with no rounded tip, no knob, no slit and no fold at the end; rows of tiny translucent sensing organs, like close-set beads, sit in fine grooves along the upper side of each limb. The hide is a living hide, matte and dry, finely pitted and grained like weathered leather over bone, in earth tones taken from iron-bearing rock: *(tone)*.
+
+### characters/akkit.jpg — filed 13 December 2026
+
+- **Type:** edit of the filed plate.
+- **Round and take:** round 1, take 1 of two, at Dermot's *"Yes, file all six"*.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Finish 0 -Provenance generated`.
+
+The prompt, in full:
+
+> Edit this gouache natural-history plate. Change two things only. First, the small pale sealed housing standing on the channel floor at the lower left: repaint it as a low, rounded, seamless oval container of dull grey-green stone-like composite, wider than it is tall, with no lid, no hinge, no seam and no line across it, like a smooth river pebble that has been shaped, so it can never be mistaken for a lighter, a box or a tin. Second, the being's hide and limbs: repaint them, keeping every outline, pose and position exactly as they are, as a living hide, matte and dry, finely pitted like weathered leather over bone, in a dark burnt umber mottled with near-black, worn and scarred paler along the rim, an old hide; the small beads along each limb become rows of tiny translucent amber sensing organs set in fine grooves, never rivets or studs; the limbs become living limbs under one skin, never metal tubes. Keep everything else exactly as it is: the channel walls and their tool marks, the floor, the amber light, the paper, the brushwork and the composition. No text, no cartoon, no metal finish.
+
+### characters/kettsa.jpg — filed 13 December 2026
+
+- **Type:** generation from the blockout render, as a shape and pose reference.
+- **Round and take:** round 1, take 1 of two, at Dermot's *"Yes, file all six"*.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Finish 0 -Provenance generated`.
+
+The prompt, in full:
+
+> A natural-history reconstruction plate, painted in gouache and watercolour on warm cream paper by a Survey Archive scientific illustrator working from survey records: realistic and anatomically careful, painted with the naturalism of the finest museum wildlife painting, believable weight, form and texture, light and shadow modelled as in life, never stylised. Fine confident brushwork, visible paper grain, one soft light and a soft cast shadow, the painted surroundings fading into bare cream paper toward the edges. 16:9 landscape. The attached grey image is a shape and pose study only: copy from it the body's plan, the pose of every limb and the viewpoint; take nothing else from it, not its smooth grey finish, its plain boxes or its lighting.
+>
+> The plate shows Kettsa, a Senior Officer of the Star Rangers Engineering Corps, on duty on the plain pale deck of a ship's plant corridor, seen from behind and a little above, the body in the foreground, a long smooth pale sealed housing running across the plate beyond it. On duty Kettsa wears the Corps' field shell: one thin, matte graphite-grey fitted piece laid close over the top of the disc like fitted leather, edged with one fine steel-grey line, stopping well short of the rim so a broad band of hide shows all round; one small plain copper rank tab with five short raised bars and no lettering sits at the shell's front edge, between the roots of the two working limbs. The two working limbs on the side facing the housing are lifted a little and reach toward the seam where the housing meets the deck, pads poised just above the metal; the other four lie flat, listening.
+>
+> The being is a Chthonari, a small sapient person about the length of a human forearm. The whole body is one low, broad, flat oval disc, nearly flat on top, lying flat on its underside with no gap and no legs beneath it. There is no head, no face, no neck, no eyes and no mouth, and the disc is one single piece: no segments, no plates, no seam or groove round its rim. Six living limbs leave the rim like spokes, each one continuous limb under one skin, thick where it grows out of the disc's edge and tapering to a plain blunt pad, with soft creases at two joints; rows of tiny translucent sensing organs, like close-set beads, sit in fine grooves along the upper side of each limb. The hide is a living hide, matte and dry, finely pitted and grained like weathered leather over bone, in earth tones taken from iron-bearing rock: a deep warm umber mottled with darker brown, worn paler at the rim, a seasoned officer's hide. It is plainly alive, never metal, never stone carving.
+>
+> No crab, spider, tick, turtle, beetle, woodlouse, starfish or octopus; no domed shell, no carapace plates, no legs beneath the body, no pointed tips, no claws, no fingers, no hands. No metal finish, no rivets, no studs, no bolts, no pipes, no tubes, no ball joints, no robot, no machine, no toy, no plush, no clay. Not a cartoon, comic, anime, clip art, children's book, mascot, cute style or outline-and-flat-fill drawing; no exaggerated proportion. No text, labels, numerals, scale bar, lettering or signature anywhere.
+
+### characters/kattik.jpg — filed 13 December 2026
+
+- **Type:** generation from the blockout render, as a shape and pose reference.
+- **Round and take:** round 2, take 1 of two, at Dermot's *"Yes, file all six"*.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Finish 0 -Provenance generated`.
+
+The scene:
+
+> The plate shows Kattik, a cutter and the log-keeper of a contractor crew, writing in the crew's record, seen from above and to one side, on clean dark deck plating beneath a space habitat's dock ring. Beside the body lies a thin flat slab of dull dark slate stone, plain and unmarked; the two neighbouring limbs on the slab's side rest their pads on the slab's near edge, a little apart, writing a line by touch; the other four grip the deck. The whole rim is turned to the slab.
+
+The tone: *a weathered red-brown like red sandstone, mottled with ochre and dark umber in irregular patches, matte and dry, never the colour of rusted iron*.
+
+### characters/tekka.jpg — filed 13 December 2026
+
+- **Type:** generation from the blockout render, as a shape and pose reference.
+- **Round and take:** round 2, take 1 of two, at Dermot's *"Yes, file all six"*.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Finish 0 -Provenance generated`.
+
+The scene:
+
+> The plate shows Tekka, a cutter and a practised tunnel runner, travelling along the flat top of a broad horizontal structural member, as wide as a walkway, running away into the soft distance in the understructure beneath a space habitat's dock ring, seen from above and to one side. The disc lies flat on the member; the two front limbs reach forward along it toward the next hold, pads tipped down, about to set them down; the others grip. A sure, course-reading gait.
+
+The tone: *a dark brown with a coppery cast, streaked lengthways with lighter tan*.
+
+### characters/tsikk.jpg — filed 13 December 2026
+
+- **Type:** generation from the blockout render, as a shape and pose reference.
+- **Round and take:** round 2, take 1 of two, at Dermot's *"Yes, file all six"*.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Finish 0 -Provenance generated`.
+
+The scene:
+
+> The plate shows Tsikk, a cutter, alone in the middle of a wide expanse of clean deck plating in the understructure beneath a space habitat's dock ring, seen from the side, from well above and a distance, the two raised limbs seen side-on, the body small in the plate, plain columns painted loosely around it, overhead the ring's curve rising into brighter light. Four limbs grip the plating; the two front limbs are lifted clear of the deck and held poised, pads down, about to strike, as one who speaks to the whole structure through the plating and expects to be heard.
+
+The tone: *an ochre-gold, mottled with umber, the mottling densest along the limbs*.
+
+### characters/tikket.jpg — filed 13 December 2026
+
+- **Type:** generation from the blockout render, as a shape and pose reference.
+- **Round and take:** round 2, take 2 of two, at Dermot's *"Yes, file all six"*.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Finish 0 -Provenance generated`.
+
+The scene:
+
+> The plate shows Tikket, the youngest of a contractor crew, a little smaller than its crewmates, at the foot of a heavy square structural mount of plain dark metal on a broad foot plate, in the understructure beneath a space habitat's dock ring, seen from behind and above. Four limbs lie flat on the foot plate; the two limbs nearest the mount are laid up its upright face, pads flat to the metal. Nothing moves: the whole body attends to the mount, listening through it.
+
+The tone: *a warm mid ochre-brown, coarse-grained and pitted like weathered leather, with irregular darker umber patches, a young hide with little wear*.
