@@ -14,7 +14,7 @@ permalink: /seasons/s03/e07/
 
 <h1 class="page-title">Season 3 · Episode 7</h1>
 <p class="page-intro">
-  The season's last episode, and one chapter. Midwinter of 2830: the post has had its Starwarden nine weeks, and a Deputy on her own middle watch writes on the remarks line of a clean close. She has heard something in one instrument's raw stream, by a method four paragraphs long that she found in the Survey's library. The Senior will not initial it. The Starwarden could settle it with a headset in a minute.
+  The season's last episode, and one chapter. Midwinter of 2829: the post has had its Starwarden nine weeks, and a Deputy on her own middle watch writes on the remarks line of a clean close. She has heard something in one instrument's raw stream, by a method four paragraphs long that she found in the Survey's library. The Senior will not initial it. The Starwarden could settle it with a headset in a minute.
 </p>
 <p class="page-intro">
   She does not put it on. What she writes instead is a line she has read before, from the other end of a channel, and what comes back up the relay three days later is small and true. The season opened on a signal filed as noise by a note nobody had checked. It closes on the same four words, checked.

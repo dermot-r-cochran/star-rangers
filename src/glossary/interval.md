@@ -3,7 +3,7 @@ layout: glossary-entry.njk
 title: "The Interval"
 irish: "An tEatramh"
 irish_gloss: "the interval"
-revealed_by: s01e01c03
+revealed_by: s01e00c07
 id: interval
 category: "Cosmology"
 short: "The separation between two adjacent cosmic membranes, measured across the Common Manifold rather than through any universe's own space. Boundary zones are where the Interval narrows."
