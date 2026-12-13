@@ -10,6 +10,7 @@ tags: [human, orbital-habitats-compact, chief-commissioner, governor, orbital-fi
 description: "The Orbital Habitats Compact's Chief Commissioner — day-to-day administrative coordination across all five member habitats, answering to Governor Petra Voss and receiving Orbital Five-O's administrative reporting."
 image: "dorian-calloway.jpg"
 image_alt: "Chief Commissioner Dorian Calloway, a grey-haired man in a collarless blue-grey jacket, half-turned at a long table in a pale, rounded office, one hand on a closed folio, the terraced habitat interior through the windows."
+plain: "Dorian Calloway is the Chief Commissioner of the Orbital Habitats Compact. He holds the layer nobody notices until it is missing: his office settles the competing priorities of five habitats before they reach the Governor, and keeps the administrative side of Orbital Five-O. He reads every Commissioner's report himself, to catch the small discrepancies."
 ---
 
 Dorian Calloway holds the coordination layer nobody notices until it's missing: five habitats' worth of Commissioners, each running a full civil administration and each nominally equal in standing, need one office that can reconcile their competing priorities before any of it reaches Governor [Petra Voss](/star-rangers/characters/petra-voss/) directly. That office is Calloway's.

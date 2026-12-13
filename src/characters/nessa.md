@@ -10,6 +10,8 @@ tags: [prequel, carraig-ban, boundary-zone, detective-agency, undercover-pets.co
 description: "A wild, unaugmented cat living alone on the tidal island of Carraig Bán, who reads boundary-adjacent signal without any agency enhancement — and who gave a starving, lost young Aldera her first direction toward the Marsh Causeway."
 image: "nessa.jpg"
 image_alt: "A thin, wind-matted wild tabby cat standing on barnacled black rock at the tideline, surf and grey sea cliffs behind her, staring directly at the camera"
+plain: "Nessa is a wild cat who lives alone on the tidal island of Carraig Bán. Nobody trained her, and she senses a wrongness near a boundary more reliably than most instruments do. In 2822 UCSD she found a starving kitten, Aldera, fed and taught her for a day, and sent her on toward a marsh causeway."
+plain_children: "Nessa is a wild cat who lives all by herself on an island in the sea. She eats shrimp from the rock pools and eggs buried in the sand. One day she found a lost, hungry kitten called Aldera. Nessa fed her, and let her try four times to find the eggs before helping. Then she told her which way to go."
 ---
 
 Nessa has never worn a harness, carried an agency designation, or filed a single log entry in her life, and reads a boundary-adjacent wrongness more reliably than most instruments the Survey Corps trusts for the job.
