@@ -1023,3 +1023,11 @@ Queue #209, PR #2754.
 - *Nobody had blamed him. That had been worse.* — plain weight
 - *"Thank you," said the Warden.* — recognition
 - *He went back and tipped the cup into his hand and looked. The roots were white, as they had been the first time.* — custom
+
+### s07e05c01 · *The Next Page*
+
+Queue #210, no change.
+
+- *"It's hard on the people you don't answer, that's all. I don't imagine anyone has told you so. They wouldn't know where to send it."* — recognition
+- *A thing left unsaid was allowed. A true sentence put there so that somebody would believe a false one was not.* — distinction
+- *The light went late, in summer. The three of them stayed until it had.* — withheld
