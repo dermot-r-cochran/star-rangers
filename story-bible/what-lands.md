@@ -1143,3 +1143,11 @@ Queue #224, no change.
 - *He had the three on his desk together. None of them was wrong, and no two of them could be done to the same thing.* — distinction
 - *You are detained. You are not accused. To be without a certificate is not an offence of yours.* — the record
 - *Then she closed the book, with the three boxes at the end of the line still empty, and went off shift.* — withheld
+
+### s17e01c01 · *Declared Mass*
+
+Queue #225, no change.
+
+- *So every paper agreed with every other paper, and none of them agreed with the crate.* — distinction
+- *So he did not ask who had done forty-three kilograms. He asked where they were.* — answer
+- *Nobody had an answer to that. Larsen noticed that nobody pretended to one.* — plain weight
