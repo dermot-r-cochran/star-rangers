@@ -1119,3 +1119,11 @@ Queue #221, no change.
 - *It looked very small. He read it back for a word that claimed more than he knew, and for one that claimed less, and found neither, and that was all the comfort there was in it.* — plain weight
 - *It was the first line in six winters of custody logs that she could say had been written by somebody who would have written the other thing if the other thing had been so.* — recognition
 - *Bill amended from the midnight watch: no custody watch in this department is stood alone. The bill was the Chief's.* — the record
+
+### s17e04c01 · *Nothing Held Against It*
+
+Queue #222, no change.
+
+- *"It reads well. It would do that either way."* — distinction
+- *"The entry is right," it said. "I was able to make it."* — answer
+- *She ruled it off, so that nobody after her would think a line was missing, and took the sheet up.* — custom
