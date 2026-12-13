@@ -903,3 +903,11 @@ Queue #194, no change.
 - *It was the best receipt she had ever been given, and the Board had once sent her a clock.* — dry
 - *"The book's for the clock," Nuala Beirne said, without his having asked. "The receipt's for the book. That goes with the forms."* — the record
 - *Nobody was out there. It was lit.* — custom
+
+### s15e01c01 · *None Put*
+
+Queue #195, PR #2728.
+
+- *"I never decided it wasn't the exchanger. I ran out of ways to go on thinking it was."* — recognition
+- *A desk that logged what it was no longer asked would soon be logging what it was pleased about.* — the record
+- *"He was not waiting. He was changing an exchanger. It is a different occupation, and more tiring."* — dry
