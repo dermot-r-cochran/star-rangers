@@ -1,0 +1,3 @@
+### Added
+
+- **The Krenyi weakness: a sting** (`src/lore/krenyi.md`, `story-bible/intake-2026-12-13-krenyi-sting-weakness.md`, 2026-12-13, Opus; `origin: his`). His three sentences of that evening, verbatim in the intake, say three things. A bee's sting, or one like it, brings oversensitivity and temporary paralysis. Krenyi always wear the full suit where stings are likely. They are not superhuman in all respects. These are now one paragraph after *What they survive, they survive on their own*, and one sentence in the page's `plain:` line. How long the paralysis lasts, which stings count, and whether anything shortens it are left as design for when a chapter needs them.
