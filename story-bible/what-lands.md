@@ -1039,3 +1039,11 @@ Queue #211, PR #2756.
 - *A station that had waited a hundred and twenty-two days had not waited three days and then a hundred and nineteen. It had waited once.* — distinction
 - *It was not checking. … It was somebody reading along.* — recognition
 - *The committee next sat in five weeks.* — withheld
+
+### s05e00c01 · *Not Asked*
+
+Queue #212, PR #2757.
+
+- *Wender read it standing, because a thing read sitting down has already been agreed to.* — custom
+- *"Then they are yours," said Wender, "and I have not asked, and I will not."* — answer
+- *One could order her, which made its silences binding. One could not, which made its answers free.* — distinction
