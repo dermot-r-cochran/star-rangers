@@ -1247,3 +1247,11 @@ Queue #237, no change.
 - *Nobody present could contradict her. That was not the same as being right, and she knew the difference exactly, and the difference was the session's to carry.* — distinction
 - *The room was the room. The other room was also the room, and she was in both, which was the work.* — plain weight
 - *She did not strike the word. It was still true, and now she knew what it had been true instead of.* — recognition
+
+### s00e06c01 · *As Flown*
+
+Queue #238, no change.
+
+- *The hauler had not flown outside the envelope. There had been no envelope.* — distinction
+- *The board cannot pass what could not have failed.* — the record
+- *There were six names in her jacket. She took the sheet out, looked at it, and did not file it anywhere. Whoever the board sent her, she would check their seals herself.* — withheld
