@@ -951,3 +951,11 @@ Queue #200, PR #2741.
 - *The Abbess, who had come out with the book, which was not the Accounting, waited.* — dry
 - *The court said the door was new and the one in it had no name. The book said the door was always there and the one in it was Orrin.* — distinction
 - *She did not pick one. She was learning not to.* — answer
+
+### s00e05c01 · *Not Examined*
+
+Queue #201, PR #2744.
+
+- *It was the first set of figures in her life that nobody else had to live under.* — plain weight
+- *"That is not what you asked me."* — distinction
+- *She did not think she would write to find out. That would have been a beginning.* — withheld
