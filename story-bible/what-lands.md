@@ -1015,3 +1015,11 @@ Queue #208, no change.
 - *He had expected to feel it go. He felt the desk under his hand, as before.* — plain weight
 - *The form had no line for what it had cost one of the twenty to keep it true, and he had not written it in the margin.* — the record
 - *She had stood four hours of this log, and she put her initial under four hours.* — answer
+
+### s02e11c01 · *Sixty-Eight in a Hundred*
+
+Queue #209, PR #2754.
+
+- *Nobody had blamed him. That had been worse.* — plain weight
+- *"Thank you," said the Warden.* — recognition
+- *He went back and tipped the cup into his hand and looked. The roots were white, as they had been the first time.* — custom
