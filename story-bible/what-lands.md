@@ -959,3 +959,11 @@ Queue #201, PR #2744.
 - *It was the first set of figures in her life that nobody else had to live under.* — plain weight
 - *"That is not what you asked me."* — distinction
 - *She did not think she would write to find out. That would have been a beginning.* — withheld
+
+### s07e07c01 · *What the Sheet Carries*
+
+Queue #202, no change.
+
+- *He wrote* none shown*, and his handwriting did not change.* — the record
+- *"Rounding down is still rounding." "Yes," said Rook-7. "It is the kind that sounds like discipline."* — dry
+- *"It is so that if anything does come, the people who wanted it are not the only evidence that it did."* — answer
