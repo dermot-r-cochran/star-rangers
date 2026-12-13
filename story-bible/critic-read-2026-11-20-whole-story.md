@@ -311,3 +311,5 @@ The readers' own drops are in their reports, not repeated here.
   - The crossing's 140 against 131.
   - The light and heavy ways round the ring.
 - **Throughout:** names, ranks and pronouns.
+
+**Ruled 13 December 2026** (his *"Yes, agreed"*): all six as recommended. Items 1–4 and the improvement were applied the same day. Item 5 is ruled, and the image edit is owed. The record is in `open-questions.md`, *Weekly flaw read, S05–S10*.
