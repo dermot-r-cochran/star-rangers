@@ -1079,3 +1079,11 @@ Queue #216, no change.
 - *"A telling is not yours until somebody has heard it," said Stone-First.* — distinction
 - *"The smallest," said the one on the line, before the sound had finished, standing on the line, out loud, to everyone, and was right.* — recognition
 - *"Play it again."* — answer
+
+### s03e03c01 · *Spent*
+
+Queue #217, PR #2763.
+
+- *What a Starwarden answered for out there was mostly what she did not sign.* — distinction
+- *The officer's readiness and my mark are two facts. Neither is a reason for the other.* — the record
+- *And she did not go out to the post.* — withheld
