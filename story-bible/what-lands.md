@@ -1127,3 +1127,11 @@ Queue #222, no change.
 - *"It reads well. It would do that either way."* — distinction
 - *"The entry is right," it said. "I was able to make it."* — answer
 - *She ruled it off, so that nobody after her would think a line was missing, and took the sheet up.* — custom
+
+### s17e03c01 · *The Door from Outside*
+
+Queue #223, no change.
+
+- *Bench: Nobody is hurt by a paper. / Cradle: Not by the paper.* — answer
+- *This one said what he would have liked to find, which was worse.* — recognition
+- *He went out by the side door. From inside it was grey, like everything else in the bay. He had been through it a good many times and had not looked at it before.* — withheld
