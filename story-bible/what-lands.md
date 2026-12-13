@@ -839,3 +839,11 @@ Queue #186, PR #2713.
 - *It had sounded well in the autumn, starving.* — plain weight
 - *A man who does not ask is not thereby a man who is not listening for the cart.* — distinction
 - *It had gone back to not being a question.* — answer
+
+### s11e02c02 · *Nothing Happened*
+
+Queue #187, PR #2714.
+
+- *They announced themselves every single time, and then they left the place to the party, every single time.* — recognition
+- *Held low so it did not throw anything.* — custom
+- *Nobody answers a question you ask from behind their back.* — answer
