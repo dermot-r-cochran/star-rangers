@@ -983,3 +983,11 @@ Queue #204, no change.
 - *I do not hold goods I have not paid for.* / *We do not take payment for mass we did not send.* — custom
 - *I put my name under both figures so that neither habitat would have to carry them. I did not know that two of you were carrying them already. I am sorry that I did not ask.* — recognition
 - *She initialled it a fourth time.* — withheld
+
+### s04e04c01 · *In Every One of Them*
+
+Queue #205, PR #2750.
+
+- *"It means witness." He said it without apology.* — distinction
+- *She says that on the wall it is the witness's record, and she would not like to find she had said something tidier.* — the record
+- *It did not say* tension *anywhere. It said that glass comes back.* — plain weight
