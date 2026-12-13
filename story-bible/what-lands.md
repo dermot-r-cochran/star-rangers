@@ -1151,3 +1151,11 @@ Queue #225, no change.
 - *So every paper agreed with every other paper, and none of them agreed with the crate.* — distinction
 - *So he did not ask who had done forty-three kilograms. He asked where they were.* — answer
 - *Nobody had an answer to that. Larsen noticed that nobody pretended to one.* — plain weight
+
+### s13e07c01 · *The Court Did Not Ask*
+
+Queue #226, PR #2772.
+
+- *She would have to ask. That was the whole of it. The book did not offer.* — custom
+- *Below the terrace the tide was doing something patient to the stones.* — withheld
+- *The corrector came and looked at the sheet and went away. It was still wrong.* — dry
