@@ -11,6 +11,8 @@ description: "A detective agency field agent embedded at Eden Space Habitat, wor
 known_codex: [filing-of-the-galley-door-specimen, deck-rounds-and-first-tunnel-survey]
 image: agent-barsik.jpg
 image_alt: "Agent Barsik, a sleek black cat with amber eyes and a plain round tag on his collar, sitting upright in the middle of an empty desk in a warm, rounded Eden office, a plant on the sill and the habitat's terraces through the window behind him."
+plain: "Agent Barsik is a cat, and a field agent of the Undercover Pets Detective Agency on Eden Space Habitat. Eden's staff assume he is the station mascot, so he is left alone with the habitat's paperwork. He has read most of it before the committees do."
+plain_children: "Barsik is a black cat with a secret. The people who work on Eden, a big home in space, think he is just the station's pet cat. He really works for a detective agency. Nobody minds a cat on a desk, so he sits there and reads the papers. He has read most of them before the people who are meant to. He is teaching a rabbit called Bubochka to do the same."
 ---
 
 Eden Space Habitat runs on paperwork. Compliance framework, monitoring officer sign-offs, thirteen requirements and counting since the *Constant Margin* transit — every fold-adjacent anomaly gets a form, and every form gets filed somewhere a committee will eventually read it, months late. Agent Barsik has read most of them first.

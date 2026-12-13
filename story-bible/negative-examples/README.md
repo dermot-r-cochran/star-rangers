@@ -287,3 +287,16 @@ Found by the weekly flaw read of 13 December 2026 and edited at Dermot's *"Yes, 
 | `s04e00c01-2026-12-13.jpg` | S04E00C01 | A round port with black space and stars in the hood. The fold-approach watch's compartment *"has no window"* (`s09e07c02.md:17`). | The same frame with the hood plain, the port's box only laid back from a Gemini edit. |
 | `s09e01c05-2026-12-13.jpg` | S09E01C05 | The same port, at the top left. | The same frame with the ceiling plain, the port's box only laid back. |
 | `s08e08c01-2026-12-13.jpg` | S08E08C01 | Weathered timber box hives with dovetailed corners, on a timber stand, with a timber cover. The 17 November ruling gives the Cnoc na mBeach hives one look: pale seamless composite on a grey composite stand. | The same frame with hives, stand and cover in that look, in two edit rounds laid back, then a veil and gloves on the Keeper at Dermot's word. Everything else is the filed frame's pixels. |
+
+## Chthonari impressions repainted, 13 December 2026
+
+Reviewed at Dermot's ask and repainted in individual earth tones at his *"Yes, earth tones"*; filed at *"Yes, file all six"*. The record is `images.md` § 127.
+
+| File | Page | What failed | Replaced by |
+|---|---|---|---|
+| `akkit-2026-12-13.jpg` | Akkit | The small pale housing on the channel floor read as a present-day lighter (rung 7); the hide in slate and bronze, with beads like rivets, read as metal. | An edit of this plate: the housing as a seamless grey-green pebble-like container, the hide dark burnt umber, old and scarred. |
+| `kettsa-2026-12-13.jpg` | Kettsa | Ten-faced cone limbs with a ball at every joint, in cold slate and bronze, read as cast metal, riveted pipes round a lid (rung 3); the same view and pose as the other Chthonari plates (rung 6). | Deep warm umber, seen from behind toward the housing seam, painted from `chthonari-b.py`. |
+| `kattik-2026-12-13.jpg` | Kattik | Cast metal, as Kettsa's (rung 3), and the shared view and pose (rung 6). | Red-sandstone hide with a pad on the slate slab's edge, painted from `chthonari-b.py` in a second round. |
+| `tekka-2026-12-13.jpg` | Tekka | Cast metal, as Kettsa's (rung 3), and the shared view and pose (rung 6). | Dark coppery brown along the member, painted from `chthonari-b.py` in a second round. |
+| `tsikk-2026-12-13.jpg` | Tsikk | Cast metal, as Kettsa's (rung 3), and the shared view and pose (rung 6). | Ochre-gold, small in a wide space under the ring, painted from `chthonari-b.py` in a second round. |
+| `tikket-2026-12-13.jpg` | Tikket | Cast metal, as Kettsa's (rung 3), and the shared view and pose (rung 6). | Ochre-brown with umber patches, two limbs laid up the mount, painted from `chthonari-b.py` in a second round. |

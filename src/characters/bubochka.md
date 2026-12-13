@@ -11,6 +11,8 @@ description: "A trainee rabbit assigned to Agent Barsik at Eden Space Habitat, s
 image: bubochka.jpg
 image_alt: "Bubochka, a fluffy white lop-eared rabbit, sitting inside a large brown speckled mug filled with pink and white marshmallows on a long wooden worktable, a blank folio beside the saucer. Behind her is the bureau filing room: a pale wall of sealed handleless record drawers, a lit ceiling slot, and a sliver of the habitat's terraces through a curved window."
 known_codex: [deck-rounds-and-first-tunnel-survey]
+plain: "Bubochka is a rabbit on Eden Space Habitat, and a trainee of the Undercover Pets Detective Agency under Agent Barsik. The habitat's detective bureau has her on its books as a filing-room animal that nobody objects to. She is learning to sit very still where nobody looks twice, and to read a form for what is missing from it."
+plain_children: "Bubochka is a fluffy white rabbit on Eden, a big home in space. On paper she is just the rabbit in the filing room. She is really learning to work for a detective agency, and a cat called Barsik is her teacher. For practice she sits very still in a mug or on a windowsill. She notes who walks past without looking twice."
 ---
 
 Eden's civil detective bureau has Bubochka on its books as a filing-room courtesy animal, on loan from the station's small-livestock allowance and tolerated by the Detective Superintendent's office on the grounds that nobody objects to a rabbit. The paperwork is accurate as far as it goes. It does not go very far.

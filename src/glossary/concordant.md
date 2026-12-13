@@ -3,7 +3,7 @@ layout: glossary-entry.njk
 title: "Concordant"
 irish: "Comhréir"
 irish_gloss: "accord, things agreeing in proportion; plural Comhréireanna"
-revealed_by: s01e01c02
+revealed_by: s01e00c07
 revised_by: [s01e00c12]
 id: concordant
 category: "Cosmology"

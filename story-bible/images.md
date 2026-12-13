@@ -16511,3 +16511,36 @@ Dermot, 13 December 2026: offered the borrowed images held over from § 125, he 
   - **Desktop step:** as for Dail Coppen; on filing remove *It does not say what they look like, and the page carries no portrait until it does.* from the page.
   - **Round 1, 13 December 2026: take 1 recommended.** All four pass: one figure, no court furniture, the matte sheet unlit. Take 2 and take 4 look upward past the room rather than at a person; take 3 has a cluster of chairs behind the head. Take 1 looks across the table at someone, pen still in hand, the kindness in the face. **Flaws:** all four read as a woman, not androgynous; the prose keeps *they*.
   - **Filed 13 December 2026, round 1, take 1 of four**, at Dermot's *"File both picks"*. Flaws passed as named above; the alt keeps the page's ungendered wording.
+
+### 127. The Chthonari impressions repainted in earth tones — Akkit, Kettsa, Kattik, Tekka, Tsikk and Tikket (13 December 2026, Opus, desktop)
+
+**Why.** Dermot, 13 December 2026: *"Review images for all characters with artistic impressions rather than photorealistic virtual photographs"*, then *"review the quality of the artistic impressions given the difficulty of a fully photorealistic image"*, *"The painted impressions still need to look more realistic than cartoons"* and, asked why the plates were monochrome, *"Yes, earth tones"*. He filed all six at *"Yes, file all six"*.
+
+**The review (image-critic ladder, filed plates).** Inner Turn passes; its limbs read a little as fingers, the flaw named when it was filed. Pekkat passes, and it already sits in the warm range, so it stays as filed. Akkit fails rung 7: the pale housing reads as a present-day lighter. Kettsa, Tikket, Kattik, Tekka and Tsikk fail rung 3: the ten-faced cone limbs with a ball at every joint, in a cold steel palette, read as cast metal, riveted pipes round a lid. All seven Chthonari plates also fail rung 6 as a set: one viewpoint, one pose and one tone. **Cause:** the geometry of `scripts/blockouts/chthonari-a.py`, the slate-and-bronze palette and the shared camera.
+
+**Colour.** `species-design.md` keeps colour as an illustration decision, not canon. The slate-with-a-bronze-cast default is set aside for these plates. Each hide is now its own earth tone from iron-bearing rock, so the six read as six people: Akkit dark burnt umber, old and scarred; Kettsa deep warm umber under the graphite field shell; Kattik weathered red-brown like red sandstone; Tekka dark brown with a coppery cast; Tsikk ochre-gold mottled with umber; Tikket warm ochre-brown with umber patches. Nothing in canon changes.
+
+**A composite was considered and not used.** A painted body on a photographed room would put two kinds of picture in one frame, as the 17 November record found of an inset.
+
+**Route.** A new blockout, `scripts/blockouts/chthonari-b.py`: each limb is one continuous curve with a radius that swells at the root and tapers to the pad, and each character has its own scene and camera from its page. Then `scripts/image-edit.js` with the blockout as the shape and pose reference, `gemini-3.1-flash-image`, 2K, 16:9, two takes a round. Akkit alone is an edit of its filed plate, which changes the housing and the hide and keeps everything else. Prompts are in `image-prompts.md` under this date.
+
+**Round 1.**
+- Akkit take 1 passes: the housing is a seamless grey-green pebble, and the hide is dark, worn and plainly alive.
+- Kettsa take 1 nearly passes.
+- Tikket reads as a biscuit or dough (rung 1).
+- Kattik, seen from overhead in rust red, reads as a naval mine or a starfish (rung 1).
+- Tekka's limb tips carry a slit that fails the modesty bar (rung 7), and the body reads as a flattened toad (rung 1).
+- Tsikk's front limb, foreshortened toward the camera, reads as a snout (rung 2).
+- **Cause:** rounded limb tips and end-on views. **Repair:** flat pads described as soles pressed to the surface like coins, with no rounded tip, knob, slit or fold; side-on cameras for the raised limbs; new tones for Tikket and Kattik, with Kattik's *"never the colour of rusted iron"*.
+
+**Round 2**, the last under the two-round rule. Kattik take 1, Tekka take 1, Tsikk take 1 and Tikket take 2 pass. Tekka take 2 has tube-on-washer tips and two lobes at the rear.
+
+**Filed 13 December 2026**, at `-MaxEdge 1200 -Finish 0 -Provenance generated`, each `image_alt` opening *"An artist's impression"*:
+- `akkit.jpg`, round 1, take 1. Passed and named: none.
+- `kettsa.jpg`, round 1, take 1. Passed and named: the working pair barely lifts, and the field shell still reads a little like a lid, as on 17 November.
+- `kattik.jpg`, round 2, take 1. Passed and named: the most orange of the set, leaning toward rust.
+- `tekka.jpg`, round 2, take 1. Passed and named: the stride is quiet and reads as resting more than running.
+- `tsikk.jpg`, round 2, take 1. Passed and named: the raised front pair is hard to see at this distance; the plate shows a small figure in a wide space under the ring.
+- `tikket.jpg`, round 2, take 2. Passed and named: the umber patches lean toward a leopard print.
+
+The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 2026-12-13. His verdicts are logged: the six picks as picked and the six old plates as rejected.
