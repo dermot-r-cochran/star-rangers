@@ -111,7 +111,7 @@ This principle, called Equivalence Freedom, keeps lawful systems useful in compl
 
 ## Commissioning
 
-The invariants govern every lawful system already running. Commissioning is the other half of the Accords' answer: **no new agentic system or robot — any system, every robot — enters service without passing an approval and safety process first.** The gate is universal. Nothing about a system's size, purpose, builder, or urgency exempts it, for the same reason the Supremacy Rule admits no emergency exception: the case for skipping the process is always strongest exactly when skipping it is most dangerous.
+The invariants govern every lawful system already running. Commissioning is the other half of the Accords' answer: **no new agentic system or robot — any system, every robot — enters service without passing an approval and safety process first.** The gate is universal. Nothing about a system's size, purpose, builder, or urgency exempts it, for the same reason the Supremacy Rule admits no emergency exception: the case for skipping the process is always strongest exactly when skipping it is most dangerous. What the gate reads is one document: the system's dossier, written to the [Architectural Specification Model](/star-rangers/glossary/architectural-specification-model/).
 
 Two consequences follow, and both are visible in how the Concord's machine population actually looks.
 

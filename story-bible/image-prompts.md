@@ -7066,3 +7066,14 @@ The scene:
 > The plate shows Tikket, the youngest of a contractor crew, a little smaller than its crewmates, at the foot of a heavy square structural mount of plain dark metal on a broad foot plate, in the understructure beneath a space habitat's dock ring, seen from behind and above. Four limbs lie flat on the foot plate; the two limbs nearest the mount are laid up its upright face, pads flat to the metal. Nothing moves: the whole body attends to the mount, listening through it.
 
 The tone: *a warm mid ochre-brown, coarse-grained and pitted like weathered leather, with irregular darker umber patches, a young hide with little wear*.
+
+## 2026-12-13 — Cards for *The Tetrahedral Soul Theory* and *The Candleward Congregations* (Fable, desktop)
+
+Drawn, not generated. These are the cards' commands of record. Both entries come from houses of the Fellowship of Light, so both take the houses-of-faith family (§ 110): the muted gold accent and the `arch` mark. The stamp *Superseded* on the first is the Archive's, since the Five Layers replaced the model (`story-bible/intake-2026-12-13-sudowrite-archive-pages.md`).
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "THE TETRAHEDRAL","SOUL THEORY" -Category "DOCTRINAL RECORD" -Subtitle "Of the Four Corners" -Institution "Fellowship of Light, contemplative chapters" -Author "A KEEPER OF THE HOUSE" -Stamp "SUPERSEDED" -Motif rules -Accent "#CFAE6E" -Symbol arch -Out src\images\codex\tetrahedral-soul-theory.jpg
+.\scripts\make-codex-cover.ps1 -TitleLines "THE CANDLEWARD","CONGREGATIONS" -Category "CULTURAL RECORD" -Subtitle "The galley watch at the Hesketh yards" -Institution "Fellowship of Light, contemplative chapter" -Author "GRETA ALMGREN" -Motif rules -Accent "#CFAE6E" -Symbol arch -Out src\images\codex\the-candleward-congregations.jpg
+```
+
+Each was then tagged and listed with `node scripts/tag-provenance.js <file> --source card --tool "scripts/make-codex-cover.ps1"`.
