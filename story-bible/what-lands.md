@@ -1237,5 +1237,13 @@ Queue #235, PR #2781.
 Queue #236, no change.
 
 - *She looked at the line for the length of time the line deserved, which was not long, and did not fill it.* — withheld
-- *He sat with it for the better part of an hour, which the line did not deserve and the file did.* — distinction
+- *He sat with it for the better part of an hour — which the line did not deserve and the file did.* — distinction
 - *Against the Deputy's name, the initials. Against hers, nothing.* — the record
+
+### s01e00c08 · *Nobody Present*
+
+Queue #237, no change.
+
+- *Nobody present could contradict her. That was not the same as being right, and she knew the difference exactly, and the difference was the session's to carry.* — distinction
+- *The room was the room. The other room was also the room, and she was in both, which was the work.* — plain weight
+- *She did not strike the word. It was still true, and now she knew what it had been true instead of.* — recognition
