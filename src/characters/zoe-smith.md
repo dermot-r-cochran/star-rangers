@@ -10,6 +10,7 @@ tags: [human, star-rangers, field-officer, general-operations, boundary-watch, m
 description: "A career Field Officer on the boundary watch — the rank most civilians mean when they say a Star Ranger came, held on purpose and at length, and the officer the Corps quietly hands its rawest Deputies to first."
 image: "zoe-smith.jpg"
 image_alt: "Zoe Smith, a South Asian woman in her fifties with jaw-length dark hair streaked with grey, in plain dark brown Star Rangers service dress with a small tab of two coloured shapes at the collar, standing in a clean pale cream residential corridor of a space habitat that curves away behind her, flush doors and a plain rounded handrail along the walls, looking off to one side with a slight smile, unhurried and listening."
+plain: "Zoe Smith is a Field Officer of the Star Rangers, the rank most people mean when they say a Star Ranger came. She has held it for most of a long career, on boundary watches where authority sits with whoever is closest to the event. The Corps quietly hands her its rawest Deputies first."
 ---
 
 When somebody on a habitat deck says *a Star Ranger came*, the person they are remembering almost never held a captain's rank. They are remembering someone at [Field Officer](/star-rangers/lore/star-rangers-command-hierarchy/) — the first rank that can be posted independently, the last one most civilians ever stand in a corridor with, and the rung the collective word actually describes before it describes anything above it. Zoe Smith has held it for most of a long career, and holds it still.

@@ -10,6 +10,8 @@ tags: [human, eden, detective-superintendent, orbital-habitats-compact, undercov
 description: "Eden Space Habitat's Detective Superintendent — head of the habitat's civil detective bureau, and the officer of record whose paperwork Agent Barsik and trainee Bubochka's real work quietly hides behind."
 image: "rasa-oyelaran.jpg"
 image_alt: "Superintendent Rasa Oyelaran, a woman with short grey hair in a grey jacket over a maroon shirt, standing in a doorway in the foreground while two colleagues talk at a table in a bright, pale office behind her, terraces through the window."
+plain: "Rasa Oyelaran is the Detective Superintendent of Eden Space Habitat, the head of its civil detective bureau. Her books list a cat, Agent Barsik, and a rabbit, Bubochka, as station mascots. Nobody has ever told her what they really are, and she has suspicions that she has never filed."
+plain_children: "Rasa Oyelaran is the head detective on Eden, a big home in space. Her list says Barsik the cat and Bubochka the rabbit are just the station's pets. Nobody has ever told her what they really are. She has her own ideas about that. She has never put them in a report."
 ---
 
 Rasa Oyelaran runs the closest thing Eden Space Habitat has to an ordinary police detective bureau, and has done so long enough to stop being surprised by how much of it isn't ordinary at all. Eden's compliance framework — thirteen requirements and counting since the *Constant Margin* transit — routes most of its stranger paperwork through her office eventually, whether or not it was written with a civil detective bureau in mind.
