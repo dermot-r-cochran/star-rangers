@@ -1183,3 +1183,11 @@ Queue #229, PR #2775.
 - *A note nobody had signed was a note nobody could be ordered to withdraw.* — distinction
 - *"The note is true," Sen said. "It is true unsigned."* — answer
 - *"I want the line left because a name is not evidence."* — the record
+
+### s06e00c01 · *As It Stands*
+
+Queue #230, no change.
+
+- *This notice gave eleven people a condition. It gave the twelfth a position and a moment.* — distinction
+- *He took a sheet from his own book and wrote* Shepherd, *and stopped. The next thing a letter wants is somewhere to go.* — withheld
+- *A hundred and sixty agreements, and one initial at the close.* — the record
