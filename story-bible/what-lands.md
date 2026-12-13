@@ -1071,3 +1071,11 @@ Queue #215, no change.
 - *They had read* no finding *and heard* no*, because that was the shorter word and most people rounded to it.* — distinction
 - *"Rook-7 has no objection to being graded where it graded itself. It would have had an objection to being graded higher."* — answer
 - *The room had been fair to her. She could not see what she was owed beyond that.* — plain weight
+
+### s14e01c02 · *Not a Place You Tell From*
+
+Queue #216, no change.
+
+- *"A telling is not yours until somebody has heard it," said Stone-First.* — distinction
+- *"The smallest," said the one on the line, before the sound had finished, standing on the line, out loud, to everyone, and was right.* — recognition
+- *"Play it again."* — answer
