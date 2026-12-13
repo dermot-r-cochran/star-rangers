@@ -9130,3 +9130,7 @@ The chapter is drafted at S15E08C01 as a coda episode. Open for him, in the inta
 Dermot, verbatim: *"The heroes who never fumble are the ones nobody believes in - they're written to be admired, not recognised. A hero who drops the bag and then works out why is someone a reader can actually stand next to."* Nothing is open. The rule is in `CLAUDE.md` and the craft is `prose-style.md`, §12. The weekly unit review reports a hero who never fumbles across an episode, and nothing published is rewritten unless he asks.
 
 Addendum, same day: does every fumble mean a gap in the safety standards? No. The *why* sits in the person, in the standard, or at the edge of what is known, and the Safety Corps page already files Dock Seven's gap as the design. Recorded at his *"Yes, add it to the intake"*.
+
+## Avatars: how many, how born, animal form — `intake-2026-12-13-avatars-many-born-animal.md`, 13 December 2026 — RULED by him in three messages; animal form RULED the same day (*"A person in animal form (Recommended)"*)
+
+Dermot, verbatim: *"The upper strata could have unlimited avatars without difficulty. A celestial with more than one avatar might lose track."*, then *"The avatar would still be born or made in the natural way despite being an image or projection of its source."* and *"The avatar could appear in the form of an animal."* Nothing is open. Nothing under `src/` changes; the avatar glossary entry and *The Avatar Exception* may each gain a sentence when a chapter needs it.
