@@ -6971,3 +6971,10 @@ Prompts of record: `images.md` § 126.
 - **Tool:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only dail-coppen,marchant --variations 4`; take 1 of four, at Dermot's *"File both picks"*. Verdicts in `images.md` § 126.
 - **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.
 
+## 2026-12-13 — Card for *The Frame and the Immunity* (Opus, desktop)
+
+Drawn, not generated. This is the card's command of record. The entry is a Survey Corps filing, so it takes the Archive family (§ 110): the pale blue accent and the `shelf` mark. The stamp *Superseded* is the Archive's, since the finding no longer stands (`story-bible/intake-2026-12-13-patience-first-krenyi-origin.md`).
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "THE FRAME AND","THE IMMUNITY" -Category "SURVEY RECORDS" -Subtitle "The Krenyi and the human frame" -Institution "Survey Corps Xenobiology Office" -Author "TAXONOMIST AIDEEN FARRANT" -Stamp "SUPERSEDED" -Motif rules -Accent "#8FA8D8" -Symbol shelf -Out src\images\codex\the-frame-and-the-immunity.jpg
+```

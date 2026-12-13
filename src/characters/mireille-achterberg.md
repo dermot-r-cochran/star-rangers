@@ -35,4 +35,4 @@ The record gives her no age, no world, no date and no other work. Where the Comp
 - [On Krenyi Longevity: The Repair Agent and the Engineered-Transit Hypothesis](/star-rangers/codex/krenyi-longevity-repair-agent/)
 - [The Krenyi](/star-rangers/lore/krenyi/), and its section on the origin the record does not hold
 - [Mnemari](/star-rangers/lore/mnemari/), the contrast the paper draws
-- [Cross-Biosphere Taxonomy](/star-rangers/lore/cross-biosphere-taxonomy/), which files humans and Krenyi as peoples of independent origin
+- [Cross-Biosphere Taxonomy](/star-rangers/lore/cross-biosphere-taxonomy/), which files humans and Krenyi under one frame and does not say whether they are related
