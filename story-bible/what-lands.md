@@ -1159,3 +1159,11 @@ Queue #226, PR #2772.
 - *She would have to ask. That was the whole of it. The book did not offer.* — custom
 - *Below the terrace the tide was doing something patient to the stones.* — withheld
 - *The corrector came and looked at the sheet and went away. It was still wrong.* — dry
+
+### s13e01c02 · *A Door Was Given*
+
+Queue #227, no change.
+
+- *Bram carried the lamp and the grey case. Wren carried the names.* — distinction
+- *He lowered it. The room went dark. There was nothing in the room.* — withheld
+- *He went up, and barred the door, and the count was one more.* — custom
