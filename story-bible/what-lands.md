@@ -1255,3 +1255,11 @@ Queue #238, no change.
 - *The hauler had not flown outside the envelope. There had been no envelope.* — distinction
 - *The board cannot pass what could not have failed.* — the record
 - *There were six names in her jacket. She took the sheet out, looked at it, and did not file it anywhere. Whoever the board sent her, she would check their seals herself.* — withheld
+
+### s00e04c01 · *Counted*
+
+Queue #239, no change.
+
+- *The inbound hull had put down forty-one pallets at the second lock, and the manifest said forty-two.* — the record
+- *Fourteen sets of initials in fourteen hands. Beside one of them, small, a single word:* term? — distinction
+- *She read it through for what was on it and what was not. Then she dated it and left the second column empty, as it was.* — withheld
