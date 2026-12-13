@@ -1135,3 +1135,11 @@ Queue #223, no change.
 - *Bench: Nobody is hurt by a paper. / Cradle: Not by the paper.* — answer
 - *This one said what he would have liked to find, which was worse.* — recognition
 - *He went out by the side door. From inside it was grey, like everything else in the bay. He had been through it a good many times and had not looked at it before.* — withheld
+
+### s17e02c01 · *Held in Place*
+
+Queue #224, no change.
+
+- *He had the three on his desk together. None of them was wrong, and no two of them could be done to the same thing.* — distinction
+- *You are detained. You are not accused. To be without a certificate is not an offence of yours.* — the record
+- *Then she closed the book, with the three boxes at the end of the line still empty, and went off shift.* — withheld
