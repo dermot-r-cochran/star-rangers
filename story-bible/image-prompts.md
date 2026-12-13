@@ -6978,3 +6978,14 @@ Drawn, not generated. This is the card's command of record. The entry is a Surve
 ```powershell
 .\scripts\make-codex-cover.ps1 -TitleLines "THE FRAME AND","THE IMMUNITY" -Category "SURVEY RECORDS" -Subtitle "The Krenyi and the human frame" -Institution "Survey Corps Xenobiology Office" -Author "TAXONOMIST AIDEEN FARRANT" -Stamp "SUPERSEDED" -Motif rules -Accent "#8FA8D8" -Symbol shelf -Out src\images\codex\the-frame-and-the-immunity.jpg
 ```
+
+## 2026-12-13 — Cards for *The Tetrahedral Soul Theory* and *The Candleward Congregations* (Fable, desktop)
+
+Drawn, not generated. These are the cards' commands of record. Both entries come from houses of the Fellowship of Light, so both take the houses-of-faith family (§ 110): the muted gold accent and the `arch` mark. The stamp *Superseded* on the first is the Archive's, since the Five Layers replaced the model (`story-bible/intake-2026-12-13-sudowrite-archive-pages.md`).
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "THE TETRAHEDRAL","SOUL THEORY" -Category "DOCTRINAL RECORD" -Subtitle "Of the Four Corners" -Institution "Fellowship of Light, contemplative chapters" -Author "A KEEPER OF THE HOUSE" -Stamp "SUPERSEDED" -Motif rules -Accent "#CFAE6E" -Symbol arch -Out src\images\codex\tetrahedral-soul-theory.jpg
+.\scripts\make-codex-cover.ps1 -TitleLines "THE CANDLEWARD","CONGREGATIONS" -Category "CULTURAL RECORD" -Subtitle "The galley watch at the Hesketh yards" -Institution "Fellowship of Light, contemplative chapter" -Author "EDDA LINDHOLM" -Motif rules -Accent "#CFAE6E" -Symbol arch -Out src\images\codex\the-candleward-congregations.jpg
+```
+
+Each was then tagged and listed with `node scripts/tag-provenance.js <file> --source card --tool "scripts/make-codex-cover.ps1"`.
