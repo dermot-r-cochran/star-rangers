@@ -1223,3 +1223,11 @@ Queue #234, PR #2780.
 - *The tab came off with a thumbnail in the flagship's lock, because there was no ceremony in the order and she had read the order.* — custom
 - *What the order had given her … was a hull built not to get anywhere first.* — recognition
 - *Last, because it was where her feet went, the flight deck.* — withheld
+
+### s04e03c02 · *The Other Column*
+
+Queue #235, PR #2781.
+
+- *Nobody had corrected a figure. The figures stood exactly where two instruments had put them. A metrologist had corrected three words.* — distinction
+- *She filed the count as a count. Then she left the hall the way she had come, obviously.* — dry
+- *The last time he stood here it had been nine.* — withheld
