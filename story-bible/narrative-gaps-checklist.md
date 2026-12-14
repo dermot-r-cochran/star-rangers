@@ -2,6 +2,8 @@
 
 What's actually written versus what the story bible and site copy have committed to. **Re-derived from `src/seasons/` on 2026-10-03**, per this file's own standing instruction not to trust it once stale (the previous derivation, 2026-08-10, said 44 chapters; disk said 69). **Re-counted from disk on 2026-10-06**: the opening line below had still said 69, twelve and seven while the table under it said 86, fourteen and eight, and disk said 93. **Re-derived from `src/seasons/` and `lib/storyline-threads.js` on 20 October 2026**, after the Arcs and Threads extractor (`scripts/extract-arcs.js`) reported the counts below as stale: the file said 93 and 94 chapters, disk said 114 (chapter files only, episode `index.md` files excluded). Open questions this raises are indexed in `open-questions.md`.
 
+**Re-derived from `src/seasons/` and `lib/storyline-threads.js` on 14 December 2026**, at `origin/main` `a7760540`, by the weekly pass: this line said 207 (27 November) and the note under the *By thread* table said 233 in eight threads (29 November), while disk held **253 chapter files in nineteen seasons (0 to 18) and nine storyline threads**: Season 0 twelve, 1 thirty-four, 2 seventeen, 3 fifteen, 4 thirteen, 5 eleven, 6 twelve, 7 eleven, 8 nine, 9 fourteen, 10 fourteen, 11 fourteen, 12 fifteen, 13 thirteen, 14 thirteen, 15 ten, 16 ten, 17 eight, 18 eight. The twenty since 29 November: S15E07C02 *Consistent With* (1 December, #2266); Season 17, eight (7 and 8 December, #2397 to #2431); S06E00C02 and C03 (8 December, #2444); Season 18, eight, with the new thread *The Quiet Houses* (8 and 9 December, #2456 to #2492); and S15E08C01 *Got Twice* (11 December, #2628).
+
 **Re-counted from disk on 27 November 2026**, by the critic read of #2159: the 23 November line below said 205 with Season 8 at seven, and at `49481de5` disk held 206, Season 8 holding eight, as `thread-completion-2026-11-27.md` counted. Season 8 also ends on a finale at Episode 7, so eleven seasons do (0, 3 and 6 to 14), not the ten listed below. *None Put*, S15E01C01, landed later the same day (#2160) and makes 207 chapter files in sixteen seasons (0 to 15). Before that: **205 chapter files exist across fifteen seasons (0 to 14) and eight storyline threads** (counted from disk 2026-11-23, after Dermot's *"At least 7 episodes per season"* and his finale request of the same day added seventy-nine: Season 0 twelve, 1 thirty-four, 2 sixteen, 3 fifteen, 4 eleven, 5 eleven, 6 ten, 7 eleven, 8 seven, 9 twelve, 10 fourteen, 11 fourteen, 12 fifteen, 13 ten, 14 thirteen; every season now has at least seven episodes, Episode 0 counted, and Seasons 0, 3, 6, 7, 9, 10, 11, 12, 13 and 14 end on a finale at Episode 7; Season 5's Dock Seven episode is now Episode 6 and *As It Stands* is S06E00C01. The count below this note is the earlier one.) Before that: **126 chapter files exist across fifteen seasons (0 to 14) and eight storyline threads** (counted from disk 2026-11-23, with *At Its Ends*, S05E00C03, added that day; this line said 124 and *Season 0 six* until then, having missed *Correctly Formed* of 19 November: Season 0 seven, 1 thirty, 2 fifteen, 3 eleven, 4 six, 5 seven, 6 four, 7 four, 8 two, 9 five, 10 seven, 11 eight, 12 nine, 13 four, 14 seven; the 16 November count was 124, the 9 November count was 120, the 2 November count 119, the 26 October count 118, the 20 October count 114).
 
 ---
@@ -30,13 +32,16 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 | Thread | Seasons | Chapters | State |
 |---|---|---|---|
 | **Founding Era** | 0 | 12 | **Complete** — 2712 departure through the 2723 signing; nothing proposed |
-| **Tissadelle Shepherd's Arc** | 1, 3, 5, 6, 7, 15 | 90 | **Complete** — Season 15, seven episodes, closed by S15E07C01 *You're Up Early* (27 November 2026); its second chapter, S15E07C02 *Consistent With* (1 December 2026, #2266), now ends it |
+| **Tissadelle Shepherd's Arc** | 1, 3, 5, 6, 7, 15 | 93 | **Complete** — Season 15 closed by S15E07C01 *You're Up Early* (27 November 2026) and S15E07C02 *Consistent With* (1 December 2026, #2266); since 11 December the season ends on its coda, Episode 8, S15E08C01 *Got Twice*, the Council seated (#2628). Season 6 holds twelve since S06E00C02 and C03 were placed (8 December 2026, #2444) |
 | **Undercover Pets** | 2 | 17 | **Complete** — coda S02E13C01 *Not Carried*, Lev Saunders as a Cadet in 2837 (28 November 2026) |
-| **Orbital Five-O** | 4, 10 | 27 | **Complete** — coda S04E07, the Threnody matter closed (27 November 2026) |
+| **Orbital Five-O** | 4, 10, 17 | 35 | **Complete** — coda S04E07, the Threnody matter closed (27 November 2026); a third season, Season 17, seven episodes and eight chapters (7 and 8 December 2026), closed by S17E07C01 *In Whose Hands* and S17E07C02 *Because the Bed Was Free* (#2431) |
 | **Church Space** | 8 | 9 | **Complete** — coda S08E08C01 *If There's Anything* (27 November 2026); tier-gated to the contemplative editions |
 | **Young Star Rangers** | 9 | 14 | **Complete** — coda S09E08, Varn's reposting (27 November 2026) |
 | **Below the Roof** | 11, 12, 14, 16 | 52 | **Complete** — Season 16, the fourth and last, closed by S16E07 *Who Was There* and *Slept Through It* (29 November 2026) |
 | **The Infinite Castle and the Timeless Library** (Five Islands) | 13 | 13 | **Complete** — coda S13E08, a crowning entered three ways (28 November 2026) |
+| **The Quiet Houses** | 18 | 8 | **Season 18 complete** — registered 8 December 2026 with S18E01C01 *The Night's Line* (#2456); seven episodes, closed 9 December by the finale S18E07C01 *Go and Sit Down* and S18E07C02 *The Next Leaf* (#2492). Not tier-gated. Whether a second season follows is his, after he has read this one (treatment choice 16 (a)) |
+
+**Re-counted from disk on 14 December 2026**, at `a7760540`: 253 chapter files in nineteen seasons (0 to 18), nine threads, the table above. Counted per `lib/storyline-threads.js`, chapters as `sNNeNNcNN.md` under each season; the per-season counts are in the note at the head of this file.
 
 **Re-counted from disk on 29 November 2026**, at the close of the completion plan (`thread-completion-2026-11-27.md`): 233 chapter files in seventeen seasons (0 to 16), eight threads, every one complete. Counted per `lib/storyline-threads.js`, chapters as `sNNeNNcNN.md` under each season.
 
@@ -126,11 +131,35 @@ against `src/seasons/` on 20 October 2026 and held.
   thirteen chapters in all; see the *Five Islands* entry under the completion
   plan above.
 
-- [ ] **Orbital Five-O, third season (Season 17): a mind that chose the Kernel.**
+- [x] **Orbital Five-O, third season (Season 17): a mind that chose the Kernel.**
   Treated 7 December 2026 (`five-o-third-season-treatment.md`) on his four
   rulings of that day (`intake-2026-12-07-five-o-third-season.md`); eight
-  choices ruled the same day, all as recommended; nothing drafted, the
-  season not registered.
+  choices ruled the same day, all as recommended. This line said *nothing
+  drafted, the season not registered* until 14 December 2026.
+  Paid 7 and 8 December 2026 by Season 17, registered on the thread with its
+  first chapter (#2397): seven episodes, eight chapters, all *2830 UCSD*,
+  each drafted on Fable and ruled as recommended (`intake-2026-12-07-s17e01.md`
+  to `intake-2026-12-08-s17e07.md`). S17E01C01 *Declared Mass* (#2397),
+  S17E02C01 *Held in Place* (#2410), S17E03C01 *The Door from Outside*
+  (#2413), S17E04C01 *Nothing Held Against It* (#2416), S17E05C01 *A Name at
+  the Foot* (#2418), S17E06C01 *A Sensible Distance* (#2422), and the
+  finale, S17E07C01 *In Whose Hands* and S17E07C02 *Because the Bed Was
+  Free* (#2431).
+
+- [x] **A contemplative season (Season 18): *The Closing Count*, working
+  title.** Treated 8 December 2026 (`contemplative-season-treatment.md`) on
+  his directions of that day (`intake-2026-12-08-contemplative-season.md`);
+  seventeen choices ruled the same day, all as recommended. Drafted 8 and 9
+  December 2026 as Season 18 of a new, ungated thread, *The Quiet Houses*,
+  registered with its first chapter (#2456): seven episodes, eight chapters,
+  *2836 UCSD*, midsummer to midwinter, each drafted on Fable and ruled as
+  recommended (`intake-2026-12-08-s18e01.md` to `intake-2026-12-08-s18e07.md`).
+  S18E01C01 *The Night's Line* (#2456), S18E02C01 *The House Listens*
+  (#2465), S18E03C01 *The Reader's Chair* (#2469), S18E04C01 *The Ruled Page*
+  (#2473), S18E05C01 *A Night in Ten* (#2478), S18E06C01 *At Grade* (#2485),
+  and the finale, S18E07C01 *Go and Sit Down* and S18E07C02 *The Next Leaf*
+  (#2492). Whether a second season joins the thread is decided after he has
+  read this one (treatment choice 16 (a)).
 
 ### Thread completion: the map of 27 November 2026
 
@@ -317,8 +346,11 @@ Finished prose in the story-bible waiting for a slot; each stays out of
 ### Worlds from the July intake
 
 - [x] Fliade, Umbral Moon — written.
-- [ ] **Kalypsis Dawn** — still live, and known to contradict canon as
-  drafted (#472).
+- [x] **Kalypsis Dawn** — still live, and known to contradict canon as
+  drafted (#472). Paid 19 August 2026 by `src/lore/kalypsis-dawn.md` (#475),
+  the fix for #472, which closed the same day: the Overfold usages went to
+  fold transit or boundary-zone proximity (`open-questions.md`, *Kalypsis
+  Dawn*). This line stayed open in error until 14 December 2026.
 
 ---
 
