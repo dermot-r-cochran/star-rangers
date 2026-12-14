@@ -9,6 +9,9 @@ one slip corrected ("Condordance"):
 > They work both ways as individual Harmonarchs and as Plural Mind of the
 > Universal Concordance
 
+> It is like a collective Government executive in which the members of
+> Government also have individual portfolios
+
 ## Already in place
 
 Both of the first two readings had been applied on 13 Dec in eb1acd77
@@ -26,7 +29,9 @@ Both of the first two readings had been applied on 13 Dec in eb1acd77
 governing its own Concordant Zone. Together, in council, they are one Plural
 Mind: the Plural Mind of the Universal Concordance. Neither way replaces the
 other. The Plural Mind is these same minds, not a further being or a Cascade
-tier, and a Harmonarch stays itself while it is part of it.
+tier, and a Harmonarch stays itself while it is part of it. His likeness: a
+collective government executive whose members also hold individual portfolios.
+The zone is the portfolio, and the Plural Mind is the government acting as one.
 
 This extends canon and moves nothing. The Council page already held that
 singular and plural records of an Authority describe "the same institution from
@@ -35,7 +40,8 @@ active but harmonized".
 
 ## Where it was written
 
-- `glossary/council-of-harmonarchs.md`: a paragraph after *How It Decides*.
+- `glossary/council-of-harmonarchs.md`: a paragraph after *How It Decides*,
+  with the government likeness.
 - `glossary/concordant-principal.md`: one sentence after the two offices.
 - `story-engine/canonical-glossary-and-migration-guide.md`: a *Both ways* line
   under Plural Universal Authority. Under Plural Absorption, a note that in a
