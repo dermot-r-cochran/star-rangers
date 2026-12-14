@@ -1,7 +1,7 @@
 ---
 layout: lore-entry.njk
 title: "The Oversight Council"
-revealed_by: s06e01c02
+revealed_by: s00e04c01
 category: "Institutions"
 tags: [star-rangers, oversight-council, inspectorate, charter, neutrality, institutions, solar-system, federation-of-sentient-beings, celtic-union, cerebraun-hegemony, history]
 description: "The civilian body the Star Rangers answer to, and the only one: what the 2723 charter made it, why a clause written against Solar System factions came to bind the Corps toward every people, and how a council seated by one system has been drifting, seat by seat, toward being seated by all who recognise the Corps."
