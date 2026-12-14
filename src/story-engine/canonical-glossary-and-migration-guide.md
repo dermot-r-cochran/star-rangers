@@ -188,7 +188,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 - **Composition (settled 2026-07-26):** A **body**, not a separate mind installed above the zones — the **Council of Harmonarchs** (every Concordant Principal in the universe, sitting together) plus a presiding seat held by the universe's **founder**, its originating **seed mind** where the universe was noögenically seeded. Where there is no founder, the Council seats a **lead Harmonarch** from among its own members. Same office; different occupant.
 - **Notes:** This resolves the "singular or plural mind" phrasing in earlier records — both describe one institution. A Consensus Field is *how the Council decides*; a founder is *who presides while it does*. A plural formation descended from a seed mind (a Synarch Mind among them) occupies the presiding seat as one member, not as a second council. Formerly recorded as "Concordants" in the governance sense — that usage is deprecated. Universal Authorities are not supra-universal: their writ ends at their own universe's edge.
 - **Consequence:** An Authority cannot predate its universe's zones. No Concordant Zones → no Harmonarchs → no Council → no Authority, which is precisely what makes a Noögenic Protouniverse *proto*: **a founder without a Council is not an Authority.**
-- **On "answer to":** Principals answer to their universe's Authority, and that Authority is the body they sit in — subordination to a council, not to a superior being. The Council's writ is universe-wide where a Principal's ends at its zone boundary, and a Harmonarch outvoted in council is bound by the decision inside its own zone regardless.
+- **On "answer to":** Principals answer to their universe's Authority, and that Authority is the body they sit in — subordination to a council, not to a superior being. The Council's writ is universe-wide where a Principal's ends at its zone boundary, and a Harmonarch overruled in council is bound by the decision inside its own zone regardless.
 
 ### Council of Harmonarchs
 - **Layer:** Governance (Universe-Level)
@@ -210,7 +210,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 - **Layer:** Governance (Zone-Level)
 - **Definition:** The governing mind of a single Concordant Zone, administering the zone's rule-set day to day under the universe's Universal Authority. Commonly called a **Harmonarch**; both names are canonical, with "Concordant Principal" the formal office title.
 - **Notes:** Stewards, not legislators — the rules they administer are the Worldwright's design. A Principal's writ ends at its zone's boundary. Together with the Telearch line, Principals co-define the Mediarchs of their zone's forces.
-- **Two seats:** every Harmonarch governs its own zone *and* sits on the **Council of Harmonarchs** that constitutes its universe's Universal Authority. The Authority a Principal answers to is that council — the body it is a member of — not a separate mind above it. Being outvoted there still binds it at home.
+- **Two seats:** every Harmonarch governs its own zone *and* sits on the **Council of Harmonarchs** that constitutes its universe's Universal Authority. The Authority a Principal answers to is that council — the body it is a member of — not a separate mind above it. Being overruled there still binds it at home.
 
 ### Telearchs
 - **Layer:** Coordination

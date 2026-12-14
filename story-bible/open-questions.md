@@ -182,13 +182,14 @@ the 30 November triage left.
 
 ---
 
-## "Outvoted" in a Council that does not count votes — daily flaw check, 14 December 2026 — OPEN, his to choose
+## "Outvoted" in a Council that does not count votes — daily flaw check, 14 December 2026 — RULED 14 December 2026, (a) (*"All as recommended"*)
 
 1. **The Council of Harmonarchs decides *"through a Consensus Field rather than by counting votes … without a tally"*** (`src/glossary/council-of-harmonarchs.md:36`; the guide's *"rather than by vote-counting"*, `src/story-engine/canonical-glossary-and-migration-guide.md:196`). Six lines then speak of a Harmonarch or Principal being *outvoted* in council: `council-of-harmonarchs.md:9` (plain) and `:44`, `universal-authority.md:36`, the guide at `:191` and `:213` (*"Being outvoted"*), and `who-governs-a-universe.md:43`. The 14 December *Plural Mind* ruling did not touch either wording; the clash predates it.
    - Options:
      - (a) **Recommended.** *outvoted* → *overruled* in each place (*"Being overruled"* at the guide's `:213`). The binding rule itself is unchanged, and nothing then implies a tally.
      - (b) Keep *outvoted* and soften `:36` to say a Consensus Field *reaches one position without a tally of persons*, so a position can still lose. This moves the definition, which works.
      - (c) Leave both: read *outvoted* as the human gloss the record uses for a position that did not carry.
+   - **RULED 14 December 2026, (a)** (his words, verbatim: *"All as recommended"*; `origin: accepted`). *outvoted* became *overruled* in all six lines named above, and in a seventh, `src/glossary/concordant-principal.md:25`, which the 14 December *Plural Mind* ruling (#2819) added after this point was written; the ruling's "in each place" covers it. `src/lore/trapunto-archecluster.md:30` keeps *outvoted*: there it is said of gravity, not of the Council. Decided by him directly, so the Fable approval step queued for it the same day is not needed.
 
 ---
 
@@ -253,12 +254,12 @@ His words, verbatim: *"A new story thread and metacycle starting around 4275 UCS
 
 Ruled: a second cycle in the first membrane, with its own record. Nothing in `src/` or `lib/storyline-threads.js` changes until a first season is planned and the thread is named.
 
-## Longevity and repair in the Fifth Millennium — `intake-2026-12-11-fifth-millennium-longevity.md`, 11 December 2026 — 1 RULED 11 December 2026, (a) (*"Agreed"*); 2 DESIGNED by Fable 14 December 2026, `design-2026-12-14-fifth-millennium-longevity.md`, choices open for him
+## Longevity and repair in the Fifth Millennium — `intake-2026-12-11-fifth-millennium-longevity.md`, 11 December 2026 — 1 RULED 11 December 2026, (a) (*"Agreed"*); 2 DESIGNED by Fable 14 December 2026, `design-2026-12-14-fifth-millennium-longevity.md`; RULED 14 December 2026, (a) in each (*"All as recommended"*)
 
 His words, verbatim: *"In the Fifth Millennium humans start to become much longer lived and age much slower. The first anti ageing treatment starts at age 30 and the final stage around age 50, with an apparent age of about 40. Most physically and mental disabilities can be repaired using similar technologies. Some neurodivergent people would not even want to be repaired. They would refuse and prefer to be different. No one is forced or coerced."*
 
 1. **The 24 November psychopathy ruling meets "no one is forced":** (a) recommended, the 2826 line holds and "no one is forced" covers repair only; (b) repair is offered and refusable by all, and 2826's monitoring is left behind; (c) psychopathy is not a "disability" here and is met as in 2826.
-2. **Design:** (the length of a treated life is ANSWERED by his second addendum: two halvings of the ageing rate, at 30 and 50, no third, no set upper limit, varying between people). The other three are DESIGNED by Fable, 14 December 2026, in `design-2026-12-14-fifth-millennium-longevity.md`, which holds the record lines, the options and the proposed text. Nothing in it is canon until he rules:
+2. **Design:** (the length of a treated life is ANSWERED by his second addendum: two halvings of the ageing rate, at 30 and 50, no third, no set upper limit, varying between people). The other three are DESIGNED by Fable, 14 December 2026, in `design-2026-12-14-fifth-millennium-longevity.md`, which holds the record lines, the options and the proposed text. **RULED 14 December 2026, (a) in each of the three** (his words, verbatim: *"All as recommended"*; `origin: accepted`), recorded as the fifth addendum in the intake. Story bible only; no page under `src/` changes. The options were:
    - **When the treatment begins:** (a) recommended, the first stage first given in the opening decades of the millennium, 4001 to about 4050, so that in 4275 the eldest treated people have lived about 255 to 304 years and nobody can yet say how long a treated life lasts; (b) within a lifetime of the thread, about 4200 to 4245; (c) undated until the first season.
    - **Who first gave it:** (a) recommended, ordinary human medicine, cleared slowly as an enhancement and given to adults who asked and were told what was not known, with no discoverer named; (b) the service that sends the voyages, to its crews first; (c) a named discoverer or house, designed with the second cycle's world.
    - **Whether it reaches other peoples on the human frame:** (a) recommended, humans only, as a fact of medicine and not a rule of exclusion; never given to Krenyi, and the record never says whether it could work in one, because the Krenyi origin is shut; (b) humans and Krenyi; (c) a treatment of the same kind for each people.

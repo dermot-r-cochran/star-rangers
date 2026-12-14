@@ -50,7 +50,7 @@ These follow from rules he has already made. Each is named so he can overrule it
 
 1. **The 2826 psychopathy line holds in the second cycle, and "no one is forced" covers repair only.** A person may refuse the treatment or a repair. Where a risk to others remains, the measure is monitoring or a restriction as care, as in 2826, never a forced repair. Offered beside (b), repair refusable by all with the 2826 monitoring left behind, and (c), psychopathy outside "disability".
 2. **The four readings above stand as his:** no plural system is offered repair; the treatment is somatic, not heritable; a treated adult is pictured at about 40; refusing repair is never written as a loss.
-3. **Still open:** the design questions under *Open for him*, 2, when a chapter needs them.
+3. **Still open:** the design questions under *Open for him*, 2, when a chapter needs them. *(Ruled 14 December 2026: see the fifth addendum.)*
 
 ## Addendum: longer journeys (`origin: his`)
 
@@ -92,7 +92,7 @@ So a body that would have lived to 80 or 90 untreated lives to about 210 to 250.
 
 **Two corrections that follow from it** (`origin: extension`, arithmetic on his words):
 - **"Looks about 40" is true at 50, not for ever.** After the last stage a person keeps ageing, slowly: about 50 at 90 and about 60 at 130. The accepted portrait reading (*a treated adult is pictured at about 40*) therefore means at the last stage; an older treated person is pictured at their biological age from the table.
-- **The voyage bearing in the first addendum still holds.** A 150-year voyage begun at 50 ends at a biological age of about 65.
+- **The voyage bearing in the first addendum still holds.** A 150-year voyage begun at 50 ends at a biological age of about 78 (40 + 150 ÷ 4; corrected 14 December 2026 from *"about 65"*, arithmetic, as the 14 December design flagged).
 
 **Against the record.** Two treatments with a hard stop keep the line in `what-the-record-refuses.md` intact: life is longer, but no treatment makes it endless, and death stays real.
 
@@ -128,3 +128,14 @@ His words, the same day, following the voyages addendum:
 ## Who wrote it
 
 Opus recorded his directions, checked them against the record, and settled what precedent answers. No prose and no design were written.
+
+## Fifth addendum: the design ruled, 14 December 2026 (`origin: accepted`, his *"All as recommended"*)
+
+The three design questions under *Open for him*, 2, designed by Fable in `design-2026-12-14-fifth-millennium-longevity.md`, are ruled (a) in each:
+
+1. **When the treatment begins:** the first stage was first given in the opening decades of the millennium, between 4001 and about 4050. No year inside the range is fixed. In 4275 the eldest treated people have lived about 255 to 304 years and are biologically about 91 to 104, and nobody can yet say how long a treated life lasts. Not chosen: (b) about 4200 to 4245; (c) undated.
+2. **Who first gave it:** ordinary human medicine, with no one named. It was cleared slowly as an enhancement, under its own certification, and given to adults who asked for it and were told plainly what was not yet known. Not chosen: (b) the voyage service, to its crews first; (c) a named discoverer or house.
+3. **Whether it reaches other peoples on the human frame:** humans only, as a fact of medicine and not a rule of exclusion. It is never given to Krenyi, and the record never says whether it would work in one, because the Krenyi origin is shut (13 December ruling). Not chosen: (b) humans and Krenyi; (c) a treatment of the same kind for each people.
+4. **Which disabilities fall outside *most*:** the record states kinds of limit and names no condition. The four kinds are what repair cannot return (memory, skill, years), what has still to be learned, what could be mended only by changing the person, and ageing and death, which are not disabilities. Not chosen: (b) a short named list; (c) left unsaid.
+
+The design file's own wording carries the detail. Its phrasings came with the ruling unseen, so they are chosen, not ruled, and his to amend. Story bible only: nothing under `src/` changes, and the second cycle stays unpublished until a first season is planned. The design's lifespan-table seam (biological 110 is reached at about 330 years lived) is left as noted there; lifespan is not reopened.
