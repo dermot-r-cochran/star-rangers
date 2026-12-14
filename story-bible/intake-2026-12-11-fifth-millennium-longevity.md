@@ -40,7 +40,7 @@ These follow from rules he has already made. Each is named so he can overrule it
 - (b) Repair is offered to everyone and refused by anyone, psychopathy included, and the 2826 monitoring is a first-cycle practice that the second cycle has left behind.
 - (c) Psychopathy falls outside "disability" altogether, and the second cycle meets it as 2826 does.
 
-**2. Still open, no question put yet.** These are design, so they are Fable's or his when a chapter needs them. **DESIGNED by Fable, 14 December 2026:** the last three are answered as options, one recommended in each, in `design-2026-12-14-fifth-millennium-longevity.md`. Nothing there is canon until he rules.
+**2. Still open, no question put yet.** These are design, so they are Fable's or his when a chapter needs them. **DESIGNED by Fable, 14 December 2026:** the last three are answered as options, one recommended in each, in `design-2026-12-14-fifth-millennium-longevity.md`. **RULED 14 December 2026, all as recommended** (*"All as recommended"*): see *Ruled, 14 December 2026*, below.
 - how long a treated life lasts, and whether there is a ceiling (answered by his second addendum, below);
 - when in the Fifth Millennium the treatment begins, and who first gave it;
 - whether it reaches other peoples who share the human frame, or humans only;
@@ -92,7 +92,7 @@ So a body that would have lived to 80 or 90 untreated lives to about 210 to 250.
 
 **Two corrections that follow from it** (`origin: extension`, arithmetic on his words):
 - **"Looks about 40" is true at 50, not for ever.** After the last stage a person keeps ageing, slowly: about 50 at 90 and about 60 at 130. The accepted portrait reading (*a treated adult is pictured at about 40*) therefore means at the last stage; an older treated person is pictured at their biological age from the table.
-- **The voyage bearing in the first addendum still holds.** A 150-year voyage begun at 50 ends at a biological age of about 65.
+- **The voyage bearing in the first addendum still holds.** A 150-year voyage begun at 50 ends at a biological age of about 78 (40 + 150 ÷ 4; corrected 14 December 2026 from "about 65", an arithmetic slip).
 
 **Against the record.** Two treatments with a hard stop keep the line in `what-the-record-refuses.md` intact: life is longer, but no treatment makes it endless, and death stays real.
 
@@ -125,6 +125,20 @@ His words, the same day, following the voyages addendum:
 - **"Not directly reachable" leaves the indirect way open.** A crew may fold or ride a corridor to the nearest reachable star, then go on at sublight speed. That is the usual shape of a Fifth Millennium voyage of discovery.
 - **Such a system may be seen before it is reached.** Ordinary astronomy can see a star at any distance light allows. What neither channel gives is a way there, and what a sublight crew brings back is what no telescope can: the system itself, close up. Whether a given system was known from afar before its voyage is a matter for each chapter.
 
+## Ruled, 14 December 2026 (`origin: accepted`, his *"All as recommended"*)
+
+He ruled the four design questions in `design-2026-12-14-fifth-millennium-longevity.md` as Fable recommended, (a) in each. The alternatives offered are recorded there. The record text, as proposed:
+
+1. **When it began, and who first gave it.** The first stage was first given in the opening decades of the Fifth Millennium, between 4001 and about 4050 UCSD. In 4275 the eldest treated people have lived between about 255 and 304 years. So few, if any, have died of age that nobody in 4275 can yet say how long a treated life lasts. The treatment came out of ordinary human medicine. It was cleared slowly, as an enhancement and not a repair, and given to adults who asked for it and were told what was not known. The second cycle's record names no discoverer.
+2. **Other peoples on the human frame.** The treatment is human medicine, made for a human body, and it is offered to every human wherever care reaches. It is not given to Krenyi, who have no need of it. The record does not say whether it could work in a Krenyi body. Other peoples' lifespans remain their own.
+3. **What falls outside *most*.** What falls outside *most* is stated by kind, and no condition is named. Repair returns the body and not what the body had held: a memory or a skill lost with the tissue is not restored. A capacity given late has still to be learned, and that work is the person's own. Nothing is repaired that could be mended only by changing who the person is. Slow ageing and death are not disabilities, and repair is not a third treatment.
+
+**Wording.** The phrasings above are Fable's, chosen and not dictated: his ruling accepts them, and they stay his to amend.
+
+**Left undesigned, on purpose:** the treatment's mechanism; how a third treatment became known to be dangerous; whether people already past 30 when it began were given it; who consents for a person who cannot. Each waits for a chapter that needs it.
+
+**The lifespan bearing.** The table in the second addendum stops at a biological 90 (about 250 years lived). First-cycle medicine keeps a human capable into the eleventh decade (`src/glossary/medical-fabricator.md`), which on his numbers is about 330 years lived. Both are bearings, and neither sets a limit.
+
 ## Who wrote it
 
-Opus recorded his directions, checked them against the record, and settled what precedent answers. No prose and no design were written.
+Opus recorded his directions, checked them against the record, and settled what precedent answers. No prose and no design were written. Fable designed the 14 December answers; Opus recorded his ruling and corrected the voyage arithmetic.

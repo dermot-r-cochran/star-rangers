@@ -1,0 +1,3 @@
+### Changed
+
+- **Ruled: longevity and repair in the Fifth Millennium** (`story-bible/intake-2026-12-11-fifth-millennium-longevity.md`, `story-bible/open-questions.md`, `story-bible/design-2026-12-14-fifth-millennium-longevity.md`; 14 December 2026, his *"All as recommended"*). The treatment's first stage was first given between 4001 and about 4050 UCSD, from ordinary human medicine, with no discoverer named; humans only, never given to Krenyi; what falls outside *most* is stated by kind, with no condition named. The intake's voyage figure is corrected from about 65 to about 78. No page under `src/` changes.
