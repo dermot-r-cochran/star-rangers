@@ -11,6 +11,8 @@ His ruling, verbatim:
 
 ## How it is applied
 
+*Corrected 14 Dec 2026: the second bullet below misread the ruling. The Universal Concordance is the Universal Authority, not the zones taken together. See `intake-2026-12-14-universal-concordance.md`.*
+
 - **The plural is *Concordant Zones*.** *Concordants* is retired in current
   writing. *Concordant* alone still means one zone.
 - **All the zones of one universe, taken together, are its *Universal

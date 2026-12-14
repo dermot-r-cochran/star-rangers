@@ -26,7 +26,7 @@ Causality resolves from higher tier to lower tier and does not reverse.
 
 The full hierarchy is:
 
-> [Hyperomnium](/star-rangers/glossary/hyperomnium/) → [Kieme](/star-rangers/glossary/kieme/) → [Conseleme](/star-rangers/glossary/conseleme/) → Metawrights → Formwrights → Archewrights → [Worldwrights](/star-rangers/glossary/worldwright/) → Universes with [Concordant Zones](/star-rangers/glossary/concordant/) (the Universal Concordance) → [Telearchs](/star-rangers/glossary/telearch/) → [Mediarchs](/star-rangers/glossary/mediarch/) → [Celestials](/star-rangers/glossary/celestials/) ([Frenar](/star-rangers/glossary/frenar/)) → [Levrils](/star-rangers/glossary/levril/) → [Champions](/star-rangers/glossary/champions-heroes/) / Heroes
+> [Hyperomnium](/star-rangers/glossary/hyperomnium/) → [Kieme](/star-rangers/glossary/kieme/) → [Conseleme](/star-rangers/glossary/conseleme/) → Metawrights → Formwrights → Archewrights → [Worldwrights](/star-rangers/glossary/worldwright/) → Universes with [Concordant Zones](/star-rangers/glossary/concordant/) → [Telearchs](/star-rangers/glossary/telearch/) → [Mediarchs](/star-rangers/glossary/mediarch/) → [Celestials](/star-rangers/glossary/celestials/) ([Frenar](/star-rangers/glossary/frenar/)) → [Levrils](/star-rangers/glossary/levril/) → [Champions](/star-rangers/glossary/champions-heroes/) / Heroes
 
 No tier can override a higher tier. No moral authority is encoded in the hierarchy. Champions are sentient material beings, organic or artificial, chosen by Levrils or by Celestials. Levrils have Champions, never avatars; Celestials may have either.
 
