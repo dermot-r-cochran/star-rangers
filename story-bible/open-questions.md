@@ -1,76 +1,4 @@
 # Open questions — the index
-The chapter is drafted at S15E08C01 as a coda episode. Open for him, in the intake's numbering: the slot (1), the title (2), whether the founder is still a character once seated (3), whether the ship's mind keeps the ship's name (7), how Xenon, Lumbarian and Lucene-9000 came to be aboard (8, 9), which members crossed and which office each took (15), Asteria's entry (16), the reading of a member becoming a Mediarch (17), and what ends *proto* (19). The Archive pages owed a revision once it lands are listed in the intake under *Not revised in this PR*.
-
-## Weekly flaw read, S05–S10 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 13 December 2026* — RULED 13 December 2026, all six as recommended (*"Yes, agreed"*); 1–4 and 6 applied, 5 owed as image work
-
-**RULED 13 December 2026, all six as recommended** (his *"Yes, agreed"*; `origin: accepted`, each with the alternatives listed below). Applied the same day: 1 (a), 2 (a), 3 (a), 4 (a), and 6 (a), worded as proposed. 5 (a) is ruled but owed: the round port is to be edited out of `chapters/s04e00c01.jpg` and `chapters/s09e01c05.jpg`, and the S04 alt clause struck once the picture changes. The owed hive edit below stands as before.
-
-Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus checked each finding against the text. Three single repairs were applied (record, *Applied*). Each item below either has two or more shapes or moves a line that works, so it is his.
-
-1. **Wender's audit has Syra's name on it before Syra signs (S07E07).**
-   - `s07e07c02.md:40`: the audit *"had come up at midday"*, and at `:42` it carries *"the Analyst's decision that the line stayed, and the Analyst's name"*.
-   - Against it: `s07e07c01.md:183`, *"'Good,' said Syra, and put her name against the line"*. That comes at the end of a shift that runs past Rook-7's 1400 change-of-shift entry (`:89`, `:151`).
-   - Options:
-     - (a) **Recommended.** `s07e07c02.md:40`: *"which had come up at midday"* → *"which had come up that day"*. No hour is left to clash, and *"this morning"* at `:64` still holds.
-     - (b) `s07e07c01.md:183` → *"'Good,' said Syra."* Her name then goes on with her decision at `:69`. This costs the scene its closing gesture.
-     - (c) Leave it: read what Wender holds as the midday copy, and the end-of-shift signature as the desk's own.
-2. **The final certification is not *"the first certification's, to the stroke"* (S10E07).**
-   - The first certification reads *"structural, within tolerance; approach monitoring, reading normal; no items"* (`s10e01c01.md:46`, and again at `s10e07c02.md:42`).
-   - The final reads *"load as certified"* (`s10e07c02.md:54`, `s10e07c01.md:52`). It is still called the first's words *"to the stroke"* (`s10e07c02.md:56`), and the same again at `:92` and in the canon_fact at `:18`.
-   - Options:
-     - (a) **Recommended.** The final says *within tolerance*: `s10e07c02.md:54`, `:92` (*"It said *within tolerance* in the same strokes"*), the canon_fact at `:18`, and `s10e07c01.md:52`. The episode description (*"in the same words the first one used"*) then holds as written.
-     - (b) The first says *load as certified*, at `s10e01c01.md:46` and `s10e07c02.md:42`. This keeps the *as measured* / *as certified* pair, but the phrase is odd in a first certification.
-     - (c) `s10e07c02.md:56` and `:92` claim only the form's own words, not the first's.
-3. **Every one of Smith's fourteen took the step, except the one S04 says did not (S09E01).**
-   - S09 says all of them did:
-     - `s09e01c05.md:76`: *"every one of them had stood one step too far from the desk"*
-     - `s09e01c02.md:80`: *"where the fourteen had all stood"*
-     - `s09e01c01.md:64`: *"They all did"*
-   - Against it: `s04e00c01.md:61`, where Shepherd, one of the fourteen (`:16`; `characters/zoe-smith.md:29`), *"had never taken the step"*.
-   - Options:
-     - (a) **Recommended.** The S09 side gets *"all but one of them"*, *"where all but one of the fourteen had stood"* and *"Nearly all of them did"*. The S04 chapter's point about Shepherd stays whole. It adds a quiet pointer to her in S09, which is why it is put to you and not applied.
-     - (b) Leave it as Smith's habit of speech. Her page makes her exact, though, which weakens this reading.
-4. **Smith's first posting: *"six lines"* or *"four"* (S09E01C03).**
-   - `s09e01c03.md:85` reads *"a posting the file covered in six lines"*.
-   - Against it: `characters/zoe-smith.md:43`, *"a posting the file covers in four lines … never had the four lines expanded"*.
-   - The 26 November kept mystery (*Smith's first station*, `critic-read-2026-11-26-loose-ends.md:75`) treats the two as one posting.
-   - Options:
-     - (a) **Recommended.** *"six"* → *"four"*. It reveals nothing.
-     - (b) Leave it: two different postings.
-5. **The watch compartment *"has no window"*, but two pictures show a round port with stars.**
-   - The text: `s09e07c02.md:17` (canon_fact), `:163`; `s10e02c01.md:55`.
-   - The pictures: `chapters/s04e00c01.jpg`, whose image_alt at `s04e00c01.md:14` reads *"a round port shows black space and a few stars"*; and `chapters/s09e01c05.jpg`, whose edit record in `image-prompts.md` kept *"the round port at the top left"*.
-   - Options:
-     - (a) **Recommended.** Edit the port out of both pictures and strike the S04 alt clause.
-     - (b) Leave the pictures, and rule the port a sealed instrument port, not a window. That would be new canon.
-6. **Proposal (the week's improvement, next-improvement).** The Season 7 page has no way on to where its line continues.
-   - Season 15's page opens *"Threshold Station, in the years after Season 7. The Dock Seven file is still open"* and links back. Season 7's page does not link forward, and its season-nav leads to Season 8, which is another thread.
-   - Options:
-     - (a) **Recommended.** One sentence at the end of the second intro paragraph of `src/seasons/s07/index.md`: *"The Dock Seven file stays open; Season 15 returns to the boundary desk."*, linked. It is derived from S15's own page and spoils nothing that page does not.
-     - (b) Leave the path to the threads page.
-
-**Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*.
-
-## A new story thread and metacycle, starting around 4275 UCSD — `intake-2026-12-11-new-metacycle-4275.md`, 11 December 2026 — RULED 11 December 2026, all as recommended (*"All as recommended"*): 1 (a) and 2 (a); 4 NAMED 11 December 2026, *The Fifth Millennium*; 3 NARROWED 14 December 2026 and still OPEN
-
-His words, verbatim: *"A new story thread and metacycle starting around 4275 UCSD"*. A UCSD date places a story in the first universe-membrane's history, while a new metacycle needs another membrane (the 27 November axis), so the two halves pull apart.
-
-1. **Where it is set:** (a) the first membrane, 1,449 years on, as a second *cycle* in the first metacycle, every scope ruling holding; (b) another membrane as a new metacycle, the date an authorial bearing only; (c) amend the axis so eras sort cycles.
-2. **Whose record:** (a) its own record and institution of 4275, the 2826 Archive its distant past; (b) the same Archive with a second present.
-3. **What of the first cycle survives into 4275:** design, Fable's when a chapter needs it. NARROWED by him, 14 December 2026, verbatim *"The Krenyi of the 29th Century might well still be around in the Fifth Millennium, as would some of the more long-lived non-human peoples"*: Krenyi alive in 2826 may still be alive in 4275 (about 1,450 years on, so Syra would be about 1,600), as may some members of the longer-lived peoples. Still open: who survives, which peoples count, and what they carry of the first cycle.
-4. **The thread's name and id:** NAMED by him, 11 December 2026: *The Fifth Millennium*, id `fifth-millennium`, reserved; nothing registered until a first season is planned.
-
-Ruled: a second cycle in the first membrane, with its own record. Nothing in `src/` or `lib/storyline-threads.js` changes until a first season is planned and the thread is named.
-
-## Longevity and repair in the Fifth Millennium — `intake-2026-12-11-fifth-millennium-longevity.md`, 11 December 2026 — 1 RULED 11 December 2026, (a) (*"Agreed"*); 2 OPEN
-
-His words, verbatim: *"In the Fifth Millennium humans start to become much longer lived and age much slower. The first anti ageing treatment starts at age 30 and the final stage around age 50, with an apparent age of about 40. Most physically and mental disabilities can be repaired using similar technologies. Some neurodivergent people would not even want to be repaired. They would refuse and prefer to be different. No one is forced or coerced."*
-
-1. **The 24 November psychopathy ruling meets "no one is forced":** (a) recommended, the 2826 line holds and "no one is forced" covers repair only; (b) repair is offered and refusable by all, and 2826's monitoring is left behind; (c) psychopathy is not a "disability" here and is met as in 2826.
-2. **Design, when a chapter needs it:** (the length of a treated life is ANSWERED by his second addendum: two halvings of the ageing rate, at 30 and 50, no third, no set upper limit, varying between people); still open: when the treatment begins and who first gave it, whether it reaches other peoples, which disabilities fall outside *most* beyond the differences his third addendum names (*"Some disabilities are differences rather than defects"*).
-
-The chapter is drafted at S15E08C01 as a coda episode. Open for him, in the intake's numbering: the slot (1), the title (2), whether the founder is still a character once seated (3), whether the ship's mind keeps the ship's name (7), how Xenon, Lumbarian and Lucene-9000 came to be aboard (8, 9), which members crossed and which office each took (15), Asteria's entry (16), the reading of a member becoming a Mediarch (17), and what ends *proto* (19). The Archive pages owed a revision once it lands are listed in the intake under *Not revised in this PR*.
-# Open questions — the index
 
 Every undecided thing, in one place, with a pointer to where it was raised.
 Unpublished, so it can name what the public tracker cannot.
@@ -253,6 +181,74 @@ in-world term for the grades, the *Patience First* watch item, and everything
 the 30 November triage left.
 
 ---
+
+## Weekly flaw read, S05–S10 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 13 December 2026* — RULED 13 December 2026, all six as recommended (*"Yes, agreed"*); 1–4 and 6 applied, 5 owed as image work
+
+**RULED 13 December 2026, all six as recommended** (his *"Yes, agreed"*; `origin: accepted`, each with the alternatives listed below). Applied the same day: 1 (a), 2 (a), 3 (a), 4 (a), and 6 (a), worded as proposed. 5 (a) is ruled but owed: the round port is to be edited out of `chapters/s04e00c01.jpg` and `chapters/s09e01c05.jpg`, and the S04 alt clause struck once the picture changes. The owed hive edit below stands as before.
+
+Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus checked each finding against the text. Three single repairs were applied (record, *Applied*). Each item below either has two or more shapes or moves a line that works, so it is his.
+
+1. **Wender's audit has Syra's name on it before Syra signs (S07E07).**
+   - `s07e07c02.md:40`: the audit *"had come up at midday"*, and at `:42` it carries *"the Analyst's decision that the line stayed, and the Analyst's name"*.
+   - Against it: `s07e07c01.md:183`, *"'Good,' said Syra, and put her name against the line"*. That comes at the end of a shift that runs past Rook-7's 1400 change-of-shift entry (`:89`, `:151`).
+   - Options:
+     - (a) **Recommended.** `s07e07c02.md:40`: *"which had come up at midday"* → *"which had come up that day"*. No hour is left to clash, and *"this morning"* at `:64` still holds.
+     - (b) `s07e07c01.md:183` → *"'Good,' said Syra."* Her name then goes on with her decision at `:69`. This costs the scene its closing gesture.
+     - (c) Leave it: read what Wender holds as the midday copy, and the end-of-shift signature as the desk's own.
+2. **The final certification is not *"the first certification's, to the stroke"* (S10E07).**
+   - The first certification reads *"structural, within tolerance; approach monitoring, reading normal; no items"* (`s10e01c01.md:46`, and again at `s10e07c02.md:42`).
+   - The final reads *"load as certified"* (`s10e07c02.md:54`, `s10e07c01.md:52`). It is still called the first's words *"to the stroke"* (`s10e07c02.md:56`), and the same again at `:92` and in the canon_fact at `:18`.
+   - Options:
+     - (a) **Recommended.** The final says *within tolerance*: `s10e07c02.md:54`, `:92` (*"It said *within tolerance* in the same strokes"*), the canon_fact at `:18`, and `s10e07c01.md:52`. The episode description (*"in the same words the first one used"*) then holds as written.
+     - (b) The first says *load as certified*, at `s10e01c01.md:46` and `s10e07c02.md:42`. This keeps the *as measured* / *as certified* pair, but the phrase is odd in a first certification.
+     - (c) `s10e07c02.md:56` and `:92` claim only the form's own words, not the first's.
+3. **Every one of Smith's fourteen took the step, except the one S04 says did not (S09E01).**
+   - S09 says all of them did:
+     - `s09e01c05.md:76`: *"every one of them had stood one step too far from the desk"*
+     - `s09e01c02.md:80`: *"where the fourteen had all stood"*
+     - `s09e01c01.md:64`: *"They all did"*
+   - Against it: `s04e00c01.md:61`, where Shepherd, one of the fourteen (`:16`; `characters/zoe-smith.md:29`), *"had never taken the step"*.
+   - Options:
+     - (a) **Recommended.** The S09 side gets *"all but one of them"*, *"where all but one of the fourteen had stood"* and *"Nearly all of them did"*. The S04 chapter's point about Shepherd stays whole. It adds a quiet pointer to her in S09, which is why it is put to you and not applied.
+     - (b) Leave it as Smith's habit of speech. Her page makes her exact, though, which weakens this reading.
+4. **Smith's first posting: *"six lines"* or *"four"* (S09E01C03).**
+   - `s09e01c03.md:85` reads *"a posting the file covered in six lines"*.
+   - Against it: `characters/zoe-smith.md:43`, *"a posting the file covers in four lines … never had the four lines expanded"*.
+   - The 26 November kept mystery (*Smith's first station*, `critic-read-2026-11-26-loose-ends.md:75`) treats the two as one posting.
+   - Options:
+     - (a) **Recommended.** *"six"* → *"four"*. It reveals nothing.
+     - (b) Leave it: two different postings.
+5. **The watch compartment *"has no window"*, but two pictures show a round port with stars.**
+   - The text: `s09e07c02.md:17` (canon_fact), `:163`; `s10e02c01.md:55`.
+   - The pictures: `chapters/s04e00c01.jpg`, whose image_alt at `s04e00c01.md:14` reads *"a round port shows black space and a few stars"*; and `chapters/s09e01c05.jpg`, whose edit record in `image-prompts.md` kept *"the round port at the top left"*.
+   - Options:
+     - (a) **Recommended.** Edit the port out of both pictures and strike the S04 alt clause.
+     - (b) Leave the pictures, and rule the port a sealed instrument port, not a window. That would be new canon.
+6. **Proposal (the week's improvement, next-improvement).** The Season 7 page has no way on to where its line continues.
+   - Season 15's page opens *"Threshold Station, in the years after Season 7. The Dock Seven file is still open"* and links back. Season 7's page does not link forward, and its season-nav leads to Season 8, which is another thread.
+   - Options:
+     - (a) **Recommended.** One sentence at the end of the second intro paragraph of `src/seasons/s07/index.md`: *"The Dock Seven file stays open; Season 15 returns to the boundary desk."*, linked. It is derived from S15's own page and spoils nothing that page does not.
+     - (b) Leave the path to the threads page.
+
+**Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*.
+
+## A new story thread and metacycle, starting around 4275 UCSD — `intake-2026-12-11-new-metacycle-4275.md`, 11 December 2026 — RULED 11 December 2026, all as recommended (*"All as recommended"*): 1 (a) and 2 (a); 4 NAMED 11 December 2026, *The Fifth Millennium*; 3 NARROWED 14 December 2026 and still OPEN
+
+His words, verbatim: *"A new story thread and metacycle starting around 4275 UCSD"*. A UCSD date places a story in the first universe-membrane's history, while a new metacycle needs another membrane (the 27 November axis), so the two halves pull apart.
+
+1. **Where it is set:** (a) the first membrane, 1,449 years on, as a second *cycle* in the first metacycle, every scope ruling holding; (b) another membrane as a new metacycle, the date an authorial bearing only; (c) amend the axis so eras sort cycles.
+2. **Whose record:** (a) its own record and institution of 4275, the 2826 Archive its distant past; (b) the same Archive with a second present.
+3. **What of the first cycle survives into 4275:** design, Fable's when a chapter needs it. NARROWED by him, 14 December 2026, verbatim *"The Krenyi of the 29th Century might well still be around in the Fifth Millennium, as would some of the more long-lived non-human peoples"*: Krenyi alive in 2826 may still be alive in 4275 (about 1,450 years on, so Syra would be about 1,600), as may some members of the longer-lived peoples. Still open: who survives, which peoples count, and what they carry of the first cycle.
+4. **The thread's name and id:** NAMED by him, 11 December 2026: *The Fifth Millennium*, id `fifth-millennium`, reserved; nothing registered until a first season is planned.
+
+Ruled: a second cycle in the first membrane, with its own record. Nothing in `src/` or `lib/storyline-threads.js` changes until a first season is planned and the thread is named.
+
+## Longevity and repair in the Fifth Millennium — `intake-2026-12-11-fifth-millennium-longevity.md`, 11 December 2026 — 1 RULED 11 December 2026, (a) (*"Agreed"*); 2 OPEN
+
+His words, verbatim: *"In the Fifth Millennium humans start to become much longer lived and age much slower. The first anti ageing treatment starts at age 30 and the final stage around age 50, with an apparent age of about 40. Most physically and mental disabilities can be repaired using similar technologies. Some neurodivergent people would not even want to be repaired. They would refuse and prefer to be different. No one is forced or coerced."*
+
+1. **The 24 November psychopathy ruling meets "no one is forced":** (a) recommended, the 2826 line holds and "no one is forced" covers repair only; (b) repair is offered and refusable by all, and 2826's monitoring is left behind; (c) psychopathy is not a "disability" here and is met as in 2826.
+2. **Design, when a chapter needs it:** (the length of a treated life is ANSWERED by his second addendum: two halvings of the ageing rate, at 30 and 50, no third, no set upper limit, varying between people); still open: when the treatment begins and who first gave it, whether it reaches other peoples, which disabilities fall outside *most* beyond the differences his third addendum names (*"Some disabilities are differences rather than defects"*).
 
 ## Why the present keeps no full-time clergy — `design-2026-12-11-no-full-time-clergy-reason.md`, 11 December 2026 — DESIGNED by Fable; RULED 12 December 2026, *"All as recommended for both"* (`origin: accepted`): A, then (a) in each of 2 to 6
 
@@ -9171,9 +9167,9 @@ Dermot, verbatim, 10 December 2026: *"29th century pens, pencils and paper pads 
 2. **Who can read a page's trail?** *Ruled, as recommended: unruled until a chapter needs it.*
 3. **Where does it first reach a page?** *Ruled, as recommended: one sentence in* Enough, and Nothing Wasted *(`src/lore/civilisation-comparison.md`), in its own pull request.*
 
-## The Council seated: S15E08C01 *Got Twice* — `intake-2026-12-11-council-seated.md`, 11 December 2026 — DRAFTED by Fable at his five directions of the day; the pull request AWAITS him; twenty-one points listed, each with a recommendation, none ruled
+## The Council seated: S15E08C01 *Got Twice* — `intake-2026-12-11-council-seated.md`, 11 December 2026 — DRAFTED by Fable at his five directions of the day; RULED 11 December 2026, all twenty-one as recommended (*"Yes, as recommended"*); PR #2628 merged; nothing open (heading corrected 14 December 2026)
 
-The chapter is drafted at S15E08C01 as a coda episode. Open for him, in the intake's numbering: the slot (1), the title (2), whether the founder is still a character once seated (3), whether the ship's mind keeps the ship's name (7), how Xenon, Lumbarian and Lucene-9000 came to be aboard (8, 9), which members crossed and which office each took (15), Asteria's entry (16), the reading of a member becoming a Mediarch (17), and what ends *proto* (19). The Archive pages owed a revision once it lands are listed in the intake under *Not revised in this PR*.
+The chapter is S15E08C01, a coda episode. All twenty-one choices were settled as recommended on 11 December (the intake records his words), and the owed Archive revisions landed the same day. The chapter image is on file.
 
 ## Heroes who fumble — `intake-2026-12-12-heroes-who-fumble.md`, 12 December 2026 — RULED by him: a standing rule (*"Standing rule + style (Recommended)"*), reaching new work plus the weekly unit review (*"New work, plus a review (Recommended)"*)
 
