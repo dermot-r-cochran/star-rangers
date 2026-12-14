@@ -5572,3 +5572,66 @@ the scratchpad, then this section is superseded in place with his words,
 then a lore page for the people. A mind note in `mind-design.md` and an
 entry in `ecology-design.md` would follow the planet page. Pointer from
 `ideas.md`, *Plurality Beyond the Human Case*.
+
+---
+
+## The Tessellate (the Survey's word, not their own name) — the body, from his picture (14 December 2026, Fable's design, at Dermot's *"All as recommended"*) — RULED: the reading of *bodies are energy*, and A
+
+**Ruled 14 December 2026: the reading of *bodies are energy*, with what follows from it, and A, one body, one unbroken tiling.** Dermot, verbatim *"All as recommended"*, on `design-2026-12-14-tessellate-body.md` (merged in #2833; `origin: accepted`). Recorded in `intake-2026-12-14-metaphasic-energy-beings.md`, *Ruled, 14 December 2026: the body*, and indexed in `open-questions.md`. B and C stay in the design file as the record of what was weighed (in brief below).
+
+**Why.** His direction, verbatim, all 14 December 2026: *"metaphasic energy beings arrive during the Fifth Millennium"*; then *"I had the mental image of purple beings with shifting geometric shapes"*; then the word *"Tessellate"*, which replaced *metaphasic*. The intake ruled them a people of the Material layer whose bodies are energy, not matter in its usual phases, arriving from within the first membrane, undated within the Fifth Millennium. They belong to the second cycle, which stays unpublished until a first season is planned, so nothing here goes to `src/`. **No world is on record**, so this body is not built from a world outward as this file's method asks: it is built from his picture, his word and the physics of the ring planet, and what it would need of a world is stated as a need, not designed. Every point is marked **his** (his words), **ruled** (a recommendation of the design he accepted on 14 December 2026), **derived** (follows from a cited line) or **open**.
+
+**Working words.** *The Tessellate* is the Survey's plain word for the people, from what it sees (the intake's usage of his *tessellate*, Opus's choice, his to amend); it is not their name for themselves, which is undesigned. The words that carry the body, *cell*, *wall*, *tiling* and *retiling*, *the facing side*, *a facing without a face*, *an answer* (a shown pattern taken up and altered), *the pattern* and *the dust*, are Fable's, chosen in the design, his to amend. *Honeycomb*, *foam*, *lattice* and *crystal* are avoided on purpose: the first two bring bees and soap, the last two the Prismeri.
+
+### What the rulings and pages force (derived)
+
+- **Not on the human frame.** The Krenyi are the only other people on it (*A singular exception stays singular*), and shifting geometry is not a silhouette.
+- **Not a Levril.** No Cascade standing (the intake, ruling 1). A Levril has no shape and the perceiver supplies one (`src/lore/levrils.md`); a tessellate being's shape is its own, and a human, a Krenyi and an instrument all see the same purple, shifting geometry.
+- **Not crystal, not the Prismeri.** The Prismeri are winged, silicate-carbon and solid, grey-violet, with flat crystal facets (`src/lore/prismeri.md`). A tessellate body is energy and its geometry moves.
+- **No power source, no psionics** (`src/story-engine/what-the-record-refuses.md`): no exotic power sources, and no mind reads another or moves matter by wanting it moved.
+- **No barrier but matter** (`src/lore/star-rangers-safety-corps.md`): the body stops nothing and shields nothing.
+- **A sign of a mind.** His rule of 10 November 2026: *"Not all peoples have a face but they should look sapient and sentient in some way."*
+- **Purple is the body's own colour, not a glow cast on the scene** (the intake's addendum).
+- **The word asks for a tiling.** To tessellate is to cover with shapes that meet edge to edge, with no gap and no overlap; *polyhedral* was the word he passed over.
+
+### The body (ruled unless marked)
+
+1. **What it is made of (ruled: the reading).** A lasting pattern of electric current and magnetic field, carrying a very small weight of ordinary matter: fine dust and a thin charged gas, grams where a human body has kilograms. The person is the pattern. The dust makes the pattern visible, and is shed and taken up as a river's water passes through a standing wave. *Derived:* the physics is the ring planet's, charged dust in a thin charged gas ordering itself with nobody arranging it (`intake-2026-11-15.md`).
+2. **Three steps past observation, with no mechanism (ruled).** That such a pattern holds itself together away from any planet's field; that light alone keeps it going; and that it is a mind. No mechanism is given for any of the three.
+3. **Plan: one body, one unbroken tiling (ruled, A).** One person is one body: a single gathering of some hundreds of empty many-sided cells that share their walls. The walls are thin flat sheets of purple dust, straight where they meet. The cells are clear, so a witness sees through the body to its far side, wall behind wall. It has no skin and no outer surface, only the outermost walls.
+4. **Scale (open, his).** A's working figure is about half as tall again as a human. The design marked it *"proposed; the scale is his"*, and the ruling did not fix it.
+5. **Colour and light (derived, ruled with the reading).** The dust takes in the middle of a star's light and scatters back the red and the blue, so the body is purple by the light that falls on it, as a pigment is. It is matte, casts no light on anything near it, and in the dark is almost unseen. It is fed by light, taken in as a leaf takes it, and can shed no more than it takes in, so it is nobody's power source.
+6. **How it shifts (ruled, A).** The tiling is never broken: a wall thins and two cells become one; a new wall grows and one becomes two; two neighbours swap a face. The outline changes slowly, as a result. There are two paces: a slow one all over that never stops, which is the body keeping itself, and a quick, local one that is deliberate.
+7. **The sign of a mind (ruled, A).** Two signs, both readable in a still frame. *Attention:* the cells on the side toward what it attends to are small, many and even, and coarsen away from it, so the body has a facing without a face. *An answer:* shown a made pattern, such as the seams of a hull or a figure drawn for it, it takes that pattern up in the cells of its facing side, altered in a way that is its own. A thing that only reflects would copy; this replies.
+8. **Speech (ruled, A).** The quick retiling of the facing side is speech; the rest of the body keeps its slow order while it speaks. It is seen and never felt. It is a language to be learned as any people's is, under the language-design rules; none is designed (open).
+9. **Touch (ruled with the reading; derived from *no barrier but matter*).** A hand, a tool or a thrown cup passes through it; the pattern is disturbed and closes again. It can move dust and nothing heavier, so it carries no tool a human could hold. Passing through a person is a discourtesy, and may be worse; what harms one is not designed (open).
+10. **Where it can be (ruled with the reading).** In air at a human room's pressure the pattern cannot hold. They never share air or a room with anyone: a meeting is across a window, or in a hold let down to near vacuum with the humans suited. They are a people of open space near a star, never of a planet's surface.
+11. **What a witness sees (ruled, A).** A tall, see-through, purple thing made of flat-sided rooms, always quietly rearranging, and finer on the side turned toward them. Plainly one thing, and plainly turned toward something.
+12. **What an instrument reads (ruled, A; derived for eye and instrument agreeing).** A camera records the same geometry the eye sees, and a magnetometer maps the same geometry in the field: the same cells, as sheets of current. A crackle of radio at each change of a wall, so they are heard before they are seen. Almost no mass and almost no heat. Dust of ordinary elements. Nothing on any instrument reads what it thinks.
+13. **What it would need of a world (ruled as a need; the world open).** A star's light, thin charged gas, dust, and a magnetic field to have grown up in: a giant planet's ring or its upper reaches would do. Not designed.
+
+### Weighed and not chosen (the design file holds them in full)
+
+- **B: one person as a set of separate closed figures,** a dozen or so, that tile only when they close up at rest. Not chosen: a tiling only at rest, nearer *polyhedral*, and close to the Convened and the horde.
+- **C: one wide, faint figure** tens of metres across in a thin cloud, seen from a ship's window. Not chosen: a tiling only loosely, its sign of a mind needs time a still cannot carry, and it sits nearest a Levril and the ring planet.
+
+### What failed on the way
+
+Nothing yet: **no study sheet has been run and no picture has tested the body.** The rendering below is a first prompt's shape, not a prompt of record.
+
+### Traps foreseen (from other peoples' rounds; untested here)
+
+- **A body drawn in light** comes back as neon, lightning or an animal drawn in light (the Ilveth, 27 October 2026, `people-body-design`). Hence matte dust lit by the room, giving no light.
+- **Facets** read as crystal and the Prismeri; **thin film cells** as soap bubbles; **coloured panes** as stained glass (Fable's reading, behind the design's negative list). Each is named in the negative.
+
+### Prompt vocabulary and standard negative (the design's first shape, not a prompt of record)
+
+From the design file, A: *"One body in an evenly lit hold with pale neutral walls and no lit fittings, at normal exposure, seen through a viewport, a doorway beside it for scale: thin matte sheets of purple dust haze meeting at straight edges into clear cells, the far wall visible through them, the cells small and even on the side nearest one plain made object and coarse elsewhere, lit by the room and giving no light."* **Standard negative:** *crystal, gem, glass, facets, sparkle, neon, glow, hologram, wireframe, soap bubbles, stained glass, dome, dragon, wings, jellyfish, tentacles, human outline, face.*
+
+### Where this goes
+
+A three-plan study sheet is owed before any prompt of record (this file's method, step 3), and the scale is his to fix before or at that sheet. No lore page, glossary entry or timeline entry follows until a first season of the second cycle needs one; the people are not added to *Living with other life*, *Minds they make* or *In the Corps*, which are the first cycle's. A world, a language and a name for themselves are design for later, the name and the language under the language-design rules.
+
+### What this section does not say
+
+How the pattern holds together, thinks, remembers or stays one person; where they are from beyond open space near a star, why they came, how they cross between stars, or whether they travel in anything; how they are born, how long they live, what harms or ends one, whether they sleep, or how many there are; any language, name, culture, or anything they make; how they were first noticed or by whom, or what the second cycle's record makes of them; any link to the ring planet, the Carillon, the Levrils or any shut mystery (the ring planet is cited for its physics only); and the date of the arrival. The cosmology is untouched.

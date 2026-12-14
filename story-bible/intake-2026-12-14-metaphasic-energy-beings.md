@@ -1,6 +1,6 @@
 # Intake: tessellate energy beings arrive in the Fifth Millennium (14 December 2026; first given as *metaphasic*)
 
-**Status.** RULED 14 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`): (a) in each of the four readings; see *Ruled, 14 December 2026*. His direction is recorded here (`origin: his`). This file checks it against the record and settles what precedent answers. The open readings are put to him under *Readings put to him*. It changes only the story bible: no page under `src/` changes, and the second cycle stays unpublished until a first season is planned (the revelation ruling of 20 September 2026). Indexed in `open-questions.md`.
+**Status.** RULED 14 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`): (a) in each of the four readings; see *Ruled, 14 December 2026*. The body RULED the same day, all as recommended: the reading of *bodies are energy* and option A; see *Ruled, 14 December 2026: the body*. His direction is recorded here (`origin: his`). This file checks it against the record and settles what precedent answers. The open readings are put to him under *Readings put to him*. It changes only the story bible: no page under `src/` changes, and the second cycle stays unpublished until a first season is planned (the revelation ruling of 20 September 2026). Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
@@ -102,13 +102,43 @@ His words the same day, verbatim, in order:
 - **A picture of one carries a sign of a mind.** Under the image rule, a face is not needed, but a sign of a mind is. How their shifting geometry shows that is the first thing a body design must answer.
 - **Purple is the body's own colour, not a glow cast on the scene.** It gives no light beyond what a body of energy within the fusion ceiling would give.
 
-**Left to design** (Fable's, within his picture, when a chapter needs it): what the shapes are and how they shift; whether the shifting carries meaning or speech; how many make one person; how they hold together; and what an instrument reads.
+**Left to design** (Fable's, within his picture, when a chapter needs it): what the shapes are and how they shift; whether the shifting carries meaning or speech; how many make one person; how they hold together; and what an instrument reads. **Answered by the body ruled 14 December 2026** (below), except how they hold together, which has no mechanism.
 
-**Designed as options, 14 December 2026** (`origin: recommendation`, Fable): `design-2026-12-14-tessellate-body.md` lays three whole bodies within his picture, one recommended, none chosen. Nothing in it is canon until he rules.
+**Designed as options, 14 December 2026** (`origin: recommendation`, Fable): `design-2026-12-14-tessellate-body.md` lays three whole bodies within his picture, one recommended, none chosen. Nothing in it was canon until he ruled. **RULED 14 December 2026, all as recommended:** the reading and A (below).
+
+## Ruled, 14 December 2026: the body (`origin: accepted`, his *"All as recommended"*)
+
+His word, verbatim: *"All as recommended"*, on `design-2026-12-14-tessellate-body.md` (merged in #2833). It is the third time that day he gave those words for this people: the first ruled the four readings above, the second commissioned the design (*"Fable designs the tessellate beings' body within your picture, as options for you to rule. The body stays yours."*), and this one rules the body. It accepts both recommendations of the design; the alternatives B and C are recorded there as what was weighed. The body is written into `species-design.md`, *The Tessellate*.
+
+**(a) The reading of *bodies are energy*, with what follows.** Record text, from the design file:
+- *"A tessellate body is a lasting pattern of electric current and magnetic field. The pattern carries a very small weight of ordinary matter: fine dust and a thin charged gas, grams where a human body has kilograms. The person is the pattern. The dust is what makes the pattern visible, and it is shed and taken up as a river's water passes through a standing wave."*
+- **Three steps past observation, with no mechanism:** *"that such a pattern holds itself together away from any planet's field; that light alone keeps it going; and that it is a mind. No mechanism is given for any of the three."*
+- **What follows, ruled with it:** *"They never share air or a room with anyone, they are never on a planet's surface, and a hand passes through them."* A meeting is across a window, or in a hold let down to near vacuum with the humans suited.
+- **Derived with it:** purple by the light that falls on it, as a pigment is; matte, casting no light, almost unseen in the dark; fed by light and shedding no more than it takes in, so nobody's power source; it stops nothing and carries no tool; a camera and a magnetometer show the same geometry the eye sees, and nothing reads what it thinks.
+
+**A. One body, one unbroken tiling.** Record text, from the design file:
+- *"One person is one body, taller than a human by about half (proposed; the scale is his). It is a single gathering of some hundreds of empty many-sided cells that share their walls. The walls are thin flat sheets of purple dust, straight where they meet. The cells are clear, so a witness sees through the body to its far side, wall behind wall. It has no skin and no outer surface, only the outermost walls."*
+- **How it shifts:** *"The tiling is never broken. A wall thins and two cells become one; a new wall grows and one becomes two; two neighbours swap a face."* A slow pace all over that never stops, and a quick, local one that is deliberate.
+- **The mind:** *"the cells on the side toward what it attends to are small, many and even, and they coarsen away from it, so the body has a facing without a face"*; and, shown a made pattern, it takes that pattern up in the cells of its facing side, *"altered in a way that is its own"*.
+- **Speech:** *"The quick retiling of the facing side is speech. The rest of the body keeps its slow order while it speaks."*
+- **What an instrument reads:** *"The same cells, as sheets of current. A crackle of radio at each change of a wall, so they are heard before they are seen. Almost no mass and almost no heat. Dust of ordinary elements."*
+
+**Still open** (the design file's *What this design does not do*, and the scale):
+- the scale: *about half as tall again as a human* is A's working figure, and the scale is his;
+- no study sheet has been run, so the rendering sentence is a first prompt's shape, not a prompt of record, and a sheet is owed before any prompt of record;
+- how a pattern of field and current holds together, thinks, remembers or stays one person (no mechanism, no force, no technology);
+- a world: where they are from, why they came, how they cross between stars, and whether they travel in anything (the body bounds their home to open space near a star, away from any surface);
+- how they are born, how long they live, what harms or ends one, whether they sleep, and how many there are;
+- any language, name, culture, or anything they make;
+- how they were first noticed and by whom, and what the second cycle's record makes of them;
+- any link to the ring planet, the Carillon, the Levrils or any shut mystery;
+- the date of the arrival (ruling 3 stands). The cosmology is untouched.
+
+The working words (*cell*, *wall*, *tiling*, *retiling*, *the facing side*, *a facing without a face*, *an answer*, *the pattern*, *the dust*) are Fable's, chosen in the design, his to amend. No page under `src/` changes.
 
 ## Not designed here
 
-The following are left for Fable's design, when a chapter needs them:
+The following are left for Fable's design, when a chapter needs them (the first two answered in part by the body ruled 14 December 2026, above):
 - what they are made of;
 - how they live, sense and communicate;
 - their culture, numbers and lifespan;
@@ -116,7 +146,7 @@ The following are left for Fable's design, when a chapter needs them:
 - what the second cycle's record makes of them;
 - whether any first-cycle survivor knows of them.
 
-Their body waits for him.
+Their body waited for him; he ruled it on 14 December 2026 (*Ruled, 14 December 2026: the body*, above).
 
 ## Who wrote it
 
