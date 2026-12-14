@@ -1,0 +1,3 @@
+### Changed
+
+- **Open questions: the triage of 14 December 2026** (`story-bible/open-questions.md`, `story-bible/intake-2026-12-10-unfounded-rederived.md`; Fable). Nothing was settled by recommendation, since Dermot ruled the week's points himself. Eleven stale clauses are closed against the pull requests that did the work: the watch-compartment port and the S08E08 hives (#2799), the phrase owed in S01E04C01 (#2529), the machines design that still read *awaits his ruling* (#2695), Season 17's focus line (#2431), the Unfounded rewrite marked *not started*, three lines on the explainers (#2584, #2609), the pens sentence (#2598) and the Krenyi origin pages (#2730). Nothing is put to him as choices, and nothing under `src/` changes.
