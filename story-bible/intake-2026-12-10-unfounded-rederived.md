@@ -5,7 +5,7 @@
 1. **origin: his.** *"The cosmology would work without any Unfounded, monsters or emergent meta-dimensional beings and the related prose could be dropped or rewritten"*
 2. **origin: accepted.** *"B, as recommended"*, choosing among three shapes Opus put to him: **A**, keep them; **B**, re-derive them as people and physics, not beings; **C**, remove them outright and retire the villain rulings with nothing in their place.
 
-**Status.** RULED 10 December 2026. The four choices at the end were RULED the same day, all (a) (his *"All as recommended"*). The rewrite has not started.
+**Status.** RULED 10 December 2026. The four choices at the end were RULED the same day, all (a) (his *"All as recommended"*). The rewrite began the same day: Seasons 1, 2, 5 and 7 and the cross-season withdrawal were drafted on 10 December 2026 (the sections below). This line read *The rewrite has not started* until 14 December 2026.
 
 ## What was ruled
 
