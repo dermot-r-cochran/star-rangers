@@ -242,6 +242,18 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*.
 
+## The timeline between the 29th century and the Fifth Millennium — `design-2026-12-14-timeline-2900-to-4275.md`, 14 December 2026 — DESIGNED by Fable 14 December 2026, choices open for him
+
+His words, verbatim: *"Future Timeline between 29th Century and Fifth Millennium"*. Read plainly that is 2901 to 4000 UCSD; the design also covers the joins, 2838 to 2900 and 4001 to 4275. The design file holds the record lines, the arithmetic (for Opus's check), the spans, the options and the proposed text. Nothing in it is canon until he rules, and nothing under `src/` changes.
+
+**The spans proposed** (handled by date; no era is named, since the names belong to those who come after): 2838 to 2900, the first cycle's own years, nothing designed; 2901 to about 2960, the first cycle passes out of human living memory (arithmetic on the Corps' age of 110); about 2960 to 4000, about forty human generations in which the first cycle is held by its record and by the long-lived, the count never broken and the physics unchanged; 4001 to about 4050, the first stage first given (ruled 14 December); about 4021 to 4275, second stages from 4021 and the long voyages, the earliest home from 4171.
+
+1. **How the record changed hands** (ruling 2 of the 4275 intake fixes the outcome, not the way): (a) recommended, by succession with no break and no date, each generation of keepers re-reading the old pages and keeping the migration on file; (b) by a dated re-founding, deferred to a first season; (c) by a lapse and a recovery, which needs a cause and so an exception to the peaceable span, his alone.
+2. **When the reach of the two channels became known:** (a) recommended, slowly through the whole span and never declared complete, with a growing list of systems seen and not reached, old by 4001; (b) the survey declares the map complete at a date; (c) undesigned until a first season.
+3. **Loss in the span:** (a) recommended, none designed and none denied, loss spoken of by kind only and any named event his to add; (b) one quiet hardship designed with him, such as a region out of courier contact for some generations; (c) a named dark age, listed only so that it is plainly not proposed.
+
+**Point 3 of the 4275 intake is not settled by this design.** It lays options for what a survivor of 2826 carries into 4275: (a) recommended, testimony and not authority, a witness valid for herself who answers no shut mystery; (b) the survivors are the keepers of the record; (c) the survivors keep apart. Who survives stays his, person by person. Merging the design decides none of this.
+
 ## A new story thread and metacycle, starting around 4275 UCSD — `intake-2026-12-11-new-metacycle-4275.md`, 11 December 2026 — RULED 11 December 2026, all as recommended (*"All as recommended"*): 1 (a) and 2 (a); 4 NAMED 11 December 2026, *The Fifth Millennium*; 3 NARROWED 14 December 2026 and still OPEN
 
 His words, verbatim: *"A new story thread and metacycle starting around 4275 UCSD"*. A UCSD date places a story in the first universe-membrane's history, while a new metacycle needs another membrane (the 27 November axis), so the two halves pull apart.
