@@ -23,7 +23,7 @@ Hyperomnium
 → Formwrights  
 → [Archewrights](/star-rangers/lore/archewright/)  
 → Worldwrights  
-→ Universes with Concordant Zones (the Universal Concordance)  
+→ Universes with Concordant Zones  
 → Telearchs  
 → Mediarchs  
 → Celestials  
@@ -71,7 +71,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 
 ### Concordant Zones
 - **Layer:** Universe Structure (In-Universe)
-- **Definition:** Bounded regions within a universe where one internally consistent physical and Etheric rule-set holds. *Concordant Zones* is the plural, never *Concordants* (ruled 13 Dec 2026). All the zones of one universe together are its *Universal Concordance*, in the same sense as its Universal Authority. *Concordant* alone always means one zone.
+- **Definition:** Bounded regions within a universe where one internally consistent physical and Etheric rule-set holds. *Concordant Zones* is the plural, never *Concordants* (ruled 13 Dec 2026). A universe's *Universal Concordance* is its Universal Authority, which its Council of Harmonarchs forms with a presiding seat (ruled 14 Dec 2026). It is not the zones taken together. *Concordant* alone always means one zone.
 - **Synonyms, by register (settled 2026-07-28):** **Coherent cosmic region** — the Survey Corps' plain-language gloss, for first mention and cross-species records; exact, and clumsy in running prose. **Megaexpanse** — popular, non-specialist, and imprecise: it names the scale and drops the internal consistency, which is the whole content of the term. Both are legitimate in the mouths of the people who use them; neither replaces *Concordant Zone*, and the Archive's own voice uses the canonical term.
 - **Notes:** Places, not minds. A Concordant Zone exists only inside a universe a Worldwright made.
 

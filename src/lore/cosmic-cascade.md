@@ -15,7 +15,7 @@ When witnesses say a dragon changed fate, the archives ask a colder question fir
 
 The Cosmic Cascade is the fixed ordering of causal authority in the Grand Ensemble Multiverse. It is ontological, not political. Causality resolves from higher tier to lower tier and does not reverse.
 
-> Hyperomnium → Kieme → Conseleme → Metawrights → Formwrights → Archewrights → Worldwrights → Universes with Concordant Zones (the Universal Concordance) → Telearchs → Mediarchs → Celestials (Frenar) → [Levrils](/star-rangers/lore/levrils/) → Champions / Heroes
+> Hyperomnium → Kieme → Conseleme → Metawrights → Formwrights → Archewrights → Worldwrights → Universes with Concordant Zones → Telearchs → Mediarchs → Celestials (Frenar) → [Levrils](/star-rangers/lore/levrils/) → Champions / Heroes
 
 ## Global Invariants
 
@@ -26,7 +26,7 @@ The Cosmic Cascade is the fixed ordering of causal authority in the Grand Ensemb
 - Dragons are low-ranking Levrils.
 - Only primary universes possess Worldwrights.
 - **The Cascade is invariant; the structure of a universe is a formtype.** The tiers, their order and their obligations are the same above every universe in every formcluster. The shape a universe takes inside, Concordant Zones kept by Principals who sit in council under one presiding seat, is a Formwright's [formtype](/star-rangers/glossary/formtype/) and holds across its formcluster. See [Who Governs a Universe](/star-rangers/lore/who-governs-a-universe/#the-shape-is-a-formtype-the-cascade-is-not).
-- The plural of Concordant is Concordant Zones. All the zones of one universe together are its Universal Concordance, in the same sense as its Universal Authority.
+- The plural of Concordant is Concordant Zones. A universe's Universal Concordance is its Universal Authority, which its Council of Harmonarchs forms with a presiding seat. It is not the zones taken together.
 - Champions/Heroes are sentient material beings (organic or artificial) chosen by Levrils or by Celestials. Levrils have Champions, never avatars; Celestials may have either. Champions are not superheroes, whoever chose them: being chosen confers no power, protection or standing.
 - **Past, present and future are not three regions of one uniform thing.** The **future is open** in the quantum sense: many possible continuations, genuinely branching, none of them yet actual. Those possibilities **resolve at the present moment**. Behind that moment the **past is static**: one settled sequence, admitting no revision. What changes about the past is how it is remembered, interpreted and understood, and that changes in the present, because the present is where everything changes.
 - **No time travel, in any register.** Nothing in the Cascade, the Common Manifold, the fold channels or the Grand Ensemble permits a journey to another time. It follows from the invariant above rather than being an additional rule: there is nothing behind the present to alter, and nothing ahead of it yet actual to visit. See [Past, Present, and Future](/star-rangers/lore/past-present-and-future/).
@@ -208,7 +208,7 @@ Archetypal patterns enter the Etheric as rule templates, then become physical ad
 ## Worldwrights and Concordant Zones
 
 ### Definition
-Worldwrights create primary universes. Within each universe, the coherence zones are called Concordant Zones (one is a Concordant), and all of them together are the universe's Universal Concordance. The universe is the unit of creation, the zone the unit of consistency. See [Who Governs a Universe](/star-rangers/lore/who-governs-a-universe/) for this distinction and for how zone-level, universe-level, and cross-universe authority differ.
+Worldwrights create primary universes. Within each universe, the coherence zones are called Concordant Zones (one is a Concordant), and the authority over all of them is the universe's Universal Concordance, its Universal Authority. The universe is the unit of creation, the zone the unit of consistency. See [Who Governs a Universe](/star-rangers/lore/who-governs-a-universe/) for this distinction and for how zone-level, universe-level, and cross-universe authority differ.
 
 ### Mechanism
 A Concordant enforces a bounded physics+Etheric rule set with measurable edge behavior.
