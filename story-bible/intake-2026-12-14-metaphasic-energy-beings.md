@@ -1,4 +1,4 @@
-# Intake: metaphasic energy beings arrive in the Fifth Millennium (14 December 2026)
+# Intake: tessellate energy beings arrive in the Fifth Millennium (14 December 2026; first given as *metaphasic*)
 
 **Status.** RULED 14 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`): (a) in each of the four readings; see *Ruled, 14 December 2026*. His direction is recorded here (`origin: his`). This file checks it against the record and settles what precedent answers. The open readings are put to him under *Readings put to him*. It changes only the story bible: no page under `src/` changes, and the second cycle stays unpublished until a first season is planned (the revelation ruling of 20 September 2026). Indexed in `open-questions.md`.
 
@@ -78,7 +78,31 @@ He ruled the four readings as recommended, (a) in each. The alternatives are rec
 1. **They are not Levrils, and they have no Cascade standing.** They are a people of the Material layer whose bodies are energy, not matter in its usual phases. The Levrils remain the only beings with Cascade standing and the only meta-dimensional beings confirmed.
 2. **They arrive from within the first membrane**, from beyond the reach of the fold and the corridors, at their own pace. Nothing crosses between membranes.
 3. **The arrival is undated within the Fifth Millennium.** It is fixed when the first season is planned, which then decides whether the thread opens on a world that has met them or tells the meeting itself.
-4. ***Metaphasic* is kept as his word**, read as *beyond the phases of matter*. The *Star Trek* echo is recorded and judged faint.
+4. ***Metaphasic* is kept as his word**, read as *beyond the phases of matter*. The *Star Trek* echo is recorded and judged faint. **SUPERSEDED the same day:** he replaced the word with *tessellate* (see *Addendum*, below).
+
+## Addendum, 14 December 2026: the word and the picture (`origin: his`)
+
+His words the same day, verbatim, in order:
+
+> Another word for metaphasic if strongly associated with Star Trek or any other franchise
+
+> I had the mental image of purple beings with shifting geometric shapes
+
+> Tessellate
+
+**The word.** *Metaphasic* is strongly associated with *Star Trek*, where it names a shield and an ageing-slowing radiation; outside it the word survives only as a rare term in cell biology. Offered beside *polyhedral*, *phaseless* (whose *phase-* root is *Star Trek*'s own family) and a designed Survey or Union Irish term, he chose ***tessellate***. Ruling 4 is superseded: *metaphasic* is not used of them anywhere in the record, and his first words above stay verbatim as the history of the direction. A search of `src/`, `story-bible/` and `CLAUDE.md` found no earlier use of *tessellate*.
+- **Usage** (`origin: extension`, Opus's choice, his to amend): *tessellate* as the adjective (*tessellate beings*, *a tessellate person*), and *the Tessellate* for the people in the Survey's plain speech. It is the Survey's word, from what it sees, and not their name for themselves, which is left to design.
+- **Avoided on purpose:** *prism-* words, because the Prismeri are already grey-violet with crystalline facets (`src/lore/prismeri.md`), and *transphasic*, which is *Star Trek*'s.
+
+**The picture.** Purple beings whose geometric shapes shift. This is his direction for their body, which is his to give (the never-without-him list), and it binds every later design and image.
+
+**What follows from the picture** (`origin: extension`):
+- **Their shape is their own, and every witness sees the same one.** A Levril has no shape and the witness supplies it (`src/lore/levrils.md`). A tessellate being is a Material-layer people (ruling 1), so a human, a Krenyi and an instrument all see the same purple, shifting geometry. This is the plainest mark that tells the two apart.
+- **They are not on the human frame, and they are not crystal.** Shifting geometry is not a silhouette, and the record's other faceted, violet people are the Prismeri, who are winged, silicate-carbon and solid. A tessellate body is energy (ruling 1) and its geometry moves.
+- **A picture of one carries a sign of a mind.** Under the image rule, a face is not needed, but a sign of a mind is. How their shifting geometry shows that is the first thing a body design must answer.
+- **Purple is the body's own colour, not a glow cast on the scene.** It gives no light beyond what a body of energy within the fusion ceiling would give.
+
+**Left to design** (Fable's, within his picture, when a chapter needs it): what the shapes are and how they shift; whether the shifting carries meaning or speech; how many make one person; how they hold together; and what an instrument reads.
 
 ## Not designed here
 
