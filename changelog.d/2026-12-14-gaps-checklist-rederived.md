@@ -1,3 +1,0 @@
-### Changed
-
-- **The narrative gaps checklist re-derived from disk** (`story-bible/narrative-gaps-checklist.md`, 2026-12-14, Opus, the weekly pass). It said 233 chapters in eight threads; `src/seasons/` holds 253 in nineteen seasons and nine threads. The by-thread table now counts Tissadelle 93, Orbital Five-O 35 with Season 17, and adds The Quiet Houses (Season 18, eight). The Season 17 line is ticked with its eight chapters and PRs, a Season 18 line is added beside it, and the Kalypsis Dawn line is ticked, paid by its lore page on 19 August (#475) and left open in error. Nothing about the world is asserted.

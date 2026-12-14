@@ -1,3 +1,0 @@
-### Added
-
-- **Character pages: children's In short lines for Jeeves and Wendell Albercombe** (`src/characters/jeeves.md`, `src/characters/wendell-albercombe.md`, 2026-12-13, Fable). Both pages are carried by the children's edition and had `plain` alone, so that edition showed them the general-register line. Each now carries `plain_children` as well, three short sentences in the words the pets chapters already use (*a big home in space*, *house-minder*). The wording is `origin: extension`, a model's inside his 13 December ruling on character introductions (*"Yes, start them"*), with every statement drawn from the page it sits on. No page body is changed.
