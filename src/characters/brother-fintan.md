@@ -6,10 +6,10 @@ species: Human
 role: "Retired Senior Chief Warden Officer, Star Rangers Safety Corps — Keeper, Cnoc na mBeach"
 status: Active
 aliases:
-  - "Chief Warden Officer Fintan Delaney (Ret.)"
+  - "Senior Chief Warden Officer Fintan Delaney (Ret.)"
   - "The Beekeeper of Cnoc na mBeach"
 tags: [church-space, communion-of-the-called, star-rangers, safety-corps, chief, retired, monastic, beekeeping, human, celtic-union]
-description: "A retired Star Rangers Chief on the boundary-safety track who traded thirty years of instrument-reading for a hive-yard on the Cnoc na mBeach hermitage — and finds the two disciplines less different than his old department expected him to."
+description: "A retired Star Rangers Chief on the boundary-safety track who traded thirty-one years of instrument-reading for a hive-yard on the Cnoc na mBeach hermitage — and finds the two disciplines less different than his old department expected him to."
 image: "brother-fintan.jpg"
 image_alt: "Brother Fintan, a white-haired man with a short white beard, in a dark wool jumper, among plain pale hives in a whitewashed stone hive-yard at first light, each hive one squared piece of pale matte composite rounding over into its top, with a narrow slot and landing lip low on its front; one hand rests flat on the top of the nearest and his head is inclined toward it, and a few bees are in the air and at the hive entrances. Green hills rise into mist behind, and in the pale sky above them one small point of light."
 ---
