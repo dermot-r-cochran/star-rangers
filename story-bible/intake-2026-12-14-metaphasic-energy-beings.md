@@ -1,6 +1,6 @@
 # Intake: metaphasic energy beings arrive in the Fifth Millennium (14 December 2026)
 
-**Status.** His direction is recorded here (`origin: his`). This file checks it against the record and settles what precedent answers. The open readings are put to him under *Readings put to him*. It changes only the story bible: no page under `src/` changes, and the second cycle stays unpublished until a first season is planned (the revelation ruling of 20 September 2026). Indexed in `open-questions.md`.
+**Status.** RULED 14 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`): (a) in each of the four readings; see *Ruled, 14 December 2026*. His direction is recorded here (`origin: his`). This file checks it against the record and settles what precedent answers. The open readings are put to him under *Readings put to him*. It changes only the story bible: no page under `src/` changes, and the second cycle stays unpublished until a first season is planned (the revelation ruling of 20 September 2026). Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
@@ -70,6 +70,15 @@ Given on 14 December 2026, in the session that designed the timeline of the gap 
 - **(a) Recommended: kept, as his word.** The Survey uses it to mean *beyond the phases of matter*: a body that is not solid, liquid, gas or plasma alone. That is the plain sense of its Greek parts, so the word explains itself. **One echo to know about:** *metaphasic* is a term from *Star Trek*, where it names a kind of radiation and a shield, and the radiation slows ageing. With the Fifth Millennium's longevity treatment just ruled, a reader might hear that echo. On the *Millennium Five* precedent of 11 December, Opus judges it faint here: the word stands alone, it names a people and not a radiation, and nothing in the record ties it to long life. Basis: the plain etymology, and the 11 December test of an echo, which asks whether the echo is audible alone or only in company.
 - (b) Replaced with a coined Survey term, designed under the language-design rules.
 - (c) Used for the narration's description only, with the beings' own name for themselves left to be designed.
+
+## Ruled, 14 December 2026 (`origin: accepted`, his *"All as recommended"*)
+
+He ruled the four readings as recommended, (a) in each. The alternatives are recorded above.
+
+1. **They are not Levrils, and they have no Cascade standing.** They are a people of the Material layer whose bodies are energy, not matter in its usual phases. The Levrils remain the only beings with Cascade standing and the only meta-dimensional beings confirmed.
+2. **They arrive from within the first membrane**, from beyond the reach of the fold and the corridors, at their own pace. Nothing crosses between membranes.
+3. **The arrival is undated within the Fifth Millennium.** It is fixed when the first season is planned, which then decides whether the thread opens on a world that has met them or tells the meeting itself.
+4. ***Metaphasic* is kept as his word**, read as *beyond the phases of matter*. The *Star Trek* echo is recorded and judged faint.
 
 ## Not designed here
 
