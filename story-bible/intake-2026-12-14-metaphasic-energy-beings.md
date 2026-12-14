@@ -104,6 +104,8 @@ His words the same day, verbatim, in order:
 
 **Left to design** (Fable's, within his picture, when a chapter needs it): what the shapes are and how they shift; whether the shifting carries meaning or speech; how many make one person; how they hold together; and what an instrument reads.
 
+**Designed as options, 14 December 2026** (`origin: recommendation`, Fable): `design-2026-12-14-tessellate-body.md` lays three whole bodies within his picture, one recommended, none chosen. Nothing in it is canon until he rules.
+
 ## Not designed here
 
 The following are left for Fable's design, when a chapter needs them:
