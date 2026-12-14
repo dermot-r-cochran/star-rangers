@@ -182,6 +182,16 @@ the 30 November triage left.
 
 ---
 
+## "Outvoted" in a Council that does not count votes — daily flaw check, 14 December 2026 — OPEN, his to choose
+
+1. **The Council of Harmonarchs decides *"through a Consensus Field rather than by counting votes … without a tally"*** (`src/glossary/council-of-harmonarchs.md:36`; the guide's *"rather than by vote-counting"*, `src/story-engine/canonical-glossary-and-migration-guide.md:196`). Six lines then speak of a Harmonarch or Principal being *outvoted* in council: `council-of-harmonarchs.md:9` (plain) and `:44`, `universal-authority.md:36`, the guide at `:191` and `:213` (*"Being outvoted"*), and `who-governs-a-universe.md:43`. The 14 December *Plural Mind* ruling did not touch either wording; the clash predates it.
+   - Options:
+     - (a) **Recommended.** *outvoted* → *overruled* in each place (*"Being overruled"* at the guide's `:213`). The binding rule itself is unchanged, and nothing then implies a tally.
+     - (b) Keep *outvoted* and soften `:36` to say a Consensus Field *reaches one position without a tally of persons*, so a position can still lose. This moves the definition, which works.
+     - (c) Leave both: read *outvoted* as the human gloss the record uses for a position that did not carry.
+
+---
+
 ## Weekly flaw read, S05–S10 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 13 December 2026* — RULED 13 December 2026, all six as recommended (*"Yes, agreed"*); 1–4 and 6 applied, 5 owed as image work
 
 **RULED 13 December 2026, all six as recommended** (his *"Yes, agreed"*; `origin: accepted`, each with the alternatives listed below). Applied the same day: 1 (a), 2 (a), 3 (a), 4 (a), and 6 (a), worded as proposed. 5 (a) is ruled but owed: the round port is to be edited out of `chapters/s04e00c01.jpg` and `chapters/s09e01c05.jpg`, and the S04 alt clause struck once the picture changes. The owed hive edit below stands as before.
