@@ -1,0 +1,3 @@
+### Added
+
+- **Design: the tessellate beings' body, as options** (`story-bible/design-2026-12-14-tessellate-body.md`, `story-bible/open-questions.md`, `story-bible/intake-2026-12-14-metaphasic-energy-beings.md`; 14 December 2026, Fable, at his *"All as recommended"* on designing the body within his picture). Three whole bodies, one recommended, none chosen, all `origin: recommendation` until he rules: one body as one unbroken tiling of clear cells with thin purple walls (recommended); one person as a set of separate closed figures; one wide faint figure in a thin cloud. Each says how it shows a mind, what a witness and an instrument read, and how it would be rendered. No name is coined, no picture was generated, and no page under `src/` changes.
