@@ -40,7 +40,7 @@ These follow from rules he has already made. Each is named so he can overrule it
 - (b) Repair is offered to everyone and refused by anyone, psychopathy included, and the 2826 monitoring is a first-cycle practice that the second cycle has left behind.
 - (c) Psychopathy falls outside "disability" altogether, and the second cycle meets it as 2826 does.
 
-**2. Still open, no question put yet.** These are design, so they are Fable's or his when a chapter needs them:
+**2. Still open, no question put yet.** These are design, so they are Fable's or his when a chapter needs them. **DESIGNED by Fable, 14 December 2026:** the last three are answered as options, one recommended in each, in `design-2026-12-14-fifth-millennium-longevity.md`. Nothing there is canon until he rules.
 - how long a treated life lasts, and whether there is a ceiling (answered by his second addendum, below);
 - when in the Fifth Millennium the treatment begins, and who first gave it;
 - whether it reaches other peoples who share the human frame, or humans only;
