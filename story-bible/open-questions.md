@@ -51,13 +51,13 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*.
 
-## A new story thread and metacycle, starting around 4275 UCSD — `intake-2026-12-11-new-metacycle-4275.md`, 11 December 2026 — RULED 11 December 2026, all as recommended (*"All as recommended"*): 1 (a) and 2 (a); 4 NAMED 11 December 2026, *The Fifth Millennium*; 3 stays OPEN
+## A new story thread and metacycle, starting around 4275 UCSD — `intake-2026-12-11-new-metacycle-4275.md`, 11 December 2026 — RULED 11 December 2026, all as recommended (*"All as recommended"*): 1 (a) and 2 (a); 4 NAMED 11 December 2026, *The Fifth Millennium*; 3 NARROWED 14 December 2026 and still OPEN
 
 His words, verbatim: *"A new story thread and metacycle starting around 4275 UCSD"*. A UCSD date places a story in the first universe-membrane's history, while a new metacycle needs another membrane (the 27 November axis), so the two halves pull apart.
 
 1. **Where it is set:** (a) the first membrane, 1,449 years on, as a second *cycle* in the first metacycle, every scope ruling holding; (b) another membrane as a new metacycle, the date an authorial bearing only; (c) amend the axis so eras sort cycles.
 2. **Whose record:** (a) its own record and institution of 4275, the 2826 Archive its distant past; (b) the same Archive with a second present.
-3. **What of the first cycle survives into 4275:** design, Fable's when a chapter needs it.
+3. **What of the first cycle survives into 4275:** design, Fable's when a chapter needs it. NARROWED by him, 14 December 2026, verbatim *"The Krenyi of the 29th Century might well still be around in the Fifth Millennium, as would some of the more long-lived non-human peoples"*: Krenyi alive in 2826 may still be alive in 4275 (about 1,450 years on, so Syra would be about 1,600), as may some members of the longer-lived peoples. Still open: who survives, which peoples count, and what they carry of the first cycle.
 4. **The thread's name and id:** NAMED by him, 11 December 2026: *The Fifth Millennium*, id `fifth-millennium`, reserved; nothing registered until a first season is planned.
 
 Ruled: a second cycle in the first membrane, with its own record. Nothing in `src/` or `lib/storyline-threads.js` changes until a first season is planned and the thread is named.
