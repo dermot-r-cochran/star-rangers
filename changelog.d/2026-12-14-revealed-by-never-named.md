@@ -1,0 +1,6 @@
+### Added
+
+- **The revelation ledger's two remaining #2738 checks** (`scripts/revelation-ledger.js`, `lib/first-naming.js`, `test/first-naming.test.js`, 2026-12-14, Opus; Dermot's *"Yes, build them"*).
+  - `--check`, run by `npm test`, now also warns when a page's declared chapter never mentions it at all: the Record Leaf case. Here a lowercase multi-word name counts ("record leaf"), but a one-word name still needs its capital. Each warning says which later chapter first names the page, or that none does. Counterpane is accepted under the 5 Oct ruling, and 10 pages warn.
+  - A new `--archive-text` flag lists where an Archive page's own text names a page the prose reveals later. A page's place in the reading is the first chapter whose "In the Archive" block lists it. The listing is information only, and it is not part of `--check`: by the 20 Sept ruling, the Archive is an additional point of view, not a spoiler, and `revealed_by` is defined by the prose. On main it finds 90 mentions in 43 pages.
+  - The matcher now credits link text to the link's target, so "[Boundary Zones](…/lore/boundary-zones/)" no longer names the glossary's Boundary Zone. It also reads "Record Leaves" as a plural of "Record Leaf".

@@ -20,6 +20,6 @@
 | `check-contrast.test.js` | The contrast checker's palette parser under CRLF |
 | `image-prompt-references.test.js` | The `References:` line `image-prompts.js` reads from `images.md` |
 | `season-portraits.test.js` | The season pages' portrait strip: a frame surfaces only where its author keyed it, the strip is built from the collection it is handed, placeholders drop, order is deterministic |
-| `first-naming.test.js` | Where the revelation ledger finds the prose first naming an Archive page: capitalised or linked, body only, comments blanked; the Interval, Fliade, Krenyi and Smart Pet cases from #2801 |
+| `first-naming.test.js` | Where the revelation ledger finds the prose first naming an Archive page: capitalised or linked, body only, comments blanked; the Interval, Fliade, Krenyi and Smart Pet cases from #2801; per-chapter acceptance; the lowercase multi-word fallback (Record Leaf) that never admits a one-word name; link text credited to the link's target |
 
 The tests use the real registries (`lib/storyline-threads.js`, `lib/editions.js`), not fixtures: a registry change that breaks an expectation should be noticed, not absorbed. A bug fix lands with its regression test.
