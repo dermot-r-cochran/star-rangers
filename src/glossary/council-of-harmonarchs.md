@@ -35,6 +35,8 @@ Neither part is an Authority on its own. A founder without a Council is not an A
 
 Through a **Consensus Field** rather than by counting votes: the mechanism by which a plural formation reaches one position without a tally. A Consensus Field is *how the Council decides*. A founder is *who presides while it does*. The two are not alternatives, and records describing an Authority as singular and records describing it as plural are describing the same institution from different angles.
 
+**The Harmonarchs work both ways at once** (ruled 14 Dec 2026). Each is an individual Harmonarch governing its own zone. Together, in council, they are one **Plural Mind**, the Plural Mind of the [Universal Concordance](/star-rangers/glossary/universal-authority/). Neither way replaces the other: the Plural Mind is these same minds, not a further being above them, and a Harmonarch does not stop being itself while it is part of it.
+
 ## Two Seats
 
 Every Harmonarch holds its own zone **and** a seat in council, and the two writs differ in reach: a Principal's ends at its zone boundary, the Council's is universe-wide.

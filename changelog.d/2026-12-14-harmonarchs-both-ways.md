@@ -1,0 +1,3 @@
+### Changed
+
+- **Harmonarchs work both ways: as individuals, and as the Plural Mind of the Universal Concordance** (`glossary/council-of-harmonarchs.md`, `glossary/concordant-principal.md`, `story-engine/canonical-glossary-and-migration-guide.md`, 2026-12-14, Opus). Dermot, verbatim: *"They work both ways as individual Harmonarchs and as Plural Mind of the Universal Concordance"*. Each Harmonarch governs its own zone as an individual, and in council they are one Plural Mind; neither replaces the other. Under Plural Absorption, the guide now says the absorption is not total in a Universal Authority. Recorded in `story-bible/intake-2026-12-14-harmonarchs-both-ways.md`. Nothing moved: this is additive.
