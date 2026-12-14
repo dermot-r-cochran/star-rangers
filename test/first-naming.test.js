@@ -72,3 +72,19 @@ test("acceptance is per chapter: a later unaccepted naming before the declared c
   assert.equal(firstLag(chapters, page, "c", ["a", "b"]).hit, null);
   assert.equal(firstLag(chapters, page, "a").hit, null);
 });
+
+test("anyCase: a lowercase multi-word name counts, a lowercase one-word name still does not (S01E01C03's 'in the interval')", () => {
+  const leaf = { title: "Record Leaf", section: "glossary", slug: "record-leaf" };
+  assert.equal(findNaming("She laid a record leaf on her knee", leaf), null);
+  assert.ok(findNaming("She laid a record leaf on her knee", leaf, { anyCase: true }));
+  assert.ok(findNaming("two Record Leaves, filed", leaf));
+  assert.equal(findNaming("Rook waited in the interval.", interval, { anyCase: true }), null);
+});
+
+test("link text names the page it links to, not a page that shares its words", () => {
+  const glossary = { title: "Boundary Zone", section: "glossary", slug: "boundary-zone" };
+  const line = "[Boundary Zones](/star-rangers/lore/boundary-zones/).";
+  assert.equal(findNaming(line, glossary), null);
+  assert.equal(findNaming(line, { title: "Boundary Zones and Concordant Edges", section: "lore", slug: "boundary-zones" }).kind, "link");
+  assert.ok(findNaming("the Boundary Zone, unlinked", glossary));
+});
