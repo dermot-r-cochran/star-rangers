@@ -251,6 +251,15 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*.
 
+## Metaphasic energy beings arrive in the Fifth Millennium — `intake-2026-12-14-metaphasic-energy-beings.md`, 14 December 2026 — four readings OPEN for him
+
+His words, verbatim: *"metaphasic energy beings arrive during the Fifth Millennium"*. Settled by precedent, not put to him: they are no power source (the energy ceiling); they read no minds (psionics refused); they are not built on the human frame; the meeting is peaceable; their body is his and their design is Fable's when a chapter needs it; story bible only.
+
+1. **Are they Levrils, or anything like them:** (a) recommended, not Levrils and with no Cascade standing, a people of the Material layer whose bodies are energy, not matter in its usual phases; (b) meta-dimensional beings without standing; (c) a kind of Levril, which moves the Levril page.
+2. **Where they arrive from:** (a) recommended, from within the first membrane, from beyond the reach of the fold and the corridors; (b) from another membrane, which breaks *"Nothing crosses over"*; (c) left unsaid until the first season.
+3. **When in the millennium:** (a) recommended, undated until the first season is planned; (b) before 4275; (c) at or after 4275, as the thread's own story.
+4. **The word *metaphasic*:** (a) recommended, kept as his word, read as *beyond the phases of matter*; one echo noted, since *Star Trek* uses it for a radiation that slows ageing, and Opus judges that echo faint here; (b) a coined Survey term; (c) the narration's word only, with their own name for themselves left to design.
+
 ## The timeline between the 29th century and the Fifth Millennium — `design-2026-12-14-timeline-2900-to-4275.md`, 14 December 2026 — DESIGNED by Fable and RULED 14 December 2026, all as recommended (*"All as recommended"*): (a) in 1, 2 and 3, and (a) for what a survivor carries
 
 His words, verbatim: *"Future Timeline between 29th Century and Fifth Millennium"*. Read plainly that is 2901 to 4000 UCSD; the design also covers the joins, 2838 to 2900 and 4001 to 4275. The design file holds the record lines, the arithmetic (for Opus's check), the spans, the options and the proposed text. Nothing in it is canon until he rules, and nothing under `src/` changes.
