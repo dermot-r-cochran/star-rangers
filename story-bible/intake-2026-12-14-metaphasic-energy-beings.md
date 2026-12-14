@@ -1,0 +1,88 @@
+# Intake: metaphasic energy beings arrive in the Fifth Millennium (14 December 2026)
+
+**Status.** His direction is recorded here (`origin: his`). This file checks it against the record and settles what precedent answers. The open readings are put to him under *Readings put to him*. It changes only the story bible: no page under `src/` changes, and the second cycle stays unpublished until a first season is planned (the revelation ruling of 20 September 2026). Indexed in `open-questions.md`.
+
+## His words (`origin: his`)
+
+Given on 14 December 2026, in the session that designed the timeline of the gap and the longevity answers. Verbatim:
+
+> metaphasic energy beings arrive during the Fifth Millennium
+
+## What it settles
+
+1. **A new people comes into the second cycle's history.** They are beings of energy, and the word *metaphasic* is his.
+2. **They arrive, so they come from somewhere else.** They were not met in the first cycle and were not there all along.
+3. **The arrival falls in the Fifth Millennium**, 4001 to 5000 UCSD. That is the second cycle, in the first universe-membrane (`intake-2026-12-11-new-metacycle-4275.md`, ruling 1).
+
+## What the record already fixes
+
+- **R1. *Metaphasic* is not on the record.** A search of `src/`, `story-bible/` and `CLAUDE.md` found no use of it. Nor is the phrase *energy being*, except in one direction of his about the Levrils (`intake-2026-09-03.md`): *"Levrilic dragons look more like energy beings or can assume the form of whatever species is beholding them"*. That intake read it as the abstract way a Levril is rendered, not as a kind of being.
+- **R2. The Levrils** (`src/lore/levrils.md`): *"the only meta-dimensional entities with a place in the Cosmic Cascade"*, and *"Levrils are the only meta-dimensional beings the record has confirmed"*. Among beings met at a boundary, what sets them apart *"is not dimensional reach but **Cascade standing**"*. The Archive has also filed, by name, beings that only *present* as meta-dimensional and hold no standing.
+- **R3. Nothing crosses between membranes** (`src/glossary/membrane-shadow.md`, and the Codex entry *Nothing Crossed*): *"Nothing crosses over: the shadow is the imprint of something that stays where it is."* Intermembrane Bleed is templates intruding, not beings travelling (`src/glossary/intermembrane-bleed.md`).
+- **R4. The energy ceiling** (`src/story-engine/what-the-record-refuses.md`, *Energy and Matter*): limitless energy is *"refused outright"*. Fusion is the top of the energy ladder, with *"no exotic power sources"*, and matter is conserved.
+- **R5. Psionics is refused outright** (the same page): *"No mind in this record reads another, and no mind moves matter by wanting it moved."*
+- **R6. Bodies and species** (the same page): no people but the Krenyi is built on the human frame, and *"Any future species arrives on those terms."*
+- **R7. Standing rules**:
+  - a non-human is pictured with a sign of a mind;
+  - the present is peaceable;
+  - the defence lethal bar holds (7 December 2026);
+  - quiet intensity (8 December 2026);
+  - truth and trust are the core theme;
+  - a people's designed body is never settled without him.
+- **R8. The timeline of the gap** (ruled 14 December 2026): no voyage finds a second people on the human frame, and the survey of the stars beyond both FTL routes was never declared complete.
+
+## Measured against the record
+
+- **It fits.** The record leaves room for a people not yet met: the survey was never declared complete (R8), and the closed list in R6 concerns the human frame only. An energy body is as far from that frame as any body can be.
+- **It does not touch the Krenyi, the longevity ruling or any shut mystery.**
+- **Three lines bound it, and each is settled below or put to him:**
+  - the Levrils' uniqueness (R2);
+  - nothing crossing between membranes (R3);
+  - the energy ceiling (R4).
+
+## Settled by precedent (`origin: extension`)
+
+- **They are no power source.** Whatever their bodies are made of, they offer no way past the energy ceiling. No one taps, harvests or trades them as energy, and no technology comes from them that the ceiling refuses (R4).
+- **They read no minds and move nothing by will.** They are people, not psionics (R5).
+- **They are not built on the human frame,** and no image or prose renders them as a glowing human figure (R6). A picture of one carries a sign of a mind, which need not be a face (the image rule).
+- **The meeting is peaceable on both sides.** No exception to the peaceable present is designed, and the lethal bar binds any defence (R7). Whether the arrival is easy is a matter for the season; whether it is a war is not.
+- **What they are is design, and their body is his.** Their nature, their senses, how they speak and how they were first noticed are Fable's to design when a chapter needs them. Their body is on the never-without-him list.
+- **Story bible only.** No `src/` page, glossary entry or timeline entry is added until a first season needs one.
+
+## Readings put to him (`origin: recommendation`)
+
+**1. Are they Levrils, or anything like them?**
+- **(a) Recommended: not Levrils, with no Cascade standing. They are a people of the Material layer whose bodies are energy, not matter in its usual phases.** This keeps both Levril lines true: the Levrils stay the only beings with Cascade standing, and the only meta-dimensional beings confirmed. It also makes the arrival a first contact, not a theophany. Basis: R2; the Bodies and Species reasoning in R6, which treats a body as a body, whatever it is made of; and the energy ceiling, which an ordinary physical body cannot break (R4).
+- (b) Meta-dimensional beings without Cascade standing. The Levril page allows these: it names beings that present as meta-dimensional, and says the Archive once filed some. They would be the second kind ever confirmed, which the 2826 record's *"only ... confirmed"* allows only as a later discovery. This brings them close to the Levrils, and the story would then have to keep the two apart.
+- (c) A kind of Levril. This contradicts *"the only meta-dimensional entities with a place in the Cosmic Cascade"* unless the Levril page is moved. It is listed only for completeness.
+
+**2. Where do they arrive from?**
+- **(a) Recommended: from within the first membrane, from beyond the reach of the fold and the corridors, at their own pace.** Nothing crosses between membranes (R3), and the Fifth Millennium is set in the first membrane (the 4275 ruling). The stars beyond both FTL routes were never fully listed (R8), so a people from among them can arrive unannounced. Basis: R3, R8 and the 4275 ruling.
+- (b) From another membrane. This needs an exception to *"Nothing crosses over"*, which would reopen the membrane-shadow cases in the Codex. It is listed so that it is plainly not proposed.
+- (c) From somewhere the record does not say, left to the first season. This costs nothing now, but a drafter would meet (b) as a live option.
+
+**3. When in the millennium, relative to the thread's opening about 4275?**
+- **(a) Recommended: undated for now, and fixed when the first season is planned.** Basis: his words say *during the Fifth Millennium* and no more. A first contact is a season-scale event, and the first season is the place to decide whether the thread opens on a world that has already met them or whose story is the meeting. Dating it now would decide the thread's shape before its first season.
+- (b) Before 4275. The thread opens on a world that has already met them.
+- (c) At or after 4275. Their arrival is the thread's own story.
+
+**4. The word *metaphasic*.**
+- **(a) Recommended: kept, as his word.** The Survey uses it to mean *beyond the phases of matter*: a body that is not solid, liquid, gas or plasma alone. That is the plain sense of its Greek parts, so the word explains itself. **One echo to know about:** *metaphasic* is a term from *Star Trek*, where it names a kind of radiation and a shield, and the radiation slows ageing. With the Fifth Millennium's longevity treatment just ruled, a reader might hear that echo. On the *Millennium Five* precedent of 11 December, Opus judges it faint here: the word stands alone, it names a people and not a radiation, and nothing in the record ties it to long life. Basis: the plain etymology, and the 11 December test of an echo, which asks whether the echo is audible alone or only in company.
+- (b) Replaced with a coined Survey term, designed under the language-design rules.
+- (c) Used for the narration's description only, with the beings' own name for themselves left to be designed.
+
+## Not designed here
+
+The following are left for Fable's design, when a chapter needs them:
+- what they are made of;
+- how they live, sense and communicate;
+- their culture, numbers and lifespan;
+- why they came;
+- what the second cycle's record makes of them;
+- whether any first-cycle survivor knows of them.
+
+Their body waits for him.
+
+## Who wrote it
+
+Opus recorded his direction, checked it against the record, and settled what precedent answers. No prose and no design were written.
