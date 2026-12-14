@@ -1,3 +1,0 @@
-### Fixed
-
-- **The Universal Concordance is the Universal Authority, not the zones taken together** (`glossary/concordant.md`, `glossary/universal-authority.md`, `glossary/cosmic-cascade.md`, `lore/cosmic-cascade.md`, `lore/who-governs-a-universe.md`, `story-engine/canonical-glossary-and-migration-guide.md`, `story-bible/story-bible-summary.md`; 2026-12-14, Opus). Dermot, verbatim: *"Universal Concordance is the Universal Authority of Council of Harmonarchs"*. The 13 Dec sweep had defined it as all of a universe's zones together, a misreading of *"in the same sense as Universal Authority"*. The plural stays *Concordant Zones*. The Cosmic Cascade chain goes back to "Universes with Concordant Zones". Recorded in `story-bible/intake-2026-12-14-universal-concordance.md`.
