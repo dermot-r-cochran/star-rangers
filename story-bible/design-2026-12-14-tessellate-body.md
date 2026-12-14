@@ -18,7 +18,7 @@ Everything below this section is `origin: extension` (derived from a cited line)
 
 Read at `origin/main` 7ddf139f. Quoted, not paraphrased.
 
-- **F1. The body is energy.** Ruling 1: *"a people of the Material layer whose bodies are energy, not matter in its usual phases"*. The intake read that as *"a body that is not solid, liquid, gas or plasma alone"*.
+- **F1. The body is energy.** Ruling 1: *"a people of the Material layer whose bodies are energy, not matter in its usual phases"*. The ruling says no more of what the body is. The only gloss on record, *"a body that is not solid, liquid, gas or plasma alone"*, was the intake's reading of *metaphasic* (reading 4 (a)), and that word is superseded; the design leans on its *"alone"* and says so below.
 - **F2. Purple, geometric, shifting** (his picture). The intake: *"Purple is the body's own colour, not a glow cast on the scene. It gives no light beyond what a body of energy within the fusion ceiling would give."*
 - **F3. One shape for every witness.** The intake: *"a human, a Krenyi and an instrument all see the same purple, shifting geometry"*. A Levril has none: *"the perceiver supplies one"*, and *"A Krenyi generally meets a field, a pressure, a turn of light"* (`src/lore/levrils.md`).
 - **F4. Not the human frame, not crystal.** *"Shifting geometry is not a silhouette"*; the Prismeri are *"winged, silicate-carbon and solid"*, grey-violet, with *"a band of flat crystal facets"* (`src/lore/prismeri.md`). *"A tessellate body is energy (ruling 1) and its geometry moves."*
@@ -30,7 +30,11 @@ Read at `origin/main` 7ddf139f. Quoted, not paraphrased.
 
 ## What every option shares
 
-**The reading of F1 the design rests on** (`origin: recommendation`; it is a reading, and his to overrule). A tessellate body is a lasting pattern of electric current and magnetic field. The pattern carries a very small weight of ordinary matter: fine dust and a thin charged gas, grams where a human body has kilograms. The person is the pattern. The dust is what makes the pattern visible, and it is shed and taken up as a river's water passes through a standing wave. This is *"not solid, liquid, gas or plasma alone"*, and it rests on F9's physics and on nothing newer.
+**The reading of F1 the design rests on** (`origin: recommendation`; it is a reading, and his to overrule). A tessellate body is a lasting pattern of electric current and magnetic field. The pattern carries a very small weight of ordinary matter: fine dust and a thin charged gas, grams where a human body has kilograms. The person is the pattern. The dust is what makes the pattern visible, and it is shed and taken up as a river's water passes through a standing wave. This is no one of the usual phases *"alone"* (F1), and a reader who takes *bodies are energy* to mean no matter at all will find it too material; that is the choice put to him.
+
+**What it rests on, and the steps past observation.** The physics is F9's: charged dust in a thin charged gas orders itself, with nobody arranging it. Three steps go past what has been observed, and they are named as the ring planet's one step was: that such a pattern holds itself together away from any planet's field; that light alone keeps it going; and that it is a mind. No mechanism is given for any of the three.
+
+**What follows for every later scene, and is ruled with the reading** (`origin: recommendation`). They never share air or a room with anyone, they are never on a planet's surface, and a hand passes through them. Each is set out below.
 
 Derived from that, for all three options:
 
@@ -55,11 +59,11 @@ Derived from that, for all three options:
 
 **What an instrument reads.** The same cells, as sheets of current. A crackle of radio at each change of a wall, so they are heard before they are seen. Almost no mass and almost no heat. Dust of ordinary elements.
 
-**What it rests on.** F9's physics, and the way real foams rearrange without tearing. No mechanism is given for how the pattern thinks.
+**What it rests on.** The shared physics above, with its three named steps, and the way real foams rearrange without tearing.
 
 **What it would need of a world.** A star's light, thin charged gas, dust, and a magnetic field to have grown up in: a giant planet's ring or its upper reaches would do. Not designed.
 
-**Rendered so it does not drift.** One body in a dim, neutral, unlit hold, seen through a viewport: thin matte sheets of purple dust haze meeting at straight edges into clear cells, the far wall of the hold visible through them, the cells small and even on the side nearest one plain made object and coarse elsewhere, lit by the room and giving no light. Named in the negative: crystal, gem, glass, facets, sparkle, neon, glow, hologram, wireframe, soap bubbles, stained glass, dome, dragon, wings, jellyfish, tentacles, human outline, face.
+**Rendered so it does not drift.** One body in an evenly lit hold with pale neutral walls and no lit fittings, at normal exposure, seen through a viewport, a doorway beside it for scale: thin matte sheets of purple dust haze meeting at straight edges into clear cells, the far wall visible through them, the cells small and even on the side nearest one plain made object and coarse elsewhere, lit by the room and giving no light. Named in the negative: crystal, gem, glass, facets, sparkle, neon, glow, hologram, wireframe, soap bubbles, stained glass, dome, dragon, wings, jellyfish, tentacles, human outline, face.
 
 ## Option B: one person, a set of separate closed figures
 
@@ -77,7 +81,7 @@ Derived from that, for all three options:
 
 **What it costs.** It is a tiling only at rest, so it is nearer *polyhedral*, the word he passed over (F8). The record already has many bodies acting as one person, in the Convened (`species-design.md`: *"a working is many bodies acting as one person"*), and it has noted that *"A frame of many bodies at once reads as a horde"*. It also opens a question A does not: whether one figure alone is anyone.
 
-**Rendered so it does not drift.** Exactly twelve matte purple dust-haze figures, each closed and flat-sided, hanging apart in a dim unlit hold with a flat face of each turned toward one plain object. Named in the negative: drones, machines, toy blocks, dice, crystals, gems, lanterns, glow, screensaver, swarm, flock.
+**Rendered so it does not drift.** Exactly twelve matte purple dust-haze figures, each closed and flat-sided, hanging apart in an evenly lit hold with pale neutral walls and no lit fittings, at normal exposure, a doorway for scale, a flat face of each turned toward one plain object. Named in the negative: drones, machines, toy blocks, dice, crystals, gems, lanterns, glow, screensaver, swarm, flock.
 
 ## Option C: one wide figure in a thin cloud
 
@@ -111,7 +115,7 @@ Derived from that, for all three options:
 - **A, B or C:** the chosen option is written into `species-design.md` as the body, with his words, and the others stay there as the record of what was weighed. A study sheet is run before any prompt of record. No `src/` page follows until a first season needs one.
 - **A merge, or an amendment:** recorded the same way, in his words.
 - **None of them:** the options stay as weighed, and his next picture is the direction.
-- **The reading of F1** (*the person is the pattern, the dust passes through*) is ruled with the body, since all three rest on it. If he means a body with no matter in it at all, none of these three stands as written, and the purple needs another account.
+- **The reading of F1** (*the person is the pattern, the dust passes through*) is ruled with the body, since all three rest on it, and so is what follows from it: no shared air or room, no planet's surface, and a hand passes through. If he means a body with no matter in it at all, none of these three stands as written, and the purple needs another account.
 
 ## Words he never saw
 
@@ -121,8 +125,8 @@ No name, term or Union Irish form is coined, and the people have no name for the
 
 - It settles nothing. The body is his.
 - **It was not tested in a picture.** No study sheet was run, so each rendering sentence is a first prompt's shape and not a prompt of record. Bodies drawn in light have failed before (`people-body-design`: the Ilveth's vessels came back as neon and lightning), which is why every option here is matte dust lit by the room.
-- It gives no mechanism for how a pattern of field and current thinks, remembers or stays one person, beyond what the ring planet's intake already allowed. It adds no physics, no technology and no remedy.
-- It writes no world, and does not say where they are from, why they came, how they cross between stars, or whether they travel in anything.
+- It gives no mechanism for how a pattern of field and current holds together, thinks, remembers or stays one person. It adds no force, no technology and no remedy, and it names its three steps past observation.
+- It writes no world. It bounds their home to open space near a star and away from any surface (*What every option shares*), and says nothing more of where they are from, why they came, how they cross between stars, or whether they travel in anything.
 - It does not say how they are born, how long they live, what harms or ends one, whether they sleep, or how many there are.
 - It designs no language, no name, no culture, and nothing they make.
 - It does not say how they were first noticed or by whom, or what the second cycle's record makes of them. That A would be heard on the radio before it is seen is a property of the body, not an account of the meeting.
