@@ -1,0 +1,3 @@
+### Changed
+
+- **A Harmonarch is *overruled* in council, no longer *outvoted*** (`glossary/council-of-harmonarchs.md`, `glossary/concordant-principal.md`, `glossary/universal-authority.md`, `lore/who-governs-a-universe.md`, `story-engine/canonical-glossary-and-migration-guide.md`, 2026-12-14, Fable). The Council decides through a Consensus Field, without a tally, and seven lines still said *outvoted*. The binding rule is unchanged: a Harmonarch whose position does not carry is still bound in its own zone. `origin: accepted`: the daily flaw check recommended it over softening the definition or leaving both, and Dermot ruled *"All as recommended"*, 14 December 2026. Recorded in `story-bible/open-questions.md`. No chapter and no `canon_facts` line changes.

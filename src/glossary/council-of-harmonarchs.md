@@ -6,7 +6,7 @@ irish_gloss: "the council of the heads of harmony"
 id: council-of-harmonarchs
 category: "Cosmology"
 short: "Every Concordant Principal in a universe, sitting together — the deliberative body of its Universal Authority, and the second seat each Harmonarch holds."
-plain: "The Council of Harmonarchs is every Concordant Principal in a universe sitting together. Each Principal, or Harmonarch, governs one Concordant Zone on its own; together, in council, they govern the whole universe. The Council is not a separate rank of being, only the same minds in a second seat. With a presiding seat added it forms the universe's Universal Authority, and a Harmonarch outvoted in council is still bound by the decision inside its own zone."
+plain: "The Council of Harmonarchs is every Concordant Principal in a universe sitting together. Each Principal, or Harmonarch, governs one Concordant Zone on its own; together, in council, they govern the whole universe. The Council is not a separate rank of being, only the same minds in a second seat. With a presiding seat added it forms the universe's Universal Authority, and a Harmonarch overruled in council is still bound by the decision inside its own zone."
 related:
   - "Universal Authority"
   - "Concordant Principal"
@@ -41,7 +41,7 @@ Through a **Consensus Field** rather than by counting votes: the mechanism by wh
 
 Every Harmonarch holds its own zone **and** a seat in council, and the two writs differ in reach: a Principal's ends at its zone boundary, the Council's is universe-wide.
 
-This is what "a Principal answers to its Universal Authority" actually means: subordination to the body it is a member of, not to a superior being standing over it. **A Harmonarch outvoted in council is bound by the decision inside its own zone regardless.** That is the whole of the Authority's hold on a Principal, and it is enough.
+This is what "a Principal answers to its Universal Authority" actually means: subordination to the body it is a member of, not to a superior being standing over it. **A Harmonarch overruled in council is bound by the decision inside its own zone regardless.** That is the whole of the Authority's hold on a Principal, and it is enough.
 
 **Compare:** the Star Rangers' own **Council of High Captains**: every serving High Captain sitting together, holding an authority none of them holds alone. The resemblance is structural rather than borrowed. Neither institution is modelled on the other.
 

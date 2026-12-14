@@ -182,13 +182,22 @@ the 30 November triage left.
 
 ---
 
-## "Outvoted" in a Council that does not count votes — daily flaw check, 14 December 2026 — OPEN, his to choose
+## "Outvoted" in a Council that does not count votes — daily flaw check, 14 December 2026 — RULED 14 December 2026, as recommended (*"All as recommended"*): (a); applied in #2823
 
 1. **The Council of Harmonarchs decides *"through a Consensus Field rather than by counting votes … without a tally"*** (`src/glossary/council-of-harmonarchs.md:36`; the guide's *"rather than by vote-counting"*, `src/story-engine/canonical-glossary-and-migration-guide.md:196`). Six lines then speak of a Harmonarch or Principal being *outvoted* in council: `council-of-harmonarchs.md:9` (plain) and `:44`, `universal-authority.md:36`, the guide at `:191` and `:213` (*"Being outvoted"*), and `who-governs-a-universe.md:43`. The 14 December *Plural Mind* ruling did not touch either wording; the clash predates it.
    - Options:
      - (a) **Recommended.** *outvoted* → *overruled* in each place (*"Being overruled"* at the guide's `:213`). The binding rule itself is unchanged, and nothing then implies a tally.
      - (b) Keep *outvoted* and soften `:36` to say a Consensus Field *reaches one position without a tally of persons*, so a position can still lose. This moves the definition, which works.
      - (c) Leave both: read *outvoted* as the human gloss the record uses for a position that did not carry.
+
+**RULED 14 December 2026: (a), applied in #2823.** His word, verbatim: *"All as recommended"*, answering a ballot that put this point to him with (a) recommended and (b) and (c) as the alternatives above. The same word ruled the four longevity points that day (*Longevity and repair in the Fifth Millennium*, below). `origin: accepted`: the daily flaw check proposed (a), and he accepted it. *Outvoted* is now *overruled* in seven lines: the six listed above, and a seventh the question did not list, `src/glossary/concordant-principal.md:25` (*"A Harmonarch overruled in council is bound in its own zone by the decision anyway"*), which *"in each place"* covers. The guide's `:213` reads *"Being overruled there still binds it at home."* The line numbers above still hold, since each edit changes one word. The notes below record what the choice rests on and how it was applied and checked (Fable, the same day); they assert nothing new.
+
+- **What (a) rests on.** The record says in three places that a Consensus Field does not count: `council-of-harmonarchs.md:36`, the guide's `:196`, and the guide's own Consensus Field entry (*"Decisions emerge from weighted convergence, not voting"*, `:468`). *Outvoted* was the one word that implied a count. *Overruled* asserts only what the pages already state. A position can fail to carry: the guide's Factional Axis entry keeps *"structured disagreement"* (`:474`), and the Council page's own example has *"The Principal who argued against it"* administer the measure at home the following day (`:48`). The member is bound all the same. So the edit is a clarification under the canon rule, an error of terminology, and it moves nothing.
+- **By whom.** Each sentence keeps *in council* (*there* at the guide's `:213`). The overruling is by the body the Harmonarch sits in, never by a superior being, which `council-of-harmonarchs.md:44` denies in the same paragraph.
+- **The Plural Mind ruling of the same day.** His likeness for the Plural Mind is *"a collective Government executive in which the members of Government also have individual portfolios"* (`intake-2026-12-14-harmonarchs-both-ways.md`). *Overruled* is the ordinary word for a member of such an executive whose view did not carry. The ruling's own sentences are unchanged.
+- **The alternatives he was offered.** (b) would move a definition stated in three places in order to keep one loose word. (c) leaves the Council page saying *"without a tally"* at `:36` and *"outvoted"* at `:44`, and a glossary page is held to reading true on a first reading (the fluency rule, 12 November 2026).
+- **Checked.** `lib/locked-pages.json` lists none of the five pages. No chapter under `src/seasons/` uses *outvoted* at all, and no `canon_facts` line changes. No migration-map row is added, since *outvoted* was a loose word and never a term.
+- **Left as they stand.** `src/lore/trapunto-archecluster.md:30` (*"gravity is not reversed there, it is outvoted"*) is a figure about forces and has nothing to do with the Council. `changelog/1.0-1.9.md:173` quotes the old sentence in a released section, which is immutable.
 
 ---
 

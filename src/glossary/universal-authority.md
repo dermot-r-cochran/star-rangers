@@ -33,7 +33,7 @@ Where there is no founder, the Council seats a **lead Harmonarch** from among it
 
 This is why the Authority's plural and singular forms are both ordinary rather than exceptional. A Council reaching decisions through a [Consensus Field](/star-rangers/glossary/council-of-harmonarchs/), and a founder presiding over one, are the same institution seen from two angles. Plural formations descended from a seed mind, Synarch Minds among them, occupy the founder's seat as a single presiding member, not as a rival council.
 
-**On what "answer to" means here.** A Principal answers to its universe's Authority, and that Authority is the body the Principal sits in. This is subordination to a council, not to a superior being. The Council holds a universe-wide remit no single Harmonarch has, and binds each of its members within their own zone. A Principal outvoted in council is still bound by it.
+**On what "answer to" means here.** A Principal answers to its universe's Authority, and that Authority is the body the Principal sits in. This is subordination to a council, not to a superior being. The Council holds a universe-wide remit no single Harmonarch has, and binds each of its members within their own zone. A Principal overruled in council is still bound by it.
 
 **Key constraints:**
 - A Universal Authority is not supra-universal: its writ ends at its own universe's edge.
