@@ -5,8 +5,7 @@ id: osbern-kell
 species: Human
 role: "Reciter of the court's chronicle, Kalenjar, Ostrel — Kingdom of the Five Islands"
 status: Active
-aliases:
-  - "the old reciter"
+aliases: []
 tags: [human, five-islands, reciters, kalenjar, ostrel, young-adult]
 description: "A reciter of the court's chronicle, seventy-three, living at Kalenjar on Ostrel, who took the line given in Pellam's time from the girl who carried it, and climbed the Abbey's steps to have it looked for."
 ---

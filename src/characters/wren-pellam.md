@@ -5,8 +5,7 @@ id: wren-pellam
 species: Human
 role: "Youngest of a Knight's house of the Old Houses, Kingdom of the Five Islands — sent to the Castle on Krilzat to learn the chronicle"
 status: Active
-aliases:
-  - "Pellam's girl (court shorthand)"
+aliases: []
 tags: [human, five-islands, old-houses, krilzat, the-castle, young-adult]
 description: "The youngest of Knight Pellam's house, fifteen, sent across the water to Krilzat to learn the court's chronicle of descent in the rooms where it is kept, as every Old House sends its youngest; the first keeper-in-training of the Castle the record has from inside."
 image: "wren-pellam.jpg"

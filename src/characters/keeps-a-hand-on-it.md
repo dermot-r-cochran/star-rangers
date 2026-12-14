@@ -7,8 +7,7 @@ role: "Once the smallest of the Told, born after the two stones, the deep networ
 status: Active
 image: "keeps-a-hand-on-it.jpg"
 image_alt: "Keeps-A-Hand-On-It grown: a large mid-grey being of the Told with a coarse, uneven coat, a small blunt earless head and a fan of pale whiskers, squatting low on its hind legs on the pale silt floor of a cavern lit amber and blue-green by fungi, one broad hand resting on a stone in a row of loose stones, its face turned down to the stone."
-aliases:
-  - "the smallest (the Told, before the name)"
+aliases: []
 tags: [pandoid, fliade, below-the-roof, cavern-biosphere, star-rangers]
 description: "Once the smallest of the Told, born after the two stones were set on the line, for whom even the up-people are a told thing; the one who went to the first warm seep to find a telling of their own and found one with no middle, and who, playing the manners as a game, found that the waiting is the best part and that it can be made longer."
 ---

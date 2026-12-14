@@ -7,9 +7,7 @@ role: "Cadet, Star Rangers, eighteen in the late summer of 2837 UCSD — on Eden
 status: Active
 image: "lev.jpg"
 image_alt: "Lev Saunders grown, a man of about thirty with short brown hair in a grey jumper, crouched at a pale fitted water trough on an Eden ring terrace, his hand in the water beside a single strawberry plant with one red fruit, his eyes on it; behind him the green planted terraces climb and curve upward, a low pale tending robot works the beds, and a few people are far off."
-aliases:
-  - "the boy with the cat"
-  - "the boy with the wrong rabbit"
+aliases: []
 tags: [human, eden, resident, star-rangers, cadet, terraces, undercover-pets.com, season-2]
 description: "A boy of about eight who came aboard Eden with his mother and a cat in the spring of 2827, asked a rabbit where the cat had gone and was taken seriously by one, and in late summer followed a rabbit down a service hatch after the thing by the Deck 7 galley door that a whole deck could not stop feeding, told it no where the whole walkway could hear, and carried it home in the detective's carrier, a hyper-sealed electrostatic holding capsule. Ten years on, in the late summer of 2837, he is eighteen, a Cadet of the Star Rangers reading a manifest at a ramp on Eden's transfer dock, where he says no again and this time it costs him."
 ---
