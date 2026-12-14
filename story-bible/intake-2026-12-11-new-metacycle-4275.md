@@ -81,6 +81,10 @@ His words, given in a desktop session on 14 December 2026:
 
 **Still open** (design, Fable's when a chapter needs it): which Krenyi of the first cycle are alive in 4275, and which named characters among them; which other peoples count as *the more long-lived*, and how many of their members survive; and what a survivor of 2826 carries of the first cycle's record into the second.
 
+## Cross-reference: the timeline of the gap (14 December 2026)
+
+His request the same day, verbatim: *"Future Timeline between 29th Century and Fifth Millennium"*. **DESIGNED by Fable, 14 December 2026**, in `design-2026-12-14-timeline-2900-to-4275.md`: spans by date from 2838 to 4275, three open choices with one recommended in each, and options laid for what a survivor of 2826 carries. Nothing there is canon until he rules, and it does not settle point 3 above.
+
 ## Who wrote it
 
 Opus recorded the direction, measured it against the record and put the readings. No narrative prose and no design were written. Opus also recorded the 14 December addendum and checked it against the record; it designs nothing.
