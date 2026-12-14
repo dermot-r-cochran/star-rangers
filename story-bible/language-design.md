@@ -346,6 +346,16 @@ loose word; the exact one is *regime-wide*.
   the one-hat species the trope default refuses, said in grammar.
 - **No smoothing.** The interpretive layer's rule is the prose's rule: a
   reading arrives as a reading, the behaviour still visible behind it.
+- **No magical or arcane language** (Dermot, 14 December 2026: *"Although
+  magical arcane languages are poetic they are also a fantasy trope that I
+  won't use"*). No words of power, spell-tongues, true names that compel,
+  runes or glyphs that act, incantations, or an ancient tongue that does
+  something because it is spoken. A language in the record describes; it
+  never acts. Stated generally, it holds for every people and every
+  language, human or not. A devotional tradition may still hold words
+  sacred (a liturgy, a chant, a name not spoken lightly), since belief is
+  not adjudicated; on the page the words never work as magic. That last
+  sentence is a reading of the ruling, not part of it.
 
 ---
 
