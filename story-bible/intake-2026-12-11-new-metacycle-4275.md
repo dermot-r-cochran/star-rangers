@@ -83,7 +83,28 @@ His words, given in a desktop session on 14 December 2026:
 
 ## Cross-reference: the timeline of the gap (14 December 2026)
 
-His request the same day, verbatim: *"Future Timeline between 29th Century and Fifth Millennium"*. **DESIGNED by Fable, 14 December 2026**, in `design-2026-12-14-timeline-2900-to-4275.md`: spans by date from 2838 to 4275, three open choices with one recommended in each, and options laid for what a survivor of 2826 carries. Nothing there is canon until he rules, and it does not settle point 3 above.
+His request the same day, verbatim: *"Future Timeline between 29th Century and Fifth Millennium"*. **DESIGNED by Fable, 14 December 2026**, in `design-2026-12-14-timeline-2900-to-4275.md`: spans by date from 2838 to 4275, three open choices with one recommended in each, and options laid for what a survivor of 2826 carries. **RULED 14 December 2026, all as recommended** (*"All as recommended"*): see *Ruled, 14 December 2026: the timeline of the gap*, below. Of point 3 it settles only what a survivor carries.
+
+## Ruled, 14 December 2026: the timeline of the gap (`origin: accepted`, his *"All as recommended"*)
+
+He ruled the design in `design-2026-12-14-timeline-2900-to-4275.md` as Fable recommended: (a) in each of its three questions, and (a) for what a survivor carries. The alternatives offered are recorded there.
+
+**The spans** (by date; no era is named, since an era's name belongs to those who come after):
+- **2838 to 2900:** the first cycle's own years. Nothing is placed there; its seasons may still be set in them.
+- **The 30th century, at no fixed year:** the first cycle passes out of human living memory, about one human lifetime after its last season, and not before 2947.
+- **From then to 4000:** about a thousand years and some thirty-five to forty human generations, in which no human remembers the first cycle and it is held by its record. The count runs on unbroken, the physics is the first cycle's, and the span is peaceable. *The long middle* is Fable's working handle for it, his to amend or drop.
+- **4001 to about 4050:** the first stage of the treatment is first given (ruled the same day, `intake-2026-12-11-fifth-millennium-longevity.md`).
+- **About 4021 to 4275:** second stages from 4021; the long voyages go out, and the earliest can be home from 4171. No voyage finds a second world naturally compatible with an unmodified human, and none finds a second people on the human frame; both limits are his alone to move.
+
+**The record text, as proposed:**
+1. **How the record changed hands.** Nobody in the second cycle can name the year in which the Survey Archive of 2826 stopped being the record and became the record's past, because there was none. It was kept, re-read and carried forward by one generation of keepers after another, and each kept the changes of wording on file. The count beside its dates was never reset.
+2. **The systems beyond both channels.** The survey of routes was never finished and never said to be. Beside it grew a list of systems that could be seen and not reached. It was an old list by the time anyone could expect to go to one of them and come home.
+3. **Loss in the span.** None is designed and none denied. Where the record speaks of the span it speaks by kind, of losses the first cycle already knew: a vessel lost in transit, a long work set back, an institution outlived by its permissions. Any named event of loss is his to add.
+4. **What a survivor of 2826 carries.** Testimony, not authority. A survivor is a witness, valid for herself. The second cycle's record files what she says as an account beside the old pages, never over them, and she answers no shut mystery. No one is named.
+
+**Wording.** The phrasings are Fable's, chosen and not dictated: his ruling accepts them, and they stay his to amend.
+
+**Still open:** who survives, person by person; which further peoples count as long-lived; and everything the design leaves undesigned on purpose (any dated event from 2838 to 4000, any institution's survival, Earth, made minds, what any voyage found, how speech changed).
 
 ## Who wrote it
 
