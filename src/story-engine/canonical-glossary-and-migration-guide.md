@@ -422,6 +422,7 @@ The word **Etheric** was carrying three jobs at once — a causal layer, a set o
 - **Definition:** A Universal Authority formed from multiple Partial-Seed Minds unified into a coordinated, distributed intelligence rather than a single entity.
 - **Role in System:** Maintains universe-level balance (CEI, AUC flow, entropy regulation) through internal negotiation between cognitive nodes.
 - **Key Property:** Governance emerges from alignment of multiple perspectives, not singular authority.
+- **Both ways (ruled 14 Dec 2026):** the Harmonarchs work as individual Harmonarchs, each governing its zone, and together as the Plural Mind of the Universal Concordance. Neither replaces the other.
 - **Related Terms:** Partial-Seed Mind, Plural Ascendant Kernel, Synarch Mind, Consensus Field
 
 ### Synarch Mind
@@ -545,7 +546,7 @@ The word **Etheric** was carrying three jobs at once — a causal layer, a set o
 - **Layer:** Collective Outcome
 - **Definition:** The process by which multiple Partial-Seed Minds merge into a unified plural system.
 - **Role in System:** Forms Telearch Collectives and Universal Authorities.
-- **Key Property:** Identity becomes distributed rather than singular.
+- **Key Property:** Identity becomes distributed rather than singular. In a Universal Authority the absorption is not total: each Harmonarch stays an individual and also acts as part of the Plural Mind of the Universal Concordance (ruled 14 Dec 2026).
 - **Related Terms:** Synarch Mind, Plural Ascendant Kernel
 
 ### Residual Imprint
