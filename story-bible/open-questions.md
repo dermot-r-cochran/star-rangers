@@ -253,7 +253,7 @@ His words, verbatim: *"A new story thread and metacycle starting around 4275 UCS
 
 Ruled: a second cycle in the first membrane, with its own record. Nothing in `src/` or `lib/storyline-threads.js` changes until a first season is planned and the thread is named.
 
-## Longevity and repair in the Fifth Millennium — `intake-2026-12-11-fifth-millennium-longevity.md`, 11 December 2026 — 1 RULED 11 December 2026, (a) (*"Agreed"*); 2 DESIGNED by Fable 14 December 2026, `design-2026-12-14-fifth-millennium-longevity.md`, choices open for him
+## Longevity and repair in the Fifth Millennium — `intake-2026-12-11-fifth-millennium-longevity.md`, 11 December 2026 — 1 RULED 11 December 2026, (a) (*"Agreed"*); 2 DESIGNED by Fable and RULED 14 December 2026, all as recommended (*"All as recommended"*), (a) in each of the four, `design-2026-12-14-fifth-millennium-longevity.md`
 
 His words, verbatim: *"In the Fifth Millennium humans start to become much longer lived and age much slower. The first anti ageing treatment starts at age 30 and the final stage around age 50, with an apparent age of about 40. Most physically and mental disabilities can be repaired using similar technologies. Some neurodivergent people would not even want to be repaired. They would refuse and prefer to be different. No one is forced or coerced."*
 
@@ -263,6 +263,7 @@ His words, verbatim: *"In the Fifth Millennium humans start to become much longe
    - **Who first gave it:** (a) recommended, ordinary human medicine, cleared slowly as an enhancement and given to adults who asked and were told what was not known, with no discoverer named; (b) the service that sends the voyages, to its crews first; (c) a named discoverer or house, designed with the second cycle's world.
    - **Whether it reaches other peoples on the human frame:** (a) recommended, humans only, as a fact of medicine and not a rule of exclusion; never given to Krenyi, and the record never says whether it could work in one, because the Krenyi origin is shut; (b) humans and Krenyi; (c) a treatment of the same kind for each people.
    - **Which disabilities fall outside *most*** (beyond the differences his third addendum names, *"Some disabilities are differences rather than defects"*): (a) recommended, kinds of limit and no condition named: what repair cannot return (memory, skill, years), what has still to be learned, what could be mended only by changing the person, and ageing and death, which are not disabilities; (b) a short list of named conditions; (c) left unsaid.
+   - **RULED 14 December 2026**, verbatim *"All as recommended"* (`origin: accepted`): (a) in each of the four. The record text is in the intake, *Ruled, 14 December 2026*; the intake's voyage figure was corrected the same day (about 78, not about 65).
 
 ## Why the present keeps no full-time clergy — `design-2026-12-11-no-full-time-clergy-reason.md`, 11 December 2026 — DESIGNED by Fable; RULED 12 December 2026, *"All as recommended for both"* (`origin: accepted`): A, then (a) in each of 2 to 6
 

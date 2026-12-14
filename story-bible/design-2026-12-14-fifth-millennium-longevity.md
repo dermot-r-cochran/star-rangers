@@ -1,6 +1,6 @@
 # Design: longevity and repair in the Fifth Millennium (14 December 2026)
 
-**Status.** PROPOSED by Fable on 14 December 2026, at his choice of the job that day (verbatim: *"Longevity design"*). **Nothing here is canon until he rules.** It answers the three design questions left open in `intake-2026-12-11-fifth-millennium-longevity.md`, *Open for him*, point 2. Indexed in `open-questions.md`, *Longevity and repair in the Fifth Millennium*. Story bible only: no page under `src/` changes, and the second cycle stays unpublished until a first season is planned.
+**Status.** RULED 14 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`): (a) in 1A, 1B, 2 and 3; recorded in the intake, *Ruled, 14 December 2026*. PROPOSED by Fable on 14 December 2026, at his choice of the job that day (verbatim: *"Longevity design"*). **Nothing here is canon until he rules.** It answers the three design questions left open in `intake-2026-12-11-fifth-millennium-longevity.md`, *Open for him*, point 2. Indexed in `open-questions.md`, *Longevity and repair in the Fifth Millennium*. Story bible only: no page under `src/` changes, and the second cycle stays unpublished until a first season is planned.
 
 **Not reopened.** The length of a treated life (his second addendum), the psychopathy ruling (point 1, (a)), the four accepted readings, and his third addendum all stand as recorded.
 
