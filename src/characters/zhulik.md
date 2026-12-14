@@ -5,8 +5,7 @@ id: zhulik
 species: Cat (unaugmented)
 role: "A boy's cat, transfer berths, Eden Space Habitat"
 status: Active
-aliases:
-  - "the cat"
+aliases: []
 tags: [cat, eden, pet, undercover-pets.com, season-2]
 description: "A young grey-and-white cat who, for three weeks in the spring of 2827, was the only cat on Eden's books without being on them — and did all the stealing while the station mascot took the blame."
 image: "zhulik.jpg"

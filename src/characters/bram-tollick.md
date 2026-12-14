@@ -5,8 +5,7 @@ id: bram-tollick
 species: Human
 role: "Keeper's son, the Casimor watch-post, Krilzat — Kingdom of the Five Islands; keeps the Castle's door"
 status: Active
-aliases:
-  - "the keeper's boy (court shorthand)"
+aliases: []
 tags: [human, five-islands, watch-post, krilzat, the-castle, young-adult]
 description: "Fourteen, the son of the keeper of the Casimor watch-post, which holds the Sergeant tier on service rather than blood and is honoured above nearly every other commoner rank for it; he has kept the Castle's one door since he could reach the bar, and has watched the Castle's people go by at their hours all his life without a name for any of them."
 image: "bram-tollick.jpg"

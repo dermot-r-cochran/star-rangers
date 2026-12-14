@@ -5,8 +5,7 @@ id: odile-ferrant
 species: Human
 role: "Section Lead, Star Rangers Survey Corps — boundary monitoring, a Threshold-class station; certified boundary analyst; called to the Fliade station in the survey's third year"
 status: "Active — on Fliade until the station was lifted in 2835 UCSD; the record does not say where since"
-aliases:
-  - "the boundary officer (Fliade surface party)"
+aliases: []
 tags: [human, survey-corps, fliade, below-the-roof, boundary, membrane-shadow, star-rangers]
 description: "The one colleague Nakagawa asked the Survey Corps' boundary side for, after seven weeks of an imager return the party had filed as a fault: a Section Lead from a Threshold-class station who reads boundary instruments by trade, wears the certified boundary analyst patch beside a rank tab two tiers below the survey lead's, and came to the roof of Fliade to read a file nobody on it had opened."
 image: "odile-ferrant.jpg"

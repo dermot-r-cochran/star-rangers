@@ -5,8 +5,7 @@ id: oriel-fenwick
 species: Human
 role: "Novice, Tideward Sisterhood — the Abbeylands, Aduine, Kingdom of the Five Islands; set to learn the hand"
 status: Active
-aliases:
-  - "the new novice at the practice desk (delegation notes)"
+aliases: []
 tags: [human, five-islands, tideward-sisterhood, novice, first-contact, young-adult]
 description: "A reeve's daughter from Difenland who entered the Tideward Sisterhood at sixteen and sat down on her first morning to learn the hand the Long Accounting has been written in since before anyone can say. Known to the record because the survey's junior xenolinguist, working the next shelf, wrote down the question she asked and the answer she was given."
 image: "oriel-fenwick.jpg"

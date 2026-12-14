@@ -7,8 +7,7 @@ role: "Survey Lead, Fliade survey — Star Rangers Survey Corps"
 status: "Active — on Fliade until the station was lifted in 2835 UCSD; the record does not say where since"
 image: "nakagawa.jpg"
 image_alt: "Hesper Nakagawa, in middle age, standing still in a grey-green field coverall with a single pale tab at the collar on the floor of a frost-crusted cavern junction, hands empty at the sides, looking down at the stone; the relay unit stands upright on its base to the left, and two dark passage mouths open behind."
-aliases:
-  - "the survey lead"
+aliases: []
 tags: [human, survey-corps, fliade, below-the-roof, first-contact, cavern-biosphere, star-rangers]
 description: "Survey Lead of the Fliade survey, who wrote half the rule that nothing stays on this world the planet would keep, refused to countersign the collar proposal because its instrument walked downward, struck the word young from the log the evening it was written, and after the relay was found at the line gave the standing order that the log say, every shift, that nothing happened."
 ---

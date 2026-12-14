@@ -7,8 +7,7 @@ role: "Surveyor, Fliade surface party — the newest and smallest of the three"
 status: "Active — on Fliade until the station was lifted in 2835 UCSD; the record does not say where since"
 image: "aravena.jpg"
 image_alt: "Aravena, a slight surveyor in a grey-green field coverall with a single pale tab at the collar, seen from beside and behind in a narrow frost-crusted rock passage, the relay unit strapped across the back, a hand lamp held low with its beam on the floor, face turned toward the dark end of the passage, breath faintly visible in the cold."
-aliases:
-  - "the smallest of the three, the one who knelt to the humming stone (the Told)"
+aliases: []
 tags: [human, survey-corps, fliade, below-the-roof, first-contact, cavern-biosphere, star-rangers]
 description: "The third member of the Fliade surface party and the one who carries the relay unit, sets it at the junction, and tells it the log. The one who knelt to it when it was found standing at the line, and filed no reading. The one who, last up the passage at the end of every working time from then until the first knock, turned round and asked the dark whether that was all right."
 ---

@@ -5,9 +5,7 @@ id: muffin
 species: "An animal of Smart Pet order, uncertified; its kind and origin unknown to the record. Once filed Class III (lamb-mask), a classification the Survey Archive has withdrawn"
 role: Galley-door animal, Eden Space Habitat, Deck 7 galley approach
 status: "At large — taken to a family's quarters two decks down in late summer 2827; in 2837 two decks down, on Eden's pet register, and still on its hazard register under a Class III entry nobody has amended"
-aliases:
-  - "the galley cat"
-  - "somebody's rabbit"
+aliases: []
 tags: [eden, detective-agency, smart-pet, undercover-pets.com, season-2]
 description: "The small warm animal by the Deck 7 galley door that everybody feeds and nobody can describe the same way twice: once filed as a non-sapient lamb-mask, and on nine months of observation an animal about as clever as a cat, of a kind the record cannot name."
 image: "muffin.jpg"

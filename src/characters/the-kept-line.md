@@ -5,9 +5,7 @@ id: the-kept-line
 species: "Levril (Dragon)"
 role: "Dragon — detection, containment and perimeter isolation at boundary-integrity events"
 status: Active
-aliases:
-  - "The Kept Line"
-  - "the flat trace"
+aliases: []
 tags: [levril, dragon, meta-dimensional, cascade, boundary, containment, perimeter]
 description: "A Dragon known only from instrument logs, named for the anomaly it produces: a containment boundary that does not drift when every model says it should. The low-ranking half of the Levril subclass split, and the one nobody has ever spoken to."
 image: "the-kept-line.jpg"
