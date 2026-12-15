@@ -1,0 +1,4 @@
+### Changed
+
+- **The founder belongs to the Plural Mind, as its presiding member** (`src/glossary/council-of-harmonarchs.md`, the canonical guide's *Universal Authorities* entry, 2026-12-15, Opus). The 14 December ruling made the Harmonarchs in council one Plural Mind and did not say where a founder in the presiding seat stands. Dermot, verbatim *"All as recommended"* (`origin: accepted`; presiding over it from outside, and leaving it unsaid, not taken): the founder is a member of it and presides, the way a head of government sits in the cabinet. The wording is Opus's. Recorded in `story-bible/open-questions.md`.
+- **The five quiet-hours seeds are held until the next season is planned** (`story-bible/open-questions.md`, 2026-12-15, Opus recording). Dermot, verbatim *"All as recommended"* (`origin: accepted`). They had been due a pick when Season 18 closed. No seed is picked or dropped.

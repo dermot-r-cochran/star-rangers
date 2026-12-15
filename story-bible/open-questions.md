@@ -226,6 +226,21 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## The founder and the Plural Mind — weekly critic read, 14 December 2026 — RULED 15 December 2026, as recommended (*"All as recommended"*): the founder belongs to it, as its presiding member; applied
+
+1. **Does the founder in the presiding seat belong to the Harmonarchs' Plural Mind?** The 14 December ruling made the Harmonarchs in council one **Plural Mind**, that of the Universal Concordance (#2819, `intake-2026-12-14-harmonarchs-both-ways.md`). A Universal Authority is that Council plus a presiding seat, and the ruling did not say where a founder in the seat stands. The weekly critic read raised it, and #2836 named it as his and left it out.
+   - Options:
+     - **Recommended.** The founder belongs to the Plural Mind, as its presiding member, the way a head of government sits in the cabinet.
+     - The founder presides over the Plural Mind from outside it.
+     - Leave it unsaid.
+
+**RULED 15 December 2026: the first.** His word, verbatim: *"All as recommended"*, on a numbered ballot that put this point to him with the alternatives above. `origin: accepted`. The ruling is his. The wording of the two lines below was chosen by Opus and is his to amend.
+
+- **Where it was written.** `src/glossary/council-of-harmonarchs.md`, one sentence at the end of the *both ways* paragraph: *"Where the universe has a founder, the founder in the presiding seat belongs to the Plural Mind too, as its presiding member and not as a mind over it (ruled 15 Dec 2026), the way a head of government sits in the cabinet."* The guide, `src/story-engine/canonical-glossary-and-migration-guide.md`, *Universal Authorities*, one clause after *"not as a second council"*: *"and a founder in that seat belongs to the Plural Mind of the Universal Concordance as its presiding member (ruled 15 Dec 2026)"*.
+- **Checked, and unchanged.** `universal-authority.md`, `who-governs-a-universe.md` and `noogenic-protouniverse.md` have a founder presiding over the Council, and none says from outside. The 14 December intake's *"these same minds, not a further being"* holds: the founder is one of the minds in it.
+- **A plural founder** still takes the seat as one member, not as a second council. That line is about the founder's own plurality, and this ruling is about the Council's.
+- **Tobble.** He is a member of a plural system and holds the seat as himself, at the head of his Council (S15E08C01), and he still presides (#2842). Under this ruling he is the presiding member of its Plural Mind. The members of his system who took places sit in it as Harmonarchs, each in their own right. His page needs no change.
+
 ## Weekly flaw read, S05–S10 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 13 December 2026* — RULED 13 December 2026, all six as recommended (*"Yes, agreed"*); 1–4 and 6 applied, 5 applied in #2799
 
 **RULED 13 December 2026, all six as recommended** (his *"Yes, agreed"*; `origin: accepted`, each with the alternatives listed below). Applied the same day: 1 (a), 2 (a), 3 (a), 4 (a), and 6 (a), worded as proposed. 5 (a) is ruled but owed: the round port is to be edited out of `chapters/s04e00c01.jpg` and `chapters/s09e01c05.jpg`, and the S04 alt clause struck once the picture changes. The owed hive edit below stands as before. **Closed 14 December 2026 (stale):** both pictures were edited and the S04 alt clause struck in #2799 (13 December 2026), which made the hive edit too.
@@ -9214,9 +9229,11 @@ Orbital Five-O's third season opens on Halcyon: an unbonded maintenance crate fo
 
 Seven seeds for new characters (a navigator, a relay-station keeper, a broker and translator, an EVA rigger, the corps' outreach imager, a Smart Pet pigeon and a forest ecologist), each a role and a tension that carries a story without violence. Their sources are withheld at his direction. Two further seeds were dropped because the record already holds them (Asteria Wessex and Saint Aoife). Open: which seeds get a page, and when (recommended: when a chapter needs each one); and the five renames made for unique names, settled on the recommendation and his to overrule.
 
-## Quiet hours and the person with no answer — `ideas.md`, 9 December 2026 — RECORDED at his *"Yes"*; nothing drafted; RULED 9 December 2026 (*"Yes, merge it"*): kept as ideas only, a seed is chosen when Season 18 closes
+## Quiet hours and the person with no answer — `ideas.md`, 9 December 2026 — RECORDED at his *"Yes"*; nothing drafted; RULED 9 December 2026 (*"Yes, merge it"*): kept as ideas only, a seed is chosen when Season 18 closes; RULED 15 December 2026 (*"All as recommended"*): HELD until the next season is planned
 
 Five seeds (a transit-generation habit of counting worth by output, rest by order, play that is counted, a quiet deck kept by custom, talk that costs something), generalised from private material with every personal circumstance left out. **Open, not a decision until a chapter calls for one:** which seeds a season wants, and in whose viewpoint. Noted 14 December 2026: Season 18 closed on 9 December (S18E07), so the pick is due. It is his, and no chapter calls for one yet.
+
+**RULED 15 December 2026: all five are HELD until the next season is planned.** His word, verbatim: *"All as recommended"*, on a numbered ballot that put the hold to him as the recommendation. `origin: accepted`. No seed is picked and none is dropped. This replaces *when Season 18 closes* above, so the pick is no longer due. Which seeds that season wants, and in whose viewpoint, is asked again when it is planned.
 
 ## The Unfounded re-derived: no monsters, no emergent meta-dimensional beings — `intake-2026-12-10-unfounded-rederived.md`, 10 December 2026 — RULED by him (*"B, as recommended"*); four choices RULED the same day, all as recommended (*"All as recommended"*): withdrawn in-story as a classification, Muffin's power draw left uncaused, Muffin an uncertified animal of unknown origin, one season at a time from Season 1; the rewrite begun 10 December 2026 (*not started* closed as stale 14 December 2026); later the same day the adjective *unfounded* RULED to stay for any pattern of evil or suffering (his words), never as a noun for a being and never meaning unreal (both readings RULED, *"Yes, both readings as recommended"*)
 
