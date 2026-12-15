@@ -429,6 +429,360 @@ page already pictured, a small plain unmarked cylinder.
   orbits in Saturn's ring plane. A tether, a tower, a window band, a second
   ring, a cylinder or a collector field fails the sheet.
 
+### I. A Knarr Line far-edge hauler (Tove Strand's hull, *The Long Leg*)
+
+Added 15 December 2026 for Season 19 (`far-edge-season-treatment.md`, ruled
+that day, (a) on all eighteen), which owes this sheet before any chapter or
+picture. The design is Fable's. Every computed figure is Opus's to check
+before a chapter carries one, and the figures are numbered at the foot of the
+sheet. Names, and the figures of the two customs, are marked *chosen, not
+ruled*. Nothing here is canon until a chapter or a page carries it.
+
+- **Purpose** (canon): a Knarr Line hauler *"on the far-edge prospecting
+  allocation, out past the last of the Belt's worked claims and back, a leg
+  long enough that the crew gives the hull a name before the registry
+  does"*; flown in convoy, where its pilot *"brings the convoy in to the
+  mooring's standing-off distance"*; the traffic Survey parties ride, *"at
+  the Line's ordinary rate, because it is the traffic that goes there"*
+  (`tove-strand.md`). The Thing binds *"claim boundaries, convoy safety
+  protocols, and the ice-and-ore allocation formula"* and nothing else
+  (`knarr-line.md`). How many hulls the convoy has is not on the record and
+  is not stated here.
+- **The treatment's bearing does not hold** (derived). Its *Figures to
+  compute* tried a hundredth and four hundredths of a g and called *some
+  months each way* safe. A hundredth of a g held to 45 AU peaks at about
+  810 km/s, and four hundredths at about 1,600. The fusion ceiling allows
+  *"a few hundred at most on long hauls"* and *"a few thousandths of a g"*
+  (`the-fusion-ceiling.md`). Under the ceiling the leg is fourteen to
+  sixteen months each way, worked below, and the season runs from 2838 into
+  2840. That is his to accept or change (*Open items*).
+- **The law of the leg** (derived; principle 14). A drive of jet power *P*
+  and exhaust speed *v*ₑ gives thrust 2*P*/*v*ₑ and spends mass at
+  thrust/*v*ₑ. So for a hull of mass *m* under acceleration *a*,
+  d(1/*m*)/d*t* = *a*²/2*P*, whatever the exhaust speed. Hold *a* steady
+  over a leg of length *d*, flown from rest to rest in time *T* with
+  turnover at the midpoint: then *a* = 4*d*/*T*², and
+  *R* − 1 = 8*d*²/(α₀*T*³), where α₀ = *P*/*m*₀ is jet power per kilogram of
+  departure mass and *R* = *m*₀/*m*₁ is departure mass over arrival mass.
+  Only the product sets the time: *T* = [8*d*²/(α₀(*R* − 1))]^(1/3).
+  **The product is taken from the record's own times and is not chosen
+  here.** At α₀(*R* − 1) = 3.5 kW/kg the law gives Earth to Mars (0.5 to
+  1.5 AU) in 27 to 56 days and Earth to Jupiter (4.2 to 5.2 AU) in 112 to
+  129 days, which are the page's *"one to two months"* and *"three to
+  four"*. Every leg below is the Earth to Jupiter figure scaled by distance
+  to the power two-thirds: 129 days × (37.3/5.2)^(2/3) = 480 days.
+- **Mass** (derived; working figures, his to change). The product is split
+  as **1 kW/kg at departure**, the page's working figure, and **a mass
+  ratio of 4.5**. Dry mass **2,000 t** (hull, plant, radiators, rotor,
+  tender, stores); hold **7,000 t** of water ice; departure mass
+  **9,000 t**; jet power **9 GW**. The hold is the hull's trade. On a
+  hauling run it carries ice to market. On the far-edge run the same ice is
+  the leg's reaction mass, and one leg spends it. A ratio of 4.5 a leg
+  would be about 20 for the round trip (4.5² = 20.25), which is an ark's
+  ratio (principle 14). So the ice for the home leg is loaded at the far
+  edge, from ice of the Line's own allocation, which is the convoy's work
+  there and is why an assayer rides. It is never taken from the Tally's
+  body, where *"every gram of volatiles mined from the body and returned to
+  it"* is on their books (`the-tally.md`). Fusion fuel is small and is
+  carried for the whole run: 18 GW of plant heat for 480 days is
+  7.5 × 10¹⁷ J, about 2.2 t at 3.4 × 10¹⁴ J/kg. Three things a checker will
+  meet, stated here so that none is found later:
+  - *The dry hull is 4.5 kW/kg*, between the working figure and the edge
+    of the possible. Any hull that makes the page's Earth to Jupiter time
+    under steady acceleration is at 3.5 × *R*/(*R* − 1) kW/kg dry, so at
+    least 3.5. If the ceiling's kilowatt is read as per kilogram of *dry*
+    hull, the inbound leg is 480 × 4.5^(1/3) = 792 days, and the page's own
+    Jupiter time fails with it.
+  - *Peak speed is above principle 14's √(2αt).* That bound is 204 km/s
+    after 240 days at 1 kW/kg, and the inbound leg peaks at 269. The bound
+    treats the mass as fixed. This hull has shed 64% of its departure mass
+    by turnover (9,000 t down to 3,273 t), and 64% of the jet energy spent
+    by then is in the hull's motion, so no energy is unaccounted for.
+  - *Exhaust speed rises through the leg*, from about 150 km/s at departure
+    to about 690 at arrival, because steady acceleration on a lightening
+    hull needs less thrust from the same power. Thrust falls from 117 kN to
+    26 kN on the inbound leg. Both speeds are far below the old pulsed
+    drive's 10,000 km/s.
+- **The leg as flown, 2838 to 2840** (the distance *chosen, not ruled*; the
+  days derived). The mooring's distance is taken from the Line's side: a
+  body of the scattered disc **35 AU from the Sun** in these years, since
+  the Tally's page puts it in the scattered disc and a Line run reaches it.
+  Knarrheim is taken at **3 AU**, on a circular orbit of 5.20 years
+  (0.190° a day). The body is treated as fixed, and no real object is
+  meant. A leg is then 32 to 38 AU and 433 to 486 days, by where Knarrheim
+  stands. On this run Knarrheim is 40° short of the body's direction at
+  cast-off and 140° past it at berthing.
+
+  | | Distance | Days | Acceleration | Peak speed |
+  |---|---|---|---|---|
+  | Outbound | 32.8 AU | **440** | 0.0136 m/s² (1.38 thousandths of a g) | 258 km/s |
+  | At the far edge | | **30** | | |
+  | Inbound | 37.3 AU | **480** | 0.0130 m/s² (1.32 thousandths of a g) | 269 km/s |
+
+  The thirty days are *chosen*: the assay, the loading of the home leg's
+  ice, and the last days at the standing-off distance, whose length is the
+  Tally's to set and is given no figure. The run is 950 days.
+
+  | Event | Day of the run | Working date |
+  |---|---|---|
+  | Cast off from Knarrheim (E01) | 0 | 2838 UCSD, day 75, Early Spring |
+  | *Some forty days out* (E02) | 40 | 2838, day 115, Spring; 0.54 AU out, 47 km/s |
+  | Outbound turnover | 220 | 2838, day 295, Autumn |
+  | Arrives at the far edge | 440 | 2839, day 150, Late Spring |
+  | Leaves the standing-off distance (E03, E04) | 470 | 2839, day 180, Summer |
+  | Inbound turnover, the still hour (E06) | 710 | 2840, day 55, Late Winter |
+  | Berths at Knarrheim (E07) | 950 | 2840, day 295, Autumn |
+
+  Cast-off on day 75 is *chosen*. Any cast-off up to day 146 of 2838
+  berths within 2840 (146 + 950 = 1,096 = 365 + 365 + 366, since 2840 UCSD
+  is a leap year), and day 147 berths on the first day of 2841, the year
+  the treatment keeps clear of. The season words are a reading of the day
+  numbers: the record fixes no day on which one season gives way to the
+  next (`src/glossary/ucsd.md`). Left out of the model, each worth a few
+  per cent: the Sun's pull (a twentieth of the thrust at the Belt, under a
+  two-thousandth at the far end), the two ends' own orbital speeds (about
+  17 and 5 km/s against some 520 km/s of velocity change), and the body's
+  own motion. The day counts are the flight plan's, held by throttle:
+  three per cent in the time is nine per cent in the power.
+- **No fold and no corridor shortens it** (canon, and no new reason is
+  given). Fold drives *"ran between the Solar System's own worlds long
+  before the Tycho Accords"* (`the-generation-ark-era.md`), but a fold
+  *"joins particular pairs of regions where an admissible connecting
+  geometry exists, never any region to any other"* (`ftl-mechanics.md`),
+  and a route and a hull are each certified first (principle 3). No route
+  to the scattered disc is on the record, and a hauler carries no scaffold
+  generator. A harmonic corridor is found, not laid (its availability is
+  *"finite and state-dependent"*), and no page puts one between the Belt
+  and the scattered disc. The published sentence that the Survey rides the
+  Line's run *"because it is the traffic that goes there"* already says as
+  much. If a chapter needs one line of lore, proposed: *no fold route has
+  been found that ends in the scattered disc.*
+- **Weight** (derived; the figures his to change). Thrust is a slight lean
+  aft and nothing more (principle 13), so the company's weight is spun. The
+  hull carries **one rotor of two arms** forward, turning about the line
+  of travel (principle 7), with a house at the end of each arm: floors
+  **60 m from the axis at 3 rpm, 0.60 g** (60 / 99.4), 18.8 m/s at the
+  floor. Two houses on long arms give a small company a slow turn for
+  little structure, where a drum of that radius would be mostly empty
+  floor. The lean is an eighth of a degree (0.013 / 5.9), about 2 mm in
+  the metre. The figure is the Line's choice for its own crews. It is not
+  a statement about any other hull, and nothing here bears on the Tally's
+  drum, which has no figure.
+- **Layout** (derived), nose to tail, about **300 m**:
+  - the nose: the docking collar, **one lock**, and one **tender** of the
+    kind the Line works claims with (`saltvik.md`), kept for the assay
+    work. If a craft of the hauler's is used at the standing-off distance,
+    it is this one. How the crossing in E03 is made is the chapter's, and
+    nothing is said here of the Tally's side of it;
+  - the rotor, on a hub with a way up each arm, the weight falling to
+    nothing at the hub;
+  - the hold, an open frame about 16 m across and 40 m long for 7,000 t of
+    ice (7,600 m³), between the people and the plant, where it also
+    shields them;
+  - the radiators, and aft of them the plant and the drive.
+
+  **The berth house**: the common berth with the galley open to it, **eight
+  sleeping berths** off one passage, and the medic's bay, on one floor
+  about 5 m by 22 m. Its walls are jacketed in half a metre of the hull's
+  own water, about 220 t, the cheapest shield a hauler has. **The work
+  house** on the other arm balances it: workshop, assay bench, pantry, and
+  the plant for air and water, with water pumped between the two to keep
+  the trim. Each is about 300 t. The leg's stores ride in the spine, cold
+  and weightless, and come down to the pantry by the week. Air and water
+  are closed loops topped up from the hold; food is stowed. **There is no
+  bridge** (principle 11): the watch is a person awake and answerable, with
+  a slate, and a board on the common berth's wall. Both are matte, still
+  and unlit (*What the Record Refuses*). **Ports**: one in the lock and one
+  small one in each house. Nothing depends on them, and the windows item
+  stays open.
+- **Heat, and what is lit** (derived; principle 8). Waste heat is taken as
+  equal to jet power, as principle 14's own example implies (20,000 m² at
+  1,200 K sheds 4.2 GW from both faces at an emissivity of 0.9). For 9 GW
+  that is **42,500 m²**: two flat panels in one plane, each about 200 m by
+  106 m, two-thirds of the hull's length and its largest surface by far.
+  At 1,200 K a panel glows a dull orange, because it would (real physics),
+  so under way the panels are the one lit thing on the hull. They fade
+  through the still hour and at berth. Nothing else is lit but a steady
+  point at the collar.
+- **Surface** (principle 5; the *well kept* rule): dull matte composite in
+  greys, the honest seams of its panels, repairs made in kind, unmarked.
+  **No painted name.** The saga name is the crew's and is spoken, and the
+  registry holds a number.
+- **Crew and berths** (*chosen, not ruled*). **Five**, each there for
+  people-work (principle 11): the senior pilot, a second pilot, an
+  engineer, a medic who also keeps the galley, and an assayer. **A Line
+  hull has no master apart from its senior pilot**, who signs for the
+  hull, its complement and its stores. That answers the treatment's
+  question about Tove Strand, and it is why E07 has her sign for the next
+  leg. **The medic's word on rest binds everyone aboard**, the senior
+  pilot included, under convoy safety (treatment, fact 5). **Four** is
+  what the convoy-safety protocols are taken to require on a leg beyond
+  help: two pilots, an engineer and a medic, with the assay certificate
+  held by any one of them. The fifth hand is the senior pilot's
+  signature. Eight berths: six are filled outbound and seven inbound.
+- **The common berth** (derived from the layout; the table *chosen*). The
+  one room aboard that holds everyone: a single table that seats eight,
+  the galley open along one side, the watch board on the wall, one small
+  port. It is the Line's own word for the room (`knarrheim.md`, *"in its
+  common berths"*), and it is where the tall stories are told. It is kept
+  as the century keeps a lived room: pale matte walls, light with no
+  fitting to be seen, and one old thing kept on purpose, a table of real
+  wood repaired in kind. The passage to the sleeping berths runs from its
+  door, so a voice at the table carries to the far berth.
+- **The ship's day** (*chosen, not ruled*). Knarrheim's clock. **A waking
+  watch at all times**, six watches of four hours, kept in turn by the
+  five hands: it is the oldest rule a convoy has, since the Line's first
+  treaty was a collision-prevention treaty (`knarr-line.md`). Besides the
+  watch, **eight hours of duties a day**: the galley three, rounds and
+  upkeep three, the day's fix and the convoy call one, the medic's round
+  one. So the hull sets **32 hand-hours a day** (24 + 8). The machines do
+  the machine-work. **No duty is set after the evening meal.** The watch
+  alone runs on, and until the berth breaks up it is held at the table,
+  under the board. That is how *nobody works after the meal* and E06's
+  change of watch both stand: the night watches change while the rest
+  sleep. A passenger holds no watch and may sit one out with its keeper.
+- **Turnover, and the still hour** (derived; the timing *chosen*). At the
+  midpoint the hull must point its drive the other way. A hull with two
+  counter-turning drums could swing as it is (principle 7). A hauler has
+  one rotor, because it carries no instrument that needs a still hull, and
+  one rotor makes the hull a gyroscope: 7.0 × 10⁸ N·m·s of angular
+  momentum (two 300 t houses and two 25 t arms at 3 rpm). So turnover is
+  four things, and they take an hour:
+  1. the drive goes down and the lean goes;
+  2. the rotor is braked to rest by steam jets at the houses, in
+     **15 minutes**, and weight fades from 0.60 g to nothing (the sideways
+     push is 2 thousandths of a g; about 3.9 t of water at 3 km/s);
+  3. the hull is swung end for end on its attitude jets in **20 minutes**
+     (0.3° a second at most; under half a thousandth of a g anywhere
+     aboard; about 0.6 t of water), then **10 minutes** of checks;
+  4. the rotor is spun up again in **15 minutes** (another 3.9 t), the
+     drive comes up, and the lean returns the same way in the house as
+     before.
+
+  About 8.4 t of water in all, of the 1,273 t still in the hold. For that
+  hour there is no weight, no lean and no drive, and nothing aboard should
+  be loose or anyone out of place. So the company sits belted at the one
+  table that holds them all. That is the custom's practical root. The
+  silence is custom and has no other. The convoy cast off together and
+  turns over together. A leg is begun at the hour that puts its midpoint
+  at the end of an evening meal: the still hour is the first of that
+  evening's two free hours, and the watch is held at the table through
+  it. This is *when weight comes back* in E06.
+- **The margin** (*chosen, not ruled*; the recognition rests on it). The
+  senior pilot ships **five for four**, and could say so if asked:
+  - *hands*: five where the protocols require four;
+  - *stores*: an issue of **2.0 kg a head a day** where the protocol's
+    ration is **1.6 kg** (stowed weight, near real long-voyage practice);
+  - *hours*: a hand's day is reckoned at eight set hours, so five hands
+    are 40 hand-hours a day against the 32 the hull sets. The 8 over are
+    the **two free hours after the meal**, for the four who are not
+    holding the watch (4 × 2).
+
+  The ration is on the protocol's table and the issue is on the manifest.
+  The fifth between them is entered nowhere, under any head. A reserve of
+  days is a different thing and is entered: she provisions every leg at
+  **500 days**, which covers the longest leg the heading has (486), and
+  the days not flown are landed or feed the stay at the far edge.
+
+  **Tove Strand's round figures, the first night out** (E01): *five
+  hundred days a leg; a tonne of stores a head; five hands.* They are
+  rates, so they carry from the night they are given, outbound, to the leg
+  Tare counts.
+
+  **The run's stores**, provisioned once at Knarrheim, since nothing is
+  loaded at the mooring: six heads out and seven home, **13,000 kg**.
+
+  | | Stores | Of which ration | Above ration |
+  |---|---|---|---|
+  | Outbound, 6 heads, 440 days | 5,280 kg | 4,224 kg | 1,056 kg |
+  | At the far edge, 6 heads, 30 days | 360 kg | 288 kg | 72 kg |
+  | Inbound, 7 heads, 480 days | 6,720 kg | 5,376 kg | 1,344 kg |
+  | Landed at Knarrheim, not issued | 640 kg | | |
+  | Total loaded | 13,000 kg | 9,888 kg | 2,472 kg |
+
+  Leaving the mooring (E04) the hull holds 7,360 kg for a leg whose need at
+  ration is 5,376 kg: **1,984 kg over**. Of that, 640 kg is the entered
+  reserve of days, and 1,344 kg has no head in any book aboard.
+
+  **The inbound leg, Tare's count beside the round figures** (E07):
+
+  | Line | Round figure | Counted need | Difference | What the difference is |
+  |---|---|---|---|---|
+  | Days | 500 | 480 | 20 | days in hand, entered as reserve |
+  | Stores | 7,000 kg | 5,376 kg | **1,624 kg** | 1,344 kg issued above ration, and 280 kg for the 20 days, landed |
+  | Hands' hours | 19,200 (5 × 8 × 480) | 15,360 (32 × 480) | **3,840** | the two hours after the meal, 8 a day |
+  | Light and heat | none given | none | **1,440 kWh** | the common berth at its day setting for those hours |
+
+  So her exact count and the round figures differ, with the reserve of
+  days set aside, by **1,344 kg of stores, 3,840 hours and 1,440 kWh**: a
+  fifth of the stores issued (6,720 kg), a fifth of the hands' hours, and
+  what it cost to light and warm the room they were spent in. The count is
+  right to the gram and the estimate is a rule, not luck. The light and
+  heat line is 1.5 kW for two hours, 3 kWh an evening. That is one part in
+  six million of what the drive spends in the same two hours (18 GWh), and
+  on a hull throwing away 9 GW of heat it costs nothing anyone would
+  notice. It is still a figure with no head. The weight of the margin is
+  in the hours. Air is in no line: breathing costs the same wherever
+  people sit.
+- **Names** (*chosen, not ruled*; each searched in `src/` and
+  `story-bible/` on 15 December 2026 as a whole word and by its opening
+  letters, first name and surname apart, and found nowhere):
+  - the hull's saga name, ***Gudrid***, for the far-travelled woman of
+    the Vinland sagas, who went out farther than anyone of her time and
+    came home. It carries no part of the recognition (choice 12 (a)).
+    `tove-strand.md` is revised to hold it when a chapter gives it
+    (choice 16 (a));
+  - **Ragnhild Haugland**, medic, who keeps the galley;
+  - **Eskil Rønning**, engineer;
+  - **Birger Forsberg**, second pilot, a Swedish name, as Saltvik's
+    refinery floor speaks it;
+  - **Hrafn Einarsson**, assayer, an Icelandic name, as Knarrheim's older
+    rings keep it;
+  - **Wanjiru Njoroge**, the Survey reader who keeps the reading room on
+    Knarrheim.
+
+  The Line's names are conservative ones in its five languages, as *Tove
+  Strand* was chosen. Set aside for nearness to names the record holds:
+  *Jorunn* (Jorun), *Mattias* (Matthias), *Stellan* (Castellan), *Herdís*
+  (the Herdlands) and *Devika* (device).
+- **Calla Brede's office** (*chosen, not ruled*). The Corps keeps no
+  outreach corps: Calla Brede is a Ranger of the Survey Corps on its
+  liaison staff, the office `planetary-liaisons-and-recruiters.md` already
+  names (*"Survey Corps liaison staff proper"*), and is that staff's
+  outreach imager, who makes the pictures by which the Corps is shown to
+  the public and files each through the Archive Branch under the Corps'
+  own rule, *"observe under protocol, log with provenance, and claim no
+  more than the instrument showed"*. Her garment is then the Survey
+  Corps', and her track is not chosen here. Not taken: a desk of the
+  Archive Branch itself, and a new specialist corps, which
+  `star-rangers-command-hierarchy.md` would allow, since its list of corps
+  ends *"and the rest"*.
+- **What the sheet keeps shut.** No figure for the Tally's drum or their
+  number, nothing of their hull's inside, no name or real identity for the
+  body, no length for the standing-off distance, nothing of their side of
+  the crossing, and nothing of the ark's own flight to the mooring, which
+  runs through *the fault*.
+- **Figures for Opus to check**, before E01:
+  1. The law *R* − 1 = 8*d*²/(α₀*T*³), and that 3.5 kW/kg returns the
+     page's Mars and Jupiter times.
+  2. The treatment's bearing: 810 and 1,600 km/s.
+  3. The two legs: 32.8 AU in 440 days and 37.3 AU in 480; accelerations
+     and peak speeds.
+  4. The geometry: 3 AU and 35 AU, 0.190° a day, 40° short at cast-off,
+     140° past at berthing, and the range 433 to 486 days.
+  5. The dates, the leap year and the cast-off window (day 146).
+  6. The mass budget: 2,000 t, 7,000 t, 9 GW; 3,273 t at turnover; the
+     64%; exhaust speeds and thrusts; 2.2 t of fuel.
+  7. The reading of the kilowatt per kilogram (departure mass, not dry),
+     and the 792 days of the other reading.
+  8. The rotor: 0.60 g, 18.8 m/s, the lean.
+  9. Turnover: 7.0 × 10⁸ N·m·s, 3.9 t, 0.6 t, the hour.
+  10. Radiators: 42,500 m².
+  11. The stores table, row by row and in total.
+  12. The hours: 32 set, 40 shipped, 3,840 on the leg.
+  13. Light and heat: 1,440 kWh, and one part in six million.
+  14. E02's 0.54 AU and 47 km/s at forty days.
+
 ---
 
 ## How a prompt uses this
@@ -455,5 +809,18 @@ page already pictured, a small plain unmarked cylinder.
 - Antariksha's hub figures (G): its diameter and length, whether a spine runs the full axis, and where docking sits; the page fixes the drums and the hub's purpose and nothing else.
 - Ligeia's ring figures (H): its diameter and spin rate, how many spokes, how many people it holds, and whether its hub carries the Authority's docks alone or a landing-craft yard as well; the page fixes full spin gravity, high orbit around Titan and the ring, and nothing else.
 - The High Captain's command ship (principle 12): its class name, its size, how a session is hosted (whose ship, by rotation or by the Triumvirate's), and whether it gets a sheet (G) before any page or picture needs it.
+- The far-edge hauler (I). Each is *chosen, not ruled*:
+  - whether Season 19 takes the leg the fusion ceiling gives (440 days out
+    and 480 home, so 2838 into 2840) in place of the treatment's *some
+    months each way*, and with it the mooring's distance (35 AU, taken from
+    the Line's side) and the cast-off day (day 75 of 2838);
+  - the rotor (two houses 60 m out, 3 rpm, 0.60 g), and that a hauler
+    carries one rotor and stops it at turnover;
+  - five for four: the four hands the protocols are taken to require, the
+    1.6 kg ration, the 2.0 kg issue and the eight-hour hand's day;
+  - that a Line hull has no master apart from its senior pilot;
+  - the names (*Gudrid*, Ragnhild Haugland, Eskil Rønning, Birger
+    Forsberg, Hrafn Einarsson, Wanjiru Njoroge) and Calla Brede's office
+    (Survey Corps liaison staff).
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)
   once he has ruled on the open items; until then they are planning.
