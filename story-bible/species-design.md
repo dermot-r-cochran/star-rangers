@@ -5739,9 +5739,9 @@ manners need it, and the world is given no further than that.
    that takes the light. They grow close together in stands that cover whole
    regions. Under light gravity a stem of the same thickness can stand about
    a fifth taller before it bows under its own weight, or be about a quarter
-   thinner at the same height. So the stems are taller and thinner than
-   anything Earth grows, and they bend. The working name for one is a
-   *swayspire*, a plain compound in the Archive's register
+   thinner at the same height. So the stems are more slender for their
+   height than anything Earth grows, and they bend. The working name for one
+   is a *swaystem*, a plain compound in the Archive's register
    (`ecology-design.md`, the attractor rule). What pays for life is
    starlight, and the recycler is the stand's floor, where everything that
    falls ends up (`ecology-design.md`, the method).
@@ -5755,9 +5755,11 @@ manners need it, and the world is given no further than that.
 5. **A stem swings slowly and cannot be hurried** (derived). A swing's period
    belongs to the stem and its load, and nobody on it can change that. A bare
    stem 45 to 60 metres tall and half a metre thick swings once in 7 to 13
-   seconds, and a crown and a body slow it further. A stem is also a spring.
-   A body that lets its stem carry it to the end of a swing and lets go there
-   is thrown by the stem. One that goes early spends its own strength and
+   seconds, and a crown and a body slow it further. A swinging stem also
+   carries. At the end of a swing it has brought the body as near the next
+   stem as it will come, and for a moment it holds it there, almost still. A
+   body that waits for that moment crosses the shortest gap from a steady
+   hold. One that goes early leaps further, from a hold that is moving, and
    leaves the stem thrashing.
 6. **A person-sized body can live up there** (derived). A body of 45 kg
    weighs what 27 kg weighs on Earth, and a thin stem will carry it. Earth's
@@ -5765,7 +5767,7 @@ manners need it, and the world is given no further than that.
    size.
 7. **A crossing is a commitment** (derived). Between stems there is only air.
    A leap that covers 6 metres takes about a second and a half, and one that
-   covers 14 metres takes over two seconds. In that time the body can turn
+   covers 11 metres takes nearly two seconds. In that time the body can turn
    but cannot change where it is going.
 8. **What kills a large animal there** (proposed, from 4 to 7). It is not the
    height itself. It is **the thrown stem**: being on a stem when another
@@ -5781,7 +5783,18 @@ manners need it, and the world is given no further than that.
    strength is the other half of engineering: cord, net and span, things
    held in tension between stems.
 
-**How this differs from the nearest worlds on record.** Clivane is three
+**How this differs from the nearest worlds on record.** Prismere is the
+nearest, and the likeness is real: its gravity is low, it has stands of
+glasswood and lumenspire, and the Prismeri rest in them, *"held by the feet
+and worked by the fingers"* (`prismeri.md`; `planets/prismere.md`). The
+difference is in the air and in the growth. Prismere's air is dense, and its
+people fly, so a gap is crossed on wings and steered all the way. Its spires
+are mineral and rigid, *"a thing to hang from"*. Its hazard comes from
+above, and is met by a curfew. On Lentane nothing the size of a person
+flies, the stems bend, a crossing cannot be steered, and the hazard is a
+neighbour's unshown move. One light world answered with the wing, and the
+other with the announced leap. That is still two light worlds of standing
+growths, and it is stated as a cost under choice 2. Clivane is three
 bands of one slope, walked through in a life, and its hazard runs downhill.
 Ilenne kills by broken upland ground, and its answer is three legs. The
 Chthonari have less gravity still, in burrows, with nothing to fall from.
@@ -5792,9 +5805,13 @@ already used (Aphel's orbit, Solsta's tilt, Trígrian's suns, Ilenne's
 droughts, Caldra's vents, Clivane's relief, Quern's locked face) are not
 used.
 
+**The air** (proposed). A human there needs breathing kit. What the air is
+made of is **not established**, and the body does not depend on it. So the
+world is no second Tír na nÓg, and nothing of a person's mass flies in it.
+
 **Not established:** the star, the orbit, the day and the year, seasons,
-seas, where the world is, what its air is made of and whether a human can
-breathe it, and all its other life. The body needs none of them.
+seas, where the world is, what its air is made of, and all its other life.
+The body needs none of them.
 
 ### The showing: one fact behind both of the seed's traits (proposed; the route derived)
 
@@ -5911,9 +5928,10 @@ closes the hunter people and the hidden threat together.
   fore-body then stands off the stem into open air, with both clasps free.
   Each part follows from the stand. A coil holds on a round stem from any
   side. The clasps are spared for work and for catching. To cross, the body
-  rides its stem to the end of a swing, uncoils and is thrown, flies prow
-  first with both clasps reaching, catches, and brings the line round the new
-  stem. The line is anchor, spring and balance in one.
+  rides its stem to the end of a swing, springs from its coil while the stem
+  holds still, flies prow first with both clasps reaching, catches, and
+  brings the line round the new stem. The line is anchor, spring and balance
+  in one.
 - *Why this body speaks in posture.* A fore-body standing free of its stem,
   with two free limbs, is seen whole against the gaps from every side. It is
   the stand's natural signal arm.
@@ -5937,11 +5955,21 @@ closes the hunter people and the hidden threat together.
   is the one to shut hardest, because *dragon* is already a witness's name
   for a Levril signature (`cross-biosphere-taxonomy.md`). Hence the short
   thick line, the deep fore-body and the long limbs.
-- *Distinct from every body on file.* No filed people clings, stands off its
-  support or crosses by being thrown. It is not long and low (Ilveth,
-  Solstavi, Meridian sapients), not upright (the Told), not a ring or a
-  tripod (the Ensemble, the Mnemari), and has no tendrils (Ovruhn) and no
-  opening surface.
+- *Its nearest neighbour on file.* The Prismeri, who hang from a spire by
+  the hind feet with both wing-hands free: *"a hanging Prismeri is a
+  workshop"* (`prismeri.md`). Plan B's working posture is the same device,
+  held by one end with two hands free. It differs in the rest: no wings, no
+  hind limbs, two limbs where a Prismeri has four, held by a coil and not by
+  feet, prow level and not head down, and it crosses by leaping. It is unlike
+  the other bodies on file: not long and low (Ilveth, Solstavi, Meridian
+  sapients), not upright (the Told), not a ring or a tripod (the Ensemble,
+  the Mnemari), with no tendrils (Ovruhn) and no opening surface.
+- *Cost.* Three things. On a coiling body with no hind limbs a slit eye is
+  also a snake's, so *feline* rests on the leap, the nap and the bearing more
+  than on the eye. Two arms and forward eyes on a raised fore-body are the
+  nearest thing in the three plans to a human's upper half, which is why the
+  fore-body is carried level or bowed and never upright. And the working
+  posture repeats the Prismeri's, as above.
 
 **Plan C: the reacher** (the farthest).
 
@@ -5965,8 +5993,9 @@ closes the hunter people and the hidden threat together.
 
 **Recommendation: B.** *Basis:* every part of it follows from the stand; it
 carries the seed's word in features a human would name without assembling
-them into a face on a four-legged or upright body; no body on file resembles
-it; and its wrong pictures are named before a prompt is written. This is
+them into a face on a four-legged or upright body; its one near neighbour on
+file, the Prismeri's hang, is stated and differs in plan; and its wrong
+pictures are named before a prompt is written. This is
 reasoning from the world only. No image has tested any plan, the first sheet
 is expected to fail, and the choice may move when it does.
 
@@ -5999,13 +6028,13 @@ never drawn small, round or large-eyed.
    way to say *quickly*. One word needs no pose at all: the cry for a thrown
    stem or a fall. It is voice alone, everyone who hears it clasps, and it is
    never used for anything else.
-4. **What leaks, and the courtesy about it.** The **gather**: when something
+4. **What leaks, and the courtesy about it.** The **brace**: when something
    near moves fast and unshown, the axis draws in and the clasps tighten
    before the person can prevent it. It says *I thought you were about to
    throw me*. The courtesy has two halves. Nobody remarks on another's
-   gather. Whoever caused one stands still for a full measure before going
+   brace. Whoever caused one stands still for a full measure before going
    on, which is the apology. Among humans, who move unshown all day, an
-   Ossiri gathers constantly and says nothing about it.
+   Ossiri braces constantly and says nothing about it.
 5. **What a record is** (the least certain point here). A cord with knots,
    where the spacing between knots is the length of the hold. It is read by
    drawing it through the clasp at the pace it was tied, so it cannot be
@@ -6113,8 +6142,8 @@ it would have, and nothing more.
 - **The room** (`contact-design.md`). The natural meeting place is bare rock
   where the stand breaks, which is where the Ossiri keep fire and do their
   slow work. It is their built place, and the price is the humans': the
-  gravity is theirs, and if the air needs a suit, the suit hides what little
-  a human body shows. Aboard a station the price is the Ossiri's (below).
+  gravity is theirs, and breathing kit covers part of what little a human
+  body shows. Aboard a station the price is the Ossiri's (below).
 - **Where the suspense comes from.** Something on the human side has a date,
   and nothing on the Ossiri side can be made to. The Rangers have to stand
   behind a reading: *they are not stalling; this is what yes looks like.* The
@@ -6127,7 +6156,7 @@ it would have, and nothing more.
 - **The deck does not answer.** Nothing sways, nothing can be clasped, and a
   rigid floor carries no news of who is on it.
 - **Everyone is unannounced.** Corridors, doors and people all move without
-  showing, and the gather has no rest.
+  showing, and the brace has no rest.
 - **What would be missing** (`mind-design.md`, question 6): the swing. At home
   the ground keeps time, and a station keeps none.
 - **A uniform equivalent** is open (this file, *The uniform equivalent*). Two
@@ -6172,17 +6201,20 @@ Each choice has shapes that differ in kind, with what each costs.
 
 **1. The body.** A, four clasps and a line; B, two clasps and a line; C, the
 reacher. **Recommended: B.** *Basis:* as given under the plans. It is
-derived from the stand at every point, it keeps *feline features* as a human
-observer's partial likeness without drawing a cat or a cat-person, and it is
-unlike every body on file. It rests on reasoning only, with the image study
-owed.
+derived from the stand at every point, and it keeps *feline features* as a
+human observer's partial likeness without drawing a cat or a cat-person. Its
+costs are stated with it: a snake's eye on a coiling body, and a working
+posture near the Prismeri's hang. It rests on reasoning only, with the image
+study owed.
 
 **2. Why haste is rude.**
 - (a) *The shared stem* (as drafted): a movement not shown first moves the
   ground others stand on. It is manners. An Ossiri can hurry, and is rude
   when they do. **Recommended.** *Basis:* it is the seed's own word
   (*rudeness*), it makes the seed's two traits one fact, and it is not the
-  Verdani, the Serephine or the Ilveth a fourth time.
+  Verdani, the Serephine or the Ilveth a fourth time. *Cost:* it rests on
+  the world as drafted, which is a second light world of standing growths
+  beside Prismere.
 - (b) *They cannot hurry:* a slow metabolism. Simple, already on three pages,
   and it turns rudeness into inability.
 - (c) *Custom alone,* with no root in the world. Cheapest, and it is the
@@ -6192,8 +6224,9 @@ owed.
 - (a) *Duration is grammar* (as drafted): the body carries the stance of a
   sentence, the length of a hold is part of the word, the voice names
   things, and a spoken dark register counts the rests. **Recommended.**
-  *Basis:* no people on file marks time in its grammar, and it puts *haste
-  is rudeness* inside the language, where a translator must meet it.
+  *Basis:* none of the languages `language-design.md` describes marks time
+  in its grammar, and it puts *haste is rudeness* inside the language, where
+  a translator must meet it.
 - (b) *A vocabulary of signs* beside speech. Easier to write. It is a human
   sign language with new nouns, and haste would have no place in it.
 - (c) *A mood display* beside ordinary speech. That is the Cerebraun and the
@@ -6213,12 +6246,15 @@ owed.
   wrongly. **Recommended.** (b) ***Procera***, from *procerus*, tall and
   slender. It says the stems and nothing else. (c) No name until a planet
   page.
-- *Two echoes, stated for him.* A web search on 15 December 2026 found no
-  exact match for *Ossiri* or *Lentane*. Near *Ossiri*: **Ossiriand**, a
+- *Echoes, stated for him.* A web search on 15 December 2026 found no
+  exact match for *Ossiri* or *Lentane*. *Procera* was not searched outside
+  the record; it is a common species epithet in botany. Near *Ossiri*: **Ossiriand**, a
   wooded land in Tolkien, which this design's tall stands bring closer than
   the bare seed did; *Oschiri* and *Ossi*, two towns in Sardinia; and, by
   ear, *Osiris*. Near *Lentane*: *Lentaron* and *lentinan*, two medical
-  names, and, by ear, *Lantana*, a plant genus. No rule bars an echo. The
+  names, and, by ear, *Lantana*, a plant genus. Inside the record,
+  *swaystem* was first drafted as a compound on *-spire* and changed, because
+  Prismere's *lumenspire* stands already use it. No rule bars an echo. The
   Tolkien one is named because this file already keeps the Krenyi clear of
   his Elves.
 
@@ -6257,7 +6293,10 @@ to the image sheet.
   at 9.807 m/s² the same body weighs 441 N, which is 1.68 times as much.
 - **A leap at 45 degrees,** no air resistance. Range = v²/g and time aloft =
   2v sin 45° / g. At 6 m/s: 6.2 m and 1.45 s (on Earth 3.7 m and 0.87 s). At
-  9 m/s, with the stem's throw: 13.9 m and 2.18 s.
+  8 m/s: 11.0 m and 1.94 s. The two take-off speeds are proposed. The stem
+  adds almost nothing to them: its tip is at rest at the end of a swing, and
+  at mid-swing moves at about 2π × amplitude / period, which for a swing of
+  3 m either way in 10 s is under 2 m/s.
 - **A fall of 60 m,** no air resistance. Speed = √(2gh) = 26.5 m/s, about
   95 km/h. Time = √(2h/g) = 4.5 s.
 - **How tall a stem can stand.** For a uniform solid column under its own
@@ -6268,10 +6307,12 @@ to the image sheet.
   goes as √g, so it is 0.77 of Earth's.
 - **How slowly it swings.** The first bending frequency of the same column is
   (1.8751² / 2π) × (r/2) × √(E/ρ) / H². At H = 45 m that is 0.141 Hz, a
-  period of 7.1 s. At H = 60 m it is 0.079 Hz, a period of 12.6 s. Gravity
-  does not enter. A crown and a body at the top lower the frequency, and by
-  how much is not worked here. The measure is taken as ten to twenty seconds
-  (proposed).
+  period of 7.1 s. At H = 60 m it is 0.079 Hz, a period of 12.6 s. The
+  formula ignores the stem's own weight, which slows a stem that is near its
+  greatest height, and the 60 m stem is at 85 per cent of its 70 m. So these
+  periods are lower bounds. A crown and a body at the top slow it further,
+  and by how much is not worked here. The measure is taken as ten to twenty
+  seconds (proposed).
 - **Not worked:** the air's pressure and composition, the terminal speed of
   a falling body, the light under the crowns, and anything about the star or
   the orbit. None is given as a number above.
@@ -6279,8 +6320,8 @@ to the image sheet.
 ### What this section does not say
 
 Reproduction, the young, lifespan and how a life ends; gender, kinship and
-any pronoun system; what they eat; whether the air is one a human can
-breathe; the star, the orbit, the day and the year; where the world is and
+any pronoun system; what they eat; what the air is made of; the star, the
+orbit, the day and the year; where the world is and
 how it is reached; whether they build machines, travel in space or belong to
 the Federation; their polity, their devotions and their dress; when contact
 happens, by whom, and whether any Ossiri ever serves in the Corps; and any

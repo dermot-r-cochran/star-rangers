@@ -51,8 +51,8 @@ Six numbered choices, set out in full at the end of the section with what each o
 
 By point 3 of the reading in `intake-2026-12-15-new-material.md`:
 
-- ***Lentane*** (the world) and ***swayspire*** (its large producer) are Fable's working coinages. Each was searched in `src/` and `story-bible/` on `origin/main` before use and appears nowhere. *Procera*, the alternative, appears nowhere either.
-- **The working words** *showing*, *measure*, *gather*, *clasp*, *line*, *prow*, *the dark register* and *the Unannounced* are Fable's, and none is in use as a term in the record.
+- ***Lentane*** (the world) and ***swaystem*** (its large producer) are Fable's working coinages. Each was searched in `src/` and `story-bible/` on `origin/main` before use and appears nowhere. *Procera*, the alternative, appears nowhere either, and was not searched outside the record. *Swaystem* replaced a first compound on *-spire*, which sat too near Prismere's *lumenspire*.
+- **The working words** *showing*, *measure*, *brace*, *clasp*, *line*, *prow*, *the dark register* and *the Unannounced* are Fable's. They are plain English words put to a use, not coinages. Several occur in the record as ordinary words (*the measure* about ninety times), and none was found as a term there. *Brace* replaced *gather*, because an Ovruhn Codex author already writes that *"a body gathers loudly toward a deed"*.
 - ***Ossiri*** is the seed's name and is not changed. What it means and whose word it is are choice 4.
 - **No pronoun system is designed.** The section uses the record's translation default *they*, which is choice 6 (i).
 - **No word is given in the people's own speech**, by `language-design.md`, *No conlang*.
@@ -60,7 +60,8 @@ By point 3 of the reading in `intake-2026-12-15-new-material.md`:
 ## Checks
 
 - **Contradicts nothing found.** Read for this: `CLAUDE.md` in full; `species-design.md` (its method, traps, and the Clivari, Tessellate, Told, Mnemari and Ovruhn sections); `language-design.md` in full; `mind-design.md` (the questions and the two September directions); `ecology-design.md` (the method and the attractor rule); `contact-design.md` (the rules every meeting obeys); and the lore pages for the Ilveth, the Verdani, the Serephine Dunekin, the Solstavi, the Pandoids, the Ovruhn, Trígrian and the taxonomy. Opus's review is the check on what that reading missed.
-- **Singular exceptions.** No option is on the human frame. The world is not one a human walks on unassisted. Trígrian's lioness stays the record's one whole-animal convergence on a cat.
+- **Singular exceptions.** No option is on the human frame. The world is not one a human walks on unassisted: the design proposes breathing kit and leaves the air's make-up open. Trígrian's lioness stays the record's one whole-animal convergence on a cat.
+- **The nearest neighbours, stated.** Prismere is also a light world with standing growths, and the Prismeri also work held by one end with two hands free. The section says how Lentane and plan B differ from each, and counts both as costs. Among the Ovruhn *"action announces itself"*, by a leak that cannot be withheld; the Ossiri showing is chosen.
 - **Peaceable present.** Nothing in the design depends on force, and the likeness is derived from the leap and not from the hunt.
 - **Shut mysteries and mechanisms.** No mystery is explained, no physics is new, and nothing acquires a repeatable answer. The section claims no link to *Patience First* or to the Krenyi's origin.
 - **Figures.** Gravity, mass, density, escape speed, the leap, the fall, the weight, and the height and swing of a stem are worked in the section's *Figures*, with the formulas. They were computed on Fable and are not yet checked on Opus. No orbit and no metabolic figure is given.
