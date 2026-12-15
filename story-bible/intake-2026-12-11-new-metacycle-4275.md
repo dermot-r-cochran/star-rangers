@@ -133,7 +133,26 @@ His words, given in a cloud session on 15 December 2026, with one phrase withhel
 - **A story set inside Tobble's universe would not be a Fifth Millennium story.** The Fifth Millennium is set in the first membrane (ruling 1). Cycles are grouped by membrane (`CLAUDE.md`, *Thread vs. strand vs. arc*), so a cycle set inside the child universe would be a new metacycle, at his word. This ruling records a state of that universe and sets no story there.
 - **No mechanism is added.** How the parts came in is not stated, and the hard-science rule holds (`CLAUDE.md`, *Hard science fiction by default*). The register may be mythic, but no mechanism may be. Nothing here says the inner world's magic came across.
 
-**Still open** (design, Fable's when a chapter needs it): which parts came in, and how; whether Tobble still presides; whether the second cycle's record knows of the universe at all, given that the kinship confers no authority and nothing in the record crosses to it; and whether any story is ever set inside it, which would be a new metacycle at his word.
+**Still open** (design, Fable's when a chapter needs it): which parts came in, and how; whether Tobble still presides (answered by the further addendum below: he does); whether the second cycle's record knows of the universe at all, given that the kinship confers no authority and nothing in the record crosses to it; and whether any story is ever set inside it, which would be a new metacycle at his word.
+
+### Further addendum, 15 December 2026: Tobble still presides (`origin: his`)
+
+His words, the same day:
+
+> Tobble still presides as founder in the Fifth Millennium
+
+**What it settles.** One open point of the addendum above is closed. By the parent side's fifth millennium, Tobble still holds the presiding seat of his universe's Universal Authority, at the head of its Council (`origin: his`).
+
+**Measured against the record.**
+- **It confirms the office as published.** The presiding seat goes to a noögenic universe's founder (`src/glossary/universal-authority.md`; `src/glossary/council-of-harmonarchs.md`). The Council was entered as seated with him at the head (S15E08C01, *Got Twice*). No page sets a term on the seat or provides for it to pass, so 1,444 years on the parent side's count conflicts with nothing.
+- **A founder is *"neither eternal nor a tier"*** (`src/lore/who-governs-a-universe.md`, *The Founder*). Still presiding after this long does not make him either one. *Neither eternal* is about what a founder is, not a limit on how long he sits.
+- **Tobble's page says the record does not show *"whether he can still be met since the seating"*.** Presiding is an office, not a meeting. This ruling does not say that anyone meets him, and that line stands.
+
+**Settled by precedent, not put to him** (`origin: extension`).
+- **He administers and does not revise.** Like every Universal Authority, his universe's authority keeps its rule-sets and does not rewrite them (*The Founder*). Presiding for 1,444 years adds no power to the seat.
+- **Story bible only**, and no UCSD date applies inside his universe (the addendum above).
+
+**Still open:** which parts of the inner world came in, and how; whether the second cycle's record knows of his universe; whether any story is set inside it; and whether anyone meets him.
 
 ## Who wrote it
 
