@@ -207,18 +207,18 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
-## S19E02, *The Ninth Version* — `intake-2026-12-15-s19e02.md`, 15 December 2026 — DRAFTED by Fable on his *"Yes, all eighteen"*; HELD, unmerged, for an Opus review and for passages to be shown to him (#2862); four choices OPEN
+## S19E02, *The Ninth Version* — `intake-2026-12-15-s19e02.md`, 15 December 2026 — DRAFTED by Fable on his *"Yes, all eighteen"*; RULED 15 December 2026, (a) on all four choices (*"Yes to both, as recommended"*); the hold lifted (#2862)
 
-Season 19's second episode opens at work, forty days out. Calla Brede closes the ninth version of her plan for the far edge. The medic, Ragnhild Haugland, who also keeps the galley, gives her an order under the Line's convoy-safety protocols: two hours in every day, of which nothing is to come. Calla falls asleep at the table on the first evening. For the thirteen evenings after it she sits the hours awake, logs them with a mark out of ten, and brings the log to be read. The medic does not read it. That evening an hour passes that Calla does not write down. One chapter, four scenes; viewpoints Calla Brede and Ragnhild Haugland; no gated block. `calla-brede.md` is extended. **How the ninth version is true that early** is set out in the intake: three versions in thirty days, each from something learned about the hull; then the first month in which nothing of hers went out; then six versions in nine days. Everything beyond the outline is `origin: extension`.
+Season 19's second episode opens at work, forty days out. Calla Brede closes the ninth version of her plan for the far edge. The medic, Ragnhild Haugland, who also keeps the galley, gives her an order under the Line's convoy-safety protocols: two hours in every day, of which nothing is to come. Calla falls asleep at the table on the first evening. For the thirteen evenings after it she sits the hours awake, logs them with a mark out of ten, and brings the log to be read. The medic does not read it. That evening an hour passes that Calla does not write down. One chapter, four scenes; viewpoints Calla Brede and Ragnhild Haugland; no gated block. `calla-brede.md` is extended. **How the ninth version is true that early** is set out in the intake: three versions in thirty days, each from something learned about the hull; then the first month in which nothing of hers went out; then six versions in nine days.
 
-**Open, each with a recommendation; none is a dilemma:**
+**RULED the same night** (`origin: accepted`; relayed by the coordinating session). Asked "Shall I merge Episode 2 and accept *The Measure*, with (a) on everything in both?", he answered, verbatim, *"Yes to both, as recommended"*. He was shown three passages (the order, the log refused, the close), a summary, every option and the pull request. He was told that merging makes canon that a medic's word on rest binds everyone aboard, the senior pilot included, that Ragnhild has used it on Tove once, and that Calla's order runs for the rest of the journey out. The chapter's other new facts were not listed to him: they are `origin: extension`, settled without him and his to amend, and the intake's table has them. The answer taken in each is (a), and the others are the options not taken:
 
 1. The title. (a) **Recommended:** *The Ninth Version*. (b) *Two Hours*. (c) *Nothing Is to Come of Them*. The `comment_id` is permanent and would not follow a retitle.
 2. The figure in the order. (a) **Recommended:** two hours, the two after the evening meal, which puts sheet I's *chosen* free hours on the page. (b) A figure for her alone. (c) No figure.
 3. A page for Ragnhild Haugland, who now carries viewpoint blocks. (a) **Recommended:** none yet, on his *"Approved"* of the same evening for the four crew. (b) A short page now.
 4. What becomes of the log, which E05 needs in one sentence. (a) **Recommended:** as drafted, put away at thirteen lines with none struck, the place unstated. (b) Put away in her fourth case, with what is not the Corps'. (c) Left on the galley counter.
 
-Owed, and not decisions: a chapter image; Opus's check of the day counts; Episode 3.
+Opus read the chapter through and checked its day counts and dates, and they hold. Owed, and not decisions: a chapter image; Episode 3.
 
 ## S19E01, *The Long One* — `intake-2026-12-15-s19e01.md`, 15 December 2026 — DRAFTED by Fable on his *"Yes, all eighteen"*; RULED 15 December 2026, (a) on the five choices put to him (*"Yes, all six"*, the sixth being the Ossiri's); the hold lifted (#2860); the three points he had not been shown APPROVED later the same evening (*"Approved"*)
 
@@ -258,7 +258,7 @@ The answer taken in each is the one marked *recommended*. The options not taken 
 17. The rung, the gates and the editions (recommended: the general rung, ungated, no `tier=contemplative` block).
 18. What follows it (recommended: decided after he has read this one).
 
-Work owed, and not a decision: Episode 3 (Fable), then one episode at a time. Drafted 15 December 2026 and held: Episode 2 (#2862; the section *S19E02*, above). Done 15 December 2026: Episode 1, with the thread registered (#2860); and (#2857) the hauler sheet in `starship-design.md` (Fable), the treatment's *Figures to compute*, checked by Opus, and a proposed office for Calla Brede.
+Work owed, and not a decision: Episode 3 (Fable), then one episode at a time. Done 15 December 2026: Episode 2 (#2862; the section *S19E02*, above); Episode 1, with the thread registered (#2860); and (#2857) the hauler sheet in `starship-design.md` (Fable), the treatment's *Figures to compute*, checked by Opus, and a proposed office for Calla Brede.
 
 ## The Ossiri designed, as options — `intake-2026-12-15-ossiri.md`, `species-design.md` (*The Ossiri, of Lentane*), 15 December 2026 — DESIGNED by Fable at his direction of that day to add new material; RULED 15 December 2026, all six as recommended (*"Yes, all six"*), the body Plan B; the prow kept as ruled the same day (*"Yes, keep it"*); what an Ossiri eats RULED the same evening, (a) (*"Yes, all six"*, to a second question)
 

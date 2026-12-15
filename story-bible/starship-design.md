@@ -885,12 +885,19 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
   - Not shown to him:
     - the rotor's figures (two houses 60 m out, 3 rpm, 0.60 g);
     - that a Line hull has no master apart from its senior pilot;
-    - the ship's day;
+    - the ship's day (all but its clock and the two hours after the meal,
+      below);
     - the cast-off day (day 75 of 2838).
   - Canon since S19E01C01 (15 December 2026, #2860): the names of the hull
     and its four crew, Calla Brede's post, the senior pilot as a hull's only
     master, and Knarrheim's clock. He was told of all but the clock before it
-    merged (`intake-2026-12-15-s19e01.md`, *The ruling*).
+    merged (`intake-2026-12-15-s19e01.md`, *The ruling*). He was told of the
+    clock later the same evening and answered *"Approved"* (`origin: accepted`;
+    the same intake, *Approved later the same evening*).
+  - Canon since S19E02C01 (15 December 2026, #2862), and accepted by him with
+    it (*"Yes to both, as recommended"*): that a medic's word on rest binds the
+    senior pilot too, and the two hours after the evening meal, as the figure
+    in Calla Brede's order (`intake-2026-12-15-s19e02.md`, *The ruling*).
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.

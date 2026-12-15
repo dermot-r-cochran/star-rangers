@@ -170,8 +170,8 @@ against `src/seasons/` on 20 October 2026 and held.
   registered (#2860; `intake-2026-12-15-s19e01.md`). The season is not yet
   counted in the tables above. The hauler sheet is in
   `starship-design.md` (sheet I), with its figures checked and an office
-  proposed for Calla Brede. Episode 2, *The Ninth Version*, is drafted and
-  held, unmerged, with four choices open (#2862;
+  proposed for Calla Brede. Episode 2, *The Ninth Version*, landed the
+  same day, its four choices ruled, (a) on each (#2862;
   `intake-2026-12-15-s19e02.md`).
   Owed: Episodes 3 to 7 (Fable), one at a time.
 
