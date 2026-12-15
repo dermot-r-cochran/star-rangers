@@ -185,7 +185,7 @@ His words, the same day, verbatim: *"No upper limit for Krenyi unless it makes t
 - **The condition is part of the ruling.** A page, portrait or scene in which a Krenyi's long life makes them seem like Tolkien's Elves or mythical beings has gone wrong. If the absence of a limit itself has that effect, the question goes back to him (`origin: extension`, the reading of *unless*).
 - **What already keeps them clear of it** (`origin: extension`, from the published page): they are a people of bodies and limits, few, slow to have children, paralysed for a time by a bee's sting, and known for being exact and clear (`src/lore/krenyi.md`).
 - **No limit is not deathlessness.** Nothing here says that a Krenyi cannot die, and nothing says why they last so long: the origin stays shut.
-- **No published page changes.** The Krenyi page says *centuries "without apparent degradation"*, which remains true, and sets it against the Mnemari's *no natural upper bound at all*. That contrast of lifespans is now thinner than it reads. The difference in memory is untouched. Whether the *See also* line should change is his.
+- **No published page changes.** The Krenyi page says *centuries "without apparent degradation"*, which remains true, and sets it against the Mnemari's *no natural upper bound at all*. That contrast of lifespans is now thinner than it reads. The difference in memory is untouched. Whether the *See also* line should change is his. **RULED 15 December 2026** (*"All as recommended"*, `origin: accepted`): it changes, and now rests on memory alone (`src/lore/krenyi.md`). The wording is chosen, not ruled.
 
 ### Other non-human peoples (`origin: his`)
 
