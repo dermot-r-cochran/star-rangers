@@ -8,11 +8,13 @@ Given on 15 December 2026 and relayed by the coordinating session, verbatim:
 
 > add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity
 
-Seasons 0 to 18 were written and all nine threads complete when he gave it (`narrative-gaps-checklist.md`, the count of 14 December 2026).
+Seasons 0 to 18 were written and all nine threads complete when he gave it (`narrative-gaps-checklist.md`, the count of 14 December 2026). The direction itself, and the general reading taken from it, are recorded in `intake-2026-12-15-new-material.md` (#2851). This intake records only what was made of it for a season.
 
 ## The reading taken (`origin: extension`)
 
-- **A treatment first, not chapters.** The direction is a standing permission to add. It extends the prose permission of 25 July 2026 and the rule of 31 October 2026 on when Fable may extend canon. A new season carries choices that are his (a thread, a year, new facts about a people), and the showrunner rule is that a treatment's open choices reach him before a first chapter is drafted. So the first use of the permission, for a season, is a treatment he rules on.
+- **A treatment first, not chapters.** The direction is a standing permission to add. It extends the prose permission of 25 July 2026 and the rule of 31 October 2026 on when Fable may extend canon. Point 4 of `intake-2026-12-15-new-material.md` reads it the same way: *"A new season starts as a treatment, with numbered choices left open for him. No chapter of it is drafted before he rules on them."* A new season carries choices that are his (a thread, a year, new facts about a people), so this note stops at the treatment.
+- **Chosen, not ruled.** Point 3 of the same intake asks that names Fable chooses be marked as chosen. The thread's name and id, the working title and the proposed focus lines are chosen here and put to him (choices 2 and 15). The names of new people are left to the drafts (choice 16).
+- **The limits that still bind.** Points 5 and 6 of that intake keep the other three tests of 31 October and the *Never without Dermot* list. The treatment checks the list item by item.
 - **One season.** The reading he accepted on 8 December 2026 for the contemplative seasons was to plan one season first and decide on a second once he had read it (`intake-2026-12-08-contemplative-season.md`). It is followed here by analogy, and what follows this season is left to him (the treatment's choice 18).
 - **The other things the direction names** (characters, locations, lore, single chapters and episodes) are not answered by this note. They are being answered elsewhere, and nothing here limits them.
 

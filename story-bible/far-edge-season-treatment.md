@@ -72,7 +72,7 @@ The Tally never landed, and inside a sealed hull the count is still what keeps t
 
 ## Guardrails, checked before anything was written
 
-**Direction check.** His direction is a standing permission to add, and it extends the 25 July prose permission and the 31 October rule on when Fable may extend canon. It reverses nothing. A treatment was chosen over chapters because a new season carries choices that are his, and the showrunner rule is that a treatment's open choices reach him before a first chapter does.
+**Direction check.** His direction is a standing permission to add, and it extends the 25 July prose permission and the 31 October rule on when Fable may extend canon. It reverses nothing. Its recorded reading (`intake-2026-12-15-new-material.md`, point 4) is that a new season starts as a treatment with numbered choices left open for him, and that no chapter of it is drafted before he rules. This note is that treatment. The same intake's point 1 puts owed work first; nothing was waiting for Fable when the direction was given.
 
 **The 18 October rule** (*new chapters go first to the threads that already have a run*). It was made when three threads were thin. Since 29 November every thread ends on the page, and *The Quiet Houses* is held for his reading. No established thread has a run waiting, and none reaches the outer dark. So a new thread is proposed, and the rule is met by there being nothing ahead of it.
 
