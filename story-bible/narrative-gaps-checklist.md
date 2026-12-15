@@ -166,11 +166,11 @@ against `src/seasons/` on 20 October 2026 and held.
   day (`intake-2026-12-15-next-season.md`): the Knarr Line's far-edge run to
   the Tally's mooring and back, 2838 into 2840 UCSD, on a new thread, *The Far
   Edge*. Eighteen choices ruled the same day, (a) on all (his *"Yes, all
-  eighteen"*). Nothing is drafted, the thread is not registered and the season
-  is not counted in the tables above. The hauler sheet is in
+  eighteen"*). Episode 1, *The Long One*, landed the same day with the thread
+  registered (#2860; `intake-2026-12-15-s19e01.md`). The season is not yet
+  counted in the tables above. The hauler sheet is in
   `starship-design.md` (sheet I), with its figures checked and an office
-  proposed for Calla Brede. Owed: Episode 1 with the thread's registration
-  (Fable).
+  proposed for Calla Brede. Owed: Episodes 2 to 7 (Fable), one at a time.
 
 ### Thread completion: the map of 27 November 2026
 

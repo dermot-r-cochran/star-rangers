@@ -22,6 +22,8 @@ The far-edge run is the one on which, two generations before 2826 UCSD, a Line i
 - Born on Knarrheim; Norwegian and Danish are her working languages, as they are the station's, with the Swedish of Saltvik's refinery floor from her season there.
 - One full season on a Saltvik claim-tender as her first crew posting, which by Line custom is nearer a rite of passage than an ordinary posting, and which closed the question of her piloting for good.
 - Hauler pilot on the far-edge ice-prospecting allocation in the record's present, 2826 UCSD. Her hull goes by the saga name its crew gave it; the record holds its registry number and not the name.
+- In the early spring of 2838 UCSD she cast off from Knarrheim in convoy on the far-edge run as senior pilot of the hauler its crew call *Gudrid*, for the far-travelled woman of the Vinland sagas. The Line paints no name on a hull. A Line hull has no master apart from its senior pilot, and she signed for the hull, its complement and its stores. Her company was five, herself among them, and the hull carried one passenger, [Calla Brede](/star-rangers/characters/calla-brede/) of the Survey Corps. The record does not say whether *Gudrid* is the hull she flew in 2826.
+- On the first night out of that leg she told the long one at the table of the common berth, as the first night's custom asks of a senior pilot, and her company corrected her ([The Long One (S19E01C01)](/star-rangers/seasons/s19/e01/s19e01c01/)).
 - Not a delegate to the Thing. Her habitat's delegation is counted by crewed tonnage, and she is one of the crew the tonnage counts.
 
 ## Character Notes
@@ -32,11 +34,12 @@ She keeps the common-berth tradition on the long legs. A far-edge leg is the kin
 
 What she thinks of the hull at the end of the run she has not said on any record the Archive holds. What she does is exact and small: she brings the convoy in to the mooring's standing-off distance, holds it there for as long as the Survey's readers are shown what they came to see, and takes it home.
 
-The record gives her no age, no family beyond the ring that sent her to Saltvik, and no history before that season. It places her on the far-edge run in 2826 UCSD and nowhere else.
+The record gives her no age, no family beyond the ring that sent her to Saltvik, and no history before that season. It places her on the far-edge run in 2826 UCSD and again in 2838, and nowhere else.
 
 ## See also
 
 - [The Knarr Line](/star-rangers/lore/knarr-line/), [Knarrheim](/star-rangers/lore/knarrheim/) and [Saltvik](/star-rangers/lore/saltvik/)
 - [The Tally](/star-rangers/lore/the-tally/), the people at the end of her run
 - [Tare](/star-rangers/characters/tare/), who turned the pages
+- [Calla Brede](/star-rangers/characters/calla-brede/), her passenger on the leg of 2838
 - [The Survey Corps](/star-rangers/lore/star-rangers-survey-corps/)

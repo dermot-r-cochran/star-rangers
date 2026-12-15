@@ -240,7 +240,7 @@ That changes how the beginning reads without unsaying it. Tove did estimate, and
 - **Use the light-lag or the distance as peril.**
 - **End on a hook:** Tare's return, what her people make of the leaf, and whether anyone else ever leaves the hull are not shown and not asked.
 - **Touch** the *Patience First* terminus, the Fifth Millennium, Maeve's 2841, Lúnasa, *The Quiet Houses*, or Toval and Syra.
-- **Write a page for a seed.** Calla Brede is cast by role and trait only, and her office title is checked against the Corps' pages before a chapter carries one.
+- **Write a page for a seed.** Calla Brede is cast by role and trait only, and her office title is checked against the Corps' pages before a chapter carries one. (*Ruled otherwise for her page, 15 December 2026:* it is published with Episode 1, his *"Yes, all six"*, told that it departs from this line; `intake-2026-12-15-s19e01.md`.)
 - **Name an ideology, or argue.** The custom is shown.
 - **Assert a romance** between any two people aboard.
 
