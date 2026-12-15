@@ -5876,8 +5876,11 @@ checked on Opus.
       Earth's. How fast a stand would burn at this pressure is not worked.
     - *Nothing the size of a person flies.* The same wing at the same speed
       lifts three tenths of what it lifts on Earth, and a body weighs six
-      tenths as much. So flying is about twice as hard here as on Earth,
-      where nothing of 45 kg does it easily. Prismere, the nearest world on
+      tenths as much. So a flier here needs about twice the wing, or must
+      fly about 1.4 times as fast on the same one, and a stand of close
+      stems has room for neither. On Earth nothing of 45 kg flies easily.
+      (Corrected on Opus, 15 December 2026. The draft said flying was twice
+      as hard; the power needed is about the same.) Prismere, the nearest world on
       record, has dense air and a flying people. This is the difference the
       comparison below rests on.
 

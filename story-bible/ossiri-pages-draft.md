@@ -94,7 +94,7 @@ The survey that named Lentane chose a word for its stems, and the word has been 
 
 Lentane's air is thin, at about three tenths of the pressure at Earth's sea level, and oxygen is a larger share of it than of Earth's. The two facts pull opposite ways. A breath of that air holds about as much oxygen as a breath taken six and a half thousand metres up an Earth mountain, and that is too little for a human to work on. A visitor wears a mask with an oxygen feed and needs no suit. It is help all the same. By the line [Habitable, for Whom](/star-rangers/lore/habitable-for-whom/) draws, Lentane is a world that needs something from a human before a human can stand on it. A fire is under no such difficulty. With oxygen so large a share of the air, a flame does not go short.
 
-Nothing the size of a person flies on Lentane. A wing lifts less than a third of what the same wing lifts on Earth, and a body weighs six tenths as much, so flight costs about twice what it costs on Earth. The world that made a flying people, [Prismere](/star-rangers/lore/planets/prismere/), did it with low gravity and dense air. Lentane has the first and not the second, and its people cross a gap by leaving one hold and trusting the next.
+Nothing the size of a person flies on Lentane. A wing lifts less than a third of what the same wing lifts on Earth, and a body weighs six tenths as much, so a flier would need about twice the wing, or have to fly about four tenths faster, and there is no room for either among close stems. The world that made a flying people, [Prismere](/star-rangers/lore/planets/prismere/), did it with low gravity and dense air. Lentane has the first and not the second, and its people cross a gap by leaving one hold and trusting the next.
 
 ## The Stands
 
