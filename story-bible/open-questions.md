@@ -244,6 +244,22 @@ Built on his rulings of 15 December 2026 (*"Yes, all six"*; *"Yes, keep it"*; *"
 
 **Owed before Episode 1, and not decisions:** from Fable, the vessel's sheet in `starship-design.md`, the marked way and the forward post in `contact-design.md`, how the party's sentences are sounded (the line still owed under question 1 of `language-design.md`), and the names; from Opus, the certificate's interval and the season's dates, the length of Lentane's day, the staged change of pressure, the standing-off distance and the counts of the marked way. None of these is computed or checked. The plan was checked on 15 December 2026 against `contact-design.md`, sections 1, 4 and 5: two conflicts and six smaller points are listed in the treatment's *Design and figures owed before E01*. The weightiest is that the party records the stand's voices from the first night, where the same lead's rule on Fliade was that *"the survey does not record what it was not given"* (S14E02C02).
 
+## S19E03, *The Standing-Off Distance* — `intake-2026-12-15-s19e03.md`, 15 December 2026 — DRAFTED by Fable on his *"Yes, all eighteen"*; HELD, unmerged, for an Opus review and for passages to be shown to him; seven choices OPEN
+
+Season 19's third episode opens on a place, the standing-off distance from the Tally's mooring, in the summer of 2839. Tove Strand brings *Gudrid* to rest at the Tally's figure, by the slate and not by eye. On the four hundred and seventieth day out, at an hour the Tally name, the second pilot takes the tender across and brings back one person: the reader the Archive calls Tare, seen from outside only. Calla Brede has the lock lit for the picture she has planned through fourteen versions. The reader asks what the light is for, is told, and waits for the picture. Calla makes none. That evening the drive comes up for the leg home, and the reader asks what her role is on the hull and is told that she has none: she is carried. One chapter, three scenes; viewpoints Tove Strand and Calla Brede; no gated block. `tare.md`, `tove-strand.md` and `calla-brede.md` are extended. Everything beyond the outline is `origin: extension`, and none of it has been shown to him.
+
+**Open, each with a recommendation; none is a dilemma:**
+
+1. The title. (a) **Recommended:** *The Standing-Off Distance*. (b) *What the Light Is For*. (c) *Carried*. The `comment_id` is permanent and would not follow a retitle.
+2. The language the reader speaks aboard. (a) **Recommended:** not named, *the hull's own language*. (b) The Line's Norwegian, had from two generations of convoys. (c) A language of the Survey's readers.
+3. Whether the reader waits for the picture. (a) **Recommended:** she waits, and Calla makes none. (b) She is answered and comes on through.
+4. How the hull addresses her. (a) **Recommended:** *Reader*, by role. (b) By the Archive's rendering of her name. (c) No address.
+5. The outbound still hour. (a) **Recommended:** not on the page. (b) One clause that the company sat it.
+6. The day of the crossing. (a) **Recommended:** the four hundred and seventieth day out, sheet I's working date. (b) No day.
+7. Calla's rule that a first picture is shown to its subject and filed on her word. (a) **Recommended:** kept. (b) Cut.
+
+Owed, and not decisions: Opus's check of the day counts; a chapter image; revisions to the Tally and Knarr Line pages; Episode 4.
+
 ## S19E02, *The Ninth Version* — `intake-2026-12-15-s19e02.md`, 15 December 2026 — DRAFTED by Fable on his *"Yes, all eighteen"*; RULED 15 December 2026, (a) on all four choices (*"Yes to both, as recommended"*); the hold lifted (#2862)
 
 Season 19's second episode opens at work, forty days out. Calla Brede closes the ninth version of her plan for the far edge. The medic, Ragnhild Haugland, who also keeps the galley, gives her an order under the Line's convoy-safety protocols: two hours in every day, of which nothing is to come. Calla falls asleep at the table on the first evening. For the thirteen evenings after it she sits the hours awake, logs them with a mark out of ten, and brings the log to be read. The medic does not read it. That evening an hour passes that Calla does not write down. One chapter, four scenes; viewpoints Calla Brede and Ragnhild Haugland; no gated block. `calla-brede.md` is extended. **How the ninth version is true that early** is set out in the intake: three versions in thirty days, each from something learned about the hull; then the first month in which nothing of hers went out; then six versions in nine days.

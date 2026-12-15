@@ -172,8 +172,10 @@ against `src/seasons/` on 20 October 2026 and held.
   `starship-design.md` (sheet I), with its figures checked and an office
   proposed for Calla Brede. Episode 2, *The Ninth Version*, landed the
   same day, its four choices ruled, (a) on each (#2862;
-  `intake-2026-12-15-s19e02.md`).
-  Owed: Episodes 3 to 7 (Fable), one at a time.
+  `intake-2026-12-15-s19e02.md`). Episode 3, *The Standing-Off Distance*,
+  is drafted and held, unmerged, with seven choices open
+  (`intake-2026-12-15-s19e03.md`).
+  Owed: Episodes 4 to 7 (Fable), one at a time.
 
 - [ ] **A first contact with the Ossiri: *The Measure*, working title.**
   Treated 15 December 2026 (`first-contact-season-treatment.md`;

@@ -21,7 +21,11 @@ Her name in her own tongue is a word of the count, as her people's own name is, 
 
 - Born in the hull at the Mooring, in a Tally year the record does not hold.
 - Reader of the ledgers at the Survey Corps' third showing: the pages turned in the hull, in her language, copies neither offered nor asked for.
-- Present in the hull in 2826 UCSD; the record places her nowhere else and has no reason to.
+- Present in the hull in 2826 UCSD. Until 2839 the record places her nowhere else.
+- In the first weeks of 2838 UCSD the Tally asked the Survey Corps to be shown what the Survey's readers wrote at the three showings, and said which reader they would send to see those leaves where they are kept, on [Knarrheim](/star-rangers/lore/knarrheim/). The reader was Tare.
+- In the summer of 2839 UCSD, at an hour her people named, she crossed from the mooring to the [Knarr Line](/star-rangers/lore/knarr-line/) hauler its crew call *Gudrid*, in the hauler's own tender, with one flat case. The Archive holds no record of anyone of the Tally leaving the hull before her ([The Standing-Off Distance (S19E03C01)](/star-rangers/seasons/s19/e03/s19e03c01/)).
+- The hauler's lock had been lit for a picture of her crossing. She asked what the light was for, was told, and waited for the picture to be made. None was made.
+- That evening she asked the hauler's senior pilot what her role was on the hull, and was told that she had none: a passenger on a Line hull is carried. The hull turned for home the same evening.
 
 ## Character Notes
 
@@ -29,11 +33,14 @@ What the record holds of her is manner, and the manner is her people's: exact, c
 
 She does not look at the sky. There is nothing in it the Tally count, and the body their hull is moored to has a name that is not for the sky's sake; the Sun, in her own account as in her people's, is *the light that was*. What she thinks of the people who come out to look at the books, and go home to estimate, she has not said on any record the Archive holds. What she does is exact and small: she turns the pages, every one, and closes the book.
 
+Aboard *Gudrid* she spoke to the hull's company in the hull's own language, which is not hers. Each sentence came whole, after a wait. Where she had the language the record does not say. The senior pilot addressed her as *Reader*.
+
 The record gives her no family, no role before the reader's and none after it, since the roles rotate and the ledger that holds the sequence is not carried. It does not say who read at the first two showings, or whether the two Rangers' visits, both in the ledger, were read to anyone.
 
 ## See also
 
 - [The Tally](/star-rangers/lore/the-tally/)
 - [The Generation-Ark Era](/star-rangers/lore/the-generation-ark-era/) and [The Habitat Threshold](/star-rangers/lore/habitat-threshold/), for *a set of books nobody else keeps*
-- [Tove Strand](/star-rangers/characters/tove-strand/), who brings the Survey's readers out and takes them home
+- [Tove Strand](/star-rangers/characters/tove-strand/), who brings the Survey's readers out and takes them home, and who signs for the hull that carried her in
+- [Calla Brede](/star-rangers/characters/calla-brede/), the Ranger sent out to ride in beside her
 - [The Survey Corps](/star-rangers/lore/star-rangers-survey-corps/)

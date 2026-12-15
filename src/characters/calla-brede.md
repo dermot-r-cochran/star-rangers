@@ -22,6 +22,8 @@ In the early spring of 2838 UCSD she rode out from [Knarrheim](/star-rangers/lor
 - On the fortieth day out she closed the ninth version of her plan for the far edge: the sequence of pictures, the light at the hauler's lock, and the sentence the Corps would put under the last picture. The first three versions took thirty days. The thirty-first day closed the first month since she took the post in which nothing of hers went out under the Corps' name, and the six versions after it took nine days ([The Ninth Version (S19E02C01)](/star-rangers/seasons/s19/e02/s19e02c01/)).
 - The same day the hull's medic, Ragnhild Haugland, gave her an order under the Line's convoy-safety protocols: two hours in every day, the two after the evening meal, of which nothing was to come. Brede wrote the order down as it was said. That evening she sat at the table of the common berth out of uniform, for the first time on the leg, and fell asleep there.
 - For the thirteen evenings after it she sat the hours awake and kept a log of them, with a mark out of ten for each. On the fifty-fourth day out she brought the log to the medic to be read, and the medic did not read it. That evening she asked the assayer for the story she had slept through, and did not write the hour down.
+- By the summer of 2839 UCSD she had sat the two hours on every evening since the fortieth day out, and had written none of them down since the fifty-fourth. Her plan stood at its thirteenth version: four in the more than four hundred days since the ninth, each made when she had learned something.
+- In the forenoon of the four hundred and seventieth day out, at the mooring's standing-off distance, she had the hauler's lock lit at the highest of its settings for a picture of the crossing. The reader of the Tally, [Tare](/star-rangers/characters/tare/), came through the lock and asked what the light was for. Brede told her that it was for a picture, and the reader waited for it. Brede made no picture of the crossing, and put the light back to its working setting ([The Standing-Off Distance (S19E03C01)](/star-rangers/seasons/s19/e03/s19e03c01/)).
 
 ## Character Notes
 
@@ -37,8 +39,10 @@ She closes a version of a plan as she closes a file, with a number, a date and a
 
 Off duty she is out of the shell. Whatever she does in the olive, the Corps is doing.
 
+A first picture of anyone she shows to its subject before it goes anywhere, and she files it only on the subject's word.
+
 ## What the Record Does Not Hold
 
 The record gives her no rank and no track, no age, no posting before the liaison staff, and nothing of her life outside the Corps. The page carries no portrait.
 
-See also: [Tove Strand](/star-rangers/characters/tove-strand/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), [The Knarr Line](/star-rangers/lore/knarr-line/), [The Tally](/star-rangers/lore/the-tally/).
+See also: [Tove Strand](/star-rangers/characters/tove-strand/), [Tare](/star-rangers/characters/tare/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), [The Knarr Line](/star-rangers/lore/knarr-line/), [The Tally](/star-rangers/lore/the-tally/).
