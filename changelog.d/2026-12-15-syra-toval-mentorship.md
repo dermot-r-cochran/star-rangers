@@ -1,3 +1,0 @@
-### Added
-
-- **Syra and Toval: a mentorship only** (`story-bible/intake-2026-12-15-syra-toval-mentorship.md`, 2026-12-15, Opus recording). Asked about a relationship between them that the record does not hold, Dermot chose option A of three, verbatim *"Leave it as it is, mentorship only"* (`origin: accepted`; B, a later attachment, and C, something else, not taken). Their bond is a mentorship of real care, with no romantic or sexual side now or later. Three readings are settled by precedent (`origin: extension`): care is shown as a teacher's and a student's, images frame them as colleagues, and the ruling is about these two characters only. Nothing under `src/` changes.

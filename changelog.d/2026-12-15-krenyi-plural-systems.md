@@ -1,3 +1,0 @@
-### Added
-
-- **Some Krenyi are plural, with members of many peoples** (`story-bible/intake-2026-12-15-krenyi-plural-systems.md`, 2026-12-15, Opus recording). Asked whether any Krenyi have plural systems, Dermot chose option B of three, verbatim *"Some Krenyi are plural, with members of many peoples"* (`origin: accepted`; A, leave it unestablished, and C, never plural, not taken). Four readings are settled by precedent (`origin: extension`): never a disorder; every member real, unequal standing, vast and nested allowed; the Krenyi honesty floor holds for a Krenyi system; the body's capacities are the carrier's. Two points are left open until a chapter needs them. Nothing under `src/` changes.
