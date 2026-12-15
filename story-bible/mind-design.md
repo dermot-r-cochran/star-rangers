@@ -663,6 +663,123 @@ the people's word is one word or a phrase. Pronouns settled at the record's *the
 approval. Still open: whether keeping the margin is an office; whether memory
 is ordinary (the drafts assume it and say nothing).
 
+## The Ossiri, answered as far as the design goes
+
+Written 15 December 2026 (Fable), with the world's settling. **The Ossiri
+have no page.** The two notes above are derived from published pages, and
+this one cannot be: its source is the ruled design in `species-design.md`,
+*The Ossiri, of Lentane*, which already answers most of these questions
+under *Manners and the mind, briefly*. This note sets those answers against
+the seven questions, adds what the settled world forces, and marks where the
+derivation runs out. Everything here is `origin: extension`, and his to
+amend. A point is marked **from the design** where that section says it, and
+**derived** where it follows from the world's figures. The people are not
+yet met when their season opens (choice 5, ruled), so nothing here is on a
+page, and none of it goes to `src/` before the first-contact treatment says
+when.
+
+### 1. Certain of where everyone is about to go; unable to know a body that does not show
+
+From the design: *"Certain without trying: where everyone in sight is about
+to go. Cannot know: what a body that does not show will do next."* The
+sensorium's sure edge is other people's intentions about movement, because
+those are shown and held. Its blind edge is any body that moves without
+showing. A human is such a body all day. So an Ossiri is not deceived by a
+human and is not charmed by one. They are kept guessing, and the guess their
+body makes is that someone is falling (*How translating it fails*, mode 3).
+
+Derived, from the world: they are also certain of the time. The stem under
+them swings once in ten to fourteen seconds and cannot be hurried, so the
+ground keeps a count that nobody has to keep.
+
+### 2. Thought is a crossing; an argument is a showing that has to be received
+
+From the design: *"Thought is made of crossings. A proposal is shown, waited
+on and landed."* The medium they perceive best is the held interval, so a
+thought has a length, and it is not finished until it has been held for that
+length. An argument is therefore not an exchange of points. It is a pose
+stood out, and then received or not. The question an Ossiri asks of a claim
+is whether it was stood out, for how long, and who set their grip on it. A
+thing said quickly, or said in voice alone, has been mentioned and no more.
+
+### 3. First move: stop, and say what you are about to do
+
+From the design: *"The first move on any problem is to stop and say what one
+is about to do."* It is the founding habit of the stand applied to
+everything. It is the same first move as the Told's moved stone
+(`language-design.md`, question 1) with the sign reversed: the Told announce
+themselves through the ground, and among the Ossiri moving the ground is the
+offence.
+
+### 4. Never scarce: warning
+
+From the design: *"They have no folk memory of being acted on without warning
+by one of their own, so the idea that someone might do it on purpose has to
+be learned."* What has never been scarce is notice. So the motives that need
+surprise have to be learned, and that is where they will misread another
+people. The ambush is one, and by his ruling of 18 September 2026 no war is
+assumed of them. The others are smaller and will be met sooner: the feint in
+a game, the bluff in a bargain, the gift that is meant to be unexpected. A
+kind surprise is still a body acted on without notice, and the first one a
+human offers will not be taken as kind.
+
+### 5. A machine is a thing that moves without preparing
+
+From the design: *"A machine that moves without a visible preparation is the
+rudest object they can imagine."* Whether they build machines is **not
+established**. What follows for a habitat that is partly a mind: a door, a
+lift or a drone is a body that does not show, and a made mind that learned
+to give notice of its mechanisms would be doing what no human body can. That
+is material for the treatment and is not settled here.
+
+### 6. What a posting costs every day: nothing keeps time, and nothing answers
+
+From the design, *What a Ranger station would cost*: the weight (1.68 times
+home's), a deck that carries no news of who is on it, and everyone
+unannounced, so that *"the brace has no rest"*. What is missing is the swing:
+*"At home the ground keeps time, and a station keeps none."* Derived, from
+the world: the air aboard is about three times as thick as Lentane's, and
+what that does to them is not established. And a station has no stem of a
+thickness the line can hold, so the posture of rest and of full speech,
+standing off a hold with both clasps free, needs a fitting somebody has to
+build. Whether any Ossiri ever serves is **not established**.
+
+### 7. Youth is being too light to matter to a stem
+
+Derived, from the figures. A landing by a body of 45 kg swings the hold
+about 0.85 m either way. One of 15 kg swings it 0.28 m, and one of 5 kg
+0.09 m. A young person cannot throw anyone, so a young person's haste harms
+nobody, and the design's *"They can hurry, the young often do"* has a root
+in the world. Growing up is growing into a weight that moves other people's
+ground, and the showing is what is learned as that weight arrives. This is
+why the design can say that human quickness *"reads as the manner of the
+very young"*: to an Ossiri, a grown body that moves unshown is a body that
+has not noticed its own weight. How the young are raised, and every stage of
+a life, are **not established**.
+
+### What an Ossiri cannot do (from the design and the world)
+
+- **Speak in full and work at once.** The body channel takes the whole body
+  for the length of the hold.
+- **Be brief about a thing that matters.** The length of the hold is part of
+  the word.
+- **Hold a thick stem.** Where a stem is more than about 0.20 m thick the
+  line cannot stand the body off it, and past about 0.28 m it cannot close.
+  Most of a stand's height is below that.
+- **Speed up for a human** without promising less and slighting more, in
+  their own grammar.
+- **Act unshown without cost.** They can, in an emergency, *"and it costs
+  them what shoving a stranger costs a human"*.
+
+### Open, and his
+
+The concepts of the eighth question (family, career, status, legacy, death
+and personhood) and their reading of the Cascade. Whether a thing said in the
+dark register binds, which the design leaves as the peoples' own old
+argument. Who may correct a cord. And whether the measure is felt as a count,
+as a rhythm or as nothing at all, the way a human does not feel a heartbeat.
+None is needed before the treatment.
+
 ## How a people holds standing — social and functional order, people by people
 
 Dermot's question, 14 October 2026, verbatim: *"Social and functional

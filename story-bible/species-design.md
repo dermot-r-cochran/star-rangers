@@ -5682,7 +5682,16 @@ way throughout: it is a human observer's word.
 
 **Tested later the same day** (Opus): twelve frames from words, none passed, then
 four from a Blender blockout, one of them a narrow pass (*The image study of Plan
-B*, below). One choice is open for him there.
+B*, below). The choice that round left was ruled the same day: the prow is
+kept as ruled, his *"Yes, keep it"* (`origin: accepted`; *Round 5*, below).
+
+**The world settled later the same day** (Fable): Lentane as far as the body,
+the manners and a season need it, and how thick a held stem is (*The world,
+written for the body*, revised in place, and *Figures*). A stem tapers, and a
+person holds the top dozen metres under its crown. The body is unchanged. The
+reworked figures are not yet checked on Opus. Three choices from the settling
+are his and open (*Numbered choices from the world's settling*). Two lore
+pages are drafted and held in `ossiri-pages-draft.md`.
 
 ### What the seed, the rulings and the pages force (derived)
 
@@ -5744,20 +5753,36 @@ The world has no page. *Lentane* is the survey's name for it (choice
 4, ruled). This is the Ilenne pattern: every fact is here because the body or the
 manners need it, and the world is given no further than that.
 
+**Revised in place on 15 December 2026 (Fable), to settle how thick a held
+stem is.** The first draft gave a stem *"half a metre thick"*, and the ruled
+line cannot turn round that (*A point of arithmetic the pictures raised*,
+below). The body is kept exactly as ruled. The world is what moved: a stem
+tapers, and a person holds it high, where it is thin. Points 2, 5, 6 and 8
+are changed and points 10 to 13 are new. The first draft's wording, and the
+two routes not taken, are kept at the end of this subsection. All of it is
+`origin: extension`, under the same rules as the rest of the section, and
+three choices from it are put to him (*Numbered choices from the world's
+settling*, below). The stem figures are worked in *Figures* and have not yet been
+checked on Opus.
+
 1. **A light world** (proposed; figures at the end). About three tenths of
    Earth's mass and seven tenths of its radius, so things weigh about six
    tenths of what they weigh on Earth. It is heavy enough to hold its air.
 2. **Stands of tall, pliant stems** (proposed; the mechanics derived). The
    world's large producers are single unbranched stems, each carrying a crown
    that takes the light. They grow close together in stands that cover whole
-   regions. Under light gravity a stem of the same thickness can stand about
-   a fifth taller before it bows under its own weight, or be about a quarter
-   thinner at the same height. So the stems are more slender for their
-   height than anything Earth grows, and they bend. The working name for one
-   is a *swaystem*, a plain compound in the Archive's register
-   (`ecology-design.md`, the attractor rule). What pays for life is
+   regions. A stem tapers evenly from its foot to the base of its crown. The
+   two stems worked in *Figures* are 60 m tall, half a metre thick at the
+   foot and 0.12 m thick under the crown, and 45 m tall, 0.40 m at the foot
+   and 0.12 m under the crown. Under light gravity a stem of the same
+   proportions can stand about a fifth taller before it bows under its own
+   weight, or be about a quarter thinner at the same height. So a stem here
+   is more slender than the same stem could be on Earth, and it bends. The
+   working name for one is a *swaystem*, a plain compound in the Archive's
+   register (`ecology-design.md`, the attractor rule). What pays for life is
    starlight, and the recycler is the stand's floor, where everything that
-   falls ends up (`ecology-design.md`, the method).
+   falls ends up (`ecology-design.md`, the method, and its section
+   *Lentane*).
 3. **Bright above, dim below** (derived). The crowns take most of the light.
    On Earth a closed stand passes a few per cent of daylight to its floor.
    The space between crown and floor is lit like a long dusk, with the glare
@@ -5765,19 +5790,21 @@ manners need it, and the world is given no further than that.
 4. **Still air inside the stand** (derived). Wind is spent in the crowns.
    Lower down the air hardly moves. So a stem that swings was set swinging by
    a body. Inside a stand, **every movement of the ground has an author.**
+   Point 12 says what this needs of the weather.
 5. **A stem swings slowly and cannot be hurried** (derived). A swing's period
-   belongs to the stem and its load, and nobody on it can change that. A bare
-   stem 45 to 60 metres tall and half a metre thick swings once in 7 to 13
-   seconds, and a crown and a body slow it further. A swinging stem also
-   carries. At the end of a swing it has brought the body as near the next
-   stem as it will come, and for a moment it holds it there, almost still. A
-   body that waits for that moment crosses the shortest gap from a steady
-   hold. One that goes early leaps further, from a hold that is moving, and
-   leaves the stem thrashing.
+   belongs to the stem and what it carries, and nobody on it can change that.
+   With its crown and one person aboard, the 60 m stem swings once in about
+   13.5 seconds and the 45 m stem once in about 10.5. A second person slows
+   either by about a second. A swinging stem also carries. At the end of a
+   swing it has brought the body as near the next stem as it will come, and
+   for a moment it holds it there, almost still. A body that waits for that
+   moment crosses the shortest gap from a steady hold. One that goes early
+   leaps further, from a hold that is moving, and leaves the stem thrashing.
 6. **A person-sized body can live up there** (derived). A body of 45 kg
-   weighs what 27 kg weighs on Earth, and a thin stem will carry it. Earth's
-   crown animals of that mass are few and careful. Here it is an ordinary
-   size.
+   weighs what 27 kg weighs on Earth. With its crown and two persons aboard,
+   the 60 m stem would still stand if gravity were nearly twice what it is.
+   Earth's crown animals of that mass are few and careful. Here it is an
+   ordinary size.
 7. **A crossing is a commitment** (derived). Between stems there is only air.
    A leap that covers 6 metres takes about a second and a half, and one that
    covers 11 metres takes nearly two seconds. In that time the body can turn
@@ -5785,16 +5812,102 @@ manners need it, and the world is given no further than that.
 8. **What kills a large animal there** (proposed, from 4 to 7). It is not the
    height itself. It is **the thrown stem**: being on a stem when another
    body lands on it without warning, or leaping to a stem that someone has
-   moved since it was judged. The fall that follows is long enough to kill.
-   From 60 metres it lasts four and a half seconds. The body's answer shapes
-   the whole people, and is the next section: **it shows before it moves, and
-   it waits for the swing.**
+   moved since it was judged. A landing sets the hold moving at about half a
+   metre a second, and the stem then swings about a metre either way. A metre
+   is about the length of a clasp-limb, so a stem that has moved since it was
+   judged is at the end of a reach, or past it. The fall that follows is long
+   enough to kill. From the hold of a 60 m stem, 54 m up, it lasts a little
+   over four seconds and ends at 90 km/h. The body's answer shapes the whole
+   people, and is the next section: **it shows before it moves, and it waits
+   for the swing.**
 9. **Fire stays off the stand** (proposed). A fire among close stems is the
    one disaster a stand cannot absorb. So high-energy work is done on bare
    rock where the stand breaks, slowly and with many watching. That is this
    people's materials bottleneck (this file's design instruction), and their
    strength is the other half of engineering: cord, net and span, things
    held in tension between stems.
+10. **The hold: how thick a held stem is** (derived from the ruled body; the
+    taper proposed). The line is at most 1.35 m long. One turn of it round a
+    stem takes pi times the stem's thickness plus the line's own. Taking the
+    line as 0.15 m thick, which is an assumption, three limits follow:
+    - *It closes* round a stem up to about **0.28 m** thick, with nothing
+      left over. The body is then pressed to the stem and cannot stand off.
+    - *It stands off* a stem up to about **0.20 m** thick, with 0.15 m of
+      clear air behind the fore-body and a hand's breadth of line free. Both
+      clasps are free for work.
+    - *It stands off with a free end long enough to speak with* where the
+      stem is about **0.16 m** thick or less. This is the hold the round 5
+      blockout built, on a 0.16 m stem, and the one he kept.
+
+    A stem thins by about 6 mm in each metre of height. So it is 0.16 m
+    thick about 6 m below the crown, 0.20 m thick about 13 m below, and
+    0.28 m thick about 25 m below. On the 60 m stem those heights are 54, 47
+    and 35 m. **A held stem is between 0.12 and 0.16 m thick where a person
+    lives on it, and up to 0.20 m where a person works.** The people live in
+    a layer about a dozen metres deep, hung under the crowns. This is the
+    dusk of point 3 at its upper edge, *"with the glare of full day a short
+    climb away"*. Below the layer a person can still cling, with both
+    clasp-limbs round the stem, and then has no limb free to work with and
+    cannot stand out a pose. So the stand below the layer, which is most of
+    its height, is a place to pass through. The floor is reached by cord, or by the young stems that
+    are thin to the ground where a stand breaks. That is a second reason
+    their craft is cord and span (point 9): a cord is how a line 1.35 m long
+    holds a stem half a metre thick.
+11. **Thin air, with oxygen a large share of it** (proposed; the consequences
+    derived). The air is at about three tenths of the pressure at Earth's sea
+    level, and about three tenths of it is oxygen. Three things in this
+    section need that, and nothing else about the air is given.
+    - *A human needs breathing kit, and no more than that.* A breath holds
+      about as much oxygen as a breath at 6,600 m on Earth, which is too
+      little to work on. A mask and an oxygen feed are enough. No suit is
+      needed. This is not Ilenne's reason, which is carbon dioxide and a
+      scrubbing mask (`planets/ilenne.md`).
+    - *Fire is the disaster of point 9.* A flame depends more on oxygen's
+      share of the air than on its amount, and the share here is larger than
+      Earth's. How fast a stand would burn at this pressure is not worked.
+    - *Nothing the size of a person flies.* The same wing at the same speed
+      lifts three tenths of what it lifts on Earth, and a body weighs six
+      tenths as much. So flying is about twice as hard here as on Earth,
+      where nothing of 45 kg does it easily. Prismere, the nearest world on
+      record, has dense air and a flying people. This is the difference the
+      comparison below rests on.
+
+    Sound carries in it, so the voice needs nothing more. The same wind
+    pushes about a third as hard as on Earth.
+12. **The stands grow where the air is calm** (proposed; the mechanics
+    derived). A wind on the crowns moves the stems, whatever the air does
+    lower down. So point 4 holds only where winds are light, and the great
+    stands grow only there. Where steady wind begins, the stand breaks. A
+    light wind leans every crown in a stand the same way, so neighbours keep
+    their gaps. A squall does not: it is the stand moving with no author,
+    which is the case the language already has a form for (*How they speak*,
+    point 3, the unshown form). Which parts of the world are calm, and why,
+    is **not established**.
+13. **What lives there, as far as the body needs it** (proposed;
+    `ecology-design.md`, *Lentane*, has the working).
+    - *The food is at the top.* The dim grows little. Nearly everything the
+      stand makes is made in its crowns, and a stem lays up its stores just
+      under its crown. So the food is in the same dozen metres the body can
+      hold. The line's reach and the stand's larder agree, for two separate
+      reasons.
+    - *The Ossiri are crown-feeders.* They eat what the crowns make and
+      store. This is choice W3 below. A body of 45 kg needs many crowns, so
+      the crossing between stems is the day's round. It is ordinary travel
+      and not an expedition.
+    - *Nothing hunts a grown person.* A stand feeds few hunters, and none
+      large enough is proposed. This keeps *"Nothing here hunts from cover"*,
+      below.
+    - *Only the heavy need to show.* A landing by an animal of 5 kg moves
+      the hold a tenth of a metre. One of 1 kg moves it two hundredths. The
+      stand's small life can be as quick as it likes. The showing is the
+      habit of an animal heavy enough to throw its neighbours, and a young
+      person grows into it as they grow into their weight.
+    - *Nothing ties stem to stem.* No climbing growth bridges the stems
+      (proposed). A tied stem cannot swing free, and a people that could walk
+      a bridge would not have needed the leap. The only bridges in a stand
+      are the cords its people string.
+    - *What the crowns shed* is the floor's whole income. The working name
+      for it is **crown-shed**.
 
 **How this differs from the nearest worlds on record.** Prismere is the
 nearest, and the likeness is real: its gravity is low, it has stands of
@@ -5803,9 +5916,10 @@ and worked by the fingers"* (`prismeri.md`; `planets/prismere.md`). The
 difference is in the air and in the growth. Prismere's air is dense, and its
 people fly, so a gap is crossed on wings and steered all the way. Its spires
 are mineral and rigid, *"a thing to hang from"*. Its hazard comes from
-above, and is met by a curfew. On Lentane nothing the size of a person
-flies, the stems bend, a crossing cannot be steered, and the hazard is a
-neighbour's unshown move. One light world answered with the wing, and the
+above, and is met by a curfew. On Lentane the air is thin, nothing the size
+of a person flies, the stems bend, a crossing cannot be steered, and the
+hazard is a neighbour's unshown move. Prismere glows after dark, and Lentane
+gives no light of its own. One light world answered with the wing, and the
 other with the announced leap. That is still two light worlds of standing
 growths, and it is stated as a cost under choice 2. Clivane is three
 bands of one slope, walked through in a life, and its hazard runs downhill.
@@ -5816,15 +5930,50 @@ this people lives in the dim beneath. Trígrian's grassland rewards the
 ambush and made the lioness. Nothing here hunts from cover. The drivers
 already used (Aphel's orbit, Solsta's tilt, Trígrian's suns, Ilenne's
 droughts, Caldra's vents, Clivane's relief, Quern's locked face) are not
-used.
-
-**The air** (proposed). A human there needs breathing kit. What the air is
-made of is **not established**, and the body does not depend on it. So the
-world is no second Tír na nÓg, and nothing of a person's mass flies in it.
+used. Kernowek Reach also has thin native air (`planets/kernowek-reach.md`).
+Its air is poor in oxygen and its settlers are rebuilding it. Lentane's has
+oxygen as a large share, and nobody is changing it.
 
 **Not established:** the star, the orbit, the day and the year, seasons,
-seas, where the world is, what its air is made of, and all its other life.
-The body needs none of them.
+seas, where the world is, what the rest of its air is made of, how warm it
+is, what makes a stand break, and all its other life beyond point 13. The
+body needs none of them. A season will need at least the length of the
+night, since the dark register is what is spoken then. That is left to the
+first-contact treatment.
+
+**What the first draft said** (kept as the record; superseded by the points
+above).
+
+- Point 2: *"So the stems are more slender for their height than anything
+  Earth grows, and they bend."* This was wrong as written. Earth's tallest
+  canes and palms are as slender as these stems. What light gravity gives is
+  a comparison of the same stem in two gravities, and point 2 now says that.
+- Point 5: *"A bare stem 45 to 60 metres tall and half a metre thick swings
+  once in 7 to 13 seconds, and a crown and a body slow it further."*
+- Point 6: *"A body of 45 kg weighs what 27 kg weighs on Earth, and a thin
+  stem will carry it."*
+- Point 8: *"From 60 metres it lasts four and a half seconds."* That is
+  still the figure for a fall from the base of a 60 m stem's crown.
+- The air: *"A human there needs breathing kit. What the air is made of is
+  **not established**, and the body does not depend on it. So the world is no
+  second Tír na nÓg, and nothing of a person's mass flies in it."* Both
+  conclusions stand, and point 11 now gives each a reason.
+
+**The two routes not taken.**
+
+- *Thin stems all the way down.* A stem 0.16 m thick from foot to crown.
+  Worked in *Figures*: it could stand 33 m bare, and a working one would be
+  about 22 m. *For it:* every figure is in closed form, and a landing swings
+  it nearly 3 m, which makes the thrown stem vivid. *Against it:* the stand
+  falls from 45 to 60 m to about 22 m. One person aboard lengthens its swing
+  by four tenths and a second by as much again (9, 13 and 18 seconds), and
+  the measure is ruled as *about one swing of the home stem*, so every
+  arrival would change the unit of the language. And two persons with the
+  crown bring it within a third of bowing, where a second body should throw a
+  stem and not fold it.
+- *A longer line.* It would hold the half-metre stem as first drafted. It
+  changes the ruled body, which he has now kept twice, so it is his alone
+  and is not proposed.
 
 ### The showing: one fact behind both of the seed's traits (proposed; the route derived)
 
@@ -6082,8 +6231,11 @@ about 0.24 m. Both leave no line over for the gap behind the body or for a free
 tip. The round 5 blockout allows for those, and its stem is 0.16 m. The 0.15 m
 is an assumption; no thickness is on record. So either a person holds only the thinner stems,
 or the thinner upper part of one, or the line is longer than drafted. Nothing
-has been changed. **Owed with the planet page:** it settles how thick a held
-stem is.
+has been changed. ~~**Owed with the planet page:** it settles how thick a held
+stem is.~~ **Settled 15 December 2026** (Fable), from the world's side: a stem
+tapers, and a person holds it where it is 0.16 m thick or less (*The world*,
+point 10; *Figures*, *The line round a stem*). The line, its length and the
+body are unchanged.
 
 **Colour** (proposed, his to amend; it was left to the image sheet). A dusky
 russet-plum for both stems and nap. It kept the frames away from any one
@@ -6116,7 +6268,7 @@ fresh cuts. A stem no thicker than the line can turn round.
 If (a) fails as well, (b) is the next question, and an artist's impression is
 the other route (`images.md`, *When a photograph keeps failing*).
 
-##### Round 5, from a blockout (15 December 2026, at his *"Yes, all three"*)
+##### Round 5, from a blockout (15 December 2026, at his *"Yes, all three"*) — RULED 15 December 2026: the prow kept as ruled (*"Yes, keep it"*)
 
 **The ruling** (`origin: accepted`). In the desktop session he was asked *"Do
 you want all three as recommended: one more picture round from a 3D model, the
@@ -6158,13 +6310,20 @@ than as one turn. The cord is also tied to the stem, which nobody asked for.
 legs, a join into the stem, a lizard, a tortoise or a monkey. The plan can be
 drawn as ruled. Whether the prow is far enough from a seal is for his eye.
 
-**The choice this leaves him (OPEN): is *b*, take 1, far enough from an Earth
-animal?**
+**The choice this left him: is *b*, take 1, far enough from an Earth
+animal? — RULED 15 December 2026: (a), the prow kept as ruled**
+(`origin: accepted`). In the desktop session he was shown round 5's best
+frame, *b* take 1, and the contact sheet, with its faults listed, and was
+asked *"does the Ossiri body pass for you as it is?"* He answered, verbatim,
+*"Yes, keep it"*. Options (b), (c) and (d) were not taken, and are kept below
+as the record of what was weighed. The ruling is on the prow and the body. It
+files no frame and it approves no colour: the faults listed above are still
+for the first portrait to mend, and the colour is still proposed.
 
 - **(a) Yes. Keep the prow as ruled,** and let the first portrait mend the
-  gaze, the coat and the view of the coil. **Recommended.** *Basis:* every
-  named wrong picture is now shut, and what is left is a lean and not an
-  animal.
+  gaze, the coat and the view of the coil. **Recommended, and ruled.**
+  *Basis:* every named wrong picture is now shut, and what is left is a lean
+  and not an animal.
 - **(b) No: set the eyes at the corners.** The prow is widened to a shallow
   straight front, with an eye at each far end. It stays nearest to the ruling.
   Recommended if the answer is no. *Cost:* a broad flat front may bring a ray
@@ -6338,6 +6497,9 @@ it would have, and nothing more.
   showing, and the brace has no rest.
 - **What would be missing** (`mind-design.md`, question 6): the swing. At home
   the ground keeps time, and a station keeps none.
+- **Thick air.** A station's air is at about three times the pressure of
+  Lentane's (*The world*, point 11). What that does to an Ossiri is **not
+  established**.
 - **A uniform equivalent** is open (this file, *The uniform equivalent*). Two
   shapes: a cord worn at the root of the line, knotted for the role; or a
   held carriage that states it.
@@ -6458,12 +6620,79 @@ stem; (iii) humans are *the Unannounced*; (iv) the knotted cord as the
 record; (v) the slit eye with no reflecting layer; (vi) size and colour left
 to the image sheet.
 
-### Figures (worked on Fable; checked on Opus, 15 December 2026)
+### Numbered choices from the world's settling, his (OPEN, 15 December 2026)
+
+Three, each put as `origin: recommendation`. Everything else in the settling
+is routine design, settled on Fable as proposed and his to overrule. The
+choices are lettered W so that they are not confused with the six above.
+
+**W1. How the stand fits the ruled body.** The line cannot turn round the
+half-metre stem of the first draft, and something had to give.
+
+- (a) *The stem tapers, and is held high* (as settled in *The world*, point
+  10). **Recommended.** *Basis:* it keeps the body he has kept twice and it
+  keeps the stand at 45 to 60 m; the swing hardly changes when someone
+  arrives, so the measure stays a steady unit; and a second body throws a
+  stem without folding it. *Cost:* the people live only in the top dozen
+  metres of a stand, with most of its height below them out of the line's
+  reach; and the figures need a short script, where the first draft's needed
+  one formula.
+- (b) *Thin stems all the way down:* about 0.16 m thick and about 22 m tall.
+  Every figure is then a formula, and a landing swings a stem nearly 3 m.
+  *Cost:* a stand a third as tall; a measure that lengthens by four tenths
+  whenever someone arrives; and a stem that two people bring near bowing.
+- (c) *A longer line,* to hold the half-metre stem as first drafted. *Cost:*
+  it changes the ruled body. It is listed because it is his alone, and it is
+  not proposed.
+
+**W2. The two names that would go on a page.** *Swaystem* has been a working
+word since the design, and *crown-shed*, for what the crowns drop to the
+floor, is new here. His ruling on names (choice 4) covered *Ossiri* and
+*Lentane* only, and a name on a published page is hard to take back.
+
+- (a) *Both as drafted.* **Recommended.** *Basis:* each is a plain compound of
+  what the thing does, in the Archive's register of *glasswood* and
+  *root-mat*, with no Earth animal or taxon in it; and neither appears
+  anywhere else in `src/` or `story-bible/` (searched on `origin/main`,
+  15 December 2026). *Crown-shed* replaced a first thought, *crownfall*,
+  which from memory is the title of several fantasy works and a game event;
+  that was not searched.
+- (b) *Names of his own.*
+- (c) *No names:* the pages say *the stems* and *what the crowns shed*.
+
+**W3. What an Ossiri eats.** The design left this unsaid on purpose. A planet
+page and a people's page written after contact would have to say it.
+
+- (a) *Crown-feeders:* they eat what the crowns make and store, and nothing
+  that has to be caught. **Recommended.** *Basis:* the design already has the
+  likeness come *"from the leap and not from the hunt"*, with no fangs, no
+  killing claws and no stalk, and this is the diet that sentence implies; it
+  puts the food in the layer the body can hold; and it keeps the hunter
+  people shut. *Cost:* a human who was told *feline* will expect a hunter,
+  and the page has to say otherwise.
+- (b) *Crown-feeders that also take the small animals of the stems.* Nearer
+  to what the seed's word suggests. *Cost:* it reopens the hunter, and a
+  people that shows before it moves would have to hunt unshown.
+- (c) *Unsaid on the pages,* listed under what the record does not hold,
+  until a chapter needs a meal. *Cost:* a gap the Archive could not
+  plausibly have after contact.
+
+### Figures (worked on Fable; the first set checked on Opus, 15 December 2026; the stem reworked the same day and not yet checked)
 
 **The check.** Opus recomputed these on 15 December 2026, and they match:
 gravity, density, escape speed, the oxygen escape ratio, weight, both leaps, the
 60 m fall, stem height and both sway periods. The other numbers below were not
-part of that check.
+part of that check. The stem height and the two sway periods it checked were
+the first draft's, for a stem half a metre thick from foot to crown. They are
+kept below as the reference case.
+
+**Reworked later on 15 December 2026 (Fable), and not yet checked on Opus:**
+the line round a stem; the tapered stem's heights, margins and periods; what
+a landing does; the falls from the hold; the route not taken; the air; and
+the flight and wind comparisons. `scripts/lentane-stem.py` prints every stem
+figure below, and `--selftest` runs its method against four closed forms and
+a tip-mass formula: the uniform column's 7.837 and 1.8751², and the full
+cone's 30.53 and 8.719. Each agrees to better than 0.5 per cent.
 
 - **The world** (proposed). M = 0.30 Earth masses = 1.792 × 10²⁴ kg.
   R = 0.71 Earth radii = 4,523 km. Surface gravity g = GM/R² =
@@ -6482,33 +6711,143 @@ part of that check.
 - **A leap at 45 degrees,** no air resistance. Range = v²/g and time aloft =
   2v sin 45° / g. At 6 m/s: 6.2 m and 1.45 s (on Earth 3.7 m and 0.87 s). At
   8 m/s: 11.0 m and 1.94 s. The two take-off speeds are proposed. The stem
-  adds almost nothing to them: its tip is at rest at the end of a swing, and
+  adds almost nothing to them: the hold is at rest at the end of a swing, and
   at mid-swing moves at about 2π × amplitude / period, which for a swing of
-  3 m either way in 10 s is under 2 m/s.
-- **A fall of 60 m,** no air resistance. Speed = √(2gh) = 26.5 m/s, about
-  95 km/h. Time = √(2h/g) = 4.5 s.
-- **How tall a stem can stand.** For a uniform solid column under its own
-  weight, the greatest height is (7.837 EI / (ρgA))^(1/3), and I/A = r²/4 for
-  a round section. With a wood-like stiffness E = 10 GPa and density
-  ρ = 600 kg/m³, a stem of radius 0.25 m could stand 59 m on Earth and 70 m
-  here. The ratio is (9.807/5.84)^(1/3) = 1.19. At equal height the radius
-  goes as √g, so it is 0.77 of Earth's.
-- **How slowly it swings.** The first bending frequency of the same column is
+  1.1 m either way in 13.5 s is 0.5 m/s. (The first draft had *"3 m either
+  way in 10 s"*, which was an illustration and not a worked figure.)
+- **A fall,** no air resistance. Speed = √(2gh), time = √(2h/g). From 60 m,
+  the base of a tall stem's crown: 26.5 m/s, about 95 km/h, in 4.5 s. From
+  the hold of the tall stem, 53.7 m: 25.0 m/s, 90 km/h, in 4.29 s. From the
+  hold of the short stem, 38.6 m: 21.2 m/s, 76 km/h, in 3.63 s. A fall on
+  Earth reaches 25.0 m/s from 31.9 m (v²/2g with g = 9.807).
+- **The line round a stem** (derived from the ruled body). The line is at
+  most 1.5 × 0.90 = 1.35 m. One turn of a line t thick round a stem d thick
+  runs along the line's own centre, at radius (d + t)/2, so it takes
+  π(d + t). With a gap G of clear air behind the fore-body and a free end F
+  left over, d = (1.35 − G − F)/π − t.
+
+  | The hold | G | F | d at t = 0.15 | d at t = 0.14 |
+  | --- | --- | --- | --- | --- |
+  | Closed round, nothing over | 0 | 0 | 0.280 m | 0.290 m |
+  | Standing off, no free end | 0.15 | 0 | 0.232 m | 0.242 m |
+  | Standing off, a hand's breadth free | 0.15 | 0.10 | 0.200 m | 0.210 m |
+  | Standing off, a free end to speak with | 0.15 | 0.25 | 0.152 m | 0.162 m |
+
+  The line's thickness is an assumption, and none is on record: 0.15 m is
+  the figure the first arithmetic used, and 0.14 m is what the round 5
+  blockout built. The blockout's own numbers close: one turn round its
+  0.16 m stem is π × (0.16 + 0.14) = 0.942 m, and 1.34 − 0.942 − 0.15 leaves
+  0.248 m free, which is the F of the last row. The section's rounded limits
+  are 0.28, 0.20 and 0.16 m.
+- **The stem as settled** (the taper and the crown proposed; the rest
+  derived). A solid round stem tapers evenly from its foot to the base of its
+  crown. E = 10 GPa and ρ = 600 kg/m³, as before. A crown of 100 kg is
+  carried at the top, and a person of 45 kg at the height where the stem is
+  0.16 m thick. The height at which the stem has thinned to d is
+  H × (d_foot − d) / (d_foot − d_top).
+
+  | | The tall stem | The short stem |
+  | --- | --- | --- |
+  | Height, foot, top | 60 m, 0.50 m, 0.12 m | 45 m, 0.40 m, 0.12 m |
+  | Taper | 6.33 mm per metre | 6.22 mm per metre |
+  | Stem mass | 3,057 kg | 1,572 kg |
+  | 0.28 m thick at | 34.7 m (25.3 m below the crown) | 19.3 m (25.7 m below) |
+  | 0.20 m thick at | 47.4 m (12.6 m below) | 32.1 m (12.9 m below) |
+  | 0.16 m thick at | 53.7 m (6.3 m below) | 38.6 m (6.4 m below) |
+  | Period, bare stem | 8.9 s | 6.3 s |
+  | Period, with crown | 12.4 s | 9.7 s |
+  | Period, crown and one person | 13.5 s | 10.5 s |
+  | Period, crown and two persons | 14.7 s | 11.4 s |
+  | Gravity factor, bare | 3.56 | 4.89 |
+  | Gravity factor, with crown | 2.36 | 2.78 |
+  | Gravity factor, crown and one person | 2.15 | 2.51 |
+  | Gravity factor, crown and two persons | 1.97 | 2.29 |
+
+  The stem mass is the frustum's, ρπH(r₁² + r₁r₂ + r₂²)/3. The *gravity
+  factor* is the number by which gravity would have to be multiplied for the
+  stem to bow under everything it carries. It stands while the factor is
+  above 1. On Earth each factor is multiplied by 5.84/9.807 = 0.596, so the
+  tall stem with its crown would stand at 1.41 and with two persons at 1.17.
+  That is the sense in which the stem is more slender than it could be on
+  Earth.
+
+  *The method.* No closed form covers a tapered stem that carries its own
+  weight, a crown and a person, so these come from a Rayleigh-Ritz
+  calculation on a cantilever clamped at the foot, which the script's header
+  sets out. With the deflection written as a sum of nine trial shapes φ, each
+  zero with zero slope at the foot: K = ∫ E I φᵢ″φⱼ″ dz, G = ∫ N φᵢ′φⱼ′ dz
+  and M = ∫ ρA φᵢφⱼ dz + Σ m φᵢ(z)φⱼ(z), where N(z) is the weight of
+  everything above z. The swing is the lowest solution of (K − G)a = ω²Ma,
+  and the gravity factor is the lowest f in Ka = fGa. The periods include
+  the stem's own weight, which the first draft's periods left out.
+- **What a landing does** (derived; first mode only). A body of 45 kg
+  arriving at 6 or 8 m/s on a 45 degree leap brings a level momentum of
+  45 × v × cos 45° = 191 or 255 kg m/s. The stem answers with its modal mass
+  at the hold, aᵀMa / φ(hold)², which is 484 kg on the tall stem when the
+  arriving body is the only one, and 527 kg when one is there already. The
+  hold moves at momentum / modal mass, and the swing either way is that
+  speed × period / 2π.
+
+  | | Tall, nobody there | Tall, one there | Short, nobody there | Short, one there |
+  | --- | --- | --- | --- | --- |
+  | Modal mass | 484 kg | 527 kg | 464 kg | 507 kg |
+  | At 6 m/s: speed, swing | 0.39 m/s, 0.85 m | 0.36 m/s, 0.85 m | 0.41 m/s, 0.69 m | 0.38 m/s, 0.68 m |
+  | At 8 m/s: speed, swing | 0.53 m/s, 1.13 m | 0.48 m/s, 1.13 m | 0.55 m/s, 0.92 m | 0.50 m/s, 0.91 m |
+
+  These are the slow swing that is left once the first shock has run along
+  the stem. The shock itself is sharper, and is not worked. A lighter animal
+  landing at 6 m/s on the tall stem, with one person there, swings the hold
+  0.28 m if it is 15 kg, 0.09 m if it is 5 kg and 0.02 m if it is 1 kg.
+- **The measure.** The first draft took it as *"ten to twenty seconds
+  (proposed)"*, from periods it called lower bounds. On the stems above, one
+  swing with a person aboard is 10.5 to 13.5 s. The measure is taken as
+  **about ten to fourteen seconds** (proposed), longer in a tall stand than
+  in a short one, which is the difference *More than one language* turns on.
+  A second person lengthens a swing by about a second, or 9 per cent.
+- **The air** (proposed). Pressure 0.30 of Earth's sea level and an oxygen
+  share of 0.30 give an oxygen pressure of 0.09 atmospheres. Earth's at sea
+  level is 0.2095. The ratio is 0.430. In Earth's standard atmosphere the
+  pressure is p/p₀ = (1 − 2.2558 × 10⁻⁵ h)^5.2559, which reaches 0.430 at
+  h = 6,580 m.
+- **Flight and wind** (derived, and rough). Lift and wind force both go as
+  air density × speed². At a like temperature and a like mix of gases,
+  density goes as pressure, so it is 0.30 of Earth's. Weight is 0.596 of
+  Earth's. Lift over weight, for the same wing at the same speed, is
+  0.30 / 0.596 = 0.50 of its value on Earth. The temperature and the rest of
+  the mix are not established, so this is good to a few tenths and no better.
+- **The reference case: a stem half a metre thick throughout** (the first
+  draft's; checked on Opus). For a uniform solid column under its own weight,
+  the greatest height is (7.837 EI / (ρgA))^(1/3), and I/A = r²/4 for a round
+  section. With E = 10 GPa and ρ = 600 kg/m³, a stem of radius 0.25 m could
+  stand 59 m on Earth and 70 m here. The ratio is (9.807/5.84)^(1/3) = 1.19.
+  At equal height the radius goes as √g, so it is 0.77 of Earth's. Both
+  ratios hold for a stem of any shape, since they come from scaling g alone.
+  The first bending frequency of the same column, its own weight left out, is
   (1.8751² / 2π) × (r/2) × √(E/ρ) / H². At H = 45 m that is 0.141 Hz, a
-  period of 7.1 s. At H = 60 m it is 0.079 Hz, a period of 12.6 s. The
-  formula ignores the stem's own weight, which slows a stem that is near its
-  greatest height, and the 60 m stem is at 85 per cent of its 70 m. So these
-  periods are lower bounds. A crown and a body at the top slow it further,
-  and by how much is not worked here. The measure is taken as ten to twenty
-  seconds (proposed).
-- **Not worked:** the air's pressure and composition, the terminal speed of
-  a falling body, the light under the crowns, and anything about the star or
-  the orbit. None is given as a number above.
+  period of 7.1 s. At H = 60 m it is 0.079 Hz, a period of 12.6 s. The first
+  draft called these lower bounds, and they were: with the stem's own weight
+  counted, the script gives 8.2 s and 20.4 s.
+- **The route not taken: a stem 0.16 m thick from foot to crown.** By the
+  same column formula, with r = 0.08 m, it could stand
+  (7.837 × 10¹⁰ × 0.0016 / (600 × 5.84))^(1/3) = 33.0 m bare. At 22 m, with a
+  40 kg crown and people at the top, the script gives a period of 8.9 s with
+  the crown alone, 12.6 s with one person and 18.3 s with two, and gravity
+  factors of 2.30, 1.69 and 1.33. A landing at 6 m/s swings its top 2.6 to
+  2.9 m. A hand formula agrees with those periods to within 3 per cent:
+  f = f₀ × √(mₑ / (mₑ + M)) × √(1 − (H/H_c)³ − Mg/P_E), where f₀ is the
+  frequency formula above, mₑ = 0.2427 × the stem's mass (265 kg), M is the
+  mass at the top, H_c = 33.0 m and P_E = π²EI / (4H²) = 1,640 N.
+- **Not worked:** what the rest of the air is made of, how readily a stand
+  burns at that pressure, the terminal speed of a falling body, the first
+  shock of a landing, the light under the crowns, the wind that would break a
+  stand, and anything about the star or the orbit. None is given as a number
+  above.
 
 ### What this section does not say
 
-Reproduction, the young, lifespan and how a life ends; gender, kinship and
-any pronoun system; what they eat; what the air is made of; the star, the
+Reproduction, the young beyond their weight, lifespan and how a life ends;
+gender, kinship and any pronoun system; what they eat beyond the crowns'
+stores (choice W3); what the rest of the air is made of; the star, the
 orbit, the day and the year; where the world is and
 how it is reached; whether they build machines, travel in space or belong to
 the Federation; their polity, their devotions and their dress; when contact
@@ -6518,14 +6857,28 @@ to any shut mystery. The cosmology is untouched.
 
 ### Where this goes
 
-He ruled on 15 December 2026, and nothing is written to `src/` yet. The Ossiri
+He ruled on 15 December 2026, and nothing is written to `src/`. The Ossiri
 are not added to *Living with other life*, *Minds they make* or *In the Corps*,
-which gather peoples already on pages. The image study of Plan B was run the same
-day (*The image study of Plan B*, above) and leaves one choice open. Owed, in
-order: whatever he chooses there (Opus), then a planet page, which also settles
-how thick a held stem is
-(Fable, figures checked on Opus) and a lore page for the people (Fable), then the
-first-contact treatment (Fable). A mind note, an entry in `ecology-design.md`
-and a line under question 1 of `language-design.md` follow the planet page.
-The contact itself starts as a season treatment with its own numbered
-choices.
+which gather peoples already on pages.
+
+**Done since the ruling, in order.** The image study of Plan B (Opus), and his
+ruling on it, that the prow is kept (*Round 5*, above). The world settled as
+far as the body, the manners and a season need it, with how thick a held stem
+is (Fable; the reworked figures await Opus's check). The entry in
+`ecology-design.md` (*Lentane*) and the mind note in `mind-design.md` (*The
+Ossiri, answered as far as the design goes*). And the two lore pages, a
+planet page and a people's page, drafted and **held** in
+`ossiri-pages-draft.md`.
+
+**The pages are held, not published.** By choice 5 (a) the Ossiri are not yet
+met when their season opens. A public page now would tell a reader of them
+before the story does. When the pages go live is a choice for the
+first-contact treatment.
+
+**Owed, in order.** Opus's check of the reworked figures. His answers to W1,
+W2 and W3. The first-contact treatment (Fable), which starts as a season
+treatment with its own numbered choices and settles when the pages go live.
+A first portrait, from a prompt that is Opus's to write, which mends what the
+narrow pass left. And a line under question 1 of `language-design.md`, which
+the first *Where this goes* listed and which is still owed: it was not
+written with the world.

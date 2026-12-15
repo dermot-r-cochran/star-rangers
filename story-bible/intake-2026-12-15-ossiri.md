@@ -4,7 +4,7 @@ The choices raised here, and the ruling on them, are indexed in `open-questions.
 
 **What this is.** One of the fourteen character seeds accepted on 8 December 2026 is a people, the Ossiri. Their world (as far as the body needs it), their body, their language and their customs are now designed, in the story bible only, as a proposal, and he ruled on it the same day. The design is a new section at the end of `species-design.md`, *The Ossiri, of Lentane*. It follows that file's practice for a people not yet ruled: a section marked *proposed*, with the choices gathered at its end (the Clivari, 10 December 2026; the Verdani options, 19 November 2026). Nothing under `src/` changes. No image was generated and no image prompt was written: prompts are Opus's. Drafted by Fable; Opus recomputed the main figures (*Checks*, below; `CLAUDE.md`, *Which model does which work*).
 
-**Status.** RULED 15 December 2026, all six choices as recommended. The body is Plan B, not yet tested by any image. Nothing is on a page under `src/`.
+**Status.** RULED 15 December 2026, all six choices as recommended. The body is Plan B. It was tested in pictures the same day, and he then kept the prow as ruled (*The prow ruling*, below). Later that day the world was settled as far as the body needs it, and two lore pages were drafted and held. Three choices from that are open and his (*Open for him*, at the end). Nothing is on a page under `src/`.
 
 ## The ruling
 
@@ -25,9 +25,19 @@ The alternatives offered are listed under *The choices, and what was ruled*. The
 
 **What he was not shown.** Of choice 6 he was shown only *they* by default, the knotted-cord records and humans as *the Unannounced*. He was not shown the one-swing measure, the eye without a reflecting layer, or size and colour being left to the image sheet. Those three are settled as drafted under his *"all six"*, and stay his to amend.
 
-**The image study was run later on 15 December 2026** (Opus). Twelve frames from words, none passed. He then chose one more round from a Blender blockout, as recommended (`origin: accepted`), verbatim *"Yes, all three"*, to a question whose other two parts are not about the Ossiri. The alternatives were an amended prow, or letting a near likeness pass. That round gave four frames and one narrow pass. The results, and the one choice still open, are in `species-design.md`, *The image study of Plan B*.
+**The image study was run later on 15 December 2026** (Opus). Twelve frames from words, none passed. He then chose one more round from a Blender blockout, as recommended (`origin: accepted`), verbatim *"Yes, all three"*, to a question whose other two parts are not about the Ossiri. The alternatives were an amended prow, or letting a near likeness pass. That round gave four frames and one narrow pass. The results are in `species-design.md`, *The image study of Plan B*. The one choice that round left is ruled under *The prow ruling*, below.
 
 **Owed, in order, as it stood at the ruling:** the image study of Plan B (Opus); a planet page and a lore page (Fable); the first-contact treatment (Fable), which opens with its own numbered choices.
+
+## The prow ruling (15 December 2026, later the same day)
+
+**origin: accepted.** In the desktop session he was shown round 5's best frame (*b*, take 1) and the contact sheet, with the frame's faults listed, and was asked *"does the Ossiri body pass for you as it is?"* He answered, verbatim:
+
+> Yes, keep it
+
+This answers the one choice the image study left open: is that frame far enough from an Earth animal? The ruling is **(a), keep the prow as ruled**. The alternatives offered, and not taken, were (b) a wider, straighter front with an eye at each corner; (c) the eyes set back a hand's length behind the tip; and (d) a prow of two low lobes with an eye on each. All three are kept in `species-design.md`, *Round 5, from a blockout*, with what each would cost.
+
+**What the ruling does not do.** It is on the prow and the body. It files no frame, and it approves no colour. The faults listed for that frame (the gaze, the blotched back, the view of the coil, the cord tied to the stem) are still for the first portrait to mend, and the dusky russet-plum is still proposed.
 
 ## His direction
 
@@ -95,3 +105,31 @@ By point 3 of the reading in `intake-2026-12-15-new-material.md`:
 - `story-bible/species-design.md`, the new last section.
 - `story-bible/open-questions.md`, a new section, RULED, and a pointer in the seed's own section.
 - `changelog.d/2026-12-15-ossiri-design.md`.
+- Later the same day, for the prow ruling, the world and the held pages: `story-bible/species-design.md` (the same section, revised in place); `story-bible/ecology-design.md`, *Lentane*; `story-bible/mind-design.md`, *The Ossiri, answered as far as the design goes*; `story-bible/ossiri-pages-draft.md`; `scripts/lentane-stem.py`; `story-bible/open-questions.md`; and `changelog.d/2026-12-15-ossiri-pages-held.md`.
+
+## The world as far as the body needs it, and two pages held (15 December 2026, later the same day)
+
+**origin: extension.** Drafted on Fable after the prow ruling. It extends the ruled design under the rules that design already names: `species-design.md`'s method (the world first, the Ilenne pattern), `ecology-design.md`'s method (from the energy source outward, and the attractor rule for names), the questions of `mind-design.md`, and `intake-2026-12-15-new-material.md` (new material contradicts nothing). He has not ruled on any detail of it. Nothing is written to `src/`. No image was made and no prompt was written.
+
+**What was owed, and what was done.**
+
+1. **How thick a held stem is.** The line is at most 1.35 m, and it cannot turn round the half-metre stem the first draft used. The body is kept exactly as ruled, and the world is what moved: **a stem tapers, and a person holds it high, where it is thin.** A stem is held, with a free end to speak with, where it is about 0.16 m thick or less, which is the stem the round 5 blockout built and he kept. It is held for work up to about 0.20 m, and the line closes round at most about 0.28 m. The stems are 45 to 60 m tall, four to five tenths of a metre at the foot and 0.12 m under the crown, so the people live in a layer about a dozen metres deep under the crowns. With its crown and one person a stem swings once in 10.5 to 13.5 seconds, and a second person adds about a second. The working is in `species-design.md`, *Figures*, and `scripts/lentane-stem.py` prints it.
+2. **Lentane as a planet,** only as far as the body, the manners and a season need: the taper; thin air with oxygen a large share of it, which is why a human needs a mask and an oxygen feed and why fire is the stand's one disaster; calm, since a wind on the crowns moves the stems; and what lives there, in `ecology-design.md`, *Lentane*. The star, the orbit, the day, the year and where the world is are still not established.
+3. **The mind note,** in `mind-design.md`, *The Ossiri, answered as far as the design goes*: the design's answers set against the seven questions, with one thing the figures add, that the young are too light to throw a stem.
+4. **Two lore pages, drafted and held,** in `ossiri-pages-draft.md`: a planet page and a people's page, in the form the published pages use, written as the Archive would after first contact. They are **not published**. His ruling 5 (a) is that the Ossiri are not yet met when their season opens, so a public page now would tell a reader of them before the story does. When they go live is a choice for the first-contact treatment. Contact details are marked in the drafts as gaps for the season to fill.
+
+**What changed in the design, and what did not.** Changed: the stem (uniform and half a metre thick, now tapering); the measure's working figure (*"ten to twenty seconds"*, now about ten to fourteen); the size of a thrown stem's swing (an illustrative 3 m, now a worked 1 m); and one sentence that was wrong, that the stems are more slender *"than anything Earth grows"*. Added: the air, the calm, the ecology, two names. Unchanged: the body, the six rulings, the stand's height, the leaps, the showing, the language and the manners.
+
+**Checks.** The stem figures were worked on Fable and are **not yet checked on Opus**. The script's method agrees with four closed forms to better than 0.5 per cent (`--selftest`). An independent finite-element model, run once in the session and not kept, gave the same periods and margins to within 1 per cent. The pull request is left open for Opus's check.
+
+**Still owed:** a line under question 1 of `language-design.md`, which the design listed and which was not written here.
+
+## Open for him: three choices from the world's settling
+
+**origin: recommendation.** Set out in full, with what each option costs, in `species-design.md`, *Numbered choices from the world's settling*. The drafts take the recommended answer to each.
+
+- **W1. How the stand fits the ruled body.** (a) The stem tapers and is held high; (b) thin stems all the way down, about 0.16 m thick and 22 m tall; (c) a longer line, which changes the ruled body. **Recommended: (a).** *Basis:* it keeps the body and the stand's height, the measure hardly changes when someone arrives, and a second body throws a stem without folding it.
+- **W2. The two names that would go on a page.** (a) *Swaystem* and *crown-shed* as drafted; (b) names of his own; (c) no names. **Recommended: (a).** *Basis:* plain compounds of function in the Archive's register, found nowhere else in the record.
+- **W3. What an Ossiri eats.** (a) Crown-feeders, who catch nothing; (b) crown-feeders that also take small animals; (c) unsaid on the pages. **Recommended: (a).** *Basis:* the design already has the likeness come *"from the leap and not from the hunt"*.
+
+Everything else in the settling is routine design, settled on Fable as proposed and his to overrule. Three points he may want to know of: the air is now given (thin, with oxygen a large share); the people's page uses the word *feline* once, as the first surveyor's word, by the taxonomy page's rule; and a second person on a stem slows its swing by about a tenth.
