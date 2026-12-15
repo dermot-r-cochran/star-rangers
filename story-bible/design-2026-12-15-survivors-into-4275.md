@@ -2,21 +2,23 @@
 
 **Status.** PROPOSED by Fable on 15 December 2026. OPEN: he has ruled on none of it. **Nothing here is canon until he rules, and nothing here is settled by merging this file.** It lays the one point still open under point 3 of `intake-2026-12-11-new-metacycle-4275.md`: who survives, person by person, and which further peoples count as long-lived. Story bible only: no page under `src/` changes, no first-cycle page learns of 4275, and the second cycle stays unpublished until a first season is planned. Indexed in `open-questions.md`, *A new story thread and metacycle, starting around 4275 UCSD*.
 
-**What changed, and what did not.** The timeline design said that *"Who survives is not laid as options. It is his, person by person, when a chapter needs one"* (`design-2026-12-14-timeline-2900-to-4275.md:131`). On 15 December 2026 he authorised starting this design now, by his *"All as recommended"* in a decisions sweep. That word reached this session as relayed by the session that commissioned the design; the ballot it answered was not read here. It changes the timing only. Every choice below is still his, and *leave it unsaid until a chapter needs it* is offered wherever it is the honest answer.
+**What changed, and what did not.** The timeline design said that *"Who survives is not laid as options. It is his, person by person, when a chapter needs one"* (`design-2026-12-14-timeline-2900-to-4275.md:131`). On 15 December 2026 he authorised starting this design now, by his *"All as recommended"* on a rounds report. That word reached this session as relayed by the session that commissioned the design; the report it answered was not read here. It changes the timing only. Every choice below is still his, and *leave it unsaid until a chapter needs it* is offered wherever it is the honest answer.
 
 **Not reopened.** Rulings 1, 2 and 4 of the 4275 intake. His 14 December addendum there. The ruled timeline of the gap, including *testimony, not authority*. The ruled longevity design, including that the human treatment is never given to Krenyi. His four rulings of 15 December 2026: Syra and Toval, a mentorship only (#2839); some Krenyi are plural (#2840); Tobble's universe in the Fifth Millennium (#2841); Tobble still presides (#2842).
 
 **Left alone, on purpose.** The treatment's mechanism, people already past 30 when it began, how a third treatment was known to be dangerous, and who consents for a person who cannot (`intake-2026-12-11-fifth-millennium-longevity.md:138`). Whether any institution or polity of the first cycle still stands, what became of Earth, any dated event from 2838 to 4000, what any voyage found, and how speech changed (4275 intake, `:107`). The Tessellate, who arrive in the Fifth Millennium and are not of the first cycle.
 
-## His words (`origin: his`)
+## His words
 
-14 December 2026, verbatim, from the 4275 intake (`:61`):
+14 December 2026, verbatim, from the 4275 intake (`:61`; `origin: his`):
 
 > The Krenyi of the 29th Century might well still be around in the Fifth Millennium, as would some of the more long-lived non-human peoples
 
-15 December 2026, verbatim, from the intakes of that day:
+15 December 2026, verbatim, from the 4275 intake (`:142`; `origin: his`):
 
 > Tobble still presides as founder in the Fifth Millennium
+
+15 December 2026, verbatim, each his choice among three options put to him and recorded with them in its own intake (`origin: accepted`; `intake-2026-12-15-syra-toval-mentorship.md`, where he took (A) and (B) and (C) were not taken, and `intake-2026-12-15-krenyi-plural-systems.md`, where he took (B) and (A) and (C) were not taken):
 
 > Leave it as it is, mentorship only
 
@@ -66,10 +68,10 @@ Read at `origin/main` d74f596f. Quoted, not paraphrased. Line numbers are from t
 Seven constraints, each compelled by a line above. None places a person.
 
 1. **What *survives* means here.** A person of the first cycle *survives into 4275* if that person is alive in a body in the first universe-membrane in about 4275 UCSD. What the record's persistence vocabulary says of a mind after its carrier ends is not touched.
-2. **No human of the first cycle survives** (R3). This is ruled, by the span in which *"no human remembers the first cycle"*. It covers every human character page, and every member of a human plural system whose carrier is a human body in the first membrane. It dates no death and describes none. One human case sits at its edge and is laid as Choice 12.
+2. **No human of the first cycle survives** (R3). This is entailed by the ruled span in which *"no human remembers the first cycle"*, as a class: it names no one, dates no death and describes none. The same follows for a member of a plural system so far as that member's only carrier is a human body in the first membrane (R10: the capacities are the carrier's); this read did not open each such member's page, and it names none. The span was reckoned from an ordinary human life, so one case it never weighed sits at its edge and is laid as Choice 12.
 3. **Tobble is fixed, and he is not a survivor in this sense** (R12). He presides in his own universe, which no UCSD year dates. The same holds for the members who went out there. Nothing about them is laid as a choice, and *"whether anyone meets him"* stays open exactly as the intake records it.
 4. **A Levril or a Celestial is not a survivor either** (R13). The question whether a time-bound person has lasted 1,449 years does not arise for a rank of the Cascade. Whether a named Levril is met in the second cycle is a chapter's, and no option is laid.
-5. **A ruling has three possible states, and each has a cost.** A named person may be ruled **alive** in 4275, ruled **not alive**, or left **unsaid**. *Alive* costs the first cycle something: its seasons may still be set in 2838 to 2900 (R4), and no such season could then lose that person. *Not alive* costs more. A Mnemari dies only by event (R6), so a dead Mnemari implies an accident or an act of violence. A Krenyi who has died of age implies a ceiling the record does not state (R5). A named death is also a dated event of the kind the timeline left to him. *Unsaid* costs nothing and can be ruled later.
+5. **A ruling has three possible states, and each has a cost.** A named person may be ruled **alive** in 4275, ruled **not alive**, or left **unsaid**. *Alive* costs the first cycle something: its seasons may still be set in 2838 to 2900 (R4), and no such season could then lose that person. *Not alive* costs more. A Mnemari dies only by an event, which is injury, disease, accident or violence (R6), so a Mnemari who is not alive in 4275 was lost to one of those. A Krenyi who has died of age implies a ceiling the record does not state (R5). A named death is also a dated event of the kind the timeline left to him. *Unsaid* costs nothing and can be ruled later.
 6. **Whoever survives carries testimony, not authority, and answers no shut mystery** (R2). No option below lets a survivor settle the Krenyi origin, Elvira's origin, or anything else the record holds shut.
 7. **A member of another people in a Krenyi carrier lasts as the carrier lasts** (R10; `origin: extension` of an extension, so it is named here for him to overrule). No one is named, and no such system is placed in 4275.
 
@@ -155,7 +157,7 @@ One choice, answered for each of the two.
 - **Ulessa.** A Mnemari treaty-witness, requested *"for a little over two centuries"*; status *Active*; born *"in a year the record does not hold"* (`src/characters/ulessa.md:16`, `:22`). Her page holds one question open on purpose: whether and when she takes the Setting-Down. *"She has given no notice of it"*, and *"the record does not know whether she would take it"* (`:45`).
 - **Osune.** A Mnemari *"past her eleventh century"*, *"Retired — Set Down, in a Held Role on Ilenne"*, sitting as a witness of last resort (`src/characters/osune.md:7`, `:12`). The age is *"the census's figure and not hers"* (`:37`). In 4275 she would be past about 2,450.
 
-**Two derived notes.** A Mnemari does not age, so Osune is no less likely than a young Mnemari to see 4275 (R6). And a Mnemari who is not alive in 4275 died by an event, so ruling either of them dead is ruling an accident or an act of violence into the span. The first is a named loss, which the ruled timeline leaves to him (4275 intake, `:102`). The second would be an exception to the peaceable present (R16).
+**Two derived notes.** A Mnemari does not age, so Osune is no less likely than a young Mnemari to see 4275 (R6). And a Mnemari who is not alive in 4275 died by an event: injury, disease, accident or violence. So ruling either of them not alive is ruling a named loss into the span, and the ruled timeline leaves every named loss to him (4275 intake, `:102`).
 
 - **Recommended for both: (d) unsaid.** Basis: Ulessa's page holds her Setting-Down open on purpose, and an Ulessa met in 4275 would have to be shown having taken it or not. Osune's survival would more than double the first cycle's census record, which the biology allows and which is his to choose. Choice 7 (a) already gives the second cycle its Mnemari without naming one.
 - (a) Alive, not placed, for either. (b) Alive and placed. (c) Not alive in 4275: his alone, for the reason above.
@@ -172,11 +174,13 @@ One choice, answered for each of the two.
 - (b) The Cerebraun are counted, with a lifespan he gives, and Sohrel is ruled on then.
 - (c) The Cerebraun live some centuries and no more, so the people is long-lived by the human measure and no Cerebraun of 2826 reaches 4275.
 
+The other Cerebraun with character pages (Essaran, Tavesh and Vaurel) were not read for this design. They fall under whatever is ruled here and, until then, under Choice 1.
+
 ## Choice 10. Any other people
 
 **What the record fixes.** R9. No other people has a stated long life, and for some the record says the opposite.
 
-- **(a) Recommended: no further people is counted by this design.** The list stands at what the record states: the Krenyi, by his word, and the Mnemari, by Choice 7. Any further people is counted when a page that needs one gives it a lifespan, and each is his to rule. Basis: R9, and the timeline design's line that counting a further people *"needs a lifespan the record does not yet hold, which is new canon and waits for a page that needs it"* (`design-2026-12-14-timeline-2900-to-4275.md:124`).
+- **(a) Recommended: no further people is counted by this design.** The list stands at what the record states: the Krenyi, by his word, and the Mnemari, by Choice 7. Any further people is counted when a page that needs one gives it a lifespan, and each is his to rule. Basis: R9; the ruled longevity line *"Other peoples' lifespans remain their own"* (`intake-2026-12-11-fifth-millennium-longevity.md:133`); and the timeline design's line that counting a further people *"needs a lifespan the record does not yet hold, which is new canon and waits for a page that needs it"* (`design-2026-12-14-timeline-2900-to-4275.md:124`).
 - (b) He names a further people now.
 - (c) His plural is read as met by the Krenyi and the Mnemari together, and the list is closed.
 
@@ -196,9 +200,11 @@ Living things that are not persons, such as the dryadic trees, are not counted u
 
 **What the record fixes.** *"Human (cyber-revenant)"*, *"continuously self-maintaining since 2631 UCSD"*, status *"Contained — Survey Corps custody, jurisdiction formally disputed"* (`src/characters/ilse-korvain.md:5`, `:7`, `:11`). She *"has been dead, by any ordinary clinical standard"* for longer than the Imperium lasted (`:16`). The four confirmed cases are each *"a survival of the Imperium's own permissiveness, and none could begin today"* (`src/lore/the-unbroken-command.md:28`). By 2826 she has lasted about 195 years; 4275 would make it 1,644. She is an individual and not a people, so she bears on Choice 10 not at all.
 
-- **(a) Recommended: the ruled span is read as covering her.** *"no human remembers the first cycle"* (R3) is read plainly, so she is not alive in 4275. Nothing is said of how or when her case ended, which is the first cycle's to tell. Basis: R3, and R7: a preservation that held one person for sixteen centuries would sit close to the immortality the record refuses. This is the one named non-survival this design recommends. It is a reading of a sentence he has already ruled, and it is his to overrule.
-- (b) She is a marked exception and persists. This needs his amendment of the ruled sentence in R3, and it is his alone.
-- (c) Unsaid.
+**Why it is laid at all.** The ruled span says *"no human remembers the first cycle"* (R3), and her species line begins *Human*. But the span was reckoned from an ordinary human life, and the design it came from says of itself that it *"places no named character of the first cycle alive or dead, and dates no one's death"* (`design-2026-12-14-timeline-2900-to-4275.md:151`). So that sentence never weighed her, and reading it against her now would be a new ruling about a named person.
+
+- **(a) Recommended: unsaid.** She is not placed alive or not alive in 4275. Her case is live in the first cycle, in custody with the jurisdiction disputed, and how it ends is the first cycle's to tell. Basis: constraint 5, and the timeline design's own line at `:151`.
+- (b) The ruled span is read as covering her, so she is not alive in 4275, with nothing said of how or when. It is the plain reading of R3, and it is a named non-survival, so it is his.
+- (c) She is a marked exception and persists. This needs his amendment of the ruled sentence in R3, and a preservation that holds one person for sixteen centuries is a long way past anything her people's page records. It is his alone.
 
 ## Seams noticed, not fixed
 
@@ -217,7 +223,7 @@ No name, term or Union Irish form is coined. The phrasings below are Fable's and
 
 ## What this design does not do
 
-- It places no person alive or dead. Its two positive recommendations, Toval and Syra, are *alive, not placed*, and they are recommendations only.
+- It places no person alive or dead. Its only recommendations that would place a named person are Toval and Syra, *alive, not placed*, and they are recommendations only. It recommends no named non-survival.
 - It gives no people a lifespan, sets no Krenyi ceiling, and describes no body.
 - It dates no death and designs no loss.
 - It opens no shut mystery: not the Krenyi origin, not Elvira's, not the *Patience First* terminus, and not what any Levril taught anyone.
