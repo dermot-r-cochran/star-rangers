@@ -748,8 +748,8 @@ build. Whether any Ossiri ever serves is **not established**.
 
 Derived, from the figures. A landing by a body of 45 kg swings the hold
 about 0.85 m either way. One of 15 kg swings it 0.28 m, and one of 5 kg
-0.09 m. A young person cannot throw anyone, so a young person's haste harms
-nobody, and the design's *"They can hurry, the young often do"* has a root
+0.09 m. A young person cannot move a stem far, so a young person's haste
+harms nobody, and the design's *"They can hurry, the young often do"* has a root
 in the world. Growing up is growing into a weight that moves other people's
 ground, and the showing is what is learned as that weight arrives. This is
 why the design can say that human quickness *"reads as the manner of the

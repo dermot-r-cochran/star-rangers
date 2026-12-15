@@ -7,7 +7,7 @@ LOCAL AUTHORING TOOL - not part of the build, not run by `npm test`, not
 touched by CI, never a gate. Standard library only.
 
     python scripts/lentane-stem.py            # the figures of record
-    python scripts/lentane-stem.py --selftest # the method against four closed forms
+    python scripts/lentane-stem.py --selftest # the method against four closed forms and a tip-mass formula
 
 What it works out, for a stem that tapers evenly from its foot to the base of
 its crown, standing in Lentane's gravity:
@@ -34,7 +34,9 @@ so each is zero with zero slope at the foot. With y = sum a_k phi_k:
              the stem stands while f > 1
 
 A Ritz frequency is an upper bound, so a period printed here is at most a
-shade short. The self-test shows the size of that: under 0.1 per cent.
+shade short. The self-test shows the size of that: under 0.1 per cent on the
+four closed forms. Its fifth check, a tip mass on a uniform stem, differs by
+0.2 per cent because the formula it is compared with is itself approximate.
 """
 import math
 import sys
@@ -279,6 +281,26 @@ def stem_report(name, d_foot, d_top, h, crown):
                   f"the hold moves at {v:.2f} m/s and swings {amp:.2f} m either way")
 
 
+def on_earth():
+    print("\nThe tall stem on Earth (g = 9.807), with its 100 kg crown")
+    hold = Stem(0.50, 0.12, 60.0).height_at(0.16)
+    for label, s in (("as it is", Stem(0.50, 0.12, 60.0, [(100.0, 60.0)], g=G_EARTH)),
+                     ("as it is, with two persons", Stem(0.50, 0.12, 60.0, [(100.0, 60.0), (2 * BODY, hold)], g=G_EARTH)),
+                     ("1.2 times as thick", Stem(0.60, 0.144, 60.0, [(100.0, 60.0)], g=G_EARTH)),
+                     ("50 m tall", Stem(0.50, 0.12, 50.0, [(100.0, 50.0)], g=G_EARTH))):
+        print(f"   {label:28s} gravity factor {s.gravity_factor():.2f}")
+
+
+def after_a_landing():
+    print("\nAfter a landing: the slow swing's greatest acceleration, and a leap from the moving hold")
+    for name, t, swing in (("tall, 6 m/s", 13.5, 0.85), ("short, 8 m/s", 10.5, 0.92)):
+        a = swing * (2 * math.pi / t) ** 2
+        print(f"   {name}: {swing:.2f} m in {t} s gives {a:.2f} m/s^2, {100 * a / G_LENTANE:.0f} per cent of gravity")
+    for v, aloft in ((0.39, 1.45), (0.55, 1.94)):
+        print(f"   a leap from a hold moving at {v:.2f} m/s, {aloft:.2f} s aloft, lands {v * aloft:.2f} m off")
+    print(f"   the stem where it is 0.16 m thick: {RHO_STEM * math.pi * 0.08 ** 2:.1f} kg in each metre")
+
+
 def light_landings():
     print("\nWho is heavy enough to throw a stem: a landing at 6 m/s on the tall stem, one person already there")
     hold = Stem(0.50, 0.12, 60.0).height_at(0.16)
@@ -324,6 +346,8 @@ def main():
     stem_report("The tall stem", 0.50, 0.12, 60.0, 100.0)
     stem_report("The short stem", 0.40, 0.12, 45.0, 100.0)
     light_landings()
+    after_a_landing()
+    on_earth()
     route_not_taken()
     uniform_reference()
 

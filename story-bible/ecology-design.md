@@ -2579,7 +2579,7 @@ not published (`ossiri-pages-draft.md`).
   a 45 kg feeder would need the feeders of a whole region. None is proposed,
   and the design's *"Nothing here hunts from cover"* is kept. Smaller
   hunters of the stand's small life are **not established**.
-- **Only the heavy can throw a stem** (derived, from the figures). A landing
+- **Only the heavy can move a stem** (derived, from the figures). A landing
   by a body of 45 kg swings the hold about 0.85 m either way. One of 15 kg
   swings it 0.28 m, one of 5 kg 0.09 m, and one of 1 kg 0.02 m. So the
   stand's small animals can be quick, and what the stand selects for in a
@@ -2610,8 +2610,9 @@ not published (`ossiri-pages-draft.md`).
 ### Proposed
 
 Two names, both plain compounds of function. One has been a working word
-since the design, and both are put to him as a choice (`species-design.md`,
-choice W2).
+since the design. Both are settled as proposed, under this file's own rule
+for a name it proposes, and are his to overrule (`species-design.md`,
+*Settled with the world*).
 
 - **Swaystem** (proposed, a working word since the design). The stand's one
   large producer.
@@ -2624,7 +2625,8 @@ choice W2).
   cannot swing free, and a stand a body could walk through on bridges would
   not have made the leap, or the showing. The only bridges in a stand are
   the cords its people string.
-- **The Ossiri are crown-feeders** (proposed; his choice W3). Their smaller
+- **The Ossiri are crown-feeders** (proposed; choice 7 in
+  `species-design.md`, which is open and his). Their smaller
   kin, if the record ever needs any, would be lighter crown-feeders that
   move without showing.
 

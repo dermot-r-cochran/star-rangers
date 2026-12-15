@@ -36,10 +36,14 @@ only what the design holds.
 **Before either page goes live.**
 
 1. The treatment settles when, and fills every `[HELD FOR THE SEASON]`.
-2. His answers to W1, W2 and W3 are applied (`species-design.md`, *Numbered
-   choices from the world's settling*). The drafts take the recommended
-   answer to each: a tapering stem held high, the names *swaystem* and
-   *crown-shed*, and a people that feeds on the crowns.
+2. His answer to choice 7, what an Ossiri eats, is applied
+   (`species-design.md`, *One further choice, his*). The drafts take the
+   recommended answer: a people that feeds on the crowns and catches
+   nothing. They also carry what was settled without asking him and is his
+   to overrule (*Settled with the world*, in the same section): the tapering
+   stem, the names *swaystem* and *crown-shed*, the air, and a body of
+   forty-five kilograms and nine tenths of a metre, which he has seen built
+   and has not ruled.
 3. Opus's check of the reworked stem figures has passed, since the planet
    page quotes them.
 4. `revealed_by` names the chapter that first shows each page's subject.
@@ -139,7 +143,7 @@ title: "Ossiri"
 category: "Species"
 tags: [ossiri, lentane, species, non-humanoid]   # HELD: add the polity tag, if any, when standing is settled
 description: "The people of Lentane: two long limbs and a coiling line, living in the dim under the crowns of tall bending stems, who show where they are going before they go and for whom the length of a held pose is part of the word."
-plain: "The Ossiri are the people of Lentane, a light world of tall, bending stems. An Ossiri has a deep body about as long as a human's leg, two long limbs that end in gripping pads, and no legs. Behind, the body goes on as one thick, strong line that coils round a stem and holds them up. Before an Ossiri moves, they take a pose that shows where they are going, and hold it for about ten seconds, so that nobody sharing the stem is thrown off. That habit grew into half of their language: the body says how a thing is meant, the voice says what it is about, and how long a pose is held is part of the word. So among the Ossiri it is rude to hurry. They are able to hurry. It is bad manners when they do."
+plain: "The Ossiri are the people of Lentane, a light world of tall, bending stems. An Ossiri has a deep body about as long as a human's leg, two long limbs that end in gripping pads, and no legs. Behind, the body goes on as one thick, strong line that coils round a stem and holds them up. Before an Ossiri moves, they take a pose that shows where they are going, and hold it for ten seconds or more, so that nobody sharing the stem is thrown off. That habit grew into half of their language: the body says how a thing is meant, the voice says what it is about, and how long a pose is held is part of the word. So among the Ossiri it is rude to hurry. They are able to hurry. It is bad manners when they do."
 known: specialist          # HELD: set at release
 known_note: "HELD FOR THE SEASON: who holds this knowledge, and through whom"
 era: recent
@@ -180,7 +184,7 @@ A showing is held for about one swing of the speaker's home stem, which is ten t
 
 Haste, among the Ossiri, is moving unshown, or cutting a showing short. It was once the thing most likely to kill a neighbour. It is now the thing a well-raised person does not do, in a room, across a table or in a sentence.
 
-None of this is slowness. The crossing itself is the fastest thing an Ossiri does. They can hurry, the young often do, being too light to throw anyone's stem, and some adults are known for it, as some humans are known for interrupting. Nothing in the body prevents it. It is a matter of how a person was raised.
+None of this is slowness. The crossing itself is the fastest thing an Ossiri does. They can hurry, the young often do, being too light to move anyone's stem far, and some adults are known for it, as some humans are known for interrupting. Nothing in the body prevents it. It is a matter of how a person was raised.
 
 ## Speech in Two Parts
 

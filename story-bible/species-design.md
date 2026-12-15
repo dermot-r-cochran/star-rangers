@@ -5689,8 +5689,9 @@ kept as ruled, his *"Yes, keep it"* (`origin: accepted`; *Round 5*, below).
 the manners and a season need it, and how thick a held stem is (*The world,
 written for the body*, revised in place, and *Figures*). A stem tapers, and a
 person holds the top dozen metres under its crown. The body is unchanged. The
-reworked figures are not yet checked on Opus. Three choices from the settling
-are his and open (*Numbered choices from the world's settling*). Two lore
+reworked figures are not yet checked on Opus. One choice from the settling is
+his and open, what an Ossiri eats (*One further choice, his*, below). The rest
+was settled as routine design and is listed for him to overrule. Two lore
 pages are drafted and held in `ossiri-pages-draft.md`.
 
 ### What the seed, the rulings and the pages force (derived)
@@ -5760,9 +5761,9 @@ below). The body is kept exactly as ruled. The world is what moved: a stem
 tapers, and a person holds it high, where it is thin. Points 2, 5, 6 and 8
 are changed and points 10 to 13 are new. The first draft's wording, and the
 two routes not taken, are kept at the end of this subsection. All of it is
-`origin: extension`, under the same rules as the rest of the section, and
-three choices from it are put to him (*Numbered choices from the world's
-settling*, below). The stem figures are worked in *Figures* and have not yet been
+`origin: extension`, under the same rules as the rest of the section. One
+choice from it is put to him, and the rest is listed for him to overrule
+(*One further choice, his* and *Settled with the world*, below). The stem figures are worked in *Figures* and have not yet been
 checked on Opus.
 
 1. **A light world** (proposed; figures at the end). About three tenths of
@@ -5776,9 +5777,10 @@ checked on Opus.
    foot and 0.12 m thick under the crown, and 45 m tall, 0.40 m at the foot
    and 0.12 m under the crown. Under light gravity a stem of the same
    proportions can stand about a fifth taller before it bows under its own
-   weight, or be about a quarter thinner at the same height. So a stem here
-   is more slender than the same stem could be on Earth, and it bends. The
-   working name for one is a *swaystem*, a plain compound in the Archive's
+   weight, or be about a quarter thinner at the same height. The stems here
+   take that allowance. On Earth the tall one would still stand, with
+   almost nothing in hand (*Figures*). They bend. The working name for one
+   is a *swaystem*, a plain compound in the Archive's
    register (`ecology-design.md`, the attractor rule). What pays for life is
    starlight, and the recycler is the stand's floor, where everything that
    falls ends up (`ecology-design.md`, the method, and its section
@@ -5812,11 +5814,18 @@ checked on Opus.
 8. **What kills a large animal there** (proposed, from 4 to 7). It is not the
    height itself. It is **the thrown stem**: being on a stem when another
    body lands on it without warning, or leaping to a stem that someone has
-   moved since it was judged. A landing sets the hold moving at about half a
-   metre a second, and the stem then swings about a metre either way. A metre
-   is about the length of a clasp-limb, so a stem that has moved since it was
-   judged is at the end of a reach, or past it. The fall that follows is long
-   enough to kill. From the hold of a 60 m stem, 54 m up, it lasts a little
+   moved since it was judged. The figures carry the second of these plainly.
+   A landing sets the hold moving at about half a metre a second, and the
+   stem then swings about a metre either way. A metre is about the length of
+   a clasp-limb, so a stem that has moved since it was judged is at the end
+   of a reach, or past it. A body that leaps from a hold moving at that
+   speed lands 0.6 to 1.0 m from where it aimed, which is the same miss from
+   the other end. The first of the two rests on the shock of the landing
+   itself, which is not worked. Where it is held the stem weighs about 12 kg
+   in each metre, and 45 kg arrives. The slow swing that follows the shock
+   would throw nobody: its acceleration is three to six per cent of
+   Lentane's gravity. The fall that follows a lost hold is long enough to
+   kill. From the hold of a 60 m stem, 54 m up, it lasts a little
    over four seconds and ends at 90 km/h. The body's answer shapes the whole
    people, and is the next section: **it shows before it moves, and it waits
    for the swing.**
@@ -5891,7 +5900,7 @@ checked on Opus.
       hold. The line's reach and the stand's larder agree, for two separate
       reasons.
     - *The Ossiri are crown-feeders.* They eat what the crowns make and
-      store. This is choice W3 below. A body of 45 kg needs many crowns, so
+      store. This is choice 7 below. A body of 45 kg needs many crowns, so
       the crossing between stems is the day's round. It is ordinary travel
       and not an expedition.
     - *Nothing hunts a grown person.* A stand feeds few hunters, and none
@@ -5969,7 +5978,7 @@ above).
   by four tenths and a second by as much again (9, 13 and 18 seconds), and
   the measure is ruled as *about one swing of the home stem*, so every
   arrival would change the unit of the language. And two persons with the
-  crown bring it within a third of bowing, where a second body should throw a
+  crown bring it within a third of bowing, where a second body should move a
   stem and not fold it.
 - *A longer line.* It would hold the half-metre stem as first drafted. It
   changes the ruled body, which he has now kept twice, so it is his alone
@@ -6620,48 +6629,13 @@ stem; (iii) humans are *the Unannounced*; (iv) the knotted cord as the
 record; (v) the slit eye with no reflecting layer; (vi) size and colour left
 to the image sheet.
 
-### Numbered choices from the world's settling, his (OPEN, 15 December 2026)
+### One further choice, his (OPEN, 15 December 2026): what an Ossiri eats
 
-Three, each put as `origin: recommendation`. Everything else in the settling
-is routine design, settled on Fable as proposed and his to overrule. The
-choices are lettered W so that they are not confused with the six above.
+Put as `origin: recommendation`. It is numbered 7, after the six above.
 
-**W1. How the stand fits the ruled body.** The line cannot turn round the
-half-metre stem of the first draft, and something had to give.
-
-- (a) *The stem tapers, and is held high* (as settled in *The world*, point
-  10). **Recommended.** *Basis:* it keeps the body he has kept twice and it
-  keeps the stand at 45 to 60 m; the swing hardly changes when someone
-  arrives, so the measure stays a steady unit; and a second body throws a
-  stem without folding it. *Cost:* the people live only in the top dozen
-  metres of a stand, with most of its height below them out of the line's
-  reach; and the figures need a short script, where the first draft's needed
-  one formula.
-- (b) *Thin stems all the way down:* about 0.16 m thick and about 22 m tall.
-  Every figure is then a formula, and a landing swings a stem nearly 3 m.
-  *Cost:* a stand a third as tall; a measure that lengthens by four tenths
-  whenever someone arrives; and a stem that two people bring near bowing.
-- (c) *A longer line,* to hold the half-metre stem as first drafted. *Cost:*
-  it changes the ruled body. It is listed because it is his alone, and it is
-  not proposed.
-
-**W2. The two names that would go on a page.** *Swaystem* has been a working
-word since the design, and *crown-shed*, for what the crowns drop to the
-floor, is new here. His ruling on names (choice 4) covered *Ossiri* and
-*Lentane* only, and a name on a published page is hard to take back.
-
-- (a) *Both as drafted.* **Recommended.** *Basis:* each is a plain compound of
-  what the thing does, in the Archive's register of *glasswood* and
-  *root-mat*, with no Earth animal or taxon in it; and neither appears
-  anywhere else in `src/` or `story-bible/` (searched on `origin/main`,
-  15 December 2026). *Crown-shed* replaced a first thought, *crownfall*,
-  which from memory is the title of several fantasy works and a game event;
-  that was not searched.
-- (b) *Names of his own.*
-- (c) *No names:* the pages say *the stems* and *what the crowns shed*.
-
-**W3. What an Ossiri eats.** The design left this unsaid on purpose. A planet
-page and a people's page written after contact would have to say it.
+**7. What an Ossiri eats.** The design left this unsaid on purpose. A planet
+page and a people's page written after contact would have to say it, and it
+bears on the one word of the seed a reader will hold on to.
 
 - (a) *Crown-feeders:* they eat what the crowns make and store, and nothing
   that has to be caught. **Recommended.** *Basis:* the design already has the
@@ -6676,6 +6650,52 @@ page and a people's page written after contact would have to say it.
 - (c) *Unsaid on the pages,* listed under what the record does not hold,
   until a chapter needs a meal. *Cost:* a gap the Archive could not
   plausibly have after contact.
+
+The drafts in `ossiri-pages-draft.md` take (a).
+
+### Settled with the world, and his to overrule (15 December 2026)
+
+None of these is put to him as a choice. Each was settled on Fable as
+routine design, `origin: extension`, and is listed so that he can see what
+was chosen.
+
+- **How the stand fits the ruled body: the stem tapers, and is held high**
+  (*The world*, point 10). The line cannot turn round the half-metre stem of
+  the first draft, and something had to give. *Basis:* it keeps the body he
+  has kept twice and it keeps the stand at 45 to 60 m; the swing hardly
+  changes when someone arrives, so the measure stays a steady unit; and a
+  second body moves a stem without folding it. *Cost:* the people live only
+  in the top dozen metres of a stand, with most of its height below them out
+  of the line's reach; and the figures need a short script, where the first
+  draft's needed one formula. *Not taken:* thin stems all the way down, about
+  0.16 m thick and 22 m tall, which makes the stand a third as tall, lets
+  every arrival lengthen the measure by four tenths, and lets two people
+  bring a stem near bowing. And a longer line, which would change the ruled
+  body: that is his alone and is not proposed.
+- **Two names: *swaystem* and *crown-shed*.** *Swaystem* has been a working
+  word since the design, and *crown-shed*, for what the crowns drop to the
+  floor, is new here. Both are plain compounds of what the thing does, in
+  the Archive's register of *glasswood* and *root-mat*, with no Earth animal
+  or taxon in them, which is the rule `ecology-design.md` sets for a name it
+  proposes. Neither appears anywhere else in `src/` or `story-bible/`
+  (searched on `origin/main`, 15 December 2026). *Crown-shed* replaced a
+  first thought, *crownfall*, which from memory is the title of several
+  fantasy works and a game event; that was not searched. His ruling on names
+  (choice 4) covered *Ossiri* and *Lentane* only, so both stay proposed until
+  a page carries them.
+- **The air is now given** (*The world*, point 11), where the design said it
+  was not established: thin, with oxygen a large share of it.
+- **The measure's working figure is narrower:** about ten to fourteen
+  seconds, where the first draft took ten to twenty. His choice 6 (ii), that
+  the measure is about one swing of the home stem, is untouched. Only the
+  seconds changed, and they were marked proposed.
+- **The figures lean on 45 kg and 0.9 m.** Choice 6 (vi) left size to the
+  image sheet. The round 5 blockout built the body at that size and he kept
+  the frame, but he has not ruled the numbers. The held drafts print them,
+  and a lighter or heavier body would move the landing figures in
+  proportion.
+- **The people's page uses *feline* once,** as the first surveyor's word, by
+  the taxonomy page's rule that a likeness is named with its observer.
 
 ### Figures (worked on Fable; the first set checked on Opus, 15 December 2026; the stem reworked the same day and not yet checked)
 
@@ -6767,9 +6787,12 @@ cone's 30.53 and 8.719. Each agrees to better than 0.5 per cent.
   factor* is the number by which gravity would have to be multiplied for the
   stem to bow under everything it carries. It stands while the factor is
   above 1. On Earth each factor is multiplied by 5.84/9.807 = 0.596, so the
-  tall stem with its crown would stand at 1.41 and with two persons at 1.17.
-  That is the sense in which the stem is more slender than it could be on
-  Earth.
+  tall stem with its crown would be at 1.41 and with two persons at 1.17. It
+  would stand on Earth, with almost nothing in hand. To have on Earth the
+  margin it has here with its crown, 2.36, it would need to be about a fifth
+  thicker throughout (the script gives 2.29 at 1.2 times the thickness) or
+  about a sixth shorter (2.26 at 50 m). That is what light gravity buys this
+  stem, and it is all that point 2 claims.
 
   *The method.* No closed form covers a tapered stem that carries its own
   weight, a crown and a person, so these come from a Rayleigh-Ritz
@@ -6795,7 +6818,22 @@ cone's 30.53 and 8.719. Each agrees to better than 0.5 per cent.
   | At 8 m/s: speed, swing | 0.53 m/s, 1.13 m | 0.48 m/s, 1.13 m | 0.55 m/s, 0.92 m | 0.50 m/s, 0.91 m |
 
   These are the slow swing that is left once the first shock has run along
-  the stem. The shock itself is sharper, and is not worked. A lighter animal
+  the stem. Three things follow from them, and one does not.
+  - *The swing would throw nobody.* Its greatest acceleration at the hold is
+    swing × (2π / period)². That is 0.85 × (2π / 13.5)² = 0.18 m/s² at the
+    least and 0.92 × (2π / 10.5)² = 0.33 m/s² at the most, or 3 to 6 per cent
+    of Lentane's gravity.
+  - *A leap to that stem can miss.* The hold is up to 0.85 to 1.13 m from
+    where it was judged, and a clasp-limb is 1.04 to 1.07 m long.
+  - *A leap from that stem can miss.* A body that takes off from a hold
+    moving at 0.39 to 0.55 m/s carries that speed for 1.45 to 1.94 s aloft,
+    and lands 0.57 to 1.07 m from where it aimed.
+  - *What it does to someone already aboard is the shock, and the shock is
+    not worked.* One hand figure says it is not small: where it is 0.16 m
+    thick the stem weighs ρπr² = 600 × π × 0.08² = 12 kg in each metre, and
+    45 kg arrives at 4.2 to 5.7 m/s across it.
+
+  A lighter animal
   landing at 6 m/s on the tall stem, with one person there, swings the hold
   0.28 m if it is 15 kg, 0.09 m if it is 5 kg and 0.02 m if it is 1 kg.
 - **The measure.** The first draft took it as *"ten to twenty seconds
@@ -6838,8 +6876,10 @@ cone's 30.53 and 8.719. Each agrees to better than 0.5 per cent.
   frequency formula above, mₑ = 0.2427 × the stem's mass (265 kg), M is the
   mass at the top, H_c = 33.0 m and P_E = π²EI / (4H²) = 1,640 N.
 - **Not worked:** what the rest of the air is made of, how readily a stand
-  burns at that pressure, the terminal speed of a falling body, the first
-  shock of a landing, the light under the crowns, the wind that would break a
+  burns at that pressure, how a human is brought down from one atmosphere to
+  three tenths of one, which needs a staged change and is left to the
+  treatment, the terminal speed of a falling body, the first shock of a
+  landing, the light under the crowns, the wind that would break a
   stand, and anything about the star or the orbit. None is given as a number
   above.
 
@@ -6847,7 +6887,7 @@ cone's 30.53 and 8.719. Each agrees to better than 0.5 per cent.
 
 Reproduction, the young beyond their weight, lifespan and how a life ends;
 gender, kinship and any pronoun system; what they eat beyond the crowns'
-stores (choice W3); what the rest of the air is made of; the star, the
+stores (choice 7); what the rest of the air is made of; the star, the
 orbit, the day and the year; where the world is and
 how it is reached; whether they build machines, travel in space or belong to
 the Federation; their polity, their devotions and their dress; when contact
@@ -6875,8 +6915,8 @@ met when their season opens. A public page now would tell a reader of them
 before the story does. When the pages go live is a choice for the
 first-contact treatment.
 
-**Owed, in order.** Opus's check of the reworked figures. His answers to W1,
-W2 and W3. The first-contact treatment (Fable), which starts as a season
+**Owed, in order.** Opus's check of the reworked figures. His answer to
+choice 7. The first-contact treatment (Fable), which starts as a season
 treatment with its own numbered choices and settles when the pages go live.
 A first portrait, from a prompt that is Opus's to write, which mends what the
 narrow pass left. And a line under question 1 of `language-design.md`, which
