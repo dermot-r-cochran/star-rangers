@@ -418,7 +418,8 @@ distinct histories, rather than five body plans with the same story attached.
   named cost, a failure mode they would name themselves.
 - **The Krenyi read as Vulcans or as High Elves.** Dermot, 17 October 2026,
   verbatim: *"Krenyi are very different from Vulcans or Tolkien's High
-  Elves"*. The two templates a reader brings to a calm, long-lived,
+  Elves"*. And on 15 December 2026, of their lifespan: *"No upper limit for
+  Krenyi unless it makes them seem like Tolkien Elves or mythical beings"*. The two templates a reader brings to a calm, long-lived,
   near-human people, and the record already refuses both point by point; the
   public pages keep the Archive's voice and name neither, so the refusal is
   written down here.
