@@ -1,0 +1,3 @@
+### Added
+
+- **The Ossiri designed, as options for Dermot** (`story-bible/species-design.md`, *The Ossiri, of Lentane*; `story-bible/intake-2026-12-15-ossiri.md`; `story-bible/open-questions.md`; 2026-12-15, Fable). The people seeded on 8 December (`origin: accepted`, at gist) get a world, three body options, a language and customs, at his direction of 15 December to add new material (`origin: his`). The design is `origin: extension`: a light world of tall pliant stems, where a move is shown before it is made, and haste is rude. Six numbered choices are open for him, the body among them, each `origin: recommendation`. Story bible only: nothing under `src/` changes, and no image or prompt was made. The figures are not yet checked on Opus.
