@@ -4,7 +4,7 @@ The choices raised here, and the ruling on them, are indexed in `open-questions.
 
 **What this is.** One of the fourteen character seeds accepted on 8 December 2026 is a people, the Ossiri. Their world (as far as the body needs it), their body, their language and their customs are now designed, in the story bible only, as a proposal, and he ruled on it the same day. The design is a new section at the end of `species-design.md`, *The Ossiri, of Lentane*. It follows that file's practice for a people not yet ruled: a section marked *proposed*, with the choices gathered at its end (the Clivari, 10 December 2026; the Verdani options, 19 November 2026). Nothing under `src/` changes. No image was generated and no image prompt was written: prompts are Opus's. Drafted by Fable; Opus recomputed the main figures (*Checks*, below; `CLAUDE.md`, *Which model does which work*).
 
-**Status.** RULED 15 December 2026, all six choices as recommended. The body is Plan B. It was tested in pictures the same day, and he then kept the prow as ruled (*The prow ruling*, below). Later that day the world was settled as far as the body needs it, and two lore pages were drafted and held. One choice from that is open and his (*Open for him*, near the end). Nothing is on a page under `src/`.
+**Status.** RULED 15 December 2026, all six choices as recommended. The body is Plan B. It was tested in pictures the same day, and he then kept the prow as ruled (*The prow ruling*, below). Later that day the world was settled as far as the body needs it, and two lore pages were drafted and held. One choice came from that, what an Ossiri eats, and he RULED it the same evening, (a) (*The food ruling*, near the end). The two pages stay held for their season. Nothing is on a page under `src/`.
 
 ## The ruling
 
@@ -120,19 +120,31 @@ By point 3 of the reading in `intake-2026-12-15-new-material.md`:
 
 **What changed in the design, and what did not.** Changed: the stem (uniform and half a metre thick, now tapering); the measure's working figure (*"ten to twenty seconds"*, now about ten to fourteen); the size of a thrown stem's swing (an illustrative 3 m, now a worked 1 m); and one sentence that was wrong, that the stems are more slender *"than anything Earth grows"*. The figures also show that the slow swing after a landing would throw nobody: what a landing does to someone already on the stem rests on its first shock, which is not worked, and what it does to someone leaping to or from the stem is a miss of about a metre, which is. Added: the air, the calm, the ecology, two names. Unchanged: the body, the six rulings, the stand's height, the leaps, the showing, the language and the manners.
 
-**Checks.** The stem figures were worked on Fable and are **not yet checked on Opus**. The script's method agrees with four closed forms to better than 0.5 per cent (`--selftest`). An independent finite-element model, run once in the session and not kept, gave the same periods and margins to within 1 per cent. The pull request is left open for Opus's check.
+**Checks.** The stem figures were worked on Fable. **The main ones were checked on Opus the same day**, by a separate finite-element calculation, and match: the periods with the crown and with one and two people aboard, on both stems, the fall from the tall stem's hold, and the 0.28 m limit. The landing figures, the gravity factors, the fall from the short stem's hold and the air were not part of that check. The script's method agrees with four closed forms to better than 0.5 per cent (`--selftest`). An independent finite-element model, run once in the session and not kept, gave the same periods and margins to within 1 per cent.
 
 **Still owed:** a line under question 1 of `language-design.md`, which the design listed and which was not written here.
 
-## Open for him: one choice from the world's settling
+## The food ruling: one choice from the world's settling — RULED 15 December 2026, (a)
 
-**origin: recommendation.** Set out in full, with what each option costs, in `species-design.md`, *One further choice, his*. It is numbered 7, after the six ruled above.
+**origin: accepted.** In the desktop session that evening he was asked *"Shall I merge Episode 1 and the Ossiri drafts, with (a) on all six?"* and answered, verbatim:
 
-- **7. What an Ossiri eats.** (a) Crown-feeders, who eat what the crowns make and store and catch nothing; (b) crown-feeders that also take the small animals of the stems; (c) unsaid on the pages until a chapter needs a meal. **Recommended: (a).** *Basis:* the design already has the likeness come *"from the leap and not from the hunt"*, and this is the diet that sentence implies. The held drafts take (a).
+> Yes, all six
+
+These are the same words as his ruling on the six design choices earlier that day (*The ruling*, above), and a separate answer to a separate question. Five of these six are Season 19 Episode 1's (`intake-2026-12-15-s19e01.md`, #2860). The sixth is choice 7, below: **the Ossiri eat what the crowns make and store, and they hunt nothing.** (b) and (c) are kept as the options not taken.
+
+**What he was shown.** The options, and two passages. He was told that the pages stay off the site until their season; that the stems taper and the people live in the top dozen metres; that the air is thin and rich in oxygen; and that the danger is now to someone in mid-leap and not to those aboard. (The figures bear out the first half. For the second, the slow swing throws nobody, and the first shock of a landing is not worked. The held people's page still says in its `plain:` line that a showing is held *"so that nobody sharing the stem is thrown off"*, which is to be squared with this before the page goes live.)
+
+**What he was not shown.** The name *crown-shed*, the measure's revised ten to fourteen seconds, and the 45 kg and 0.9 m that the drafts print. Those three are settled without him, as **origin: extension**, and are his to amend.
+
+**What the ruling does not do.** It publishes nothing. Both pages stay held for the season, and when they go live is still the first-contact treatment's choice.
+
+**The choice as it was put.** Set out in full, with what each option costs, in `species-design.md`, *One further choice*. It is numbered 7, after the six ruled above.
+
+- **7. What an Ossiri eats. RULED: (a).** (a) Crown-feeders, who eat what the crowns make and store and catch nothing; (b) crown-feeders that also take the small animals of the stems; (c) unsaid on the pages until a chapter needs a meal. **Recommended: (a).** *Basis:* the design already has the likeness come *"from the leap and not from the hunt"*, and this is the diet that sentence implies. The held drafts take (a).
 
 ## What was settled without asking him, and is his to overrule
 
-**origin: extension.** None of these is a choice put to him. Each is routine design settled on Fable, and each is listed in `species-design.md`, *Settled with the world, and his to overrule*.
+**origin: extension.** None of these is a choice put to him. He was told of the taper and the air before the merge, and was not shown *crown-shed*, the narrower measure, or the 45 kg and 0.9 m (*The food ruling*, above). Each is routine design settled on Fable, and each is listed in `species-design.md`, *Settled with the world, and his to overrule*.
 
 - **The stem tapers and is held high.** The routes not taken are kept there: thin stems all the way down (about 0.16 m thick and 22 m tall), and a longer line, which would change the ruled body and is his alone.
 - **Two names,** *swaystem* and *crown-shed*, plain compounds of function under `ecology-design.md`'s rule for a name it proposes. His ruling on names covered *Ossiri* and *Lentane* only.

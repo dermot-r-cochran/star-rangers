@@ -2625,8 +2625,9 @@ for a name it proposes, and are his to overrule (`species-design.md`,
   cannot swing free, and a stand a body could walk through on bridges would
   not have made the leap, or the showing. The only bridges in a stand are
   the cords its people string.
-- **The Ossiri are crown-feeders** (proposed; choice 7 in
-  `species-design.md`, which is open and his). Their smaller
+- **The Ossiri are crown-feeders** (choice 7 in
+  `species-design.md`, RULED 15 December 2026, (a), his *"Yes, all six"*).
+  They eat what the crowns make and store, and hunt nothing. Their smaller
   kin, if the record ever needs any, would be lighter crown-feeders that
   move without showing.
 

@@ -36,16 +36,21 @@ only what the design holds.
 **Before either page goes live.**
 
 1. The treatment settles when, and fills every `[HELD FOR THE SEASON]`.
-2. His answer to choice 7, what an Ossiri eats, is applied
-   (`species-design.md`, *One further choice, his*). The drafts take the
-   recommended answer: a people that feeds on the crowns and catches
+2. *Done:* choice 7, what an Ossiri eats, is RULED, 15 December 2026, (a),
+   his *"Yes, all six"* (`species-design.md`, *One further choice*). The
+   drafts already take it: a people that feeds on the crowns and catches
    nothing. They also carry what was settled without asking him and is his
    to overrule (*Settled with the world*, in the same section): the tapering
    stem, the names *swaystem* and *crown-shed*, the air, and a body of
    forty-five kilograms and nine tenths of a metre, which he has seen built
-   and has not ruled.
-3. Opus's check of the reworked stem figures has passed, since the planet
-   page quotes them.
+   and has not ruled. He was not shown *crown-shed*, the ten to fourteen
+   seconds or those two numbers when he ruled.
+3. Opus's check of the reworked stem figures, since the planet page quotes
+   them. *Passed 15 December 2026 for the main ones* (`species-design.md`,
+   *Figures*, says which). The landing figures the page quotes, half a metre a
+   second and a metre either way, were not part of it. The people's page's
+   `plain:` line, *"nobody sharing the stem is thrown off"*, is squared with
+   them too: they put the danger in mid-leap.
 4. `revealed_by` names the chapter that first shows each page's subject.
 5. Each page gets a picture, or a card. No image has been made and no prompt
    is written. The body's first portrait is Opus's, from the narrow pass of

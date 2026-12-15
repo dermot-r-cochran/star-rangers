@@ -5689,8 +5689,9 @@ kept as ruled, his *"Yes, keep it"* (`origin: accepted`; *Round 5*, below).
 the manners and a season need it, and how thick a held stem is (*The world,
 written for the body*, revised in place, and *Figures*). A stem tapers, and a
 person holds the top dozen metres under its crown. The body is unchanged. The
-reworked figures are not yet checked on Opus. One choice from the settling is
-his and open, what an Ossiri eats (*One further choice, his*, below). The rest
+main stem figures were checked on Opus the same day (*Figures*). One choice
+from the settling went to him, what an Ossiri eats, and is RULED: (a), what the
+crowns make (*One further choice*, below). The rest
 was settled as routine design and is listed for him to overrule. Two lore
 pages are drafted and held in `ossiri-pages-draft.md`.
 
@@ -5762,9 +5763,9 @@ tapers, and a person holds it high, where it is thin. Points 2, 5, 6 and 8
 are changed and points 10 to 13 are new. The first draft's wording, and the
 two routes not taken, are kept at the end of this subsection. All of it is
 `origin: extension`, under the same rules as the rest of the section. One
-choice from it is put to him, and the rest is listed for him to overrule
-(*One further choice, his* and *Settled with the world*, below). The stem figures are worked in *Figures* and have not yet been
-checked on Opus.
+choice from it was put to him and is RULED, and the rest is listed for him to
+overrule (*One further choice* and *Settled with the world*, below). The stem
+figures are worked in *Figures*, which says which of them Opus has checked.
 
 1. **A light world** (proposed; figures at the end). About three tenths of
    Earth's mass and seven tenths of its radius, so things weigh about six
@@ -5903,7 +5904,7 @@ checked on Opus.
       hold. The line's reach and the stand's larder agree, for two separate
       reasons.
     - *The Ossiri are crown-feeders.* They eat what the crowns make and
-      store. This is choice 7 below. A body of 45 kg needs many crowns, so
+      store, and hunt nothing (choice 7 below, RULED 15 December 2026). A body of 45 kg needs many crowns, so
       the crossing between stems is the day's round. It is ordinary travel
       and not an expedition.
     - *Nothing hunts a grown person.* A stand feeds few hunters, and none
@@ -6632,11 +6633,15 @@ stem; (iii) humans are *the Unannounced*; (iv) the knotted cord as the
 record; (v) the slit eye with no reflecting layer; (vi) size and colour left
 to the image sheet.
 
-### One further choice, his (OPEN, 15 December 2026): what an Ossiri eats
+### One further choice (RULED 15 December 2026: (a)): what an Ossiri eats
 
-Put as `origin: recommendation`. It is numbered 7, after the six above.
+`origin: accepted`. Asked that evening *"Shall I merge Episode 1 and the Ossiri
+drafts, with (a) on all six?"*, he answered, verbatim, *"Yes, all six"*. The
+other five are Season 19 Episode 1's. It is numbered 7, after the six above,
+which he had ruled earlier the same day in the same words. (b) and (c) are kept
+as the options not taken (`intake-2026-12-15-ossiri.md`, *The food ruling*).
 
-**7. What an Ossiri eats.** The design left this unsaid on purpose. A planet
+**7. What an Ossiri eats. — RULED 15 December 2026: (a), crown-feeders.** The design left this unsaid on purpose. A planet
 page and a people's page written after contact would have to say it, and it
 bears on the one word of the seed a reader will hold on to.
 
@@ -6658,7 +6663,9 @@ The drafts in `ossiri-pages-draft.md` take (a).
 
 ### Settled with the world, and his to overrule (15 December 2026)
 
-None of these is put to him as a choice. Each was settled on Fable as
+None of these is put to him as a choice. He was told of the taper and the air
+before the pull request merged. He was not shown *crown-shed*, the ten to
+fourteen seconds, or the 45 kg and 0.9 m. Each was settled on Fable as
 routine design, `origin: extension`, and is listed so that he can see what
 was chosen.
 
@@ -6700,7 +6707,7 @@ was chosen.
 - **The people's page uses *feline* once,** as the first surveyor's word, by
   the taxonomy page's rule that a likeness is named with its observer.
 
-### Figures (worked on Fable; the first set checked on Opus, 15 December 2026; the stem reworked the same day and not yet checked)
+### Figures (worked on Fable; the first set checked on Opus, 15 December 2026; the stem reworked the same day and its main figures checked)
 
 **The check.** Opus recomputed these on 15 December 2026, and they match:
 gravity, density, escape speed, the oxygen escape ratio, weight, both leaps, the
@@ -6709,8 +6716,11 @@ part of that check. The stem height and the two sway periods it checked were
 the first draft's, for a stem half a metre thick from foot to crown. They are
 kept below as the reference case.
 
-**Reworked later on 15 December 2026 (Fable), and not yet checked on Opus:**
-the line round a stem; the tapered stem's heights, margins and periods; what
+**The second check, later on 15 December 2026 (Opus),** by a separate
+finite-element calculation and not by the script. These match: the periods with the crown and with one and two people aboard, on both stems, the fall from the tall stem's hold, and the 0.28 m limit. The
+other reworked figures below were not part of it.
+
+**Reworked later on 15 December 2026 (Fable):** the line round a stem; the tapered stem's heights, margins and periods; what
 a landing does; the falls from the hold; the route not taken; the air; and
 the flight and wind comparisons. `scripts/lentane-stem.py` prints every stem
 figure below, and `--selftest` runs its method against four closed forms and
@@ -6889,8 +6899,7 @@ cone's 30.53 and 8.719. Each agrees to better than 0.5 per cent.
 ### What this section does not say
 
 Reproduction, the young beyond their weight, lifespan and how a life ends;
-gender, kinship and any pronoun system; what they eat beyond the crowns'
-stores (choice 7); what the rest of the air is made of; the star, the
+gender, kinship and any pronoun system; what the rest of the air is made of; the star, the
 orbit, the day and the year; where the world is and
 how it is reached; whether they build machines, travel in space or belong to
 the Federation; their polity, their devotions and their dress; when contact
@@ -6907,7 +6916,7 @@ which gather peoples already on pages.
 **Done since the ruling, in order.** The image study of Plan B (Opus), and his
 ruling on it, that the prow is kept (*Round 5*, above). The world settled as
 far as the body, the manners and a season need it, with how thick a held stem
-is (Fable; the reworked figures await Opus's check). The entry in
+is (Fable; the main stem figures checked on Opus). His ruling on choice 7, (a). The entry in
 `ecology-design.md` (*Lentane*) and the mind note in `mind-design.md` (*The
 Ossiri, answered as far as the design goes*). And the two lore pages, a
 planet page and a people's page, drafted and **held** in
@@ -6918,8 +6927,7 @@ met when their season opens. A public page now would tell a reader of them
 before the story does. When the pages go live is a choice for the
 first-contact treatment.
 
-**Owed, in order.** Opus's check of the reworked figures. His answer to
-choice 7. The first-contact treatment (Fable), which starts as a season
+**Owed, in order.** The first-contact treatment (Fable), which starts as a season
 treatment with its own numbered choices and settles when the pages go live.
 A first portrait, from a prompt that is Opus's to write, which mends what the
 narrow pass left. And a line under question 1 of `language-design.md`, which
