@@ -47,7 +47,7 @@ No name is coined here. The thread is registered in `lib/storyline-threads.js` o
 
 1. **The 4275 story is set in the first universe-membrane, 1,449 years after the record's present, as the second cycle of the first metacycle.** The date means what it says: a year in the Concord's count of the one shared history. Because the axis groups cycles by membrane and never by timeline, it is a new cycle and not a new metacycle, and his word *metacycle* is read that way. Every scope ruling of the first metacycle holds in it.
 2. **The second cycle keeps its own record, through an institution of its own time.** The Survey Archive of 2826 is its distant past, and it cites that Archive as a later author cites an earlier one. The first cycle's pages are unchanged and know nothing of 4275.
-3. **Still open:** what of the first cycle survives into 4275 (Fable's design, when a chapter needs it). Narrowed on 14 December 2026 by his addendum below: Krenyi of the 29th century, and some members of the longer-lived non-human peoples, may still be alive.
+3. **Who survives, RULED 15 December 2026** (below). Was: **Still open:** what of the first cycle survives into 4275 (Fable's design, when a chapter needs it). Narrowed on 14 December 2026 by his addendum below: Krenyi of the 29th century, and some members of the longer-lived non-human peoples, may still be alive.
 4. **The thread is named *The Fifth Millennium*** (his *"The Fifth Millennium"*, 11 December 2026), id `fifth-millennium`, reserved. 4275 UCSD falls in the fifth millennium of the count (4001 to 5000), so the name says what it means. His first suggestion was *"Millennium Five unless it sounds too much like Babylon 5 or Millennium Falcon"*. Opus judged each echo faint alone but the pair audible together, and noted that a third thread with *Five* in its name would stand beside *Orbital Five-O* and *Five Islands*; he chose the ordinal form. The thread is registered in `lib/storyline-threads.js` only once a first season is planned.
 ## Settled by precedent, not put to him (`origin: extension`)
 
@@ -69,7 +69,7 @@ His words, given in a desktop session on 14 December 2026:
 
 **Measured against the record.**
 - **No page sets a ceiling on a Krenyi life.** The lore says individual Krenyi *"may live for centuries without apparent degradation"* (`src/lore/krenyi.md`, the list of traits). The glossary says Syra at about 150 is *"unremarkable by Krenyi standards — most of her kind live far longer"* (`src/glossary/krenyi.md`). The story-bible summary repeats *centuries* (`story-bible/story-bible-summary.md`). Sixteen centuries is still centuries, so the addendum **clarifies** that word and conflicts with nothing published.
-- **The Krenyi page sets the Krenyi against the Mnemari**: *centuries "without apparent degradation"* for one, *no natural upper bound at all* for the other (`src/lore/krenyi.md`, *See also*). This addendum keeps that contrast. A Krenyi life still has a limit. The record does not state it, and for at least some Krenyi it now lies beyond about 1,450 years.
+- **The Krenyi page sets the Krenyi against the Mnemari**: *centuries "without apparent degradation"* for one, *no natural upper bound at all* for the other (`src/lore/krenyi.md`, *See also*). This addendum keeps that contrast. A Krenyi life still has a limit. The record does not state it, and for at least some Krenyi it now lies beyond about 1,450 years. **(Superseded in part, 15 December 2026, by his word: no upper limit for Krenyi. See *Ruled, 15 December 2026*, below.)**
 - **The one Krenyi figure on the record is a Codex hypothesis.** Achterberg writes of what *"keeps a Krenyi young for three centuries"*, and of an agent that holds a body *"for centuries and no longer"* (`src/codex/krenyi-longevity-repair-agent.md`; her character page reports the same in her voice). The paper is valid for its author and establishes nothing. A Codex entry may be partial or wrong, but never built to mislead (6 December 2026), so her figure is a researcher's estimate that falls short of this addendum, and it stays as she wrote it. This is canon the ruling meets, not a conflict.
 - **The Mnemari already fit.** They have no natural upper bound on lifespan and die only by event (`src/lore/mnemari.md`). Sohrel has held one portfolio for about three centuries (`src/characters/sohrel.md`), and Sohrel's lifespan is not stated. These are what the record already allows, and neither is ruled in here.
 - **The human treatment is unaffected.** The longevity intake rules that the 4275 treatment is not the Krenyi agent (`intake-2026-12-11-fifth-millennium-longevity.md`). Whether that treatment reaches other peoples stays open there.
@@ -156,8 +156,49 @@ His words, the same day:
 
 ## Cross-reference: who survives, laid as choices (15 December 2026)
 
-**DESIGNED by Fable, 15 December 2026, and OPEN**, in `design-2026-12-15-survivors-into-4275.md`. He authorised starting the design that day (his *"All as recommended"* on a rounds report, as relayed to the designing session), which changes when the open part of point 3 is laid and not whose it is. The design lays twelve choices, each with options and one recommendation (`origin: recommendation`): the default for anyone not ruled, each named Krenyi and Mnemari of the first cycle, how many Krenyi reach 4275, the Mnemari as a long-lived people, the Cerebraun and Sohrel, any other people, made minds, and Colonel Ilse Korvain. **It settles nothing.** No person is placed alive or dead until he rules, and point 3 stays open as recorded above.
+**DESIGNED by Fable and RULED, 15 December 2026** (see the next section), in `design-2026-12-15-survivors-into-4275.md`. He authorised starting the design that day (his *"All as recommended"* on a rounds report, as relayed to the designing session), which changes when the open part of point 3 is laid and not whose it is. The design lays twelve choices, each with options and one recommendation (`origin: recommendation`): the default for anyone not ruled, each named Krenyi and Mnemari of the first cycle, how many Krenyi reach 4275, the Mnemari as a long-lived people, the Cerebraun and Sohrel, any other people, made minds, and Colonel Ilse Korvain. The design itself settled nothing; his ruling, below, does.
+
+## Ruled, 15 December 2026: who survives into 4275 (`origin: accepted`, his *"All as recommended"*)
+
+He ruled the twelve choices in `design-2026-12-15-survivors-into-4275.md` as Fable recommended. The alternatives offered are recorded there.
+
+1. **Anyone not ruled on.** Unsaid means unsaid: neither alive nor dead in 4275. No roll of survivors is drawn up, and no chapter may assume one.
+2. **Toval is alive in 4275**, and not placed in any story.
+3. **Syra is alive in 4275**, and not placed in any story.
+4. **Arashobal, Ilvane, Orsava and Sevrane:** unsaid.
+5. **Elvira:** unsaid, and it stays his.
+6. **How many Krenyi of 2826 reach 4275:** *some*, with no proportion.
+7. **The Mnemari are counted among the longer-lived peoples.** Some Mnemari alive in 2826 are alive in 4275. None is named.
+8. **Ulessa and Osune:** unsaid.
+9. **The Cerebraun, and Sohrel:** unsaid, and it stays his.
+10. **Any other people:** none is counted until a page that needs one gives it a lifespan, and each is his to rule.
+11. **Made minds:** unsaid for every one, named or not.
+12. **Colonel Ilse Korvain:** unsaid.
+
+**What 2 and 3 bind** (put to him before he ruled). The first cycle's seasons may still be set in the years to 2900, and none of them may lose Toval or Syra. Between the two there is a mentorship only, then as now.
+
+### The Krenyi lifespan (`origin: his`)
+
+His words, the same day, verbatim: *"No upper limit for Krenyi unless it makes them seem like Tolkien Elves or mythical beings"*.
+
+- **The record sets no upper limit on a Krenyi life.** This supersedes the line in the 14 December addendum above that a Krenyi life *"still has a limit"* (`origin: his`).
+- **The condition is part of the ruling.** A page, portrait or scene in which a Krenyi's long life makes them seem like Tolkien's Elves or mythical beings has gone wrong. If the absence of a limit itself has that effect, the question goes back to him (`origin: extension`, the reading of *unless*).
+- **What already keeps them clear of it** (`origin: extension`, from the published page): they are a people of bodies and limits, few, slow to have children, paralysed for a time by a bee's sting, and known for being exact and clear (`src/lore/krenyi.md`).
+- **No limit is not deathlessness.** Nothing here says that a Krenyi cannot die, and nothing says why they last so long: the origin stays shut.
+- **No published page changes.** The Krenyi page says *centuries "without apparent degradation"*, which remains true, and sets it against the Mnemari's *no natural upper bound at all*. That contrast of lifespans is now thinner than it reads. The difference in memory is untouched. Whether the *See also* line should change is his.
+
+### Other non-human peoples (`origin: his`)
+
+His words, later the same day, verbatim: *"no upper limit for non-human peoples in general unless implied by their own biology or health risks"*.
+
+- **The record states no upper limit on a non-human people's lifespan unless that people's own biology or health risks imply one.** The Krenyi keep the further condition above.
+- **No limit stated is not a long life stated** (`origin: extension`). It makes no people long-lived and places no one in 4275. Answers 9 and 10 above stand: the Cerebraun, Sohrel and every other people are unsaid.
+- **An implied limit counts.** Where a page already gives one, it holds: *"No Ovruhn is exempt from time"* (`src/lore/ovruhn.md`).
+- **The Mnemari stay distinct** (`origin: extension`). Of them the record says outright that their biology sets no bound. Of the others it says only that none is stated. `src/lore/mnemari.md` calls that trait one that distinguishes them from every other catalogued Federation species, and this reading keeps the sentence true.
+- **The human rule is untouched:** about 125 years in the first cycle (13 August 2026), and the ruled treatment in the second.
+
+**Wording.** The phrasings in this section, apart from his quoted words, are chosen and not dictated. They stay his to amend.
 
 ## Who wrote it
 
-Fable designed the 15 December choices on who survives; they are his to rule. Opus recorded the direction, measured it against the record and put the readings. No narrative prose and no design were written. Opus also recorded the 14 December addendum and checked it against the record; it designs nothing. Opus recorded the 15 December addendum on Tobble's universe the same way, and kept the withheld phrase out of this repository.
+Fable designed the 15 December choices on who survives; Opus recorded his ruling and his word on the Krenyi lifespan. Opus recorded the direction, measured it against the record and put the readings. No narrative prose and no design were written. Opus also recorded the 14 December addendum and checked it against the record; it designs nothing. Opus recorded the 15 December addendum on Tobble's universe the same way, and kept the withheld phrase out of this repository.
