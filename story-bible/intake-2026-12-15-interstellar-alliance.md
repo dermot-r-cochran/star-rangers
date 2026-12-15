@@ -1,6 +1,6 @@
-# Intake: an interstellar alliance by the time of the Fifth Millennium (15 December 2026)
+# Intake: the Community, an interstellar alliance by the time of the Fifth Millennium (15 December 2026)
 
-**Status.** His direction is recorded here (`origin: his`) and checked against the record. Three small points are open, under *Readings put to him*. Story bible only: no page under `src/` changes, no first-cycle page learns of it, and the second cycle stays unpublished until a first season is planned. Indexed in `open-questions.md`.
+**Status.** His direction is recorded here (`origin: his`) and checked against the record. The three readings put to him were RULED the same day: (a) in 1 and 2 (*"All as recommended"*, `origin: accepted`), and the name is ***the Community*** (`origin: his`); see *Ruled, 15 December 2026*. Story bible only: no page under `src/` changes, no first-cycle page learns of it, and the second cycle stays unpublished until a first season is planned. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
@@ -60,7 +60,19 @@ Given in four messages on 15 December 2026, in the session that recorded who sur
 - (b) Keep *the Interstellar Alliance*.
 - (c) Another name of his.
 
-Until he rules, this file says *the Alliance*.
+Until he ruled, this file said *the Alliance*, and the sections above keep it.
+
+## Ruled, 15 December 2026
+
+He first ruled all three *"All as recommended"*. That stands for 1 and 2 (`origin: accepted`). He then changed the name himself (`origin: his`). The alternatives offered are above.
+
+1. **All four hold voting seats on the Oversight Council.** The Federation's hearing seat of 2791 has become a voting one by then, and the Hegemony and the Union have each taken a seat.
+2. **The Solar System's habitats and stations keep their voting seats**, beside the other three. No single seat replaces them.
+3. **It is called *the Community*.** His words, verbatim: *"either rename the Alliance as a Community or merged into an expanded Federation"*, and then *"The Community."* So *the Alliance of Four* is dropped, and *Interstellar Alliance* stays only in his quoted words. The expanded Federation was the alternative he did not take: the Federation stays itself, as one of the four.
+
+**Not settled by this:** how many seats each of the other three holds, and how the votes weigh against the habitats' many. Each waits for a chapter that needs it.
+
+**Wording.** The name is his. The other phrasings here are Opus's, chosen and not dictated, and stay his to amend.
 
 ## Left open, on purpose
 
