@@ -9266,3 +9266,7 @@ Dermot, verbatim: *"The Patience First may have been rescued by Krenyi in cooper
 ## Syra and Toval, a mentorship only — `intake-2026-12-15-syra-toval-mentorship.md`, 15 December 2026 — RULED by him (*"Leave it as it is, mentorship only"*)
 
 Option A of three. Their relationship is a mentorship of real care, with no romantic or sexual side, now or later. Nothing is open, and nothing under `src/` changes.
+
+## Some Krenyi are plural — `intake-2026-12-15-krenyi-plural-systems.md`, 15 December 2026 — RULED by him (*"Some Krenyi are plural, with members of many peoples"*)
+
+Option B of three. Some Krenyi bodies carry plural systems, whose members may be of many peoples. Left open until a chapter needs them, and not put to him now: whether the bar on romantic attachment to humans binds inside a Krenyi system with a human member, and how common Krenyi plurality is and what Krenyi custom calls it (a word for it is Fable's). Nothing under `src/` changes.
