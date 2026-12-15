@@ -1,6 +1,6 @@
 # Intake: a first contact with the Ossiri, a season treatment (15 December 2026)
 
-**Status.** OPEN. Fourteen choices are put to him, each with a recommendation, and none is ruled. The treatment is `first-contact-season-treatment.md`, and the choices are indexed in `open-questions.md`, under *A first contact with the Ossiri*. Story bible only: nothing under `src/` changes, no thread is registered, no page is published, no focus line is entered and no chapter is drafted. Two small repairs to the held page drafts were made with it (*The two repairs*, below).
+**Status.** RULED 15 December 2026: (a) on all fourteen choices (`origin: accepted`; *Ruled*, below). The treatment is `first-contact-season-treatment.md`, and the choices are indexed in `open-questions.md`, under *A first contact with the Ossiri*. Story bible only: nothing under `src/` changes, no thread is registered, no page is published and no chapter is drafted. The season's focus line is in `focus.md`, and the thread's waits for its registration. Two small repairs to the held page drafts were made with it (*The two repairs*, below).
 
 ## His words (`origin: his`)
 
@@ -9,6 +9,34 @@ His direction of 15 December 2026, relayed by the coordinating session, verbatim
 > add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity
 
 Its recorded reading is in `intake-2026-12-15-new-material.md`. Point 4 of that reading: a new season starts as a treatment, with numbered choices left open for him, and no chapter of it is drafted before he rules.
+
+## Ruled 15 December 2026: (a) on all fourteen (`origin: accepted`)
+
+Given in the desktop session on the night of 15 December 2026 and relayed by the coordinating session, whose account is all this record has. Asked "Shall I merge Episode 2 and accept *The Measure*, with (a) on everything in both?", he answered, verbatim:
+
+> Yes to both, as recommended
+
+Episode 2 is Season 19's and is recorded in `intake-2026-12-15-s19e02.md` (#2862).
+
+**What he was shown.** The five shaping choices (1, the premise; 2, what has a date and how Lentane is reached; 5, who the Rangers are; 6, viewpoints; 10, the recognition and the close) with every option in brief. The other nine as one line each, giving the recommended answer. The pull request (#2864), whose treatment sets out every option, was linked. This record does not claim that he read every option.
+
+**What he was told of the new facts** (choice 13). That there are fifteen, listed in the pull request, and that the route rule (3) and the pole path (9) matter most. The route rule was described to him as new. The other thirteen were not described to him.
+
+**What he was told as well.** That before the season's Episode 1 the figures need working out, and the plan needs checking against the existing notes on Fliade; and that Season 19 would be finished first.
+
+**What he was not told.** The cost that the treatment states under choice 6: that the two most used viewpoints in the record are two of the Told, where this season gives no Ossiri one. The choice stands at (a), and it is his to amend with that cost in view.
+
+**The review.** Opus read the treatment's premise, outline, ending and choices, and not all of it.
+
+**What it settles.** Each choice as recommended in the treatment's *Choices that are his*, where the options not taken are kept. The fifteen facts are accepted for the season. None is canon until a chapter carries it. The season's focus line is approved and is in `focus.md`. The thread's line is approved with it and enters `focus.md` when the thread is registered. What follows Season 19 is still decided after he has read it: this season's place is the running order only, and the number 20 is no ruling.
+
+## The certificate reading, approved (15 December 2026, later the same night)
+
+**origin: accepted.** Relayed by the coordinating session. The first answer was given without his being told that the route rule rests on a reading no page states. He was then told: "The new route rule rests on an assumption that isn't stated on any of your pages: that the first certificate was allowed because nobody yet knew a people lived there. I'm having that recorded as yours to change." He answered, verbatim:
+
+> Approved
+
+So this reading is accepted and no longer an unstated assumption: the first certificate was lawful because no people had yet been met and filed at the far end. It underlies choice 2 (a) and the treatment's new fact 3. No alternatives to it were put to him with the question; the alternatives to choice 2 are its (b) and (c), kept below. His word covers this reading only. It does not reach the cost under choice 6.
 
 ## What it is built on (`origin: accepted`)
 
@@ -24,7 +52,7 @@ Three rulings of 15 December 2026 and one acceptance of 8 December, each recorde
 - **A treatment, and nothing more.** By point 4 of the new-material reading, and by the design's own *Where this goes*, which lists the first-contact treatment as owed and gives it the choice of when the held pages go live.
 - **After Season 19 in the running order, with no production date.** Season 19's ruled choice 18 (a) is that what follows it is decided after he has read it. The treatment calls itself *Season 20* for its place in the order only. This was also the coordinating session's brief, which is not his word and is recorded as a brief.
 - **One season.** The reading he accepted on 8 December 2026 for the contemplative seasons, to plan one season and decide on the next once he has read it, is followed by analogy.
-- **No more than fourteen choices, the shaping ones marked.** The brief's limit. His standing rule is that only a genuine dilemma is put to him, and that he accepts recommendations otherwise (`CLAUDE.md`, *Who approves whom*). So five choices are marked as shaping, and the other nine stand on their recommendations unless he says otherwise.
+- **No more than fourteen choices, the shaping ones marked.** The brief's limit. His standing rule is that only a genuine dilemma is put to him, and that he accepts recommendations otherwise (`CLAUDE.md`, *Who approves whom*). So five choices were marked as shaping, and the other nine were to stand on their recommendations unless he said otherwise. He took (a) on all fourteen.
 - **The limits that still bind.** The three remaining tests of 31 October 2026 and the *Never without Dermot* list, which the treatment checks item by item. Nothing on the list is needed.
 
 ## What was made of it (`origin: extension`)
@@ -33,12 +61,12 @@ Three rulings of 15 December 2026 and one acceptance of 8 December, each recorde
 
 Each part is a proposal made inside a rule he set or a page that is published, and the treatment names them:
 
-- **The date,** from `src/lore/star-rangers-navigation-corps.md`: *"A route certificate expires"*, and the Corps *"holds no jurisdiction beyond invitation"*. The same page says *"in space that is not the Concord's, the Corps cannot clear a route and does not pretend to"*. That the Corps will not clear a road into a people's space again without that people's invitation is derived from that sentence. It rests on one reading no page states, that a first certificate may be issued before a people is met and filed, and the treatment says so.
+- **The date,** from `src/lore/star-rangers-navigation-corps.md`: *"A route certificate expires"*, and the Corps *"holds no jurisdiction beyond invitation"*. The same page says *"in space that is not the Concord's, the Corps cannot clear a route and does not pretend to"*. That the Corps will not clear a road into a people's space again without that people's invitation is derived from that sentence. It rests on one reading no page states, that a first certificate may be issued before a people is met and filed, and the treatment says so. He has approved that reading (`origin: accepted`; *The certificate reading, approved*, above).
 - **The slowness and the courtesy,** from the ruled design: duration is grammar, a statement takes two people and a length of time, and a stranger's approach is made in stages.
 - **The cast,** from three published pages (Hesper Nakagawa, Ernesto Strozzi, Renske Maalouf) and two seeds accepted at gist (Vesna Vantry, Quillon), cast by role and trait with no page written.
 - **How little the party can say,** from *"First contact is therefore measured in years of translation work"* and `language-design.md`, *No weekend fluency*.
 - **The outline, the recognition and the list of what the season must not do,** under the standing rules for a season: at least seven episodes, each a self-contained short story, read forwards, quiet intensity and a clean close, a recognition for an ending, the peaceable present, and a hero who drops the bag.
-- **The proposed focus lines,** under the rule that a line is proposed with its unit and lands only at his word.
+- **The proposed focus lines,** under the rule that a line is proposed with its unit and lands only at his word. He approved both with choice 14.
 - **The table of earlier seasons,** so that the season repeats none: Season 3's signal filed as noise and its cost of being believed, Season 11's two peoples each waiting to be asked, Season 13's mistranslation, Season 18's stillness read twice, Season 19's margin.
 
 ## The premises weighed (`origin: extension`)
@@ -61,9 +89,9 @@ The rule extended is the 25 August 2026 one: a plain error of arithmetic is fixe
 
 The basis is the design's own figures: the slow swing after a landing would throw nobody aboard, and a leap to or from that stem misses by about a metre (`species-design.md`, *Figures*, *What a landing does*). He was told on 15 December that the danger is to someone in mid-leap. No other line on either draft said a landing throws those aboard. Three places still carry the older wording and were left, since they are the design's record and not the held pages: the brace's gloss (*"I thought you were about to throw me"*), `species-design.md`, *The world*, point 8 and *The showing* (*"does not throw them, and is not thrown"*), and the *In brief* line of the Ossiri's section in `open-questions.md`. The first shock of a landing is still not worked.
 
-## Open for him: the fourteen choices (`origin: recommendation`)
+## The fourteen choices, RULED 15 December 2026, each (a) (`origin: accepted`)
 
-Set out in full, with what each option costs, in the treatment's *Choices that are his*. The five that shape the season are 1, 2, 5, 6 and 10. (a) is recommended in each.
+Set out in full, with what each option costs, in the treatment's *Choices that are his*. The five that shape the season are 1, 2, 5, 6 and 10. (a) was recommended in each and is the answer taken. The others are the options not taken.
 
 1. **The premise.** (a) The day shown. (b) The mutual wait. (c) One comes away. (d) Another direction of his.
 2. **What has a date, and how Lentane is reached.** (a) The route certificate, at the far end of one drift route, with no second clearance without the Ossiri's invitation. (b) A Survey Corps limit on standing off uninvited. (c) No date.
@@ -95,8 +123,8 @@ Each is routine, and the rule it extends is named.
 ## Checks
 
 - **Read for this.** `CLAUDE.md` in full; the Ossiri section of `species-design.md`, with its *Figures*; `ossiri-pages-draft.md` and `intake-2026-12-15-ossiri.md` in full; `far-edge-season-treatment.md` and `contemplative-season-treatment.md` in full; `focus.md`; `alien-contact-constraints.md`; the mind note on the Ossiri; the failure modes and traps of `language-design.md`; the rules, sections 2 and 3, the table and the open items of `contact-design.md`; the head and the Season 19, Ossiri, seeds and Maeve sections of `open-questions.md`; the head and thread table of `narrative-gaps-checklist.md`; the premise and convergence of the *Below the Roof* and Five Islands treatments; the pages for Nakagawa, Strozzi, Maalouf, the Survey Corps, the Navigation Corps and the Frontier Transformation Protocols; and the two seed intakes.
-- **Read only in part.** `contact-design.md`, sections 1, 4 and 5; `narrative-gaps-checklist.md` below its thread table; `open-questions.md` outside the sections named. No chapter of Seasons 3, 11 to 14, 16, 18 or 19 was read through. What those seasons did is taken from their treatments, focus lines, episode descriptions and character pages.
-- **Not verified.** No figure is computed or checked: the certificate's interval, Lentane's day, the pressure change, the standing-off distance and the marked way are all owed to Opus. Whether a human voice can make Ossiri words is undesigned. The UCSD year of the Vellamar delegation's fourth year is not on any page read, so Strozzi's availability in 2842 rests on his page saying nothing against it. Whether the Navigation Corps certifies routes into unclaimed space rests on S01E00C09's certified route into Deadwater and on nothing more direct.
+- **Read only in part.** `contact-design.md`, sections 1, 4 and 5 (*checked by Opus after the ruling, 15 December 2026:* three conflicts and five smaller points are listed in the treatment, *Design and figures owed before E01*, and the plan is not changed for them); `narrative-gaps-checklist.md` below its thread table; `open-questions.md` outside the sections named. No chapter of Seasons 3, 11 to 14, 16, 18 or 19 was read through. What those seasons did is taken from their treatments, focus lines, episode descriptions and character pages.
+- **Not verified.** No figure is computed or checked: the certificate's interval, Lentane's day, the pressure change, the standing-off distance and the marked way are all owed to Opus. Whether a human voice can make Ossiri words is undesigned. The UCSD year of the Vellamar delegation's fourth year is not on any page read, so Strozzi's availability in 2842 rests on his page saying nothing against it. Whether the Navigation Corps certifies routes into unclaimed space rests on S01E00C09's certified route into Deadwater and on nothing more direct on a page; the reading the season needs of it is now his (*The certificate reading, approved*, above).
 - **Contradicts nothing found.** `src/` holds no page that names the Ossiri or Lentane (searched on `origin/main`, 15 December 2026). The latest year a published chapter carries is 2838.
 - **No design was done.** The vessel, the marked way, the forward post, the two Ossiri and every name are listed as owed.
 
@@ -104,8 +132,9 @@ Each is routine, and the rule it extends is named.
 
 - `story-bible/first-contact-season-treatment.md`, new.
 - `story-bible/intake-2026-12-15-first-contact-season.md`, this file.
-- `story-bible/open-questions.md`: a new section, OPEN, with the fourteen choices; the Ossiri's section and the two seed sections point to it.
+- `story-bible/open-questions.md`: a new section with the fourteen choices, ruled the same day; the Ossiri's section and the two seed sections point to it.
 - `story-bible/ossiri-pages-draft.md`: the two repairs, and a status note.
 - `story-bible/intake-2026-12-15-ossiri.md` and `story-bible/species-design.md`: one dated note each, saying that the treatment is written and the line is squared.
 - `story-bible/narrative-gaps-checklist.md`: an entry under *Treated, nothing drafted*.
+- `story-bible/focus.md`: the season's line.
 - `changelog.d/2026-12-15-first-contact-season-treatment.md`.

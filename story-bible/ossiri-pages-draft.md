@@ -12,14 +12,14 @@ would tell a reader of them before the story does. So both pages wait here,
 in the form the published pages use, until the first-contact treatment says
 when they go live. That is the treatment's choice and is not made here.
 
-**The treatment is written, and its choices are open for him**
-(`first-contact-season-treatment.md`, 15 December 2026). Its choice 12
-proposes when the pages go live: after the season's last chapter lands, the
+**The treatment is written, and its choices are ruled, (a) on each**
+(`first-contact-season-treatment.md`, 15 December 2026, his *"Yes to both,
+as recommended"*). Its choice 12 settles when the pages go live: after the season's last chapter lands, the
 planet page nearly whole and the people's page in a first form, with what a
 party could not know in sixty days still held here. Its section *The two held
 pages* says what each marker below becomes, and lists the sentences a first
-form cannot carry. Nothing in the two pages is changed to match it until he
-rules. Two repairs were made with it, and are listed under item 3 below.
+form cannot carry. The two pages are not yet changed to match it: that is
+work for when the season's chapters land. Two repairs were made with it, and are listed under item 3 below.
 
 **What these are.** A planet page, *Lentane*, and a people's page, *Ossiri*,
 written as the Archive would write them **after** first contact. Each has its
@@ -45,7 +45,7 @@ only what the design holds.
 **Before either page goes live.**
 
 1. The treatment settles when, and fills every `[HELD FOR THE SEASON]`.
-   *Proposed 15 December 2026, and open for him:*
+   *Ruled 15 December 2026, (a):*
    `first-contact-season-treatment.md`, choice 12 and its table.
 2. *Done:* choice 7, what an Ossiri eats, is RULED, 15 December 2026, (a),
    his *"Yes, all six"* (`species-design.md`, *One further choice*). The

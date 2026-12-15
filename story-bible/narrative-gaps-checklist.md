@@ -179,11 +179,14 @@ against `src/seasons/` on 20 October 2026 and held.
   Treated 15 December 2026 (`first-contact-season-treatment.md`;
   `intake-2026-12-15-first-contact-season.md`), as the treatment the Ossiri
   design owed: a Survey contact party on Lentane in 2842 UCSD, with a road
-  that closes on a fixed day, on a proposed new thread, *The Dark Register*.
+  that closes on a fixed day, on a new thread, *The Dark Register*.
   It follows Season 19 in the running order only, and no production date is
-  assumed. Fourteen choices are open for him. Nothing is drafted, the thread
-  is not registered, the two held pages stay held and the season is not
-  counted in the tables above.
+  assumed. Fourteen choices ruled the same day, (a) on all (his *"Yes to
+  both, as recommended"*). Season 19 is finished first. Nothing is drafted,
+  the thread is not registered, the two held pages stay held until the last
+  chapter lands and the season is not counted in the tables above. Owed
+  before its Episode 1: the treatment's *Design and figures owed before E01*,
+  with the points found against `contact-design.md` listed there.
 
 ### Thread completion: the map of 27 November 2026
 

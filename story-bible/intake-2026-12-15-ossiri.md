@@ -155,4 +155,4 @@ These are the same words as his ruling on the six design choices earlier that da
 
 ## The first-contact treatment (15 December 2026, later still)
 
-**origin: extension.** The treatment this design owed is written: `first-contact-season-treatment.md`, a season treatment with fourteen numbered choices, all open for him. It is recorded in `intake-2026-12-15-first-contact-season.md` and indexed in `open-questions.md`, under *A first contact with the Ossiri*. Its choice 12 proposes when the two held pages go live. Nothing in this intake's rulings is reopened by it.
+**origin: extension.** The treatment this design owed is written: `first-contact-season-treatment.md`, a season treatment with fourteen numbered choices, ruled the same night, (a) on each (`origin: accepted`, his *"Yes to both, as recommended"*). It is recorded in `intake-2026-12-15-first-contact-season.md` and indexed in `open-questions.md`, under *A first contact with the Ossiri*. Its choice 12 (a) settles when the two held pages go live: after the season's last chapter lands. Nothing in this intake's rulings is reopened by it.
