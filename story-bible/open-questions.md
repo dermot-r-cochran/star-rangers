@@ -9262,3 +9262,7 @@ Readings approved the same day (*"Approved"*). Dermot, verbatim: *"The upper str
 ## The *Patience First* recovery and a possible human origin for the Krenyi — `intake-2026-12-13-patience-first-krenyi-origin.md`, 13 December 2026 — RULED by him in two messages; three choices RULED the same day, all as recommended
 
 Dermot, verbatim: *"The Patience First may have been rescued by Krenyi in cooperation with the Cerebraun."* The first Krenyi *"may have been from an early human deep space vessel rescued by Levrils"*, *"Otherwise it would be singular example of convergent evolution. The Krenyi do not know themselves, for sure."* Ruled: the origin is held as undecidable and the published finding is superseded (*"Supersede: undecidable (Recommended)"*); the Cerebraun found the crew and the Krenyi rescued them (*"Cerebraun found, Krenyi rescued (Recommended)"*); the recovery stays shut until its season (*"Story bible until its season (Recommended)"*). Nothing is open for him. Owed: a second-tier PR superseding the origin lines on the Krenyi and taxonomy pages. **Closed 14 December 2026 (stale):** done in #2730 (13 December 2026; `krenyi.md`, `cross-biosphere-taxonomy.md` and `humans.md`).
+
+## Syra and Toval, a mentorship only — `intake-2026-12-15-syra-toval-mentorship.md`, 15 December 2026 — RULED by him (*"Leave it as it is, mentorship only"*)
+
+Option A of three. Their relationship is a mentorship of real care, with no romantic or sexual side, now or later. Nothing is open, and nothing under `src/` changes.
