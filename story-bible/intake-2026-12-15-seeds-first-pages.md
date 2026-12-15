@@ -133,9 +133,9 @@ Constants: G = 6.674 × 10⁻¹¹; Jupiter 1.898 × 10²⁷ kg, radius about 71,
 14. **Sunlight.** Mars is 1.524 AU from the Sun. 1 / 1.524² = 0.43. Page: *one divided by the square of 1.52*.
 15. **The chronology behind 2656.** The repair's sharpest phase was the 2330s and 2340s UCSD, and the Climate Repair page gives *three centuries of work*, so the toolkit was mature by about the 2630s to 2640s UCSD. The same page says Mars's oldest domed cities had four centuries behind them before the technology existed. A conversion proposal with a real trial behind it in the 2650s sits just after both. The page does not call it the first: `src/lore/venice.md` has the domed districts kept un-terraformed *by popular vote for four centuries running*, so the page says *one in a long run of them*. The Military Space Command governed then; the page does not name it.
 
-## Open for him
+## The five points, RULED 15 December 2026
 
-None of these is a dilemma, so none stops the pages. Each is settled for now on the recommendation, which he can overrule. All are **origin: recommendation**.
+**RULED 15 December 2026**, verbatim *"All as recommended"* (`origin: accepted`): (a) in each of the five. No page changes now: 1, 2 and 3 stand as drafted, and 4 and 5 bind those two people's pages when they are written. The options are kept below as they were put.
 
 1. **Saoirse Dunmore's corps and last rank.** (a) Leave both off the page until a chapter needs them, as drafted. (b) The Frontier Corps, which fits a frontier moon and a Ranger proud of never having fought, though Galen Kane's page already reads *thirty years of caretaker circuits*. (c) Another corps, such as Medical or Safety. **Recommended: (a).**
 2. **How thirty years of service ended.** The ladder gives a full pension at about seventy-five and leaving earlier only by agreement. (a) She came late, by the fast track for experienced entrants, at about forty-five, and left at about seventy-five. (b) She joined young and left at about fifty by agreement. (c) Leave it absent, as drafted. **Recommended: (a) when a page needs her age**, since it needs no further story and makes her old and well.
