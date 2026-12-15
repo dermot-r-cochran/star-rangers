@@ -136,6 +136,8 @@ His word, verbatim: *"All as recommended"*, on `design-2026-12-14-tessellate-bod
 
 The working words (*cell*, *wall*, *tiling*, *retiling*, *the facing side*, *a facing without a face*, *an answer*, *the pattern*, *the dust*) are Fable's, chosen in the design, his to amend. No page under `src/` changes.
 
+**Addendum, 15 December 2026** (`origin: his`), verbatim: *"The newly arrived energy beings are visitors or "aliens" to the Alliance"*. The Alliance is recorded in `intake-2026-12-15-interstellar-alliance.md`.
+
 ## Not designed here
 
 The following are left for Fable's design, when a chapter needs them (the first two answered in part by the body ruled 14 December 2026, above):

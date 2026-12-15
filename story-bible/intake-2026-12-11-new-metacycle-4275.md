@@ -104,7 +104,7 @@ He ruled the design in `design-2026-12-14-timeline-2900-to-4275.md` as Fable rec
 
 **Wording.** The phrasings are Fable's, chosen and not dictated: his ruling accepts them, and they stay his to amend.
 
-**Still open:** who survives, person by person; which further peoples count as long-lived; and everything the design leaves undesigned on purpose (any dated event from 2838 to 4000, any institution's survival, Earth, made minds, what any voyage found, how speech changed).
+**Still open:** who survives, person by person; which further peoples count as long-lived; and everything the design leaves undesigned on purpose (any dated event from 2838 to 4000, any institution's survival (answered in part 15 December 2026: four polities, the Star Rangers and the Oversight Council, in `intake-2026-12-15-interstellar-alliance.md`), Earth, made minds, what any voyage found, how speech changed).
 
 ## Addendum, 15 December 2026: Tobble's universe in the Fifth Millennium (`origin: his`)
 
