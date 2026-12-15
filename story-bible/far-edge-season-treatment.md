@@ -4,6 +4,8 @@ Unpublished planning note, written before any chapter of the season is drafted. 
 
 This note compares four possible premises, recommends one, and sets it out in the shape of `contemplative-season-treatment.md`: where the record stands, the premise, the setting and cast, the thread, seven episodes, the recognition the ending turns on, what the season must not touch, and the choices that are his. Nothing here is prose, and nothing here is canon until a chapter carries it. Nothing under `src/` changes and no thread is registered. The choices are indexed in `open-questions.md`. **RULED 15 December 2026:** (a) on all eighteen choices. Asked *"Do you want Season 19 as recommended on all eighteen?"*, he answered *"Yes, all eighteen"* (`origin: accepted`; `intake-2026-12-15-next-season.md`, *Ruled*). The body below is left as it was put to him, so where it says *proposed*, *open* or *his to confirm*, the ruling under *Choices that are his* is the answer.
 
+**The length of the leg is the one exception.** The treatment assumed *some months* each way. The hauler sheet (`starship-design.md`, sheet I) found 440 days out and 480 home, and he took the longer journey the same day, verbatim *"Yes, all three"* (`origin: accepted`; `intake-2026-12-15-next-season.md`, *The hauler, ruled*). So the season opens in 2838 and closes in 2840. The passages that assumed otherwise are corrected in place and marked *corrected*. None of the eighteen choices is reopened, and their text is unchanged.
+
 Written by Fable as planning. The prose is Fable's when the chapters are drafted, and so is every piece of design the season needs (the hauler, its crew and their names, the Line's customs on a leg, what language passes between a Tally and a Line crew). The computed parts (the length of the leg, the hauler's thrust and weight, every date) are Opus's to check before a chapter carries one (`CLAUDE.md`, *Which model does which work*). Names and figures below are proposals.
 
 ---
@@ -27,7 +29,7 @@ Written by Fable as planning. The prose is Fable's when the chapters are drafted
 
 **Why not B, yet.** Planning its first season would itself decide things he left open on purpose this week. The thread `fifth-millennium` is registered *"only once a first season is planned"*, so the treatment is the trigger. The tessellate beings' date is, in that intake's words, *"to be fixed when the first season is planned"*, and he kept it open on 15 December 2026, verbatim *"Keep it open"* (`intake-2026-12-15-regions-and-peoples-by-4275.md`). The institution that keeps the second cycle's record has no name (*"under whatever name it has"*). Toval and Syra are alive in 4275 and *"not placed in any story"*. Earth, made minds, what any voyage found, how speech changed, how the Community works and which colonies stand outside it were each left undesigned on purpose until a chapter needs them (the intakes' own heading, *"Left open, on purpose"*). A first season is that chapter, so B is the larger opening, and it deserves a treatment of its own in which those designs are the choices. It is deferred here, not refused (choice 18).
 
-**Why not C, yet.** The thread is his own, from his own film, and the note of his ruling leaves three things open: which thread carries her, when it is written, and whether the film's particulars come with it. Its opening situation, a new Deputy joining a watch, is Season 9's. Its natural frame, a woman remembering from 2894, pulls against *the story reads forwards* unless he chooses otherwise. It is better opened at his word. The year proposed below, 2838, stays clear of her 2841.
+**Why not C, yet.** The thread is his own, from his own film, and the note of his ruling leaves three things open: which thread carries her, when it is written, and whether the film's particulars come with it. Its opening situation, a new Deputy joining a watch, is Season 9's. Its natural frame, a woman remembering from 2894, pulls against *the story reads forwards* unless he chooses otherwise. It is better opened at his word. The years of the season, 2838 to 2840, stay clear of her 2841 (*corrected 15 December 2026*; it read *2838*).
 
 **Why not D.** The terminus and the 2732 recovery are shut mysteries, kept at his word *"until its own season"*, and a season there needs him to author who had been waiting. It is on the *Never without Dermot* list and is not proposed.
 
@@ -88,7 +90,7 @@ The Tally never landed, and inside a sealed hull the count is still what keeps t
 - **Aliens are not allegories, and neither are the Tally.** No ideology is named or implied. Seed 1's own line: shown, not argued.
 - **Service terms.** Between roles Tare is, in the Concord's word, *free*. The season never calls anyone idle, unemployed or a volunteer.
 - **The uniform.** Calla is in uniform whenever she acts for the Corps and out of it only off duty. That is a rule the season uses, in E02 and E07.
-- **Age reads healthy.** No age is given for Tare, and twelve years on from her page she is as she was.
+- **Age reads healthy.** No age is given for Tare, and from her page in 2826 to the crossing in 2839 is thirteen years, and to Knarrheim in 2840 fourteen; she is as she was (*corrected 15 December 2026*; it read *twelve years on*).
 - **The Archive is open.** What the chapters establish enters the Tally, Tare, Tove Strand and Knarr Line pages afterwards as revisions that say so.
 
 **The *Never without Dermot* list, item by item.**
@@ -118,13 +120,13 @@ A reader of the Tally's ledgers rides the Line's long leg in from the Mooring, a
 
 The Corps sends one Ranger out on the Line's run to sit with her on the way in. Its outreach office, which sees the most public moment the Corps has had at the far edge in two generations, sends its imager, Calla Brede.
 
-The hauler is Tove Strand's. It flies out for some months with Calla aboard, stands off the mooring while one person comes across, and flies home for some months with two passengers and a crew of five.
+The hauler is Tove Strand's. It flies out for 440 days with Calla aboard, spends thirty days at the far edge, at the end of which one person comes across, and flies home for 480 days with two passengers and a crew of five (*corrected 15 December 2026*; both legs read *some months*).
 
 **What is at stake, and for whom.**
 
 - **Tare** has never had an hour that was not on a book. Aboard the hauler she holds no role, and nothing she does can be put back into her people's count. In her own terms she is carried and not counted, which is the reverse of what her birth was. Her language has one word for waste and for a lie. She must find out what she is on a leg where nothing she does is entered, and she must decide what she will write of that leg, since a Tally who goes away comes home with an account.
 - **Calla** controls how the Corps looks, and has nearly lost track of who she is when she is not presenting anything (the seed). She rides out with a plan for how the first Tally off the hull will be shown to the public. The person who comes across does not hand the book across, does not look at the lens and cannot be arranged. Calla's whole output for the voyage may be nothing, and she will have to put her name to that.
-- **Tove's** craft is estimation, on the run that carries the Survey's readers to people who find estimating indecent. Now the most exact person she will ever meet is in her hull for some months, counting it. An estimator's whole craft is laid open to a count, and she has to decide whether to open the books.
+- **Tove's** craft is estimation, on the run that carries the Survey's readers to people who find estimating indecent. Now the most exact person she will ever meet is in her hull for 480 days, counting it (*corrected 15 December 2026*; it read *some months*). An estimator's whole craft is laid open to a count, and she has to decide whether to open the books.
 
 **Why it grows in intensity.** Nothing is imposed from outside and there is no deadline but the leg's own end. Each episode takes away one easy way of filling the hours. Calla's work is stopped by order (E02), then has no subject (E03). Tare's count has nothing it is needed for (E04), then damages the one thing it touches (E05). At turnover there is an hour in which nobody does anything at all (E06). On the last night Tare's count and Tove's estimate are set side by side, and she must enter the difference under a head (E07). The climax is an entry made quietly at a table.
 
@@ -134,7 +136,7 @@ The hauler is Tove Strand's. It flies out for some months with Calla aboard, sta
 
 ## Setting, cast and thread
 
-**Setting.** One hull and three places it touches. The hauler is a Knarr Line ice hauler on the far-edge prospecting allocation, with a common berth, a galley, a lock and a few ports. The run is flown in convoy, as Tove Strand's page has it (*"she brings the convoy in"*). The season stays aboard her hull, and the convoy's other hulls are in company and off the page; how many they are is not on the record and is not stated. It is first seen leaving the Belt, then at the standing-off distance from the Tally's mooring in the scattered disc, then at berth on Knarrheim. The Tally's hull is seen only from outside, as a few warm lights. The year proposed is 2838 UCSD.
+**Setting.** One hull and three places it touches. The hauler is a Knarr Line ice hauler on the far-edge prospecting allocation, with a common berth, a galley, a lock and a few ports. The run is flown in convoy, as Tove Strand's page has it (*"she brings the convoy in"*). The season stays aboard her hull, and the convoy's other hulls are in company and off the page; how many they are is not on the record and is not stated. It is first seen leaving the Belt, then at the standing-off distance from the Tally's mooring in the scattered disc, then at berth on Knarrheim. The Tally's hull is seen only from outside, as a few warm lights. The season opens in 2838 UCSD, reaches the mooring in 2839 and berths in 2840 (*corrected 15 December 2026*; it read *the year proposed is 2838 UCSD*). The dates are in `starship-design.md`, sheet I.
 
 **Cast.** Seven people aboard on the way home, and one more at the end.
 
@@ -246,14 +248,14 @@ That changes how the beginning reads without unsaying it. Tove did estimate, and
 
 ## Figures to compute (Opus, before E01)
 
-These are bearings, not proposals for the page.
+These are bearings, not proposals for the page. **Worked 15 December 2026** in `starship-design.md`, sheet I, and checked by Opus. Each item below is corrected to what the sheet found.
 
-- **The leg.** Neither the mooring's distance nor the hauler's thrust is on the record. As arithmetic only: 45 astronomical units is about 6.73 × 10¹² m. Under steady thrust with turnover at the midpoint the time is 2√(d/a). At a hundredth of a g that is about 190 days; at four hundredths, about 96. So *some months each way* is safe, and a day count is not, until a hauler sheet exists.
-- **Why no fold shortens the run.** Fold drives run between the Solar System's own worlds (`the-generation-ark-era.md`). The season assumes none serves the far edge. One sentence of lore may be needed to say why, and it must be checked against `ftl-mechanics.md` and `lagrange-fold-points.md`.
-- **Weight aboard.** Thrust of a few hundredths of a g is almost no weight. Whether the hauler's living space is spun is the hauler sheet's question, and the still hour at turnover depends on the answer only for how the hour feels.
-- **What the margin is made of.** Breathing costs the same wherever people sit, so the common berth draws nothing extra in air. The margin has to be in provisions, power and hours: stores above ration, light and heat after the meal, and hands aboard beyond what the machine-work needs (`starship-design.md`, principle 11). The hauler sheet should say which, with figures, before Tare's count in E04 is written, since the recognition rests on that count being right.
-- **The hauler sheet** itself is Fable's in `starship-design.md`, before any picture.
-- **The year.** 2838 UCSD is later than every year a published chapter carries. A search of the `timestamp:` lines under `src/seasons/` on 15 December 2026 finds none of 2838 or later, and the latest is *2837 UCSD, Late Summer* (S02E13C01). The 14 December design's *"not before 2947"* is a lower bound and still holds.
+- **The leg.** Neither the mooring's distance nor the hauler's thrust is on the record. As arithmetic only: 45 astronomical units is about 6.73 × 10¹² m. Under steady thrust with turnover at the midpoint the time is 2√(d/a). At a hundredth of a g that is about 190 days; at four hundredths, about 96. Neither holds (*corrected 15 December 2026*; it concluded that *some months each way* was safe). They peak at about 810 and 1,600 km/s, and `the-fusion-ceiling.md` allows *"a few hundred at most on long hauls"*. Under the ceiling, with the mooring taken at 35 AU, the leg is **440 days out and 480 home**, at a little over a thousandth of a g. He ruled for it (H1 (a)). Why an ark came to be moored that near stays unexplained (H2 (a)).
+- **Why no fold shortens the run.** Fold drives run between the Solar System's own worlds (`the-generation-ark-era.md`). The season assumes none serves the far edge. One sentence of lore may be needed to say why, and it must be checked against `ftl-mechanics.md` and `lagrange-fold-points.md`. *The sheet proposes one:* no fold route has been found that ends in the scattered disc.
+- **Weight aboard.** Thrust of a little over a thousandth of a g is no weight to speak of (*corrected 15 December 2026*; it read *a few hundredths*). The sheet spins the living space, in two houses at 0.60 g, and stops the rotor at turnover, so weight goes for the still hour and comes back after it. Those figures are *chosen, not ruled*.
+- **What the margin is made of.** Breathing costs the same wherever people sit, so the common berth draws nothing extra in air. The margin has to be in provisions, power and hours: stores above ration, light and heat after the meal, and hands aboard beyond what the machine-work needs (`starship-design.md`, principle 11). The hauler sheet should say which, with figures, before Tare's count in E04 is written, since the recognition rests on that count being right. *The sheet does:* on the inbound leg, 1,344 kg of stores, 3,840 hours and 1,440 kWh (*five for four*, *chosen, not ruled*).
+- **The hauler sheet** itself is Fable's in `starship-design.md`, before any picture. *Written:* sheet I.
+- **The years.** The season runs from 2838 UCSD, day 75, to 2840, day 295, in the sheet's working dates (*corrected 15 December 2026*; it read *2838* alone). 2838 UCSD is later than every year a published chapter carries. A search of the `timestamp:` lines under `src/seasons/` on 15 December 2026 finds none of 2838 or later, and the latest is *2837 UCSD, Late Summer* (S02E13C01). The 14 December design's *"not before 2947"* is a lower bound and still holds.
 
 ---
 
@@ -301,6 +303,7 @@ Each has a recommendation, (a) unless said, and its basis. They are put together
     (a) **Recommended.** 2838 UCSD, with seasons of the year in the timestamps and day counts only once the leg is computed. *Basis:* the story reads forwards; it is later than every year a published chapter carries, and clear of 2841.
     (b) No year, seasons only, as in Season 15.
     (c) 2827, beside the early seasons, with Tare still the reader of her page.
+    *Note, 15 December 2026, after the ruling:* the leg is now computed, and the season opens in 2838 and closes in 2840 (H1 (a), his *"Yes, all three"*). The choice stands as he made it: 2838 is the year the season opens, day counts may now be used, and 2840 is still clear of 2841.
 11. **Length and shape.**
     (a) **Recommended.** Seven episodes, the seventh in two chapters, no Episode 0, no strands. *Basis:* his seven-episode rule, and the last night and the landing make one short story together where the landing alone is slight.
     (b) The inbound leg only, opening at the mooring, with Calla's outbound story told in passing.

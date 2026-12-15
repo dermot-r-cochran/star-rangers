@@ -207,11 +207,18 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
-## The next season: *The Long Leg* (proposed Season 19) — `far-edge-season-treatment.md`, `intake-2026-12-15-next-season.md`, 15 December 2026 — RULED 15 December 2026, (a) on all eighteen (*"Yes, all eighteen"*); nothing drafted
+## The next season: *The Long Leg* (proposed Season 19) — `far-edge-season-treatment.md`, `intake-2026-12-15-next-season.md`, 15 December 2026 — RULED 15 December 2026, (a) on all eighteen (*"Yes, all eighteen"*); the hauler's leg and the mooring RULED the same day (*"Yes, all three"*); nothing drafted
 
-His direction of 15 December 2026, verbatim: *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*. The treatment answers it for a season, and everything in it was proposed as `origin: extension`. It weighs four premises and recommends one. A Knarr Line hauler flies the far-edge run to the Tally's mooring and back in 2838 UCSD. It carries a Ranger out and brings a Tally reader, Tare, home with her, the first of her people the Archive holds off the hull. The season is the leg: seven episodes, the seventh the finale in two chapters, on a new ungated thread, with a clean close. Its recognition is that the pilot's rounding was the room a company leaves for what it does not count. Deferred, not refused: the Fifth Millennium's first season and Maeve's watch of 2841, each for a treatment of its own. Not proposed: *Patience First*. No chapter is drafted, no thread is registered, and nothing under `src/` changes.
+His direction of 15 December 2026, verbatim: *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*. The treatment answers it for a season, and everything in it was proposed as `origin: extension`. It weighs four premises and recommends one. A Knarr Line hauler flies the far-edge run to the Tally's mooring and back, from 2838 UCSD into 2840. It carries a Ranger out and brings a Tally reader, Tare, home with her, the first of her people the Archive holds off the hull. The season is the leg: seven episodes, the seventh the finale in two chapters, on a new ungated thread, with a clean close. Its recognition is that the pilot's rounding was the room a company leaves for what it does not count. Deferred, not refused: the Fifth Millennium's first season and Maeve's watch of 2841, each for a treatment of its own. Not proposed: *Patience First*. No chapter is drafted, no thread is registered, and nothing under `src/` changes.
 
 **RULED 15 December 2026: (a) on all eighteen.** Asked *"Do you want Season 19 as recommended on all eighteen?"*, he answered, verbatim, *"Yes, all eighteen"*. `origin: accepted`. He was shown the five shaping choices (1, 3, 4, 12 and 13) with their options, and the other thirteen as one line each giving the recommended answer, with the pull request (#2853) linked for the rest. He was also told that Calla Brede's outreach office is on no published page and would be a new fact, and that the ship sheet and the figures are still owed. The season's focus line is in `focus.md`; the thread's is approved and enters with its registration.
+
+**RULED later on 15 December 2026: two points of the hauler's sheet** (`starship-design.md`, sheet I; #2857). Asked *"Do you want all three as recommended: one more picture round from a 3D model, the longer journey, and the mooring left unexplained?"*, he answered, verbatim, *"Yes, all three"*. `origin: accepted`. The picture round is the Ossiri's (#2858).
+
+- **H1 (a):** the leg is 440 days out and 480 home, so the season runs from 2838 into 2840, replacing *some months*. Not taken: (b) about seven months each way at the 10 kW/kg edge; (c) *some months* with new drive physics.
+- **H2 (a):** the mismatch between the sheet's 35 AU and the roughly 650 AU an ark at a two-hundredth of a g would reach in two years stays unexplained, because any explanation runs through *the fault*. Not taken: (b) settle it now.
+
+Shown to him as his to amend, and still *chosen, not ruled*: the names, Calla Brede's post on the Survey Corps' liaison staff, and five for four with its figures. Not shown to him: the rotor's figures, that a Line hull has no master apart from its senior pilot, the ship's day, and the cast-off day. The intake lists the beats the longer leg strains, for the drafts.
 
 The answer taken in each is the one marked *recommended*. The options not taken are in the treatment's *Choices that are his*:
 
@@ -224,7 +231,7 @@ The answer taken in each is the one marked *recommended*. The options not taken 
 7. The Ranger aboard (recommended: Calla Brede of the 8 December seeds, by role and trait only; her outreach office is on no page and is checked or proposed first).
 8. The Tally's weight, his open item in `starship-design.md` (recommended: the drum turns, as the published pictures show, with no figure stated).
 9. The Line's customs on a leg, and the margin (recommended: free hours after the meal, the medic's word on rest under convoy safety, the still hour, and a hull provisioned and crewed above need on the pilot's estimate).
-10. The year (recommended: 2838 UCSD).
+10. The year (recommended: 2838 UCSD). With H1, that is the year the season opens; it closes in 2840.
 11. Length and shape (recommended: seven episodes, the seventh in two chapters, no Episode 0, no strands).
 12. The recognition (recommended: the margin; not her name read two ways, which is Season 17's device).
 13. Where it ends (recommended: Knarrheim, where a Survey reading room, a new fact, keeps the leaves of the three showings, turned for her in the last chapter).
@@ -234,7 +241,7 @@ The answer taken in each is the one marked *recommended*. The options not taken 
 17. The rung, the gates and the editions (recommended: the general rung, ungated, no `tier=contemplative` block).
 18. What follows it (recommended: decided after he has read this one).
 
-Work owed, in order, and not decisions: the hauler sheet in `starship-design.md` (Fable); the treatment's *Figures to compute*, worked on it (Opus); the check on Calla Brede's office, which is on no published page; then Episode 1 (Fable), with the thread registered.
+Work owed, and not a decision: Episode 1 (Fable), with the thread registered. Done 15 December 2026 (#2857): the hauler sheet in `starship-design.md` (Fable), the treatment's *Figures to compute*, checked by Opus, and a proposed office for Calla Brede.
 
 ## The Ossiri designed, as options — `intake-2026-12-15-ossiri.md`, `species-design.md` (*The Ossiri, of Lentane*), 15 December 2026 — DESIGNED by Fable at his direction of that day to add new material; RULED 15 December 2026, all six as recommended (*"Yes, all six"*), the body Plan B
 

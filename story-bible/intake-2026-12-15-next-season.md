@@ -1,6 +1,6 @@
 # Intake: the next season, a treatment for a proposed Season 19 (15 December 2026)
 
-**Status.** RULED 15 December 2026: (a) on all eighteen choices (`origin: accepted`; *Ruled*, below). His direction is recorded here (`origin: his`), and what was made of it was proposed as `origin: extension`. The treatment is `far-edge-season-treatment.md`, and the choices are indexed in `open-questions.md`. Story bible only: nothing under `src/` changes, no thread is registered, and no chapter or page is drafted. The season's focus line is in `focus.md`.
+**Status.** RULED 15 December 2026: (a) on all eighteen choices (`origin: accepted`; *Ruled*, below). Two points of the hauler's sheet RULED later the same day (`origin: accepted`; *The hauler, ruled*, below). His direction is recorded here (`origin: his`), and what was made of it was proposed as `origin: extension`. The treatment is `far-edge-season-treatment.md`, and the choices are indexed in `open-questions.md`. Story bible only: nothing under `src/` changes, no thread is registered, and no chapter or page is drafted. The season's focus line is in `focus.md`.
 
 ## His words (`origin: his`)
 
@@ -22,6 +22,33 @@ Given in the desktop session on 15 December 2026 and relayed by the coordinating
 
 **What it settles.** Each choice as recommended in `far-edge-season-treatment.md`, *Choices that are his*, where the options not taken are kept. The proposed facts listed there are accepted for the season. None is canon until a chapter carries it. The season's focus line is approved and is in `focus.md`. The thread's line is approved with it and enters `focus.md` when the thread is registered.
 
+## The hauler, ruled 15 December 2026: the longer journey, and the mooring left unexplained (`origin: accepted`)
+
+An addendum. Fable wrote the hauler's sheet the same day (`starship-design.md`, sheet I; #2857), and two of its points went to him. Asked in the desktop session *"Do you want all three as recommended: one more picture round from a 3D model, the longer journey, and the mooring left unexplained?"*, he answered, verbatim:
+
+> Yes, all three
+
+The picture round is the Ossiri's and is recorded with them (#2858). The other two are the season's.
+
+- **H1. How long the leg is** (`origin: accepted`). **Ruled (a):** 440 days out and 480 home, so the season runs from 2838 into 2840. It replaces the treatment's *some months*, whose bearing broke the published fusion ceiling. Not taken: (b) about seven months each way, with a hull at the 10 kW/kg edge of the possible; (c) *some months* kept, with new drive physics.
+- **H2. Why the mooring is where it is** (`origin: accepted`). The sheet puts the mooring 35 AU out. An ark at a two-hundredth of a g would reach roughly 650 AU in two years. **Ruled (a):** the mismatch stays unexplained, because any explanation runs through *the fault*, which the record names and does not describe. Not taken: (b) settle it now.
+
+**Shown to him as his to amend, and not as ruled.** They stay *chosen, not ruled* (`origin: extension`): the names (*Gudrid* for the hull; Ragnhild Haugland, Eskil Rønning, Birger Forsberg and Hrafn Einarsson for the crew; Wanjiru Njoroge for the Survey reader); Calla Brede's post on the Survey Corps' liaison staff; and five for four, with its figures.
+
+**Not shown to him** (`origin: extension`): the rotor's figures (houses 60 m out, 3 rpm), that a Line hull has no master apart from its senior pilot, the ship's day, and the cast-off day (day 75 of 2838). The sheet's open items say so.
+
+**What it changes.** The treatment is corrected in place wherever it assumed *some months* or a season inside 2838, each correction marked. None of the eighteen choices is reopened. Choice 10 was for 2838, and it stands as the year the season opens.
+
+**What the longer leg strains** (for the drafts; nothing here is a decision of his):
+
+- *The absences.* Calla is away 950 days. Tare is off the hull for her 480 days in and then a leg home of 433 to 486, so about two and a half years at the least, and she is back aboard in the last days of 2841 at the very earliest, off the page.
+- *E02.* Forty days out still stands, but the crossing she is planning is then some 430 days away, so a ninth version that early reads as more of a habit than the treatment assumed.
+- *The gaps between episodes.* About 430 days pass between E02 and E03, and 240 on each side of turnover, with E05 somewhere in the first. E06 calls the still hour the first hour aboard that asks nothing of Tare, and by then she has been aboard eight months.
+- *The still hour.* The outbound turnover falls on day 220, between E02 and E03. So Calla and the crew have already sat through one, off the page.
+- *E07.* The round figures of the first night are 950 days old. Tove signs for another run of the same length on the day she berths.
+- *The invitation.* It is dated 2838, and cast-off is on day 75 of that year, so it must be received and answered inside 75 days. Cast-off can move as late as day 146.
+- *The seasons of the year.* The timestamps span three years: Early Spring and Spring 2838 (E01, E02), Summer 2839 (E03, E04), Late Winter 2840 (E06) and Autumn 2840 (E07).
+
 ## The reading taken (`origin: extension`)
 
 - **A treatment first, not chapters.** The direction is a standing permission to add. It extends the prose permission of 25 July 2026 and the rule of 31 October 2026 on when Fable may extend canon. Point 4 of `intake-2026-12-15-new-material.md` reads it the same way: *"A new season starts as a treatment, with numbered choices left open for him. No chapter of it is drafted before he rules on them."* A new season carries choices that are his (a thread, a year, new facts about a people), so this note stops at the treatment.
@@ -32,7 +59,7 @@ Given in the desktop session on 15 December 2026 and relayed by the coordinating
 
 ## What was made of it (`origin: extension`)
 
-`far-edge-season-treatment.md` proposes Season 19, working title *The Long Leg*, on a new ungated thread, *The Far Edge*. A Knarr Line hauler flies the far-edge run to the Tally's mooring and back in 2838 UCSD. It carries one Ranger out and brings a Tally reader home with her, and the season is the leg. Seven episodes, the seventh in two chapters.
+`far-edge-season-treatment.md` proposes Season 19, working title *The Long Leg*, on a new ungated thread, *The Far Edge*. A Knarr Line hauler flies the far-edge run to the Tally's mooring and back, from 2838 UCSD into 2840 (*corrected 15 December 2026, with H1; it read "in 2838 UCSD"*). It carries one Ranger out and brings a Tally reader home with her, and the season is the leg. Seven episodes, the seventh in two chapters.
 
 Every part of it is a proposal made inside rules he set, and each rule is named:
 
@@ -72,7 +99,7 @@ A second season of *The Quiet Houses* was not weighed, because it waits until he
 - `CLAUDE.md` in full; `contemplative-season-treatment.md` and `intake-2026-12-08-contemplative-season.md`; `focus.md`; `narrative-gaps-checklist.md`; `thread-completion-2026-11-27.md`; `ideas.md`, by heading and in the sections that bear on a season; `open-questions.md`, its triage notes and its headings, and these sections in full: the quiet-hours seeds, the *Patience First* watch item, Five-O's second-season question, the three parked ideas of 19 November, the companion life form on Ilenne, the rate of boundary effects, Maeve and the 2840s watch, the 18 October thread ruling, and the two Tally sections (its other open sections were read by heading only); the Fifth Millennium intakes and designs of 11 to 15 December 2026; the two seed intakes of 8 December 2026; `starship-design.md`, principles 10 and 11 and its open items; `intake-2026-09-12.md`, the Tally section; `images.md`, the entries for the Tally and for Tare.
 - The pages the season stands on: `src/lore/the-tally.md`, `the-generation-ark-era.md`, `knarr-line.md`, `knarrheim.md`; `src/characters/tare.md`, `tove-strand.md`.
 - Searches, 15 December 2026, at `origin/main` `314254b6`: no file under `src/seasons/` contains *Tally*, *Tare*, *Knarr*, *Knarrheim*, *Saltvik*, *Strand* or *far-edge*; no Markdown file under `src/` contains *Calla Brede* or *outreach*; no `timestamp:` line under `src/seasons/` carries 2838 or a later year, and the latest is *2837 UCSD, Late Summer* (S02E13C01).
-- Arithmetic, a bearing only and marked for Opus's check: 45 au is 45 × 1.496 × 10¹¹ m, about 6.73 × 10¹² m. Under steady thrust with turnover at the midpoint, t = 2√(d/a). At 0.0981 m/s², t is about 1.66 × 10⁷ s, about 190 days. At 0.392 m/s², t is about 8.28 × 10⁶ s, about 96 days. Neither the distance nor the thrust is on the record.
+- Arithmetic, a bearing only and marked for Opus's check: 45 au is 45 × 1.496 × 10¹¹ m, about 6.73 × 10¹² m. Under steady thrust with turnover at the midpoint, t = 2√(d/a). At 0.0981 m/s², t is about 1.66 × 10⁷ s, about 190 days. At 0.392 m/s², t is about 8.28 × 10⁶ s, about 96 days. Neither the distance nor the thrust is on the record. *Superseded the same day:* both thrusts break the fusion ceiling, and the leg is 440 and 480 days (H1).
 
 ## The eighteen choices, RULED 15 December 2026
 
@@ -82,9 +109,9 @@ All (a). The choices of `far-edge-season-treatment.md`, each with its options, o
 
 None of it is a decision of his. In order:
 
-1. **The hauler's sheet** in `starship-design.md` (Fable), before any picture or chapter.
-2. **The figures** in the treatment's *Figures to compute* (Opus), on that sheet: the leg's length, thrust and dates, why no fold shortens the run, the weight aboard, and what the margin is made of.
-3. **The check on Calla Brede's office** against the Corps' pages, before a chapter carries a title. No published page names an outreach office of the Corps, so what is needed is a proposed name and place for one.
+1. **The hauler's sheet** in `starship-design.md` (Fable), before any picture or chapter. *Done 15 December 2026* (#2857).
+2. **The figures** in the treatment's *Figures to compute* (Opus), on that sheet: the leg's length, thrust and dates, why no fold shortens the run, the weight aboard, and what the margin is made of. *Done 15 December 2026:* worked in the sheet and checked by Opus, with one figure corrected (a way of turning the hull that the Line does not use).
+3. **The check on Calla Brede's office** against the Corps' pages, before a chapter carries a title. No published page names an outreach office of the Corps, so what is needed is a proposed name and place for one. *Proposed 15 December 2026:* the Survey Corps' liaison staff, *chosen, not ruled*.
 4. **Episode 1** (Fable), with the thread `far-edge` registered and its focus line entered in `focus.md` in the same pull request. Then one episode at a time.
 5. After the chapters land: revisions to the Tally, Tare, Tove Strand, Knarr Line and Knarrheim pages that say what the prose established.
 

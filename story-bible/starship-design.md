@@ -214,7 +214,8 @@ figures follow from the principles and real physics and are his to change.
 - **Weight** (derived): the hull is a **drum spun about its long axis**, the
   axis along the line of travel (principle 7). A working figure: **200 m
   diameter, 3 rpm, about 1 g at the inner wall**; a smaller company might run
-  0.6 g at 2.5 rpm on 140 m. Length is what provisioning needs, not what
+  0.49 g at 2.5 rpm on 140 m (*corrected 15 December 2026, from 0.6 g, by
+  principle 7's own formula*). Length is what provisioning needs, not what
   weight needs: **one to two kilometres** for a company of thousands with
   farms, stores and a century's spares.
 - **Layout** (derived): a non-rotating spine runs the length, carrying the
@@ -242,7 +243,8 @@ figures follow from the principles and real physics and are his to change.
 - **Shape** (derived): a **spine** with **two short counter-rotating drums**
   amidships (principle 7, so the reference sets sit on a hull with no net
   spin): each about **60 m diameter at 4 rpm for about 0.5 g**, or 90 m at
-  3 rpm for 0.9 g; one drum carries the mixed-biology habitat including the
+  3 rpm for 0.45 g (*corrected 15 December 2026, from 0.9 g, which is what a
+  90 m radius gives*); one drum carries the mixed-biology habitat including the
   aquatic corridor, the other the ordinary quarters and stores. The reference
   sets sit on the spine, as far apart as the hull allows, in sealed plain
   housings.
@@ -433,10 +435,25 @@ page already pictured, a small plain unmarked cylinder.
 
 Added 15 December 2026 for Season 19 (`far-edge-season-treatment.md`, ruled
 that day, (a) on all eighteen), which owes this sheet before any chapter or
-picture. The design is Fable's. Every computed figure is Opus's to check
-before a chapter carries one, and the figures are numbered at the foot of the
-sheet. Names, and the figures of the two customs, are marked *chosen, not
-ruled*. Nothing here is canon until a chapter or a page carries it.
+picture. The design is Fable's (`origin: extension`). Two points of it were
+put to Dermot and ruled the same day (*Ruled*, next). Opus has checked the
+computed figures, which are numbered at the foot of the sheet with what each
+check found. Names, and the figures of the two customs, are marked *chosen,
+not ruled*. Nothing here is canon until a chapter or a page carries it.
+
+- **Ruled 15 December 2026** (`origin: accepted`;
+  `intake-2026-12-15-next-season.md`, *The hauler, ruled*). Asked *"Do you
+  want all three as recommended: one more picture round from a 3D model, the
+  longer journey, and the mooring left unexplained?"*, he answered, verbatim,
+  *"Yes, all three"*. The picture round is the Ossiri's, not this sheet's.
+  - **H1 (a), the longer journey.** The leg is **440 days out and 480 home**,
+    and the season runs from 2838 into 2840, in place of the treatment's
+    *some months*. Not taken: (b) about seven months each way, at the 10 kW/kg
+    edge of the possible; (c) *some months*, with new drive physics.
+  - **H2 (a), the mooring left unexplained.** This sheet puts the mooring at
+    35 AU. An ark on principle 14's two-hundredth of a g would be about
+    650 AU out after two years. The mismatch stays unexplained, because any
+    explanation runs through *the fault*. Not taken: (b) settle it now.
 
 - **Purpose** (canon): a Knarr Line hauler *"on the far-edge prospecting
   allocation, out past the last of the Belt's worked claims and back, a leg
@@ -455,7 +472,8 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
   *"a few hundred at most on long hauls"* and *"a few thousandths of a g"*
   (`the-fusion-ceiling.md`). Under the ceiling the leg is fourteen to
   sixteen months each way, worked below, and the season runs from 2838 into
-  2840. That is his to accept or change (*Open items*).
+  2840. He took the longer leg (H1 (a), above), and the treatment is corrected
+  to match.
 - **The law of the leg** (derived; principle 14). A drive of jet power *P*
   and exhaust speed *v*ₑ gives thrust 2*P*/*v*ₑ and spends mass at
   thrust/*v*ₑ. So for a hull of mass *m* under acceleration *a*,
@@ -655,9 +673,11 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
   one rotor makes the hull a gyroscope: 7.0 × 10⁸ N·m·s of angular
   momentum (two 300 t houses and two 25 t arms at 3 rpm). Physics leaves
   two ways round. The turning rotor can be forced round with the hull,
-  for about 5.2 t of water, but through a 20-minute swing the houses rock
-  fore and aft by a hundredth of a g every twenty seconds, a tilt of about
-  a degree, and the hub bearing carries the whole torque (1.8 MN·m). Or
+  for about 5 t of water, but through a 20-minute swing the houses rock
+  fore and aft every twenty seconds, by a hundredth of a g on average and two
+  hundredths when the swing is fastest, a tilt of one to two degrees, and the
+  hub bearing carries the whole torque (1.8 MN·m on average, 3.7 at the
+  peak). Or
   the rotor is stopped first, for about 8.4 t. **The Line stops it**
   (*chosen*, as convoy-safety practice, not forced). So turnover is four
   things, and they take an hour:
@@ -785,29 +805,46 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
   number, nothing of their hull's inside, no name or real identity for the
   body, no length for the standing-off distance, nothing of their side of
   the crossing, and nothing of the ark's own flight to the mooring, which
-  runs through *the fault*.
-- **Figures for Opus to check**, before E01:
+  runs through *the fault*. That last is now ruled: it stays
+  unexplained (H2 (a)).
+- **Figures, checked by Opus on 15 December 2026.** All match but one, the
+  other way round in item 9, which is corrected. Two passes were made the same
+  day. The first recomputed items 1, 3, 4, 6, 7, 8, 10, 11, 12, 13 and 14, and
+  in item 9 the angular momentum and the spin-down water. The second, made when
+  the ruling was recorded, worked items 2, 5 and 15 and the rest of item 9. The
+  check is of the arithmetic. It does not make a *chosen* figure a ruled one:
   1. The law *R* − 1 = 8*d*²/(α₀*T*³), and that 3.5 kW/kg returns the
      page's Mars and Jupiter times.
-  2. The treatment's bearing: 810 and 1,600 km/s.
+  2. The treatment's bearing: 810 and 1,600 km/s (813 and 1,624).
   3. The two legs: 32.8 AU in 440 days and 37.3 AU in 480; accelerations
      and peak speeds.
   4. The geometry: 3 AU and 35 AU, 0.190° a day, 40° short at cast-off,
      140° past at berthing, and the range 433 to 486 days.
-  5. The dates, the leap year and the cast-off window (day 146).
+  5. The dates, the leap year and the cast-off window (day 146). Every row of
+     the table holds. Cast-off on day 146 berths on day 366 of 2840, and on
+     day 147 it berths on day 1 of 2841. The season words run in the order the
+     record's timestamps use.
   6. The mass budget: 2,000 t on arrival (150 t of it reserve), 7,000 t
      for the leg, 9 GW; 3,273 t at turnover; the 64%; exhaust speeds and
      thrusts; 2.2 t of fuel.
   7. The reading of the kilowatt per kilogram (departure mass, not
      arrival mass), and the 792 days of the other reading.
   8. The rotor: 0.60 g, 18.8 m/s, the lean.
-  9. Turnover: 7.0 × 10⁸ N·m·s, 3.9 t, 0.6 t, the hour; and the other
-     way round, 5.2 t, a hundredth of a g, 1.8 MN·m.
+  9. Turnover: 7.0 × 10⁸ N·m·s, 3.9 t, 0.6 t, the hour. The 0.6 t takes the
+     hull as an even 300 m bar of 3,273 t, with jets at its ends at 3 km/s
+     (0.57 t). *Corrected:* the other way round was given as 5.2 t, a hundredth
+     of a g and 1.8 MN·m. The last two are averages over the swing. At the
+     0.3° a second this sheet gives as the fastest, they are two hundredths of
+     a g and 3.7 MN·m. The water is 4.9 t with jets 150 m from the middle, as
+     in the 0.6 t, and 5.2 t with jets at 140 m, so *about 5 t*. The Line does
+     not turn this way, so nothing else in the sheet moves.
   10. Radiators: 42,500 m².
   11. The stores table, row by row and in total, and the canisters.
   12. The hours: 32 set, 40 shipped, 3,840 on the leg.
   13. Light and heat: 1,440 kWh, and one part in six million.
   14. E02's 0.54 AU and 47 km/s at forty days.
+  15. The hold: 7,150 t of ice at 917 kg/m³ is 7,800 m³, and a round frame
+      16 m across and 40 m long holds 8,040 m³.
 
 ---
 
@@ -835,18 +872,23 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
 - Antariksha's hub figures (G): its diameter and length, whether a spine runs the full axis, and where docking sits; the page fixes the drums and the hub's purpose and nothing else.
 - Ligeia's ring figures (H): its diameter and spin rate, how many spokes, how many people it holds, and whether its hub carries the Authority's docks alone or a landing-craft yard as well; the page fixes full spin gravity, high orbit around Titan and the ring, and nothing else.
 - The High Captain's command ship (principle 12): its class name, its size, how a session is hosted (whose ship, by rotation or by the Triumvirate's), and whether it gets a sheet (G) before any page or picture needs it.
-- The far-edge hauler (I). Each is *chosen, not ruled*:
-  - whether Season 19 takes the leg the fusion ceiling gives (440 days out
-    and 480 home, so 2838 into 2840) in place of the treatment's *some
-    months each way*, and with it the mooring's distance (35 AU, taken from
-    the Line's side) and the cast-off day (day 75 of 2838);
-  - the rotor (two houses 60 m out, 3 rpm, 0.60 g), and that a hauler
-    carries one rotor and stops it at turnover;
-  - five for four: the four hands the protocols are taken to require, the
-    1.6 kg ration, the 2.0 kg issue and the eight-hour hand's day;
-  - that a Line hull has no master apart from its senior pilot;
-  - the names (*Gudrid*, Ragnhild Haugland, Eskil Rønning, Birger
-    Forsberg, Hrafn Einarsson, Wanjiru Njoroge) and Calla Brede's office
-    (Survey Corps liaison staff).
+- The far-edge hauler (I). The length of the leg and the mooring's unexplained
+  distance are **ruled, 15 December 2026** (H1 (a) and H2 (a), in the sheet).
+  The rest is *chosen, not ruled*, and his to amend. None of it waits on an
+  answer.
+  - Shown to him as his to amend, and not as ruled:
+    - the names (*Gudrid*, Ragnhild Haugland, Eskil Rønning, Birger
+      Forsberg, Hrafn Einarsson, Wanjiru Njoroge);
+    - Calla Brede's office (the Survey Corps' liaison staff);
+    - five for four: the four hands the protocols are taken to require, the
+      1.6 kg ration, the 2.0 kg issue and the eight-hour hand's day.
+  - Not shown to him:
+    - the rotor's figures (two houses 60 m out, 3 rpm, 0.60 g);
+    - that a Line hull has no master apart from its senior pilot;
+    - the ship's day;
+    - the cast-off day (day 75 of 2838).
+  - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
+    the thirty days at the far edge, and that a hauler carries one rotor and
+    stops it at turnover.
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)
   once he has ruled on the open items; until then they are planning.
