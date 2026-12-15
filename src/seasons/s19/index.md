@@ -1,0 +1,58 @@
+---
+layout: base.njk
+title: "Season 19"
+eleventyComputed:
+  description: "Episodes and chapters in Season 19 of {{ site.name }}."
+permalink: /seasons/s19/
+---
+<nav class="chapter-breadcrumb" aria-label="Season location">
+  <ol class="breadcrumb" role="list">
+    <li><a href="/star-rangers/seasons/">Seasons</a></li>
+    <li aria-current="page">Season 19</li>
+  </ol>
+</nav>
+
+<h1 class="page-title">Season 19</h1>
+<p class="page-intro">
+  The first season of The Far Edge. The <a href="/star-rangers/lore/knarr-line/">Knarr Line</a> flies a far-edge run, out past the last of the Belt's worked claims and back, and at the end of it is the body where <a href="/star-rangers/lore/the-tally/">the Tally</a> have been moored for three centuries. It is told from one hauler of the convoy, which its crew call <em>Gudrid</em>. The leg is long and nothing on it can be hurried.
+</p>
+<p class="page-intro">
+  Episode 1 opens on a custom, the first night out of <a href="/star-rangers/lore/knarrheim/">Knarrheim</a>. It is the early spring of 2838. The senior pilot, <a href="/star-rangers/characters/tove-strand/">Tove Strand</a>, tells the long one at the table of the common berth, and her company corrects her. The hull has one passenger, <a href="/star-rangers/characters/calla-brede/">Calla Brede</a>, a Ranger of the <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a> who makes the Corps' pictures. She writes down what she is told, listens to half of the story, and asks where she may work after the meal.
+</p>
+<p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (19 | threadForSeason).id }}/">{{ (19 | threadForSeason).name }}</a></p>
+
+{% set seasonNumber = "19" %}
+{% include "season-portraits.njk" %}
+{% set hasSeasonChapters = false %}
+{% set currentEpisode = "" %}
+{% for chapter in collections.chapters %}
+  {%- if (chapter.data.season ~ "") == seasonNumber -%}
+    {%- if not hasSeasonChapters %}{% set hasSeasonChapters = true %}{% endif -%}
+    {%- set episodeValue = chapter.data.episode ~ "" -%}
+    {%- if episodeValue != currentEpisode -%}
+      {%- if currentEpisode %}</ul></div>{% endif -%}
+      {%- set currentEpisode = episodeValue -%}
+      <div class="season-block">
+        <h2 class="season-block__title">
+          <a href="/star-rangers/seasons/s19/e{{ chapter.data.episode | zeroPad }}/">Episode {{ chapter.data.episode }}</a>
+        </h2>
+        <ul class="chapter-list" role="list">
+    {%- endif -%}
+          <li class="chapter-list__item">
+            <a href="/star-rangers{{ chapter.url }}">
+              <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
+              <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
+              {%- if chapter.data.location -%}
+              <span class="chapter-list__loc">{{ chapter.data.location }}</span>
+              {%- endif -%}
+            </a>
+          </li>
+  {%- endif -%}
+{% endfor %}
+{% if hasSeasonChapters %}
+  </ul></div>
+{% else %}
+  <p class="page-intro">This edition carries no chapters of this season.</p>
+{% endif %}
+
+{% include "season-nav.njk" %}

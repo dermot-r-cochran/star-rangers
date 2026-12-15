@@ -161,6 +161,12 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
     it keeps, told from inside. No case is opened and nobody presses. One season, begun.
   </p>
   <p class="thread-section__description">
+    And <a href="/star-rangers/threads/far-edge/">The Far Edge</a>, Season 19 — a Knarr
+    Line hauler on the far-edge run, out past the last of the Belt's worked claims, told
+    from its common berth. Nobody aboard is short of anything, and nothing on the leg can be hurried.
+    One season, begun.
+  </p>
+  <p class="thread-section__description">
     <strong>Where:</strong> <strong>fianilchruinne.com</strong>, the canonical address,
     which shows every public page of the record; and
     <strong>sciencefiction.site</strong>, the same tier at its original address.
