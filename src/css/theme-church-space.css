@@ -908,6 +908,15 @@ a:focus {
 .archive-companions__item + .archive-companions__item {
   margin-top: var(--spacing-md);
 }
+/* A lore page grouped under its glossary entry (lib/archive-companions.js,
+   2026-12-15): tucked in beneath the term, closer than the next entry. */
+.archive-companions__item--grouped {
+  padding-left: var(--spacing-md);
+  border-left: 2px solid var(--color-border);
+}
+.archive-companions__item + .archive-companions__item--grouped {
+  margin-top: var(--spacing-xs);
+}
 .archive-companions__kind {
   margin-left: var(--spacing-sm);
   font-size: 0.8rem;
