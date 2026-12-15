@@ -4,7 +4,7 @@ title: "The Inherited Hand"
 category: "Physics"
 tags: [chemistry, handedness, biology, cross-biosphere, the-institute, xenochemistry, survey-corps, methodology]
 description: "The theory that a biosphere takes the handedness of its molecules from the cloud its star was born in: proposed at the Institute in 2774 UCSD on four systems, taught for most of the fifty-two years that followed as a rule, and ended in 2826 UCSD by a count of eighteen. The measurements under it still stand. The step from them to the life does not."
-plain: "Many small molecules can be built in two forms that mirror each other, like a left hand and a right. A living world uses one form and not the other, and that is called its hand. For more than forty years people were taught that a world gets its hand from the sky: the cloud its star was born in leaves the comets and small bodies of that system with slightly more of one form, and life follows. In 2826 UCSD a count of eighteen systems showed that this is wrong. In eight of them the life is built the opposite way to its own sky. The careful measurements behind the old idea are still good. What does set a world's hand is not yet known."
+plain: "Many small molecules can be built in two forms that mirror each other, like a left hand and a right. Earth's life uses one form and not the other, and that is called its hand. Other living worlds have hands too, often the opposite one. For more than forty years people were taught that a world gets its hand from the sky: the cloud its star was born in leaves the comets and small bodies of that system with slightly more of one form, and life follows. In 2826 UCSD a count of eighteen systems showed that this is wrong. In eight of them the life is built the opposite way to its own sky. The careful measurements behind the old idea are still good. What does set a world's hand is not yet known."
 known: learned
 known_note: "The rule is still in general teaching texts. That it has fallen is known, so far, mostly to the people who work on it."
 era: recent
@@ -16,9 +16,9 @@ It was called a rule by the people who taught it and a conjecture by the person 
 
 ## Two Hands
 
-Many of the small molecules of carbon chemistry can be built in two forms. The two have the same atoms joined in the same order, and they differ as a left hand differs from a right: each is the other's mirror image, and neither fits the other's glove. Left to itself, chemistry with no life in it makes the two in equal amounts, and life does not. Earth's life builds its proteins from one mirror form of their amino acids and makes no use of the other, and [a body from another biosphere is often built the opposite way](/star-rangers/lore/what-a-life-is-built-from/#nothing-hunts-or-infects-across-biospheres). The form a biosphere uses is called its hand.
+Many of the small molecules of carbon chemistry can be built in two forms. The two have the same atoms joined in the same order, and they differ as a left hand differs from a right: each is the other's mirror image, and neither fits the other's glove. Left to itself, chemistry with no life in it makes the two in equal amounts. Earth's life does not. It builds its proteins from one mirror form of their amino acids and makes no use of the other, and [a body from another biosphere is often built the opposite way](/star-rangers/lore/what-a-life-is-built-from/#nothing-hunts-or-infects-across-biospheres). Where a biosphere builds from one form in this way, the form it uses is called its hand.
 
-The theory answered one question: why a world has the hand it has.
+The theory answered one question, and asked it only of biospheres that have a hand to read: why a world has the hand it has.
 
 ## What It Claimed
 
@@ -50,7 +50,7 @@ Nobody needed the forecast, because a survey assays the life in any case. That i
 
 In 2817 UCSD Castellan began asking survey ships already bound for living systems to take a core on the way in, under the sampling standard Mwangi had written. He was not testing the rule. He believed it, and wanted to learn how small a lean could be and still set a hand.
 
-Eight years brought fifteen cores. One was struck out for a fault in its own log. Of the fourteen that stand, six agree with the life of their system and eight do not.
+Eight years brought fifteen cores. One was struck out because its own log shows that it did not travel clean. Of the fourteen that stand, six agree with the life of their system and eight do not.
 
 So eight living worlds are built from the mirror form their own sky leaned against. One would have been enough. With the first four systems the count is ten agreements in eighteen, and an even chance gives ten or more in eighteen about two times in five.
 
@@ -70,6 +70,6 @@ If that is the reason, it can be tested. Near freezing, the same halving takes a
 
 ## What the Record Does Not Hold
 
-Which systems the eighteen are, apart from the Solar System. How long any world's water stood before its life began. How fast a lean decays in a solvent that is not water. What the sciences of other peoples hold on the question. No picture is filed for this page yet.
+Which systems the eighteen are, apart from the Solar System. Whether every biosphere has a hand to read. How long any world's water stood before its life began. How fast a lean decays in a solvent that is not water. What the sciences of other peoples hold on the question. No picture is filed for this page yet.
 
 See also: [What a Life Is Built From](/star-rangers/lore/what-a-life-is-built-from/), [Clemence Mwangi](/star-rangers/characters/clemence-mwangi/), [Lucan Castellan](/star-rangers/characters/lucan-castellan/), [The Institute](/star-rangers/lore/the-institute/), [Cross-Biosphere Taxonomy: Frames and Lineages](/star-rangers/lore/cross-biosphere-taxonomy/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/).

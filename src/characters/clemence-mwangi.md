@@ -18,9 +18,9 @@ Clemence Mwangi is a xenochemist in the comparative chemistry unit of [the Insti
 
 The theory joined three pieces of her work, and the three still stand.
 
-She measured the lean. The bodies of a system that have never been warm carry a small excess of one mirror form of certain molecules. Her cores from four systems were the first in which it was measured outside the Solar System, and it has since been measured in fourteen more.
+She measured the lean. The bodies of a system that have never been warm carry a small excess of one mirror form of certain molecules. She measured it in cores from four systems. One was the Solar System, where the lean was already known, and the other three were the first in which it was found anywhere else. It has since been measured in fourteen more.
 
-She wrote the sampling standard. A core is drilled from below the surface of a primitive body, sealed at the cut and carried cold. An empty sealed cell, the blank, travels beside it and is opened with it, to show what the journey added. A log travels with both. The [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) takes every such core under her standard. One line of it is quoted more often than the rest: a core is struck for its log, never for its answer.
+She wrote the sampling standard. A core is drilled from below the surface of a primitive body, sealed at the cut and carried cold. An empty sealed cell, the blank, travels beside it and is opened with it, to show what the journey added. A log travels with both, and the blank's reading is entered in it. The [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) takes every such core under her standard. One line of it is quoted more often than the rest: a core is struck for its log, never for its answer.
 
 And she showed at the bench that an amplifying reaction, given a lean as small as her cores carried, ends in the hand the lean favours.
 
@@ -34,7 +34,7 @@ She did not write to correct them. She has said since that the four made it easy
 
 In 2825 UCSD Castellan sent her the work of fifteen cores, nine of them against the theory, and asked her to find the error. She asked him for the blanks. She kept the work four months, and read every log and every blank.
 
-One core's blank read above the limit her standard sets. It was one of the nine. She struck it. She struck none of the others, and told him that eight stood and that he should file.
+One core's log showed a blank above the limit her standard sets. It was one of the nine. She struck it. She struck none of the others, and told him that eight stood and that he should file.
 
 Ten agreements in eighteen is one more than the nine an even chance would most often give. She has not claimed the ten. She expects that a lean will one day be found to tilt the odds a little. She says with it that eighteen systems cannot show such a thing, and that she will not see the two hundred that could.
 

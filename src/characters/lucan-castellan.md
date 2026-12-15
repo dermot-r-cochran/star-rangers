@@ -24,7 +24,7 @@ The third disagreement came in 2822 UCSD. He went back to the first, read its lo
 
 By 2825 UCSD he had fifteen cores, and nine of them disagreed. He sent Mwangi the draft, the logs and what was left of the cores before he sent them to anyone else, and asked her to find the error. He had expected her to ask for time. She asked for the blanks, the empty sealed cells that travel beside each core to show what the journey added, and kept the work four months.
 
-She found one error. One core's blank read above the limit the standard sets. He had read that blank himself in 2824 UCSD and passed it. The core was one of his nine disagreements. She struck it, and told him that the other eight stood and that he should file.
+She found one error. One core's blank read above the limit the standard sets. He had read that blank himself in 2824 UCSD, entered the figure in the log, and passed it. The core was one of his nine disagreements. She struck it, and told him that the other eight stood and that he should file.
 
 He filed in 2826 UCSD: six agreements and eight disagreements among his own cores, and ten agreements in eighteen with her first four. Her check is named on the paper's first page.
 

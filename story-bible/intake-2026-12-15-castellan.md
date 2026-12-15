@@ -30,6 +30,7 @@ Why this theory and not another:
 
 - **The record has never asserted it.** `src/` was searched for *handedness*, *chiral*, *enantio-*, *racem-*, *mirror form*, *left-handed*, *right-handed*, *circularly*, *polaris-*, *meteorit-*, *carbonaceous*, *birth cloud*, *stellar nursery*, *amino acid*, *prebiotic*, *origin of life* and *abiogen-*. Handedness appears three times and its cause never: `what-a-life-is-built-from.md` twice (*"the opposite handedness"* as one of the ways another heredity differs, and tissue *"often of the opposite handedness"*), and `planets/trigrian.md` once (*"protein handedness"* as the second of three findings that closed the seeding question). The Journal entry *Science With More Than One Example* names *"the use of one mirror-image form of each molecule"* as a thing a second biosphere would test, which is the same subject from outside the story.
 - **A theory that claimed a recurring solution was not available.** *What a Life Is Built From* says *"the four requirements recur on every surveyed world; not one of the solutions does"*, so a fallen theory of a universal backbone, solvent or alphabet would have been false on the published page before Castellan was born. The inherited hand claims a *cause*, not a shared solution.
+- **It claims nothing of every biosphere.** The page scopes the theory to biospheres *that have a hand to read*, and marks as absent *whether every biosphere has a hand*. Single-handedness is not offered as a solution that recurs everywhere.
 - **It compares no two biospheres.** `cross-biosphere-taxonomy.md` has *"not one shared molecule between any of them"*, which the 1 November intake reads as *no two biospheres share a molecule of heredity*. The theory sets each living world beside its *own* system's primitive bodies, in a small handed compound both hold. The page says so in *What It Claimed*, so neither sentence moves.
 - **It is not panspermia.** What falls is small molecules without life, from the system's own bodies. The page says the refusal of seeded life (*"And no, it was not seeded"*) is untouched by the theory and by its fall.
 - **Real chemistry makes it plausible and makes its failure followable.** See *The chemistry, for Opus to check* below.
@@ -51,7 +52,7 @@ Extends *What a Life Is Built From* (the handedness it mentions and does not exp
 - **What sets a world's hand is left unknown on purpose.** The page says the count is what an even chance gives and that the record *does not on that ground call the hand a matter of chance*. See *Open for him*, 1.
 - Castellan's proposed reason (the lean decays in water; chance in a small place is larger than what is left) is on the page as his proposal, marked untested, with the test that would decide it.
 - **Shadows kept.** No system but the Solar System is named among the eighteen. No hand is given to Tír na nÓg, Trígrian, the Krenyi or any other published world or people. The page gives the Tír na nÓg file no mechanism: a theory that a sky sets a hand has fallen, and nothing is put in its place. No people's origin is touched.
-- **Marked absent:** which systems the eighteen are; how long any world's water stood before life; decay rates in other solvents; what other peoples' sciences hold; a picture.
+- **Marked absent:** which systems the eighteen are; whether every biosphere has a hand to read; how long any world's water stood before life; decay rates in other solvents; what other peoples' sciences hold; a picture.
 
 ### `src/characters/lucan-castellan.md` (new)
 
@@ -87,7 +88,7 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 | Her pronoun | *she* | |
 | Her people | Human | A non-human teacher would have needed a people's page, pronoun system and envelope read in full, and nothing bodily asserted |
 | Species, Castellan | Human | The seed does not say otherwise |
-| Their standing | Civilians, at the Institute, in a *comparative chemistry unit* | See *Open for him*, 2 |
+| Their standing | Civilians, at the Institute, in a *comparative chemistry unit* | A stretch, named as one: the Institute page gives its subject as boundary phenomena and the institutions that work at the edge of knowledge, and has no chemistry unit. See *Open for him*, 2 |
 | Title | *Dr.* in `aliases`, not in the page title | The form Ausma Reihl's and Maren Ilves's pages use |
 | *Xenochemist* | The seed's word, kept | By the usage rule of 28 September 2026, *xeno-* names a comparison across biospheres. Castellan's page says the unit's subject is what separate biospheres' chemistries have in common and what they do not |
 | The theory's name | **the inherited hand**; in teaching texts, *Mwangi's rule* | English. The page title is *The Inherited Hand* |
@@ -96,12 +97,12 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 | The first sample | Four systems, the Solar System among them | Few enough that believing it was a real overreach, and enough that it was not foolish |
 | Castellan's dates | Joined 2809; cores from 2817; first disagreement 2819; restored 2822; blank passed 2824; sent to her 2825; filed 2826 | *Has just disproved* is the seed's |
 | The counts | Fifteen cores, one struck; six agree, eight disagree; ten in eighteen with the first four | Worked below. An earlier draft had eleven in nineteen; changed because *eleven* is the record's overused number (`prose-style.md` §7) |
-| Her check | Four months; one core struck, a disagreement, for its blank | |
+| Her check | Four months; one core struck, a disagreement, because its log shows a blank above the standard's limit | The blank's reading is entered in the log, so the core is struck *for its log*, by her own rule |
 | Papers | Neither paper is titled or numbered | Institute paper numbers on the record are 8811 and 9204, both after 2831 UCSD, and no rate is given to interpolate from |
 | Status | *Active*, both | |
 | Lore category | *Physics* | The record has no chemistry category. *What a Life Is Built From* is filed under *Cosmology* for its formtype argument, which this page does not make |
 | `known` / `era` | `learned`, `recent` | The rule is in teaching texts; it entered the record after 2750 UCSD |
-| Tags | No season, thread, tier or edition tag on any page | Placement is not proposed |
+| Tags | No season, thread, tier or edition tag on any page | Placement is not proposed. None of the ten tags used appears in `lib/editions.js`, `lib/content-filter.js` or `lib/storyline-threads.js` |
 
 **Names checked.** *Lucan*, *Castellan*, *Clemence*, *Mwangi*, *Inherited Hand* and *Mwangi's rule* were searched in `src/` and `story-bible/` on 15 December 2026. None is used outside the seed notes. A first choice of surname, *Marchetti*, was dropped because it appears in `intake-2026-09-27.md`. No Union Irish or other Celtic-language form is coined, so no first-case ruling is needed (`language-design.md`, *Rulings on the Union's languages*).
 
