@@ -11,7 +11,7 @@
 
 const test = require("node:test");
 const assert = require("node:assert/strict");
-const { companionText, findArchiveCompanions } = require("../lib/archive-companions");
+const { companionText, findArchiveCompanions, sharesStem } = require("../lib/archive-companions");
 
 const chapter = { id: "s03e02c02" };
 
@@ -76,4 +76,47 @@ test("a page outside the three Archive sections, or without a title or url, is n
     { title: "No URL", section: "lore", revealedBy: "s03e02c02" },
   ];
   assert.deepEqual(findArchiveCompanions(chapter, ["A Journal Entry"], stray), []);
+});
+
+// 2026-12-15: a lore page sits with its glossary entry (Dermot, on
+// S01E01C01). The fixture mirrors that chapter's aside.
+const s01 = { id: "s01e01c01" };
+const s01Pages = [
+  { title: "Boundary Zone", url: "/glossary/boundary-zone/", section: "glossary", short: "a", revealedBy: "s01e01c01", related: ["Concordant"] },
+  { title: "Instrument Drift", url: "/glossary/instrument-drift/", section: "glossary", short: "b", revealedBy: "s01e01c01" },
+  { title: "Krenyi", url: "/glossary/krenyi/", section: "glossary", short: "c", revealedBy: "s01e01c01", raw: "see [the lore](/star-rangers/lore/krenyi/)" },
+  { title: "Boundary Zones and Concordant Edges", url: "/lore/boundary-zones/", section: "lore", description: "d" },
+  { title: "Krenyi (Quiet-Built)", url: "/lore/krenyi/", section: "lore", description: "e", revealedBy: "s01e01c01" },
+  { title: "Threshold Station", url: "/lore/threshold-station/", section: "lore", description: "f", revealedBy: "s01e01c01", raw: "[drift](/star-rangers/glossary/instrument-drift/)" },
+];
+
+test("a lore page follows the glossary entry it shares a stem with, and an unmatched one stays with the lore", () => {
+  const out = findArchiveCompanions(s01, ["Boundary Zones and Concordant Edges"], s01Pages);
+  assert.deepEqual(out.map((e) => [e.title, e.groupedUnder || null]), [
+    ["Boundary Zone", null],
+    ["Boundary Zones and Concordant Edges", "/glossary/boundary-zone/"],
+    ["Instrument Drift", null],
+    ["Krenyi", null],
+    ["Krenyi (Quiet-Built)", "/glossary/krenyi/"],
+    ["Threshold Station", null],
+  ]);
+});
+
+test("links do not group: a glossary entry linking a lore page, or naming it in related:, leaves it with the lore", () => {
+  const pages = [
+    { title: "Interval", url: "/glossary/interval/", section: "glossary", short: "a", revealedBy: "s01e01c01", related: ["Universe Overlap"], raw: "/lore/universe-overlap/" },
+    { title: "Universe Overlap", url: "/lore/universe-overlap/", section: "lore", description: "c", revealedBy: "s01e01c01" },
+  ];
+  const out = findArchiveCompanions(s01, undefined, pages);
+  assert.deepEqual(out.map((e) => [e.title, e.groupedUnder || null]), [
+    ["Interval", null],
+    ["Universe Overlap", null],
+  ]);
+});
+
+test("stems match on a plural s or a hyphenated extension, not on a bare prefix", () => {
+  assert.equal(sharesStem("boundary-zone", "boundary-zones"), true);
+  assert.equal(sharesStem("levril", "levril-dragons"), true);
+  assert.equal(sharesStem("krenyi", "krenyi"), true);
+  assert.equal(sharesStem("lev", "levril"), false);
 });

@@ -114,7 +114,7 @@ commentsCategory: episodes
     <p class="archive-companions__lede">The record's entries for what this chapter meets.</p>
     <ul class="archive-companions__list" role="list">
       {% for entry in archiveCompanions %}
-      <li class="archive-companions__item">
+      <li class="archive-companions__item{% if entry.groupedUnder %} archive-companions__item--grouped{% endif %}">
         <a class="archive-companions__title" href="{{ entry.url }}">{{ entry.title }}</a>
         <span class="archive-companions__kind">{{ entry.label }}{% if entry.category %} · {{ entry.category }}{% endif %}{% if entry.relation == "revealed" %} · first revealed here{% endif %}</span>
         {% if entry.text %}<p class="archive-companions__text">{{ entry.text }}</p>{% endif %}

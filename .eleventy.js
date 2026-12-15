@@ -683,6 +683,7 @@ module.exports = function(eleventyConfig) {
     return findArchiveCompanions(chapterData, related, pages, { tier }).map((entry) => ({
       ...entry,
       url: `/star-rangers${entry.url}`,
+      groupedUnder: entry.groupedUnder ? `/star-rangers${entry.groupedUnder}` : undefined,
     }));
   });
 
