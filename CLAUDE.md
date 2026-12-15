@@ -246,6 +246,8 @@ Which comments *repo* a build uses is resolved in `giscus.js` in this order: an 
 
   The most natural moment is just after a chapter lands, when the Archive records what the prose has made known, as a revision. A new person, place or institution from a worklist line is allowed as a draft with its choices named; that is the daily fill's shape. Each draft is a proposal, as all prose is.
 
+  **New material when Fable has spare capacity** (Dermot, 2026-12-15, verbatim *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"* — `story-bible/intake-2026-12-15-new-material.md`). Owed work comes first. New material of these kinds need not pass test 1, but it must contradict nothing; tests 2 to 4 and the list below still bind. A new season starts as a treatment with numbered choices, and no chapter of it is drafted before he rules.
+
   **Never without Dermot:**
   - a second instance of a singular exception;
   - an exception to the peaceable present;
