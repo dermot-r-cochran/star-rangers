@@ -5680,9 +5680,9 @@ that does a similar job, asserting nothing about what it is made of. *Tree*,
 file, *The Earth smuggled in by a single word*). *Feline* is treated the same
 way throughout: it is a human observer's word.
 
-**Tested later the same day** (Opus): twelve frames, none passed. The structure
-can be drawn and the prow keeps coming back as an animal's head (*The image
-study of Plan B*, below). One choice is open for him there.
+**Tested later the same day** (Opus): twelve frames from words, none passed, then
+four from a Blender blockout, one of them a narrow pass (*The image study of Plan
+B*, below). One choice is open for him there.
 
 ### What the seed, the rulings and the pages force (derived)
 
@@ -6012,7 +6012,7 @@ pictures are named before a prompt is written. This is
 reasoning from the world only. No image has tested any plan, the first sheet
 is expected to fail, and the choice may move when it does.
 
-#### The image study of Plan B, 15 December 2026 (Opus, four rounds, twelve frames, none passed)
+#### The image study of Plan B, 15 December 2026 (Opus, five rounds, sixteen frames, one narrow pass)
 
 Run under the `people-body-design` loop and judged by the `image-critic`
 ladder, on Gemini (`gemini-3.1-flash-image`) through `scripts/image-edit.js`.
@@ -6022,7 +6022,8 @@ The Ossiri body study*). The frames stay on the desktop in
 `F:\CLAUDE\_studies\ossiri-2026-12-15\` and are not filed. Nothing in the
 ruled body was changed.
 
-**The finding.** The generator can draw the plan's structure, but it has not
+**The finding of rounds 1 to 4** (round 5 is at the end of this section). The
+generator can draw the plan's structure, but it has not
 drawn it as anything other than an Earth animal. The level fore-body, the two
 clasp-limbs and the coil came out together in one frame of the eight made from
 text. The front of the body came out as an animal's head in all twelve.
@@ -6075,11 +6076,14 @@ reference can hold and words did not.
 **A point of arithmetic the pictures raised.** The line is at most 1.35 m
 (one and a half times 0.9 m), and the sway figures use a stem half a metre
 thick. One full turn of a line 0.15 m thick round that stem takes
-pi x (0.50 + 0.15) = 2.04 m, so the line does not reach. With 1.35 m, one turn
-and a tenth fits a stem up to about 0.24 m thick. The 0.15 m is an assumption;
-no thickness is on record. So either a person holds only the thinner stems,
+pi x (0.50 + 0.15) = 2.04 m, so the line does not reach. With 1.35 m, exactly
+one turn fits a stem up to about 0.28 m thick, and a turn and a tenth one up to
+about 0.24 m. Both leave no line over for the gap behind the body or for a free
+tip. The round 5 blockout allows for those, and its stem is 0.16 m. The 0.15 m
+is an assumption; no thickness is on record. So either a person holds only the thinner stems,
 or the thinner upper part of one, or the line is longer than drafted. Nothing
-has been changed.
+has been changed. **Owed with the planet page:** it settles how thick a held
+stem is.
 
 **Colour** (proposed, his to amend; it was left to the image sheet). A dusky
 russet-plum for both stems and nap. It kept the frames away from any one
@@ -6091,7 +6095,8 @@ The front seen obliquely, never both eyes and the brow square to the camera.
 *Lizard* and *tortoise* among the negatives. No red marks: *small scars* drew
 fresh cuts. A stem no thicker than the line can turn round.
 
-**The choice this leaves him (OPEN).** What to do about the prow:
+**The choice rounds 1 to 4 left him. — RULED 15 December 2026: (a),** his
+*"Yes, all three"* (round 5, below). What to do about the prow:
 
 - **(a) Keep the body exactly as ruled, and change the method.** One round from
   a plain Blender blockout, which fixes the limb count, the join, the length of
@@ -6110,6 +6115,68 @@ fresh cuts. A stem no thicker than the line can turn round.
 
 If (a) fails as well, (b) is the next question, and an artist's impression is
 the other route (`images.md`, *When a photograph keeps failing*).
+
+##### Round 5, from a blockout (15 December 2026, at his *"Yes, all three"*)
+
+**The ruling** (`origin: accepted`). In the desktop session he was asked *"Do
+you want all three as recommended: one more picture round from a 3D model, the
+longer journey, and the mooring left unexplained?"* and answered, verbatim,
+*"Yes, all three"*. The first of the three is option (a) below. He had seen the
+contact sheet of rounds 1 to 4, and was told that the model may not cure the
+face, and that changing the prow would come to him next if it does not.
+
+**The blockout** (`scripts/blockouts/ossiri-b.py`, Blender 5.2). Measured as
+built: fore-body 0.93 m along its curve, limbs 1.07 and 1.04 m, line 1.34 m and
+0.14 m thick where it grips, one turn round a stem 0.16 m thick, and 0.15 m of
+clear air between the fore-body and the stem. The line passes in front of the
+stem, so nothing can grow into it. The limbs curve and have no elbow.
+
+**What the bare shape showed.** With no eyes drawn, the trunk named no animal.
+With two round eyes on the surface, it was a mole or a seal at once. Setting
+the eyes deep in sockets, under one low ledge of brow, and turning the view so
+that one is seen, took the face away. A faint lean toward a seal stayed. It
+comes from one dark eye low on a tapering front, and no change inside the ruled
+prow removed it.
+
+**The round: four frames, one narrow pass.** Two takes of each of two prompts,
+on the same blockout.
+
+| Prompt | Take | Verdict |
+| --- | --- | --- |
+| a | 1 | Fails: a second, thin line added below the coil; a plush surface |
+| a | 2 | Fails: a plush toy's surface |
+| b | 1 | **A narrow pass.** No animal's head, no added limb, no human reading; the skin reads as skin; the body stands clear of its stem |
+| b | 2 | Fails: a clay model's surface, a hollow eye socket, a forked cord behind the body |
+
+**What *b*, take 1, still gets wrong.** A faint seal, as in the blockout. The
+eye looks ahead and not at the knot, so the mind is in the clasps and not in
+the gaze. It is a lighter eye than the design's. The back is blotched, close to
+the patterned coat the design refuses. The coil reads as two blunt stubs more
+than as one turn. The cord is also tied to the stem, which nobody asked for.
+
+**The finding.** The blockout cured what words could not: no frame has hind
+legs, a join into the stem, a lizard, a tortoise or a monkey. The plan can be
+drawn as ruled. Whether the prow is far enough from a seal is for his eye.
+
+**The choice this leaves him (OPEN): is *b*, take 1, far enough from an Earth
+animal?**
+
+- **(a) Yes. Keep the prow as ruled,** and let the first portrait mend the
+  gaze, the coat and the view of the coil. **Recommended.** *Basis:* every
+  named wrong picture is now shut, and what is left is a lean and not an
+  animal.
+- **(b) No: set the eyes at the corners.** The prow is widened to a shallow
+  straight front, with an eye at each far end. It stays nearest to the ruling.
+  Recommended if the answer is no. *Cost:* a broad flat front may bring a ray
+  or a hammerhead.
+- **(c) No: set the eyes back.** They sit under the brow on the upper side, a
+  hand's length behind the tip, with plain hide in front. *Cost:* the eyes no
+  longer sit at the front, and a long plain front may bring a whale.
+- **(d) No: cleave the prow.** The front ends in two low lobes with an eye on
+  each. It is the furthest from any Earth animal. *Cost:* the largest change to
+  a ruled body.
+
+Only (a) has been tested in pictures.
 
 **Children.** No picture has a child as its subject, and a grown person is
 never drawn small, round or large-eyed.
@@ -6455,7 +6522,8 @@ He ruled on 15 December 2026, and nothing is written to `src/` yet. The Ossiri
 are not added to *Living with other life*, *Minds they make* or *In the Corps*,
 which gather peoples already on pages. The image study of Plan B was run the same
 day (*The image study of Plan B*, above) and leaves one choice open. Owed, in
-order: whatever he chooses there (Opus), then a planet page
+order: whatever he chooses there (Opus), then a planet page, which also settles
+how thick a held stem is
 (Fable, figures checked on Opus) and a lore page for the people (Fable), then the
 first-contact treatment (Fable). A mind note, an entry in `ecology-design.md`
 and a line under question 1 of `language-design.md` follow the planet page.

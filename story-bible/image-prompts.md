@@ -7080,7 +7080,7 @@ Each was then tagged and listed with `node scripts/tag-provenance.js <file> --so
 
 ## 2026-12-15 — The Ossiri body study: Plan B, nothing filed (Opus, desktop)
 
-The record is `species-design.md`, *The image study of Plan B*, with the verdict on each take. **Tool:** Gemini, `gemini-3.1-flash-image`, `scripts/image-edit.js`, 2K, 16:9. Twelve images; none refused; none passed; none filed. Each is tagged *generated*. These are study prompts, not prompts of record. Each prompt of rounds 1 and 2 is three parts in one order: the opening, the body, the close. The body and the close are the same for both openings in a round.
+The record is `species-design.md`, *The image study of Plan B*, with the verdict on each take. **Tool:** Gemini, `gemini-3.1-flash-image`, `scripts/image-edit.js`, 2K, 16:9. Sixteen images in five rounds; none refused; one narrow pass, in round 5; none filed. Each is tagged *generated*. These are study prompts, not prompts of record. Each prompt of rounds 1 and 2 is three parts in one order: the opening, the body, the close. The body and the close are the same for both openings in a round.
 
 ### Round 1 — two openings, two takes each, no reference image
 
@@ -7165,3 +7165,42 @@ Two things changed: the prow has no narrowing and nothing forward of the eyes, a
 > It stays a real photograph of a real living body, fine grain, a real lens. No text, no lettering, nobody else in frame. No legs, feet, ears, nostrils, mouth, fingernails.
 
 - **Result:** the gaze and the hide are right. The join is not, and the line grew longer than the design allows. Stopped here: the two extra rounds a near miss earns were spent.
+
+### Round 5 — the blockout made photographic; two prompts, two takes each
+
+- **Type:** a 3D blockout made photographic, at Dermot's *"Yes, all three"* (15 December 2026). A study; nothing filed.
+- **Tool:** Blender 5.2 (`scripts/blockouts/ossiri-b.py`, Cycles, 1600×900), then `gemini-3.1-flash-image` at 2K through `scripts/image-edit.js --provenance generated`.
+- **References:** the blockout render only.
+- **Prompt a:**
+
+> Make the attached grey blockout into a real photograph taken inside the world by a 29th-century camera, available light, 16:9. Keep every shape, its place and its proportion exactly, and the camera: the one broad trunk, the two limbs curving down from its sides with no elbow, the two clasps, the cord, the clear air between the trunk and the stem, and the single line that leaves the trunk, passes in front of the stem, turns once round it and ends in a blunt free tip. Add nothing to the body. The only things to supply are living hide, light, the stems and the air.
+>
+> What it is: one grown person of a non-human people, at work high on a tall stem, making a record by tying knots in a cord. They are a person and not an animal.
+>
+> The front of the trunk stays as it is in the blockout: a broad, shallow, blunt taper, plain from side to side, with no neck behind it and nothing on it but one shallow ledge of brow running straight across, and an eye set deep under each far end of that ledge. From here only the near eye is seen. It is dark brown, nearly black, with a narrow vertical slit, shaded by the ledge, its lid lowered, turned down to the knot. Everything else on the front is unbroken short nap: no nostril, no mouth line, no lip, no nose, no cheek, no chin, no ear.
+>
+> The clasps: each a broad soft pad with exactly three thick blunt digits, two on one side of the cord and one on the other, covered in the same nap to their rounded tips. No nails, no thumb, no knuckles. The upper clasp holds the cord still and the lower one draws the knot tight. A row of finished knots hangs below.
+>
+> The hide: a short, dense, dry nap of fine hairs lying along the body and catching the light on the back, over real weight and muscle, with loose folds where the limbs leave the trunk and where the line bends, rubbed thinner on the gripping side of the line. All one colour, a deep dusky russet-plum, darker than the stems, with no spots, stripes or pale belly. No wounds and no red marks.
+>
+> The place: a vast stand of tall, smooth, unbranched living stems on another world, each a plain round column finely ribbed along its length, pale grey-mauve, plainly lighter than the person, one behind another into bright haze. No ground and no crowns in view. Clear daylight comes from the upper left between the stems. Natural full colour, normal exposure, deep focus, fine grain, a real lens.
+>
+> Nobody and nothing else in frame, no lettering, no text. It must not become a seal, sea lion, walrus, whale, dolphin, mole, otter, monkey, ape, lizard, tortoise, salamander, snake, cat or elephant. No hind legs, feet, flippers, fins, whiskers or tail tuft. No render, CGI, 3D model, clay, rubber, plastic, plush or toy.
+
+- **Prompt b:** two changes to a, the hide and what lies below the coil.
+
+> Make the attached grey blockout into a real photograph taken inside the world by a 29th-century camera, available light, 16:9. Keep every shape, its place and its proportion exactly, and the camera: the one broad trunk, the two limbs curving down from its sides with no elbow, the two clasps, the cord, the clear air between the trunk and the stem, and the single line that leaves the trunk, passes in front of the stem, turns once round it and ends in a blunt free tip. Add nothing to the body. Below the blunt free tip of the line the stem is bare: no second coil, no tendril, no cord round it. The only things to supply are living hide, light, the stems and the air.
+>
+> What it is: one grown person of a non-human people, at work high on a tall stem, making a record by tying knots in a cord. They are a person and not an animal.
+>
+> The front of the trunk stays as it is in the blockout: a broad, shallow, blunt taper, plain from side to side, with no neck behind it and nothing on it but one shallow ledge of brow running straight across, and an eye set deep under each far end of that ledge. From here only the near eye is seen. It is dark brown, nearly black, with a narrow vertical slit, shaded by the ledge, its lid lowered, turned down to the knot. Everything else on the front is unbroken short nap: no nostril, no mouth line, no lip, no nose, no cheek, no chin, no ear.
+>
+> The clasps: each a broad soft pad with exactly three thick blunt digits, two on one side of the cord and one on the other, covered in the same nap to their rounded tips. No nails, no thumb, no knuckles. The upper clasp holds the cord still and the lower one draws the knot tight. A row of finished knots hangs below, and the cord runs only straight down, from the upper clasp out of the bottom of the frame; it is tied to nothing.
+>
+> The hide: living skin over a heavy, working body, not fabric. The hairs are only two or three millimetres long, sleek and lying flat, so that the skin shows through them and what is under the skin shows too: long flat muscles along the trunk, a broad muscle where each limb is rooted, tendons drawn tight at the wrists of the working clasps, fine veins on the inner side of the limbs, the line flattened and bulging a little where it grips the stem. The skin creases finely at every bend, is bare and leathery on the pads and on the gripping side of the line, and is uneven in tone, weathered and a little dusty on the back. All in one colour family, a deep dusky russet-plum, darker than the stems, with no spots, stripes or pale belly. No wounds and no red marks.
+>
+> The place: a vast stand of tall, smooth, unbranched living stems on another world, each a plain round column finely ribbed along its length, pale grey-mauve, plainly lighter than the person, one behind another into bright haze. No ground and no crowns in view. Clear daylight comes from the upper left between the stems. Natural full colour, normal exposure, deep focus, fine grain, a real lens.
+>
+> Nobody and nothing else in frame, no lettering, no text. It must not become a seal, sea lion, walrus, whale, dolphin, mole, otter, monkey, ape, lizard, tortoise, salamander, snake, cat or elephant. No hind legs, feet, flippers, fins, whiskers or tail tuft. No render, CGI, 3D model, clay, rubber, plastic, plush, velvet, felt, fabric, puppet or toy.
+
+- **Result:** b, take 1, is a narrow pass. *A short, dense, dry nap* drew plush in both takes of a. Hairs two or three millimetres long, with muscle, tendon and vein under them, drew skin. The cord was tied to the stem in three takes of four, in both of b's although b says it is tied to nothing.
