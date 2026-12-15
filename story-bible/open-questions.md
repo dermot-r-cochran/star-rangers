@@ -320,6 +320,14 @@ His words, verbatim: *"Future Timeline between 29th Century and Fifth Millennium
 
 **RULED 14 December 2026**, verbatim *"All as recommended"* (`origin: accepted`): (a) in each of the three questions, and (a) for what a survivor carries, testimony and not authority. The spans and the record text are in the 4275 intake, *Ruled, 14 December 2026: the timeline of the gap*. Still open: who survives, person by person, and which further peoples count as long-lived. *The long middle* stays a working handle, his to amend or drop.
 
+## An interstellar alliance by the time of the Fifth Millennium — `intake-2026-12-15-interstellar-alliance.md`, 15 December 2026 — RECORDED (`origin: his`); three readings OPEN for him
+
+His words, verbatim: *"Solar System and Celtic Union do eventually form an Interstellar Alliance with the Federation of Sentient Beings and with the Cerebraun Hegemony, all of whom gain sets on the Oversight Council for the Star Rangers."* (*sets*: seats); *"by the time of the Fifth Millennium"*; *"The newly arrived energy beings are visitors or "aliens" to the Alliance"*; *"Some isolated colonies are like microstates within the European Union, not formally part of the Alliance but informally under its protection"*. Story bible only; the 2826 pages stay as they are.
+
+1. **Whether the new seats vote:** (a) recommended, all four vote; (b) hearing seats; (c) unsaid.
+2. **What the Solar System gains:** (a) recommended, its habitats' voting seats continue beside the other three; (b) one seat for the whole system; (c) unsaid.
+3. **The name,** because *Babylon 5* has an Interstellar Alliance with its own Rangers: (a) recommended, *the Alliance of Four*; (b) keep it; (c) another of his.
+
 ## A new story thread and metacycle, starting around 4275 UCSD — `intake-2026-12-11-new-metacycle-4275.md`, 11 December 2026 — RULED 11 December 2026, all as recommended (*"All as recommended"*): 1 (a) and 2 (a); 4 NAMED 11 December 2026, *The Fifth Millennium*; 3 NARROWED 14 December 2026, what a survivor carries RULED the same day, who survives RULED 15 December 2026, all as recommended, with no upper limit on a Krenyi life (his word); 5 ADDED 15 December 2026, Tobble's universe, Tobble still presides RULED the same day, the rest OPEN
 
 His words, verbatim: *"A new story thread and metacycle starting around 4275 UCSD"*. A UCSD date places a story in the first universe-membrane's history, while a new metacycle needs another membrane (the 27 November axis), so the two halves pull apart.
