@@ -1,0 +1,3 @@
+### Added
+
+- **Design: who survives into 4275, and which further peoples count as long-lived** (`story-bible/design-2026-12-15-survivors-into-4275.md`, 2026-12-15, Fable; cross-referenced from `story-bible/intake-2026-12-11-new-metacycle-4275.md` and indexed OPEN in `open-questions.md`). The open part of point 3 of the 4275 intake, laid as twelve choices with options and one recommendation each (`origin: recommendation`), on his words of 14 December (`origin: his`). Seven constraints are compelled by the record (`origin: extension`). Nothing is ruled, no person is placed alive or dead, and nothing under `src/` changes.

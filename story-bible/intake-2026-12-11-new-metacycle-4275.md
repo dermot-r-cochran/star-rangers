@@ -154,6 +154,10 @@ His words, the same day:
 
 **Still open:** which parts of the inner world came in, and how; whether the second cycle's record knows of his universe; whether any story is set inside it; and whether anyone meets him.
 
+## Cross-reference: who survives, laid as choices (15 December 2026)
+
+**DESIGNED by Fable, 15 December 2026, and OPEN**, in `design-2026-12-15-survivors-into-4275.md`. He authorised starting the design that day (his *"All as recommended"* in a decisions sweep), which changes when the open part of point 3 is laid and not whose it is. The design lays twelve choices, each with options and one recommendation (`origin: recommendation`): the default for anyone not ruled, each named Krenyi and Mnemari of the first cycle, how many Krenyi reach 4275, the Mnemari as a long-lived people, the Cerebraun and Sohrel, any other people, made minds, and Colonel Ilse Korvain. **It settles nothing.** No person is placed alive or dead until he rules, and point 3 stays open as recorded above.
+
 ## Who wrote it
 
-Opus recorded the direction, measured it against the record and put the readings. No narrative prose and no design were written. Opus also recorded the 14 December addendum and checked it against the record; it designs nothing. Opus recorded the 15 December addendum on Tobble's universe the same way, and kept the withheld phrase out of this repository.
+Fable designed the 15 December choices on who survives; they are his to rule. Opus recorded the direction, measured it against the record and put the readings. No narrative prose and no design were written. Opus also recorded the 14 December addendum and checked it against the record; it designs nothing. Opus recorded the 15 December addendum on Tobble's universe the same way, and kept the withheld phrase out of this repository.
