@@ -19,6 +19,9 @@ In the early spring of 2838 UCSD she rode out from [Knarrheim](/star-rangers/lor
 - She came aboard *Gudrid* in the Survey's olive with four cases, three of which held her kit.
 - On the first night out she asked each of the hull's company a question or two at the table of the common berth, and wrote down what she was told on a record leaf, with the name of whoever told her and the date ([The Long One (S19E01C01)](/star-rangers/seasons/s19/e01/s19e01c01/)).
 - The same night the senior pilot, [Tove Strand](/star-rangers/characters/tove-strand/), told the long one, as the first night's custom asks. Brede asked where she might work after the meal, and was told that nobody does on a leg. She worked in her berth, on the sequence of pictures she had been sent out to make.
+- On the fortieth day out she closed the ninth version of her plan for the far edge: the sequence of pictures, the light at the hauler's lock, and the sentence the Corps would put under the last picture. The first three versions took thirty days. The thirty-first day closed the first month since she took the post in which nothing of hers went out under the Corps' name, and the six versions after it took nine days ([The Ninth Version (S19E02C01)](/star-rangers/seasons/s19/e02/s19e02c01/)).
+- The same day the hull's medic, Ragnhild Haugland, gave her an order under the Line's convoy-safety protocols: two hours in every day, the two after the evening meal, of which nothing was to come. Brede wrote the order down as it was said. That evening she sat at the table of the common berth out of uniform, for the first time on the leg, and fell asleep there.
+- For the thirteen evenings after it she sat the hours awake and kept a log of them, with a mark out of ten for each. On the fifty-fourth day out she brought the log to the medic to be read, and the medic did not read it. That evening she asked the assayer for the story she had slept through, and did not write the hour down.
 
 ## Character Notes
 
@@ -29,6 +32,10 @@ She begins a sequence at its last picture, since that is the one that gets used.
 Every picture she has filed is true. The Corps' rule does not say where the instrument should stand, or at what hour, or in what light, and those have been hers to say for some years.
 
 She saw a picture in the hauler's table on the first night out and did not make it, since nobody at the table had been asked.
+
+She closes a version of a plan as she closes a file, with a number, a date and a line saying what has changed.
+
+Off duty she is out of the shell. Whatever she does in the olive, the Corps is doing.
 
 ## What the Record Does Not Hold
 
