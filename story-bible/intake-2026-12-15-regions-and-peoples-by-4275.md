@@ -1,6 +1,6 @@
 # Intake: distant regions and new peoples known by 4275 (15 December 2026)
 
-**Status.** RULED 15 December 2026 (*"Yes, record it"*, `origin: accepted`). One point is open for him: the tessellate beings' date, below. Story bible only: no page under `src/` changes, and no first-cycle page learns of it. Indexed in `open-questions.md`.
+**Status.** RULED 15 December 2026 (*"Yes, record it"*, `origin: accepted`). The tessellate beings' date, put to him after, was RULED the same day: it stays open (*"Keep it open"*). Story bible only: no page under `src/` changes, and no first-cycle page learns of it. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
@@ -13,7 +13,7 @@
 ## Ruled (`origin: accepted`)
 
 1. **About a dozen distant regions** have been reached and charted by 4275.
-2. **Five new peoples are known to the Community**, the tessellate beings among them.
+2. **Five new peoples are known to the Community**, the tessellate beings among them: four by 4275, and the tessellate beings whenever they arrive.
 3. **Both are what the Community knows, not a full count.** News travels no faster than a ship, so nobody could hold a complete one. The *about* stays in any wording.
 
 His own condition (`origin: his`): **some parts of the Galaxy are less hospitable in general.**
@@ -39,9 +39,9 @@ So most new peoples would come from the quieter middle of the disc, and the hars
 
 No new people is on the human frame, and no new world is naturally fit for an unmodified human. Both exceptions stay singular, and are his alone to move.
 
-## Open for him: the tessellate beings' date
+## Ruled, 15 December 2026: the tessellate beings' date stays open
 
-On 14 December 2026 he ruled their arrival *undated within the Fifth Millennium*, to be fixed when the first season is planned (`intake-2026-12-14-metaphasic-energy-beings.md`, ruling 3). Counting them among the five *by 4275* would place it between 4001 and 4275. Opus's question did not point that out, so his yes is not read as changing the earlier ruling, which stands until he says otherwise.
+On 14 December 2026 he ruled their arrival *undated within the Fifth Millennium*, to be fixed when the first season is planned (`intake-2026-12-14-metaphasic-energy-beings.md`, ruling 3). Counting them among the five *by 4275* would place it between 4001 and 4275. Opus's question did not point that out, so it was put to him again, with (b) recommended. He ruled (b), verbatim *"Keep it open"* (`origin: accepted`). Ruling 3 of 14 December stands.
 
 - (a) They arrived by 4275, and the thread opens on a world that has met them.
 - (b) The date stays open. Four new peoples are known by 4275, and the tessellate beings make five whenever they arrive.
