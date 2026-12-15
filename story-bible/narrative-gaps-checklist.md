@@ -161,6 +161,17 @@ against `src/seasons/` on 20 October 2026 and held.
   (#2492). Whether a second season joins the thread is decided after he has
   read this one (treatment choice 16 (a)).
 
+- [ ] **Season 19: *The Long Leg*, working title.** Treated
+  15 December 2026 (`far-edge-season-treatment.md`) on his direction of that
+  day (`intake-2026-12-15-next-season.md`): the Knarr Line's far-edge run to
+  the Tally's mooring and back, 2838 UCSD, on a new thread, *The Far
+  Edge*. Eighteen choices ruled the same day, (a) on all (his *"Yes, all
+  eighteen"*). Nothing is drafted, the thread is not registered and the season
+  is not counted in the tables above. Owed, in order: the hauler sheet in
+  `starship-design.md` (Fable), the treatment's *Figures to compute* (Opus),
+  the check on Calla Brede's office, then Episode 1 with the thread's
+  registration (Fable).
+
 ### Thread completion: the map of 27 November 2026
 
 Asked for by Dermot on 27 November 2026 (*"Yes Option 1 - completion of each

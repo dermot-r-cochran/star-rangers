@@ -91,6 +91,7 @@ Status for every line below: **approved 9 November 2026**.
 | s16 | below-the-roof | one side stops coming to the line and neither says so: above it is an entry with no because in it, below a telling with its edges and no middle, and the line is kept (approved 28 November 2026, his *"Season 16 approved as recommended"*) |
 | s17 | orbital-five-o | a find that is evidence, contraband and owed protection at once, and a road made once, for one mind, by those who would not become its keepers (approved 8 December 2026, his *"All as recommended"* on S17E07 choice 26) |
 | s18 | quiet-houses | a watch kept where the instruments no longer find the world running thin, handed on without proof it was ever needed, and kept on its last measured night by two kinds of attention that never call it the same thing (approved 8 December 2026, his *"All as recommended"* on the contemplative-season outline, choice 14) |
+| s19 | far-edge | a person carried and not counted, on a leg where nothing is asked of anyone: a count kept exactly where nothing needs it, and the room a company leaves for what it never enters (approved 15 December 2026, his *"Yes, all eighteen"* on the far-edge season treatment, choice 15; the thread is registered with the first chapter) |
 
 **Notes on the seasons.**
 - **s02.** The line covers the season's Undercover Pets chapters. Episodes 1 and 2

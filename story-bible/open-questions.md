@@ -207,6 +207,35 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## The next season: *The Long Leg* (proposed Season 19) — `far-edge-season-treatment.md`, `intake-2026-12-15-next-season.md`, 15 December 2026 — RULED 15 December 2026, (a) on all eighteen (*"Yes, all eighteen"*); nothing drafted
+
+His direction of 15 December 2026, verbatim: *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*. The treatment answers it for a season, and everything in it was proposed as `origin: extension`. It weighs four premises and recommends one. A Knarr Line hauler flies the far-edge run to the Tally's mooring and back in 2838 UCSD. It carries a Ranger out and brings a Tally reader, Tare, home with her, the first of her people the Archive holds off the hull. The season is the leg: seven episodes, the seventh the finale in two chapters, on a new ungated thread, with a clean close. Its recognition is that the pilot's rounding was the room a company leaves for what it does not count. Deferred, not refused: the Fifth Millennium's first season and Maeve's watch of 2841, each for a treatment of its own. Not proposed: *Patience First*. No chapter is drafted, no thread is registered, and nothing under `src/` changes.
+
+**RULED 15 December 2026: (a) on all eighteen.** Asked *"Do you want Season 19 as recommended on all eighteen?"*, he answered, verbatim, *"Yes, all eighteen"*. `origin: accepted`. He was shown the five shaping choices (1, 3, 4, 12 and 13) with their options, and the other thirteen as one line each giving the recommended answer, with the pull request (#2853) linked for the rest. He was also told that Calla Brede's outreach office is on no published page and would be a new fact, and that the ship sheet and the figures are still owed. The season's focus line is in `focus.md`; the thread's is approved and enters with its registration.
+
+The answer taken in each is the one marked *recommended*. The options not taken are in the treatment's *Choices that are his*:
+
+1. The premise (recommended: the far edge).
+2. The thread (recommended: a new ungated thread, *The Far Edge*, id `far-edge`, registered with the first chapter).
+3. Which quiet-hours seeds, and in whose viewpoint (recommended: all five, two as written and three adapted. As written: seed 2, Calla Brede's, and seed 5, Tare and Tove Strand. Adapted: seed 1, Tare's, with *after landing* read as *once off the hull*; seed 3, as Tare's list aboard and not a habitat; seed 4, moved from a station deck to the still hour at turnover). This was the pick held on 15 December until the next season was planned, and it is now made.
+4. Seed 1's home, and whether a Tally leaves the hull (recommended: Tare rides in, and *after landing* is read as *once off the hull*).
+5. Why she comes (recommended: the Tally ask to be shown the Survey's side, three showings having had nothing shown back; they ask for no copy, so a reader goes to where the Survey's leaves are kept).
+6. Whether Tare carries points of view (recommended: yes, from Episode 4, with none as she arrives and none in the last chapter).
+7. The Ranger aboard (recommended: Calla Brede of the 8 December seeds, by role and trait only; her outreach office is on no page and is checked or proposed first).
+8. The Tally's weight, his open item in `starship-design.md` (recommended: the drum turns, as the published pictures show, with no figure stated).
+9. The Line's customs on a leg, and the margin (recommended: free hours after the meal, the medic's word on rest under convoy safety, the still hour, and a hull provisioned and crewed above need on the pilot's estimate).
+10. The year (recommended: 2838 UCSD).
+11. Length and shape (recommended: seven episodes, the seventh in two chapters, no Episode 0, no strands).
+12. The recognition (recommended: the margin; not her name read two ways, which is Season 17's device).
+13. Where it ends (recommended: Knarrheim, where a Survey reading room, a new fact, keeps the leaves of the three showings, turned for her in the last chapter).
+14. Tove Strand's silence about the lights (recommended: it stays as her page has it, without a reading).
+15. Title and focus lines (recommended: *The Long Leg*, with the season's and thread's lines as proposed).
+16. Names (recommended: Fable names the hauler, its crew and the Survey reader; the hauler's saga name is given on the page).
+17. The rung, the gates and the editions (recommended: the general rung, ungated, no `tier=contemplative` block).
+18. What follows it (recommended: decided after he has read this one).
+
+Work owed, in order, and not decisions: the hauler sheet in `starship-design.md` (Fable); the treatment's *Figures to compute*, worked on it (Opus); the check on Calla Brede's office, which is on no published page; then Episode 1 (Fable), with the thread registered.
+
 ## The Frontier Corps "policed nothing" (S05E00C01) — daily flaw check, 15 December 2026 — RULED 15 December 2026, as recommended (*"Reword the clause"*): (a); applied
 
 1. **S05E00C01 says of the Frontier Corps that it *"policed nothing and left worlds when their compacts asked it to"*** (`src/seasons/s05/e00/s05e00c01.md:131`, narration in Shepherd's block). The Corps' own page says it *"acts as the police force of frontier worlds that do not yet have a local government or law enforcement of any kind"* (`src/lore/star-rangers-frontier-corps.md:17`), and that it and the Provost track are *"the whole of the Rangers' police function"* (`:31`). Two chapters on, Kane *"had been a peace officer on this world"* (`s05e00c03.md`, his block). The second half of the sentence, about leaving, agrees with all of it.
@@ -8508,7 +8537,8 @@ chapter; the children's tier). **Ruled the same evening, verbatim *The Tally
 as drafted, lore only for now*: shapes 1(a) and 3(a), the name standing with
 the page; PR #786 merged on it.** Left open by nature: the endonym, the
 fault, the body's name and the number, all marked as not carried; and the
-thread a first Tally chapter would belong to.
+thread a first Tally chapter would belong to (ruled 15 December 2026: a new
+one, *The Far Edge*, with Season 19; `far-edge-season-treatment.md`, choice 2).
 
 ## The Legend of Saint Aoife for the young-adult tier — `intake-2026-09-12.md`, ninth section — RULED same day
 
@@ -9256,11 +9286,13 @@ Orbital Five-O's third season opens on Halcyon: an unbonded maintenance crate fo
 
 Seven seeds for new characters (a navigator, a relay-station keeper, a broker and translator, an EVA rigger, the corps' outreach imager, a Smart Pet pigeon and a forest ecologist), each a role and a tension that carries a story without violence. Their sources are withheld at his direction. Two further seeds were dropped because the record already holds them (Asteria Wessex and Saint Aoife). Open: which seeds get a page, and when (recommended: when a chapter needs each one); and the five renames made for unique names, settled on the recommendation and his to overrule. **15 December 2026, first page** (`intake-2026-12-15-seeds-first-pages.md`, at his direction of that day; `origin: extension`, every choice his to amend): **Edda Fernhaugh** has a page, `src/characters/edda-fernhaugh.md`, and her wood has one, **Stand One**, `src/lore/stand-one.md`: a trial stand of oak under a roofed rift on Mars, planted in 2656 UCSD for a conversion that was voted down. The dieback's cause is left untraced on purpose. **Open, settled for now on the recommendation:** (3) the first name *Edda*, which a change withheld on 13 December also wanted (`intake-2026-12-13-sudowrite-archive-pages.md`), recommended kept for her. **Owed:** a portrait and an illustration (prompts are Opus's).
 
-## Quiet hours and the person with no answer — `ideas.md`, 9 December 2026 — RECORDED at his *"Yes"*; nothing drafted; RULED 9 December 2026 (*"Yes, merge it"*): kept as ideas only, a seed is chosen when Season 18 closes; RULED 15 December 2026 (*"All as recommended"*): HELD until the next season is planned
+## Quiet hours and the person with no answer — `ideas.md`, 9 December 2026 — RECORDED at his *"Yes"*; nothing drafted; RULED 9 December 2026 (*"Yes, merge it"*): kept as ideas only, a seed is chosen when Season 18 closes; RULED 15 December 2026 (*"All as recommended"*): HELD until the next season is planned; RULED later the same day (*"Yes, all eighteen"*): all five PICKED for Season 19, two as written and three adapted
 
 Five seeds (a transit-generation habit of counting worth by output, rest by order, play that is counted, a quiet deck kept by custom, talk that costs something), generalised from private material with every personal circumstance left out. **Open, not a decision until a chapter calls for one:** which seeds a season wants, and in whose viewpoint. Noted 14 December 2026: Season 18 closed on 9 December (S18E07), so the pick is due. It is his, and no chapter calls for one yet.
 
 **RULED 15 December 2026: all five are HELD until the next season is planned.** His word, verbatim: *"All as recommended"*, on a numbered ballot that put the hold to him as the recommendation. `origin: accepted`. No seed is picked and none is dropped. This replaces *when Season 18 closes* above, so the pick is no longer due. Which seeds that season wants, and in whose viewpoint, is asked again when it is planned.
+
+**RULED later on 15 December 2026: all five are PICKED, for Season 19.** The next season is planned in `far-edge-season-treatment.md`, and the pick was its choice 3. He took (a) with the rest, verbatim *"Yes, all eighteen"*. `origin: accepted`. It ends the hold above. Two are used as written: seed 2 (rest by order) in Calla Brede's viewpoint, and seed 5 (talk that costs something) between Tare and Tove Strand. Three are adapted: seed 1 is Tare's, read as a Tally once off the hull; seed 3 becomes a list aboard where the seed has a habitat; and seed 4 moves from a station deck to a hull. Not taken: (b) seeds 1 and 2 only; (c) none.
 
 ## The Unfounded re-derived: no monsters, no emergent meta-dimensional beings — `intake-2026-12-10-unfounded-rederived.md`, 10 December 2026 — RULED by him (*"B, as recommended"*); four choices RULED the same day, all as recommended (*"All as recommended"*): withdrawn in-story as a classification, Muffin's power draw left uncaused, Muffin an uncertified animal of unknown origin, one season at a time from Season 1; the rewrite begun 10 December 2026 (*not started* closed as stale 14 December 2026); later the same day the adjective *unfounded* RULED to stay for any pattern of evil or suffering (his words), never as a noun for a being and never meaning unreal (both readings RULED, *"Yes, both readings as recommended"*)
 
