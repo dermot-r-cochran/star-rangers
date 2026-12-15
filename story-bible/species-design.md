@@ -5639,28 +5639,37 @@ How the pattern holds together, thinks, remembers or stays one person; where the
 
 ---
 
-## The Ossiri, of Lentane — a body from the stand, as options (working names; 15 December 2026, Fable, at Dermot's *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*, on the seed he accepted at gist on 8 December 2026)
+## The Ossiri, of Lentane — a body from the stand, as options (15 December 2026, Fable, at Dermot's *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*, on the seed he accepted at gist on 8 December 2026) — RULED 15 December 2026: all six choices as recommended, the body Plan B
 
-**Status: proposed; nothing ruled.** `origin: his` for the direction quoted in
+**Status: all six choices RULED, 15 December 2026.** Asked *"Do you want the
+Ossiri as recommended on all six, with body (b)?"*, Dermot answered
+*"Yes, all six"* (`origin: accepted`). The body is Plan B, two clasps and a
+line, which was shown to him as *(b)*. Each choice at the end of the section
+carries its ruling, and the options not taken are kept there as the record of
+what was weighed. No image has tested the body, and he was told so, so it may
+still change. What he was shown, and the three smaller points he was not, are in
+`intake-2026-12-15-ossiri.md`. Outside the six choices the design is still
+`origin: extension`, and his to amend.
+
+**Sources.** `origin: his` for the direction quoted in
 the heading (`intake-2026-12-15-new-material.md`). `origin: accepted` for the
-seed, which is the whole of what he has accepted about this people
+seed, which is all he had accepted about this people before the ruling
 (`intake-2026-12-08-character-seeds-corps.md`, his *"Yes, agreed"*, at gist
 level): *"A people with feline features who speak partly in posture and treat
 haste as rudeness. A first contact with them is slow and scrupulously
 polite"*, bringing *"Suspense from the gap that cannot be crossed quickly,
-never from threat"*. `origin: extension` for everything else below: it
-extends the seed under this file's own method (*The questions that actually
+never from threat"*. `origin: extension` for everything else below,
+outside the six choices: it extends the seed under this file's own method (*The questions that actually
 decide a body*, the world first), the seven questions of
-`language-design.md` and the questions of `mind-design.md`, and he has ruled
-on none of it. Drafted on Fable. Every point is marked **derived** (it follows
+`language-design.md` and the questions of `mind-design.md`. Drafted on Fable. Every point is marked **derived** (it follows
 from a page cited, or from real physics or biology applied to the proposal),
 **proposed** (a choice that fits, his to overrule) or **not established**
 (left open on purpose). A people's designed body is on the
-never-without-Dermot list (`CLAUDE.md`), so the body is given as three
-options, and every other choice that is his is gathered with it at the end as
-a numbered list, each with a recommendation and its basis. Nothing here is
+never-without-Dermot list (`CLAUDE.md`), so the body was put to him
+as three options, and every other choice that is his was gathered with it at the
+end as a numbered list, each with a recommendation and its basis. Nothing here is
 written to `src/`. No image was generated and no prompt is drafted: prompts
-are Opus's, after he rules. No word is given in the people's own speech
+are Opus's, and come next. No word is given in the people's own speech
 beyond the name he accepted. Recorded in `intake-2026-12-15-ossiri.md` and
 indexed in `open-questions.md`.
 
@@ -5727,8 +5736,8 @@ way throughout: it is a human observer's word.
 
 ### The world, written for the body (proposed; physics derived)
 
-The world has no page. *Lentane* is a working name of the survey's (choice
-4). This is the Ilenne pattern: every fact is here because the body or the
+The world has no page. *Lentane* is the survey's name for it (choice
+4, ruled). This is the Ilenne pattern: every fact is here because the body or the
 manners need it, and the world is given no further than that.
 
 1. **A light world** (proposed; figures at the end). About three tenths of
@@ -5841,11 +5850,11 @@ The body needs none of them.
   interrupting. Nothing in the body prevents it. That is the difference from
   the three peoples named above, whose patience cannot be chosen.
 
-### The body: three plans on paper (proposed; choice 1)
+### The body: three plans on paper (choice 1; RULED 15 December 2026: Plan B)
 
 The skill's step 3 asks for three plans studied in images before any body is
-fixed. This is the paper half only, and the image study is owed (Opus, after
-a ruling). The showing, the language and the manners do not depend on which
+fixed. This is the paper half only, and the image study of Plan B is owed
+(Opus). The showing, the language and the manners do not depend on which
 plan is taken.
 
 **What a human means by *feline*, and how much of it Lentane supplies**
@@ -5917,7 +5926,7 @@ closes the hunter people and the hidden threat together.
   It needs a ruling like the one he gave the Told on 30 November 2026, that a
   near likeness may pass.
 
-**Plan B: two clasps and a line** (recommended).
+**Plan B: two clasps and a line** (recommended; RULED 15 December 2026).
 
 - *The plan.* A deep, broad fore-body about 0.9 m long. Two long clasp-limbs,
   each longer than the fore-body, are rooted at its sides. There are no hind
@@ -6195,11 +6204,11 @@ it would have, and nothing more.
   not. Here both channels are one sentence, and what binds is whether it was
   stood out.
 
-### Numbered choices, his
+### Numbered choices, his (all six RULED 15 December 2026)
 
 Each choice has shapes that differ in kind, with what each costs.
 
-**1. The body.** A, four clasps and a line; B, two clasps and a line; C, the
+**1. The body. — RULED 15 December 2026: B, two clasps and a line,** Dermot's *"Yes, all six"*, to a question that named the body as *(b)*. A and C are kept as the record of what was weighed. No image has tested it, so it may still change. A, four clasps and a line; B, two clasps and a line; C, the
 reacher. **Recommended: B.** *Basis:* as given under the plans. It is
 derived from the stand at every point, and it keeps *feline features* as a
 human observer's partial likeness without drawing a cat or a cat-person. Its
@@ -6207,7 +6216,7 @@ costs are stated with it: a snake's eye on a coiling body, and a working
 posture near the Prismeri's hang. It rests on reasoning only, with the image
 study owed.
 
-**2. Why haste is rude.**
+**2. Why haste is rude. — RULED 15 December 2026: (a), the shared stem,** by the same words.
 - (a) *The shared stem* (as drafted): a movement not shown first moves the
   ground others stand on. It is manners. An Ossiri can hurry, and is rude
   when they do. **Recommended.** *Basis:* it is the seed's own word
@@ -6220,7 +6229,7 @@ study owed.
 - (c) *Custom alone,* with no root in the world. Cheapest, and it is the
   human concept with new furniture.
 
-**3. How posture speaks.**
+**3. How posture speaks. — RULED 15 December 2026: (a), duration is grammar,** by the same words.
 - (a) *Duration is grammar* (as drafted): the body carries the stance of a
   sentence, the length of a hold is part of the word, the voice names
   things, and a spoken dark register counts the rests. **Recommended.**
@@ -6232,7 +6241,9 @@ study owed.
 - (c) *A mood display* beside ordinary speech. That is the Cerebraun and the
   Solstavi again.
 
-**4. Names.** Fable's choices here are chosen, not ruled
+**4. Names. — RULED 15 December 2026: (a) and (a),** by the same words: *Ossiri* is the
+people's own name, roughly *those who show first*, and the world is *Lentane*.
+He was shown the *Ossiriand* echo. The names were Fable's to propose
 (`intake-2026-12-15-new-material.md`, point 3).
 - *What* Ossiri *is.* (a) The people's own name, as the survey renders its
   voiced half, with the held half not on the page; it renders roughly as
@@ -6258,7 +6269,8 @@ study owed.
   Tolkien one is named because this file already keeps the Krenyi clear of
   his Elves.
 
-**5. Where contact stands.**
+**5. Where contact stands. — RULED 15 December 2026: (a), told as it happens,** a
+treatment first, by the same words.
 - (a) *Told as it happens:* the Ossiri are not yet met when a season opens,
   the contact is the season, and it is not finished when the season closes
   cleanly. A treatment comes first. **Recommended.** *Basis:* the seed's own
@@ -6267,15 +6279,21 @@ study owed.
   the Corps. Useful for a crew, and it spends the seed's premise offstage.
 - (c) *Left open* until a season wants them.
 
-**6. Smaller points,** each settled on the recommendation unless he says
-otherwise: (i) the record's translation default *they* until a named Ossiri
+**6. Smaller points. — RULED 15 December 2026: as drafted,** by the same words. He was
+shown (i), (iii) and (iv). He was not shown (ii), (v) or (vi): those three are
+settled as drafted under his *"all six"*, and stay his to amend. (i) the record's translation default *they* until a named Ossiri
 needs a pronoun, since a pronoun system is a canon decision made once
 (`CLAUDE.md`, 7 August 2026); (ii) the measure is about one swing of the home
 stem; (iii) humans are *the Unannounced*; (iv) the knotted cord as the
 record; (v) the slit eye with no reflecting layer; (vi) size and colour left
 to the image sheet.
 
-### Figures (worked on Fable; not yet checked on Opus)
+### Figures (worked on Fable; checked on Opus, 15 December 2026)
+
+**The check.** Opus recomputed these on 15 December 2026, and they match:
+gravity, density, escape speed, the oxygen escape ratio, weight, both leaps, the
+60 m fall, stem height and both sway periods. The other numbers below were not
+part of that check.
 
 - **The world** (proposed). M = 0.30 Earth masses = 1.792 × 10²⁴ kg.
   R = 0.71 Earth radii = 4,523 km. Surface gravity g = GM/R² =
@@ -6330,12 +6348,12 @@ to any shut mystery. The cosmology is untouched.
 
 ### Where this goes
 
-Nowhere until he rules. The Ossiri are not added to *Living with other
-life*, *Minds they make* or *In the Corps*, which gather peoples already on
-pages. If he takes a shape: the three-plan image sheet in the scratchpad
-first (Opus, by the `people-body-design` loop), then this section superseded
-in place with his words, then a planet page (Fable, figures checked on Opus),
-then a lore page for the people. A mind note, an entry in `ecology-design.md`
+He ruled on 15 December 2026, and nothing is written to `src/` yet. The Ossiri
+are not added to *Living with other life*, *Minds they make* or *In the Corps*,
+which gather peoples already on pages. Owed, in order: the image study of Plan B
+in the scratchpad (Opus, by the `people-body-design` loop), then a planet page
+(Fable, figures checked on Opus) and a lore page for the people (Fable), then the
+first-contact treatment (Fable). A mind note, an entry in `ecology-design.md`
 and a line under question 1 of `language-design.md` follow the planet page.
 The contact itself starts as a season treatment with its own numbered
 choices.
