@@ -331,6 +331,12 @@ His words, verbatim: *"Future Timeline between 29th Century and Fifth Millennium
 
 **RULED 14 December 2026**, verbatim *"All as recommended"* (`origin: accepted`): (a) in each of the three questions, and (a) for what a survivor carries, testimony and not authority. The spans and the record text are in the 4275 intake, *Ruled, 14 December 2026: the timeline of the gap*. Still open: who survives, person by person, and which further peoples count as long-lived. *The long middle* stays a working handle, his to amend or drop.
 
+## Distant regions and new peoples known by 4275 — `intake-2026-12-15-regions-and-peoples-by-4275.md`, 15 December 2026 — RULED (*"Yes, record it"*, `origin: accepted`); one point OPEN for him
+
+About a dozen distant regions and five new peoples, the tessellate beings among them, are known to the Community. Neither is a full count. The other four peoples and the regions are not designed.
+
+**Open:** whether the tessellate beings arrived by 4275. (a) yes; (b) their date stays open, as ruled 14 December 2026, and four new peoples are known by 4275 without them. The earlier ruling stands until he says.
+
 ## An interstellar alliance by the time of the Fifth Millennium — `intake-2026-12-15-interstellar-alliance.md`, 15 December 2026 — RECORDED (`origin: his`); three readings RULED the same day: 1 (a) four voting seats and 2 (a) the habitats' seats continue (*"All as recommended"*, `origin: accepted`); 3 the name is *the Community* (*"The Community."*, `origin: his`)
 
 His words, verbatim: *"Solar System and Celtic Union do eventually form an Interstellar Alliance with the Federation of Sentient Beings and with the Cerebraun Hegemony, all of whom gain sets on the Oversight Council for the Star Rangers."* (*sets*: seats); *"by the time of the Fifth Millennium"*; *"The newly arrived energy beings are visitors or "aliens" to the Alliance"*; *"Some isolated colonies are like microstates within the European Union, not formally part of the Alliance but informally under its protection"*. Story bible only; the 2826 pages stay as they are.
