@@ -78,5 +78,6 @@ The practical content is the same as the taxonomy file's and the page states it 
 - [The Shape of a Life](/star-rangers/lore/the-shape-of-a-life/) — the arc, gender, winnowing and the person, generalised the same way
 - [Formtype](/star-rangers/glossary/formtype/) — life as grammar, DNA as neither grammar nor vocabulary
 - [Habitable for Whom](/star-rangers/lore/habitable-for-whom/) — the same discipline applied to worlds
+- [The Inherited Hand](/star-rangers/lore/the-inherited-hand/) — the theory that a world's sky sets the handedness of its life, and the count that ended it
 - [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/) — the human frame, and why no archetype specifies a body
 - [What a Mind Is Carried By](/star-rangers/lore/what-a-mind-is-carried-by/) — the same move on the other formtype: what any carrier of a mind has to do, and the carriers the record has met
