@@ -473,25 +473,32 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
   to the power two-thirds: 129 days × (37.3/5.2)^(2/3) = 480 days.
 - **Mass** (derived; working figures, his to change). The product is split
   as **1 kW/kg at departure**, the page's working figure, and **a mass
-  ratio of 4.5**. Dry mass **2,000 t** (hull, plant, radiators, rotor,
-  tender, stores); hold **7,000 t** of water ice; departure mass
-  **9,000 t**; jet power **9 GW**. The hold is the hull's trade. On a
+  ratio of 4.5**. Arrival mass **2,000 t**: the hull itself at 1,850 t
+  (plant, radiators, rotor, tender, stores) and **150 t of water held as
+  reserve** and entered as one. The hold carries that reserve and
+  **7,000 t** of water ice for the leg; departure mass **9,000 t**; jet
+  power **9 GW**. The reserve feeds what the drive does not: a turnover's
+  jets, the top-up of the air and water loops, and the short passages at
+  the far edge. So the hull is never dry at either end. The hold is the
+  hull's trade. On a
   hauling run it carries ice to market. On the far-edge run the same ice is
   the leg's reaction mass, and one leg spends it. A ratio of 4.5 a leg
   would be about 20 for the round trip (4.5² = 20.25), which is an ark's
   ratio (principle 14). So the ice for the home leg is loaded at the far
   edge, from ice of the Line's own allocation, which is the convoy's work
-  there and is why an assayer rides. It is never taken from the Tally's
+  there and is why an assayer rides. That ice is taken to lie within a
+  few days' flight of the mooring (*chosen*; no distance is given). It is
+  never taken from the Tally's
   body, where *"every gram of volatiles mined from the body and returned to
   it"* is on their books (`the-tally.md`). Fusion fuel is small and is
   carried for the whole run: 18 GW of plant heat for 480 days is
   7.5 × 10¹⁷ J, about 2.2 t at 3.4 × 10¹⁴ J/kg. Three things a checker will
   meet, stated here so that none is found later:
-  - *The dry hull is 4.5 kW/kg*, between the working figure and the edge
-    of the possible. Any hull that makes the page's Earth to Jupiter time
-    under steady acceleration is at 3.5 × *R*/(*R* − 1) kW/kg dry, so at
-    least 3.5. If the ceiling's kilowatt is read as per kilogram of *dry*
-    hull, the inbound leg is 480 × 4.5^(1/3) = 792 days, and the page's own
+  - *The hull as it arrives is 4.5 kW/kg*, between the working figure and
+    the edge of the possible. Any hull that makes the page's Earth to
+    Jupiter time under steady acceleration arrives at 3.5 × *R*/(*R* − 1)
+    kW/kg, so at least 3.5. If the ceiling's kilowatt is read as per
+    kilogram of the *arriving* hull, the inbound leg is 480 × 4.5^(1/3) = 792 days, and the page's own
     Jupiter time fails with it.
   - *Peak speed is above principle 14's √(2αt).* That bound is 204 km/s
     after 240 days at 1 kW/kg, and the inbound leg peaks at 269. The bound
@@ -576,8 +583,8 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
     nothing is said here of the Tally's side of it;
   - the rotor, on a hub with a way up each arm, the weight falling to
     nothing at the hub;
-  - the hold, an open frame about 16 m across and 40 m long for 7,000 t of
-    ice (7,600 m³), between the people and the plant, where it also
+  - the hold, an open frame about 16 m across and 40 m long for 7,150 t of
+    ice (7,800 m³), between the people and the plant, where it also
     shields them;
   - the radiators, and aft of them the plant and the drive.
 
@@ -646,8 +653,14 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
   counter-turning drums could swing as it is (principle 7). A hauler has
   one rotor, because it carries no instrument that needs a still hull, and
   one rotor makes the hull a gyroscope: 7.0 × 10⁸ N·m·s of angular
-  momentum (two 300 t houses and two 25 t arms at 3 rpm). So turnover is
-  four things, and they take an hour:
+  momentum (two 300 t houses and two 25 t arms at 3 rpm). Physics leaves
+  two ways round. The turning rotor can be forced round with the hull,
+  for about 5.2 t of water, but through a 20-minute swing the houses rock
+  fore and aft by a hundredth of a g every twenty seconds, a tilt of about
+  a degree, and the hub bearing carries the whole torque (1.8 MN·m). Or
+  the rotor is stopped first, for about 8.4 t. **The Line stops it**
+  (*chosen*, as convoy-safety practice, not forced). So turnover is four
+  things, and they take an hour:
   1. the drive goes down and the lean goes;
   2. the rotor is braked to rest by steam jets at the houses, in
      **15 minutes**, and weight fades from 0.60 g to nothing (the sideways
@@ -659,7 +672,7 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
      drive comes up, and the lean returns the same way in the house as
      before.
 
-  About 8.4 t of water in all, of the 1,273 t still in the hold. For that
+  About 8.4 t of water in all, from the reserve. For that
   hour there is no weight, no lean and no drive, and nothing aboard should
   be loose or anyone out of place. So the company sits belted at the one
   table that holds them all. That is the custom's practical root. The
@@ -678,8 +691,15 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
     the **two free hours after the meal**, for the four who are not
     holding the watch (4 × 2).
 
-  The ration is on the protocol's table and the issue is on the manifest.
-  The fifth between them is entered nowhere, under any head. A reserve of
+  Stores are stowed in the Line's sealed canisters, one head-day to a
+  canister at a nominal 2.0 kg (the wall of end-caps in
+  `tove-strand.jpg`). The manifest counts canisters and weighs nothing,
+  and the galley opens the day's canisters without weighing either. So
+  the hull's books hold head-days, the protocol's table holds the ration,
+  and the fifth between them is entered nowhere, under any head. Before
+  Tare weighs it, nobody aboard can give it to the gram (E04). The
+  kilograms below are at the nominal weight; her grams are the chapter's,
+  around them. A reserve of
   days is a different thing and is entered: she provisions every leg at
   **500 days**, which covers the longest leg the heading has (486), and
   the days not flown are landed or feed the stay at the far edge.
@@ -699,6 +719,10 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
   | Inbound, 7 heads, 480 days | 6,720 kg | 5,376 kg | 1,344 kg |
   | Landed at Knarrheim, not issued | 640 kg | | |
   | Total loaded | 13,000 kg | 9,888 kg | 2,472 kg |
+
+  That is 6,500 canisters loaded and 6,180 opened. The 640 kg landed is
+  the inbound leg's 20 days in hand (280 kg) and what the stay left of
+  the outbound leg's 60 (720 kg less 360 kg).
 
   Leaving the mooring (E04) the hull holds 7,360 kg for a leg whose need at
   ration is 5,376 kg: **1,984 kg over**. Of that, 640 kg is the entered
@@ -771,14 +795,16 @@ ruled*. Nothing here is canon until a chapter or a page carries it.
   4. The geometry: 3 AU and 35 AU, 0.190° a day, 40° short at cast-off,
      140° past at berthing, and the range 433 to 486 days.
   5. The dates, the leap year and the cast-off window (day 146).
-  6. The mass budget: 2,000 t, 7,000 t, 9 GW; 3,273 t at turnover; the
-     64%; exhaust speeds and thrusts; 2.2 t of fuel.
-  7. The reading of the kilowatt per kilogram (departure mass, not dry),
-     and the 792 days of the other reading.
+  6. The mass budget: 2,000 t on arrival (150 t of it reserve), 7,000 t
+     for the leg, 9 GW; 3,273 t at turnover; the 64%; exhaust speeds and
+     thrusts; 2.2 t of fuel.
+  7. The reading of the kilowatt per kilogram (departure mass, not
+     arrival mass), and the 792 days of the other reading.
   8. The rotor: 0.60 g, 18.8 m/s, the lean.
-  9. Turnover: 7.0 × 10⁸ N·m·s, 3.9 t, 0.6 t, the hour.
+  9. Turnover: 7.0 × 10⁸ N·m·s, 3.9 t, 0.6 t, the hour; and the other
+     way round, 5.2 t, a hundredth of a g, 1.8 MN·m.
   10. Radiators: 42,500 m².
-  11. The stores table, row by row and in total.
+  11. The stores table, row by row and in total, and the canisters.
   12. The hours: 32 set, 40 shipped, 3,840 on the leg.
   13. Light and heat: 1,440 kWh, and one part in six million.
   14. E02's 0.54 AU and 47 km/s at forty days.
