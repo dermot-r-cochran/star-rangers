@@ -106,6 +106,35 @@ He ruled the design in `design-2026-12-14-timeline-2900-to-4275.md` as Fable rec
 
 **Still open:** who survives, person by person; which further peoples count as long-lived; and everything the design leaves undesigned on purpose (any dated event from 2838 to 4000, any institution's survival, Earth, made minds, what any voyage found, how speech changed).
 
+## Addendum, 15 December 2026: Tobble's universe in the Fifth Millennium (`origin: his`)
+
+His words, given in a cloud session on 15 December 2026, with one phrase withheld:
+
+> In the Fifth Millennium, Tobble's universe has grown to include [privately held material, not named here] and the best most coherent parts of Tissadelle's inner world
+
+**Where it is recorded** (`origin: accepted`). The withheld phrase names material that exists only in a private repository. The public record names private material and never describes it (`CLAUDE.md`, *Private material is named, never described*, 1 November 2026). Asked where the ruling should be recorded, he chose to split it, verbatim *"Split it (Recommended)"*. The public half is recorded here, and the private half is recorded in the private repository by name. The alternatives offered were to record the whole ruling in the private repository only, or to name the material in public, which was not recommended. Nothing in this note describes the withheld material.
+
+**What it settles.**
+1. **Tobble's universe lasts, and has grown, by the time the parent side's count reaches its fifth millennium** (`origin: his`). Its Council was seated with ground past it not yet held (S15E08C01, *Got Twice*). The word *grown* says that ground beyond it has held since.
+2. **It has taken in the best and most coherent parts of the system's inner world** (`origin: his`). *Coherent* is read by the founder's own test, *a figure taken on it comes the same twice* (Tobble's page, *The seating*), and by Conseleme's coherence floor (a count comes out the same by every lawful route; `intake-2026-12-10-floor-coherence.md`). So what comes in is what holds. *Best* is his word, and the record does not grade it (`origin: extension`, from those two rules).
+
+**The arithmetic.** The file closed on the founding in Mid-Autumn 2831 UCSD. 4275 − 2831 = 1,444 years by the parent side's count. Whether the same span has passed inside the child universe is not on the record, and nothing here computes it.
+
+**Measured against the record.**
+- **Tobble's page says the world the system kept before Dock Seven *"did not come across with the hill"*** (`src/characters/tobble.md`, *The book*). This ruling **extends** that line and does not contradict it. Nothing crossed at the founding. What the universe takes in by 4275 it has taken in since, as its own ground has grown.
+- **The young ground *"had the shape of the world they had lost, and none of its magic"*, and he *"filed the resemblance under structure"*** (S15E07C01, *You're Up Early*; Tobble's page, *The house, and the founding*). The ruling continues that line: the shape returns where it holds. The published sentence about the magic is a statement about that ground in that year, and it stands.
+- **A noögenic universe *"inherits the vocabulary of its parent's law, not the sentences"*, and *"is never a copy of its parent"*** (`src/glossary/noogenic-protouniverse.md`). The parts it takes in come in as its own ground, settled in its own zones, and never as a copy of the inner world. This is a **clarification** of how the ruling sits with the entry.
+- **The book records the world that did not come across**, with smoothed leaves whose contents *"is not in this record, since it is not in his"* (Tobble's page). The ruling says nothing about which leaves the taken-in parts match, and it opens no smoothed leaf.
+- **The members who went out as Celestials or Levrils, and Asteria** (Tobble's page, *The seating*) are untouched.
+
+**Settled by precedent, not put to him** (`origin: extension`).
+- **Story bible only.** No page under `src/` changes. No first-cycle page learns of 4275 (ruling 2 above), and none learns what the universe grows into (the revelation ruling of 20 September 2026).
+- **UCSD dates nothing inside Tobble's universe.** It is a universe of its own, and nothing on the record gives a UCSD year to an event in another universe-membrane (the 11 December measurement above). *In the Fifth Millennium* is an authorial bearing taken from the parent side's count. No page will date a state of that universe in UCSD.
+- **A story set inside Tobble's universe would not be a Fifth Millennium story.** The Fifth Millennium is set in the first membrane (ruling 1). Cycles are grouped by membrane (`CLAUDE.md`, *Thread vs. strand vs. arc*), so a cycle set inside the child universe would be a new metacycle, at his word. This ruling records a state of that universe and sets no story there.
+- **No mechanism is added.** How the parts came in is not stated, and the hard-science rule holds (`CLAUDE.md`, *Hard science fiction by default*). The register may be mythic, but no mechanism may be. Nothing here says the inner world's magic came across.
+
+**Still open** (design, Fable's when a chapter needs it): which parts came in, and how; whether Tobble still presides; whether the second cycle's record knows of the universe at all, given that the kinship confers no authority and nothing in the record crosses to it; and whether any story is ever set inside it, which would be a new metacycle at his word.
+
 ## Who wrote it
 
-Opus recorded the direction, measured it against the record and put the readings. No narrative prose and no design were written. Opus also recorded the 14 December addendum and checked it against the record; it designs nothing.
+Opus recorded the direction, measured it against the record and put the readings. No narrative prose and no design were written. Opus also recorded the 14 December addendum and checked it against the record; it designs nothing. Opus recorded the 15 December addendum on Tobble's universe the same way, and kept the withheld phrase out of this repository.

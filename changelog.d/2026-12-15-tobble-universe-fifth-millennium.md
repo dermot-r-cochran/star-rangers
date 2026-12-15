@@ -1,0 +1,3 @@
+### Added
+
+- **Tobble's universe in the Fifth Millennium** (`story-bible/intake-2026-12-11-new-metacycle-4275.md`, addendum of 2026-12-15, Opus recording). Dermot ruled that by the Fifth Millennium Tobble's universe has grown to take in the best and most coherent parts of Tissadelle's inner world (`origin: his`). One phrase of his sentence names private material and is withheld. He chose to split the record, verbatim *"Split it (Recommended)"* (`origin: accepted`), over keeping it all private or naming the material in public. Four readings are settled by precedent (`origin: extension`): it is story bible only; no UCSD date applies inside that universe; a story set there would be a new metacycle; and no mechanism is added. Nothing under `src/` changes.
