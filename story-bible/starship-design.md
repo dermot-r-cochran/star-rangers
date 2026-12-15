@@ -887,6 +887,10 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     - that a Line hull has no master apart from its senior pilot;
     - the ship's day;
     - the cast-off day (day 75 of 2838).
+  - Canon since S19E01C01 (15 December 2026, #2860): the names of the hull
+    and its four crew, Calla Brede's post, the senior pilot as a hull's only
+    master, and Knarrheim's clock. He was told of all but the clock before it
+    merged (`intake-2026-12-15-s19e01.md`, *The ruling*).
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.

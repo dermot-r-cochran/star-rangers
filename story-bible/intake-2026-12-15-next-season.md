@@ -112,7 +112,7 @@ None of it is a decision of his. In order:
 1. **The hauler's sheet** in `starship-design.md` (Fable), before any picture or chapter. *Done 15 December 2026* (#2857).
 2. **The figures** in the treatment's *Figures to compute* (Opus), on that sheet: the leg's length, thrust and dates, why no fold shortens the run, the weight aboard, and what the margin is made of. *Done 15 December 2026:* worked in the sheet and checked by Opus, with one figure corrected (a way of turning the hull that the Line does not use).
 3. **The check on Calla Brede's office** against the Corps' pages, before a chapter carries a title. No published page names an outreach office of the Corps, so what is needed is a proposed name and place for one. *Proposed 15 December 2026:* the Survey Corps' liaison staff, *chosen, not ruled*.
-4. **Episode 1** (Fable), with the thread `far-edge` registered and its focus line entered in `focus.md` in the same pull request. Then one episode at a time.
+4. **Episode 1** (Fable), with the thread `far-edge` registered and its focus line entered in `focus.md` in the same pull request. *Done 15 December 2026* (#2860; `intake-2026-12-15-s19e01.md`). Then one episode at a time.
 5. After the chapters land: revisions to the Tally, Tare, Tove Strand, Knarr Line and Knarrheim pages that say what the prose established.
 
 ## Who wrote it
