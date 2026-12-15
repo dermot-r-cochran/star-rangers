@@ -228,7 +228,8 @@ figures follow from the principles and real physics and are his to change.
 - **The Tally's hull** (open): moored by lines and struts to an ice body, it
   cannot spin. Either the company lives in near-weightlessness and has for
   three centuries, or the mooring is at the spin axis and the drum still
-  turns. The page is silent; this is his.
+  turns. The page is silent; this is his. **Ruled 15 December 2026:** the drum
+  turns, with no figure stated (`far-edge-season-treatment.md`, choice 8 (a)).
 
 ### B. A Lee-class vessel (the *Kalypsis Dawn*)
 
@@ -447,7 +448,8 @@ page already pictured, a small plain unmarked cylinder.
 
 - Ark drum figures (A), and whether the Currach hulls were one drum or two.
 - Whether the Lee-class counter-rotates or carries one drum (B).
-- The Tally's weight at the Mooring (A).
+- ~~The Tally's weight at the Mooring (A).~~ Ruled 15 December 2026: the drum
+  turns, no figure stated (`far-edge-season-treatment.md`, choice 8 (a)).
 - The Threshold-class shape (E).
 - Whether any ship in the record has windows at all beyond ports.
 - Antariksha's hub figures (G): its diameter and length, whether a spine runs the full axis, and where docking sits; the page fixes the drums and the hub's purpose and nothing else.

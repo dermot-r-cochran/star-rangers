@@ -1113,7 +1113,7 @@ Verbatim, in two turns of one conversation: *"Why the Hyperomnium does not need 
 
 **Decisions for him** (indexed in `open-questions.md`): which seeds, if any, a season wants, and in whose viewpoint. None is needed before a chapter calls for one.
 
-**Held, then asked again, 15 December 2026.** He held all five until the next season is planned (#2843). That season is proposed in `far-edge-season-treatment.md`, whose choice 3 puts the pick to him: seeds 2 and 5 as written, and three adapted (seed 1 read as a Tally once off the hull, seed 3 as a list aboard where the seed has a habitat, seed 4 moved from a station deck to a hull). Nothing is picked until he rules.
+**Held, then picked, 15 December 2026.** He held all five until the next season was planned (#2843). That season is Season 19 (`far-edge-season-treatment.md`), and he took its choice 3 (a) the same day, verbatim *"Yes, all eighteen"*: all five are used, seeds 2 and 5 as written and three adapted (seed 1 read as a Tally once off the hull, seed 3 as a list aboard where the seed has a habitat, seed 4 moved from a station deck to a hull). Nothing is drafted yet.
 
 ## An immersion custom for linguists — parked from Sudowrite, ruled 13 December 2026, nothing drafted
 
