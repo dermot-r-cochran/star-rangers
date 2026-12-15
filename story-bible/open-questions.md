@@ -207,6 +207,15 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## The Frontier Corps "policed nothing" (S05E00C01) — daily flaw check, 15 December 2026
+
+1. **S05E00C01 says of the Frontier Corps that it *"policed nothing and left worlds when their compacts asked it to"*** (`src/seasons/s05/e00/s05e00c01.md:131`, narration in Shepherd's block). The Corps' own page says it *"acts as the police force of frontier worlds that do not yet have a local government or law enforcement of any kind"* (`src/lore/star-rangers-frontier-corps.md:17`), and that it and the Provost track are *"the whole of the Rangers' police function"* (`:31`). Two chapters on, Kane *"had been a peace officer on this world"* (`s05e00c03.md`, his block). The second half of the sentence, about leaving, agrees with all of it.
+   - Options:
+     - (a) **Recommended.** One clause of the chapter changes, for Fable to word: for example, *"which policed worlds that had no law of their own yet, and left them when their compacts asked it to"*.
+     - (b) It stands, read as Shepherd's shorthand for a corps that polices nothing of its own and nowhere for long.
+
+---
+
 ## "Outvoted" in a Council that does not count votes — daily flaw check, 14 December 2026 — RULED 14 December 2026, as recommended (*"All as recommended"*): (a); applied in #2823
 
 1. **The Council of Harmonarchs decides *"through a Consensus Field rather than by counting votes … without a tally"*** (`src/glossary/council-of-harmonarchs.md:36`; the guide's *"rather than by vote-counting"*, `src/story-engine/canonical-glossary-and-migration-guide.md:196`). Six lines then speak of a Harmonarch or Principal being *outvoted* in council: `council-of-harmonarchs.md:9` (plain) and `:44`, `universal-authority.md:36`, the guide at `:191` and `:213` (*"Being outvoted"*), and `who-governs-a-universe.md:43`. The 14 December *Plural Mind* ruling did not touch either wording; the clash predates it.
