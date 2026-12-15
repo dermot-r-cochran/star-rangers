@@ -22,7 +22,7 @@ The moon has about a fifth of Earth's mass and a little under two thirds of its 
 
 Its planet is a giant of about five times Jupiter's mass. The moon circles it at a million and a half kilometres, once in 127 hours, a little over five standard days. It keeps one face to the planet, as close moons do, so its own day is the same 127 hours, and from the settled side the planet neither rises nor sets. It stands in one place in the sky, a disc about ten times the width of Earth's Moon as seen from Earth. The settlers call it **the Lamp**.
 
-The name is a description. At the middle of the moon's night the Lamp is full, and its light is enough to walk and work by, so the settled side has no dark night. At the middle of the moon's day the sun passes behind the Lamp and is gone for about two hours. That is the only true dark the settlement has, and the moon is named for it.
+The name is a description. At the middle of the moon's night the Lamp is full, and its light is enough to walk and work by, so the settled side has no dark night. The moon's orbit lies in the plane of the Lamp's own path round its star, and the settlement stands almost directly beneath the Lamp. So at the middle of each of the moon's days the sun passes behind the Lamp and is gone for about two hours. That is the only true dark the settlement has, and the moon is named for it.
 
 The far side has no Lamp. Its night is more than two and a half standard days of starlight.
 
@@ -40,7 +40,7 @@ There is no open water. The moon's water is ice in the ground, and the settlemen
 
 ## The Colony
 
-The colony holds the side that faces the Lamp. Its needs are met, as they are everywhere in settled space: air, water, warmth and care are the settlement's work, and nobody goes without them. What a frontier is short of is margin. Outside the walls a person has one envelope, the set on their back, and no second one behind it. The settlement's survival course, which [Saoirse Dunmore](/star-rangers/characters/saoirse-dunmore/) teaches, is about that hour.
+The colony holds the ground beneath the Lamp. Its needs are met, as they are everywhere in settled space: air, water, warmth and care are the settlement's work, and nobody goes without them. What a frontier is short of is margin. Outside the walls a person has one envelope, the set on their back, and no second one behind it. The settlement's survival course, which [Saoirse Dunmore](/star-rangers/characters/saoirse-dunmore/) teaches, is about that hour.
 
 ## What the Record Does Not Hold
 

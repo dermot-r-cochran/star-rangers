@@ -30,7 +30,7 @@ Nobody on Noondark lacks water, shelter or air. The settlement supplies all thre
 
 She does not give an instruction without its reason. She will stop a lesson to go and find a reason she has forgotten.
 
-She teaches each mistake by the name of the person who made it, where that person has agreed, and she begins with her own. It is how [the Corps' colleges teach](/star-rangers/lore/star-rangers-academy/), and she kept it.
+She teaches each mistake by the name of the person who made it, where that person has agreed, and she begins with her own. The Corps' [colleges teach failures by name](/star-rangers/lore/star-rangers-academy/), and she kept the habit.
 
 She tells no story in which somebody was saved by luck.
 

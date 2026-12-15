@@ -64,7 +64,7 @@ A frontier moon for the seed's *frontier moon*. It extends *Habitable, for Whom*
 
 A wood for the seed's *terraformed forest*. It extends the Mars page (*A World Half-Finished on Purpose*: councils have voted down full conversion *"not from technical doubt"*), *Climate Repair and the Origin of Terraforming* (the toolkit matured on Earth and crossed to Mars) and *The Forest Is Waiting* (*A Wood Is a Clock*).
 
-- A sealed, roofed rift on Mars, planted in 2656 UCSD as the first trial stand of a full-conversion proposal. The proposal was voted down, no second stand was planted, and the first was kept. Alder and birch first, oak under them, oak the canopy now.
+- A sealed, roofed rift on Mars, planted in 2656 UCSD as the first trial stand of a full-conversion proposal. The proposal was one in a long run of them (the Venice page has Mars's domed districts kept un-terraformed *by popular vote for four centuries running*). It was voted down, no second stand was planted, and the first was kept. Alder and birch as nurse trees, with oak set among them in the same year, and oak the canopy now.
 - **No open-air converted world.** The wood is under a roof, a manufactured envelope like a dome. Mars stays half-finished.
 - The oaks are taller and more slender than their stock (low gravity, dim light, still air), and their rings count Martian years.
 - A dieback in the oaks since 2824 UCSD. **The cause is left untraced on purpose.** The page gives only the limit his ruling of 1 November 2026 sets (*"No alien predators or viruses are biologically possible"*): nothing was waiting on Mars for the trees, so the cause came with the wood's own stock or is chemical injury from the ground. The page does not say whether Mars has life of its own, since the record does not.
@@ -99,7 +99,7 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 | The wood's name | **Stand One** | English. It was the first of a planned series and is the only one |
 | The wood's world | Mars, in the open country outside the domes | The one world in the record that has declined its own conversion |
 | The wood's planting | 2656 UCSD | After the toolkit matured on Earth (three centuries from the 2330s UCSD) and Mars's first domes were about four centuries old |
-| The trees | Alder and birch first, then oak | Pioneers to make a soil, then the canopy species |
+| The trees | Alder and birch as nurse trees, oak among them in the same planting | Pioneers to make a soil and shelter the canopy species, so the oldest oaks carry the full ninety rings |
 | The dieback's start | 2824 UCSD | Two years before the record's present |
 | Edda Fernhaugh's standing | Civilian, in the service of Mars's civic government | The Mars page: *Martian civic government runs Mars* |
 | Her first misreading | Thirst, for the first year | The commonest reading of crown dieback |
@@ -118,7 +118,7 @@ Constants: G = 6.674 × 10⁻¹¹; Jupiter 1.898 × 10²⁷ kg, radius about 71,
 2. **Orbital period.** P = 2π √(a³ / GM), with a = 1.5 × 10⁹ m and M = 5 × 1.898 × 10²⁷ = 9.49 × 10²⁷ kg. GM = 6.334 × 10¹⁷. a³ = 3.375 × 10²⁷. a³/GM = 5.329 × 10⁹ s². Square root 7.300 × 10⁴ s. P = 4.587 × 10⁵ s = 127.4 hours = 5.31 standard days. Page: *once in 127 hours, a little over five standard days*.
 3. **The day.** Tidally locked, so the day is the same 127 hours. Half of it is 63.7 hours, 2.65 days. Page: *more than two and a half standard days of starlight* on the far side; on the character page, *two and a half days of dark*.
 4. **The Lamp's width.** A giant of one to ten Jupiter masses is close to Jupiter's radius. Angular diameter = 2 × atan(71,500 / 1,500,000) = 5.46°. Earth's Moon is 0.52°. Ratio 10.5. Page: *about ten times the width of Earth's Moon*.
-5. **The noon dark.** The sun crosses the Lamp's disc at the moon's orbital rate: 5.46° / 360° × 127.4 hours = 1.93 hours on the centre line. Page: *about two hours*.
+5. **The noon dark.** The sun crosses the Lamp's disc at the moon's orbital rate: 5.46° / 360° × 127.4 hours = 1.93 hours on the centre line. Page: *about two hours*. **Two assumptions, both chosen and both stated on the page.** A dark at every noon needs the moon's orbit within atan(71,500 / 1,500,000) = 2.73° of the plane of the giant's orbit round its star; otherwise eclipses come only in seasons. And the dark falls at local noon only near the meridian under the Lamp, so the settlement is put almost directly beneath it.
 6. **The lit night.** At the settled side's midnight the moon is between the star and the planet, so the Lamp is full. Its disc has about 110 times the area of Earth's full Moon in the sky, and a giant's cloud tops reflect more than lunar rock does. The page gives no figure and says *enough to walk and work by*.
 7. **Stability and scale.** The moon is 1.26 × 10⁻⁴ of its planet's mass, the order of a giant's whole satellite system. The orbit is far inside any plausible Hill radius, so no star is needed to check it.
 8. **The air.** 0.6 bar is chosen, not computed. No free oxygen follows from no life. The physiology on the page is ordinary: the urge to breathe comes from carbon dioxide, so oxygen-free air is breathed without distress, and consciousness goes in well under a minute.
@@ -131,7 +131,7 @@ Constants: G = 6.674 × 10⁻¹¹; Jupiter 1.898 × 10²⁷ kg, radius about 71,
 12. **Rings.** 170 × 365.25 days / 686.98 days = 90.4 Martian years. Page: *ninety rings*.
 13. **Gravity.** 3.72 / 9.81 = 0.38. Page: *a little over a third of Earth's surface gravity, 0.38 of it*.
 14. **Sunlight.** Mars is 1.524 AU from the Sun. 1 / 1.524² = 0.43. Page: *one divided by the square of 1.52*.
-15. **The chronology behind 2656.** The repair's sharpest phase was the 2330s and 2340s UCSD, and the Climate Repair page gives *three centuries of work*, so the toolkit was mature by about the 2630s to 2640s UCSD. The same page says Mars's oldest domed cities had four centuries behind them before the technology existed. A first conversion proposal in the 2650s sits just after both. The Military Space Command governed then; the page does not name it.
+15. **The chronology behind 2656.** The repair's sharpest phase was the 2330s and 2340s UCSD, and the Climate Repair page gives *three centuries of work*, so the toolkit was mature by about the 2630s to 2640s UCSD. The same page says Mars's oldest domed cities had four centuries behind them before the technology existed. A conversion proposal with a real trial behind it in the 2650s sits just after both. The page does not call it the first: `src/lore/venice.md` has the domed districts kept un-terraformed *by popular vote for four centuries running*, so the page says *one in a long run of them*. The Military Space Command governed then; the page does not name it.
 
 ## Open for him
 

@@ -19,9 +19,9 @@ It was called Stand One because there were to be others.
 
 ## What It Was For
 
-By the 2650s UCSD the toolkit that [repaired Earth](/star-rangers/lore/climate-repair-and-terraforming/) had crossed to Mars, where the oldest domed cities were already about four centuries old. The first proposals to finish converting the planet came then. The sponsors of one of them roofed a short reach of a rift, sealed it, brought it to pressure and planted it. The trial was to show that a soil could be made from the ground of Mars, and that a wood could be made to hold it.
+By the 2650s UCSD the toolkit that [repaired Earth](/star-rangers/lore/climate-repair-and-terraforming/) had crossed to Mars, where the oldest domed cities were already about four centuries old. A proposal to finish converting the planet was before the planetary council then, one in a long run of them. Its sponsors roofed a short reach of a rift, sealed it, brought it to pressure and planted it. The trial was to show that a soil could be made from the ground of Mars, and that a wood could be made to hold it.
 
-It showed both. Alder and birch went in first, to make the soil, with oak set under them, and the oak is the canopy now. The council's vote was not about the wood. Mars has [kept itself half-finished on purpose](/star-rangers/lore/planets/mars/#a-world-half-finished-on-purpose), and its councils have gone on voting the same way since.
+It showed both. Alder and birch were planted to make the soil and to nurse the oak, which was set among them in the same year, and the oak is the canopy now. The council's vote was not about the wood. Mars has [kept itself half-finished on purpose](/star-rangers/lore/planets/mars/#a-world-half-finished-on-purpose), and its councils have gone on voting the same way since.
 
 ## A Wood on Mars
 
