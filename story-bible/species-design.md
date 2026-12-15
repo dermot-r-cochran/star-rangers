@@ -5646,7 +5646,7 @@ Ossiri as recommended on all six, with body (b)?"*, Dermot answered
 *"Yes, all six"* (`origin: accepted`). The body is Plan B, two clasps and a
 line, which was shown to him as *(b)*. Each choice at the end of the section
 carries its ruling, and the options not taken are kept there as the record of
-what was weighed. No image has tested the body, and he was told so, so it may
+what was weighed. No image had tested the body when he ruled, and he was told so, so it may
 still change. What he was shown, and the three smaller points he was not, are in
 `intake-2026-12-15-ossiri.md`. Outside the six choices the design is still
 `origin: extension`, and his to amend.
@@ -5679,6 +5679,10 @@ that does a similar job, asserting nothing about what it is made of. *Tree*,
 *forest* and *canopy* are avoided, because each brings an Earth with it (this
 file, *The Earth smuggled in by a single word*). *Feline* is treated the same
 way throughout: it is a human observer's word.
+
+**Tested later the same day** (Opus): twelve frames, none passed. The structure
+can be drawn and the prow keeps coming back as an animal's head (*The image
+study of Plan B*, below). One choice is open for him there.
 
 ### What the seed, the rulings and the pages force (derived)
 
@@ -6007,6 +6011,105 @@ file, the Prismeri's hang, is stated and differs in plan; and its wrong
 pictures are named before a prompt is written. This is
 reasoning from the world only. No image has tested any plan, the first sheet
 is expected to fail, and the choice may move when it does.
+
+#### The image study of Plan B, 15 December 2026 (Opus, four rounds, twelve frames, none passed)
+
+Run under the `people-body-design` loop and judged by the `image-critic`
+ladder, on Gemini (`gemini-3.1-flash-image`) through `scripts/image-edit.js`.
+One scene throughout: a grown person standing off a stem, the line round it,
+tying a knot in a cord. The prompts are in `image-prompts.md` (*2026-12-15,
+The Ossiri body study*). The frames stay on the desktop in
+`F:\CLAUDE\_studies\ossiri-2026-12-15\` and are not filed. Nothing in the
+ruled body was changed.
+
+**The finding.** The generator can draw the plan's structure, but it has not
+drawn it as anything other than an Earth animal. The level fore-body, the two
+clasp-limbs and the coil came out together in one frame of the eight made from
+text. The front of the body came out as an animal's head in all twelve.
+
+**The verdicts, take by take.**
+
+| Round | Take | First failure |
+| --- | --- | --- |
+| 1, text | A1 | A lizard: a snout, a nostril and a long mouth. Two limbs and one line, as asked |
+| 1 | A2 | A four-legged animal, between a panther and a tortoise: two hind legs added |
+| 1 | B1 | A tortoise's head. The line narrows to a thin tail with a cut end |
+| 1 | B2 | A lizard on four legs. No line at all |
+| 2, text | A1 | A monkey with a lizard's brow: two hind legs, and a tail that only leans on the stem |
+| 2 | A2 | A tortoise without its shell: two hind legs, nails |
+| 2 | B1 | A four-legged animal with a tapir's nose: two hind legs |
+| 2 | B2 | **The near miss.** The whole plan, but at a glance a legless monkey with a frog's face. Nostrils, fingernails, red grazes; the back grows into the stem |
+| 3, edit of 2 B2 | 1 | The body plugs into a hole in the stem. Four digits. Nostrils and nails gone |
+| 3 | 2 | A legless monkey still. The back grows into the stem. Three digits, a blank front |
+| 4, edit of 3 take 2 | 1 | The back still grows into the stem. The white of the eye shows, which is a human look. The line is now too long |
+| 4 | 2 | The same join and the same long line; the slit is lost. The best sign of mind: lowered lids, attention on the knot |
+
+**Against the named wrong pictures.** The *monkey with no legs* arrived, in
+round 2 and after. The rearing serpent, the mermaid, the seahorse, the
+chameleon and the dragon on a pillar did not: holding the fore-body out level,
+like a beam from a post, shut all five. No frame reads as a cat, though the
+four-legged takes have a cat's bearing. No frame reads as a Prismeri: set
+beside their filed paintings, the level body and the head-down hang are
+plainly different. Two wrong pictures were not on the list and belong there:
+**a lizard** and **a tortoise without its shell**.
+
+**What each round taught.**
+
+- *Round 1.* Asked for *a blunt rounded prow that tapers*, the generator drew
+  a head with a snout. The surface was a smooth model's.
+- *Round 2.* Asking for no narrowing, and for nothing forward of the eyes,
+  shortened the snout. Asking for hairs that catch the light gave a believable
+  nap. Three of the four takes grew hind legs, as two had in round 1. A level
+  back with two front limbs and a thing like a tail is finished as a
+  quadruped in five takes of eight, whatever the negatives say.
+- *Rounds 3 and 4.* Edits removed nostrils, nails and grazes, and lowered the
+  gaze. They could not repair the join, and each try made the line longer.
+
+**The feature that causes it (a reading, not a ruling).** It is the prow: two
+forward eyes under one brow on a bare, blunt fore end. With no other feature
+to look at, that is a face, and the body behind it becomes whatever animal
+the face suggests. The coil, the level carriage and the two limbs are not the
+trouble. The hind legs and the join are faults of geometry, which a shape
+reference can hold and words did not.
+
+**A point of arithmetic the pictures raised.** The line is at most 1.35 m
+(one and a half times 0.9 m), and the sway figures use a stem half a metre
+thick. One full turn of a line 0.15 m thick round that stem takes
+pi x (0.50 + 0.15) = 2.04 m, so the line does not reach. With 1.35 m, one turn
+and a tenth fits a stem up to about 0.24 m thick. The 0.15 m is an assumption;
+no thickness is on record. So either a person holds only the thinner stems,
+or the thinner upper part of one, or the line is longer than drafted. Nothing
+has been changed.
+
+**Colour** (proposed, his to amend; it was left to the image sheet). A dusky
+russet-plum for both stems and nap. It kept the frames away from any one
+animal's coat. With body and stem the same colour the two also merged, so a
+next prompt should separate them by light.
+
+**What a next prompt should carry** (proposed). The level beam and the knot.
+The front seen obliquely, never both eyes and the brow square to the camera.
+*Lizard* and *tortoise* among the negatives. No red marks: *small scars* drew
+fresh cuts. A stem no thicker than the line can turn round.
+
+**The choice this leaves him (OPEN).** What to do about the prow:
+
+- **(a) Keep the body exactly as ruled, and change the method.** One round from
+  a plain Blender blockout, which fixes the limb count, the join, the length of
+  the line and an oblique view of the prow. **Recommended.** *Basis:* the plan
+  is drawable, as round 2 showed; the faults that words could not fix are
+  faults of shape, which is what a blockout holds; and it costs no design.
+  *Cost:* a blockout is for shape and scale, not an answer to the nearest animal
+  (`people-body-design`), so the face may remain.
+- **(b) Amend the prow.** For example, set the eyes out at its two corners, so
+  that from most angles only one is seen. It goes at the cause. *Cost:* it
+  reopens a ruled body on twelve frames of evidence, and it may weaken the
+  eye, the feature that carries *feline* most plainly.
+- **(c) Let a near likeness pass,** as he did for the Told on 30 November 2026.
+  *Cost:* the likeness here is a lizard's or a monkey's, and not the one in the
+  seed.
+
+If (a) fails as well, (b) is the next question, and an artist's impression is
+the other route (`images.md`, *When a photograph keeps failing*).
 
 **Children.** No picture has a child as its subject, and a grown person is
 never drawn small, round or large-eyed.
@@ -6350,8 +6453,9 @@ to any shut mystery. The cosmology is untouched.
 
 He ruled on 15 December 2026, and nothing is written to `src/` yet. The Ossiri
 are not added to *Living with other life*, *Minds they make* or *In the Corps*,
-which gather peoples already on pages. Owed, in order: the image study of Plan B
-in the scratchpad (Opus, by the `people-body-design` loop), then a planet page
+which gather peoples already on pages. The image study of Plan B was run the same
+day (*The image study of Plan B*, above) and leaves one choice open. Owed, in
+order: whatever he chooses there (Opus), then a planet page
 (Fable, figures checked on Opus) and a lore page for the people (Fable), then the
 first-contact treatment (Fable). A mind note, an entry in `ecology-design.md`
 and a line under question 1 of `language-design.md` follow the planet page.

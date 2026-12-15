@@ -1,0 +1,3 @@
+### Added
+
+- **The Ossiri body tested in pictures, and not yet drawn** (`story-bible/species-design.md`, *The image study of Plan B*; prompts in `story-bible/image-prompts.md`; pointers in `story-bible/open-questions.md` and `story-bible/intake-2026-12-15-ossiri.md`; 2026-12-15, Opus). Twelve frames in four rounds, none passed. The generator can draw the level body, the two limbs and the coil, but the front comes back as a lizard's, tortoise's or monkey's head. The ruled body is unchanged (`origin: accepted`). The reading of the cause and the three options for what to do next are `origin: extension`, and the choice is Dermot's. Text only: no image is filed, and nothing under `src/` changes.
