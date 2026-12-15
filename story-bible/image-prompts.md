@@ -7077,3 +7077,130 @@ Drawn, not generated. These are the cards' commands of record. Both entries come
 ```
 
 Each was then tagged and listed with `node scripts/tag-provenance.js <file> --source card --tool "scripts/make-codex-cover.ps1"`.
+
+## 2026-12-15 — The Ossiri body study: Plan B, nothing filed (Opus, desktop)
+
+The record is `species-design.md`, *The image study of Plan B*, with the verdict on each take. **Tool:** Gemini, `gemini-3.1-flash-image`, `scripts/image-edit.js`, 2K, 16:9. Sixteen images in five rounds; none refused; one narrow pass, in round 5; none filed. Each is tagged *generated*. These are study prompts, not prompts of record. Each prompt of rounds 1 and 2 is three parts in one order: the opening, the body, the close. The body and the close are the same for both openings in a round.
+
+### Round 1 — two openings, two takes each, no reference image
+
+- **Opening A, level with the body:**
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape. The whole body is in frame, seen from its side and a little from the front, the camera level with it and about three metres off across open air. One grown person of a non-human people is at work high on a tall stem, never posed to camera. They are a person and not an animal, and they are not shaped like a human.
+
+- **Opening B, from above:**
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape. The whole body is in frame, seen from above and to one side, the camera about two metres higher than the person on a neighbouring stem and looking steeply down across open air, so that the broad back, both limbs reaching forward and down from its two sides, and the turn of the line round the stem are all plain to see at once. One grown person of a non-human people is at work high on a tall stem, never posed to camera. They are a person and not an animal, and they are not shaped like a human.
+
+- **Body (both):**
+
+> THE BODY, in two parts and two limbs, and nothing else.
+> 1. The fore-body: one deep, broad, thickset trunk about ninety centimetres long, as deep as it is wide, a single smooth mass from end to end. It stands straight out sideways from the stem into open air, level, the way a thick beam stands out from a post, with its back uppermost and its leading end bowed a little downward. It is never upright and never rears.
+> 2. The leading end is a blunt rounded prow: the trunk simply tapers and closes, with no neck, no narrowing behind it and no separate head. Two dark, middling, deep-set eyes are set very wide apart under one continuous low brow, both facing forward along the body, each with a narrow vertical slit opening. There is nothing else on the prow: no ears, no nose, no muzzle, no whiskers, no mouth in view.
+> 3. Exactly two limbs, no more and no fewer. Each is long and strong, longer than the whole fore-body, rooted deep in the middle of its left or right side through a broad shoulder of continuous skin, with one bend. Each ends in a clasp: one broad soft thick pad with exactly three long blunt digits of the same hide, short bristles on the gripping face, no nails and no claws.
+> 4. Behind the limbs the trunk runs on without a break, and hardly narrower, into one thick muscular line, no longer than one and a half times the fore-body, as thick as a person's thigh where it begins, with a broad flat gripping underside. The line wraps the stem once, one full close turn and a little more, and its blunt free end stands a hand's length clear of the stem. This single turn is all that holds the person up. There are no hind limbs and no hips.
+> The whole body is covered in a short, dry, even, matte nap like worn felt, all one colour, a dusky russet-plum that is the colour of the stems themselves, with no bars, spots, stripes, scales, plates or crest.
+
+- **Close (both):**
+
+> THE WORK. The person is making a record. One clasp holds a thick pale cord steady beneath the prow; the other clasp is drawing a knot tight in it, and a short row of finished knots hangs below. Both eyes are on the knot. This is careful, deliberate work by a thinking person, and the whole body is still around it.
+> THE PLACE. High inside a vast stand of tall, smooth, unbranched living stems on another world, each a plain round column, dusky russet-plum, finely ribbed along its length, with no joints, rings, bark, leaves or branches in view. The stem the person holds is about as thick as a person's thigh. More stems stand close behind, one past another into pale haze, with open air between them and no ground in view. Far overhead the crowns close out most of the sky, and soft clear daylight comes down between the stems.
+> Natural full colour, normal exposure, the person well lit and clearly separated from the stems behind, deep focus. Photographed, not rendered: real living skin and nap with small honest marks and creases, fine grain, a real lens.
+> Nobody and nothing else is in frame: no second creature, no human, no building, no clothing, no lettering, no text.
+> It is not any of these, and must not resemble them: snake, rearing serpent, cobra, dragon, mermaid, seahorse, chameleon, lizard, gecko, salamander, monkey, lemur, sloth, loris, ape, cat, seal, otter, weasel, caterpillar, worm, bat. No legs, no hind feet, no long thin tail, no human arms, no human hands, no fingernails, no human chest or shoulders, no upright torso, no wings, no fins, no frill, no mane. No bamboo, palm or pine. No render, CGI, 3D model, clay, plush, toy, figurine, film creature.
+
+- **Result:** lizards and tortoises. Two of the four takes grew hind legs, and the surface was a smooth model's.
+
+### Round 2 — two openings, two takes each, no reference image
+
+Two things changed: the prow has no narrowing and nothing forward of the eyes, and the line runs on as thick as the trunk. The nap is also described as hair.
+
+- **Opening A:** as round 1, opening A.
+- **Opening B, from in front:**
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape. The whole body is in frame, seen from in front and a little to one side, the camera on a neighbouring stem about three metres off and slightly higher than the person, looking back along the body from its blunt front to the stem behind it. One grown person of a non-human people is at work high on a tall stem, never posed to camera. They are a person and not an animal, and they are not shaped like a human.
+
+- **Body (both):**
+
+> THE BODY has one trunk, two limbs and one line, and nothing else.
+> 1. The fore-body: one deep, broad, thickset trunk about ninety centimetres long, as deep as it is wide, a single smooth mass like a short thick bolster. It stands straight out sideways from the stem into open air, level, the way a thick beam stands out from a post, its back uppermost and its leading end bowed a little downward. It is never upright and never rears.
+> 2. The leading end is simply where the trunk stops. It closes in a broad, blunt, shallow curve nearly as wide and as deep as the trunk behind it, with no narrowing anywhere, so that no part of the body could be called a head. Two eyes are set on that blunt front, at its outer edges, almost the whole width of the body apart, under one continuous low brow that runs straight across from side to side. Nothing at all projects forward of the eyes: in front of them there is only air. Between and below them the short nap runs on unbroken, a plain blank curve of hide, with no nostrils, no nose, no snout, no lips, no mouth line, no jaw and no chin. The eyes are middling, dark and deep-set, each with a narrow vertical slit opening, both facing the same way the body points.
+> 3. Exactly two limbs, no more and no fewer. Each is long and strong, longer than the whole fore-body, rooted deep in the middle of its left or right side through a broad root of continuous skin, with one bend. Each ends in a clasp: one broad soft thick pad with exactly three long blunt digits of the same hide, short bristles on the gripping face, plain to the tips.
+> 4. Behind the two limbs there is only the line. The trunk itself runs on, smooth and round and almost as thick as before, straight to the stem and around it: one thick muscular line, no longer than one and a half times the fore-body, flat and broad on its gripping underside, wrapping the stem in one full close turn and a little more, its blunt free end standing a hand's length clear. Nothing branches from it anywhere. This single turn is all that holds the person up.
+> The whole body is covered in a short, dense, dry, even nap, plainly made of fine short hairs that catch the light along the back and lie in the direction of the body, all one colour, a dusky russet-plum that is the colour of the stems themselves, with no bars, spots, stripes, scales, plates or crest.
+
+- **Close (both):**
+
+> THE WORK. The person is making a record. One clasp holds a thick pale cord steady below the blunt front; the other clasp is drawing a knot tight in it, and a short row of finished knots hangs below. Both eyes are lowered to the knot. This is careful, deliberate work by a thinking person, and the whole body is still around it.
+> THE PLACE. High inside a vast stand of tall, smooth, unbranched living stems on another world, each a plain round column, dusky russet-plum, finely ribbed along its length. The stem the person holds is about as thick as a person's thigh. More stems stand close behind, one past another into pale haze, with open air between them, and neither the ground nor the crowns in view. Soft clear daylight comes down between the stems from one side.
+> Natural full colour, normal exposure, the person well lit and clearly separated from the stems behind, deep focus. A real photograph of a real living body: uneven nap rubbed thin at the joints, dust, small scars, loose skin folding where the limbs bend, fine grain, a real lens.
+> Nobody and nothing else is in frame: no second creature, no human, no building, no clothing, no lettering, no text.
+> It is not any of these, and must not resemble them: lizard, gecko, salamander, newt, frog, tortoise, turtle, snake, rearing serpent, dragon, mermaid, seahorse, chameleon, monkey, lemur, sloth, ape, cat, seal, otter, caterpillar, worm, bat. No legs, no feet, no thin tail, no reptile head, no beak, no human arms, hands, fingernails, chest or shoulders, no upright torso, no wings, no fins, no frill. No bamboo, palm or pine. No render, CGI, 3D model, clay, rubber, latex, plush, toy, figurine, film creature.
+
+- **Result:** opening B, take 2, is the near miss. It is the first frame with the whole plan. The other three takes grew hind legs.
+
+### Round 3 — an edit of round 2, opening B, take 2; two takes
+
+> Edit the attached photograph. Keep the stand of stems, the light, the camera, the level body standing out from the stem, the single turn of the line round the stem, the colour, the short nap and the pale knotted cord exactly as they are. Exactly two limbs; no other limb is added anywhere. Change only these things.
+>
+> 1. The blunt front. Remove the two small nostril holes completely and close the hide over them, so that everything between and below the eyes is one plain unbroken curve of short nap, with no nostril, nose, lip, mouth line or chin. Remove the small slit on the side behind the eye as well, leaving plain nap. The brow relaxes to a soft, level, shallow ridge, not frowning and not angry.
+> 2. The eyes. Keep both where they are, the same size, and make them darker, a deep brown almost black, set deeper under the brow, each with its narrow vertical slit. Both are turned down to the knot between the clasps, the upper lids lowered with attention, as a person looks at careful work.
+> 3. The two clasps. Make each a broad, thick, soft pad as wide as a dinner plate, with exactly three long blunt digits of equal size spread round the cord, two above and one below, covered to their rounded tips in the same nap as the limb. There are no fingernails, no thumb, no knuckles and no bare pink skin.
+> 4. The hide. Heal every red graze and cut; leave only a few old, pale, closed scars.
+> 5. Where the trunk meets the stem. The back ends in a clear clean edge in front of the stem, with a thin line of shadow between hide and stem; the trunk passes round the side of the stem and runs on, the same thickness, into the turn of the line. Hide and stem are two separate things and never merge.
+> 6. The cord. Its far end hangs down slack from the left clasp and out of the bottom of the frame, instead of ending in the air.
+>
+> It stays a real photograph of a real living body, fine grain, a real lens. No text, no lettering, nobody else in frame. It must not become a monkey, ape, frog, lizard, tortoise, snake, cat or seal, and has no ears, whiskers, muzzle, legs or feet.
+
+- **Result:** nostrils and nails went. Take 1 plugs the body into a hole in the stem. In take 2 the back still grows into it.
+
+### Round 4 — an edit of round 3, take 2; two takes
+
+> Edit the attached photograph. Keep the person's blunt front, both limbs, both three-digit clasps, the knotted cord, the colour, the nap, the light and the stand of stems exactly as they are. Exactly two limbs; no other limb is added anywhere. Change only three things.
+>
+> 1. How the body holds the stem. At present the back runs into the stem as if it grew from it. Redraw it so that the whole trunk passes in front of the stem, on the side nearest the camera, and the stem runs unbroken behind it: the trunk continues to the right across the face of the stem, hiding a band of it, comes out on the right-hand side still almost as thick as before, bends away round the far side of the stem, and comes back round the left-hand side lower down as the end of the line, closing one full turn, its blunt tip standing clear. The stem is plain and whole above the trunk and plain and whole below it, with a soft shadow where the body presses against it. Nothing enters the stem, there is no hole, and no hide grows up it.
+> 2. The eyes. Both look down and forward at the knot in the cord: the irises sit low in the eyes, the upper lids are half lowered. The brow is smooth and level, with no frown.
+> 3. The hide. Every red cut is gone, replaced by plain unbroken nap.
+>
+> It stays a real photograph of a real living body, fine grain, a real lens. No text, no lettering, nobody else in frame. No legs, feet, ears, nostrils, mouth, fingernails.
+
+- **Result:** the gaze and the hide are right. The join is not, and the line grew longer than the design allows. Stopped here: the two extra rounds a near miss earns were spent.
+
+### Round 5 — the blockout made photographic; two prompts, two takes each
+
+- **Type:** a 3D blockout made photographic, at Dermot's *"Yes, all three"* (15 December 2026). A study; nothing filed.
+- **Tool:** Blender 5.2 (`scripts/blockouts/ossiri-b.py`, Cycles, 1600×900), then `gemini-3.1-flash-image` at 2K through `scripts/image-edit.js --provenance generated`.
+- **References:** the blockout render only.
+- **Prompt a:**
+
+> Make the attached grey blockout into a real photograph taken inside the world by a 29th-century camera, available light, 16:9. Keep every shape, its place and its proportion exactly, and the camera: the one broad trunk, the two limbs curving down from its sides with no elbow, the two clasps, the cord, the clear air between the trunk and the stem, and the single line that leaves the trunk, passes in front of the stem, turns once round it and ends in a blunt free tip. Add nothing to the body. The only things to supply are living hide, light, the stems and the air.
+>
+> What it is: one grown person of a non-human people, at work high on a tall stem, making a record by tying knots in a cord. They are a person and not an animal.
+>
+> The front of the trunk stays as it is in the blockout: a broad, shallow, blunt taper, plain from side to side, with no neck behind it and nothing on it but one shallow ledge of brow running straight across, and an eye set deep under each far end of that ledge. From here only the near eye is seen. It is dark brown, nearly black, with a narrow vertical slit, shaded by the ledge, its lid lowered, turned down to the knot. Everything else on the front is unbroken short nap: no nostril, no mouth line, no lip, no nose, no cheek, no chin, no ear.
+>
+> The clasps: each a broad soft pad with exactly three thick blunt digits, two on one side of the cord and one on the other, covered in the same nap to their rounded tips. No nails, no thumb, no knuckles. The upper clasp holds the cord still and the lower one draws the knot tight. A row of finished knots hangs below.
+>
+> The hide: a short, dense, dry nap of fine hairs lying along the body and catching the light on the back, over real weight and muscle, with loose folds where the limbs leave the trunk and where the line bends, rubbed thinner on the gripping side of the line. All one colour, a deep dusky russet-plum, darker than the stems, with no spots, stripes or pale belly. No wounds and no red marks.
+>
+> The place: a vast stand of tall, smooth, unbranched living stems on another world, each a plain round column finely ribbed along its length, pale grey-mauve, plainly lighter than the person, one behind another into bright haze. No ground and no crowns in view. Clear daylight comes from the upper left between the stems. Natural full colour, normal exposure, deep focus, fine grain, a real lens.
+>
+> Nobody and nothing else in frame, no lettering, no text. It must not become a seal, sea lion, walrus, whale, dolphin, mole, otter, monkey, ape, lizard, tortoise, salamander, snake, cat or elephant. No hind legs, feet, flippers, fins, whiskers or tail tuft. No render, CGI, 3D model, clay, rubber, plastic, plush or toy.
+
+- **Prompt b:** two changes to a, the hide and what lies below the coil.
+
+> Make the attached grey blockout into a real photograph taken inside the world by a 29th-century camera, available light, 16:9. Keep every shape, its place and its proportion exactly, and the camera: the one broad trunk, the two limbs curving down from its sides with no elbow, the two clasps, the cord, the clear air between the trunk and the stem, and the single line that leaves the trunk, passes in front of the stem, turns once round it and ends in a blunt free tip. Add nothing to the body. Below the blunt free tip of the line the stem is bare: no second coil, no tendril, no cord round it. The only things to supply are living hide, light, the stems and the air.
+>
+> What it is: one grown person of a non-human people, at work high on a tall stem, making a record by tying knots in a cord. They are a person and not an animal.
+>
+> The front of the trunk stays as it is in the blockout: a broad, shallow, blunt taper, plain from side to side, with no neck behind it and nothing on it but one shallow ledge of brow running straight across, and an eye set deep under each far end of that ledge. From here only the near eye is seen. It is dark brown, nearly black, with a narrow vertical slit, shaded by the ledge, its lid lowered, turned down to the knot. Everything else on the front is unbroken short nap: no nostril, no mouth line, no lip, no nose, no cheek, no chin, no ear.
+>
+> The clasps: each a broad soft pad with exactly three thick blunt digits, two on one side of the cord and one on the other, covered in the same nap to their rounded tips. No nails, no thumb, no knuckles. The upper clasp holds the cord still and the lower one draws the knot tight. A row of finished knots hangs below, and the cord runs only straight down, from the upper clasp out of the bottom of the frame; it is tied to nothing.
+>
+> The hide: living skin over a heavy, working body, not fabric. The hairs are only two or three millimetres long, sleek and lying flat, so that the skin shows through them and what is under the skin shows too: long flat muscles along the trunk, a broad muscle where each limb is rooted, tendons drawn tight at the wrists of the working clasps, fine veins on the inner side of the limbs, the line flattened and bulging a little where it grips the stem. The skin creases finely at every bend, is bare and leathery on the pads and on the gripping side of the line, and is uneven in tone, weathered and a little dusty on the back. All in one colour family, a deep dusky russet-plum, darker than the stems, with no spots, stripes or pale belly. No wounds and no red marks.
+>
+> The place: a vast stand of tall, smooth, unbranched living stems on another world, each a plain round column finely ribbed along its length, pale grey-mauve, plainly lighter than the person, one behind another into bright haze. No ground and no crowns in view. Clear daylight comes from the upper left between the stems. Natural full colour, normal exposure, deep focus, fine grain, a real lens.
+>
+> Nobody and nothing else in frame, no lettering, no text. It must not become a seal, sea lion, walrus, whale, dolphin, mole, otter, monkey, ape, lizard, tortoise, salamander, snake, cat or elephant. No hind legs, feet, flippers, fins, whiskers or tail tuft. No render, CGI, 3D model, clay, rubber, plastic, plush, velvet, felt, fabric, puppet or toy.
+
+- **Result:** b, take 1, is a narrow pass. *A short, dense, dry nap* drew plush in both takes of a. Hairs two or three millimetres long, with muscle, tendon and vein under them, drew skin. The cord was tied to the stem in three takes of four, in both of b's although b says it is tied to nothing.

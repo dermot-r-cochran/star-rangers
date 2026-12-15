@@ -251,7 +251,13 @@ The people seeded on 8 December 2026 (*"feline features"*, *"speak partly in pos
 5. **Where contact stands.** (a) told as it happens: not yet met when a season opens, a treatment first; (b) history, with Ossiri already in the Corps; (c) left open. **Recommended: (a).** Basis: the seed's own words make the contact the story.
 6. **Smaller points, bundled:** the translation default *they* until a named Ossiri needs a pronoun; the measure of a held pose as about one swing of the home stem; humans rendered as *the Unannounced*; a knotted cord as the record; a slit eye with no reflecting layer; size and colour left to the image sheet. **Recommended: each as drafted.**
 
-**Work owed, in order, and not decisions:** the image study of Plan B (Opus); then a planet page and a lore page (Fable), with a mind note and an `ecology-design.md` entry following the planet page; then the first-contact treatment (Fable), which brings its own numbered choices. The section's main figures were recomputed on Opus on 15 December 2026 and match.
+**The image study of Plan B, 15 December 2026 (Opus): run.** Rounds 1 to 4, from words, gave twelve frames and none passed: the structure could be drawn, but the prow came back as a lizard's, tortoise's or monkey's head. He was offered **(a)** one round from a Blender blockout with the body as ruled, **(b)** an amended prow, **(c)** letting a near likeness pass. **RULED the same day: (a), as recommended** (`origin: accepted`), verbatim *"Yes, all three"*. Round 5 gave four frames and **one narrow pass**: no animal's head and no added limb, with a faint lean toward a seal.
+
+**OPEN, his: is that frame far enough from an Earth animal?** **(a)** Yes, keep the prow as ruled, and let the first portrait mend the gaze, the coat and the view of the coil. **(b)** No: a wider, straighter front with an eye at each corner. **(c)** No: the eyes set back a hand's length behind the tip. **(d)** No: a prow of two low lobes, an eye on each. **Recommended: (a);** if no, (b). Basis: every named wrong picture is now shut, and what is left is a lean and not an animal. What each costs is in `species-design.md`, *Round 5, from a blockout*.
+
+**Owed with the planet page:** how thick a held stem is. The line as drafted (at most 1.35 m) turns once round a stem of at most about 0.28 m, if the line is 0.15 m thick, and not round the half-metre stem in the sway figures.
+
+**Work owed, in order, and not decisions:** ~~the image study of Plan B (Opus)~~ (run, above); then a planet page and a lore page (Fable), with a mind note and an `ecology-design.md` entry following the planet page; then the first-contact treatment (Fable), which brings its own numbered choices. The section's main figures were recomputed on Opus on 15 December 2026 and match.
 
 ## The Frontier Corps "policed nothing" (S05E00C01) — daily flaw check, 15 December 2026 — RULED 15 December 2026, as recommended (*"Reword the clause"*): (a); applied
 

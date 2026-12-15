@@ -1,0 +1,3 @@
+### Added
+
+- **The Ossiri body tested in pictures** (`story-bible/species-design.md`, *The image study of Plan B*; prompts in `story-bible/image-prompts.md`; `story-bible/open-questions.md`; `story-bible/intake-2026-12-15-ossiri.md`; `scripts/blockouts/ossiri-b.py`; 2026-12-15, Opus). Twelve frames from words failed, because the front came back as an animal's head. Dermot chose one more round from a Blender model, *"Yes, all three"* (`origin: accepted`), and one of its four frames passes narrowly. The ruled body is unchanged. Whether that frame is far enough from an Earth animal is open, and his. No image is filed, and nothing under `src/` changes.

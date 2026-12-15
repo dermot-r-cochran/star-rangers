@@ -25,7 +25,9 @@ The alternatives offered are listed under *The choices, and what was ruled*. The
 
 **What he was not shown.** Of choice 6 he was shown only *they* by default, the knotted-cord records and humans as *the Unannounced*. He was not shown the one-swing measure, the eye without a reflecting layer, or size and colour being left to the image sheet. Those three are settled as drafted under his *"all six"*, and stay his to amend.
 
-**Owed, in order:** the image study of Plan B (Opus); a planet page and a lore page (Fable); the first-contact treatment (Fable), which opens with its own numbered choices.
+**The image study was run later on 15 December 2026** (Opus). Twelve frames from words, none passed. He then chose one more round from a Blender blockout, as recommended (`origin: accepted`), verbatim *"Yes, all three"*, to a question whose other two parts are not about the Ossiri. The alternatives were an amended prow, or letting a near likeness pass. That round gave four frames and one narrow pass. The results, and the one choice still open, are in `species-design.md`, *The image study of Plan B*.
+
+**Owed, in order, as it stood at the ruling:** the image study of Plan B (Opus); a planet page and a lore page (Fable); the first-contact treatment (Fable), which opens with its own numbered choices.
 
 ## His direction
 
