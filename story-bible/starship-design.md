@@ -215,7 +215,7 @@ figures follow from the principles and real physics and are his to change.
   axis along the line of travel (principle 7). A working figure: **200 m
   diameter, 3 rpm, about 1 g at the inner wall**; a smaller company might run
   0.49 g at 2.5 rpm on 140 m (*corrected 15 December 2026, from 0.6 g, by
-  principle 7's own formula*). Length is what provisioning needs, not what
+  principle 6's own formula*). Length is what provisioning needs, not what
   weight needs: **one to two kilometres** for a company of thousands with
   farms, stores and a century's spares.
 - **Layout** (derived): a non-rotating spine runs the length, carrying the
