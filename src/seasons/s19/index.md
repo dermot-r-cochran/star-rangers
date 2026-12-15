@@ -19,6 +19,9 @@ permalink: /seasons/s19/
 <p class="page-intro">
   Episode 1 opens on a custom, the first night out of <a href="/star-rangers/lore/knarrheim/">Knarrheim</a>. It is the early spring of 2838. The senior pilot, <a href="/star-rangers/characters/tove-strand/">Tove Strand</a>, tells the long one at the table of the common berth, and her company corrects her. The hull has one passenger, <a href="/star-rangers/characters/calla-brede/">Calla Brede</a>, a Ranger of the <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a> who makes the Corps' pictures. She writes down what she is told, listens to half of the story, and asks where she may work after the meal.
 </p>
+<p class="page-intro">
+  Episode 2 opens at work, forty days out, with the passenger's plan in its ninth version. The medic, who also keeps the galley, gives her an order: two hours in every day, of which nothing is to come. She keeps it, and then keeps a log of keeping it, and brings the log to the galley to be read.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (19 | threadForSeason).id }}/">{{ (19 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "19" %}
