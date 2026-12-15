@@ -161,6 +161,13 @@ against `src/seasons/` on 20 October 2026 and held.
   (#2492). Whether a second season joins the thread is decided after he has
   read this one (treatment choice 16 (a)).
 
+- [ ] **A proposed Season 19: *The Long Leg*, working title.** Treated
+  15 December 2026 (`far-edge-season-treatment.md`) on his direction of that
+  day (`intake-2026-12-15-next-season.md`): the Knarr Line's far-edge run to
+  the Tally's mooring and back, 2838 UCSD, on a proposed new thread, *The Far
+  Edge*. Eighteen choices are open for him. Nothing is drafted, the thread is
+  not registered and the season is not counted in the tables above.
+
 ### Thread completion: the map of 27 November 2026
 
 Asked for by Dermot on 27 November 2026 (*"Yes Option 1 - completion of each

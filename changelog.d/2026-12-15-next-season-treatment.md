@@ -1,0 +1,3 @@
+### Added
+
+- **A treatment for a proposed Season 19, *The Long Leg*** (`story-bible/far-edge-season-treatment.md`, `story-bible/intake-2026-12-15-next-season.md`, `story-bible/open-questions.md`; 15 December 2026, Fable). His direction, `origin: his`: *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*. Everything proposed is `origin: extension`. A Knarr Line hauler flies the far-edge run to the Tally's mooring and back, and brings a Tally reader home with it. Seven episodes on a proposed new thread, *The Far Edge*. Eighteen choices are open for him, the pick of the held quiet-hours seeds among them. Nothing is canon until he rules, and nothing under `src/` changes.

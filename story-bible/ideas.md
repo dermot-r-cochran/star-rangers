@@ -1113,6 +1113,8 @@ Verbatim, in two turns of one conversation: *"Why the Hyperomnium does not need 
 
 **Decisions for him** (indexed in `open-questions.md`): which seeds, if any, a season wants, and in whose viewpoint. None is needed before a chapter calls for one.
 
+**Held, then asked again, 15 December 2026.** He held all five until the next season is planned (#2843). That season is proposed in `far-edge-season-treatment.md`, whose choice 3 puts the pick to him: seeds 1, 2, 3 and 5 as written and seed 4 moved from a station deck to a hull. Nothing is picked until he rules.
+
 ## An immersion custom for linguists — parked from Sudowrite, ruled 13 December 2026, nothing drafted
 
 From #2792 (ruling 13 in `intake-2026-12-13-open-questions.md`). Dermot's old Sudowrite story bible had a culture of linguists whose central custom was a long immersion: a young linguist lives inside another people's language for a full cycle before being recognised. It is parked here until a chapter needs it. It may become a custom of the Star Rangers' linguists or of one habitat's, not a separate people. Checks before use:
