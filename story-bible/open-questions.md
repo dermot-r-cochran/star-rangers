@@ -215,17 +215,17 @@ Open, all his, each set out with its options, one recommendation and its basis i
 
 1. The premise (recommended: the far edge).
 2. The thread (recommended: a new ungated thread, *The Far Edge*, id `far-edge`, registered with the first chapter).
-3. Which quiet-hours seeds, and in whose viewpoint (recommended: seed 1 Tare's, seed 2 Calla Brede's, seed 3 as Tare's list, seed 5 Tare and Tove Strand, seed 4 moved to the still hour at turnover). This is the pick held on 15 December until the next season is planned.
+3. Which quiet-hours seeds, and in whose viewpoint (recommended: all five, two as written and three adapted. As written: seed 2, Calla Brede's, and seed 5, Tare and Tove Strand. Adapted: seed 1, Tare's, with *after landing* read as *once off the hull*; seed 3, as Tare's list aboard and not a habitat; seed 4, moved from a station deck to the still hour at turnover). This is the pick held on 15 December until the next season is planned.
 4. Seed 1's home, and whether a Tally leaves the hull (recommended: Tare rides in, and *after landing* is read as *once off the hull*).
-5. Why she comes (recommended: the Tally ask to be shown the Survey's side, three showings having had nothing shown back).
+5. Why she comes (recommended: the Tally ask to be shown the Survey's side, three showings having had nothing shown back; they ask for no copy, so a reader goes to where the Survey's leaves are kept).
 6. Whether Tare carries points of view (recommended: yes, from Episode 4, with none as she arrives and none in the last chapter).
 7. The Ranger aboard (recommended: Calla Brede of the 8 December seeds, by role and trait only; her outreach office is on no page and is checked or proposed first).
 8. The Tally's weight, his open item in `starship-design.md` (recommended: the drum turns, as the published pictures show, with no figure stated).
-9. The Line's customs on a leg, and the margin (recommended: idle hours, the medic's word on rest under convoy safety, the still hour, and a hull provisioned above need on the pilot's estimate).
+9. The Line's customs on a leg, and the margin (recommended: free hours after the meal, the medic's word on rest under convoy safety, the still hour, and a hull provisioned and crewed above need on the pilot's estimate).
 10. The year (recommended: 2838 UCSD).
 11. Length and shape (recommended: seven episodes, the seventh in two chapters, no Episode 0, no strands).
 12. The recognition (recommended: the margin; not her name read two ways, which is Season 17's device).
-13. Where it ends (recommended: Knarrheim, with the Survey's pages shown to her in the last chapter).
+13. Where it ends (recommended: Knarrheim, where a Survey reading room, a new fact, keeps the leaves of the three showings, turned for her in the last chapter).
 14. Tove Strand's silence about the lights (recommended: it stays as her page has it, without a reading).
 15. Title and focus lines (recommended: *The Long Leg*, with the season's and thread's lines as proposed).
 16. Names (recommended: Fable names the hauler, its crew and the Survey reader; the hauler's saga name is given on the page).
@@ -9290,7 +9290,7 @@ Five seeds (a transit-generation habit of counting worth by output, rest by orde
 
 **RULED 15 December 2026: all five are HELD until the next season is planned.** His word, verbatim: *"All as recommended"*, on a numbered ballot that put the hold to him as the recommendation. `origin: accepted`. No seed is picked and none is dropped. This replaces *when Season 18 closes* above, so the pick is no longer due. Which seeds that season wants, and in whose viewpoint, is asked again when it is planned.
 
-**Asked again 15 December 2026:** the next season is planned in `far-edge-season-treatment.md`, and the pick is its choice 3, still his and still open. Its recommendation uses seeds 1, 2, 3 and 5 and moves seed 4 from a station deck to a hull. No seed is picked until he rules.
+**Asked again 15 December 2026:** the next season is planned in `far-edge-season-treatment.md`, and the pick is its choice 3, still his and still open. Its recommendation uses seeds 2 and 5 as written and adapts the other three: seed 1 is read as a Tally once off the hull, seed 3 becomes a list aboard where the seed has a habitat, and seed 4 moves from a station deck to a hull. No seed is picked until he rules.
 
 ## The Unfounded re-derived: no monsters, no emergent meta-dimensional beings — `intake-2026-12-10-unfounded-rederived.md`, 10 December 2026 — RULED by him (*"B, as recommended"*); four choices RULED the same day, all as recommended (*"All as recommended"*): withdrawn in-story as a classification, Muffin's power draw left uncaused, Muffin an uncertified animal of unknown origin, one season at a time from Season 1; the rewrite begun 10 December 2026 (*not started* closed as stale 14 December 2026); later the same day the adjective *unfounded* RULED to stay for any pattern of evil or suffering (his words), never as a noun for a being and never meaning unreal (both readings RULED, *"Yes, both readings as recommended"*)
 

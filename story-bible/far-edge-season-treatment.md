@@ -10,7 +10,7 @@ Written by Fable as planning. The prose is Fable's when the chapters are drafted
 
 ## Four premises, and why one is recommended
 
-**A. The far edge (recommended).** A Knarr Line hauler flies the far-edge run out to the Tally's mooring and back. It goes out carrying one Ranger and comes home carrying a Tally as well: the first of her people the Archive holds off the hull. The season is the leg. Nothing on it needs anyone's work, and two people who have always been measured by what they produce have to find out what they are when nothing they do is entered anywhere. It uses four of the five held quiet-hours seeds as written and moves the fifth.
+**A. The far edge (recommended).** A Knarr Line hauler flies the far-edge run out to the Tally's mooring and back. It goes out carrying one Ranger and comes home carrying a Tally as well: the first of her people the Archive holds off the hull. The season is the leg. Nothing on it needs anyone's work, and two people who have always been measured by what they produce have to find out what they are when nothing they do is entered anywhere. It gives all five held quiet-hours seeds a home: two as written and three adapted (choice 3).
 
 **B. The Fifth Millennium's first season.** The second cycle opens in 4275 UCSD, most naturally on a long sublight crew come home (`design-2026-12-14-timeline-2900-to-4275.md`: *"the thread can open on a world that has had such crews back"*).
 
@@ -22,7 +22,7 @@ Written by Fable as planning. The prose is Fable's when the chapters are drafted
 
 - **It writes what the record has and no chapter has touched.** The Tally, the Knarr Line, Knarrheim, Tare and Tove Strand each have a page, and a search of `src/seasons/` on 15 December 2026 finds none of them named in any chapter. His ruling of 20 September says all lore will eventually be revealed by the prose. His ruling of 12 September on the Tally was *"The Tally as drafted, lore only for now"*, and the note of that ruling reads: *"A chapter waits on a thread that reaches the outer dark; the Rangers' two invited visits are the door already open when one does"* (`intake-2026-09-12.md`; the sentence is the recording session's, the ruling his). His direction of 14 October, as recorded, was to add characters for under-represented peoples, starting with the Knarr Line and the Tally (`open-questions.md`, *Characters for the Knarr Line and the Tally*). The two characters exist. Their chapter does not.
 - **No season takes a leg as its whole setting.** As far as the season lines in `focus.md` and the gaps checklist show, the nineteen seasons are set on stations, habitats, worlds and in houses, and none is set wholly aboard a vessel between two places. This was read from those two notes and not checked chapter by chapter.
-- **The held seeds fit it without being bent.** Seed 1 of the quiet-hours set is a culture that counted every pair of hands because the ship needed them. The Tally page already says that what each person has put back *"is the only standing the Tally recognise"*. Seed 5 is a person whose talk costs her and another who learns to read between her short messages. Tare is *exact, courteous, unhurried*; Tove Strand's craft is estimation and her custom is the long tall story.
+- **The held seeds have homes here, and the note says where each is bent.** Seed 1 of the quiet-hours set is a culture that counted every pair of hands because the ship needed them. The Tally page already says that what each person has put back *"is the only standing the Tally recognise"*. Seed 5 is a person whose talk costs her and another who learns to read between her short messages. Tare is *exact, courteous, unhurried*; Tove Strand's craft is estimation and her custom is the long tall story. Seeds 2 and 5 are used as written. Seed 1 needs a reading of its own check line, and seeds 3 and 4 are each moved from the place the seed names (*Seed 1's own check line*, and choice 3).
 - **It needs few new facts, and none on the *Never without Dermot* list.** No new people, body, world, mechanism or boundary fact. The proposed facts are listed under *What the season would add to the record*, and each is a choice.
 
 **Why not B, yet.** Planning its first season would itself decide things he left open on purpose this week. The thread `fifth-millennium` is registered *"only once a first season is planned"*, so the treatment is the trigger. The tessellate beings' date is, in that intake's words, *"to be fixed when the first season is planned"*, with two options still open for him (`intake-2026-12-15-regions-and-peoples-by-4275.md`). The institution that keeps the second cycle's record has no name (*"under whatever name it has"*). Toval and Syra are alive in 4275 and *"not placed in any story"*. Earth, made minds, what any voyage found, how speech changed, how the Community works and which colonies stand outside it were each left undesigned on purpose until a chapter needs them (the intakes' own heading, *"Left open, on purpose"*). A first season is that chapter, so B is the larger opening, and it deserves a treatment of its own in which those designs are the choices. It is deferred here, not refused (choice 18).
@@ -114,7 +114,7 @@ A reader of the Tally's ledgers rides the Line's long leg in from the Mooring, a
 
 ## The premise
 
-**What happens.** In 2838 the Tally send out a fourth invitation, and it is not to a showing. The Survey Corps has been shown the ledgers three times and has shown nothing back. A people whose only standing is what has been put back have that on their books. So they ask, exactly and courteously, to be shown the Survey's side: what the Archive wrote down. By their own custom a book is shown where it is kept, by a reader who turns the pages, so one of theirs must go to it. They send the reader the Survey's entry is about. That is Tare.
+**What happens.** In 2838 the Tally send out a fourth invitation, and it is not to a showing. The Survey Corps has been shown the ledgers three times and has shown nothing back. A people whose only standing is what has been put back have that on their books. So they ask, exactly and courteously, to be shown the Survey's side: the leaves the Survey's readers wrote at the three showings. They do not ask for a copy, as they have never offered one. By their own custom a book is shown where it is kept, by a reader who turns the pages, so one of theirs must go to where those leaves are kept. That is proposed as a Survey reading room on Knarrheim, the Corps' nearest standing room to the far edge and the place its readers ride out from (proposed fact 8). The Archive's own page on the Tally is open to anyone anywhere; what they ask to see is the leaves it was written from. They send the reader the Survey's note is about. That is Tare.
 
 The Corps sends one Ranger out on the Line's run to sit with her on the way in. Its outreach office, which sees the most public moment the Corps has had at the far edge in two generations, sends its imager, Calla Brede.
 
@@ -124,7 +124,7 @@ The hauler is Tove Strand's. It flies out for some months with Calla aboard, sta
 
 - **Tare** has never had an hour that was not on a book. Aboard the hauler she holds no role, and nothing she does can be put back into her people's count. In her own terms she is carried and not counted, which is the reverse of what her birth was. Her language has one word for waste and for a lie. She must find out what she is on a leg where nothing she does is entered, and she must decide what she will write of that leg, since a Tally who goes away comes home with an account.
 - **Calla** controls how the Corps looks, and has nearly lost track of who she is when she is not presenting anything (the seed). She rides out with a plan for how the first Tally off the hull will be shown to the public. The person who comes across does not hand the book across, does not look at the lens and cannot be arranged. Calla's whole output for the voyage may be nothing, and she will have to put her name to that.
-- **Tove** estimates for a living, on the run that carries the Survey's readers to people who find estimating indecent. Now the most exact person she will ever meet is in her hull for some months, counting it. An estimator's whole craft is laid open to a count, and she has to decide whether to open the books.
+- **Tove's** craft is estimation, on the run that carries the Survey's readers to people who find estimating indecent. Now the most exact person she will ever meet is in her hull for some months, counting it. An estimator's whole craft is laid open to a count, and she has to decide whether to open the books.
 
 **Why it grows in intensity.** Nothing is imposed from outside and there is no deadline but the leg's own end. Each episode takes away one easy way of filling the hours. Calla's work is stopped by order (E02), then has no subject (E03). Tare's count has nothing it is needed for (E04), then damages the one thing it touches (E05). At turnover there is an hour in which nobody does anything at all (E06). On the last night Tare's count and Tove's estimate are set side by side, and she must enter the difference under a head (E07). The climax is an entry made quietly at a table.
 
@@ -134,7 +134,7 @@ The hauler is Tove Strand's. It flies out for some months with Calla aboard, sta
 
 ## Setting, cast and thread
 
-**Setting.** One hull and three places it touches. The hauler is a Knarr Line ice hauler on the far-edge prospecting allocation, with a common berth, a galley, a lock and a few ports. It is first seen leaving the Belt, then at the standing-off distance from the Tally's mooring in the scattered disc, then at berth on Knarrheim. The Tally's hull is seen only from outside, as a few warm lights. The year proposed is 2838 UCSD.
+**Setting.** One hull and three places it touches. The hauler is a Knarr Line ice hauler on the far-edge prospecting allocation, with a common berth, a galley, a lock and a few ports. The run is flown in convoy, as Tove Strand's page has it (*"she brings the convoy in"*). The season stays aboard her hull, and the convoy's other hulls are in company and off the page; how many they are is not on the record and is not stated. It is first seen leaving the Belt, then at the standing-off distance from the Tally's mooring in the scattered disc, then at berth on Knarrheim. The Tally's hull is seen only from outside, as a few warm lights. The year proposed is 2838 UCSD.
 
 **Cast.** Seven people aboard on the way home, and one more at the end.
 
@@ -145,7 +145,7 @@ The hauler is Tove Strand's. It flies out for some months with Calla aboard, sta
 | Calla Brede | A seed of 8 December 2026, accepted at gist; no page | The Ranger aboard, the Corps' outreach imager. Points of view throughout. Cast by role and trait only (choice 7). |
 | The medic, who also keeps the galley | New | One point of view, in E02. Holds the authority on rest. |
 | An engineer, a second pilot, an assayer | New | The rest of the hauler's company. No points of view. The engineer carries two second lines. |
-| A Survey reader | New | Turns the Archive's pages at Knarrheim in the last chapter. No point of view. |
+| A Survey reader | New | Keeps the Survey's reading room on Knarrheim and turns the leaves there in the last chapter. No point of view. |
 
 Not cast: Toval, Syra, any made mind as a character, and any other seed. A crew of five follows the rule that a ship runs with a few.
 
@@ -163,11 +163,11 @@ Each is a proposed fact, flagged here so that none arrives by default. Each is `
 4. **The drum turns.** The season takes the published pictures' reading that the Tally live under spin weight, and states no figure (choice 8).
 5. **The Line's customs on a leg** (choice 9):
    - *the common berth* and its tall stories, which are canon;
-   - *idle hours*: on a leg nobody works after the evening meal, and the medic's word on rest binds everyone aboard, the pilot included, under the Thing's convoy-safety protocols. This is derived from what the Thing binds;
+   - *free hours*: on a leg nobody works after the evening meal, and the medic's word on rest binds everyone aboard, the pilot included, under the Thing's convoy-safety protocols. This is derived from what the Thing binds;
    - *the still hour*: at turnover, while the drive is down and the hull is swung, everyone aboard sits in the common berth and nobody speaks. This is seed 4, moved from a station deck to a hull.
-6. **The margin.** A far-edge hauler is provisioned above the leg's need on the pilot's estimate, by a figure she could give if asked, and the surplus is what the common berth runs on. The recognition rests on this, so it is named plainly as new (choices 9 and 12).
+6. **The margin.** A far-edge hauler is provisioned and crewed above the leg's need on the pilot's estimate, by a figure she could give if asked, and the surplus in stores and in hours is what the common berth runs on. The recognition rests on this, so it is named plainly as new (choices 9 and 12).
 7. **The leaf of the leg.** A Tally who goes away keeps an account of the time away, to be read in the hull on her return. This is derived from *"Both visits are in the ledger"*: what comes aboard is entered, so what goes out is too.
-8. **The showing at Knarrheim.** A Survey reader comes out to Knarrheim and turns the Archive's pages on the Tally for her, every one, with nothing handed across. Among them is the Survey's own note of the third showing, which Tare's page already quotes (choice 13).
+8. **A Survey reading room on Knarrheim, and the showing there.** The leaves the Survey's readers wrote at the three showings are kept in a Survey reading room on Knarrheim, which no page mentions. The reader who keeps the room turns them for her, every one, with nothing handed across and no copy made. Among them is the Survey's own note of the third showing, which Tare's page already quotes. Her journey rests on this fact: if the leaves were kept nowhere in particular, they could ride out to the mooring and she need not leave (choices 5 and 13).
 9. **An outreach office of the Corps**, which makes its public pictures. It comes from the accepted seed and is on no page yet, so its name and place in the Corps are checked or proposed before a chapter carries them (choice 7).
 10. **New people:** the hauler's crew of four besides Tove (a medic who also keeps the galley, an engineer, a second pilot, an assayer), and the Survey reader at Knarrheim. All are Fable's to name by the Line's conventions and the record's uniqueness rule (choice 16).
 11. **What passes between Tare and the crew for a language** is Fable's design under `language-design.md`. The season needs only that it is her second language and that every sentence in it costs her. No word of the Tally's own language is reproduced or coined.
@@ -176,7 +176,7 @@ Each is a proposed fact, flagged here so that none arrives by default. Each is `
 
 ## The outline
 
-Seven episodes, the seventh the finale in two chapters (the last night, and the landing). The others are one chapter each unless the material has two movements. There is no Episode 0 and there are no strands: one hull, one company. The ways in vary, as *Vary the way in* asks: a custom, work, a place, a watcher, a thing on a wall, the hull at turnover, the night. Each episode closes on its own movement, so that it reads as a short story. Every chapter has at least two points of view. Each episode has one light second line, paid off once and never grown into a strand. POVs are proposed.
+Seven episodes, the seventh the finale in two chapters (the last night, and the landing). The others are one chapter each unless the material has two movements. There is no Episode 0 and there are no strands: one hull of the convoy, one company. The ways in vary, as *Vary the way in* asks: a custom, work, a place, a watcher, a thing on a wall, the hull at turnover, the night. Each episode closes on its own movement, so that it reads as a short story. Every chapter has at least two points of view. Each episode has one light second line, paid off once and never grown into a strand. POVs are proposed.
 
 **E01. Opens on a custom: the first night out.** The common berth on the first evening of the leg. Tove tells the long one, improbable from its second sentence, and the crew correct her on details none of them believe. Calla is aboard in uniform with her cases. She sees the berth as a room that would photograph well, listens to half of it, and asks where she may work after the meal. She is told that nobody does, on a leg. She works in her berth. *Closes on:* the story still going at the far end of the passage, and one light on.
 *POVs:* Tove, Calla. *Second line:* Tove gives the leg's stores and its length as round figures, by eye, to a passenger who writes them down (paid off in E07C01).
@@ -198,9 +198,9 @@ Seven episodes, the seventh the finale in two chapters (the last night, and the 
 
 **E07. The finale, in two chapters.**
 
-- **C01, the climax: the last night in.** The common-berth table, Tare's count of the leg and the round figures of the first night. They differ by a margin. Line by line the margin is what the berth used: the light kept on after the meal, the air and water of seven people sitting up, the hours. All of it was carried on purpose and none of it was entered. Tare has to enter it on the leaf she will read in the hull. If she writes it as waste she accuses the hull that carried her, and in her own language she writes a lie. There is no second head for it in any book she has kept. She makes the entry. The chapter does not hurry it and nothing else happens: the engineer tells the last story of the leg, and she listens, and there is no list.
+- **C01, the climax: the last night in.** The common-berth table, Tare's count of the leg and the round figures of the first night. They differ by a margin. Line by line the margin is what the berth used: the stores above ration, the light and heat kept on after the meal, and above all the hours, the time of hands that no task was set against. All of it was carried on purpose and none of it was entered. Tare has to enter it on the leaf she will read in the hull. If she writes it as waste she accuses the hull that carried her, and in her own language she writes a lie. There is no second head for it in any book she has kept. She makes the entry. The chapter does not hurry it and nothing else happens: the engineer tells the last story of the leg, and she listens, and there is no list.
 *POVs:* Tare, Tove, Calla.
-- **C02, the gentle release: Knarrheim.** The hauler berths and weight comes on from a ring. Calla is out of uniform when the lines go across and has to go and put it on. In a room off the Thing Hall a Survey reader turns the Archive's pages on the Tally for Tare, every one, the note of the third showing among them and the list of what the record does not carry. Nothing is handed across. Calla files her return for the voyage under her own name: what was made, what was not, and why. Tove signs for the next leg, on which Tare will ride home. It ends on a plain sentence.
+- **C02, the gentle release: Knarrheim.** The hauler berths and weight comes on from a ring. Calla is out of uniform when the lines go across and has to go and put it on. In the Survey's reading room the reader who keeps it turns the leaves of the three showings for Tare, every one, the note of the third showing among them, and then the Archive's page with its list of what the record does not carry. Nothing is handed across. Calla files her return for the voyage under her own name: what was made, what was not, and why. Tove signs for the next leg, on which Tare will ride home. It ends on a plain sentence.
 *POVs:* Calla, Tove. Tare is seen from outside again, as she was when she came aboard.
 
 ---
@@ -251,8 +251,9 @@ These are bearings, not proposals for the page.
 - **The leg.** Neither the mooring's distance nor the hauler's thrust is on the record. As arithmetic only: 45 astronomical units is about 6.73 × 10¹² m. Under steady thrust with turnover at the midpoint the time is 2√(d/a). At a hundredth of a g that is about 190 days; at four hundredths, about 96. So *some months each way* is safe, and a day count is not, until a hauler sheet exists.
 - **Why no fold shortens the run.** Fold drives run between the Solar System's own worlds (`the-generation-ark-era.md`). The season assumes none serves the far edge. One sentence of lore may be needed to say why, and it must be checked against `ftl-mechanics.md` and `lagrange-fold-points.md`.
 - **Weight aboard.** Thrust of a few hundredths of a g is almost no weight. Whether the hauler's living space is spun is the hauler sheet's question, and the still hour at turnover depends on the answer only for how the hour feels.
+- **What the margin is made of.** Breathing costs the same wherever people sit, so the common berth draws nothing extra in air. The margin has to be in provisions, power and hours: stores above ration, light and heat after the meal, and hands aboard beyond what the machine-work needs (`starship-design.md`, principle 11). The hauler sheet should say which, with figures, before Tare's count in E04 is written, since the recognition rests on that count being right.
 - **The hauler sheet** itself is Fable's in `starship-design.md`, before any picture.
-- **The year.** 2838 UCSD is later than every year a published chapter carries (the latest is the late summer of 2837, S02E13C01). The 14 December design's *"not before 2947"* is a lower bound and still holds.
+- **The year.** 2838 UCSD is later than every year a published chapter carries. A search of the `timestamp:` lines under `src/seasons/` on 15 December 2026 finds none of 2838 or later, and the latest is *2837 UCSD, Late Summer* (S02E13C01). The 14 December design's *"not before 2947"* is a lower bound and still holds.
 
 ---
 
@@ -270,7 +271,7 @@ Each has a recommendation, (a) unless said, and its basis. They are put together
    (b) A new thread named *Under Way*, for vessels on a leg anywhere, so that a later season need not return to the Line.
    (c) An existing thread. `orbital-five-o` is the nearest, since 12 September's option named *"a Five-O or Star Rangers chapter"*, but Five-O's authority runs to the Compact's five habitats and no further.
 3. **The quiet-hours seeds: which, and in whose viewpoint.**
-   (a) **Recommended.** Four are used and one is moved. Seed 1 (worth counted by output) is Tare's, in her own blocks. Seed 2 (rest by order) is Calla's, in E02. Seed 3 (play that is counted) becomes Tare's list in E05, a habit aboard and not a habitat. Seed 5 (talk that costs something) is Tare and Tove, from E04. Seed 4 (the quiet deck) becomes the still hour at turnover in E06. *Basis:* each lands on something the pages already hold, and none needs a new place built for it.
+   (a) **Recommended.** All five, two as written and three adapted. As written: seed 2 (rest by order) is Calla's, in E02, and seed 5 (talk that costs something) is Tare and Tove, from E04. Adapted: seed 1 (worth counted by output) is Tare's, in her own blocks, with *after landing* read as *once off the hull* (choice 4); seed 3 (play that is counted) becomes Tare's list in E05, a habit aboard where the seed has a habitat; seed 4 (the quiet deck) becomes the still hour at turnover in E06, a hull where the seed has a station's observation deck. *Basis:* each lands on something the pages already hold, and none needs a new place built for it.
    (b) Seeds 1 and 2 only; the others stay held.
    (c) None; the season keeps its occasion and its leg, and all five stay held.
 4. **Seed 1's home, and whether a Tally leaves the hull.**
@@ -278,7 +279,7 @@ Each has a recommendation, (a) unless said, and its basis. They are put together
    (b) A new, younger Tally is sent, and Tare stays the reader the pages have.
    (c) No Tally leaves. The season is the outbound leg and a fourth showing seen from the standing-off distance, and seed 1 waits for a Currach descendant on a Union world.
 5. **Why she comes.**
-   (a) **Recommended.** The Tally ask to be shown the Survey's side, since three showings have had nothing shown back, and they send the reader the Survey's note is about. *Basis:* it follows from *"what each person has put back ... is the only standing the Tally recognise"*, and it makes the Tally the ones who act.
+   (a) **Recommended.** The Tally ask to be shown the Survey's side, since three showings have had nothing shown back. They ask for no copy, so a reader of theirs goes to where the Survey's leaves are kept, and they send the reader the Survey's note is about. *Basis:* it follows from *"what each person has put back ... is the only standing the Tally recognise"* and from *"Copies have not been offered"*, and it makes the Tally the ones who act. It needs the leaves to be kept somewhere, which is choice 13.
    (b) The Survey invites a Tally reader out. This is simpler, and it puts the initiative on the outside.
    (c) The reason is not given; the record marks it absent.
 6. **Whether Tare carries points of view.**
@@ -293,7 +294,7 @@ Each has a recommendation, (a) unless said, and its basis. They are put together
    (b) The company has lived near-weightless for three centuries. Then she cannot stand on a ring, the finale moves to Knarrheim's hub, and two published pictures need a correction.
    (c) Left unsaid, with the whole finale aboard the hauler.
 9. **The Line's customs on a leg, and the margin.**
-   (a) **Recommended.** As proposed: idle hours after the evening meal, the medic's word on rest binding all aboard under convoy safety, the still hour at turnover, and a hull provisioned above need on the pilot's estimate. *Basis:* each extends the canon common-berth tradition or what the Thing binds, and the recognition needs the margin.
+   (a) **Recommended.** As proposed: free hours after the evening meal, the medic's word on rest binding all aboard under convoy safety, the still hour at turnover, and a hull provisioned above need on the pilot's estimate. *Basis:* each extends the canon common-berth tradition or what the Thing binds, and the recognition needs the margin.
    (b) Only the canon custom, the tall stories. The medic's order is then hers alone, and the margin is unexplained surplus.
    (c) Fable redesigns the customs from the Line's pages and brings them back as choices.
 10. **The year.**
@@ -309,9 +310,9 @@ Each has a recommendation, (a) unless said, and its basis. They are put together
     (b) Her name: the margin entered under the head that is also her name.
     (c) The hull's saga name, given to a passenger inside the first night's story and recognised on the last.
 13. **Where it ends.**
-    (a) **Recommended.** Knarrheim, with the Survey's pages shown to her in the last chapter. *Basis:* the showing is what she came for, and leaving it unshown would read as a hook.
-    (b) At the berth, with the showing still ahead.
-    (c) The pages are shown aboard, under way, and the season ends before landing.
+    (a) **Recommended.** Knarrheim, where a Survey reading room is proposed to keep the leaves of the three showings, and they are turned for her in the last chapter. *Basis:* the showing is what she came for, leaving it unshown would read as a hook, and Knarrheim is where the run ends and the Survey's readers already ride from. The reading room is a new fact.
+    (b) The leaves are kept further in, at a Survey house the record already has, and the season ends at the berth with the showing still ahead of her.
+    (c) Knarrheim, with the showing kept off the page: Calla and Tove see her go into the room and come out.
 14. **Tove's silence about the lights.**
     (a) **Recommended.** It stays as her page has it: she tells no story about them, and the record gives no reading. *Basis:* the Archive noted it *"without a reading"*, and a season with a Tally aboard is the easiest place to spend it cheaply.
     (b) She says why, once, in E06.
