@@ -392,6 +392,7 @@ beside.
 | Meridian | 4 (S03E01 C01–C04, the Halyx Relay Station; the Long Shelf by its channel) | 0 |
 | Aethelrock | 0 (one timeline entry, 2824 UCSD; added 3 December 2026) | 0 |
 | Caldra | 0 (added 3 December 2026) | 0 |
+| Lentane | 0 (no page; added 15 December 2026) | 0 |
 
 The four worlds at one chapter are all named in the same assembly scene, so
 they are ordered as the direction listed them. Trígrian has no chapter, and it
@@ -409,6 +410,9 @@ the one that fits; the count is at that date.
 Caldra was added the same day, also with no chapter, at Dermot's direction
 to design an icy moon biosphere: it is the record's one icy moon, and its
 page names a fuel and leaves the oxidant unnamed.
+Lentane was added on 15 December 2026, with no chapter and no page: it is the
+Ossiri's world, designed in `species-design.md` and ruled that day, and its
+section here is the entry that design said it owed.
 
 ---
 
@@ -2520,6 +2524,140 @@ make the radiolysis route canon. He chose that route on 3 December 2026 (open
 item 3), and it reaches `src/` only when a chapter needs it. The names *seam-film*, *plume-stander*, *film-cropper*,
 *lee-sifter* and *rust-turner* would enter as survey field names, with the
 survey named as the observer.
+
+---
+
+## Lentane
+
+Added 15 December 2026 (Fable), with the world's settling. **Lentane has no
+page.** This file's sections are built on published pages, and this one
+cannot be: its source is the ruled design in `species-design.md`, *The
+Ossiri, of Lentane*, which is story bible only. So nothing below is derived
+from a page. A point is marked **derived** where it follows from that design
+by real physics or ecology, and **proposed** where it is a choice. The
+figures are in that section's *Figures*, and `scripts/lentane-stem.py`
+prints the stem figures. The planet page drafted from this section is held,
+not published (`ossiri-pages-draft.md`).
+
+### What the design says
+
+- A light world: about three tenths of Earth's mass, with things weighing
+  about six tenths of what they weigh on Earth (*The world*, point 1).
+- *"The world's large producers are single unbranched stems, each carrying a
+  crown that takes the light. They grow close together in stands that cover
+  whole regions"* (point 2). A stem tapers from about half a metre at the
+  foot to 0.12 m under its crown, and is 45 to 60 m tall.
+- *"The crowns take most of the light"*, and the space beneath is *"lit like
+  a long dusk"* (point 3). *"Lower down the air hardly moves"* (point 4).
+- The air is thin, at about three tenths of Earth's pressure, and about
+  three tenths of it is oxygen (point 11).
+- What kills a large animal is *"the thrown stem"*, and nothing hunts from
+  cover (point 8, and the comparison with Trígrian).
+- *"Fire stays off the stand"* (point 9).
+
+### What it derives
+
+- **Energy base: starlight, taken at the crowns** (derived). Free oxygen in
+  quantity is the mark of light-driven producers at work for a very long
+  time (this file's method, point 1). The star itself is **not established**.
+- **One storey makes nearly all the food** (derived, real ecology). A closed
+  stand passes a few per cent of its light. What grows in the dim is thin
+  and slow. So nearly all the stand's production happens in one layer at the
+  top, and the stem under each crown is the pipe that feeds it.
+- **The food is where the body can hold** (derived from two separate facts).
+  A stem lays up stores near where they are made, just under the crown
+  (proposed). The ruled body can hold a stem only where it is 0.20 m thick
+  or less, which is the top dozen metres (`species-design.md`, *The world*,
+  point 10). The line's reach and the stand's larder are the same layer.
+  Neither was set to fit the other.
+- **A large feeder needs a wide round** (derived, the pyramid). A body of
+  45 kg living on what crowns store needs many crowns. So the crossing from
+  stem to stem is the day's ordinary travel, and a body that could not cross
+  could not be that size.
+- **The web is short, and thin at the top** (derived, the pyramid). The
+  food is spread thinly over a wide layer, and a hunter large enough to take
+  a 45 kg feeder would need the feeders of a whole region. None is proposed,
+  and the design's *"Nothing here hunts from cover"* is kept. Smaller
+  hunters of the stand's small life are **not established**.
+- **Only the heavy can move a stem** (derived, from the figures). A landing
+  by a body of 45 kg swings the hold about 0.85 m either way. One of 15 kg
+  swings it 0.28 m, one of 5 kg 0.09 m, and one of 1 kg 0.02 m. So the
+  stand's small animals can be quick, and what the stand selects for in a
+  large one is giving notice. The showing is a large animal's trait before
+  it is a people's.
+- **The recycler is the floor** (derived from the design). Everything the
+  crowns shed falls 45 to 60 m through still air and lands in the dim. Where
+  it is warm and wet, the dead are taken up fast and little is left lying
+  (real ecology), so a stand of this kind holds most of what it is built
+  from aloft, in living stems and crowns, over a floor that is poor to the
+  eye. How warm the floor is, and so how fast it works, is **not
+  established**.
+- **The limiting nutrient is not established.** What the design forces is
+  the route: whatever it is has to travel up 45 to 60 m of stem to be used,
+  and comes down again by falling.
+- **Seasonality is not established.** No tilt and no orbit is given. The
+  design needs calm more than it needs a season: a wind on the crowns moves
+  the stems (`species-design.md`, *The world*, point 12).
+- **Fire is the recycler this world must not have** (derived from the air).
+  With oxygen a large share of the air, a fire among close stems would
+  spread. On many worlds fire returns the dead to the producers (this file's
+  method, point 2). Here the stand has the floor for that, and the people
+  keep fire on bare rock. Whether the breaks in a stand are old burns is
+  **not established**.
+- **What kills a large animal:** as the design says, the thrown stem. A
+  squall is the same death with no author (proposed).
+
+### Proposed
+
+Two names, both plain compounds of function. One has been a working word
+since the design. Both are settled as proposed, under this file's own rule
+for a name it proposes, and are his to overrule (`species-design.md`,
+*Settled with the world*).
+
+- **Swaystem** (proposed, a working word since the design). The stand's one
+  large producer.
+- **Crown-shed** (proposed, new here). Everything the crowns drop: spent
+  light-taking surfaces, husks, and whole crowns when a stem dies. It is the
+  floor's whole income.
+- **The floor's recyclers** are given no name. Nothing in the design needs
+  one yet.
+- **No climbing growth** (proposed). Nothing ties stem to stem. A tied stem
+  cannot swing free, and a stand a body could walk through on bridges would
+  not have made the leap, or the showing. The only bridges in a stand are
+  the cords its people string.
+- **The Ossiri are crown-feeders** (choice 7 in
+  `species-design.md`, RULED 15 December 2026, (a), his *"Yes, all six"*).
+  They eat what the crowns make and store, and hunt nothing. Their smaller
+  kin, if the record ever needs any, would be lighter crown-feeders that
+  move without showing.
+
+### Traps
+
+- **The bamboo grove.** Thin, unbranched, crowned stems in a close stand are
+  a bamboo grove to any generator and to most readers, and the grove brings
+  a panda with it, which the Told do not need beside them. Negate *bamboo*,
+  *cane* and *palm* by name, and never joint the stems.
+- **The jungle.** Hanging climbers, bright birds and a monkey. There are no
+  climbers here, and the body is not a monkey's (`species-design.md`, the
+  image study).
+- **The cathedral grove.** Shafts of light between great trunks. The trunks
+  the people live on are no thicker than a human hand is long, and under
+  closed crowns there are no shafts.
+- **The elf-wood.** *Ossiri* already echoes Tolkien's *Ossiriand*
+  (`species-design.md`, choice 4), and a tall stand of slender stems brings
+  it closer. No platforms among the boughs, no lamps, no singing.
+- **The village in the trees.** Huts, ladders and rope bridges. What the
+  Ossiri build among the stems is not designed. Their strength is cord, net
+  and span, and no picture should supply the huts.
+- **Prismere again.** No glow, no crystal, nothing that flies at a person's
+  size. Lentane is dim under its crowns and gives no light of its own.
+
+### What a page would need
+
+The held planet page takes from here the stems, the dusk under the crowns,
+the still air, the layer under the crowns where the food and the hold are,
+the thin air, crown-shed and the floor, and what kills. It takes nothing
+else, and it does not go live until the first-contact treatment says when.
 
 ---
 
