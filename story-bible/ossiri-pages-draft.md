@@ -12,6 +12,15 @@ would tell a reader of them before the story does. So both pages wait here,
 in the form the published pages use, until the first-contact treatment says
 when they go live. That is the treatment's choice and is not made here.
 
+**The treatment is written, and its choices are open for him**
+(`first-contact-season-treatment.md`, 15 December 2026). Its choice 12
+proposes when the pages go live: after the season's last chapter lands, the
+planet page nearly whole and the people's page in a first form, with what a
+party could not know in sixty days still held here. Its section *The two held
+pages* says what each marker below becomes, and lists the sentences a first
+form cannot carry. Nothing in the two pages is changed to match it until he
+rules. Two repairs were made with it, and are listed under item 3 below.
+
 **What these are.** A planet page, *Lentane*, and a people's page, *Ossiri*,
 written as the Archive would write them **after** first contact. Each has its
 `plain:` line and its *What the Record Does Not Hold* section. Their source is
@@ -36,6 +45,8 @@ only what the design holds.
 **Before either page goes live.**
 
 1. The treatment settles when, and fills every `[HELD FOR THE SEASON]`.
+   *Proposed 15 December 2026, and open for him:*
+   `first-contact-season-treatment.md`, choice 12 and its table.
 2. *Done:* choice 7, what an Ossiri eats, is RULED, 15 December 2026, (a),
    his *"Yes, all six"* (`species-design.md`, *One further choice*). The
    drafts already take it: a people that feeds on the crowns and catches
@@ -48,9 +59,21 @@ only what the design holds.
 3. Opus's check of the reworked stem figures, since the planet page quotes
    them. *Passed 15 December 2026 for the main ones* (`species-design.md`,
    *Figures*, says which). The landing figures the page quotes, half a metre a
-   second and a metre either way, were not part of it. The people's page's
-   `plain:` line, *"nobody sharing the stem is thrown off"*, is squared with
-   them too: they put the danger in mid-leap.
+   second and a metre either way, were not part of it. *Squared 15 December
+   2026, with the treatment:* the people's page's `plain:` line said a
+   showing is held *"so that nobody sharing the stem is thrown off"*, and its
+   section *The Showing* opened *"On a stem that somebody else shares, a
+   movement made without warning can kill them"*. The figures say otherwise:
+   the slow swing after a landing would throw nobody aboard, and the worked
+   danger is to someone in mid-leap to that stem or from it, who misses by
+   about a metre (`species-design.md`, *Figures*, *What a landing does*).
+   Both lines now say that. Nothing else on either page said a landing
+   throws those aboard: the planet page's `plain:` line and its *What Kills
+   There* already put the danger at the reach. One line is left as the
+   design has it and is reported, not changed: the brace's gloss, *"I
+   thought you were about to throw me"*. It gives what an involuntary reflex
+   fears, the first shock of a landing is not worked, and the wording is the
+   design's (*How they speak*, point 4).
 4. `revealed_by` names the chapter that first shows each page's subject.
 5. Each page gets a picture, or a card. No image has been made and no prompt
    is written. The body's first portrait is Opus's, from the narrow pass of
@@ -148,7 +171,7 @@ title: "Ossiri"
 category: "Species"
 tags: [ossiri, lentane, species, non-humanoid]   # HELD: add the polity tag, if any, when standing is settled
 description: "The people of Lentane: two long limbs and a coiling line, living in the dim under the crowns of tall bending stems, who show where they are going before they go and for whom the length of a held pose is part of the word."
-plain: "The Ossiri are the people of Lentane, a light world of tall, bending stems. An Ossiri has a deep body about as long as a human's leg, two long limbs that end in gripping pads, and no legs. Behind, the body goes on as one thick, strong line that coils round a stem and holds them up. Before an Ossiri moves, they take a pose that shows where they are going, and hold it for ten seconds or more, so that nobody sharing the stem is thrown off. That habit grew into half of their language: the body says how a thing is meant, the voice says what it is about, and how long a pose is held is part of the word. So among the Ossiri it is rude to hurry. They are able to hurry. It is bad manners when they do."
+plain: "The Ossiri are the people of Lentane, a light world of tall, bending stems. An Ossiri has a deep body about as long as a human's leg, two long limbs that end in gripping pads, and no legs. Behind, the body goes on as one thick, strong line that coils round a stem and holds them up. Before an Ossiri moves, they take a pose that shows where they are going, and hold it for ten seconds or more, so that nobody leaps to a stem, or from one, that somebody else has just set moving. That habit grew into half of their language: the body says how a thing is meant, the voice says what it is about, and how long a pose is held is part of the word. So among the Ossiri it is rude to hurry. They are able to hurry. It is bad manners when they do."
 known: specialist          # HELD: set at release
 known_note: "HELD FOR THE SEASON: who holds this knowledge, and through whom"
 era: recent
@@ -183,7 +206,7 @@ One reading does carry over. Among a people whose safety is watching one another
 
 ## The Showing
 
-On a stem that somebody else shares, a movement made without warning can kill them ([Lentane](/star-rangers/lore/planets/lentane/#what-kills-there)). So before an Ossiri moves, they take a pose that says where they are going, how heavily, and when, and they hold it. This is a **showing**. Those it concerns answer by setting their grip. Then the move is made.
+A stem moved without warning can kill whoever is in mid-leap to it or from it, since a body in the air cannot change where it is going ([Lentane](/star-rangers/lore/planets/lentane/#what-kills-there)). So before an Ossiri moves, they take a pose that says where they are going, how heavily, and when, and they hold it. This is a **showing**. Those it concerns answer by setting their grip. Then the move is made.
 
 A showing is held for about one swing of the speaker's home stem, which is ten to fourteen seconds, longer in a tall stand than in a short one. That length is the **measure**. It is the time a neighbour needs to be ready, and nobody on a stem can shorten a swing.
 

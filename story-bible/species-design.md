@@ -6929,7 +6929,11 @@ first-contact treatment.
 
 **Owed, in order.** The first-contact treatment (Fable), which starts as a season
 treatment with its own numbered choices and settles when the pages go live.
-A first portrait, from a prompt that is Opus's to write, which mends what the
+*Written 15 December 2026:* `first-contact-season-treatment.md`, with
+fourteen choices open for him (`intake-2026-12-15-first-contact-season.md`).
+When the pages go live is its choice 12. It notes that the working word
+*showing* now meets Season 19's ledger *showings*, and keeps it. Still owed:
+a first portrait, from a prompt that is Opus's to write, which mends what the
 narrow pass left. And a line under question 1 of `language-design.md`, which
 the first *Where this goes* listed and which is still owed: it was not
 written with the world.

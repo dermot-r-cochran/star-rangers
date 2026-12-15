@@ -132,7 +132,7 @@ By point 3 of the reading in `intake-2026-12-15-new-material.md`:
 
 These are the same words as his ruling on the six design choices earlier that day (*The ruling*, above), and a separate answer to a separate question. Five of these six are Season 19 Episode 1's (`intake-2026-12-15-s19e01.md`, #2860). The sixth is choice 7, below: **the Ossiri eat what the crowns make and store, and they hunt nothing.** (b) and (c) are kept as the options not taken.
 
-**What he was shown.** The options, and two passages. He was told that the pages stay off the site until their season; that the stems taper and the people live in the top dozen metres; that the air is thin and rich in oxygen; and that the danger is now to someone in mid-leap and not to those aboard. (The figures bear out the first half. For the second, the slow swing throws nobody, and the first shock of a landing is not worked. The held people's page still says in its `plain:` line that a showing is held *"so that nobody sharing the stem is thrown off"*, which is to be squared with this before the page goes live.)
+**What he was shown.** The options, and two passages. He was told that the pages stay off the site until their season; that the stems taper and the people live in the top dozen metres; that the air is thin and rich in oxygen; and that the danger is now to someone in mid-leap and not to those aboard. (The figures bear out the first half. For the second, the slow swing throws nobody, and the first shock of a landing is not worked. The held people's page still says in its `plain:` line that a showing is held *"so that nobody sharing the stem is thrown off"*, which is to be squared with this before the page goes live. *Squared 15 December 2026, with the first-contact treatment: that line, and the opening of the page's section on the showing, now put the danger in mid-leap; `intake-2026-12-15-first-contact-season.md`, The two repairs.*)
 
 **What he was not shown.** The name *crown-shed*, the measure's revised ten to fourteen seconds, and the 45 kg and 0.9 m that the drafts print. Those three are settled without him, as **origin: extension**, and are his to amend.
 
@@ -152,3 +152,7 @@ These are the same words as his ruling on the six design choices earlier that da
 - **The measure's working figure is narrower:** about ten to fourteen seconds, where the first draft took ten to twenty. His choice 6 (ii), one swing of the home stem, is untouched.
 - **The figures lean on 45 kg and 0.9 m.** Choice 6 (vi) left size to the image sheet. The blockout built the body at that size and he kept the frame, but he has not ruled the numbers, and the held drafts print them.
 - **The people's page uses *feline* once,** as the first surveyor's word, by the taxonomy page's rule.
+
+## The first-contact treatment (15 December 2026, later still)
+
+**origin: extension.** The treatment this design owed is written: `first-contact-season-treatment.md`, a season treatment with fourteen numbered choices, all open for him. It is recorded in `intake-2026-12-15-first-contact-season.md` and indexed in `open-questions.md`, under *A first contact with the Ossiri*. Its choice 12 proposes when the two held pages go live. Nothing in this intake's rulings is reopened by it.

@@ -1,0 +1,3 @@
+### Added
+
+- **A treatment for a first-contact season with the Ossiri, *The Measure*** (`story-bible/first-contact-season-treatment.md`, `story-bible/intake-2026-12-15-first-contact-season.md`, `story-bible/open-questions.md`; 15 December 2026, Fable). It is the treatment the Ossiri design owed, built on his rulings of that day (`origin: accepted`, his *"Yes, all six"*; told as it happens, not history or left open). Everything in it is `origin: extension`. A Survey contact party reaches Lentane on a route that closes on a fixed day, and is welcomed a stage at a time. Fourteen choices are open for him (`origin: recommendation`). Nothing under `src/` changes.
