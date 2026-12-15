@@ -138,7 +138,7 @@ The working words (*cell*, *wall*, *tiling*, *retiling*, *the facing side*, *a f
 
 **Addendum, 15 December 2026** (`origin: his`), verbatim: *"The newly arrived energy beings are visitors or "aliens" to the Alliance"*. The Alliance is recorded in `intake-2026-12-15-interstellar-alliance.md`.
 
-**Counted, 15 December 2026** (`origin: accepted`): they are one of five new peoples known to the Community (`intake-2026-12-15-regions-and-peoples-by-4275.md`). Ruling 3, the undated arrival, stands; whether the count moves it is open for him there.
+**Counted, 15 December 2026** (`origin: accepted`): they are one of five new peoples known to the Community (`intake-2026-12-15-regions-and-peoples-by-4275.md`). Ruling 3, the undated arrival, stands: he confirmed it the same day, verbatim *"Keep it open"*.
 
 ## Not designed here
 
