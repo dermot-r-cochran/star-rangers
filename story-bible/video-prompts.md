@@ -5001,7 +5001,7 @@ Devised 11 December 2026, weekly task; not run; awaits his pick.
 
 **Start frame, 11 December 2026.** Made from `chapters/s11e05c01.jpg` with `scripts/image-edit.js` and the edit prompt above (Gemini, two takes). Both removed the stone and the chips cleanly and kept the crack, the glow, the fungus, the silt and the bootprints. v1 was used, scaled to 1600 wide. Both are kept in the working folder's `image-out/video/it-fell/startframes/`, outside the repository.
 
-**Run, 11 December 2026, at his word (*"Run the It Fell clip from Profile 8"*): two takes, both fail on the second stone.** Grok Imagine from Dermot's Chrome, Profile 8 (the dermotcochran619 login), Video mode, 720p, 10 s, image to video from the start frame, the prompt above inserted whole; two takes, the second by Regenerate, each downloaded from its post page. Judged from frames at four a second and, for take 1, the audio tagger.
+**Run, 11 December 2026, at his word (*"Run the It Fell clip"*): two takes, both fail on the second stone.** Grok Imagine in Dermot's browser, Video mode, 720p, 10 s, image to video from the start frame, the prompt above inserted whole; two takes, the second by Regenerate, each downloaded from its post page. Judged from frames at four a second and, for take 1, the audio tagger.
 
 | Take | What happens | Verdict |
 |---|---|---|
