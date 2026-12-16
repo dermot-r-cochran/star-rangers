@@ -1,8 +1,8 @@
 # Design: Detective Anna of New Cotswolds (16 December 2026)
 
-**Status.** PROPOSAL, reviewed by Opus on 16 December 2026: every quotation in section 8 was checked against its page and holds; the figures are checked (two wordings corrected, the fourth hull's return against its departure and the generation count). Designed by Fable on 16 December 2026 at his words, verbatim, *"Have Fable design Detective Anna"*. Opus checks the computed figures (listed at the end) before anything lands. Story bible only: nothing under `src/` changes, no Archive page learns of her, and `src/lore/new-cotswolds.md` stays as it is, in the past tense. Nothing here is canon until a chapter shows it.
+**Status.** APPROVED by him on 16 December 2026 (*"Approved"*), after Opus's review: by Opus on 16 December 2026: every quotation in section 8 was checked against its page and holds; the figures are checked (two wordings corrected, the fourth hull's return against its departure and the generation count). Designed by Fable on 16 December 2026 at his words, verbatim, *"Have Fable design Detective Anna"*. Opus checks the computed figures (listed at the end) before anything lands. Story bible only: nothing under `src/` changes, no Archive page learns of her, and `src/lore/new-cotswolds.md` stays as it is, in the past tense. Nothing here is canon until a chapter shows it.
 
-**Origin labels.** `origin: his`: *"Detective Anna, posh elegant"* and *"New Cotswolds"* (`intake-2026-12-16-detective-anna.md`). `origin: accepted`: *"A: Present, unseen (Recommended)"* (same intake). Everything in sections 1 to 6 is `origin: extension`, and each names the rule or line it extends. Section 7 is `origin: recommendation`: the forks put to him.
+**Origin labels.** `origin: his`: *"Detective Anna, posh elegant"* and *"New Cotswolds"* (`intake-2026-12-16-detective-anna.md`). `origin: accepted`: *"A: Present, unseen (Recommended)"* (same intake). Everything in sections 1 to 6 is `origin: extension`, and each names the rule or line it extends. Section 7 is `origin: accepted`: the forks, approved by him (*"Approved"*) with the alternatives named.
 
 **Not reopened.** The intake's readings: *posh* is manner, *elegant* is dress and carriage, she is human, never *Miss* or *Mrs*, her cases are shadow-shaped, and nobody is above her.
 
@@ -64,9 +64,11 @@ No case is a murder. No case ends in a room with everyone gathered. An ending is
 
 No portrait is owed while she has no page. A chapter image would need the following. A woman in her mid-forties at work, attention off-frame, in a village street or at a quarry lip under overcast light. The dark high-necked coat, gloves, pinned hair and a notebook. Honey limestone. One hint of the century: an old, much-repaired yard machine or the pale tower on the ridge. Taken as if by a camera on the shelf. To avoid: period costume of any English decade, tweed-and-pearls, a magnifying glass, and the items in `negative-examples/README.md` (asphalt, a van, a phone mast).
 
-## 7. Choices, standing on the recommendation (`origin: recommendation`)
+## 7. Choices, ruled as recommended (`origin: accepted`)
 
-Opus triaged these on 16 December 2026. None is a dilemma or a conflict with canon, so each stands on its recommended option under his rule of 13 October 2026, verbatim *"I only need to approve any decision that resolves a genuine dilemma or conflict otherwise I will accept your recomendations"*. They stay labelled `origin: recommendation` until he answers; each is his to overrule, and the pull request names them.
+**Ruled 16 December 2026.** Asked to confirm the design and the five choices below, which had stood on the recommendation, Dermot answered, verbatim, *"Approved"*. Each is (a); the alternatives offered and not taken are (b) and (c) under each.
+
+Opus triaged these on 16 December 2026. None is a dilemma or a conflict with canon, so each stands on its recommended option under his rule of 13 October 2026, verbatim *"I only need to approve any decision that resolves a genuine dilemma or conflict otherwise I will accept your recomendations"*. He has since answered (above).
 
 1. **Her surname.** (a) **Holloway**, a way worn by use. *Recommended.* (b) Markwell. (c) Greenway.
 2. **The machines.** (a) **The hull cohort only: none added in ninety-one years, each known by name.** *Recommended; it follows the Kernel page as written.* (b) The settlement stood up its own commissioning gate under its charter. (c) Leave it unsaid.
