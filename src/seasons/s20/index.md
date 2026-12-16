@@ -19,6 +19,9 @@ permalink: /seasons/s20/
 <p class="page-intro">
   Episode 1 opens at work, at first light, after harvest. A waller of Netherwold is putting back a length of field wall that came down in the night. His neighbour's field has measured short against the survey by a stride, along the whole of that wall, and the constable has sent it up. The Detective walks the ground and hears them both.
 </p>
+<p class="page-intro">
+  Episode 2 opens on a document: a will, read aloud at the Ambrey. It leaves a field to kin at home, and the bench has to say what is done with a field whose owner nobody on the shelf can reach.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (20 | threadForSeason).id }}/">{{ (20 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "20" %}
