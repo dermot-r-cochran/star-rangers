@@ -369,6 +369,24 @@ test("far-edge is an ungated general-tier thread: the general and contemplative 
   }
 });
 
+test("new-cotswolds is an ungated general-tier thread: the general and contemplative tiers carry it, the rungs below do not", () => {
+  // Dermot, 2026-12-16 ("Yes, all twelve" on the New Cotswolds season
+  // treatment): choice 2 (a), Season 20 registered with the first chapter;
+  // the treatment's "Tier: general, ungated".
+  const { STORYLINE_THREADS } = require("../lib/storyline-threads");
+  const thread = STORYLINE_THREADS.find((t) => t.id === "new-cotswolds");
+  assert.ok(thread, "the thread is registered");
+  assert.equal(thread.tier, undefined, "church-space stays the only gated thread");
+  assert.deepEqual(thread.seasons, [20]);
+  assert.ok(TIERS.general.threads.includes("new-cotswolds"));
+  assert.ok(TIERS.contemplative.threads.includes("new-cotswolds"), "the contemplative tier inherits it");
+  assert.ok(!TIERS["young-adult"].threads.includes("new-cotswolds"));
+  assert.ok(!TIERS.children.threads.includes("new-cotswolds"));
+  for (const id of ["starquest", "young-star-rangers", "pets", "the-told"]) {
+    assert.ok(!editionFor(id).threads.includes("new-cotswolds"), `${id} keeps its own face`);
+  }
+});
+
 test("five-islands is seated young-adult and listed on the general tier, so no young-adult face gains it by accident", () => {
   // Dermot, 2026-09-19 ("young adult, listed on the general tier") and
   // 2026-10-10 ("Approved"): Season 13 sits on the young-adult rung of
