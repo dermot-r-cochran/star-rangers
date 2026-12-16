@@ -1,0 +1,3 @@
+### Added
+
+- **The Kingdom of the Five Islands stays outside the Community and accepts the Star Rangers** (`story-bible/intake-2026-12-15-interstellar-alliance.md`, second addendum; `story-bible/open-questions.md`; 2026-12-16, Opus recording). Dermot, verbatim *"The Kingdom of the Five Islands does not formally join The Community but accepts the Star Rangers"* (`origin: his`). Read as holding by the Fifth Millennium, so the 2826 page, with its single Survey Corps delegation, is unchanged. The Corps serves there by consent and never as anyone's force, and accepting the Corps is not joining the Community (`origin: extension`). Informal protection, timing, reach and any Council voice stay open. Nothing under `src/` changes.
