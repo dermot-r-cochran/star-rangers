@@ -58,3 +58,11 @@ S20E02, *Kin at Home*, was drafted by Fable from the ruled E02 row, reviewed by 
 
 Merged 16 December 2026. *Home* for the Milky Way stands, and is his to overrule.
 
+## Addendum, same day: S20E03 approved (`origin: accepted`)
+
+S20E03, *Coldharbour*, was drafted by Fable from the ruled E03 row, reviewed by Opus, and held so that he could see it first (#2878). He was shown four passages verbatim: the opening, Jem's reason, Anna at the niche, and the close. He was also shown a summary and the one choice settled on the recommendation: the trespass is the taking of the oil, with the alternative, the lamp itself as the trespass, named and not taken. Asked *"Shall I merge Episode 3 once CI passes?"*, he answered, verbatim:
+
+> Yes
+
+Merged 16 December 2026.
+
