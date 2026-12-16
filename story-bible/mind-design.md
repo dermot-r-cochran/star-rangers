@@ -1849,6 +1849,261 @@ a dilemma: the Mnemari rendering sentence (*she* claims no sex), written when
 `mnemari.md` is next touched; the Ollune note, written now; no new note for
 the Told, who already carry one; and no sex proposed for any people.
 
+## Youth and ageing, people by people (Dermot's direction, 16 December 2026)
+
+Dermot's line, verbatim: *"youth and ageing in non-human peoples"*; and, the
+same hour, *"gender seems to be a general pattern across all terrestrial life
+forms including plants but could be very different for other planets and
+biologies"*. The second is already the record's position (*The Shape of a
+Life*, and *Gender, kinship and the self*, above), so this section adds
+nothing on sex and answers the first. It is marked as that section is.
+**DERIVED** means a cited page says it or plainly entails it; **PROPOSED**
+means a reading the record allows and has not stated, his to overrule; **not
+established** means the record is silent. A people's own history in the Codex
+is cited as its author's account, valid for its author. Nothing here is
+canon, and no page under `src/` changes with it. *Origins:* the direction is
+`origin: his`; the form and its recommendation are `origin: accepted` (his
+*"Yes, draft it"*, 16 December 2026, to one shape put to him, with no
+alternative offered); every reading below is `origin: extension`, under the
+20 October section's method. Written by Opus.
+
+*Not established* here means that nothing was found in the people's lore and
+world pages, its Codex history, its named characters' pages, the design notes,
+or the chapter lines that name the people beside a word for age, searched on
+16 December 2026.
+
+Four questions are asked of each people:
+
+1. What does a young one lack?
+2. What shows age **to that people's own senses**? It need not be anything a
+   human would notice.
+3. What do the old do, or stop doing?
+4. Does their own biology imply a limit?
+
+### The rules already standing
+
+1. **The arc is one shape of a life and not the rule**
+   (`src/lore/the-shape-of-a-life.md`). Whoever *"assumes an age, a maturity
+   or a next of kin has assumed a biography"*.
+2. **No limit is stated unless the biology implies one** (15 December 2026,
+   his words: *"no upper limit for non-human peoples in general unless
+   implied by their own biology or health risks"*;
+   `intake-2026-12-11-new-metacycle-4275.md`). No limit stated is not a long
+   life stated. Only of the Mnemari does the record say outright that their
+   biology sets none. One published line leans the other way for everyone
+   else: Mnemari actuarial tables, *"unlike every other species' on record"*,
+   have an almost empty *natural causes* column (`mnemari.md`). It is
+   read as support, and not as a ruling on each people (16 December 2026).
+3. **The human ages are human.** The Corps' three service ages, about
+   fifty-five, seventy-five and a hundred and ten, rest on human medicine
+   (`src/lore/star-rangers-command-hierarchy.md`). What they come to for an
+   Ovruhn is not established (`rhuven.md`), and they are not to be converted
+   for anyone else.
+4. **A child is pictured grown**, in every people (`CLAUDE.md`, 15 November
+   2026; ruled for every people on 17 November). Nothing below is a
+   commission for a picture of a young one.
+
+### The peoples the record answers
+
+**The Told.** *Youth.* DERIVED: having every story and none of your own (*The
+Pandoids*, 7). A small one becomes one of the people when they *"can tell
+them all without a mistake"*. *Age, to their senses.* DERIVED: the old ones are known by
+a stillness. *"The way the old ones listen"* is *"with the whole body still"*
+(S11E01C01). A small one can do it too, and is seen to have been *"watching
+Stone-First"* (S11E07C01). PROPOSED: so it is a practice the old are known
+for, and not a mark of age on the body; the record gives no such mark. One old one *"was
+not quick"* (S11E05C01), and it is one person's trait on one occasion.
+PROPOSED: a name tells something too, since *"a long name is a grown one"*,
+but `the-told.md` says nothing requires a name to grow, so a short name does
+not mean a young person. *What the old do.* DERIVED: they tell, argue, and
+are sometimes told no. They like the telling of the long dark best, because
+they *"know where the warm is found again"*, while *"the small ones are still
+counting toward it"* (`where-the-tellings-run-out.md`). *Limit.* Not
+established.
+
+**The Chthonari.** *Youth.* DERIVED: memorising the course instead of
+listening to the tunnel (*The Chthonari, answered*, 7). Akkit adds that it
+*"is not a fault; it is most of the craft"* (`nothing-turned.md`). *Age, to
+their senses.* DERIVED: deciding what to leave is learned *"by standing on
+what one has left"*, so experience is under a person's own feet, and anyone
+on the same structure can feel it. PROPOSED: what a Chthonari would read as
+age is therefore in the rock and not in the body, and off the Belt it cannot
+be read at all. *What the old do.* Not established. *Limit.* Not established.
+
+**The Pelagene.** *Youth.* DERIVED: losing your depth. *"Holding is what
+growing up is"*: a young one is given a depth, loses it and finds it, until
+it has not been lost *"since you last noticed"* (`where-it-was-put.md`).
+*Age, to their senses.* DERIVED: being grown has no day. It is *"a rate that
+has gone to nothing, and everyone around you can read that it has"*. The
+account stops at being grown. *What the old do*, and *limit.* Not
+established.
+
+**The Veyr.** *Youth.* DERIVED: not yet knowing your own rating. A child
+*"learns to stand"* by *"finding out which members are carrying and which
+are lying"*, and *"the first thing I ever rated was myself. Everyone's is"*
+(`what-it-will-carry.md`). *Age, to their senses.* Not established. PROPOSED, and
+only if a Veyr body does change with age: it would be met as a rating that no
+longer holds, found by striking again, since that is how a Veyr knows
+anything will carry. *What the old do*, and
+*limit.* Not established.
+
+**The Ovruhn.** *Youth.* DERIVED: the young ask for the part about the quiet,
+which is *"the part a keeper most wants to sing well"*
+(`the-quiet-has-no-far-side.md`). What else a young one lacks is not
+established. *Age, to their senses.* DERIVED: reach. A history *"begins at
+the reach of the oldest voice in the room"*, so age is heard as how far back
+a voice goes. *What the old do.* DERIVED: they hold parts, and are checked
+like anyone: *"Check me."* When a keeper dies the chorus sings their part
+without them, *"to hear"*. *Limit.* DERIVED, one exists: *"No Ovruhn is
+exempt from time"* (`ovruhn.md`). Its length is not established.
+
+**The Ollune.** *Youth.* Not established, beyond there being young in a hold
+(`the-thing-that-did-not-fall.md`). *Age, to their senses.* DERIVED: **being
+carried is no sign of it**, because everyone is carried every night. A near
+word outlasts the years and stays attributable to the body that made it;
+Ilyare's earliest marks *"are older than some of the people who sleep
+tethered to Ilyare now"* (`ilyare.md`). *What the old do.* DERIVED: they are
+held, as a standing claim: a hold carries a person *"through illness, injury,
+and old age"* (`ollune.md`). *Limit.* DERIVED that they age, since the page
+says *old age*. RULED 16 December 2026: this is a limit implied by their own
+biology (rule 2). The span is not established. PROPOSED: for a body that pays
+for its own lift, age is a bill that gets harder to meet, and the hold
+already exists to pay it.
+
+**The Prismeri.** *Youth.* DERIVED: First Wings is *not* youth. It runs for
+several decades, most of them adult, and a good part of the people live a
+whole life in it. What a Prismeri child lacks is not established. *Age, to
+their senses.* DERIVED: a life is read by its form and *"not as your medics
+do, by an age"* (`two-points-in-one-life.md`). PROPOSED: so two Prismeri of
+one age can be in different forms, and neither looks older to the other.
+*What the old do.* Not established: the record gives the work of each form
+and not of each age. *Limit.* RULED 16 December 2026: *"a full natural lifespan"*
+(`prismeri.md`) implies one (rule 2). Its length is not established.
+
+**The Mnemari.** *Youth.* DERIVED: a child matures *"at a pace outside
+observers find unremarkable"*. Osune was *"young in a long one"*, a dry
+spell, and was walked between the places that held, and told which only
+seemed to (`by-the-chair-of-that-day.md`). *Age, to their senses.* DERIVED:
+nothing in the body. Asked how old she is, Osune gives *"the room I was born
+in by who was in it"*, and the number the census holds *"is the census's"*.
+*What the old do.* DERIVED: the Setting-Down, undertaken when a person judges
+that what they carry is crowding the present, and at no age. *Limit.*
+DERIVED: none, as rule 2 says. Injury and disease still kill.
+
+**The Spiralites.** *Youth.* DERIVED, from one telling: *"A new one says a
+first thing"* and *"is answered until it says its thing beside the ringing on
+its own"*. *"Then it keeps a count. Then it is somebody"*
+(`beside-the-ringing.md`). *Age, to their senses.* Not established; lives are
+set beside returns of the ringing, and the author will not count them. *What
+the old do*, and *limit.* Not established. **Kept shut:** how a new one is
+begun, which the author withholds with a reason.
+
+**The Verdani.** *Youth.* DERIVED: an infant is unbonded until its first
+season, when kin pass on the partner it will keep for life (`verdani.md`;
+`counted-twice-answered-once.md`). *Age, to their senses.* Not established.
+PROPOSED as a caution: colour is kinstrain, so it must not be used to show
+age. *What the old do*, and *limit.* Not established.
+
+**The Cerebraun.** *Youth.* DERIVED: a young one has the adult's form, since
+there is one form (ruled 31 October 2026). How it comes by nine centres is
+not established. *Age, to their senses.* DERIVED as a caution: the folds and
+creases of the skin are there *"whatever the person's age"*
+(`species-design.md`), so they are never a sign of it. *What the old do.*
+DERIVED: at least one goes on working. Sohrel has held one portfolio for
+about three centuries. *Limit.* Not established, and Sohrel in 4275 stays
+Dermot's.
+
+**The Krenyi**, for the record only. DERIVED: centuries *"without apparent
+degradation"*, with children seldom and far apart (`krenyi.md`). No upper
+limit, *"unless it makes them seem like Tolkien Elves or mythical beings"*
+(his, 15 December 2026). Nothing is added here.
+
+### Peoples on paper only
+
+- **The Ossiri.** *Youth* is being too light to matter to a stem (above, 7).
+  Growing up is growing into a weight that moves other people's ground. Every
+  later stage is not established.
+- **The Clivari.** Four stages, and a change that waits on the mind
+  (`species-design.md`, ruled 10 December 2026). The young are open, and most
+  open persons are grown, so a stage is no more an age here than a form is
+  among the Prismeri. The lengths, and how a life ends, are not established.
+- **The people of Caldra.** New growth is *"a pale tip on an old limb"*
+  (`species-design.md`). DERIVED: one body carries old growth and new at once.
+  PROPOSED: so *how old is this person* may have no single answer in the body.
+  The lifespan is not established.
+
+### Peoples the record is silent on
+
+| People | What there is | What is not established |
+| --- | --- | --- |
+| Ilveth (`ilveth.md`; `the-wall-that-said-one-thing.md`) | In one sealer's account, the young are taught a craft and ask how they will know when they are good: *"They will know when nobody can tell."* An *old sealer* taught the author. Both are about a craft on one floor, not a stage of life on Sardain | Everything else |
+| Serephine (`serephine-dunekin.md`; `read-at-the-next-margin.md`) | In Kesta Ul's account, each is *"born inside a delay"*, in a shelter that runs behind the day | Everything else |
+| Meridian sapients (`meridian-sapients.md`; `sixth-course.md`) | *"Each generation"* adds a course to the lattice the last one laid, so there are generations | How a person ages; a lifespan is listed as not known |
+| Solstavi (`solstavi.md`) | Nothing; the page lists lifespan and the raising of the young as unsaid | Everything |
+| Convened (`the-convened.md`) | Two clocks: a working lasts as long as its task, and a body outlasts it. The end of a working is not a death from age | How long a body lives, and how the Convened come to be |
+| Doreth (`planets/aspenar.md`) | Nothing | Everything |
+
+The Tessellate belong to the second cycle, whose record is unplanned, and are
+left out.
+
+### What holds across the peoples
+
+**Youth is most often something not yet learned.** DERIVED: the Told, the
+Chthonari, the Pelagene, the Veyr and the Spiralites each give one, and no two
+are the same thing. Size can come into it: the Told say *small ones*, and an
+Ossiri's youth is a matter of weight. PROPOSED: the unlearned lesson is
+becoming a habit of the record. The next people should be asked whether they
+have a youth at all before they are given one.
+
+**Their own accounts seldom give an age in years.** DERIVED: asked how old she
+is, Osune answers with a room; the Prismeri reader reads a life by form; the
+Pelagene author says that growing up has no day. The spans in years and
+centuries on the record are mostly the Archive's and the survey's. Each is one
+author's account, and not a rule for a people. PROPOSED: a chapter that has a
+human ask *how old are you* can let the answer come back in the other person's
+own terms.
+
+**Age can carry weight, and no page makes it an office.** DERIVED: among the
+Ovruhn it *"carries weight where it means more memory held"* (*How a people
+holds standing*), and the small ones' name for Keeps-A-Hand-On-It went a season
+*"before an old one said it"* (`the-told.md`). But a Told old one is told no, an
+Ovruhn keeper is checked, a Mnemari steps back, and Prismeri guild standing
+follows form. For the Ovruhn it is
+already ruled (14 October 2026, *How a people holds standing*, choice 4): an
+older keeper's weight is the chorus's own measure, with no separate office.
+
+### Traps
+
+- **The wise elder.** Age gives the old above more to hold, and more to be
+  checked on. It does not make them right.
+- **The splendid adult.** A later form that outranks an earlier one. Both the
+  Prismeri and the Clivari refuse it.
+- **A change of form read as a change of sex**, or as coming of age.
+- **Human signs of age.** Grey hair, a stoop, a stick or a cracked voice, on
+  a body that has no reason for them.
+- **The ageless alien.** No limit stated is not deathlessness, and silence is
+  not long life.
+- **Converting an age into human years**, or a service age into theirs.
+
+### His choice — ruled 16 December 2026
+
+**RULED 16 December 2026: (a)** (Dermot, verbatim *"(a), as recommended"*;
+`origin: accepted`). (b) and (c) are kept as what was offered and not taken.
+
+1. **Which peoples' own pages imply a limit.** His
+   ruling of 15 December 2026 makes an exception where a people's *"own
+   biology or health risks"* imply one, and the intake has applied it to the
+   Ovruhn. (a) **Recommended:** it applies to the Ollune (*old age*) and the
+   Prismeri (*a full natural lifespan*) as well, each with its length
+   unstated, and the Mnemari line on every other species' tables is read as
+   support and not as a ruling on each people. (b) The Ovruhn only, until a
+   chapter needs another. (c) Every people but the Mnemari and the Krenyi, on
+   the strength of the Mnemari line.
+
+Settled by recommendation, his to overrule: no people is given a lifespan or a
+new life stage until a chapter needs one, on the pattern of the 15 December
+ruling. The design would then be Fable's, put to him as options.
+
 ## Where this goes
 
 When the species' crew is cast, each member's page can answer the seven

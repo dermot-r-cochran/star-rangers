@@ -193,7 +193,7 @@ His words, later the same day, verbatim: *"no upper limit for non-human peoples 
 
 - **The record states no upper limit on a non-human people's lifespan unless that people's own biology or health risks imply one.** The Krenyi keep the further condition above.
 - **No limit stated is not a long life stated** (`origin: extension`). It makes no people long-lived and places no one in 4275. Answers 9 and 10 above stand: the Cerebraun, Sohrel and every other people are unsaid.
-- **An implied limit counts.** Where a page already gives one, it holds: *"No Ovruhn is exempt from time"* (`src/lore/ovruhn.md`).
+- **An implied limit counts.** Where a page already gives one, it holds: *"No Ovruhn is exempt from time"* (`src/lore/ovruhn.md`). **Addendum, 16 December 2026** (his *"(a), as recommended"*, `origin: accepted`): the Ollune (*old age*, `src/lore/ollune.md`) and the Prismeri (*a full natural lifespan*, `src/lore/prismeri.md`) have one too, each with its length unstated. Offered and not taken: the Ovruhn only; every people but the Mnemari and the Krenyi (`mind-design.md`, *Youth and ageing, people by people*).
 - **The Mnemari stay distinct** (`origin: extension`). Of them the record says outright that their biology sets no bound. Of the others it says only that none is stated. `src/lore/mnemari.md` calls that trait one that distinguishes them from every other catalogued Federation species, and this reading keeps the sentence true.
 - **The human rule is untouched:** about 125 years in the first cycle (13 August 2026), and the ruled treatment in the second.
 
