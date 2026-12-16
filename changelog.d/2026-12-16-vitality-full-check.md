@@ -1,0 +1,3 @@
+### Changed
+
+- **Every human portrait checked against the vitality line; seven more to be re-made** (`story-bible/images.md`, `story-bible/image-prompts.md`; 2026-12-16, Opus). Dermot, verbatim *"Add all six, and re-make Bram too"* (`origin: accepted`). The faces to re-make are those of Odile Ferrant, Petra Solano, Wendell Albercombe, Sen, Brother Fintan, Mireille Achterberg and Bram Tollick. Each prompt is revised and has an edit prompt. A ruling (option A of two): the line reaches the Kingdom of the Five Islands, whose medicine stays unstated. Generating the pictures is a desktop step (issue #2900).
