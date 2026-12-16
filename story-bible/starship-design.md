@@ -940,17 +940,16 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     chair; the jets heard in the floor; each hull calling its turnover; and
     the senior pilot flying it from her chair whoever has the watch. Turnover
     is day 710, the two hundred and fortieth of the leg home, day 55 of 2840.
-    Six of the seven episodes are now on the page. Still on no page: the
-    rule of four hands, the eight-hour hand's day, and the totals of the
-    margin.
-  - Drafted in S19E07C01 and S19E07C02, and HELD for his ruling (branch `draft/s19e07`;
-    `intake-2026-12-16-s19e07.md`, with the arithmetic): the margin, as
+    Six of the seven episodes were then on the page.
+  - On the page in S19E07C01 and S19E07C02 (ruled 16 December 2026, (a) on
+    all twenty choices, #2889; `intake-2026-12-16-s19e07.md`, with the
+    arithmetic): the margin, as
     this sheet has it, counted on the leg home alone. On the page for the
     first time: the rule of four hands, the eight-hour hand's day, the
     thirty-two hours the hull sets, the twenty days in hand, and the three
     hundred and twenty canisters sealed in the spine at the leg's end (140
     and 180). Three things come out differently from this sheet's table,
-    each because a published chapter binds the count, and each is a choice
+    each because a published chapter binds the count, and each was a choice
     put to him:
     - *Stores.* The sheet's 1,344 kg is the figure at the nominal weight for
       all 3,360 canisters of the leg. S19E04C01 opened the books on the
@@ -975,7 +974,8 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     the stay); the turnover entered in the duties log; the rotor left
     turning at the berth on the night of arrival and braked the next
     morning; and the approach to Knarrheim's collar flown on the jets, by
-    eye. Nothing here is canon until he rules.
+    eye. The season is complete. Still on no page: the voyage totals of the
+    margin, and the ratio five for four.
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.
