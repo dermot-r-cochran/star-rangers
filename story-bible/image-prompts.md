@@ -7230,3 +7230,60 @@ Prompt of record: `images.md` § 128, unchanged.
 - **Tool:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only maud-okoro --variations 4`; take 3 of four, at Dermot's *"Yes, use take 3"*. Verdicts in `images.md` § 128.
 - **Retouch:** none.
 - **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.
+
+## 2026-12-16 — Season 17, all eight chapter pictures (Opus, desktop)
+
+Prompts of record: `images.md` § 129. Verdicts are there.
+
+- **Round 1:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only <name> --variations 4`, references as each entry lists. `s17e01c01.jpg` (take 1) and `s17e05c01.jpg` (take 4) were filed as generated.
+- **Edits:** the same model via `node scripts/image-edit.js --provenance generated`, prompts below.
+- **Finish:** `import-image.ps1 -MaxEdge 1600 -Provenance generated`, strength 1, all eight.
+- **Pick:** Dermot, *"Yes, publish all eight"*.
+
+### chapters/s17e02c01.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 3; take 1 of three.
+
+> Edit this photograph. Change only the book the woman is holding, and her hands on it. She has turned the open book right round, outward, away from herself, so that its open pages face the machine across the room and not her. From where the camera stands, behind her, only the outside of the book is seen: the plain dark cloth of its front and back covers spread open side by side with the rounded spine between them, held up upright in front of her chest, one hand at each lower corner. A thin pale line of page edges may show along the top of the covers; no page surface is visible anywhere, and there is nothing on the cover, no title and no mark. The book is large and flat, the size of a ledger. Keep everything else exactly as it is: the woman seen from behind, her pinned fair-grey hair, the dark slate-blue tunic, the young man, the machine, its upright post with the dark slot, the metal cylinder, the pale line on the floor, the room, the light and the grain. No text anywhere.
+
+### chapters/s17e03c01.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 2; take 1 of three.
+
+> Edit this photograph. Keep the raven exactly as she is, and keep the green door, the sand-coloured walls, the two people, the rail and the light. Change three things. First, the worn place on the green door, at the left beside the chain: make it a real worn patch, a hand's length high and narrow, where years of hands have rubbed the paint thin right at the door's left edge beside the chain, with soft uneven edges and a little of the pale surface underneath showing; not a round sprayed blot and not in the middle of the door. Second, the long loop of dull metal hand chain hangs down at the left side of the green door from the top of the door frame nearly to the deck, plain small links. Third, the neighbouring workshop to the right: remove the hinged doors, their handles and everything inside; in its place is one wide, flat, one-piece door of plain matte sand colour the same size and shape as the green one, closed, in the same rounded frame, with no chain and no handle. Remove the second chain and the pale badge on the woman's tunic. Under the woman's hand is the low push bar of a plain flat grey hand carrier. Real photograph, fine grain. No text, signs, labels or handles anywhere.
+
+### chapters/s17e04c01.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 3; take 1 of two.
+
+> Edit this photograph. Change only the papers on the table. The single pale sheet beside the dark case is blank heavy paper with one thin straight ruled line down its middle and nothing else: remove every trace of small printed lettering from its corners. The two small stacks of paper further along the table are plain and blank on top: remove every mark from them. Keep everything else exactly as it is: the woman seen from behind, her hand flat on the dark case, the man at the far end, the table, the window, the room, the light and the grain. No text, letters or marks anywhere.
+
+### chapters/s17e06c01.jpg — filed 16 December 2026
+
+- **Type:** generation with two references, `s17e01c01.jpg` and `characters/nazira-kadowaki.jpg`, take 4 of four; then one edit of it, take 1 of two.
+
+> Documentary photograph, 16:9 landscape, available light, a new closer viewpoint of the machine and the woman in the reference images. The first reference image shows a dock cargo-loader, a low rounded slab of matte mid-grey composite on four round pads with two flat arms folded on its back and one plain upright grey post with a narrow dark slot, standing in a plain grey room. The second reference image shows the woman: keep exactly her face, her hair in a low knot, her age and her long dark grey band-collared jacket; take nothing else from it.
+>
+> The picture: the camera is close, at kneeling eye height, looking along the machine from its front left corner. The short front end of the machine's body faces us in the left and centre of the frame, large, its smooth rounded outline whole and unbroken. In the middle of that front end there is one neat rectangular opening, about the size of an open book, with clean square edges, where a small flat panel has been removed; the panel, the same size as the opening, lies flat on the floor beside it. Nothing sticks out of the machine and nothing hangs out. Inside the opening, in shadow, close behind the edge, is one plain smooth solid grey block filling most of it, held by a slim plain metal frame. The woman kneels on one knee at the right of the opening, in three-quarter profile, large in the frame, her face clear and sharp. Her right hand reaches just inside the opening and holds a thin plain grey plate, the width of her palm, flat against the face of the block; one thin grey lead runs from the plate back over her wrist to a pocket of her jacket. Her left hand rests on her own knee. Her eyes are on the plate. Her face is composed, exact and patient. Above, the upright post of the machine rises out of the top of its body, its narrow dark slot turned toward her. The grey room behind is plain and soft: a smooth wall, part of a broad square pillar.
+>
+> Soft even grey working light with no visible source, normal exposure. Photographed, not rendered: real skin, real cloth with a weave, small honest marks of wear on the composite, fine grain, muted natural colour. Negative: a briefcase, a tool case, a latched plastic case, an open suitcase, a second panel, a drawer pulled out, machinery spilling out, cables hanging, hoses, pipes, circuit boards, glowing parts, screens, a keyboard, tools, gloves, a metal cylinder, a second person, a doctor, a car, wheels, text, numbers, labels.
+
+Then:
+
+> Edit this photograph. Change only the woman's right hand and the thin grey plate in it, and clean two small marks. Her right hand reaches just inside the square opening and holds the thin grey plate, the width of her palm, pressed flat and fully against the upright front face of the grey block inside the opening, her fingers spread lightly on the back of the plate, so that the plate lies parallel to the block and touches it all over. The thin lead runs from the plate back over her wrist. Remove any small lettering or marks on the machine. Keep everything else exactly as it is: her face, eyes on the plate, hair, jacket, her left hand, the machine, its upright post with the dark slot, the panel beside the opening, the room, the light and the grain. No text anywhere.
+
+### chapters/s17e07c01.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 4; take 3 of three.
+
+> Edit this photograph. Change only the two black clamp blocks that stand against the two ends of the grey machine. They have just let go of it and drawn back: move each of them outward along the floor, away from the machine, so that there is a clear wide gap of empty lit floor, about half a metre, between each black block and the machine's body, and nothing touches the machine at either end. Join the two blocks by one low flat dark matte rail set into the floor beneath the machine, so that they read as the two halves of one open cradle. Keep the machine itself exactly where it is and as it is, standing on its four round pads, with its folded arms, its upright post with the dark slot and its one white lamp. Keep the metal cylinder, the pale line on the floor, the grey room, the raised door, the bright terracotta and sea-green hall beyond, the light and the grain exactly as they are. Remove any bright light panels from the hall's roof, leaving plain roof. Nobody in the picture. No text.
+
+### chapters/s17e07c02.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 1, take 2 of four, with a machine reference (take 3 of three) generated first from `s17e01c01.jpg`; the reference is not filed.
+
+> Photograph of this same machine alone, full side view, on a plain pale grey floor against a plain pale grey wall, soft even light. Keep exactly its form: the low rounded slab of matte mid-grey composite about waist high, the four broad round flat pads on short thick struts, the one plain upright grey post with a narrow dark slot, the one small white lamp, the two flat arms with pale worn pads. Changes: the two black clamp blocks are gone, and so are the man, the stool and the metal cylinder. The two flat arms have swung over and reach straight out level in front of the machine's left end, side by side, low, like the two tines of a lifting fork, and on them, resting squarely on top of both arms and wholly in front of the machine's left end, sits one plain box of smooth pale grey composite, about waist high, with softly rounded edges, one fine seam round it and one small round dull bronze seal. The box is carried clear of the floor by a hand's width. The machine's whole body is visible behind the box, with all four pads on the floor and empty space around it. No wheels, no cradle, no blocks, no people, no text.
+
+Then:
+
+> Edit the first photograph, using the second as the reference for the machine. In the first photograph remove the grey machine, the two black clamp blocks at its ends and the pale box floating at its right. In their place, in the middle and right of the frame, put the machine from the second photograph, exactly in its form: a low rounded slab of matte mid-grey composite on four broad round flat pads, one plain upright grey post with a narrow dark slot facing left, one small white lamp, and two flat arms reaching straight out level in front of its left end like the tines of a lifting fork, with one squared pale grey box with a single seam and a small dull bronze seal resting squarely on them, carried just clear of the floor. The machine is walking toward the left, after the man, carrying the box in front of it; one of its pads is just lifted from the floor. It is at the same scale as before, its body about as high as the man's belt, and lit by the hall's own light, with a soft shadow under it. There is a clear gap of three paces of empty floor between the man and the box. Keep the man in the rust-coloured work clothes walking ahead with his back to us, the woman in teal writing at her bench by the dark measuring bed in the distance, the row of pale crates along the wall, the terracotta floor, the sea-green walls and ribs, and the viewpoint. On the measuring bed there is one thick coil spring of bright steel; nothing is lying on the bed. The light in the hall is a little lowered, as at the end of a shift, soft and even, with plain roof and no bright light panels. No black blocks, no cradle, no wheels, no text. Real photograph, fine grain, muted natural colour.
