@@ -221,6 +221,12 @@ against `src/seasons/` on 20 October 2026 and held.
   figures worked in tables. Opus has redone the arithmetic.
   Still owed before Episode 1: how the party's
   sentences are sounded, the two Ossiri, the names and Quillon's standing.
+  How the party's sentences are sounded is written, 16 December 2026, on
+  his *"Yes, start it"*, and **held**: three choices are his and not ruled
+  (`language-design.md`, *The Ossiri: how they speak, and how a party
+  answers*; `intake-2026-12-16-ossiri-language.md`). As proposed, a count
+  crosses the gap on a signal horn worked by hand and a voice is used over
+  one reach. Opus has not checked its sums.
 
 ### Thread completion: the map of 27 November 2026
 

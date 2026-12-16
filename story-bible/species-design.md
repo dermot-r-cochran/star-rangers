@@ -6355,6 +6355,13 @@ never drawn small, round or large-eyed.
 
 ### How they speak (proposed; the seven questions of `language-design.md`)
 
+*Note, 16 December 2026 (Fable).* The line this section owed under question 1
+of `language-design.md` is written there, as *The Ossiri: how they speak, and
+how a party answers*, with what the dark register keeps, what a listener
+must do, and how a human party's sentences are sounded. It is **held for his
+ruling** on three choices (`intake-2026-12-16-ossiri-language.md`). Nothing
+below is changed by it.
+
 1. **The channel and its cost.** In the light, two channels are used together.
    The **body** carries the stance of a sentence: who it is to, whether it is
    offered, asked or promised, how sure it is and how soon. The **voice**

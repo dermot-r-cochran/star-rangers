@@ -211,6 +211,26 @@ pigeon's team; and everything the 7 December triage left.
 
 His ruling of 15 December 2026 states no upper limit for a non-human people *"unless implied by their own biology or health risks"*, and the intake has applied the exception to the Ovruhn. **Ruled, (a):** it applies to the Ollune (*old age*, `ollune.md`) and the Prismeri (*a full natural lifespan*, `prismeri.md`) too, each with its length unstated. Not taken: (b) the Ovruhn only, until a chapter needs another. (c) Every people but the Mnemari and the Krenyi, on the strength of `mnemari.md`'s line on *every other species'* actuarial tables.
 
+## The Ossiri: how they speak, and how a party answers — `intake-2026-12-16-ossiri-language.md`, `language-design.md`, 16 December 2026 — WRITTEN by Fable on his *"Yes, start it"*; HELD: three choices are his and not yet ruled
+
+The language entry the Ossiri design owed under question 1 of `language-design.md`, and the treatment's item on how the party's sentences are sounded, written on his word of 16 December 2026, verbatim *"Yes, start it"*, answering "Shall I have Fable start the language entry now?" (`origin: his`). That started the work and approves none of it. The three choices are `origin: recommendation` and everything else in it is `origin: extension`. Story bible only: nothing under `src/` changes, the Ossiri stay off the site, the two held pages stay held and unedited, and no word of their speech is given or coined. Opus has not checked the sums.
+
+**In brief.** In the light an Ossiri sentence is a pose and a voice together, and the length of a hold is part of the word. In the dark the stance is spoken and each hold becomes a counted silence, which a listener must keep, count and answer for the same measure. A human party answers at two distances. Across the 3,630 m from the camp it sounds a count on a signal horn worked by a hand bellows, which carries number and rest and no word: about 113 dB at one metre and about 36 dB at the stand's break, where a voice arrives at 5 dB and the stand's own call reaches the camp at 23 dB. Over one reach of the way a human voice gives back a count and, in E07C01, stretches of the stand's speech as they were heard. The party cannot make a pose, cannot say a word across the gap, and cannot mention, since it knows only the full hold.
+
+**OPEN, his:**
+
+1. **What carries the party's sentences.** (a) Each at its own distance: an instrument played by hand across the gap, carrying a count and its rests, and a voice over one reach. (b) A voice only, with nothing sounded until the way reaches the camp, which removes E02's count. (c) An instrument only, so that *leaving* cannot be said and E07C01 becomes a count. **Recommended: (a).** *Basis:* the fixed figures leave nothing else that keeps the outline, and it extends his ruled choice 4 (a), a name a surveyor's ear could write down. *Cost:* it says one new thing of the Ossiri, that a human voice can roughly follow their voiced speech.
+2. **What the instrument is, and why the party has it.** (a) A signal horn worked by a hand bellows, one note, brought as the means of Nakagawa's second standing order and never meant to answer. (b) The same horn, brought as the camp's own recall signal, with E01's announcing left unsaid. (c) A plate hung and struck, made at the camp from its kit, which arrives at about 23 dB with nothing in hand. **Recommended: (a).** *Cost:* E01 gains a fact the outline leaves unsaid, and one horn then announces and counts.
+3. **Who sounds.** (a) Vantry sounds every count, Maalouf voices the sentence of E07C01 and plays nothing, and Strozzi composes. (b) Maalouf sounds everything from E02. (c) Strozzi sounds what he composes until E07. **Recommended: (a).** *Basis:* the cast table's *"from Episode 7 the party's voice"*, and the glossary's line that a xenomusicologist on a Survey rotation *"is not there to perform"*.
+
+**Settled without asking him, and his to overrule** (`origin: extension`): the four stay the night at the forward post in E07C01, an exception to section 6's *"Nobody at night"*; a hold is counted by a person with no timepiece; the horn does not go to the forward post; the announcing signal is not changed after E02; no gesture is made as a word; a stance is given back as heard and logged as that; and the desk writes none of their speech in letters but a name.
+
+**Put to him plainly.** The glossary says a xenomusicologist on a Survey rotation *"is not there to perform"*, and the ruled outline makes Maalouf the party's voice in E07C01. It is read in the intake as no contradiction, and it is his to judge.
+
+**Lines that no longer read literally,** left as they were put to him: E02's count is on the horn; E07C02's *"the count is said"* cannot be a voice across 2,000 m and is sounded on the horn; E07C01's *"once after dark"* needs the night at the post; and E06's *"its stance said aloud"* holds only as a stance given back as heard.
+
+**Still owed, and not decisions:** Opus's check of the sums; one figure in seconds for this stand's measure; how the stand's own count is recognised in E02 without printing it; the form of the announcing signal; and, from before, the names, the two Ossiri and Quillon's standing.
+
 ## *The Measure*: the vessels, the forward post and the marked way — `intake-2026-12-16-measure-design.md`, `starship-design.md` (sheet J), `contact-design.md` (section 6), 16 December 2026 — DESIGNED by Fable on his *"Yes, design now"*; RULED the same day, (a) on all six choices (*"All as recommended"*); the arithmetic redone by Opus (#2895)
 
 The design the treatment lists as owed before Episode 1, done on his word of 16 December 2026, verbatim *"Yes, design now"* (`origin: his`). Everything in it is `origin: extension`, except the six choices, which are `origin: accepted`. Story bible only: nothing under `src/` changes, the two held pages stay held, and no chapter is drafted.
@@ -233,6 +253,8 @@ The design the treatment lists as owed before Episode 1, done on his word of 16 
 **Found on the way, and not fixed here.** The design's *"a breath at 6,600 m"* is reckoned on dry air; with the lungs' water counted it is about 7,000 m. A human voice does not carry the 3.6 km that E02's count needs, which goes to the item on how the party's sentences are sounded.
 
 **Still owed before Episode 1, and not decisions:** how the party's sentences are sounded; the two Ossiri; the names; Quillon's standing.
+
+*Note, 16 December 2026.* How the party's sentences are sounded is written and held for his ruling: *The Ossiri: how they speak, and how a party answers*, above.
 
 ## A first contact with the Ossiri: *The Measure* (a proposed season, after Season 19 in the running order) — `first-contact-season-treatment.md`, `intake-2026-12-15-first-contact-season.md`, 15 December 2026 — TREATED by Fable, the treatment the Ossiri design owed; RULED 15 December 2026, (a) on all fourteen (*"Yes to both, as recommended"*); the route certificate's reading approved later the same night (*"Approved"*); nothing drafted
 

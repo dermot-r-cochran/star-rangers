@@ -900,6 +900,12 @@ on the damp and on the rest of the air, which are not established).
   and at 3.6 km it arrives at about 5 dB. **So the count given back in E02,
   from the camp, cannot be an unaided voice.** This is put to the separate
   item on how the party's sentences are sounded, and is not settled here.
+  *Note, 16 December 2026 (Fable).* That item is written and **held for his
+  ruling**: `language-design.md`, *The Ossiri: how they speak, and how a
+  party answers*, and `intake-2026-12-16-ossiri-language.md`. As proposed
+  there, the count goes back on a signal horn worked by a hand bellows, which
+  carries number and rest and no word, and a voice is used only over one
+  reach. The rows it adds to this table are in that entry's *Figures*.
 - **At one reach it carries well.** The finale's sentence, said from the
   forward post to the next standing pole, arrives at about 40 dB.
 
@@ -970,6 +976,11 @@ on the damp and on the rest of the air, which are not established).
   pegged, and no stone of Lentane is moved to hold it.
 - **Who is there.** Two of the party by day, since nobody stands alone two
   kilometres from the shelter on bottled oxygen. Nobody at night.
+  *Note, 16 December 2026 (Fable; proposed, held with the sounding item).*
+  One night is an exception. E07C01 has the sentence said *"once after
+  dark"*, and nobody moves outside after dusk, so on that night the four are
+  at the post before dusk and stay until light (`language-design.md`, *The
+  outline, E02 to E07, against this*, with the oxygen worked).
 - **How it moves.** One stage is one standing pole. The post is carried
   forward in the morning after a welcome was answered, and stands there until
   the next. It is struck whole in E07C02. Its last place, on the intake's
@@ -980,6 +991,9 @@ on the damp and on the rest of the air, which are not established).
 - **As signal:** a voice both ways across one reach, a pose seen, a count.
   Over the whole gap, their call to the camp, and from the camp whatever the
   sounding item decides.
+  *Note, 16 December 2026 (Fable).* The sounding item proposes a count on a
+  horn played by hand, and no word (`language-design.md`; held for his
+  ruling).
 - **As a thing kept:** nothing. No object passes either way, and the
   treatment refuses a gift in either direction. Nothing of the party's
   touches the way.
