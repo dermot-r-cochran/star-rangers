@@ -1,0 +1,39 @@
+# Intake: the New Cotswolds thread treatment ruled (16 December 2026)
+
+**Status.** RULED. Nothing under `src/` changes here; the thread is registered with its first chapter (choice 2).
+
+## His words (`origin: his`)
+
+> Start the New Cotswolds thread treatment
+
+Then, on the treatment's twelve choices, each put to him with (a) recommended:
+
+> Yes, all twelve
+
+## Ruled (`origin: accepted`)
+
+Every choice in `new-cotswolds-season-treatment.md`, *Choices that are his*, is taken as (a). The (b) and (c) under each were offered and not taken, and are kept there. In short:
+
+1. The thread is `new-cotswolds`, named *New Cotswolds* (not taken: *The Shelf*; *Wolds End*).
+2. Season 20, *The Return Book*, registered with its first chapter (not taken: titled *New Cotswolds*; the number held until E01 is approved).
+3. The span is 2826 to 2827 UCSD, one round of the shelf's year (not taken: 2826 only; several years).
+4. No Episode 0 (not taken: three short introductions; a prologue with the fourth hull's master).
+5. Thirza Pascoe, clerk of returns, is the second viewpoint, with each episode's own party (not taken: Lilias Holloway; no standing second viewpoint).
+6. Burdock carries one viewpoint block, in E04 only (not taken: no machine viewpoint; a recurring one).
+7. Edith Rudge is alive at the close (not taken: dies off the page; her death shown).
+8. The file stays closed: no hull seen, sent, built or decided on (not taken: the bench resolves to prepare a crossing; a hull arrives or sets out).
+9. The spine is the wall: E01's finding is wrong, turned in E06, corrected in E07 (not taken: no spine; the will as spine).
+10. Both customs: the boxed hull copy and the reading of the returns (not taken: the reading only; neither).
+11. The recognition: the Book always had its reader on the shelf, said by nobody (not taken: the Book purely an address home; Fable judges at the E07 draft).
+12. The season is silent on how the shelf supports people in open air. Before E01, Fable writes a New Cotswolds row in `ecology-design.md`, and Opus checks it (not taken: he rules first on the ground; the season avoids fields and stock).
+
+## Settled by precedent (`origin: extension`)
+
+- **The ecology row must not make the shelf naturally human-compatible.** Tír na nÓg is the only such world, and *"Every other surveyed world in Solar System record asks something of a human first"* (`src/lore/planets/tir-na-nog.md`). So the row says what the shelf asked of its founders. This extends the singular-exception rule (17 October 2026).
+- **Burdock is *it*.** A made mind with a character page takes a personal pronoun (Xenon's *he*), and equipment takes *it*. Burdock has no page. This extends existing usage.
+
+## Work owed
+
+1. Fable: the New Cotswolds row in `story-bible/ecology-design.md`, checked by Opus.
+2. Fable: S20E01, *A Wall That Has Moved*, drafted from the outline's first row. It is reviewed by Opus and shown to him before it merges, as S19E01 was.
+3. With E01: register `new-cotswolds` and Season 20 in `lib/storyline-threads.js`.

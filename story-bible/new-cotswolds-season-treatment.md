@@ -1,6 +1,6 @@
 # New Cotswolds: the Return Book (proposed Season 20)
 
-**Status.** TREATMENT, reviewed by Opus on 16 December 2026 (figures checked; one count made vague; Burdock's pronoun settled; choice 12 annotated). Waiting on his ruling. Unpublished planning note, drafted by Fable on 16 December 2026 at his words, verbatim: *"Start the New Cotswolds thread treatment"*. Nothing here is prose and nothing here is canon until he rules and a chapter carries it. **No chapter of the season is drafted before he rules** (`CLAUDE.md`: *"A new season starts as a treatment with numbered choices, and no chapter of it is drafted before he rules"*). Nothing under `src/` changes, no thread is registered, and `lib/storyline-threads.js` is not edited.
+**Status.** TREATMENT, reviewed by Opus on 16 December 2026 (figures checked; one count made vague; Burdock's pronoun settled; choice 12 annotated). RULED by him on 16 December 2026, *"Yes, all twelve"*. Unpublished planning note, drafted by Fable on 16 December 2026 at his words, verbatim: *"Start the New Cotswolds thread treatment"*. Nothing here is prose and nothing here is canon until he rules and a chapter carries it. **No chapter of the season is drafted before he rules** (`CLAUDE.md`: *"A new season starts as a treatment with numbered choices, and no chapter of it is drafted before he rules"*). Nothing under `src/` changes, no thread is registered, and `lib/storyline-threads.js` is not edited.
 
 **Origin labels.** `origin: his`: *"Start the New Cotswolds thread treatment"*; *"Detective Anna, posh elegant"*; *"New Cotswolds"*. `origin: accepted`: the new thread itself, choice 5(a) of her design, his *"Approved"* (`design-2026-12-16-detective-anna.md`, section 7; the alternatives were one standalone story in an existing season, or holding her in the story bible); her era, his *"A: Present, unseen (Recommended)"* (`intake-2026-12-16-detective-anna.md`). Everything else below is `origin: extension`: Fable's proposal inside those rulings and the rules named in *Measured against the record*. Every name, date and custom marked *proposed* is a proposal. The twelve choices at the end are his.
 
@@ -93,7 +93,9 @@ That changes how the first episode reads without unsaying it. The hull copy is s
 - **Use a generic prefix,** period costume, or any real English decade as a look.
 - **Assert a romance,** or make Thirza an apprentice-sidekick. She is a clerk with her own office.
 
-## Choices that are his
+## Choices that are his — RULED, all twelve (a) (`origin: accepted`)
+
+**Ruled 16 December 2026.** Dermot, verbatim: *"Yes, all twelve"*. Each choice below is taken as (a); the (b) and (c) under each were offered and not taken. Recorded in `intake-2026-12-16-new-cotswolds-treatment.md`.
 
 Each has a recommendation, (a) unless said. They are put together for one answer before any chapter is drafted.
 
