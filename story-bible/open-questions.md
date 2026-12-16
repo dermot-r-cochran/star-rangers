@@ -9437,3 +9437,8 @@ Option A of three. Their relationship is a mentorship of real care, with no roma
 ## Some Krenyi are plural — `intake-2026-12-15-krenyi-plural-systems.md`, 15 December 2026 — RULED by him (*"Some Krenyi are plural, with members of many peoples"*)
 
 Option B of three. Some Krenyi bodies carry plural systems, whose members may be of many peoples. Left open until a chapter needs them, and not put to him now: whether the bar on romantic attachment to humans binds inside a Krenyi system with a human member, and how common Krenyi plurality is and what Krenyi custom calls it (a word for it is Fable's). Nothing under `src/` changes.
+
+## Detective Anna of New Cotswolds — `intake-2026-12-16-detective-anna.md`, 16 December 2026 — RULED by him (*"Detective Anna, posh elegant"*, *"New Cotswolds"*); her era RULED the same day (*"A: Present, unseen (Recommended)"*)
+
+A detective called Anna, posh and elegant, in New Cotswolds in the record's present, about 2826 UCSD. The Archive cannot see her: no page names her until a hull returns, `src/lore/new-cotswolds.md` stays in the past tense, and no Five-O or Ranger is above her. B (the fourth hull's era, about 2735) and C (she comes back on a returning hull) were not taken. *Posh* is read as manner and a refined English register, never wealth; *elegant* as dress and carriage under the modesty bar. Open until a chapter needs them, and Fable's to design: her surname, age, village and household; New Cotswolds' present-day institutions and what a detective there answers to; which season or thread first carries her.
+
