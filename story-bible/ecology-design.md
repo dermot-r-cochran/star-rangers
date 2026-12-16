@@ -393,6 +393,7 @@ beside.
 | Aethelrock | 0 (one timeline entry, 2824 UCSD; added 3 December 2026) | 0 |
 | Caldra | 0 (added 3 December 2026) | 0 |
 | Lentane | 0 (no page; added 15 December 2026) | 0 |
+| New Cotswolds | 1 (S20E01C01, drafted 16 December 2026; the page itself is in the past tense; added 16 December 2026) | 1 |
 
 The four worlds at one chapter are all named in the same assembly scene, so
 they are ordered as the direction listed them. Trígrian has no chapter, and it
@@ -413,6 +414,9 @@ page names a fuel and leaves the oxidant unnamed.
 Lentane was added on 15 December 2026, with no chapter and no page: it is the
 Ossiri's world, designed in `species-design.md` and ruled that day, and its
 section here is the entry that design said it owed.
+New Cotswolds was added on 16 December 2026, before its first chapter, as
+choice 12 (a) of the Season 20 treatment asked. Its section covers a present
+the Archive cannot see, so nothing in it may reach a page.
 
 ---
 
@@ -2658,6 +2662,276 @@ The held planet page takes from here the stems, the dusk under the crowns,
 the still air, the layer under the crowns where the food and the hold are,
 the thin air, crown-shed and the floor, and what kills. It takes nothing
 else, and it does not go live until the first-contact treatment says when.
+
+---
+
+## New Cotswolds
+
+Added 16 December 2026 on Fable, as choice 12 (a) of
+`new-cotswolds-season-treatment.md` asked (Dermot, verbatim *"Yes, all
+twelve"*; `intake-2026-12-16-new-cotswolds-treatment.md`): a row *"holding
+only what a chapter needs (what stock, what crop, what the weather does), with
+everything grown there carried and nothing native asserted"*, written before
+S20E01 and checked by Opus. It is world-building design. Nothing is written to
+`src/`, `src/lore/new-cotswolds.md` is not edited, and **the season stays
+silent on all of it**: this section is what a drafter stands on, never what a
+chapter says. The markings are this file's (**derived**, **proposed**, **not
+established**). Every **proposed** point is `origin: extension`, and the rule
+it extends is named beside it.
+
+**One difference from every other section.** The other worlds' sections are
+built on what the Archive holds now. This one covers a present the Archive
+cannot see (2826 to 2827 UCSD). What the page says is the fourth hull's
+report, no later than 2735. Everything after that is this file's, and none of
+it may reach an Archive page.
+
+### What the record says
+
+- *"a working agricultural country built by people who had an explicit brief
+  about what they were carrying"* (`src/lore/new-cotswolds.md`).
+- *"The settled band sits on an oolitic limestone shelf"*, a rock that
+  *"splits along its bedding into flat slabs, weathers to a deep honey
+  colour, and is soft enough to cut green from the quarry and hard enough to
+  build with once it has dried"* (same).
+- *"The walls are stone because stone is what comes out of the fields. The
+  field boundaries are drystone walls rather than hedges for the same
+  reason."* Roofs are steep stone tile, to *"shed the water"* (same).
+- The fourth hull's master recorded *"that the place smelled of rain on cut
+  stone"* (same).
+- The page's picture: *"two people in plain work clothes walking with a
+  covered basket and a small wheeled yard robot carrying a tray of seedlings
+  … walled green fields rising behind to a ridge"*. People are in open air
+  with no mask.
+- The founding falls after the Eden Passage of 2712 UCSD and no later than
+  the fourth hull's return, about 2735 (`open-questions.md`, ruled 25
+  November 2026).
+- *"Every other surveyed world in Solar System record asks something of a
+  human first: a habitat dome, a filtration mask, a decade of atmospheric
+  engineering, or at the very gentlest Drithane's weeks of acclimatisation"*
+  (`src/lore/planets/tir-na-nog.md`).
+- Winterbourne, the page's own comparison: *"What the world supplied was air,
+  water and chalk … Everything green on the scarp came off the ship … set
+  into the chalk's weathered mantle with the soil life they needed over the
+  first generations, which is the labour the world asked of its founders in
+  place of a dome. Nothing native is eaten, and nothing native was cleared to
+  make room."* (`src/lore/planets/winterbourne.md`)
+- *"Every protocol version requires an extended, multi-generational survey
+  window before large-scale conversion"*; a Kernel-compliant system *"ordered
+  to proceed past its own survey-completeness or reversibility threshold
+  refuses the order regardless of who issued it"*; a living world *"may be
+  settled, where compatibility allows, by a colony that adapts itself to the
+  world rather than the world to itself"*
+  (`src/lore/frontier-transformation-protocols.md`).
+- Soil is made at *"an inch a century"* (`src/lore/the-thin-inheritance.md`).
+- Anna's coat is *"of the shelf's own cloth"*
+  (`design-2026-12-16-detective-anna.md`, approved).
+
+What the record leaves unstated: the star's type, the length of the day and
+of the year, any moon, the gravity, whether the world has seas, any native
+organism, any crop or animal by name, and the length of the crossing.
+
+### What it derives
+
+- **The window was short** (derived). 2735 − 2712 = 23 years at the most
+  between the earliest possible founding and the fourth hull's return home,
+  less the crossing home, whose length is not established. So the *working
+  agricultural country* the fourth hull reported was under a generation old.
+- **No large-scale conversion was done, and none could have been** (derived
+  from the protocols page). A multi-generational survey window cannot close
+  in 23 years. The founders were not Rangers, so the charter's living-world
+  clause did not bind them. Their machines were Kernel-bound (the Accords are
+  of 2694), and a Kernel-bound system refuses conversion work past its
+  survey-completeness threshold whoever gives the order. New London sits in
+  Solar System space, and the Solar System's protocol asks central review
+  before large-scale transformation. All three point one way: what the
+  founders did was the other road, **settlement of a band**, a colony fitted
+  to the ground it found. The air was not made by them.
+- **So the air is the world's own** (derived, this file's first rule). Free
+  oxygen at a breathable level means light-driven producers for a very long
+  time. The world is therefore a living one **somewhere**. Where its life
+  is, and what it is, is **not established**, and this section names none.
+  The carbonate shelf is consistent with a sea having laid it down, as the
+  page's *oolitic* implies, and nothing more is read from it.
+- **What that means for the founders** (derived). On a living world a
+  protocol allows settling and forbids overwriting. Nothing can have been
+  cleared to make room, because a Kernel-bound yard machine would not have
+  cleared it. The fields therefore stand on ground that carried nothing the
+  founders' own survey could find. Whether anything native lives on the
+  shelf's land now is **absent from this file, not denied**.
+- **Two tables, as on Winterbourne and Aethelrock** (derived from the
+  singular exception). Nothing native is eaten, and nothing carried can live
+  on anything native. No carried recycler rots a native body and no native
+  one rots a carried body. A shared floor is Tír na nÓg's alone.
+- **Nothing crosses the other way either** (derived, the 1 November 2026
+  ruling): no native infection, parasite or predator touches a person, a
+  sheep or a crop.
+- **The limit was ground, not stock** (derived, real husbandry). A flock
+  with ewes lambing from two years old, three ewe lambs to every four ewes a
+  year and light losses, grows by about four tenths a year and doubles in
+  about two years. A hundred ewes become some twenty thousand in fifteen
+  years. Seed multiplies faster still. What cannot be hurried is soil.
+- **The soil is made, and thin** (derived). Weathering has added about an
+  inch since the founding: 25.4 mm a century over 91 to 114 years is 23 to
+  29 mm. Everything else in the plough layer was put there. The page says
+  stone *"comes out of the fields"*, so the starting ground was a stony
+  mantle of broken limestone and the fine residue limestone leaves when rain
+  dissolves it.
+- **Limestone ground is thirsty and limy** (derived, real geology). Rain goes
+  down through the rock. High fields dry fast, streams run in the combes,
+  and stock on the wold is watered from troughs and made ponds. Limy ground
+  holds phosphorus hard, and raw ground has no nitrogen that a plant can
+  use. Those two are the limiting nutrients. Nitrogen comes from carried
+  legumes with their carried root life, and both are cycled by the flock.
+- **There was no grown timber for the first roofs** (derived). A steep
+  stone-tile roof needs rafters, and no tree planted after 2712 was timber by
+  2735. What the first roofs were framed with is **not established**. Trees
+  planted in the founding years are 90 to 114 years old in 2826: mature, and
+  none older.
+- **Only what was carried is there** (derived from *an explicit brief about
+  what they were carrying*). An Earth farm's uninvited company (songbirds,
+  rabbits, foxes, moths, field weeds) was not in the brief. Whether any of it
+  crossed is **not established**, and a chapter writes none of it.
+
+### Proposed
+
+Each is `origin: extension`, his to overrule.
+
+- **What the shelf asked: its ground.** (Extends the Winterbourne precedent
+  and the Aethelrock ruling of 3 October 2026, *"set into the ground with its
+  soil life over the founding generations"*; *"nothing native was cleared"*.)
+  New Cotswolds gave air, water and stone. It gave no soil and no food. The
+  founders ate from the hulls' stores and from frames under cover while they
+  picked the stone out of the mantle, walled it, and worked carried soil
+  life, compost and the dung of a growing flock into what was left. It asked
+  a body nothing that the page's open-air picture contradicts. It is not
+  naturally compatible, because a person set down there with nothing carried
+  could breathe and could not eat. The asking has not stopped: a field left
+  unfolded and unsown goes back toward stone.
+- **A wall is the field's own stone.** (Extends *"stone is what comes out of
+  the fields"*.) A field's first wall was built from what was cleared to make
+  it, in the same season. So the wall is as old as the field, and a
+  boundary's line and a field's making are one event. S20E01 leans on this.
+- **The made ground was a narrow band in 2735 and is a wider one now.**
+  (Extends the page's *"settled band"* and the window above.) The fourth
+  hull saw fields close about the seven villages. Ninety-odd years of
+  walling have pushed the outermost walls back. What lies beyond the
+  outermost wall is not described: see *Open* below.
+- **Stock.** Sheep first, for wool, meat and the fold. (Extends *the shelf's
+  own cloth*, and the page's reading of *Cotswold* as *wold*.) They graze
+  the high wold by day and are folded on the arable by night, which is how
+  fertility is carried uphill to thin ground. A few cattle in the combe
+  bottoms where the grass is wet. Hens in yards. Hive bees, because clover
+  and orchard need them. Working dogs with the flocks. **Draught animals are
+  not established**, and no chapter shows a plough team: tillage is the
+  carried field machines' and people's own.
+- **Crops.** Barley first, which suits thin limy ground, with oats and some
+  wheat on the deeper combe soils. Legume leys (clover and sainfoin) in
+  rotation, for nitrogen and for hay. Roots for the folded flock in the cold
+  season. Flax for linen. Apples in the sheltered combes. Seedlings are
+  raised under cover and planted out, as the page's picture shows. The
+  rotation is *"what the place supplies, cut properly"* (her design's line
+  on dress, applied to a field).
+- **Weather.** Mild and wet. Rain in every season, most in the cold half,
+  often and seldom violent. Wind on the high wold and shelter in the
+  combes. Frost on clear nights in the cold season, light, and hard enough to
+  matter to green stone, which is why stone is quarried in the warm half and
+  left to dry before the frosts. (Extends *"hard enough to build with once it
+  has dried"*; real oolite spalls if frost catches it wet.) Snow, storm and
+  drought are **not established**.
+- **Seasons.** A growing half and a cold wet half, four seasons in village
+  speech by the work: *lambing*, *shearing*, *harvest*, and *the back end*,
+  the wet time after harvest when the walls are mended. Whether tilt or
+  orbit makes them is **not established**.
+- **The year.** The shelf counts years, ages and returns by the carried
+  calendar, UCSD, as New London did when the founders left. It farms by the
+  shelf's own round. The ruled span (2826 to 2827, *"one round of the
+  shelf's year"*, with Anna 44 at its start and 45 at its close) means the
+  round is close to a standard year. How close is **left unsaid on
+  purpose**. Carried sheep and crops keep time by day length, so they follow
+  the round and not the calendar. **Chapters carry the UCSD year, a season
+  by its work, and a village. They carry no month name, no day of the month
+  and no count of days in a round.** *A year on* is said loosely, as people
+  say it.
+- **The day.** Its length is **left unsaid**. A chapter says *first light*,
+  *noon*, *dusk* and *after dark*, and never an hour by number. The
+  settlement's light is called *the sun*, as anybody's is.
+- **The night.** Whether there is a moon is **not established**, so no
+  chapter writes moonlight. The night sky holds the smudge
+  (`src/lore/the-honest-dark.md`), and E05 is the first chapter to look at
+  it.
+- **Gravity and air.** Close enough to Earth's that carried stock, carried
+  seed and unmodified people work in them, as the page's picture shows.
+  Nothing closer is said, and no chapter remarks on either.
+
+### Figures to check
+
+For Opus, by the 16 October 2026 rule. The husbandry and stone figures are
+Earth's, from memory, and want checking before a chapter leans on one.
+
+| Figure | Working | Source or status |
+| --- | --- | --- |
+| Window to the fourth hull's return, 23 years at most | 2735 − 2712 = 23 | `open-questions.md`; the crossing home shortens it by an unstated length |
+| Years on the ground in 2826, 91 to 114 | 2826 − 2735 = 91; 2826 − 2712 = 114 | 91 is a floor only if the founding was at the very end of the window; the true figure is above it |
+| Soil made by weathering since, 23 to 29 mm | 25.4 mm × 0.91 = 23.1; 25.4 mm × 1.14 = 29.0 | *An inch a century*, `the-thin-inheritance.md` |
+| Flock growth, about 1.42 a year | λ² = 0.95 λ + 0.75 × 0.95²; λ = (0.95 + √(0.9025 + 2.7075)) ÷ 2 = 1.425 | Assumed: 0.75 ewe lambs a ewe a year, first lambing at two, 5% yearly loss. Earth, typical |
+| Doubling time, about 2 years | ln 2 ÷ ln 1.425 = 1.96 | From the row above |
+| 100 ewes after 15 years, about 20,000 | 100 × 1.425¹⁵ = 20,300 | From the same; an order of magnitude, not a census |
+| Oldest shelf-grown tree in 2826, 114 years at most | 2826 − 2712 | From the window |
+| Enoch Garrowby's grandmother, born about 2708 to 2718 | 2768 − 2 × 30 = 2708; 2768 − 2 × 25 = 2718 | Enoch born 2768 (treatment); 25 to 30 years a generation (her design) |
+| Her age at the fourth hull's return, 17 to 27 | 2735 − 2718 = 17; 2735 − 2708 = 27 | So she may have walled the field before the carried survey was drawn or after it. S20E01 does not say which |
+| A stride | about 0.75 to 0.9 m | A walking pace of one step; S20E01 gives no figure |
+
+### Traps
+
+- **The second miracle.** A green English valley under open sky reads as a
+  compatible world. It is not one. No draft has a sheep cropping anything
+  that was not sown, a person eating anything that was not carried, or a
+  carried plant seeding itself on ground nobody made.
+- **The dawn chorus.** No birdsong at first light, no rook, no owl, no
+  skylark over the wold. No rabbit in the wall, no fox, no badger, no
+  hedgehog, no moth at a lamp, no nettle bank, no poppy in the barley. A
+  chapter does not say they are absent. It does not write them.
+- **The old oak.** No tree older than the settlement. No ancient hedge, no
+  veteran yew by a door, no beam *as old as the house* grown on the shelf.
+- **The plough team and the hay wain.** No horse, no ox, no cart drawn by
+  either. No painting of an English harvest in any decade.
+- **The herbal and the hedgerow jam.** Nobody gathers anything wild, because
+  nothing wild is theirs to eat.
+- **Hardship.** Thin soil is a fact of the place and not a want. Nobody is
+  short. The fold and the rotation are ordinary work.
+- **Explaining it.** No character says why there are no birds, what the
+  founders did to the ground, or what lies past the outermost wall. The
+  season's rule is silence (choice 12), and Tír na nÓg's file stays the
+  only open one.
+- **A clock or a calendar.** No hour by number, no month by name, no moon.
+- **The master's line.** *Rain on cut stone* is the fourth hull's and the
+  Archive's. A chapter may have rain and cut stone. It does not quote it or
+  wink at it.
+
+### Open
+
+Not dilemmas: each stands on its recommendation until a chapter needs it,
+and is listed so he can overrule it.
+
+1. **What lies beyond the outermost wall.** (a) **Recommended**
+   (`origin: recommendation`): unmade shelf, bare stone and mantle, which
+   the villages would call by some plain word such as *the bare*. No chapter
+   of Season 20 goes there or describes it, and S20E01 does not name it. It
+   is the Winterbourne answer. (b) A native cover on the rock, as on
+   Aethelrock, which would bring the heather-line question with it. (c)
+   Leave it unestablished and keep every chapter inside the walls. The
+   season as outlined needs none of the three.
+2. **Dogs.** Proposed above because a flock on open wold wants them. If he
+   would sooner the shelf had none, the flocks are folded by people and the
+   carried machines, and no chapter so far depends on it. S20E01 shows no
+   dog.
+
+### What a page would need
+
+Nothing, and nothing may. `src/lore/new-cotswolds.md` is *"not being
+extended"*, and no Archive page can hold a present it cannot see. If a hull
+ever returns, that is a canon move of his, and what the page takes from here
+is decided then.
 
 ---
 
