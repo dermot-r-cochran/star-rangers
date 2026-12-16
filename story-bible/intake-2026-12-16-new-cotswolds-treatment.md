@@ -32,6 +32,10 @@ Every choice in `new-cotswolds-season-treatment.md`, *Choices that are his*, is 
 - **The ecology row must not make the shelf naturally human-compatible.** Tír na nÓg is the only such world, and *"Every other surveyed world in Solar System record asks something of a human first"* (`src/lore/planets/tir-na-nog.md`). So the row says what the shelf asked of its founders. This extends the singular-exception rule (17 October 2026).
 - **Burdock is *it*.** A made mind with a character page takes a personal pronoun (Xenon's *he*), and equipment takes *it*. Burdock has no page. This extends existing usage.
 
+## Where it sits in the order (`origin: accepted`)
+
+**Order RULED 16 December 2026** (his *"All as recommended"*): *The Return Book* (New Cotswolds) keeps Season 20, *The Measure* becomes Season 21, and neither is drafted until Season 19 is finished. Not taken: *The Measure* first, with New Cotswolds as Season 21; New Cotswolds started alongside Season 19. The list he answered did not mention S20E01 *A Wall That Has Moved* (#2872), which he approved in its own session the same morning (*"Yes, merge it"*). So that chapter stands, and the wait is read as covering Season 20 from Episode 2 and all of Season 21 (that reading is Opus's, his to correct).
+
 ## Work owed
 
 1. Fable: the New Cotswolds row in `story-bible/ecology-design.md`, checked by Opus.

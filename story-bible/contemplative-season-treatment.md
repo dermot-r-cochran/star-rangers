@@ -212,6 +212,7 @@ Each has a recommendation, (a) unless said, put together for one answer before a
     (b) Fable names everyone.
 16. **A second contemplative season.**
     (a) **Recommended.** Decided after he has read this one. Any second season stands on its own, picks up nothing from this one's close, and gets its own treatment. *Reason:* his *"plan one season first"* and his clean-close direction.
+    **Decided 16 December 2026, after Season 18** (his *"All as recommended"*): hold, with nothing planned now. Not taken: commissioning a treatment. Two accepted seasons already wait behind Season 19.
     (b) Sketch it now.
 17. **The rung it is written at, and where it is carried.**
     (a) **Recommended.** Written at the general rung, ungated, so the default site carries it. At registration the thread is named in the filters of the contemplative editions (`fellowship`, `church-space`) and any other edition that wants it, but not the children's or young-adult editions. *Reason:* "a quiet register for every reader" is read as no gate on the season, not as a children's register, and the season's question is the contemplative tier's own (legacy, and what a life's attention was for).

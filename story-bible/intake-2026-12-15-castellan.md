@@ -163,12 +163,12 @@ Written from memory of the real literature, which the pages do not name (the Arc
 - **The theme is shown, not stated.** No page names truth or trust.
 - **A hero drops the bag:** each has a mistake of their own and its working-out.
 
-## Open for him
+## Open for him: both RULED 16 December 2026
 
 Neither is a genuine dilemma. Each stands on the recommendation unless he says otherwise.
 
-1. **What sets a world's hand.** (a) Left unknown, as drafted: the sky does not set it, and the record declines to call it chance. (b) The record says it is chance. (c) The record says the lean tilts the odds. **Recommended: (a).** Basis: eighteen systems cannot separate (b) from (c), and (a) hands the Tír na nÓg file no mechanism.
-2. **Where the two of them sit.** (a) The Institute, in a comparative chemistry unit, as drafted. (b) The Survey Corps' Xenobiology Office or the Science Corps, with ranks and uniforms. (c) A civil university, which the record would have to gain. **Recommended: (a).** Basis: the Institute already publishes its null results at length and drafts the Survey Corps' standards, and both facts carry the story.
+1. **What sets a world's hand.** (a) Left unknown, as drafted: the sky does not set it, and the record declines to call it chance. (b) The record says it is chance. (c) The record says the lean tilts the odds. **Recommended: (a).** Basis: eighteen systems cannot separate (b) from (c), and (a) hands the Tír na nÓg file no mechanism. **RULED 16 December 2026** (his *"All as recommended"*, `origin: accepted`): (a).
+2. **Where the two of them sit.** (a) The Institute, in a comparative chemistry unit, as drafted. (b) The Survey Corps' Xenobiology Office or the Science Corps, with ranks and uniforms. (c) A civil university, which the record would have to gain. **Recommended: (a).** Basis: the Institute already publishes its null results at length and drafts the Survey Corps' standards, and both facts carry the story. **RULED 16 December 2026** (his *"All as recommended"*, `origin: accepted`): (a).
 
 ## Owed
 
