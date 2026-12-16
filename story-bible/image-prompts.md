@@ -7325,3 +7325,57 @@ Round 2, if needed, appends:
 ```
 The first attempt left her face almost unchanged, so change it decisively. Redraw her face as the face of a fit, healthy woman of about fifty: smooth out the deep creases across the forehead and cheeks, keep only fine lines at the eyes, give the skin a warm, healthy, even colour. Keep the greying hair, the face shape and her level expression.
 ```
+
+## 2026-12-16 — Vitality, three more: Cormac, Fergus and Bréanainn to be re-made (Opus, cloud; generation owed on the desktop)
+
+A full-resolution check of the three portraits named earlier the same day as weathered but not failing. Under *Vitality reads at every age* all three fail: `cormac-dubhghlas.jpg` reads gaunt (hollow cheeks, sunken temples), `fergus-aonghas.jpg` reads hard-living (puffy under the eyes, flushed nose and cheeks), and `breanainn-o-se.jpg` reads run-down (blotchy red cheeks and nose, heavy bags). His word, verbatim: *"Yes, add all three to the issue"*.
+
+The method is the same as the section above: an edit of the filed frame, two takes each, round 2 only if round 1 barely moves the face, filed with `import-image.ps1 -MaxEdge 1200 -Finish 1 -Provenance generated`.
+
+### cormac-dubhghlas.jpg — edit
+
+```
+Edit this photograph. Change only the man's face and neck; keep everything else exactly as it is: the crop rows, the stone longhouse and its conduits, the fence posts, the small drone in the air, the misty hills and the sky, his charcoal-green coat and moss-and-brown tartan scarf, his stance and where he looks, the light, the framing, the camera position, the grain and the colour.
+
+He is a farmer and clan head in his early sixties, in a century where people stay healthy, fit and full of energy long into later life, and his clan grows the food for a whole world. Keep his identity: the same face shape, the same short grey hair, the same grey beard, the same calm, patient expression looking out over the field. Change how his health reads: a well-fed, solid, healthy man, not a gaunt one. Fill out his cheeks and temples so there are no hollows, soften the sharp cheekbones, give his skin good warm colour and an even tone, firm the neck, and make his eyes clear and bright. Keep the lines of a weathered outdoor face at the eyes and forehead.
+
+Not gaunt, not thin, not hollow-cheeked, no sunken temples, no sinewy neck, no tired or drawn look. Not young either. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively. Redraw his face as the face of a strong, well-fed man of sixty: fuller cheeks and temples with no hollows at all, a broader jaw under the beard, healthy colour. Keep the grey hair, the grey beard and his quiet expression.
+```
+
+### fergus-aonghas.jpg — edit
+
+```
+Edit this photograph. Change only the man's face; keep everything else exactly as it is: the granite rock, the composite-lined mine portal, the grey tracked hauler, the late sun, his slate-grey work coat and dark-red and grey tartan scarf, his folded arms, his broad solid build, the framing, the camera position, the grain and the colour.
+
+He is a miner and clan head in his fifties, in a century where people stay healthy, fit and full of energy, and his work is hard on the body. Keep his identity: the same broad face, the same close-cropped greying hair, the same short greying beard, the same level, formidable expression. Change how his health reads: a tough, vigorous, healthy man, not a hard-living one. Remove the puffiness and bags under his eyes, take the flush out of his nose and cheeks and give his skin an even, healthy weathered colour, and make his eyes clear and bright. Keep his weight, his strength and the lines of an outdoor face.
+
+No puffy eyes, no bags, no red or flushed nose, no flushed or blotchy cheeks, no broken veins, no bloated look, no tired look. Not thin and not young. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively. Redraw the skin around his eyes as firm with no swelling, and give his nose and cheeks the same even, healthy outdoor colour as his forehead. Keep his build, his beard and his level look.
+```
+
+### breanainn-o-se.jpg — edit
+
+```
+Edit this photograph. Change only the man's face; keep everything else exactly as it is: the stone sea wall, the dark rocks, the low dock with its few lights, the calm water and the pale dusk sky, his long dark coat and scarf, his hands in his pockets, the way he looks out to the side, the framing, the camera position, the grain and the colour.
+
+He is a chaplain in his late fifties, in a century where people stay healthy, fit and full of energy long into later life. Keep his identity: the same broad face, the same heavy brows, the same cropped grey hair and short grey beard, the same steady, thoughtful expression. Change how his health reads: weathered by sea wind but in good health. Take away the blotchy red patches on his cheeks and nose and give his skin an even, healthy colour; remove the heavy bags under his eyes; make his eyes clear. Keep the lines of a lived face.
+
+No blotchy or red patches, no broken veins, no red nose, no heavy bags under the eyes, no drawn or tired look. Not young either. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively. Even out the colour across his whole face so the cheeks and nose match the forehead, and firm the skin under his eyes. Keep his grey hair, beard, brows and expression.
+```
