@@ -1,0 +1,3 @@
+### Added
+
+- ***Coldharbour* (S20E03C01)** (`src/seasons/s20/e03/`, `src/seasons/s20/index.md`; 2026-12-16, drafted by Fable at his *"Have Fable draft Episode 3, Coldharbour"*). `origin: accepted`: the outline's third row in `story-bible/new-cotswolds-season-treatment.md`, his *"Yes, all twelve"* (the alternatives are kept there). The chapter's detail is `origin: extension` of that row, of Anna Holloway's approved design and of the New Cotswolds row in `ecology-design.md`: the shelter and its lamp niche, Mercy Tarrant, the storekeeper Damaris Fenn, linseed lamp oil, and the bench making no order as to the light. Nothing in it answers the light. No Archive page changes and nobody in it has a page.
