@@ -74,3 +74,19 @@ S20E04, *Carried*, was drafted by Fable from the ruled E04 row. Opus reviewed it
 > Yes, merge it
 
 Merged 16 December 2026.
+
+## Addendum, same day: S20E05 approved (`origin: accepted`)
+
+S20E05, *The Marker*, was drafted by Fable from the ruled E05 row and reviewed by Opus, who checked its figures (2826 − 2771 = 55; 91 + 4 = 95). It was held so that he could see it first (#2882). He was shown four passages verbatim (the opening, Edith's memory, Anna's entry and the close), a summary, and the extensions that stand on the recommendation: the common called the Landing and its agreement of 2771; the stone, cut at Sheercombe and set in the fourth hull's year; the custom of the smallest child's hand on it; three who crossed still living; a yellow dog off the hull; Nell, with no page; and Edith's "street that went up at its far end". He was also shown the one choice settled on the recommendation: Anna says her leading questions aloud at the bench, (a). The alternative, keeping only the struck lines so that E07 is the first time she says it aloud, (b), was named and not taken. Asked *"Shall I merge Episode 5?"*, he answered, verbatim:
+
+> Yes, merge it
+
+Merged 16 December 2026.
+
+## Addendum, same day: Season 20 waits on Season 19 (`origin: his`)
+
+While E05 was being drafted, he directed the order of the work, verbatim:
+
+> after that wait for Season 19 to be completed before continuing with Season 20 and later
+
+So, after S20E05, no further chapter of Season 20 is drafted, and nothing of any later season, until Season 19 (*The Far Edge*) is complete. Season 19 still owes E05, E06 and E07, the finale, in two chapters. The order binds drafting. It changes no canon and no outline. E06 and E07 of Season 20 stay as ruled, waiting.
