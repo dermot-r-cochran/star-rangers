@@ -7287,3 +7287,41 @@ Then:
 Then:
 
 > Edit the first photograph, using the second as the reference for the machine. In the first photograph remove the grey machine, the two black clamp blocks at its ends and the pale box floating at its right. In their place, in the middle and right of the frame, put the machine from the second photograph, exactly in its form: a low rounded slab of matte mid-grey composite on four broad round flat pads, one plain upright grey post with a narrow dark slot facing left, one small white lamp, and two flat arms reaching straight out level in front of its left end like the tines of a lifting fork, with one squared pale grey box with a single seam and a small dull bronze seal resting squarely on them, carried just clear of the floor. The machine is walking toward the left, after the man, carrying the box in front of it; one of its pads is just lifted from the floor. It is at the same scale as before, its body about as high as the man's belt, and lit by the hall's own light, with a soft shadow under it. There is a clear gap of three paces of empty floor between the man and the box. Keep the man in the rust-coloured work clothes walking ahead with his back to us, the woman in teal writing at her bench by the dark measuring bed in the distance, the row of pale crates along the wall, the terracotta floor, the sea-green walls and ribs, and the viewpoint. On the measuring bed there is one thick coil spring of bright steel; nothing is lying on the bed. The light in the hall is a little lowered, as at the end of a shift, soft and even, with plain roof and no bright light panels. No black blocks, no cradle, no wheels, no text. Real photograph, fine grain, muted natural colour.
+
+## 2026-12-16 — Vitality: Sorcha and Lorien to be re-made (Opus, cloud; generation owed on the desktop)
+
+Dermot was asked whether the human portraits look healthy enough for the 29th century. A contact-sheet review of the 115 human portraits with finished pictures found most passing *Age reads healthy*, and two that read worn rather than healthy: `sorcha.jpg` (slumped, tired eyes) and `lorien-the-wanderer.jpg` (leathery, deeply lined). Fergus Aonghas, Breanainn Ó Sé and Cormac Dubhghlas were named as weathered but not failing, and are not re-made. His word, verbatim: *"Re-make Sorcha and Lorien, and add the vitality line"* (now *Vitality reads at every age* in `images.md`).
+
+Both are **edits of the filed frame** on the 30 November method, changing only the person, so the settings stay as they were won: `node scripts/image-edit.js --prompt <file> --out image-out/<name> src/images/characters/<name>.jpg`, two takes, then `import-image.ps1 -MaxEdge 1200 -Finish 1 -Provenance generated` (the filed frames are generated, not his photographs). If round 1 leaves the face almost unchanged, as it did on 30 November, run round 2 with its extra paragraph appended. Update each page's `image_alt` from the filed frame if what it shows changes.
+
+### sorcha.jpg — edit
+
+```
+Edit this photograph. Change only the woman; keep everything else exactly as it is: the stone room and its walls, the blanketed figure and the heavy wool blanket, the candlelight and its direction, the framing, the camera position, the grain and the colour.
+
+She is a healer in a century where people stay healthy, fit and full of energy long into later life. Keep her identity: the same face shape, the same long silver-fair hair tied back, the same undyed homespun clothes, the same worn leather satchel at her hip, the same hand resting flat on the blanket, her eyes on the patient and not on the viewer. Change how she reads: a strong, healthy woman absorbed in careful work, not an exhausted one. Her back is straighter and her shoulders square, kneeling upright and close rather than slumped over the bed. Her face keeps the lines of a lived, weathered face, but with good warm colour in the skin, firm cheeks, a strong neck, clear bright eyes with no bags or shadows under them, and steady, capable hands. Her expression is calm, intent and listening; whatever the work costs her shows only in how completely she attends, never as tiredness.
+
+Not frail, not gaunt, not thin, no slump, no stoop, no hollow cheeks, no sunken or red-rimmed eyes, no drawn, grey, exhausted or sad look. Not young either. Photographed, not rendered: real skin with pores and fine lines, real wool; no airbrushing, no smoothing, no make-up, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face and posture almost unchanged, so change them decisively. Raise her head and straighten her back so she kneels upright; redraw her face as a healthy face with good colour and firm skin, far fewer deep lines, no shadows under the eyes and no downturn of tiredness at the mouth. Keep the silver-fair hair, the face shape and her quiet, intent expression.
+```
+
+### lorien-the-wanderer.jpg — edit
+
+```
+Edit this photograph. Change only the woman; keep everything else exactly as it is: the compact ship's cabin, the flush locker doors, the small viewport onto stars, the light, the framing, the camera position, the grain and the colour.
+
+She is a long-range freelance captain in a century where people stay healthy, fit and full of energy long into later life. Keep her identity: the same face shape and features, the same short greying hair, the same worn brown leather flight jacket and the top under it, the same stance and her level, self-reliant look. Change how her skin and health read: weathered by years of travel but in vigorous good health, not hard-worn. Keep a few lines at the eyes and the forehead, but remove the deep creases and the leathery texture; give her skin good colour and an even, healthy tone, firm cheeks and a firm jaw, clear bright eyes, and the upright, energetic bearing of someone fit enough to fly alone for months.
+
+Not leathery, not deeply creased, not gaunt, not drawn, no hollow cheeks, no tired eyes, no sunburn or weather damage. Not young either: she is plainly a woman of middle years with greying hair. Photographed, not rendered: real skin with pores and fine lines, real leather; no airbrushing, no smoothing, no make-up, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face almost unchanged, so change it decisively. Redraw her face as the face of a fit, healthy woman of about fifty: smooth out the deep creases across the forehead and cheeks, keep only fine lines at the eyes, give the skin a warm, healthy, even colour. Keep the greying hair, the face shape and her level expression.
+```
