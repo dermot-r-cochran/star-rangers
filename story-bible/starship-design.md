@@ -913,6 +913,17 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     ruled already (H1 (a)), are first stated there. Not on any page yet: the
     rule of four hands, the eight-hour hand's day, and the totals of the
     margin.
+  - On the page in S19E05C01 (drafted 16 December 2026 and held for his
+    ruling; canon when it lands, and not shown to him yet): that the leg's
+    stores come down from the spine by the week, that the assayer weighs each
+    week's canisters on the balance of his bench, and that every canister
+    weighed so far holds more than the 1.6 kg ration and none holds exactly
+    2 kg. No figure in grams is given. The inbound day counts it uses (the
+    fiftieth to the fifty-third days of the leg home, days 520 to 523 of the
+    run) are worked from this sheet's table
+    (`intake-2026-12-16-s19e05.md`). Five of the seven episodes are then on
+    the page. Still on no page: the rule of four hands, the eight-hour hand's
+    day, and the totals of the margin.
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.
