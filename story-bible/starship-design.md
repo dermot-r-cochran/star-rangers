@@ -924,6 +924,25 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     (`intake-2026-12-16-s19e05.md`). Five of the seven episodes are now on
     the page. Still on no page: the rule of four hands, the eight-hour hand's
     day, and the totals of the margin.
+  - On the page in S19E06C01 (ruled 16 December 2026, (a) on all
+    thirteen choices, #2887): turnover as this sheet has
+    it. The drive goes down; the one rotor is braked to rest by steam jets at
+    its houses in a quarter of an hour; the hull is swung on its jets in
+    twenty minutes, with ten minutes of checks; the rotor is spun up in a
+    quarter of an hour and the drive comes up. The company sits belted at the
+    table, the watch is kept there, and nobody speaks. A leg is begun so that
+    this falls at the end of an evening meal, and the convoy turns together.
+    No figure of the rotor and no tonnage is given. Chosen for the chapter,
+    beyond this sheet (`intake-2026-12-16-s19e06.md`, with the arithmetic):
+    a steady push from the jets, so that weight goes as the square of the
+    turn rate (half gone 4.4 minutes into the braking, and 56% of it back in
+    the last five minutes of the spin-up); a belt and a floor catch at each
+    chair; the jets heard in the floor; each hull calling its turnover; and
+    the senior pilot flying it from her chair whoever has the watch. Turnover
+    is day 710, the two hundred and fortieth of the leg home, day 55 of 2840.
+    Six of the seven episodes are now on the page. Still on no page: the
+    rule of four hands, the eight-hour hand's day, and the totals of the
+    margin.
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.

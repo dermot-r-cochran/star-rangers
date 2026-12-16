@@ -31,6 +31,9 @@ permalink: /seasons/s19/
 <p class="page-intro">
   Episode 5 opens on a thing on a wall, on the fiftieth day of the leg home. The reader has put a leaf up in the common berth: who has told at the table after the evening meal, for how long, and who has not yet. The company reads it and thanks her. For three evenings nobody begins one, and on the third the senior pilot asks the reader what she would like to do.
 </p>
+<p class="page-intro">
+  Episode 6 opens on the hull itself, at turnover, in the late winter of 2840. At the end of the evening meal on the two hundred and fortieth day of the leg home the drive goes down, the rotor is stopped and the hull is swung end for end. For the hour that takes, the company sits belted at the table and nobody speaks. When the weight is back and the berth has broken up, the senior pilot tells the reader what her question was, and what an estimate is. The reader answers with a count, and says what a count is for in her own hull. Then she asks the pilot for a figure.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (19 | threadForSeason).id }}/">{{ (19 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "19" %}
