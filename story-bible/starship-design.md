@@ -846,6 +846,224 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
   15. The hold: 7,150 t of ice at 917 kg/m³ is 7,800 m³, and a round frame
       16 m across and 40 m long holds 8,040 m³.
 
+### J. A long-range survey vessel, its landing craft and its field javelin (*The Measure*, Lentane, 2842 UCSD)
+
+Added 16 December 2026 for Season 21 (`first-contact-season-treatment.md`,
+*Design and figures owed before E01*), on Dermot's word of that day, verbatim
+*"Yes, design now"*. The design is Fable's and every point of it is
+`origin: extension`. **Nothing here is ruled.** Six choices from this sheet
+and from `contact-design.md`, section 6, are put to him in
+`intake-2026-12-16-measure-design.md`, and the points they touch are marked
+*choice N* below. **No figure here has been checked by Opus.** Each is marked
+*canon* (a page states it), *derived* (it follows from the pages or from
+physics, with the working in the intake's tables), *assumed* (a value the
+record does not fix, taken so that the arithmetic can run) or *chosen*.
+Nothing here is canon until a chapter carries it. No name is coined: the
+vessel is *the vessel* until the drafts name it.
+
+- **What the published record holds, and all of it** (canon,
+  `src/lore/ascent-javelins.md`; searched on `origin/main`, 16 December 2026).
+  No chapter names a javelin or a landing craft. That page, with a line
+  each on Titan's and Ligeia's pages, is what the record holds. A javelin *"rides a launch cradle to near-vertical, fires a hard
+  boost"* and passes through *"ballistic boost off the cradle, air-breathing
+  aerodynamic climb through the middle atmosphere, and closed-cycle rocket
+  flight for orbital insertion"*. A landing craft comes down *"as an unpowered
+  glide with terminal powered braking onto the runway"*. *"The two are never
+  the same vehicle, though each can carry the other"*. *"A pilot holds one or
+  the other far more often than both."* The crew is *"a pilot and a co-pilot"*
+  who *"certify the craft, watch the climb and take over if anything departs
+  from it"*. A port needs *"propellant made and stored on site, certified
+  crews, and launches held for weather"*, and *"no javelin ascends through
+  weather its certification excludes"*. Titan's page gives the light-world
+  case in words only: *"a short, cheap climb"*. Of survey vessels the pages
+  say only that they exist, fold and descend to worlds (`tsittak.md`,
+  `ollune.md`, `elsha-rootkin.md`). The seed is *"the made mind of a
+  long-range survey vessel"* (`intake-2026-12-08-character-seeds-corps.md`).
+- **Purpose** (derived from the treatment). A Survey Corps hull that carries
+  one contact party along one drift route, keeps a parking orbit for a
+  season, and folds home inside the route certificate's interval. It is
+  unarmed, as Ranger hulls on the record are (`kalypsis-dawn.md`).
+- **Complement** (*choice 3*; principle 11). Recommended: **four people and
+  the made mind**. All four go down, and the hull keeps its orbit under
+  Quillon for the season. Keeping a parked hull is machine-work. The
+  people-work is on the ground, and the treatment puts the vessel on the page
+  *"only as Quillon's voice"*. It rests on one thing this sheet could not
+  check: whether the record's made-mind lore lets a mind keep a hull with
+  nobody aboard. The pages read for this neither allow nor refuse it.
+- **The hull** (derived from principles 2, 7, 8, 13 and 14; the figures
+  *chosen* and his to change). A spine about 150 m long. Forward, a docking
+  collar and one cargo lock that takes the javelin. Then **one rotor of two
+  arms**, as sheet I has, with a house on each arm: floors **40 m from the
+  axis at 3.7 rpm for 0.61 g** (40 × 3.7² / 895), which is Lentane's weight,
+  so that the party arrives already walking in it. A survey vessel points
+  instruments, so the rotor is braked to rest while it surveys from orbit, as
+  the Line brakes its rotor at turnover. Then the scaffold generator, the
+  radiators (the largest surfaces) and the drive aft. The vessel has no
+  bridge: the watch is a person with a slate. The surface is dull, unmarked
+  and unlit, with no window band.
+- **Where it waits** (derived; the altitude *chosen*). A parking orbit
+  **350 km** up: 4,954 m/s, once round in 103 minutes. Lentane's air thins
+  more slowly with height than Earth's (a scale height of 12 to 14 km against
+  7 to 8, at the assumed temperature and mix), so it reaches the thinness of
+  Earth's 100 km at about 165 km and of Earth's 200 km at about 240 km. A
+  hull at 350 km is clear of it. An orbit that keeps station over one place
+  would be 28,300 km up, and it serves a camp only at a low latitude. The
+  camp's latitude is not given, so how Quillon's voice reaches the camp
+  between passes is left to the drafts and no relay is designed here.
+- **The landing craft** (derived; masses *chosen*). A folding glider: a
+  keel frame, a heat shield, wings that fold, and braking engines. It carries
+  the javelin mated along its back, with the camp's kit in the javelin's own
+  bay. Lentane has no runway, so the page's *terminal powered braking* does
+  more of the work here: the craft glides, flares and brakes to a stand on
+  skids on open rock. In Lentane's air the same wing must fly about 1.4 times
+  as fast as on Earth to carry the same mass (√(0.596 / 0.30); the design's
+  own figure). Folded, it goes up in the javelin's bay as cargo. It lands
+  **about 27 t**: itself 5.0, the javelin dry 9.0, hydrogen 6.5, the camp
+  4.6, the party 0.4, and about a twentieth more as braking propellant
+  (150 m/s of braking at an exhaust speed of 3 km/s).
+- **The field javelin** (derived; masses and lengths *chosen*). One winged
+  body about **30 m** long and 3.4 m across: flight deck forward for a pilot
+  and a co-pilot, a bay of about 55 m³, an oxygen tank of 32 m³, a hydrogen
+  tank of 86 m³, intakes under the body, nozzles at the tail. It burns
+  hydrogen in oxygen, so its exhaust is water. Sheet F's javelin is a
+  passenger craft of 40 to 60 m at a port, and this one is the smallest that
+  closes the loop below.
+- **The carried cradle** (derived, and it departs from sheet F). Sheet F
+  says the cradle *"is a ground rail frame that stays behind"*. That is a
+  port's cradle. On Lentane the treatment has *"Nothing of the party's
+  stays"*, and Nakagawa's doctrine is *"nothing on the surface that the
+  planet would keep"* (`nakagawa.md`). So a field javelin carries its cradle:
+  a frame hinged under the body that sets its feet on the rock and raises the
+  craft to near-vertical. The craft is thrown off the rock on it, and the
+  frame folds into the body in the first seconds of the climb, as an
+  undercarriage does. The published sentence holds as written: the craft
+  *"rides a launch cradle to near-vertical, fires a hard boost"*. One
+  consequence is stated and not smoothed over: the boost heats the rock under
+  the cradle and may flake it. It leaves no soot, since the exhaust is steam.
+  Whether a flaked rock is a thing left is Nakagawa's to enter, as the row of
+  stones was on Fliade.
+- **The mass loop** (*chosen* masses; the sums *derived*). What the landing
+  craft brings down, the javelin takes up, less what was eaten and breathed.
+
+  | Carried to orbit by the javelin | t |
+  |---|---|
+  | The javelin, dry, with its cradle | 9.0 |
+  | The landing craft, folded | 5.0 |
+  | The camp: field core 1.5 (*assumed*), air plant 0.8, shelter 0.5, instruments and masts 0.5, the rest 0.7 | 4.0 |
+  | Four people and what they wear | 0.4 |
+  | Propellant in hand at the orbit | 0.6 |
+  | **Mass at the parking orbit** | **19.0** |
+
+  The camp is 4.6 t going down and 4.0 t going up. The difference is the
+  food: four people for 75 standard days at 2.0 kg a day is 600 kg.
+- **The climb on Lentane** (derived; the losses *assumed*).
+
+  | | Lentane | Earth, for comparison |
+  |---|---|---|
+  | Surface gravity | 5.84 m/s² | 9.81 m/s² |
+  | Parking orbit, altitude and speed | 350 km, 4,954 m/s | 200 km, 7,788 m/s |
+  | Speed the climb must supply, no losses | 5,330 m/s | 8,031 m/s |
+  | Gravity and drag losses (*assumed*) | about 970 m/s | about 1,370 m/s |
+  | **Total** | **about 6,300 m/s** | about 9,400 m/s |
+  | Mass ratio, rocket all the way, exhaust at 4,400 m/s | e^(6,300/4,400) = **4.19** | e^(9,400/4,400) = 8.47 |
+  | Mass ratio with an air-breathing climb worth 1,350 m/s | **3.25** | 6.58 |
+
+  The air-breathing figure takes 1,350 m/s of the climb at an effective
+  exhaust speed of 24,500 m/s (*assumed*, from real air-breathing engines).
+  At 3.25 the javelin leaves the rock at **61.8 t**: 19.0 t and **42.8 t of
+  propellant**, of which 36.7 t is oxygen and 6.1 t hydrogen at six to one.
+- **Does an air-breathing climb work there?** (derived). **Yes, and the
+  javelin does not need it.** Lentane's air at the ground holds 0.09
+  atmospheres of oxygen. That is 43% of the oxygen in Earth's sea-level air,
+  as much as Earth's air holds at about 6,600 m, and air-breathing engines
+  work on Earth far above that. The air also thins more slowly, so the
+  breathable corridor is deeper: oxygen as thin as Earth's at 25 km is found
+  at about 32 km. With oxygen three tenths of the air, each kilogram
+  swallowed carries more oxygen and less ballast than Earth's. So the middle
+  regime works. But a rocket alone reaches orbit here at a mass ratio of
+  4.19, which a single body can build, where Earth asks 8.47, which is why a
+  standard javelin breathes air at all. The middle regime saves about three
+  tenths of the propellant (42.8 t against 60.5 t). On Lentane that is
+  17.7 t less oxygen to make. The rest of Lentane's air and its temperature
+  are not established, so these are good to a few tenths, as the design says
+  of its own flight figures.
+- **The throw, in time** (derived by proportion from the page; the takeover
+  speed *chosen*). The page gives the standard climb as *"ninety seconds of
+  being sat on by the planet, eleven minutes of steep climbing flight"*, and
+  says a rail's sled leaves the track *"at a little under the speed of
+  sound"*, replacing the boost. So the boost is taken as ending at about
+  300 m/s. On Earth that is a mean gain of 3.3 m/s² over ninety seconds, felt
+  as 13.1 m/s², a third more than a person's weight. The same push on Lentane
+  gains 7.3 m/s² and ends in **about forty seconds**, 6 km up. The climb that
+  follows, at the standard javelin's mean gain, takes **about seven
+  minutes**. The thrust is about 810 kN on a craft that weighs 360 kN there.
+  This is Titan's *"short, cheap climb"* in figures, and it leaves the page's
+  ninety seconds and eleven minutes as the Earth-gravity case they describe.
+- **What a port needs, answered for open rock** (derived from the rail
+  paragraph's list).
+  1. *Propellant made and stored on site* (*choice 5*). Recommended: the
+     javelin comes down dry of oxygen and carries its hydrogen. An air plant
+     at the cradle takes oxygen from Lentane's own air, where it is three
+     tenths of every breath, and fills the javelin's tank over about fifty
+     standard days: 734 kg a day, about 46 kW at 1.5 kWh a kilogram
+     (*assumed*). The same plant makes the shelter's air and fills the masks'
+     bottles (`contact-design.md`, section 6). It is why the landing craft
+     sets down 27 t and not 65 t.
+  2. *Power.* About 60 kW, day and night. It cannot be taken as sunlight,
+     because nothing of the star is ruled. The fusion-ceiling page shows *"a
+     plain grey fusion core box"* at a young settlement and speaks of
+     *"imported cores"*. A field core of that kind, in a small size, is
+     taken here at 1.5 t. **No page gives a core's size or mass, so this is
+     the least supported figure on the sheet.**
+  3. *Certified crews* (*choice 4*). Three flight seats and four people. The
+     track is the record's own: Karla Wender flew a fold as a Senior *"on the
+     piloting and navigation track"* (S01E00C09). Recommended: **Vantry holds
+     the ascent rating and is the javelin's pilot**, which is why its checks
+     are hers. **Nakagawa holds the descent rating and flew the party down**,
+     a survey lead's rating for unprepared ground, by someone who *"reads the
+     ground"* (`nakagawa.md`). Each sits second to the other: Vantry beside
+     Nakagawa going down, Nakagawa as the javelin's co-pilot going up, on a
+     second-seat endorsement that is less than the rating. The endorsement is
+     new. It puts the two viewpoints of E01 and of E07C02 on the flight deck
+     both times.
+  4. *Launches held for weather.* A field javelin is held for the weather its
+     certificate excludes, like any other. The six days Vantry keeps between
+     the last fold and the certificate's day are where a hold would come
+     from, so the *"days in hand"* have a published reason to exist. The
+     season never draws on them.
+- **The erect check, and how often the cradle is raised** (the requirement
+  and the custom both *chosen*; the second lines of E03, E04 and E05 rest on
+  them). A javelin lying on open rock is held ready to fly only while its
+  pilot has raised it on its cradle, held it, and passed it standing: the
+  load path through the cradle, the engines' swing, and the alignment of its
+  guidance to the turning of the world, which takes hours and is done
+  upright. Between checks it lies flat, because the open rock at a stand's
+  break is where steady wind begins (`species-design.md`, *The world*,
+  point 12), and because a thing lying low is the lighter presence.
+  - *The certificate's requirement:* an erect check within the **240 hours**
+    before a flight, and on the day of the flight.
+  - *Vantry's own interval:* **120 hours**, half of what is asked. A hundred
+    and twenty hours is four of Lentane's days, so the cradle rises on ground
+    days 4, 8, 12 and every fourth day to 40: ten times.
+  - *A check takes most of the light:* raised in the morning, held for
+    about six hours, lowered before dusk. Nothing is fired.
+  - *After E05* she keeps the certificate's interval and no more: ground day
+    48, then the raising for the saying on day 55 (E07C01), which counts,
+    then the day of the throw. The custom was hers and so was the cost,
+    which is her half of *"the rate is partly the party's"*.
+- **Where the cradle stands** (derived; the limit *chosen*). **Not at the
+  camp.** The treatment says the javelin *"lies on its cradle at the camp"*.
+  It cannot, read literally: the way ends forty paces from the camp, and
+  E07C02 puts one of the people at the nearest pole when the javelin goes.
+  The cradle stands **2.0 km** behind the shelter, away from the stand.
+  `contact-design.md`, section 6, has the three distances and the table.
+- **What is lit** (principle 5; real physics). Nothing on the hull, the
+  craft or the cradle. At the throw, the plume and the steam it raises.
+- **What this sheet keeps shut.** The star, the orbit, the year, any moon,
+  and where the fold's far staging site lies. The passage between that site
+  and Lentane is given as a count of days and as nothing else
+  (`intake-2026-12-16-measure-design.md`, *The certificate and the dates*).
+
 ---
 
 ## How a prompt uses this
@@ -979,5 +1197,14 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.
+- The survey vessel, its landing craft and its field javelin (J). **Nothing
+  on the sheet is ruled, and no figure on it is checked.** Three choices are
+  his, in `intake-2026-12-16-measure-design.md`: the complement (four people
+  and the made mind, the hull kept by the mind alone), the flight seats
+  (Vantry up, Nakagawa down, each second to the other on an endorsement that
+  is new), and the oxidiser (made from Lentane's air, or landed). Chosen and
+  his to amend: every mass, the 350 km orbit, the rotor's figures, the
+  120-hour and 240-hour check intervals, and the field core's 1.5 t, which no
+  page supports.
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)
   once he has ruled on the open items; until then they are planning.
