@@ -119,3 +119,39 @@ None of these is put to him now. Each is design.
 - Whether New Cotswolds takes a seat on the Oversight Council, and how many.
 - What the shelf is like by then, and who of it the second cycle knows.
 
+## Addendum, 16 December 2026: the Kingdom of the Five Islands
+
+### His words (`origin: his`)
+
+> The Kingdom of the Five Islands does not formally join The Community but accepts the Star Rangers
+
+Given in the same cloud session as the New Cotswolds addendum above, minutes after it.
+
+### What it settles
+
+1. **The Kingdom never becomes a formal member of the Community.** It stays outside it, as it stands outside all four polities in 2826.
+2. **It accepts the Star Rangers.** The Corps may serve there.
+
+### Measured against the record
+
+- **In 2826 it answers to no polity.** *"The world itself has no charter, no Union membership, and no Solar System designation"*, and *"Some isolated settlements answer to none of them, such as the Kingdom of the Five Islands and Quern"* (`src/lore/planets/kingdom-of-the-five-islands.md`; `src/lore/civilisation-comparison.md`). Staying outside the Community continues that.
+- **In 2826 it has accepted only one Survey Corps delegation.** *"The Kingdom's court has granted the Survey Corps a single standing delegation on Vellamar and nothing beyond it. No trade agreement, defence understanding, or even a settled translation protocol yet exists"* (the Kingdom's page). His *"accepts the Star Rangers"* is therefore a later and wider acceptance than the delegation, and the 2826 page stays true as it stands.
+- **It fits his words of 15 December:** *"Some isolated colonies are like microstates within the European Union, not formally part of the Alliance but informally under its protection"*. The Kingdom is the first such outsider he has named.
+- **No published page is contradicted**, and no singular exception is touched.
+
+### Settled by precedent (`origin: extension`)
+
+- **When.** The sentence belongs with the Community, which is in place by the Fifth Millennium, so the acceptance is read as holding by then. Nothing changes in the record's present: in 2826 the Kingdom has the one delegation and nothing more. This follows the context of his words, and is his to correct.
+- **What *accepts the Star Rangers* means.** The Corps serves there on the Kingdom's terms, by its consent, as it serves everywhere: survey, safety, rescue and the like. It never comes as anyone's force. No Ranger branch is military, and the Frontier Corps polices only where a world has no law of its own, which the Kingdom has (CLAUDE.md, *No branch of the Star Rangers is military*). Rangers there are in uniform on duty (the uniform rule).
+- **Accepting the Corps is not joining the Community through it.** The Corps belongs to no polity, and its neutrality is unconditional (`src/lore/the-oversight-council.md`, read above). So the Kingdom can accept the Corps and stay outside the Community without contradiction.
+- **The Crown, the Common Council, the Old Houses and the Abbeylands keep their places.** Nothing in the ruling changes how the Kingdom governs itself.
+
+### Open, until a chapter needs it
+
+None of these is put to him now.
+
+- Whether the Kingdom is also *informally under the Community's protection*, as his 15 December microstates are. He said only that it accepts the Rangers.
+- When the acceptance comes, and how far it reaches past the 2826 delegation (which corps, which islands, whether the Abbeylands consent separately).
+- Whether the Kingdom has any voice on the Oversight Council.
+- Why it stays out of the Community. The reason is the Kingdom's to give, in a chapter.
+
