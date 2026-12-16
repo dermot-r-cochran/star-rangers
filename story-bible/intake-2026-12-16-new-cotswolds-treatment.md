@@ -41,3 +41,12 @@ Every choice in `new-cotswolds-season-treatment.md`, *Choices that are his*, is 
 1. Fable: the New Cotswolds row in `story-bible/ecology-design.md`, checked by Opus.
 2. Fable: S20E01, *A Wall That Has Moved*, drafted from the outline's first row. It is reviewed by Opus and shown to him before it merges, as S19E01 was.
 3. With E01: register `new-cotswolds` and Season 20 in `lib/storyline-threads.js`.
+
+## Addendum, same day: S20E01 approved (`origin: accepted`)
+
+S20E01, *A Wall That Has Moved*, was drafted by Fable with the New Cotswolds row in `ecology-design.md`, reviewed by Opus, and held so that he could see it first (#2872). He was shown four passages verbatim: the opening, Anna's choice to let the footing lie, the finding, and Thirza's close. He was also shown a summary, the ecology row, and the two items standing on the recommendation: bare shelf beyond the outermost wall, and working dogs. Asked *"Shall I merge Episode 1 once CI passes?"*, he answered, verbatim:
+
+> Yes, merge it
+
+Merged 16 December 2026. Work items 1 to 3 above are done. The two items on the recommendation stand, and are his to overrule.
+
