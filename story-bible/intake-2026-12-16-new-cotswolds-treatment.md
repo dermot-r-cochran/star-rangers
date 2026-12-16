@@ -50,3 +50,11 @@ S20E01, *A Wall That Has Moved*, was drafted by Fable with the New Cotswolds row
 
 Merged 16 December 2026. Work items 1 to 3 above are done. The two items on the recommendation stand, and are his to overrule.
 
+## Addendum, same day: S20E02 approved (`origin: accepted`)
+
+S20E02, *Kin at Home*, was drafted by Fable from the ruled E02 row, reviewed by Opus, and held so that he could see it first (#2876). He was shown four passages verbatim: the will's opening, its gift over *"to my sister's line at home"*, Thirza at the hull copy, and the close. He was also shown a summary and Fable's one choice: the villages call the Milky Way *home*, with the alternative of leaving it unnamed. Asked *"Shall I merge Episode 2 once CI passes?"*, he answered, verbatim:
+
+> Yes, merge it
+
+Merged 16 December 2026. *Home* for the Milky Way stands, and is his to overrule.
+
