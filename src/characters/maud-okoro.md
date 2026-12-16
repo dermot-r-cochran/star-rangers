@@ -6,9 +6,8 @@ role: "Dock hand, Eden Space Habitat transfer dock, at the fourth place from the
 status: Active
 tags: [human, eden, resident, undercover-pets.com, season-2]
 description: "A dock hand on Eden's transfer dock who had worked the loading chain for twenty-three years, nine of them at the fourth place from the ramp, and who in the late summer of 2837 handed a galley tin back down the chain because it was not on the list."
-image: "chapters/s02e13c01.jpg"
-image_alt: "Close on four working hands in front of plain grey sealed freight crates on a pale dock deck: two hands in grey-green sleeves pass a small cup into two bare-armed hands, one wrist bound in a cloth brace. A cloth is tied over the cup with string, a young strawberry plant with three leaves stands up through it, and a folded strip of blank paper is tucked under the string. Another arm steadies a crate at the edge; a long freight pod rests under the dock's pale ribs."
-image_caption: "The loading chain at Eden's transfer dock, from Not Carried"
+image: "maud-okoro.jpg"
+image_alt: "Maud Okoro, a sturdy woman with freckled light-tan skin and short copper-brown coiled hair greying at the temple, in a high-collared rust-brown work tunic with a cloth brace on one wrist. She holds a small plain metal tin in both hands and looks up past the camera, lips parted and brow drawn, as if about to ask something. Behind her are stacked grey freight crates and the pale curved ribs of a wide, empty dock."
 ---
 
 Maud Okoro works the loading chain on [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/)'s transfer dock. By the late summer of 2837 UCSD she had stood in most of its places over twenty-three years, and had held the fourth place from the ramp for nine of them. The chain's one rule, as she held it, is that a hand takes what the hand below gives it and gives it to the hand above, without opening it or asking, because the hand below has looked.
