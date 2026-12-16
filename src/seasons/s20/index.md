@@ -25,6 +25,9 @@ permalink: /seasons/s20/
 <p class="page-intro">
   Episode 3 opens on a watcher: somebody trims a lamp at dusk in a shelter that nobody keeps. Lamp oil has counted short at Sheercombe quarry, and the Detective follows it over the wold to Coldharbour and asks what the light is for.
 </p>
+<p class="page-intro">
+  Episode 4 opens on a custom: mending day, when the shelf's machines are walked in to Chipping Aldbury and called by name. A part is missing from the mending store, and the Detective asks her own house's yard machine what it has of the day the fourth hull left.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (20 | threadForSeason).id }}/">{{ (20 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "20" %}
