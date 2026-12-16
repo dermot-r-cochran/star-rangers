@@ -29,7 +29,7 @@ permalink: /seasons/s19/
   Episode 4 opens on a watcher, in the first days of the leg home. The reader counts the hull from her chair: the air, the water, the stores, the hours. The stores will not close, and nobody aboard can give her the figure. She takes it to the senior pilot, who answers by eye.
 </p>
 <p class="page-intro">
-  Episode 5 opens on a thing on a wall, on the fiftieth day of the leg home. The reader has put a leaf up in the common berth: who has told at the table after the evening meal, for how long, and who has not yet. The company reads it and thanks her. That evening nobody begins one, and the senior pilot asks the reader what she would like to do.
+  Episode 5 opens on a thing on a wall, on the fiftieth day of the leg home. The reader has put a leaf up in the common berth: who has told at the table after the evening meal, for how long, and who has not yet. The company reads it and thanks her. For three evenings nobody begins one, and on the third the senior pilot asks the reader what she would like to do.
 </p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (19 | threadForSeason).id }}/">{{ (19 | threadForSeason).name }}</a></p>
 

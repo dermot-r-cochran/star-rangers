@@ -176,9 +176,9 @@ against `src/seasons/` on 20 October 2026 and held.
   landed on 16 December 2026, its eight choices ruled, (a) on each (#2865;
   `intake-2026-12-15-s19e03.md`). Episode 4, *The Count*,
   landed the same day, its nine choices ruled, (a) on each (#2870;
-  `intake-2026-12-16-s19e04.md`). Episode 5, *The List*, was drafted on
-  16 December 2026 and is held for an Opus review and his ruling on ten
-  choices (`intake-2026-12-16-s19e05.md`).
+  `intake-2026-12-16-s19e04.md`). Episode 5, *The List*,
+  landed the same day, its ten choices ruled, (a) on each (#2885;
+  `intake-2026-12-16-s19e05.md`).
   Owed: Episodes 6 and 7 (Fable), one at a time.
 
 - [ ] **A first contact with the Ossiri: *The Measure*, working title.**
