@@ -28,6 +28,9 @@ permalink: /seasons/s20/
 <p class="page-intro">
   Episode 4 opens on a custom: mending day, when the shelf's machines are walked in to Chipping Aldbury and called by name. A part is missing from the mending store, and the Detective asks her own house's yard machine what it has of the day the fourth hull left.
 </p>
+<p class="page-intro">
+  Episode 5 opens on the strange thing itself: a child at Aldbury Parva points at the light over the wold and asks the oldest woman on the shelf which part of it she came from. Two parishes need a stone that is gone, she saw it set when she was about four, and the Detective goes to ask her where it stood.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (20 | threadForSeason).id }}/">{{ (20 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "20" %}
