@@ -771,10 +771,11 @@ tethered or acoustically linked from a submersible platform, as an extension.
 Added 16 December 2026 (Fable) for Season 21, *The Measure*
 (`first-contact-season-treatment.md`, *Design and figures owed before E01*),
 on Dermot's word of that day, verbatim *"Yes, design now"*. Every point is
-`origin: extension`. **Nothing here is ruled, and no figure here has been
-checked by Opus.** The choices that are his are in
-`intake-2026-12-16-measure-design.md`, with the arithmetic in tables, and are
-marked *choice N* below. Lentane and the Ossiri have no page, so this section
+`origin: extension`, except where a choice is named. **The choices that were
+his are RULED, (a) on each** (16 December 2026, his *"All as recommended"*,
+#2895). They are in `intake-2026-12-16-measure-design.md`, with the arithmetic
+in tables, which Opus has redone and which agrees, and are marked *choice N*
+below. Lentane and the Ossiri have no page, so this section
 is built on the ruled design in `species-design.md` (*The Ossiri, of
 Lentane*) and on the treatment, not on a published page. Points are marked
 **derived**, **proposed** or **not established**, as in the rest of this
@@ -985,7 +986,7 @@ on the damp and on the rest of the air, which are not established).
 - **Between the two crossings stands a named person**, as everywhere in this
   file: Strozzi composes and owns the error, and whoever sounds the sentence
   is a person.
-- **What is recorded, and where** (*choice 1*). Recommended: the camp's fixed
+- **What is recorded, and where** (*choice 1, ruled (a)*): the camp's fixed
   heads keep what reaches the camp across the open rock, and nothing that
   keeps sound goes forward of the shelter. A fixed head cannot tell whom a
   call is to, which is that choice's cost. That is section 4's rule, *"no
@@ -995,7 +996,7 @@ on the damp and on the rest of the air, which are not established).
   the line stands in the open to be seen"* (S14E02C02). The lens is not
   turned under the crowns (proposed).
 
-### The shelter's air, and its fire question (derived; *choice 6*)
+### The shelter's air, and its fire question (derived; *choice 6, ruled (a)*)
 
 - **The shelter is at Lentane's own pressure**, as the treatment's fact 8
   has it, so it needs no pressure wall and no lock, and a person walks out
@@ -1014,9 +1015,9 @@ on the damp and on the rest of the air, which are not established).
 
   The design gives Lentane's air as *"a breath at 6,600 m"*, reckoned on dry
   air. With the lungs' water counted it is nearer 7,000 m. The conclusion is
-  the same, a mask and a feed and no suit, and the design's figure is left
-  as it stands for Opus to look at.
-- **Recommended: the shelter's air is 60% oxygen**, which is the air of a
+  the same, a mask and a feed and no suit, and the design's figure
+  stands as the dry-air one.
+- **The shelter's air is 60% oxygen**, which is the air of a
   town at 2,400 m, and the masks feed the same or richer. People live for
   years at that height.
 - **The fire question.** A flame is fed by oxygen's share of the air more
@@ -1027,7 +1028,7 @@ on the damp and on the rest of the air, which are not established).
   does not burn in it, and the party carries no flame on Lentane: heat and
   cooking are electric, and the only burning the party does is the two
   engines, on bare rock. The richer the air, the worse this is, which is
-  why 60% is recommended over 83%. The enriched air stays in the shelter,
+  why it is 60% and not 83%. The enriched air stays in the shelter,
   3.6 km of bare rock from anything that grows.
 - **One plant makes it** (sheet J): the shelter's air, the masks' bottles
   and the javelin's oxygen, all from Lentane's air.
@@ -1174,7 +1175,7 @@ force field, 3D render, CGI.*
 
 **For section 6 (16 December 2026):** six choices, in
 `intake-2026-12-16-measure-design.md` and indexed in `open-questions.md`.
-The section is not ruled.
+All six were ruled the same day, (a) on each (#2895).
 
 **For sections 1 to 5:** none. Only genuine dilemmas are put here, and none was found: each gap is
 answered by derivation and the smallest proposed shape, and each inconsistency

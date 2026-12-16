@@ -851,10 +851,12 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
 Added 16 December 2026 for Season 21 (`first-contact-season-treatment.md`,
 *Design and figures owed before E01*), on Dermot's word of that day, verbatim
 *"Yes, design now"*. The design is Fable's and every point of it is
-`origin: extension`. **Nothing here is ruled.** Six choices from this sheet
-and from `contact-design.md`, section 6, are put to him in
-`intake-2026-12-16-measure-design.md`, and the points they touch are marked
-*choice N* below. **No figure here has been checked by Opus.** Each is marked
+`origin: extension`, except where a choice is named. **Six choices from this
+sheet and from `contact-design.md`, section 6, were RULED the same day, (a)
+on each** (his *"All as recommended"*; `intake-2026-12-16-measure-design.md`,
+#2895), and the points they touch are marked *choice N* below. Opus has
+redone the arithmetic and it agrees. The javelin's size is provisional. Each
+figure is marked
 *canon* (a page states it), *derived* (it follows from the pages or from
 physics, with the working in the intake's tables), *assumed* (a value the
 record does not fix, taken so that the arithmetic can run) or *chosen*.
@@ -890,13 +892,14 @@ vessel is *the vessel* until the drafts name it.
   one contact party along one drift route, keeps a parking orbit for a
   season, and folds home inside the route certificate's interval. It is
   unarmed, as Ranger hulls on the record are (`kalypsis-dawn.md`).
-- **Complement** (*choice 3*; principle 11). Recommended: **four people and
+- **Complement** (*choice 3, ruled (a)*; principle 11): **four people and
   the made mind**. All four go down, and the hull keeps its orbit under
   Quillon for the season. Keeping a parked hull is machine-work. The
   people-work is on the ground, and the treatment puts the vessel on the page
   *"only as Quillon's voice"*. It rests on one thing this sheet could not
   check: whether the record's made-mind lore lets a mind keep a hull with
-  nobody aboard. The pages read for this neither allow nor refuse it.
+  nobody aboard. The pages read for this neither allow nor refuse it, and his ruling
+  settles it for this vessel.
 - **The hull** (derived from principles 2, 7, 8, 13 and 14; the figures
   *chosen* and his to change). A spine about 150 m long. Forward, a docking
   collar and one cargo lock that takes the javelin. Then **one rotor of two
@@ -1011,7 +1014,7 @@ vessel is *the vessel* until the drafts name it.
   ninety seconds and eleven minutes as the Earth-gravity case they describe.
 - **What a port needs, answered for open rock** (derived from the rail
   paragraph's list).
-  1. *Propellant made and stored on site* (*choice 5*). Recommended: the
+  1. *Propellant made and stored on site* (*choice 5, ruled (a)*): the
      javelin comes down dry of oxygen and carries its hydrogen. An air plant
      at the cradle takes oxygen from Lentane's own air, where it is three
      tenths of every breath, and fills the javelin's tank over about fifty
@@ -1026,9 +1029,9 @@ vessel is *the vessel* until the drafts name it.
      *"imported cores"*. A field core of that kind, in a small size, is
      taken here at 1.5 t. **No page gives a core's size or mass, so this is
      the least supported figure on the sheet.**
-  3. *Certified crews* (*choice 4*). Three flight seats and four people. The
+  3. *Certified crews* (*choice 4, ruled (a)*). Three flight seats and four people. The
      track is the record's own: Karla Wender flew a fold as a Senior *"on the
-     piloting and navigation track"* (S01E00C09). Recommended: **Vantry holds
+     piloting and navigation track"* (S01E00C09). **Vantry holds
      the ascent rating and is the javelin's pilot**, which is why its checks
      are hers. **Nakagawa holds the descent rating and flew the party down**,
      a survey lead's rating for unprepared ground, by someone who *"reads the
@@ -1208,12 +1211,12 @@ vessel is *the vessel* until the drafts name it.
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.
-- The survey vessel, its landing craft and its field javelin (J). **Nothing
-  on the sheet is ruled, and no figure on it is checked.** Three choices are
-  his, in `intake-2026-12-16-measure-design.md`: the complement (four people
+- The survey vessel, its landing craft and its field javelin (J). **Three
+  choices were ruled on 16 December 2026, (a) on each**
+  (`intake-2026-12-16-measure-design.md`, #2895): the complement (four people
   and the made mind, the hull kept by the mind alone), the flight seats
   (Vantry up, Nakagawa down, each second to the other on an endorsement that
-  is new), and the oxidiser (made from Lentane's air, or landed). Chosen and
+  is new), and the oxidiser (made from Lentane's air). Still chosen and
   his to amend: every mass, the 350 km orbit, the rotor's figures, the
   120-hour and 240-hour check intervals, and the field core's 1.5 t, which no
   page supports.

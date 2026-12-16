@@ -1,6 +1,6 @@
 # Intake: the design owed before Episode 1 of *The Measure* (16 December 2026)
 
-**Status.** NOT RULED. Six choices are put to him below, and the pull request that carries this stays open until he has seen a summary and answered. Story bible only: nothing under `src/` changes, no chapter is drafted, no thread is registered, and the two held pages stay held. **No figure here has been checked by Opus.** The arithmetic is laid out so that each line can be redone by hand.
+**Status.** RULED 16 December 2026: (a) on each of the six choices (*The ruling*, below; #2895). Story bible only: nothing under `src/` changes, no chapter is drafted, no thread is registered, and the two held pages stay held. **The arithmetic has been redone by Opus, and agrees** (*The ruling*). It is laid out so that each line can be redone by hand.
 
 ## His words (`origin: his`)
 
@@ -9,6 +9,20 @@ On 16 December 2026, with Seasons 19 and 20 complete, he ruled that the design t
 > Yes, design now
 
 That is a direction to do the work. It approves none of it.
+
+## The ruling (16 December 2026)
+
+**origin: accepted.** In the desktop session he was asked "Shall I record (a) on all six choices and merge this design into the story bible?" and answered, verbatim:
+
+> All as recommended
+
+The answer to each of the six is (a). The options not taken are kept under *Choices for him*, below.
+
+**What he was shown.** He was shown a summary, not the files: the vessel in orbit and the one landing with the javelin aboard; the marked way, its length, its 31 stages and whose it is; the dark camp; the throw on ground day 60 and the way unfinished; every choice with its options; the cost of 1 (a); that no page was found on a made mind keeping a hull with nobody aboard, and that one character page leans towards a crew; that the seats need a small new rule; that the javelin's size is provisional and that many values are chosen; that an unaided voice does not carry 3.6 km; and the pull request.
+
+**What he was not shown.** Not named to him: the list under *Chosen without asking him*, among it the cradle two kilometres behind the shelter, the thirty-hour day and the season's dates, Vantry's 120-hour check, no flame carried, how loud an Ossiri calls, the third standing order as E01 gives it and Strozzi's named expectation in E05; and the answers to points 3 to 8, except the dark camp. These stay `origin: extension`, his to amend.
+
+**Opus's check.** Opus redid the arithmetic on 16 December 2026, with the assumed and chosen values taken as given: the climb, the mass ratios and propellant, the boost, the rotor, the dates, the stage rate, the noise, the heat, the voice levels, the walk, the pressure steps and the breathing heights. All of it agrees to the rounding shown. One mismatch is noted and not changed: the wind and the wing are worked at 0.36 kg/m³, which is air at about 296 K, while the scale height takes 250 to 280 K; at the colder end the wing's factor is nearer 1.3 than 1.4, and nothing rests on the difference. **What this does not check** is whether an assumed or chosen value is a good one. The folded glider in its bay and the field core are still the weakest, and the javelin's size is provisional. The lines quoted from S14E02C02, S16E02C02 and S16E07C01 were checked against the chapters.
 
 ## What this is built on (`origin: accepted`)
 
@@ -258,7 +272,7 @@ Oxygen reaching the lungs is (0.30 − 0.062) × the oxygen share, the 0.062 atm
 | 70% | 0.167 | 0.858 | 1,280 m |
 | 83% | 0.198 | 1.005 | sea level |
 
-**A difference from the design, reported and not changed.** The design and the held planet page say a breath of Lentane's air is like one at about 6,600 m. That is reckoned on dry air (0.09 / 0.2095 = 0.430 of sea level). With the lungs' water counted it is about 7,000 m. Nothing that was ruled turns on it. Opus should say which reckoning the held page prints.
+**A difference from the design, reported and not changed.** The design and the held planet page say a breath of Lentane's air is like one at about 6,600 m. That is reckoned on dry air (0.09 / 0.2095 = 0.430 of sea level). With the lungs' water counted it is about 7,000 m. Nothing that was ruled turns on it. **Opus, 16 December 2026:** both sums are right. The held page keeps 6,600 m, the dry-air figure, which is the plain pressure comparison a reader would look up; a chapter that speaks of how it feels may say about seven thousand.
 
 ## The eight points, in brief (`origin: extension` unless a choice is named)
 
@@ -273,29 +287,31 @@ The full answers, with the published lines quoted, are in the treatment beside e
 7. **Where two peoples meet.** Fliade keeps its sentence. On Lentane nobody meets on unbuilt ground: the party is in masks, and each voice is sent from a built place to a built place (section 6).
 8. **The first exchange.** It is the second of its kind on the record. Meridian's first address was *"answering the anchor survey's own test pulses, pattern for pattern"*, and the design already says of the Ossiri, *"The tell is the one Meridian gave: address, and count."* So the desk recognises it by that case. E02 claims the first exchange on Lentane and no more. One difference is kept: on Meridian the people answered the survey, and here the stand counts and the party answers.
 
-## Open choices for him (`origin: recommendation`)
+## Choices for him: six RULED 16 December 2026, each (a)
+
+His words are *"All as recommended"* (*The ruling*, above). **origin: accepted.** The text below is as it was put forward; the options that are not (a) are the ones not taken.
 
 Six. Each is a real fork: the first two are the conflicts, and the other four are places where the published pages allow more than one design and the season reads differently for each. (a) is recommended in each.
 
-1. **What the party records, and why Nakagawa allows it.** `origin: recommendation`
+1. **What the party records, and why Nakagawa allows it.** `origin: accepted`, (a)
    - (a) **Recommended.** From the first night the camp's fixed heads keep what is sent across the open rock to the camp, by an order with Nakagawa's name on it and a reading under it: a call put out over bare rock toward a camp, on the first night there is a camp, is taken as said to the camp, as the arrival knocks were on Fliade (*"Those are said to the party"*). No instrument that keeps sound goes forward of the shelter, so the stand's ordinary talk does not reach a recorder. The log says each night what was kept and from where. On the day the desk learns it is speech (E02), Nakagawa gives the order again, knowingly, by the rule *"kept on purpose from the day you know what it is"*. *Basis:* it uses only what S14E02C02 says; it keeps E02 to E06, whose corpus is then the calls to the camp; and E06's line that the marking has *"not been heard"* used of one another reads more modestly on it. *Cost:* two things. A fixed head cannot tell whom a call is to: a call made inside the stand for someone else, if it is loud enough to cross 3.6 km, is kept as well, and the reading has to cover it. And on the first night the reading is one Nakagawa wants, so by Nakagawa's own rule it is entered last.
    - (b) The party keeps everything its instruments can hear, and the lapse is found later and is the survey lead's. It gives Nakagawa a second lapse beside the season's turn.
    - (c) Nothing is recorded until a count is answered, and the first nine nights exist only on Maalouf's sheets. It is the strictest reading of Fliade, and it takes away E02, which needs the recorder's nine nights. It would reopen the outline.
-2. **What E06 may claim about asking.** `origin: recommendation`
+2. **What E06 may claim about asking.** `origin: accepted`, (a)
    - (a) **Recommended.** E06 says what the page says and no more: on Fliade the survey *"holds no request... to come or to remain, and has no means to ask for one"*. The party could knock and be answered, and it could ask for nothing and be asked for nothing. The recognition is then exact: the order came from a place where a guest could announce and could not ask, and here the party was asked. *Basis:* S16E02C02 and S11E02C03 as published.
    - (b) The treatment's words stand, *"a world where nothing could be asked"*, as Nakagawa's own first thought in a viewpoint block, corrected within the chapter. It shows the lead overstating, which is a lapse the outline does not list.
    - (c) E06 does not say where the order came from. The recognition loses its ground.
-3. **The vessel's complement.** `origin: recommendation`
+3. **The vessel's complement.** `origin: accepted`, (a)
    - (a) **Recommended.** Four people and Quillon. All four go down and the hull keeps its orbit under the made mind. *Basis:* principle 11, and the treatment's *"only as Quillon's voice"*. *Cost:* it assumes a made mind may keep a hull with nobody aboard, which this work did not find stated either way. And the one page that shows a Survey vessel's people has a *"planetary survey crew"* aboard one *"under a Field Officer"* (`elsha-rootkin.md`), which reads as a survey crew carried by a vessel with people of its own.
    - (b) Six: two more stay aboard for the season, unnamed and off the page. It needs no assumption about made minds, and it puts two people in orbit for seventy-five days whom the party would speak to and the page would not show.
-4. **Who flies the party down and who flies it up.** `origin: recommendation`
+4. **Who flies the party down and who flies it up.** `origin: accepted`, (a)
    - (a) **Recommended.** Vantry holds the ascent rating and is the javelin's pilot. Nakagawa holds the descent rating and flew the party down. Each sits second to the other on a second-seat endorsement, which is less than the rating and is new to the record. *Basis:* three seats and four people; the page's *"one or the other far more often than both"*; the two viewpoints of E01 and E07C02 are then the flight deck's. *Cost:* a new small rule, and a flight rating on Nakagawa's page.
    - (b) No new rule: Nakagawa holds both ratings, the rare case the page allows, and Vantry the ascent rating. It gives a published character an uncommon distinction.
    - (c) Two fliers come down as well, six on the ground. It contradicts the accepted fact 4.
-5. **Where the javelin's oxygen comes from.** `origin: recommendation`
+5. **Where the javelin's oxygen comes from.** `origin: accepted`, (a)
    - (a) **Recommended.** It is made on the rock from Lentane's air, over about fifty days, by the plant that also makes the shelter's air. *Basis:* the page's *"propellant made and stored on site"*; the landing craft sets down 29 t where it would set down 65 t; and less that was brought stays on Lentane as exhaust (9 t of hydrogen, as water, against 43 t of water). *Cost:* a plant runs at the cradle all season, and it needs about 60 kW from a field core whose size no page gives.
    - (b) The javelin lands full. Simpler on the ground, with nothing running. The landing is more than twice as heavy, in air where a wing must fly 1.4 times as fast, and the oxygen must be kept cold for seventy-five days as well as the hydrogen, which is kept cold under (a) too.
-6. **The shelter's air.** `origin: recommendation`
+6. **The shelter's air.** `origin: accepted`, (a)
    - (a) **Recommended.** 60% oxygen at Lentane's pressure, which is the air of a town at 2,400 m. *Basis:* people live at that height for years, and it is the least oxygen that keeps the party well, on a world where fire is the one disaster.
    - (b) 83%, which is sea level. Kinder to the party and nearer to the air that real spacecraft found most dangerous.
    - (c) Lentane's own air indoors, with masks worn asleep. Nothing is enriched, and four people sleep in masks for seventy-five days.
@@ -320,7 +336,7 @@ All `origin: extension` unless marked. V is sheet J, C is section 6, F is this i
 
 | # | Assertion | Where | Label |
 |---|---|---|---|
-| 1 | The complement is four and the made mind | V | recommendation (3) |
+| 1 | The complement is four and the made mind | V | accepted (3) |
 | 2 | One rotor, 40 m, 3.7 rpm, 0.61 g; a spine of about 150 m | V | extension, chosen |
 | 3 | A parking orbit 350 km up | V | extension, chosen |
 | 4 | The landing craft is a folding glider that brakes to a stand on rock and goes up folded | V | extension |
@@ -330,9 +346,9 @@ All `origin: extension` unless marked. V is sheet J, C is section 6, F is this i
 | 8 | The masses of the loop | V | extension, chosen |
 | 9 | An air-breathing climb works on Lentane and is not needed | V | extension, derived |
 | 10 | About forty seconds and about seven minutes | V | extension, derived |
-| 11 | Oxygen made from Lentane's air | V | recommendation (5) |
+| 11 | Oxygen made from Lentane's air | V | accepted (5) |
 | 12 | A field core of 1.5 t and 60 kW | V | extension, assumed |
-| 13 | The seats, and the second-seat endorsement | V | recommendation (4) |
+| 13 | The seats, and the second-seat endorsement | V | accepted (4) |
 | 14 | The erect check; 240 hours required, 120 kept | V | extension, chosen |
 | 15 | The three distances | C | extension |
 | 16 | The noise and heat figures; 110 dB as the limit | C | extension, chosen limit |
@@ -342,15 +358,15 @@ All `origin: extension` unless marked. V is sheet J, C is section 6, F is this i
 | 20 | Each reach is one piece of ground to the Ossiri | C | extension |
 | 21 | Six metres off the line after E04 | C | extension |
 | 22 | The forward post | C | extension |
-| 23 | What is recorded and where | C | recommendation (1) |
+| 23 | What is recorded and where | C | accepted (1) |
 | 24 | The lens is not turned under the crowns | C | extension |
-| 25 | The shelter's air | C | recommendation (6) |
+| 25 | The shelter's air | C | accepted (6) |
 | 26 | No flame; nothing in the shelter that burns in its air | C | extension |
 | 27 | The staged change in three steps | C, F | extension |
 | 28 | No light after dusk | C | extension |
 | 29 | The day, the night, the interval, the dates | F | extension, chosen |
 | 30 | The table of stages and checks | F | extension, chosen |
-| 31 | What E06 says of Fliade | the treatment | recommendation (2) |
+| 31 | What E06 says of Fliade | the treatment | accepted (2) |
 | 32 | The answers to points 3 to 8 | the treatment | extension |
 
 ## Checks
@@ -360,8 +376,8 @@ All `origin: extension` unless marked. V is sheet J, C is section 6, F is this i
 - **The Fifth Millennium.** Nothing here looks forward to it.
 - **Peril.** Nothing here is a danger to anyone in the season. The propellant, the richer air and the throw are each given a distance or a rule and are no scene's beat.
 - **Not checked or not derivable, said plainly.**
-  1. No figure has had a second calculation.
-  2. Whether a made mind may keep a hull alone was not found on a page.
+  1. The arithmetic has had a second calculation (*The ruling*); the assumed and chosen values have not been tested.
+  2. Whether a made mind may keep a hull alone was not found on a page. His ruling on choice 3 settles it for this vessel.
   3. A field core's size and mass are on no page.
   10. The mass loop is the weakest chosen figure beside the core: a 5 t glider that carries 23 t of javelin, hydrogen and camp down, and then folds into a 55 m³ bay beside 4 t of camp. It closes on paper. Whether it can be built is for Opus to look at first.
   4. How loud an Ossiri calls and how an Ossiri hears are not in the design. The voice table rests on an assumed 100 dB, and the 110 dB limit is a human's.
@@ -373,12 +389,12 @@ All `origin: extension` unless marked. V is sheet J, C is section 6, F is this i
 
 ## Still owed before E01
 
-- **His answers to the six choices.**
-- **Opus's check of every figure above.**
+*His answers and Opus's check of the arithmetic are done (16 December 2026).*
+
 - **How the party's sentences are sounded** (the separate item, and the line owed under question 1 of `language-design.md`), now with one fact to meet: the count in E02 cannot be an unaided voice at 3.6 km.
 - **Names:** the vessel, the two Ossiri, the mapping pass's ecologist.
 - **The two Ossiri,** as far as a season from outside needs them.
-- **Quillon's standing,** and with it whether choice 3 (a) holds.
+- **Quillon's standing.** Choice 3 (a) is ruled; what the vessel's mind may decide alone is still to be written.
 - **Left for the drafts:** the party's sleep in a thirty-hour day; how Quillon's voice reaches the camp between the vessel's passes; whether a stage is answered on days 51 to 54; the wording of Nakagawa's orders; whether a flaked rock is entered as a thing left; what the long lens is and is not turned on, case by case.
 
 ## Where it lands
