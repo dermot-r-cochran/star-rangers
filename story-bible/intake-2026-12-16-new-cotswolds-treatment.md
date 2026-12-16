@@ -74,3 +74,14 @@ S20E04, *Carried*, was drafted by Fable from the ruled E04 row. Opus reviewed it
 > Yes, merge it
 
 Merged 16 December 2026.
+
+## Addendum, same day: the wait now starts at Episode 5 (`origin: accepted`)
+
+The ruling above held Season 20 from Episode 2 until Season 19 is finished. Episodes 2, 3 and 4 (#2876, #2878, #2880) were then drafted in their own session, and Dermot approved each of them there the same day. In another session he was told that Episodes 2 and 3 had gone ahead, and he accepted the recommendation that they stand and the wait start again at Episode 4 (*"Yes, both"*; the second point was not about the story). Episode 4 was approved and merged at about the same time. He was told so, and was asked whether to record the wait as starting at Episode 5.
+
+> Yes, both
+
+**Ruled:** Episodes 1 to 4 stand, and Season 20 waits from Episode 5 until Season 19 is finished. Season 21 waits as before.
+
+- **Not taken:** he was shown no lettered alternatives to the second question. The first had offered the wait starting at Episode 4, which events overtook.
+- **What he was not told:** Episode 5, *The Marker*, was already drafted and open as #2882, held for his passages. The session recording this found it after he answered. The wait is read as covering it, so #2882 stays open and unmerged until Season 19 is finished (`origin: extension`, a reading of this ruling). If he approves it sooner, his word there stands.
