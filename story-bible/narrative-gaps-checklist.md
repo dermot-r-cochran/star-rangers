@@ -180,8 +180,13 @@ against `src/seasons/` on 20 October 2026 and held.
   landed the same day, its ten choices ruled, (a) on each (#2885;
   `intake-2026-12-16-s19e05.md`). Episode 6, *The Still Hour*,
   landed the same day, its thirteen choices ruled, (a) on each (#2887;
-  `intake-2026-12-16-s19e06.md`).
-  Owed: Episode 7 (Fable).
+  `intake-2026-12-16-s19e06.md`). Episode 7, the finale in two chapters,
+  *The Last Night In* and *The Reading Room*, was drafted the same day and
+  is HELD for his reading and ruling: twenty choices, each with (a)
+  recommended, none ruled (#PRNUM; `intake-2026-12-16-s19e07.md`).
+  Owed: his ruling on Episode 7. When it lands the season is complete: this
+  box is ticked, the season is counted in the tables above, and the wait on
+  Seasons 20 and 21 (*neither is drafted until Season 19 is finished*) ends.
 
 - [ ] **A first contact with the Ossiri: *The Measure*, working title.**
   Treated 15 December 2026 (`first-contact-season-treatment.md`;

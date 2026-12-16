@@ -34,6 +34,9 @@ permalink: /seasons/s19/
 <p class="page-intro">
   Episode 6 opens on the hull itself, at turnover, in the late winter of 2840. At the end of the evening meal on the two hundred and fortieth day of the leg home the drive goes down, the rotor is stopped and the hull is swung end for end. For the hour that takes, the company sits belted at the table and nobody speaks. When the weight is back and the berth has broken up, the senior pilot tells the reader what her question was, and what an estimate is. The reader answers with a count, and says what a count is for in her own hull. Then she asks the pilot for a figure.
 </p>
+<p class="page-intro">
+  Episode 7 is the finale, in two chapters. The first opens on the night: the end of the evening meal on the four hundred and eightieth day of the leg home, in the autumn of 2840, when the drive goes down and the leg is over. The reader asks to be shown the leaf on which the passenger wrote the senior pilot's three figures on the first night out. She lays her own count of the leg beside it, a line at a time, and makes an entry. Then the engineer tells a story from its first sentence to its last. The second chapter is Knarrheim. The hull comes onto its collar in the middle of the night. In the forenoon the Survey's reader turns every leaf that the Survey wrote at the three showings, the passenger files her return, and the senior pilot signs for the next leg.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (19 | threadForSeason).id }}/">{{ (19 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "19" %}
