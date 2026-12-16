@@ -98,7 +98,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   <p class="thread-section__description">
     Beside it on this rung: <a href="/star-rangers/threads/below-the-roof/">Below
     the Roof</a>, Seasons 11, 12, 14 and 16 — the Pandoids of Fliade from inside their own deep networks, the
-    record's first storyline carried by a non-human cast. Three seasons, each told in two strands, and a fourth begun.
+    record's first storyline carried by a non-human cast. Four seasons, each told in two strands.
   </p>
   <p class="thread-section__description">
     <strong>Where:</strong> two doors, each its own face, both in large type with a reading
@@ -158,13 +158,18 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   <p class="thread-section__description">
     Beside them on this rung: <a href="/star-rangers/threads/quiet-houses/">The Quiet
     Houses</a>, Season 18 — a working house of the Fellowship of Light and the night vigil
-    it keeps, told from inside. No case is opened and nobody presses. One season, begun.
+    it keeps, told from inside. No case is opened and nobody presses. One season.
   </p>
   <p class="thread-section__description">
     And <a href="/star-rangers/threads/far-edge/">The Far Edge</a>, Season 19 — a Knarr
     Line hauler on the far-edge run, out past the last of the Belt's worked claims, told
     from its common berth. Nobody aboard is short of anything, and nothing on the leg can be hurried.
-    One season, begun.
+    One season.
+  </p>
+  <p class="thread-section__description">
+    And <a href="/star-rangers/threads/new-cotswolds/">New Cotswolds</a>, Season 20 — a limestone
+    farming country in another galaxy, past the end of the Archive's file, told from inside by the
+    people who live there. One season, begun.
   </p>
   <p class="thread-section__description">
     <strong>Where:</strong> <strong>fianilchruinne.com</strong>, the canonical address,

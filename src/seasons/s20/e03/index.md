@@ -15,7 +15,7 @@ permalink: /seasons/s20/e03/
 
 <h1 class="page-title">Season 20 · Episode 3</h1>
 <p class="page-intro">
-  A watcher. At dusk a quarry hand trims and fills a lamp in the shelter on the wold above Coldharbour, which nobody keeps. Over the hill at Sheercombe the quarry's oil store has counted short for two winters, and the woman who signs the tally will not sign it a third time. The constable sends it up, and the Detective of the shelf goes after four jars of oil.
+  A watcher. At dusk a quarry hand trims and fills a lamp in the shelter on the wold above Coldharbour, which nobody keeps. Over the hill at Sheercombe the quarry's oil store has counted short for two winters, and the woman who signs the tally will not sign it wrong a second time. The constable sends it up, and the Detective of the shelf goes after four jars of oil.
 </p>
 <p class="page-intro">
   One chapter, and a whole short story: it begins with a lamp filled to the neck and ends with the same lamp filled a little over half.
