@@ -66,3 +66,11 @@ S20E03, *Coldharbour*, was drafted by Fable from the ruled E03 row, reviewed by 
 
 Merged 16 December 2026.
 
+
+## Addendum, same day: S20E04 approved (`origin: accepted`)
+
+S20E04, *Carried*, was drafted by Fable from the ruled E04 row. Opus reviewed it and corrected one figure: Tamar Dunmow's house saying comes from her grandmother's mother, who crossed, which fits the 2712–2735 crossings. It was held so that he could see it first (#2880). He was shown four passages verbatim (the opening, Burdock's block, the end of the finding, and the close), a summary, and the extensions that stand on the recommendation: the shape of mending day, plant names for the machines, a cohort that is never added to, the hub as a sealed part not made on the shelf, field machines first for the last hubs, Keziah Lovell and Tamar Dunmow with no pages, and the house saying of a second store, which the bench finds rests on nothing (the alternative, cutting the saying, was named and not taken). Asked *"Shall I merge Episode 4?"*, he answered, verbatim:
+
+> Yes, merge it
+
+Merged 16 December 2026.
