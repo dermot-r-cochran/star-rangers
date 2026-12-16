@@ -213,6 +213,14 @@ against `src/seasons/` on 20 October 2026 and held.
   chapter lands and the season is not counted in the tables above. Owed
   before its Episode 1: the treatment's *Design and figures owed before E01*,
   with the points found against `contact-design.md` listed there.
+  Designed 16 December 2026 on his *"Yes, design now"*, and ruled the
+  same day, (a) on all six choices (#2895;
+  `intake-2026-12-16-measure-design.md`): the vessels as sheet J of
+  `starship-design.md`, the forward post and the marked way as section 6 of
+  `contact-design.md`, the eight points answered in the treatment, and the
+  figures worked in tables. Opus has redone the arithmetic.
+  Still owed before Episode 1: how the party's
+  sentences are sounded, the two Ossiri, the names and Quillon's standing.
 
 ### Thread completion: the map of 27 November 2026
 

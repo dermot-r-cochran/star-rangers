@@ -766,6 +766,326 @@ tethered or acoustically linked from a submersible platform, as an extension.
 
 ---
 
+## 6. Lentane: the camp, the forward post and the marked way
+
+Added 16 December 2026 (Fable) for Season 21, *The Measure*
+(`first-contact-season-treatment.md`, *Design and figures owed before E01*),
+on Dermot's word of that day, verbatim *"Yes, design now"*. Every point is
+`origin: extension`, except where a choice is named. **The choices that were
+his are RULED, (a) on each** (16 December 2026, his *"All as recommended"*,
+#2895). They are in `intake-2026-12-16-measure-design.md`, with the arithmetic
+in tables, which Opus has redone and which agrees, and are marked *choice N*
+below. Lentane and the Ossiri have no page, so this section
+is built on the ruled design in `species-design.md` (*The Ossiri, of
+Lentane*) and on the treatment, not on a published page. Points are marked
+**derived**, **proposed** or **not established**, as in the rest of this
+file, and a figure is also marked *assumed* where the record fixes nothing
+and a value was taken so that the sum could run. The vessel, the landing
+craft and the javelin are sheet J of `starship-design.md`.
+
+### What the design and the treatment say
+
+- The air is at *"about three tenths of the pressure at Earth's sea level,
+  and about three tenths of it is oxygen"*. A human needs *"a mask and an
+  oxygen feed"* and no suit. Things weigh six tenths of their weight on
+  Earth (`species-design.md`, *The world*, points 1 and 11).
+- *"Fire stays off the stand"*, and the Ossiri's high-energy work is *"on
+  bare rock where the stand breaks, slowly and with many watching"*
+  (point 9). *"Where steady wind begins, the stand breaks"* (point 12).
+- A person holds a stem that is *"between 0.12 and 0.16 m thick"*. The line
+  is at most 1.35 m long, the fore-body about 0.9 m and a clasp-limb 1.04 to
+  1.07 m (point 10; *Figures*). A leap from the end of a swing covers 6 to
+  11 m.
+- *"Their strength is the other half of engineering: cord, net and span"*,
+  and *"The only bridges in a stand are the cords its people string"*.
+- *"A rigid floor carries no news of who is on it"*, and the gravest act
+  is *"to move another's stem unshown"* (*Manners and the mind*).
+- The measure is *"about ten to fourteen seconds"*.
+- The treatment: the camp is *"on open rock at a standing-off distance from
+  a stand's break"*. The gap is *"open rock a person could walk in an
+  hour"*. The way is *"set poles and cord"* and ends *"forty paces from the
+  camp"*. *"The marked way is the Ossiri's, built for the visitors, and the
+  price of using it is the party's: it comes at their pace, to the pole it is
+  shown, and no further."* The party lives *"in masks with an oxygen feed
+  outside its shelter"*.
+
+### Whose each is, and how rule 1 holds
+
+- **The camp is the party's** (derived). It stands on rock nobody built, and
+  what makes it a room is what the party brought: a shelter with its own air
+  and four masks. A mask is the smallest hull in this file (*A suit is a
+  small hull*).
+- **The stand's edge and the fire-rock are the Ossiri's** (from the design).
+  Nobody of the party enters either.
+- **The marked way is the Ossiri's**, built by them on open rock for these
+  visitors. **The forward post is the party's**, and where it stands is the
+  Ossiri's to give.
+- **Fliade keeps its sentence** (derived; point 7 of the treatment's list).
+  Section 4 calls Fliade *"the one place in this file where two peoples meet
+  in one air on ground nobody built"*. Lentane is not a second. The party
+  does not breathe the air it stands in. And nobody meets on the open rock:
+  until the way exists, each voice is sent from a built place, the camp or
+  the stand's edge, and afterwards each welcome is stood out from a pole and
+  answered from a post. The way is the room, and it is theirs. Nobody of either people comes
+  within reach of the other, so the season holds no meeting in section 4's
+  sense at all. What the two worlds share is that the visitors pay to be
+  there and the ground was not made for them.
+
+### The three distances (derived; each limit chosen)
+
+One standing-off distance will not do, because three different things set
+three. All are from the working figures of sheet J and the intake's tables.
+
+| From | To | Distance | What sets it |
+|---|---|---|---|
+| The stand's break (the fire-rock) | The camp's shelter | **3,630 m** | The treatment's hour: a comfortable walk in six tenths of weight is about 1.15 m/s, so 3,630 m is 53 minutes. Also the far limit of a voice (below) |
+| The shelter | The cradle | **2,000 m**, away from the stand | The boost at the nearest pole, which is the way's end, 30 m from the shelter |
+| The cradle | The stand's break | **5,630 m** | The sum |
+
+- **Noise** (derived; rough). The boost puts about 1.7 GW into its exhaust.
+  On Earth about half a hundredth of a rocket's jet power comes out as
+  sound. Thin air takes less, perhaps a third of that. Both are carried.
+
+  | At | Upper estimate | Lower estimate |
+  |---|---|---|
+  | 400 m | 124 dB | 119 dB |
+  | 2,000 m (the nearest pole) | **110 dB** | 105 dB |
+  | 5,630 m (the stand's break) | **101 dB** | 96 dB |
+
+  The limit *chosen* is 110 dB at the nearest pole by the upper estimate,
+  which is about what the crowd at a large launch stood in on Earth. It is
+  conservative for a human and it is a guess for an Ossiri: **how an Ossiri
+  hears is not established.** The boost lasts about forty seconds and the
+  source is 6 km up at its end.
+- **It moves no stem** (derived). At the stand's break the sound is a
+  pressure of 1.3 to 2.3 pascals, the push of a wind of about 3 m/s in that
+  air. It swings back and forth some tens of times a second and more, and a
+  stem with a person on it swings once in 10.5 to 13.5 seconds, so no stem
+  can follow it. The throw is loud at the stand, and it is not a thrown
+  stem.
+- **Heat** (derived). A hydrogen flame radiates little. If a twentieth of
+  the engine's heat left as light, the stand's break would receive about
+  0.4 W/m², and a person 2 km off about 3 W/m². Sunlight on Earth is some
+  hundreds. The glare of a kilowatt a square metre is reached only inside
+  about 110 m. Heat sets nothing beyond the cradle's own ground.
+- **The party's own safety** (derived from real practice). People do not
+  sleep beside forty tonnes of propellant, and ports keep some hundreds of
+  metres between a loaded craft and a lived-in building. The 2,000 m covers
+  it several times over.
+- **Both peoples keep their fire on the rock, away from the stand**
+  (derived). The cradle is the party's fire-rock. Nothing was arranged to
+  make it so.
+
+### What a voice carries (derived; rough, and it binds E01, E02 and E07)
+
+Sound spreads and thins by 20 dB for every tenfold of distance, and the air
+takes a little more, taken here as 1.5 dB a kilometre (*assumed*: it depends
+on the damp and on the rest of the air, which are not established).
+
+| Voice | Where heard | Level |
+|---|---|---|
+| A long call, 100 dB at one metre (*assumed*: a trained human long call) | the camp, 3,630 m | about 23 dB |
+| A human voice with the mask lifted, 82 dB at one metre in thin air | the stand's break, from the camp | about 5 dB |
+| The same | the next standing pole, 120 m | about 40 dB |
+
+- **Their call reaches the camp, faintly.** On a still night on bare rock,
+  23 dB is at the edge of an unaided ear and plain on Maalouf's pressure
+  heads. The season asks that an Ossiri night call be about as loud as a
+  human long call. The design gives the dark register as speech *"at night,
+  through cover and at a distance"*, and nothing more exact. That figure is
+  an extension.
+- **A human voice does not cross the gap.** With the mask lifted a person
+  can speak for the length of a sentence, since this air is no thinner in
+  oxygen than a high mountain's. But a voice makes less sound in thin air,
+  and at 3.6 km it arrives at about 5 dB. **So the count given back in E02,
+  from the camp, cannot be an unaided voice.** This is put to the separate
+  item on how the party's sentences are sounded, and is not settled here.
+- **At one reach it carries well.** The finale's sentence, said from the
+  forward post to the next standing pole, arrives at about 40 dB.
+
+### The marked way (proposed; the spacing derived from the body)
+
+- **Two kinds of pole.** The treatment's fact 9 says the Ossiri welcome a
+  stranger *"a pole at a time"*. A stage cannot be one pole at an Ossiri's
+  spacing: thirty-one stages of 3 m would be 93 m of a way 3,600 m long. So
+  there are **line poles**, which are an Ossiri's footing, and **standing
+  poles**, which are where a welcome is stood out, and *a pole at a time* is
+  read as a standing pole at a time. That reading is put plainly because he
+  accepted the fact in its short form.
+- **A line pole** (derived). A young swaystem of the stand's break, about
+  3.5 m long and 0.14 m thick where it is held, which is the thickness a
+  person lives on. It weighs about 32 kg. It is set upright in a crack of
+  the rock and held by three guy cords to weights of stone, since nothing on
+  bare rock can be driven. Whether the poles are cut living or gathered is
+  **not established**.
+- **Line poles stand 3 m apart** (derived from the ruled body). One turn of
+  the line round a 0.14 m pole takes 0.91 m and leaves 0.44 m free. With the
+  fore-body and a clasp-limb, a person holding one pole reaches about 2.4 m
+  toward the next, so 2 m can be crossed without letting go. A set pole does
+  not swing, so there is no swing to carry a leap, and 6 m, the short leap
+  of a stand, is too far to ask of everyone. Three metres is a spring from
+  the coil for the able and a stretch along the cord for the rest.
+- **The cord** runs pole to pole at the height of the hold, about 2 m, as a
+  line for the clasps. It is also the way's news: a rigid floor *"carries no
+  news of who is on it"*, and a taut cord does.
+- **A standing pole is every fortieth**, where the cord is made fast and
+  begins again (proposed). So the way is in **reaches of 120 m**, and a hand
+  on one reach is felt along that reach and stops at its standing poles. To
+  the Ossiri each reach is one piece of ground, as a stem is. *Nobody lands
+  on an occupied stem without a welcome having been stood out*, and a
+  visitor is welcomed onto the way one reach at a time. The length is
+  *chosen*. What it gives: a human sentence heard at about 40 dB from end to
+  end, a walk of about a hundred seconds, and a pose that a human eye can
+  still make out (a limb's shift of 0.3 m is 9 minutes of arc at 120 m).
+- **The whole way** (the counts derived from the spacing).
+
+  | | |
+  |---|---|
+  | From the fire-rock to the way's end | 30 reaches, 3,600 m |
+  | From the way's end to the shelter | forty paces, 30 m |
+  | Line poles, standing poles included | 1,201 |
+  | Standing poles | 31 |
+  | Stages to reach the fire-rock | **31**: the first to the way's end, then one to each standing pole |
+  | Built on | ground days 11 to 20, about 120 poles a day, from one working face |
+
+- **What a stumble does** (derived; E04). A person walking carries the same
+  mass on six tenths of the grip, and a step made with Earth's push stays in
+  the air about a third longer. A fall from standing takes 0.55 s against
+  0.43 s on Earth, and covers a body's length and an arm, about 2.4 m. The
+  guy cords spread about 2 m to either side of a pole. So a person walking
+  within a few paces of the way can put a hand on a guy, and the whole reach
+  feels it. To the Ossiri that is their ground moved unshown, by someone who
+  did not mean it. After E04 the party walks **two pole-gaps, 6 m, off the
+  line** (proposed as Nakagawa's order).
+
+### The forward post (proposed)
+
+- **What it is.** A low screen of the shelter's cloth on a folding frame,
+  open toward the way, held down by its own ballast of water. It holds a
+  seat, two reserve bottles of oxygen, the day's slate, and a mark on the
+  rock sheet where the one who answers stands for the measure. It is 6 m off
+  its standing pole.
+- **What it does not hold.** A recorder, a lamp or a mast, and nothing in it
+  moves by itself, so nothing in it needs Quillon's notice. Nothing is
+  pegged, and no stone of Lentane is moved to hold it.
+- **Who is there.** Two of the party by day, since nobody stands alone two
+  kilometres from the shelter on bottled oxygen. Nobody at night.
+- **How it moves.** One stage is one standing pole. The post is carried
+  forward in the morning after a welcome was answered, and stands there until
+  the next. It is struck whole in E07C02. Its last place, on the intake's
+  calendar, is 1,680 m from the fire-rock.
+
+### What crosses
+
+- **As signal:** a voice both ways across one reach, a pose seen, a count.
+  Over the whole gap, their call to the camp, and from the camp whatever the
+  sounding item decides.
+- **As a thing kept:** nothing. No object passes either way, and the
+  treatment refuses a gift in either direction. Nothing of the party's
+  touches the way.
+- **Between the two crossings stands a named person**, as everywhere in this
+  file: Strozzi composes and owns the error, and whoever sounds the sentence
+  is a person.
+- **What is recorded, and where** (*choice 1, ruled (a)*): the camp's fixed
+  heads keep what reaches the camp across the open rock, and nothing that
+  keeps sound goes forward of the shelter. A fixed head cannot tell whom a
+  call is to, which is that choice's cost. That is section 4's rule, *"no
+  unit be placed past the line"*, on new ground.
+- **What the lens keeps.** The fire-rock is in the open and is watched
+  through the long lens. On Fliade Nakagawa's reading was that *"the one on
+  the line stands in the open to be seen"* (S14E02C02). The lens is not
+  turned under the crowns (proposed).
+
+### The shelter's air, and its fire question (derived; *choice 6, ruled (a)*)
+
+- **The shelter is at Lentane's own pressure**, as the treatment's fact 8
+  has it, so it needs no pressure wall and no lock, and a person walks out
+  of it into the same pressure.
+- **How much oxygen** (derived, real physiology). In thin air the water in a
+  person's own lungs takes a larger share of each breath, so the sum is done
+  on what is left: (0.30 − 0.062 atmospheres) × the oxygen share.
+
+  | Air breathed at 0.30 atmospheres | Oxygen reaching the lungs | The height on Earth that matches |
+  |---|---|---|
+  | Lentane's own, 30% oxygen | 0.071 atm | about 7,000 m |
+  | 50% | 0.119 atm | about 3,700 m |
+  | **60%** | 0.143 atm | **about 2,400 m** |
+  | 70% | 0.167 atm | about 1,300 m |
+  | 83% | 0.198 atm | sea level |
+
+  The design gives Lentane's air as *"a breath at 6,600 m"*, reckoned on dry
+  air. With the lungs' water counted it is nearer 7,000 m. The conclusion is
+  the same, a mask and a feed and no suit, and the design's figure
+  stands as the dry-air one.
+- **The shelter's air is 60% oxygen**, which is the air of a
+  town at 2,400 m, and the masks feed the same or richer. People live for
+  years at that height.
+- **The fire question.** A flame is fed by oxygen's share of the air more
+  than by its amount, and less of the air here is anything else. Air that is
+  60% oxygen at three tenths of an atmosphere burns cloth and plastics far
+  faster than Earth's. People have lived in such air on real spacecraft, by
+  choosing what was in the room. So the shelter is made and stocked of what
+  does not burn in it, and the party carries no flame on Lentane: heat and
+  cooking are electric, and the only burning the party does is the two
+  engines, on bare rock. The richer the air, the worse this is, which is
+  why it is 60% and not 83%. The enriched air stays in the shelter,
+  3.6 km of bare rock from anything that grows.
+- **One plant makes it** (sheet J): the shelter's air, the masks' bottles
+  and the javelin's oxygen, all from Lentane's air.
+- **The staged change** (derived; the limit and the half-time *chosen* from
+  real practice). The risk in going from thick air to thin is the nitrogen
+  already dissolved in the body. Each step keeps the body's nitrogen under
+  about 1.6 times the pressure around it. Taken over the last three days of
+  the approach, a day to a step, it stays under 1.2 throughout
+  (the intake's table). Going home, pressure is raised, which carries no
+  such risk and is done in a day for the ears' sake. That is the treatment's
+  *"one staged change of pressure each way"*.
+
+### How the camp is lit at night (proposed; point 6 of the treatment's list)
+
+Section 4 has it for Fliade: *"The light is a channel"*, and *"how a lamp is
+carried is said before anything is"*. The Ossiri read whatever moves, and
+they speak the dark register at night because a body cannot then be seen.
+The party cannot make a pose. A lit camp would show its people moving
+unshown all night, and a carried lamp is a thing that moves.
+
+- **The order proposed for E01: the camp shows no light after dusk.** The
+  shelter is light-tight. No lamp is carried outside. The cradle and the
+  masts are unlit, as the record's made things are (rule 4).
+- **Nobody moves outside after dusk.** Whoever listens outside is in place
+  before the light goes and stays until it comes back, or goes in before it
+  goes.
+- **Not taken:** one fixed, shielded lamp to show where the camp is. The
+  party does not know what a steady light held all night would say, and on
+  Fliade *"a knock is not changed to find out"*.
+- **What it costs the party.** The night is about fifteen hours, and they
+  are indoors for nearly all of it. It is where the sleep goes.
+
+### Traps
+
+- **The rope bridge and the tree village.** The way is poles on bare rock,
+  and nothing among the stems is drawn or described.
+- **The fence.** Nakagawa files that reading in E03 and does not choose it.
+  No picture or sentence should choose it either.
+- **The embassy.** The forward post is a screen and a seat. Nothing is
+  signed at it.
+- **The launch as menace.** The throw is the loudest thing the party does,
+  and it is shown first. No scene uses it as a danger to anyone.
+- **The lit camp at night.** No lamp-glow from the shelter, no floodlit
+  cradle, no torches on the rock.
+- **The speaking box at the post.** Nothing at the post or the camp speaks
+  in the party's place.
+
+### What a page would need
+
+Nothing yet. Both pages for this world are held until the season's last
+chapter lands (`ossiri-pages-draft.md`). When they go live, the planet page's
+held line on *"whether, where and on what terms any visitor has stood
+there"* takes the camp, the way and the last pole reached, and no figure
+from this section that a chapter has not carried.
+
+---
+
 ## Every people, one table
 
 How each people in `species-design.md` meets others physically, and by which
@@ -853,7 +1173,11 @@ force field, 3D render, CGI.*
 
 ## Open items for Dermot
 
-None. Only genuine dilemmas are put here, and none was found: each gap is
+**For section 6 (16 December 2026):** six choices, in
+`intake-2026-12-16-measure-design.md` and indexed in `open-questions.md`.
+All six were ruled the same day, (a) on each (#2895).
+
+**For sections 1 to 5:** none. Only genuine dilemmas are put here, and none was found: each gap is
 answered by derivation and the smallest proposed shape, and each inconsistency
 above was either fixed as a clarification in this PR or has a reading that
 keeps both pages. So no line is added to `open-questions.md`. Settled at
