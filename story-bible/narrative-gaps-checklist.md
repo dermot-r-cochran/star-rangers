@@ -193,11 +193,9 @@ against `src/seasons/` on 20 October 2026 and held.
   (`new-cotswolds-season-treatment.md`), twelve choices ruled the same day,
   (a) on all (his *"Yes, all twelve"*). Episodes 1 to 5 landed the same day
   (#2872, #2876, #2878, #2880, #2882), the thread `new-cotswolds` registered
-  with the first. Episode 6, *Green Stone*, is drafted and held for his
-  passages and ruling, with seven choices open
-  (`intake-2026-12-16-s20e06.md`).
-  Owed: his ruling on Episode 6; Episode 7, the finale in two chapters
-  (Fable).
+  with the first. Episode 6, *Green Stone*, landed the same day, its seven
+  choices ruled, (a) on each (#2891; `intake-2026-12-16-s20e06.md`).
+  Owed: Episode 7, the finale in two chapters (Fable).
 
 - [ ] **A first contact with the Ossiri: *The Measure*, working title.**
   Treated 15 December 2026 (`first-contact-season-treatment.md`;

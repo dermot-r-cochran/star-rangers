@@ -14,7 +14,7 @@ permalink: /seasons/s20/
 
 <h1 class="page-title">Season 20</h1>
 <p class="page-intro">
-  The first season of New Cotswolds, <em>The Return Book</em>. <a href="/star-rangers/lore/new-cotswolds/">New Cotswolds</a> is a limestone farming country in another galaxy, and the Archive's file on it stops with the last hull to come back. This season is told from inside the country, in 2826, by people the Archive has no means of knowing. They call it the shelf. It has one Detective, Anna Holloway, and what she finds is entered at the bench in a book of returns.
+  The first season of New Cotswolds, <em>The Return Book</em>. <a href="/star-rangers/lore/new-cotswolds/">New Cotswolds</a> is a limestone farming country in another galaxy, and the Archive's file on it stops with the last hull to come back. This season is told from inside the country, from 2826 into 2827, by people the Archive has no means of knowing. They call it the shelf. It has one Detective, Anna Holloway, and what she finds is entered at the bench in a book of returns.
 </p>
 <p class="page-intro">
   Episode 1 opens at work, at first light, after harvest. A waller of Netherwold is putting back a length of field wall that came down in the night. His neighbour's field has measured short against the survey by a stride, along the whole of that wall, and the constable has sent it up. The Detective walks the ground and hears them both.
