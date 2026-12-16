@@ -25,6 +25,9 @@ permalink: /seasons/s19/
 <p class="page-intro">
   Episode 3 opens on a place, the standing-off distance, in the summer of 2839. The senior pilot brings the hull to rest by a figure that is not her own. One person comes across from the Tally's hull: <a href="/star-rangers/characters/tare/">Tare</a>, a reader of the ledgers. The passenger has the lock lit for a picture, and the reader asks what the light is for.
 </p>
+<p class="page-intro">
+  Episode 4 opens on a watcher, in the first days of the leg home. The reader counts the hull from her chair: the air, the water, the stores, the hours. The stores will not close, and nobody aboard can give her the figure. She takes it to the senior pilot, who answers by eye.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (19 | threadForSeason).id }}/">{{ (19 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "19" %}

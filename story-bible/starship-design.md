@@ -902,6 +902,17 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     it (*"Yes as recommended"*): the crossing on day 470, and that the
     Survey's readers cross in the hauler's tender
     (`intake-2026-12-15-s19e03.md`, *The ruling*).
+  - Canon since S19E04C01 (16 December 2026, #2870), and accepted by him with
+    it (*"Yes, as recommended"*): one sealed canister a person a day, said to
+    hold 2 kg, against a ration of 1.6 kg
+    (`intake-2026-12-16-s19e04.md`, *The ruling*). Also on the page, and not
+    listed to him in chat: that the manifest counts canisters and nobody
+    aboard weighs one, that what a canister holds above the ration is entered
+    nowhere, that the four hands' two hours are on no page, and that a machine
+    keeps the log of the air and the water. The 480 days of the leg home,
+    ruled already (H1 (a)), are first stated there. Not on any page yet: the
+    rule of four hands, the eight-hour hand's day, and the totals of the
+    margin.
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.

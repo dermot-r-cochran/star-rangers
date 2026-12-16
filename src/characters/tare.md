@@ -26,6 +26,8 @@ Her name in her own tongue is a word of the count, as her people's own name is, 
 - In the summer of 2839 UCSD, at an hour her people named, she crossed from the mooring to the [Knarr Line](/star-rangers/lore/knarr-line/) hauler its crew call *Gudrid*, in the hauler's own tender, with one flat case. The Archive holds no record of anyone of the Tally leaving the hull before her ([The Standing-Off Distance (S19E03C01)](/star-rangers/seasons/s19/e03/s19e03c01/)).
 - The hauler's lock had been lit for a picture of her crossing. She asked what the light was for, was told, and waited for the picture to be made. None was made.
 - That evening she asked the hauler's senior pilot what her role was on the hull, and was told that she had none: a passenger on a Line hull is carried. The hull turned for home the same evening.
+- In the first four days of the leg home she counted what a passenger can count from the hauler's common berth. She asked each thing of the hand who kept it, and asked it once. The air and the water are kept by the hull's plant, and every line of them closed. The stores and the hands' evening hours she entered as two lines left open ([The Count (S19E04C01)](/star-rangers/seasons/s19/e04/s19e04c01/)).
+- On the fourth day she took the stores to the senior pilot as three figures and no sum: the canisters opened in a day, what the Thing's table gives a person, and what a canister is said to hold, which nobody aboard had weighed. The pilot answered that the rest was entered nowhere, and that nobody aboard could give it to the gram. She set her no duty, told her that nothing on the hull was shut to her, and told her to count it all.
 
 ## Character Notes
 
@@ -34,6 +36,8 @@ What the record holds of her is manner, and the manner is her people's: exact, c
 She does not look at the sky. There is nothing in it the Tally count, and the body their hull is moored to has a name that is not for the sky's sake; the Sun, in her own account as in her people's, is *the light that was*. What she thinks of the people who come out to look at the books, and go home to estimate, she has not said on any record the Archive holds. What she does is exact and small: she turns the pages, every one, and closes the book.
 
 Aboard *Gudrid* she spoke to the hull's company in the hull's own language, which is not hers. Each sentence came whole, after a wait. Where she had the language the record does not say. The senior pilot addressed her as *Reader*.
+
+She keeps a leaf for the leg in the flat case she carried across. On it each figure is marked as counted or as said, with whose word it was, and she makes no sum on a weight that has been said and not taken.
 
 The record gives her no family, no role before the reader's and none after it, since the roles rotate and the ledger that holds the sequence is not carried. It does not say who read at the first two showings, or whether the two Rangers' visits, both in the ledger, were read to anyone.
 
