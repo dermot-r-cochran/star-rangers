@@ -40,6 +40,9 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 | **Below the Roof** | 11, 12, 14, 16 | 52 | **Complete** — Season 16, the fourth and last, closed by S16E07 *Who Was There* and *Slept Through It* (29 November 2026) |
 | **The Infinite Castle and the Timeless Library** (Five Islands) | 13 | 13 | **Complete** — coda S13E08, a crowning entered three ways (28 November 2026) |
 | **The Quiet Houses** | 18 | 8 | **Season 18 complete** — registered 8 December 2026 with S18E01C01 *The Night's Line* (#2456); seven episodes, closed 9 December by the finale S18E07C01 *Go and Sit Down* and S18E07C02 *The Next Leaf* (#2492). Not tier-gated. Whether a second season follows is his, after he has read this one (treatment choice 16 (a)) |
+| **The Far Edge** | 19 | 8 | **Season 19 complete** — registered 15 December 2026 with S19E01C01 *The Long One* (#2860); seven episodes, closed 16 December by the finale S19E07C01 *The Last Night In* and S19E07C02 *The Reading Room* (#2889). Not tier-gated. |
+
+**Season 19 added 16 December 2026**, on its finale. The other rows are as counted on 14 December; Season 20 is in progress and has no row yet.
 
 **Re-counted from disk on 14 December 2026**, at `a7760540`: 253 chapter files in nineteen seasons (0 to 18), nine threads, the table above. Counted per `lib/storyline-threads.js`, chapters as `sNNeNNcNN.md` under each season; the per-season counts are in the note at the head of this file.
 
@@ -161,14 +164,13 @@ against `src/seasons/` on 20 October 2026 and held.
   (#2492). Whether a second season joins the thread is decided after he has
   read this one (treatment choice 16 (a)).
 
-- [ ] **Season 19: *The Long Leg*, working title.** Treated
+- [x] **Season 19: *The Long Leg*, working title.** Treated
   15 December 2026 (`far-edge-season-treatment.md`) on his direction of that
   day (`intake-2026-12-15-next-season.md`): the Knarr Line's far-edge run to
   the Tally's mooring and back, 2838 into 2840 UCSD, on a new thread, *The Far
   Edge*. Eighteen choices ruled the same day, (a) on all (his *"Yes, all
   eighteen"*). Episode 1, *The Long One*, landed the same day with the thread
-  registered (#2860; `intake-2026-12-15-s19e01.md`). The season is not yet
-  counted in the tables above. The hauler sheet is in
+  registered (#2860; `intake-2026-12-15-s19e01.md`). The hauler sheet is in
   `starship-design.md` (sheet I), with its figures checked and an office
   proposed for Calla Brede. Episode 2, *The Ninth Version*, landed the
   same day, its four choices ruled, (a) on each (#2862;
@@ -180,8 +182,12 @@ against `src/seasons/` on 20 October 2026 and held.
   landed the same day, its ten choices ruled, (a) on each (#2885;
   `intake-2026-12-16-s19e05.md`). Episode 6, *The Still Hour*,
   landed the same day, its thirteen choices ruled, (a) on each (#2887;
-  `intake-2026-12-16-s19e06.md`).
-  Owed: Episode 7 (Fable).
+  `intake-2026-12-16-s19e06.md`). Episode 7, the finale in two chapters,
+  *The Last Night In* and *The Reading Room*, landed the same day, its twenty
+  choices ruled, (a) on each (#2889; `intake-2026-12-16-s19e07.md`). The
+  season is complete: seven episodes, eight chapters. The wait on Seasons 20
+  (from its Episode 6) and 21 (*neither is drafted until Season 19 is
+  finished*) ends with it.
 
 - [ ] **A first contact with the Ossiri: *The Measure*, working title.**
   Treated 15 December 2026 (`first-contact-season-treatment.md`;

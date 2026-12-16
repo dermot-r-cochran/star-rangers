@@ -30,4 +30,8 @@ Knarrheim's largest single interior space was not part of the original ship at a
 
 Knarrheim runs closer to a working port town than a research platform or a habitat in the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/)'s Earth-orbit sense. Refinery shifts, convoy departures, and berthing schedules set the station's actual rhythm far more than any civic calendar does. Norwegian and Danish share working-language status in most public signage, and Icelandic in the older residential rings whose founding families never fully switched away from it. The station keeps a version of the old *knarr*-crew storytelling tradition alive in its common berths, and a long transit-season arrival is still, as often as not, marked with one.
 
-See also: [The Knarr Line](/star-rangers/lore/knarr-line/), [Saltvik](/star-rangers/lore/saltvik/), [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/).
+## The Survey's Reading Room
+
+The [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) keeps a reading room on one of Knarrheim's rings. It is the Corps' nearest standing room to the far edge, and the Survey's readers ride out from it on the Line's far-edge run when [the Tally](/star-rangers/lore/the-tally/) invite them to be shown the ledgers. The leaves those readers wrote at the three showings are kept there. In the autumn of 2840 UCSD the reader who keeps the room, Wanjiru Njoroge, turned every one of them for [Tare](/star-rangers/characters/tare/), the reader the Tally sent in to see them ([The Reading Room (S19E07C02)](/star-rangers/seasons/s19/e07/s19e07c02/)).
+
+See also: [The Knarr Line](/star-rangers/lore/knarr-line/), [Saltvik](/star-rangers/lore/saltvik/), [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). And, of the far-edge run that casts off from here: [Tove Strand](/star-rangers/characters/tove-strand/).

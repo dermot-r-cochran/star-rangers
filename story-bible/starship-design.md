@@ -940,9 +940,42 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     chair; the jets heard in the floor; each hull calling its turnover; and
     the senior pilot flying it from her chair whoever has the watch. Turnover
     is day 710, the two hundred and fortieth of the leg home, day 55 of 2840.
-    Six of the seven episodes are now on the page. Still on no page: the
-    rule of four hands, the eight-hour hand's day, and the totals of the
-    margin.
+    Six of the seven episodes were then on the page.
+  - On the page in S19E07C01 and S19E07C02 (ruled 16 December 2026, (a) on
+    all twenty choices, #2889; `intake-2026-12-16-s19e07.md`, with the
+    arithmetic): the margin, as
+    this sheet has it, counted on the leg home alone. On the page for the
+    first time: the rule of four hands, the eight-hour hand's day, the
+    thirty-two hours the hull sets, the twenty days in hand, and the three
+    hundred and twenty canisters sealed in the spine at the leg's end (140
+    and 180). Three things come out differently from this sheet's table,
+    each because a published chapter binds the count, and each was a choice
+    put to him:
+    - *Stores.* The sheet's 1,344 kg is the figure at the nominal weight for
+      all 3,360 canisters of the leg. S19E04C01 opened the books on the
+      fourth day, so the 28 canisters of the first four mornings were eaten
+      unweighed. The count to the gram is of 3,332 canisters: 6,665,774 g,
+      which is 1,334,574 g above the ration and 1,774 g above the nominal
+      2.0 kg (*her grams are the chapter's*, as *The margin* says). The
+      nominal figure for those 3,332 is 1,332,800 g, and with the 28 it is
+      the sheet's 1,344,000 g.
+    - *Hours.* The sheet's 3,840 counts the still hour as the first of that
+      evening's two free hours. S19E06C01 has the senior pilot fly that hour
+      and the engineer make ten minutes of checks, so the chapter has 3,840
+      less 1 h 10 min: 3,838 h 50 min.
+    - *The berth.* The leg ends when the drive goes down at the end of the
+      evening meal on day 950, and the hull is on its collar before midnight,
+      so day 950 holds. The showing is in the forenoon of day 951 (day 296
+      of 2840), a day past this sheet's table.
+    Chosen for the chapters, beyond this sheet: each canister weighed
+    sealed and again empty; the stores coming down every seventh day, with
+    the first week of the leg already in the pantry; six canisters, not
+    seven, opened on day 470, the day of the crossing (the sheet's count of
+    the stay); the turnover entered in the duties log; the rotor left
+    turning at the berth on the night of arrival and braked the next
+    morning; and the approach to Knarrheim's collar flown on the jets, by
+    eye. The season is complete. Still on no page: the voyage totals of the
+    margin, and the ratio five for four.
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.
