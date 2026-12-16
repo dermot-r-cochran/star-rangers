@@ -24,6 +24,7 @@ The far-edge run is the one on which, two generations before 2826 UCSD, a Line i
 - Hauler pilot on the far-edge ice-prospecting allocation in the record's present, 2826 UCSD. Her hull goes by the saga name its crew gave it; the record holds its registry number and not the name.
 - In the early spring of 2838 UCSD she cast off from Knarrheim in convoy on the far-edge run as senior pilot of the hauler its crew call *Gudrid*, for the far-travelled woman of the Vinland sagas. The Line paints no name on a hull. A Line hull has no master apart from its senior pilot, and she signed for the hull, its complement and its stores. Her company was five, herself among them, and the hull carried one passenger, [Calla Brede](/star-rangers/characters/calla-brede/) of the Survey Corps. The record does not say whether *Gudrid* is the hull she flew in 2826.
 - On the first night out of that leg she told the long one at the table of the common berth, as the first night's custom asks of a senior pilot, and her company corrected her ([The Long One (S19E01C01)](/star-rangers/seasons/s19/e01/s19e01c01/)).
+- In the summer of 2839 UCSD she brought the convoy to the mooring's standing-off distance and to rest there, by the figure the Tally give and not by eye, as on every run she has flown. At an hour the Tally named, her second pilot took the hauler's tender across and brought back [Tare](/star-rangers/characters/tare/), a reader of the ledgers. Strand signed for a complement of seven, five hands and two carried, and brought the drive up for the leg home at the end of that evening's meal. Asked by the reader what her role was on the hull, she told her that she had none: she is carried ([The Standing-Off Distance (S19E03C01)](/star-rangers/seasons/s19/e03/s19e03c01/)).
 - Not a delegate to the Thing. Her habitat's delegation is counted by crewed tonnage, and she is one of the crew the tonnage counts.
 
 ## Character Notes
@@ -34,12 +35,12 @@ She keeps the common-berth tradition on the long legs. A far-edge leg is the kin
 
 What she thinks of the hull at the end of the run she has not said on any record the Archive holds. What she does is exact and small: she brings the convoy in to the mooring's standing-off distance, holds it there for as long as the Survey's readers are shown what they came to see, and takes it home.
 
-The record gives her no age, no family beyond the ring that sent her to Saltvik, and no history before that season. It places her on the far-edge run in 2826 UCSD and again in 2838, and nowhere else.
+The record gives her no age, no family beyond the ring that sent her to Saltvik, and no history before that season. It places her on the far-edge run in 2826 UCSD and again from 2838 into 2839, and nowhere else.
 
 ## See also
 
 - [The Knarr Line](/star-rangers/lore/knarr-line/), [Knarrheim](/star-rangers/lore/knarrheim/) and [Saltvik](/star-rangers/lore/saltvik/)
 - [The Tally](/star-rangers/lore/the-tally/), the people at the end of her run
-- [Tare](/star-rangers/characters/tare/), who turned the pages
+- [Tare](/star-rangers/characters/tare/), who turned the pages, and whom she carried in from the mooring in 2839
 - [Calla Brede](/star-rangers/characters/calla-brede/), her passenger on the leg of 2838
 - [The Survey Corps](/star-rangers/lore/star-rangers-survey-corps/)

@@ -898,6 +898,10 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     it (*"Yes to both, as recommended"*): that a medic's word on rest binds the
     senior pilot too, and the two hours after the evening meal, as the figure
     in Calla Brede's order (`intake-2026-12-15-s19e02.md`, *The ruling*).
+  - Canon since S19E03C01 (16 December 2026, #2865), and accepted by him with
+    it (*"Yes as recommended"*): the crossing on day 470, and that the
+    Survey's readers cross in the hauler's tender
+    (`intake-2026-12-15-s19e03.md`, *The ruling*).
   - Also chosen: the 35 AU and 3 AU that the ruled day counts are worked from,
     the thirty days at the far edge, and that a hauler carries one rotor and
     stops it at turnover.
