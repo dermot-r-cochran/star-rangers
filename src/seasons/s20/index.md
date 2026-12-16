@@ -31,6 +31,9 @@ permalink: /seasons/s20/
 <p class="page-intro">
   Episode 5 opens on the strange thing itself: a child at Aldbury Parva points at the light over the wold and asks the oldest woman on the shelf which part of it she came from. Two parishes need a stone that is gone, she saw it set when she was about four, and the Detective goes to ask her where it stood.
 </p>
+<p class="page-intro">
+  Episode 6 opens on a place: the Netherwold wall of Episode 1, a year on, in rain, rebuilt a stride up the hill on the survey line. The Detective has seen the new landing stone set that morning, and comes home by Netherwold, sent by nobody. She reads the footing of the old wall, which was left in the ground. That evening the clerk of returns, going through Netherwold's parish return at the bench, turns up the entry of a year ago. The same evening, when it is all but dark, the Detective goes to the waller's door, before she has gone to the bench.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (20 | threadForSeason).id }}/">{{ (20 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "20" %}

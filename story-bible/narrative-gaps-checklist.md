@@ -189,6 +189,16 @@ against `src/seasons/` on 20 October 2026 and held.
   (from its Episode 6) and 21 (*neither is drafted until Season 19 is
   finished*) ends with it.
 
+- [ ] **Season 20: *The Return Book*.** Treated 16 December 2026
+  (`new-cotswolds-season-treatment.md`), twelve choices ruled the same day,
+  (a) on all (his *"Yes, all twelve"*). Episodes 1 to 5 landed the same day
+  (#2872, #2876, #2878, #2880, #2882), the thread `new-cotswolds` registered
+  with the first. Episode 6, *Green Stone*, is drafted and held for his
+  passages and ruling, with seven choices open
+  (`intake-2026-12-16-s20e06.md`).
+  Owed: his ruling on Episode 6; Episode 7, the finale in two chapters
+  (Fable).
+
 - [ ] **A first contact with the Ossiri: *The Measure*, working title.**
   Treated 15 December 2026 (`first-contact-season-treatment.md`;
   `intake-2026-12-15-first-contact-season.md`), as the treatment the Ossiri
