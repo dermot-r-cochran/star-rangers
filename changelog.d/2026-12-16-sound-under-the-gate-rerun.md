@@ -1,0 +1,3 @@
+### Changed
+
+- **The clip owed to *Below the Bells* has been run again** (`story-bible/video-prompts.md`, entry O; 2026-12-16, Opus). The filed clip predates Aldera's collar, and the ruling of 20 November 2026 asked for a new run from the collared still. The entry now records the start frame, the prompt, four takes on Grok Imagine and the verdict on each. Take 4, cut to 7.8 seconds, is the candidate. It waits for Dermot's eye, so the page and its clip are unchanged. In the new takes the cat faces the gate and not the river, because no start frame could be made with it facing the river; the entry says so.
