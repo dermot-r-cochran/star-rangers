@@ -21,7 +21,7 @@ eleventyComputed:
 {%- macro characterCard(char, level) -%}
     <a class="codex-card" href="/star-rangers{{ char.url }}">
       {%- if char.data.image -%}
-      <img class="codex-card__thumb" src="/star-rangers/images/characters/{{ char.data.image }}" alt="{{ char.data.image_alt | default(char.data.title) }}" />
+      <img class="codex-card__thumb" src="/star-rangers/images/{{ char.data.image | characterImage }}" alt="{{ char.data.image_alt | default(char.data.title) }}" />
       {%- endif -%}
       <p class="codex-card__category">{{ char.data.species | default("Kind not recorded") }}{% if char.data.role %} · {{ char.data.role }}{% endif %}</p>
       <h{{ level }} class="codex-card__title">{{ char.data.title }}</h{{ level }}>
