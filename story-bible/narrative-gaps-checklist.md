@@ -180,7 +180,7 @@ against `src/seasons/` on 20 October 2026 and held.
   landed the same day, its ten choices ruled, (a) on each (#2885;
   `intake-2026-12-16-s19e05.md`). Episode 6, *The Still Hour*,
   was drafted the same day and is held for his review and ruling, its
-  thirteen choices open, (a) recommended on each (#PRNUM;
+  thirteen choices open, (a) recommended on each (#2887;
   `intake-2026-12-16-s19e06.md`).
   Owed: Episode 7 (Fable).
 

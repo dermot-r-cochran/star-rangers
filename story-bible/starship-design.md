@@ -925,7 +925,7 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     the page. Still on no page: the rule of four hands, the eight-hour hand's
     day, and the totals of the margin.
   - On the page in S19E06C01 (drafted 16 December 2026 and held for his
-    ruling, #PRNUM; not canon until it merges): turnover as this sheet has
+    ruling, #2887; not canon until it merges): turnover as this sheet has
     it. The drive goes down; the one rotor is braked to rest by steam jets at
     its houses in a quarter of an hour; the hull is swung on its jets in
     twenty minutes, with ten minutes of checks; the rotor is spun up in a
