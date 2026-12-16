@@ -1,0 +1,3 @@
+### Added
+
+- **Youth and ageing, people by people** (`story-bible/mind-design.md`, a new section after *Gender, kinship and the self*; 2026-12-16, Opus). Dermot's direction, verbatim *"youth and ageing in non-human peoples"* (`origin: his`), drafted on his *"Yes, draft it"* (`origin: accepted`). It asks four questions of each people (what a young one lacks, what shows age to that people's own senses, what the old do, whether the biology implies a limit) and answers them from the record, with every reading marked derived, proposed or not established (`origin: extension`). One choice is open in `story-bible/open-questions.md`: which peoples' own pages imply a limit. No lifespan or life stage is added, and nothing under `src/` changes.
