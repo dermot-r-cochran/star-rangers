@@ -34,6 +34,9 @@ permalink: /seasons/s20/
 <p class="page-intro">
   Episode 6 opens on a place: the Netherwold wall of Episode 1, a year on, in rain, rebuilt a stride up the hill on the survey line. The Detective has seen the new landing stone set that morning, and comes home by Netherwold, sent by nobody. She reads the footing of the old wall, which was left in the ground. That evening the clerk of returns, going through Netherwold's parish return at the bench, turns up the entry of a year ago. The same evening, when it is all but dark, the Detective goes to the waller's door, before she has gone to the bench.
 </p>
+<p class="page-intro">
+  Episode 7 opens at the sitting: the reading of the returns, which the bench holds once, when the last parish return is in. The clerk reads the year aloud, parish by parish, and Netherwold is first. When the entry of a year ago has been read, the Detective stands and speaks to it, and the waller asks for what he is entitled to ask for. The bench then says what is to be done about the boundary. The second chapter is the ground: the wall at Netherwold in the back end, with more hands to it than it needs, and after it the clerk of returns, who ties the year's box and carries the Book back to its desk. It is the end of the season.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (20 | threadForSeason).id }}/">{{ (20 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "20" %}
