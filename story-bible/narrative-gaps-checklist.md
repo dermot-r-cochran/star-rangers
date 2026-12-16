@@ -183,7 +183,7 @@ against `src/seasons/` on 20 October 2026 and held.
   `intake-2026-12-16-s19e06.md`). Episode 7, the finale in two chapters,
   *The Last Night In* and *The Reading Room*, was drafted the same day and
   is HELD for his reading and ruling: twenty choices, each with (a)
-  recommended, none ruled (#PRNUM; `intake-2026-12-16-s19e07.md`).
+  recommended, none ruled (branch `draft/s19e07`; `intake-2026-12-16-s19e07.md`).
   Owed: his ruling on Episode 7. When it lands the season is complete: this
   box is ticked, the season is counted in the tables above, and the wait on
   Seasons 20 and 21 (*neither is drafted until Season 19 is finished*) ends.

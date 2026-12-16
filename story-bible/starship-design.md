@@ -943,7 +943,7 @@ not ruled*. Nothing here is canon until a chapter or a page carries it.
     Six of the seven episodes are now on the page. Still on no page: the
     rule of four hands, the eight-hour hand's day, and the totals of the
     margin.
-  - Drafted in S19E07C01 and S19E07C02, and HELD for his ruling (#PRNUM;
+  - Drafted in S19E07C01 and S19E07C02, and HELD for his ruling (branch `draft/s19e07`;
     `intake-2026-12-16-s19e07.md`, with the arithmetic): the margin, as
     this sheet has it, counted on the leg home alone. On the page for the
     first time: the rule of four hands, the eight-hour hand's day, the
