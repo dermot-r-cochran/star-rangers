@@ -7379,3 +7379,121 @@ Round 2, if needed, appends:
 ```
 The first attempt left his face almost unchanged, so change it decisively. Even out the colour across his whole face so the cheeks and nose match the forehead, and firm the skin under his eyes. Keep his grey hair, beard, brows and expression.
 ```
+
+## 2026-12-16 — Vitality, the full check: seven more to be re-made (Opus, cloud; generation owed on the desktop)
+
+The remaining 104 human portraits with finished pictures were checked against *Vitality reads at every age*, from face crops and closer looks. Three failed clearly (Odile Ferrant, blotchy red; Petra Solano, thin and drawn; Wendell Albercombe, run-down), three were borderline (Sen, wan; Brother Fintan, thin; Mireille Achterberg, heavy-lidded), and Bram Tollick, lean and drawn, turned on whether the line reaches the Five Islands. His word, verbatim: *"Add all six, and re-make Bram too"* (the Five Islands ruling is in `images.md`). About twenty portraits show a figure too small or turned away for health to read, and were passed.
+
+The method is the same as the sections above: an edit of the filed frame changing only the face (and, for Fintan and Bram, the build), two takes each, round 2 only if round 1 barely moves it, filed with `import-image.ps1 -MaxEdge 1200 -Finish 1 -Provenance generated`.
+
+### odile-ferrant.jpg — edit
+
+```
+Edit this photograph. Change only the woman's face; keep everything else exactly as it is: the frozen tundra, the pale sky, the instrument post, the light, the framing, the camera position, the grain and the colour.
+
+This is a woman in her thirties, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep her identity: the same face shape and features, the short dark hair, the deep olive field shell with its small pale collar tab and chest plate, the pack on her back, her hand reaching into the tall pale grey instrument post. She works outdoors on a cold, windy world. Take away the blotchy bright red patches on her cheeks, nose and jaw and give her face an even, healthy colour, a little warm from the wind and no more; make her eyes clear.
+
+No red or blotchy patches, no raw or chapped skin, no broken veins, no tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### petra-solano.jpg — edit
+
+```
+Edit this photograph. Change only the woman's face; keep everything else exactly as it is: the coved ochre-grey chamber, the delegates behind her, the long low window onto rust-red ground, the light, the framing, the camera position, the grain and the colour.
+
+This is a woman of middle years, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep her identity: the same face shape and features, the grey hair drawn back, the dark band-collared jacket, her seat in the row of pale moulded gallery seats, her folded hands, her attention on the floor of the chamber off to one side. Fill out her cheeks so there are no hollows, firm her jaw and neck, give her skin good warm colour, make her eyes clear and alert, and let her sit tall with square shoulders. She stays composed and grave.
+
+Not thin, not gaunt, no hollow cheeks, no sinewy neck, no drawn or tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### wendell-albercombe.jpg — edit
+
+```
+Edit this photograph. Change only the man's face; keep everything else exactly as it is: the clean habitat bureau, the terraces through the windows, the plainmark panel on the wall, the light, the framing, the camera position, the grain and the colour.
+
+This is a middle-aged man, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep his identity: the same face shape and features, the plain brown jacket over the open blue shirt, his place in the rounded doorway, his sceptical, unimpressed expression. He is a grumbler by temperament, not unwell. Remove the bags and shadows under his eyes, firm the skin of his face, give it good colour, and make his eyes clear. Keep his rumpled hair and his world-weary, sceptical look, which is his manner and not his health.
+
+No bags or dark shadows under the eyes, no sallow or grey skin, no puffiness, no hungover or run-down look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### sen.jpg — edit
+
+```
+Edit this photograph. Change only the archivist's face; keep everything else exactly as it is: the warm, quiet room of the Survey Archive, the mug, the rust-coloured scarf over the chair, the light, the framing, the camera position, the grain and the colour.
+
+This is a senior archivist in their forties, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep their identity: the same face shape and features, the grey hair, the deep olive Survey Corps field shell with its small collar tab, their seat at the clear desk, the hand flat on the closed volume, their lowered, attentive gaze. Give their face good warm colour and firm skin, clear eyes with no shadows under them, and a straight, settled posture; still and attentive, never tired.
+
+Not wan, not pale, not drawn, no shadows under the eyes, no slump, no tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left their face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### brother-fintan.jpg — edit
+
+```
+Edit this photograph. Change only the man's face and build; keep everything else exactly as it is: the whitewashed stone hive-yard, the pale hives and the bees, the green hills in mist and the small point of light in the sky, the light, the framing, the camera position, the grain and the colour.
+
+This is a retired officer past seventy, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep his identity: the same face shape and features, the white hair and short white beard, the dark wool jumper, his hand flat on the top of the nearest hive, his head inclined toward it, his kind, absorbed expression. Make him a strong, fit man of about seventy rather than a thin one: a fuller face with firm cheeks, a strong neck, broader shoulders under the jumper, good outdoor colour in the skin and clear bright eyes. Keep the lines at his eyes and forehead and his white hair and beard.
+
+Not thin, not frail, not gaunt, no hollow cheeks, no sinewy neck, no stoop, no papery skin. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### mireille-achterberg.jpg — edit
+
+```
+Edit this photograph. Change only the woman's face; keep everything else exactly as it is: the plain windowless pale room and the table, the light, the framing, the camera position, the grain and the colour.
+
+This is a woman in her late fifties, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep her identity: the same face shape and features, the short grey hair, the dark grey jacket over the pale top, her hands resting beside the small cream device, her eyes lowered to the table. Lift her eyelids a little so her eyes read clear and alert rather than heavy, take away the shadows under them, give her skin good colour and firm cheeks, and let her sit upright. She stays composed, not sad.
+
+No heavy lids, no shadows or bags under the eyes, no drawn, sad or tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### bram-tollick.jpg — edit
+
+```
+Edit this photograph. Change only the man's face and build; keep everything else exactly as it is: the tall oak door, the stone keep, the dim hall, the grey daylight from the slit window, the light, the framing, the camera position, the grain and the colour.
+
+This is a man of about thirty-five, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep his identity: the same face shape and features, the untidy dark hair, the plain undyed wool tunic and leather belt, his hands pushing the heavy timber bar through the black iron brackets, his look away along the hall. Make him a strong, well-fed, healthy man rather than a lean, drawn one: fuller cheeks with no hollows, a firmer jaw, broader shoulders and arms that plainly have the strength to move the bar, good colour in the skin and clear eyes.
+
+Not lean, not gaunt, not drawn, no hollow cheeks, no sinewy neck, no tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
