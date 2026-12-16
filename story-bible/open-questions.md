@@ -207,9 +207,9 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
-## Which peoples' own pages imply a limit on their lives — `mind-design.md`, *Youth and ageing, people by people*, 16 December 2026 — OPEN, his (`origin: recommendation`)
+## Which peoples' own pages imply a limit on their lives — `mind-design.md`, *Youth and ageing, people by people*, 16 December 2026 — RULED the same day, (a) (*"(a), as recommended"*, `origin: accepted`)
 
-His ruling of 15 December 2026 states no upper limit for a non-human people *"unless implied by their own biology or health risks"*, and the intake has applied the exception to the Ovruhn. (a) Recommended: it applies to the Ollune (*old age*, `ollune.md`) and the Prismeri (*a full natural lifespan*, `prismeri.md`) too, each with its length unstated. (b) The Ovruhn only, until a chapter needs another. (c) Every people but the Mnemari and the Krenyi, on the strength of `mnemari.md`'s line on *every other species'* actuarial tables.
+His ruling of 15 December 2026 states no upper limit for a non-human people *"unless implied by their own biology or health risks"*, and the intake has applied the exception to the Ovruhn. **Ruled, (a):** it applies to the Ollune (*old age*, `ollune.md`) and the Prismeri (*a full natural lifespan*, `prismeri.md`) too, each with its length unstated. Not taken: (b) the Ovruhn only, until a chapter needs another. (c) Every people but the Mnemari and the Krenyi, on the strength of `mnemari.md`'s line on *every other species'* actuarial tables.
 
 ## A first contact with the Ossiri: *The Measure* (a proposed season, after Season 19 in the running order) — `first-contact-season-treatment.md`, `intake-2026-12-15-first-contact-season.md`, 15 December 2026 — TREATED by Fable, the treatment the Ossiri design owed; RULED 15 December 2026, (a) on all fourteen (*"Yes to both, as recommended"*); the route certificate's reading approved later the same night (*"Approved"*); nothing drafted
 

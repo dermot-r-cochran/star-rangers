@@ -1892,8 +1892,8 @@ Four questions are asked of each people:
    life stated. Only of the Mnemari does the record say outright that their
    biology sets none. One published line leans the other way for everyone
    else: Mnemari actuarial tables, *"unlike every other species' on record"*,
-   have an almost empty *natural causes* column (`mnemari.md`). PROPOSED: so
-   any people with such tables does die of age, at a span nobody has stated.
+   have an almost empty *natural causes* column (`mnemari.md`). It is
+   read as support, and not as a ruling on each people (16 December 2026).
 3. **The human ages are human.** The Corps' three service ages, about
    fifty-five, seventy-five and a hundred and ten, rest on human medicine
    (`src/lore/star-rangers-command-hierarchy.md`). What they come to for an
@@ -1965,8 +1965,8 @@ Ilyare's earliest marks *"are older than some of the people who sleep
 tethered to Ilyare now"* (`ilyare.md`). *What the old do.* DERIVED: they are
 held, as a standing claim: a hold carries a person *"through illness, injury,
 and old age"* (`ollune.md`). *Limit.* DERIVED that they age, since the page
-says *old age*. PROPOSED that this is a limit implied by their own biology
-(rule 2). The span is not established. PROPOSED: for a body that pays
+says *old age*. RULED 16 December 2026: this is a limit implied by their own
+biology (rule 2). The span is not established. PROPOSED: for a body that pays
 for its own lift, age is a bill that gets harder to meet, and the hold
 already exists to pay it.
 
@@ -1977,7 +1977,7 @@ their senses.* DERIVED: a life is read by its form and *"not as your medics
 do, by an age"* (`two-points-in-one-life.md`). PROPOSED: so two Prismeri of
 one age can be in different forms, and neither looks older to the other.
 *What the old do.* Not established: the record gives the work of each form
-and not of each age. *Limit.* PROPOSED: *"a full natural lifespan"*
+and not of each age. *Limit.* RULED 16 December 2026: *"a full natural lifespan"*
 (`prismeri.md`) implies one (rule 2). Its length is not established.
 
 **The Mnemari.** *Youth.* DERIVED: a child matures *"at a pace outside
@@ -2085,9 +2085,12 @@ older keeper's weight is the chorus's own measure, with no separate office.
   not long life.
 - **Converting an age into human years**, or a service age into theirs.
 
-### Open, and his
+### His choice — ruled 16 December 2026
 
-1. **Which peoples' own pages imply a limit** (`origin: recommendation`). His
+**RULED 16 December 2026: (a)** (Dermot, verbatim *"(a), as recommended"*;
+`origin: accepted`). (b) and (c) are kept as what was offered and not taken.
+
+1. **Which peoples' own pages imply a limit.** His
    ruling of 15 December 2026 makes an exception where a people's *"own
    biology or health risks"* imply one, and the intake has applied it to the
    Ovruhn. (a) **Recommended:** it applies to the Ollune (*old age*) and the
