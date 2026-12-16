@@ -1,0 +1,3 @@
+### Added
+
+- **New Cotswolds joins the Community in the Fifth Millennium** (`story-bible/intake-2026-12-15-interstellar-alliance.md`, addendum; `story-bible/open-questions.md`; 2026-12-16, Opus recording). Dermot, verbatim *"New Cotswolds joins The Community during the Fifth Millenium"* (`origin: his`): a formal member, at some point between 4001 and 5000 UCSD, after crossings resume. Settled by precedent (`origin: extension`): the 2826 file and Season 20 stay closed, Season 20 never foreshadows it, and joining keeps the shelf's own government. The year, the first crossing and any Council seat stay open. Nothing under `src/` changes.

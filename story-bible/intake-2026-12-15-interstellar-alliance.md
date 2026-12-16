@@ -81,3 +81,41 @@ How and when it formed; who proposed it; where it meets, and whether it has an a
 ## Who wrote it
 
 Opus recorded his direction, checked it against the record, and settled what precedent answers. No prose and no design were written.
+
+## Addendum, 16 December 2026: New Cotswolds joins
+
+### His words (`origin: his`)
+
+> New Cotswolds joins The Community during the Fifth Millenium
+
+(*Millenium* is a slip for *Millennium*.) Given in a cloud session on 16 December 2026, the same day as the New Cotswolds thread and its first season were ruled (`intake-2026-12-16-new-cotswolds-treatment.md`).
+
+### What it settles
+
+1. **New Cotswolds becomes a member of the Community.** *Joins* means formal membership. It is not one of the isolated colonies *"not formally part of the Alliance but informally under its protection"* (his words of 15 December).
+2. **It joins during the Fifth Millennium**, between 4001 and 5000 UCSD. The year is not given.
+3. **Contact is restored before it joins.** Membership across the Evenlode corridor needs crossings to resume, so hulls cross again at some point after 2826. When, and who crosses first, is not given.
+
+### Measured against the record
+
+- **The 2826 file stays closed.** `src/lore/new-cotswolds.md` keeps its past tense: *"The last hull to return did so ninety-one years ago"*, and *"A fifth crossing has been proposed four times and staged once."* The Archive's present is 2826 and it cannot know 4001 or later (the 20 September revelation rule). Nothing changes on that page.
+- **Season 20 stays as ruled.** Its choice 8(a) keeps the file closed within the season: no hull is seen, sent, built or decided on. A crossing centuries later does not touch that, because the season ends in 2827 (`new-cotswolds-season-treatment.md`).
+- **The second cycle keeps its own record** (11 December 2026, `intake-2026-12-11-new-metacycle-4275.md`). Its institution of 4275 may know New Cotswolds as a member. No first-cycle page learns of it.
+- **News still travels no faster than a hull** (`src/lore/ftl-mechanics.md`), so a member in another galaxy is news by ship, as every member is (*"News travels no faster than a ship"*, `intake-2026-12-15-regions-and-peoples-by-4275.md`). Nothing new in physics is needed.
+- **No singular exception is touched**, and no published page is contradicted.
+
+### Settled by precedent (`origin: extension`)
+
+- **Season 20 never foreshadows it.** Nothing on the shelf in 2826 to 2827 knows, hints at or waits on a future reunion beyond the watch already kept. This extends *The story reads forwards*, *Familiarity is not evidence*, and the clean close with no contrived hook (8 December 2026).
+- **Joining is choosing.** New Cotswolds keeps its own bench, its customs and its government, as each of the four founding members does (*"An alliance is not a merger"*, above). It is not annexed or absorbed.
+- **The Return Book's long wait is not resolved by this ruling on any page.** Whether the boxed hull copies are ever carried and read is a second-cycle story, and stays unwritten until one is planned.
+
+### Open, until a chapter needs it
+
+None of these is put to him now. Each is design.
+
+- The year it joins, and whether it is already a member in 4275 or joins inside the second cycle's story.
+- When crossings resume, which side crosses first, and what became of the staged fifth crossing.
+- Whether New Cotswolds takes a seat on the Oversight Council, and how many.
+- What the shelf is like by then, and who of it the second cycle knows.
+

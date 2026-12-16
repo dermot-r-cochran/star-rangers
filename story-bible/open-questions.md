@@ -481,6 +481,8 @@ His words, verbatim: *"Solar System and Celtic Union do eventually form an Inter
 2. **What the Solar System gains:** (a) recommended, its habitats' voting seats continue beside the other three; (b) one seat for the whole system; (c) unsaid.
 3. **The name,** because *Babylon 5* has an Interstellar Alliance with its own Rangers: (a) recommended, *the Alliance of Four*; (b) keep it; (c) another of his.
 
+**Addendum, 16 December 2026: New Cotswolds joins.** His words, verbatim: *"New Cotswolds joins The Community during the Fifth Millenium"* (`origin: his`). It becomes a formal member, not an informally protected colony, at some point between 4001 and 5000 UCSD, after crossings of the Evenlode corridor resume. The 2826 file and Season 20 stay closed, and Season 20 never foreshadows it (`origin: extension`). Open until a chapter needs them: the year; whether it is already a member by 4275; when crossings resume and who crosses first; any Oversight Council seat.
+
 ## A new story thread and metacycle, starting around 4275 UCSD — `intake-2026-12-11-new-metacycle-4275.md`, 11 December 2026 — RULED 11 December 2026, all as recommended (*"All as recommended"*): 1 (a) and 2 (a); 4 NAMED 11 December 2026, *The Fifth Millennium*; 3 NARROWED 14 December 2026, what a survivor carries RULED the same day, who survives RULED 15 December 2026, all as recommended, with no upper limit on a Krenyi life (his word); 5 ADDED 15 December 2026, Tobble's universe, Tobble still presides RULED the same day, the rest OPEN
 
 His words, verbatim: *"A new story thread and metacycle starting around 4275 UCSD"*. A UCSD date places a story in the first universe-membrane's history, while a new metacycle needs another membrane (the 27 November axis), so the two halves pull apart.
