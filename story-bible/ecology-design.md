@@ -2857,8 +2857,9 @@ Each is `origin: extension`, his to overrule.
   settlement's light is called *the sun*, as anybody's is.
 - **The night.** Whether there is a moon is **not established**, so no
   chapter writes moonlight. The night sky holds the smudge
-  (`src/lore/the-honest-dark.md`), and E05 is the first chapter to look at
-  it.
+  (`src/lore/the-honest-dark.md`). E02 glimpses it from a window, where the
+  villages call it *home*, and E05 is the first chapter to look at it
+  directly (corrected 16 December 2026, after E02 was drafted).
 - **Gravity and air.** Close enough to Earth's that carried stock, carried
   seed and unmodified people work in them, as the page's picture shows.
   Nothing closer is said, and no chapter remarks on either.
