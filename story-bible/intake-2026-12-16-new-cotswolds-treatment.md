@@ -34,7 +34,7 @@ Every choice in `new-cotswolds-season-treatment.md`, *Choices that are his*, is 
 
 ## Where it sits in the order (`origin: accepted`)
 
-**Order RULED 16 December 2026** (his *"All as recommended"*): *The Return Book* (New Cotswolds) keeps Season 20, *The Measure* becomes Season 21, and neither is drafted until Season 19 is finished. Not taken: *The Measure* first, with New Cotswolds as Season 21; New Cotswolds started alongside Season 19. The options were put to him as if no chapter of either existed. S20E01 *A Wall That Has Moved* (#2872) was already drafted, and it merged the same minute he ruled, so it stands, and the wait is read as covering Season 20 from Episode 2 and all of Season 21 (that reading is Opus's, his to correct).
+**Order RULED 16 December 2026** (his *"All as recommended"*): *The Return Book* (New Cotswolds) keeps Season 20, *The Measure* becomes Season 21, and neither is drafted until Season 19 is finished. Not taken: *The Measure* first, with New Cotswolds as Season 21; New Cotswolds started alongside Season 19. The list he answered did not mention S20E01 *A Wall That Has Moved* (#2872), which he approved in its own session the same morning (*"Yes, merge it"*). So that chapter stands, and the wait is read as covering Season 20 from Episode 2 and all of Season 21 (that reading is Opus's, his to correct).
 
 ## Work owed
 
