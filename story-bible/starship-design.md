@@ -863,8 +863,11 @@ vessel is *the vessel* until the drafts name it.
 
 - **What the published record holds, and all of it** (canon,
   `src/lore/ascent-javelins.md`; searched on `origin/main`, 16 December 2026).
-  No chapter names a javelin or a landing craft. That page, with a line
-  each on Titan's and Ligeia's pages, is what the record holds. A javelin *"rides a launch cradle to near-vertical, fires a hard
+  No chapter names a javelin or a landing craft, and that page is where
+  the record describes them. The pages for Titan, Ligeia, Lúnasa and the
+  fusion ceiling mention them in a line or two each, and three chapters
+  written before the rule still say *shuttle*, which stands as written
+  (S01E03C04, S02E13C01, S06E00C01). A javelin *"rides a launch cradle to near-vertical, fires a hard
   boost"* and passes through *"ballistic boost off the cradle, air-breathing
   aerodynamic climb through the middle atmosphere, and closed-cycle rocket
   flight for orbital insertion"*. A landing craft comes down *"as an unpowered
@@ -876,8 +879,12 @@ vessel is *the vessel* until the drafts name it.
   crews, and launches held for weather"*, and *"no javelin ascends through
   weather its certification excludes"*. Titan's page gives the light-world
   case in words only: *"a short, cheap climb"*. Of survey vessels the pages
-  say only that they exist, fold and descend to worlds (`tsittak.md`,
-  `ollune.md`, `elsha-rootkin.md`). The seed is *"the made mind of a
+  give no design. They fold and they descend to worlds (`tsittak.md`,
+  `ollune.md`); one carries *"the planetary survey crew of a Survey
+  vessel"*, *"under a Field Officer"* (`elsha-rootkin.md`); a *"routine
+  fold-adjacent mapping pass"* found Saltmere (`planets/saltmere.md`); and
+  *Patience First* was *"a modified survey vessel"* with six aboard
+  (`src/timeline/2714-patience-first-departs.md`). The seed is *"the made mind of a
   long-range survey vessel"* (`intake-2026-12-08-character-seeds-corps.md`).
 - **Purpose** (derived from the treatment). A Survey Corps hull that carries
   one contact party along one drift route, keeps a parking orbit for a
@@ -918,13 +925,14 @@ vessel is *the vessel* until the drafts name it.
   skids on open rock. In Lentane's air the same wing must fly about 1.4 times
   as fast as on Earth to carry the same mass (√(0.596 / 0.30); the design's
   own figure). Folded, it goes up in the javelin's bay as cargo. It lands
-  **about 27 t**: itself 5.0, the javelin dry 9.0, hydrogen 6.5, the camp
+  **about 29 t**: itself 5.0, the javelin dry 9.0, hydrogen 9.0, the camp
   4.6, the party 0.4, and about a twentieth more as braking propellant
   (150 m/s of braking at an exhaust speed of 3 km/s).
 - **The field javelin** (derived; masses and lengths *chosen*). One winged
   body about **30 m** long and 3.4 m across: flight deck forward for a pilot
-  and a co-pilot, a bay of about 55 m³, an oxygen tank of 32 m³, a hydrogen
-  tank of 86 m³, intakes under the body, nozzles at the tail. It burns
+  and a co-pilot, two seats behind them for the rest of the party (the
+  page's *"with the passengers behind them"*), a bay of about 55 m³, an
+  oxygen tank of 30 m³, a hydrogen tank of about 120 m³, intakes under the body, nozzles at the tail. It burns
   hydrogen in oxygen, so its exhaust is water. Sheet F's javelin is a
   passenger craft of 40 to 60 m at a port, and this one is the smallest that
   closes the loop below.
@@ -971,20 +979,22 @@ vessel is *the vessel* until the drafts name it.
   The air-breathing figure takes 1,350 m/s of the climb at an effective
   exhaust speed of 24,500 m/s (*assumed*, from real air-breathing engines).
   At 3.25 the javelin leaves the rock at **61.8 t**: 19.0 t and **42.8 t of
-  propellant**, of which 36.7 t is oxygen and 6.1 t hydrogen at six to one.
+  propellant**. The air-breathing leg burns hydrogen alone, about 2.9 t of
+  it. The rest, 39.9 t, is burnt at six to one. So the tanks hold **34.2 t
+  of oxygen and 8.6 t of hydrogen**.
 - **Does an air-breathing climb work there?** (derived). **Yes, and the
   javelin does not need it.** Lentane's air at the ground holds 0.09
   atmospheres of oxygen. That is 43% of the oxygen in Earth's sea-level air,
   as much as Earth's air holds at about 6,600 m, and air-breathing engines
   work on Earth far above that. The air also thins more slowly, so the
   breathable corridor is deeper: oxygen as thin as Earth's at 25 km is found
-  at about 32 km. With oxygen three tenths of the air, each kilogram
+  at about 31 to 35 km. With oxygen three tenths of the air, each kilogram
   swallowed carries more oxygen and less ballast than Earth's. So the middle
   regime works. But a rocket alone reaches orbit here at a mass ratio of
   4.19, which a single body can build, where Earth asks 8.47, which is why a
   standard javelin breathes air at all. The middle regime saves about three
   tenths of the propellant (42.8 t against 60.5 t). On Lentane that is
-  17.7 t less oxygen to make. The rest of Lentane's air and its temperature
+  17.7 t less oxygen to make (34.2 t against 51.9 t). The rest of Lentane's air and its temperature
   are not established, so these are good to a few tenths, as the design says
   of its own flight figures.
 - **The throw, in time** (derived by proportion from the page; the takeover
@@ -1005,10 +1015,11 @@ vessel is *the vessel* until the drafts name it.
      javelin comes down dry of oxygen and carries its hydrogen. An air plant
      at the cradle takes oxygen from Lentane's own air, where it is three
      tenths of every breath, and fills the javelin's tank over about fifty
-     standard days: 734 kg a day, about 46 kW at 1.5 kWh a kilogram
+     standard days: 684 kg a day, about 43 kW at 1.5 kWh a kilogram
      (*assumed*). The same plant makes the shelter's air and fills the masks'
      bottles (`contact-design.md`, section 6). It is why the landing craft
-     sets down 27 t and not 65 t.
+     sets down 29 t and not 65 t. The hydrogen is brought either way and is
+     kept cold on the rock for the season, which the plant's power covers.
   2. *Power.* About 60 kW, day and night. It cannot be taken as sunlight,
      because nothing of the star is ruled. The fusion-ceiling page shows *"a
      plain grey fusion core box"* at a young settlement and speaks of

@@ -4,7 +4,7 @@
 
 ## His words (`origin: his`)
 
-Asked on 16 December 2026 whether the design the treatment lists as owed should be done now, with Seasons 19 and 20 complete, he answered, as relayed by the coordinating session, verbatim:
+On 16 December 2026, with Seasons 19 and 20 complete, he ruled that the design the treatment lists as owed goes ahead. His words were relayed by the coordinating session, verbatim. The wording of the question he was answering is not held by this session:
 
 > Yes, design now
 
@@ -102,7 +102,7 @@ The pass and the party's forming use half the interval, the season on the ground
 
 **The far staging site is given as days only.** By sheet I's law a passage of fourteen days is about 0.15 AU. If the site were a trojan point of Lentane's own orbit, that would be the size of the orbit, and so a statement about the star, which is not ruled. So the site's kind and place are not given, and the drafts say *fourteen days* and no more.
 
-**Ground days against UCSD days.** The landing is taken at dawn. Ground day *n* begins on UCSD day 80 + 1.25 × (*n* − 1), whole part.
+**Ground days against UCSD days.** The landing is taken at dawn. Ground day *n* begins on UCSD day 80 + 1.25 × (*n* − 1), whole part. A ground day is thirty hours, so it runs into the next UCSD day: ground day 60 dawns late on day 153, and the throw, near its midday, falls on day 154.
 
 | Ground day | UCSD day of 2842 | Season word (a reading, as sheet I reads them) | What |
 |---|---|---|---|
@@ -115,7 +115,7 @@ The pass and the party's forming use half the interval, the season on the ground
 | 41 | 130 | Spring | Vantry's count; the tenth call (E05) |
 | 51 | 142 | Late Spring | The squall; *nine days off* (E06) |
 | 55 | 147 | Late Spring | The saying, at dusk and after dark (E07C01) |
-| 60 | 154 | Late Spring | The throw (E07C02) |
+| 60 | 153 into 154 | Late Spring | The throw, on day 154 (E07C02) |
 
 The record fixes no day on which one season gives way to the next (`src/glossary/ucsd.md`), so the words are a reading.
 
@@ -188,10 +188,17 @@ The checks: Vantry's 120 hours is four of Lentane's days (120 / 30), and the cer
 | With air breathed for 1,350 m/s of it | e^(4,950 / 4,400) × e^(1,350 / 24,500) = 3.080 × 1.057 | **3.25** | derived |
 | Mass on the rock | 19.0 × 3.25 | 61.8 t | derived |
 | Propellant | 61.8 − 19.0 | 42.8 t | derived |
-| Oxygen and hydrogen at 6 to 1 | 42.8 × 6/7 and 42.8 / 7 | 36.7 t and 6.1 t | derived |
-| Propellant, rocket all the way | 19.0 × (4.19 − 1) | 60.5 t | derived |
+| Mass when the air-breathing leg begins | 61.8 / e^((300 + 41 × 5.84) / 4,400) = 61.8 / 1.130 | 54.7 t | derived |
+| Hydrogen burnt in that leg, with no oxygen carried for it | 54.7 × (1 − 1 / 1.057) | 2.9 t | derived |
+| Propellant burnt as rocket, at 6 to 1 | 42.8 − 2.9 = 39.9 t | 34.2 t oxygen, 5.7 t hydrogen | derived |
+| **In the tanks at the throw** | | **34.2 t oxygen, 8.6 t hydrogen** | derived |
+| Oxygen made a day, over 50 days | 34,200 / 50 | 684 kg, about 43 kW at 1.5 kWh/kg | derived; the rate assumed |
+| Landed mass | (5.0 + 9.0 + 9.0 + 4.6 + 0.4) × 1.05, the hydrogen with 0.4 t over | 29.4 t | derived |
+| Landed mass if the javelin came down full | (5.0 + 9.0 + 42.8 + 4.6 + 0.4) × 1.05 | 64.9 t | derived |
+| Propellant, rocket all the way | 19.0 × (4.19 − 1) | 60.5 t, of it 51.9 t oxygen | derived |
 | Scale height of the air | RT / (μg), with T = 250 to 280 K and μ = 0.0292 kg/mol | 12.2 to 13.6 km | assumed |
 | Height with the pressure of Earth's 100 km | ln(0.30 / 3.2 × 10⁻⁷) = 13.75 scale heights of 12.2 km | 167 km | derived |
+| Height where oxygen is as thin as Earth's at 25 km | Lentane's ground air holds 0.43 of Earth's sea-level oxygen and Earth's at 25 km holds 0.033; ln(0.43 / 0.033) = 2.57 scale heights | 31 to 35 km | derived |
 | The boost on Earth | 300 m/s in 90 s | 3.33 m/s² gained, 13.1 m/s² felt | derived from canon |
 | The same push on Lentane | 13.1 − 5.84 | 7.3 m/s² gained | derived |
 | The boost's length there | 300 / 7.3 | 41 s, ending 6.2 km up | derived |
@@ -271,7 +278,7 @@ The full answers, with the published lines quoted, are in the treatment beside e
 Six. Each is a real fork: the first two are the conflicts, and the other four are places where the published pages allow more than one design and the season reads differently for each. (a) is recommended in each.
 
 1. **What the party records, and why Nakagawa allows it.** `origin: recommendation`
-   - (a) **Recommended.** From the first night the camp's fixed heads keep what is sent across the open rock to the camp, by an order with Nakagawa's name on it and a reading under it: a call put out over bare rock toward a camp, on the first night there is a camp, is taken as said to the camp, as the arrival knocks were on Fliade (*"Those are said to the party"*). No instrument that keeps sound goes forward of the shelter, so nothing of the stand's talk among itself is in reach. The log says each night what was kept and from where. On the day the desk learns it is speech (E02), Nakagawa gives the order again, knowingly, by the rule *"kept on purpose from the day you know what it is"*. *Basis:* it uses only what S14E02C02 says; it keeps E02 to E06, whose corpus is then the calls to the camp; and E06's line that the marking has *"not been heard"* used of one another reads more modestly on it. *Cost:* on the first night the reading is one Nakagawa wants, so by Nakagawa's own rule it is entered last.
+   - (a) **Recommended.** From the first night the camp's fixed heads keep what is sent across the open rock to the camp, by an order with Nakagawa's name on it and a reading under it: a call put out over bare rock toward a camp, on the first night there is a camp, is taken as said to the camp, as the arrival knocks were on Fliade (*"Those are said to the party"*). No instrument that keeps sound goes forward of the shelter, so the stand's ordinary talk does not reach a recorder. The log says each night what was kept and from where. On the day the desk learns it is speech (E02), Nakagawa gives the order again, knowingly, by the rule *"kept on purpose from the day you know what it is"*. *Basis:* it uses only what S14E02C02 says; it keeps E02 to E06, whose corpus is then the calls to the camp; and E06's line that the marking has *"not been heard"* used of one another reads more modestly on it. *Cost:* two things. A fixed head cannot tell whom a call is to: a call made inside the stand for someone else, if it is loud enough to cross 3.6 km, is kept as well, and the reading has to cover it. And on the first night the reading is one Nakagawa wants, so by Nakagawa's own rule it is entered last.
    - (b) The party keeps everything its instruments can hear, and the lapse is found later and is the survey lead's. It gives Nakagawa a second lapse beside the season's turn.
    - (c) Nothing is recorded until a count is answered, and the first nine nights exist only on Maalouf's sheets. It is the strictest reading of Fliade, and it takes away E02, which needs the recorder's nine nights. It would reopen the outline.
 2. **What E06 may claim about asking.** `origin: recommendation`
@@ -279,15 +286,15 @@ Six. Each is a real fork: the first two are the conflicts, and the other four ar
    - (b) The treatment's words stand, *"a world where nothing could be asked"*, as Nakagawa's own first thought in a viewpoint block, corrected within the chapter. It shows the lead overstating, which is a lapse the outline does not list.
    - (c) E06 does not say where the order came from. The recognition loses its ground.
 3. **The vessel's complement.** `origin: recommendation`
-   - (a) **Recommended.** Four people and Quillon. All four go down and the hull keeps its orbit under the made mind. *Basis:* principle 11, and the treatment's *"only as Quillon's voice"*. *Cost:* it assumes a made mind may keep a hull with nobody aboard, which this work did not find stated either way.
+   - (a) **Recommended.** Four people and Quillon. All four go down and the hull keeps its orbit under the made mind. *Basis:* principle 11, and the treatment's *"only as Quillon's voice"*. *Cost:* it assumes a made mind may keep a hull with nobody aboard, which this work did not find stated either way. And the one page that shows a Survey vessel's people has a *"planetary survey crew"* aboard one *"under a Field Officer"* (`elsha-rootkin.md`), which reads as a survey crew carried by a vessel with people of its own.
    - (b) Six: two more stay aboard for the season, unnamed and off the page. It needs no assumption about made minds, and it puts two people in orbit for seventy-five days whom the party would speak to and the page would not show.
 4. **Who flies the party down and who flies it up.** `origin: recommendation`
    - (a) **Recommended.** Vantry holds the ascent rating and is the javelin's pilot. Nakagawa holds the descent rating and flew the party down. Each sits second to the other on a second-seat endorsement, which is less than the rating and is new to the record. *Basis:* three seats and four people; the page's *"one or the other far more often than both"*; the two viewpoints of E01 and E07C02 are then the flight deck's. *Cost:* a new small rule, and a flight rating on Nakagawa's page.
    - (b) No new rule: Nakagawa holds both ratings, the rare case the page allows, and Vantry the ascent rating. It gives a published character an uncommon distinction.
    - (c) Two fliers come down as well, six on the ground. It contradicts the accepted fact 4.
 5. **Where the javelin's oxygen comes from.** `origin: recommendation`
-   - (a) **Recommended.** It is made on the rock from Lentane's air, over about fifty days, by the plant that also makes the shelter's air. *Basis:* the page's *"propellant made and stored on site"*; the landing craft sets down 27 t where it would set down 65 t; and less that was brought stays on Lentane as exhaust (6 t of hydrogen, as water, against 43 t). *Cost:* a plant runs at the cradle all season, and it needs about 60 kW from a field core whose size no page gives.
-   - (b) The javelin lands full. Simpler on the ground, with nothing running. The landing is two and a half times as heavy, in air where a wing must fly 1.4 times as fast, and the hydrogen and oxygen must be kept cold for seventy-five days.
+   - (a) **Recommended.** It is made on the rock from Lentane's air, over about fifty days, by the plant that also makes the shelter's air. *Basis:* the page's *"propellant made and stored on site"*; the landing craft sets down 29 t where it would set down 65 t; and less that was brought stays on Lentane as exhaust (9 t of hydrogen, as water, against 43 t of water). *Cost:* a plant runs at the cradle all season, and it needs about 60 kW from a field core whose size no page gives.
+   - (b) The javelin lands full. Simpler on the ground, with nothing running. The landing is more than twice as heavy, in air where a wing must fly 1.4 times as fast, and the oxygen must be kept cold for seventy-five days as well as the hydrogen, which is kept cold under (a) too.
 6. **The shelter's air.** `origin: recommendation`
    - (a) **Recommended.** 60% oxygen at Lentane's pressure, which is the air of a town at 2,400 m. *Basis:* people live at that height for years, and it is the least oxygen that keeps the party well, on a world where fire is the one disaster.
    - (b) 83%, which is sea level. Kinder to the party and nearer to the air that real spacecraft found most dangerous.
@@ -348,7 +355,7 @@ All `origin: extension` unless marked. V is sheet J, C is section 6, F is this i
 
 ## Checks
 
-- **General statements.** Each *every*, *never*, *no*, *only* and *first* in the two new sections was read against `ascent-javelins.md` and the pages cited. The sheet's statement of what the record holds on javelins rests on a search of `src/` on `origin/main` for *javelin*, *landing craft* and *lander*, which found them on lore, journal and planet pages and in no chapter.
+- **General statements.** Each *every*, *never*, *no*, *only* and *first* in the two new sections was read against `ascent-javelins.md` and the pages cited. The sheet's statement of what the record holds on javelins rests on a search of `src/` on `origin/main` for *javelin*, *landing craft* and *lander*, which found them on lore, journal and planet pages and in no chapter. Three chapters written before the rule say *shuttle* and stand as written.
 - **The star and the orbit.** Nothing is given. Three places came near and were held back: the night has no trend, the staging site has no kind, and power is not taken from sunlight.
 - **The Fifth Millennium.** Nothing here looks forward to it.
 - **Peril.** Nothing here is a danger to anyone in the season. The propellant, the richer air and the throw are each given a distance or a rule and are no scene's beat.
@@ -356,6 +363,7 @@ All `origin: extension` unless marked. V is sheet J, C is section 6, F is this i
   1. No figure has had a second calculation.
   2. Whether a made mind may keep a hull alone was not found on a page.
   3. A field core's size and mass are on no page.
+  10. The mass loop is the weakest chosen figure beside the core: a 5 t glider that carries 23 t of javelin, hydrogen and camp down, and then folds into a 55 m³ bay beside 4 t of camp. It closes on paper. Whether it can be built is for Opus to look at first.
   4. How loud an Ossiri calls and how an Ossiri hears are not in the design. The voice table rests on an assumed 100 dB, and the 110 dB limit is a human's.
   5. The rest of Lentane's air and its temperature are not established, so the scale height, the absorption of sound and the nitrogen table are assumed.
   6. The share of a rocket's power that becomes sound in thin air is carried as a range.
@@ -376,7 +384,7 @@ All `origin: extension` unless marked. V is sheet J, C is section 6, F is this i
 ## Where it lands
 
 - `story-bible/starship-design.md`: sheet J and its open item.
-- `story-bible/contact-design.md`: section 6, a row of the table, the open items.
+- `story-bible/contact-design.md`: section 6 and the open items.
 - `story-bible/first-contact-season-treatment.md`: an answer under each of the eight points, and notes on what is now done.
 - `story-bible/open-questions.md`: a new section with the six choices.
 - `story-bible/narrative-gaps-checklist.md`: the season's line.

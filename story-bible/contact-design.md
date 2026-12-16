@@ -986,8 +986,9 @@ on the damp and on the rest of the air, which are not established).
   file: Strozzi composes and owns the error, and whoever sounds the sentence
   is a person.
 - **What is recorded, and where** (*choice 1*). Recommended: the camp's fixed
-  heads keep what is sent across the open rock to the camp, and nothing that
-  keeps sound goes forward of the shelter. That is section 4's rule, *"no
+  heads keep what reaches the camp across the open rock, and nothing that
+  keeps sound goes forward of the shelter. A fixed head cannot tell whom a
+  call is to, which is that choice's cost. That is section 4's rule, *"no
   unit be placed past the line"*, on new ground.
 - **What the lens keeps.** The fire-rock is in the open and is watched
   through the long lens. On Fliade Nakagawa's reading was that *"the one on
@@ -1108,7 +1109,6 @@ human in them.
 | Meridian sapients | Their own seas only; humans on sealed platforms, by proxy | Claw-percussion and a chemical channel, through a relay station's instrumentation | `meridian.md`, `s03e01c03.md` |
 | Ollune | A hydrogen hull, in freefall where possible; most never travel | Far word carried through the wall by a sounding pair; near word as a mark through a lock, read by a reader (names proposed) | `ollune.md`, `s01e00c08.md` |
 | The Told | Their own caverns; the survey in one air, at the line | Speech, unrecorded and untranslated; a stone moved; a light held low | `fliade.md`, `the-told.md`, S11–S14 |
-| The Ossiri (no page; the design is held, and this row is proposed) | Their own stands, which nobody else has entered; visitors on open rock in masks, along a marked way the Ossiri set (section 6) | Posture with voice by day, each pose held for its measure; the dark register by night and at a distance, each hold a counted silence. Read by a named linguist from recordings made at the camp, and answered by a person | `species-design.md`, `first-contact-season-treatment.md` |
 | Spiralites | Corryn Prime; no meeting room on record | Electromagnetic pulse, as speech; how anyone meets them is not established | `planets/corryn.md` |
 | Doreth | Their own sealed dome sections on Aspenar | Pressure-locked transit corridors, never shared air; their speech is not established | `planets/aspenar.md` |
 
