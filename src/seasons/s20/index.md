@@ -14,7 +14,7 @@ permalink: /seasons/s20/
 
 <h1 class="page-title">Season 20</h1>
 <p class="page-intro">
-  The first season of New Cotswolds, <em>The Return Book</em>. <a href="/star-rangers/lore/new-cotswolds/">New Cotswolds</a> is a limestone farming country in another galaxy, and the Archive's file on it stops with the last hull to come back. This season is told from inside the country, in 2826, by people the Archive has no means of knowing. They call it the shelf. It has one Detective, Anna Holloway, and what she finds is entered at the bench in a book of returns.
+  The first season of New Cotswolds, <em>The Return Book</em>. <a href="/star-rangers/lore/new-cotswolds/">New Cotswolds</a> is a limestone farming country in another galaxy, and the Archive's file on it stops with the last hull to come back. This season is told from inside the country, from 2826 into 2827, by people the Archive has no means of knowing. They call it the shelf. It has one Detective, Anna Holloway, and what she finds is entered at the bench in a book of returns.
 </p>
 <p class="page-intro">
   Episode 1 opens at work, at first light, after harvest. A waller of Netherwold is putting back a length of field wall that came down in the night. His neighbour's field has measured short against the survey by a stride, along the whole of that wall, and the constable has sent it up. The Detective walks the ground and hears them both.
@@ -30,6 +30,9 @@ permalink: /seasons/s20/
 </p>
 <p class="page-intro">
   Episode 5 opens on the strange thing itself: a child at Aldbury Parva points at the light over the wold and asks the oldest woman on the shelf which part of it she came from. Two parishes need a stone that is gone, she saw it set when she was about four, and the Detective goes to ask her where it stood.
+</p>
+<p class="page-intro">
+  Episode 6 opens on a place: the Netherwold wall of Episode 1, a year on, in rain, rebuilt a stride up the hill on the survey line. The Detective has seen the new landing stone set that morning, and comes home by Netherwold, sent by nobody. She reads the footing of the old wall, which was left in the ground. That evening the clerk of returns, going through Netherwold's parish return at the bench, turns up the entry of a year ago. The same evening, when it is all but dark, the Detective goes to the waller's door, before she has gone to the bench.
 </p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (20 | threadForSeason).id }}/">{{ (20 | threadForSeason).name }}</a></p>
 
