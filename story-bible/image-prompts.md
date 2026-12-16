@@ -7219,3 +7219,14 @@ Choices made against the record: a woman at work with her attention off-frame (t
 > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, standing eye height, moderate depth of field: a detective of New Cotswolds, a human farming country of limestone villages in another galaxy, at work at the edge of her village on an overcast late afternoon. She is a woman in her mid-forties, tall and composed, standing beside a drystone field wall of honey-coloured limestone where a few stones have shifted, one gloved hand resting flat on the top course, head turned along the wall toward something out of frame, reading it; she does not look at the camera. Her dark hair, touched with grey, is pinned up neatly. She wears a long, well-cut coat of dense matte charcoal wool, closed high at the neck with a plain stand collar, its fastening hidden, falling straight to mid-calf; a careful old mend at one cuff is worked so finely it reads as part of the garment. Plain dark gloves, plain dark trousers, sound low leather boots dusted pale with limestone. In her other hand a small closed notebook bound in plain grey card. Behind her, softly out of focus, the end of a village street of honey limestone houses with steep stone-tile roofs, glazing set flush, and walled green fields rising to the wold. At the street's end a small, low yard robot of pale composite and dull metal stands still, visibly very old: its panels mismatched in tone from generations of careful repair, every seam clean.
 >
 > Name and refuse the stock objects: no tweed, no pearls, no deerstalker, no hat, no magnifying glass, no pipe, no trench coat, no belted coat, no buttons, no brooch, no jewellery, no handbag, no period costume of any decade, no uniform, no badge, no weapon. No cars, no vans, no asphalt, no road markings, no kerbs, no street lights, no telegraph poles, no wires, no telecoms mast, no field gate, no sheep or cattle in frame. Clean and kept: no litter, no mud on the street, no neglect. No text, letters, numerals or signage anywhere; the notebook is closed. A real photograph: fine grain, a real lens, honest overcast light; not a render, not CGI, not a film set, not a costume drama.
+
+## 2026-12-16 — Maud Okoro's portrait (Opus, desktop)
+
+Prompt of record: `images.md` § 128, unchanged.
+
+### characters/maud-okoro.jpg — filed 16 December 2026
+
+- **Type:** generation with one reference image, `src/images/chapters/s02e13c01.jpg` (her arms, tunic and brace, and the dock).
+- **Tool:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only maud-okoro --variations 4`; take 3 of four, at Dermot's *"Yes, use take 3"*. Verdicts in `images.md` § 128.
+- **Retouch:** none.
+- **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.
