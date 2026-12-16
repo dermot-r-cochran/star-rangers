@@ -63,13 +63,13 @@ Three. Each is a real fork: the outline, the cast or the first episode reads dif
    - (b) A voice only. Nothing is sounded until the way has reached the camp. *Cost:* E02's count given back cannot happen, and the outline is reopened at its second episode.
    - (c) An instrument only. The party never voices a word of theirs. *Cost:* E06's *leaving* cannot be said, E07C01 becomes a count and its rests, and *"The voice is Maalouf's"* no longer stands.
 2. **What the instrument is, and why the party has it.**
-   - (a) **Recommended.** A signal horn worked by a hand bellows, one note, brought in the camp's kit as the means of Nakagawa's second standing order, the announcing of heavy movements. It was never meant to answer anyone. *Basis:* it is played masked; its note stops with the hand, so a rest stays a rest; it arrives about 13 dB over the stand's own call; and it gives the second order a means, which nothing read for this supplies. *Cost:* E01 gains a fact the outline leaves unsaid. From E02 the one horn announces and counts, and whether the stand hears two things is not established. A horn's note is nearer a voice than a stroke is.
-   - (b) The same horn, brought as the camp's own recall signal for a person at the cradle two kilometres off. *Basis:* it touches nothing in E01. *Cost:* how the party announces a heavy movement stays unsaid, and the horn's first sounding toward the stand is E02's.
+   - (a) **Recommended.** A signal horn worked by a hand bellows, one note, brought in the camp's kit as its own hand signal, the back-up for calling a person in from the cradle or the way when a set fails. It was never meant to answer anyone, and it announces nothing. *Basis:* it is played masked; its note stops with the hand, so a rest stays a rest; it arrives about 13 dB over the stand's own call; and it touches no line of E01 or of the outline's second lines. *Cost:* how the party announces a heavy movement in E01 stays unsaid, as the outline leaves it. A horn's note is nearer a voice than a stroke is, and what it is to an Ossiri is not established.
+   - (b) The same horn, brought as the means of Nakagawa's second standing order, the announcing of heavy movements: Fliade's knock, made to carry an hour's walk. *Basis:* it gives that order a means, which nothing read for this supplies. *Cost:* it touches four lines of the ruled outline. In E03 and E04 the stand could be gathering to the horn and not to the raised cradle, so the second lines gain a rival reading. E05's reading of *"a going that did not follow"* has to be told apart from it. In E07C01 the javelin is raised while all four are at the forward post, 1,950 m from the horn, so the order is broken that evening or the horn gave up announcing in E05. And one horn would then announce and count.
    - (c) A plate hung and struck, made at the camp from its own kit after the ninth night. *Basis:* a stroke is the plainest tally, and it is Fliade's knock again. *Cost:* it arrives at about 23 dB, the level of the stand's own call, with nothing in hand. It rings into the hold unless a hand stops it. And the design names striking a shared support as the offence itself: a hung plate strikes no support, but the party could not know how a stroke is heard.
 3. **Who sounds.**
-   - (a) **Recommended.** Vantry sounds every count: on the horn from the camp, as a voiced tally at the forward post, and on the horn from the cradle on the last day. Maalouf voices the sentence of E07C01 and plays nothing. Strozzi composes throughout. *Basis:* the horn announces the cradle's movements and the cradle's checks are Vantry's; the treatment gives her tables before sentences; the cast table's *"from Episode 7 the party's voice"* stays true of Maalouf; and the glossary has it that a xenomusicologist on a Survey rotation *"is not there to perform"*. *Cost:* the navigator is given a second craft, and the one musician in the party does not play.
-   - (b) Maalouf sounds everything from E02. *Basis:* she holds the measure. *Cost:* she is the party's voice five episodes early, and she performs, against the glossary's sentence.
-   - (c) Strozzi sounds what he composes until E07. *Basis:* one name for the words and the sound. *Cost:* E04 shows that he cannot keep a measure unaided.
+   - (a) **Recommended.** Vantry sounds every count: on the horn from the camp, as a voiced tally at the forward post, and on the horn from the cradle on the last day. Maalouf voices the sentence of E07C01 and plays nothing. Strozzi composes throughout. *Basis:* the treatment gives Vantry tables before sentences; she is at the cradle, as the javelin's pilot, when the last count must cross 2,000 m; the cast table's *"from Episode 7 the party's voice"* stays true of Maalouf; and the glossary has it that a xenomusicologist on a Survey rotation *"is not there to perform"*. *Cost:* the treatment gives Maalouf the voice in E07C01 *"because the rest must be kept exactly"*, and under this option Vantry has kept rests since E02, so that reason has to be read as being about the several rests of a sentence. The navigator is given a second craft, and the one musician in the party does not play.
+   - (b) Maalouf sounds everything from E02. *Basis:* she holds the measure, and the treatment's reason for her in E07C01 then needs no reading. *Cost:* she is the party's voice five episodes early, and she performs, against the glossary's sentence.
+   - (c) Strozzi sounds what he composes until E07. *Basis:* one name for the words and the sound. *Cost:* in E04 he stands for a measure and *"does not know for how long"*. That is one occasion, and it is the only evidence the outline gives of how he keeps a length.
 
 ## Settled without asking him, and his to overrule (`origin: extension`)
 
@@ -78,7 +78,6 @@ Each is routine design inside a rule named. None is ruled.
 - **The four stay the night at the forward post in E07C01** (rule: section 6's *"stays until it comes back"*, and the outline's *"once after dark"*). Section 6's *"Nobody at night"* takes one exception.
 - **No timepiece is watched; a hold is counted** (rule: the treatment's *"the rest must be kept exactly"* as its reason for Maalouf).
 - **The horn stays at the camp and does not go to the forward post** (rule: section 6's list of what the post holds).
-- **The announcing signal is not changed after E02** (rule: Fliade's *"a knock is not changed to find out"*).
 - **A count is given back in the spacing the stand used** (rule: E02's *"on the stand's measure, since the party has none of its own"*).
 - **No gesture is made as a word** (rule: ruled choice 3, where a vocabulary of signs was the option not taken).
 - **A stance is given back as heard and logged as that** (rule: this file's *No smoothing*, and failure mode 8).
@@ -100,7 +99,7 @@ L is the entry in `language-design.md`.
 | 6 | Their voiced speech is of a kind a human voice can roughly follow; how roughly is not established | recommendation (1) |
 | 7 | The instrument carries number and rest only, and a count is a tally | recommendation (1) |
 | 8 | A signal horn worked by a hand bellows, one note, brought | recommendation (2) |
-| 9 | The horn is the means of E01's second standing order | recommendation (2) |
+| 9 | The horn is the camp's own hand signal, and announces nothing | recommendation (2) |
 | 10 | The horn's figures: 100 dB needed, about 113 dB given, about 36 dB at the stand | extension, derived from assumed values |
 | 11 | The test for *played by hand* | extension |
 | 12 | Vantry sounds the counts; Maalouf voices E07C01; Strozzi composes | recommendation (3) |
@@ -115,7 +114,7 @@ L is the entry in `language-design.md`.
 | 21 | E07C02's count is sounded on the horn, not said | extension, derived |
 | 22 | What the party may claim, sorted by kind | extension |
 
-Assertions 6 and 9 say something beyond the design: 6 of the Ossiri, 9 of the first episode. Both are inside a choice.
+Assertion 6 says something of the Ossiri beyond the design, and it is inside choice 1. Under choice 2 (b), assertion 9 would instead say something of the first episode.
 
 ## Found on the way
 
@@ -134,7 +133,7 @@ Assertions 6 and 9 say something beyond the design: 6 of the Ossiri, 9 of the fi
 - **Peril and drama.** None is added. The night at the post is a wait, with its oxygen worked.
 - **The Fifth Millennium.** Nothing here looks forward to it.
 - **The held pages.** `ossiri-pages-draft.md` was read for what the entry bears on and was not edited.
-- **Style.** The entry was scanned with the style critic's scanner against the story bible and repaired by line.
+- **Style.** The entry was scanned with the style critic's scanner against `contact-design.md`. No rate was at twice the baseline. One cluster of three sentences opening *It is not* was merged.
 
 ## Not checked or not derivable, said plainly
 
@@ -154,7 +153,7 @@ Assertions 6 and 9 say something beyond the design: 6 of the Ossiri, 9 of the fi
 - **Opus's check of the sums** in the entry's *Figures*.
 - **One figure for this stand's measure,** in seconds, inside the design's ten to fourteen. The entry fixes none.
 - **How the stand's own count is recognised as a count** in E02, without printing it.
-- **The form of the announcing signal** in E01, if choice 2 (a) stands: how many notes, and before which movements.
+- **By what means the party announces a heavy movement** in E01. The outline leaves it unsaid, and so does choice 2 (a).
 - **How many nights anyone is asked to spend outside** to sound a count after dusk. Dusk and first light need no such watch.
 - **Whether a mask's feed can be kept at the nose while speaking,** which would lift the length limit. It is sheet J's, or the drafts'.
 - **One sentence on the held people's page,** when it goes live, on how the first party answered.

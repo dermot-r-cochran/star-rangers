@@ -591,8 +591,8 @@ Who may correct one is **not established**.
 the people's own name *"as the survey renders its voiced half"* (ruled,
 choice 4 (a)), and a named Ossiri is written the same way (the treatment's
 choice 7 (a), ruled). One thing follows for this entry and is derived. A
-spelling made by a surveyor's ear is a rendering, as *the held* is for
-*Ollune*. It says how a sound struck one listener. It gives no sound of
+spelling made by a surveyor's ear is a rendering, as the spelling *Ollune*
+is. It says how a sound struck one listener. It gives no sound of
 theirs, and nothing may be built from its letters.
 
 **More than one language** (design). The spoken languages differ from stand
@@ -645,22 +645,27 @@ shows no light after dusk.
   voice or under it, because a low sound loses least over distance.
 - **Brought, not made there** (proposed). It comes down in the camp's kit,
   inside the 0.7 t that sheet J lists as the rest of the camp, and goes up
-  again. Nothing of
-  Lentane is used in it or to hold it.
-- **Never meant for this** (proposed; it gives E01 a fact the outline leaves
-  unsaid). E01's second standing order is that the party *"announces every
-  heavy movement before it makes one"*. Nothing read for this says by what
-  (the treatment, sheet J, section 6 and both intakes). This entry
-  proposes that the horn is the means: Fliade's knock, made to carry across
-  an hour's walk. It was packed to announce. Nobody packed it to answer, and
-  on the first night the order is that nobody answers. In E02 it is the one
-  thing in the camp that can be heard at the stand and is played by hand, so
-  the count goes back on it.
-- **Two uses, kept apart** (proposed). From E02 the horn announces and
-  counts. The announcing signal stays exactly as E01 had it, on Fliade's
-  ground that *"a knock is not changed to find out"*. A count is a run of
-  short notes and its rest. Whether the stand hears two things or one is
-  **not established**.
+  again. Nothing of Lentane is used in it or to hold it.
+- **Never meant for this** (proposed). It is the camp's own hand signal,
+  the back-up for calling a person in from the cradle or the way when a set
+  fails, since a voice does not carry two kilometres in this air (*Figures*,
+  table 1). It was packed for the party's own use. Nobody packed it to
+  answer, and on the first night the order is that nobody answers. In E02 it
+  is the one thing in the camp that can be heard at the stand and is played
+  by hand, so the count goes back on it. Nothing requires it to have been
+  sounded before then.
+- **It is not made the means of E01's second order** (proposed). E01 has the
+  party announce *"every heavy movement before it makes one"*, and nothing
+  read for this says by what (the treatment, sheet J, section 6 and both
+  intakes). Making the horn that means was weighed, and is option (b) of
+  choice 2. It was set aside because it touches four lines of the outline.
+  E03's and E04's second lines would gain a rival reading, since the stand
+  could be gathering to the horn and not to the raised cradle. E05's reading
+  of *"a going that did not follow"* would have to be told apart from that.
+  And in E07C01 the javelin is raised while all four are at the forward
+  post, 1,950 m from the horn, so either the order is broken that evening or
+  the horn gave up announcing in E05. By what means the second order is
+  carried out stays the outline's, and unsaid.
 - **Where it stands** (proposed). At the camp, in the open, a few paces from
   the shelter on the side toward the stand, its bell toward the stand's
   break. It does not go forward: section 6 lists what the forward post
@@ -673,10 +678,10 @@ shows no light after dusk.
   arm on a bellows gives about 113 dB, which arrives at about 36 dB. That is
   13 dB in hand over the stand's call, and the margin is wanted because
   **how an Ossiri hears is not established**.
-- **What it is not.** It is not a voice, and no draft has it speak. It keeps
-  no sound and repeats none. It is not struck, and nothing is struck on the
-  rock. It is not the cry, which is voice alone and *"not the party's to
-  use"* (E04).
+- **What it is not.** It is no voice, and no draft has it speak. It keeps no
+  sound and repeats none. Nothing is struck, on it or on the rock. And it
+  never gives the cry, which is voice alone and *"not the party's to use"*
+  (E04).
 
 **The test for *played by hand*** (proposed; from section 1's *"as a player
 voices an instrument"* and the treatment's reworded rule). Every sound
@@ -692,10 +697,14 @@ keyed, a voice through a powered horn and anything that plays back fail it.
   many, and which rests.
 - **Vantry sounds the count**: on the horn from the camp in E02 and after,
   as a voiced tally at the forward post from E03 to E06, and on the horn
-  from the cradle on ground day 60. The horn is already hers, since the
-  heavy movements it announces are the cradle's and the cradle's checks are
-  hers (the treatment, E05). The treatment casts her as someone for whom *"a table
-  costs her less than a sentence"*. A count is nearer a table.
+  from the cradle on ground day 60, where she is the javelin's pilot and
+  the last count has to cross 2,000 m. The treatment casts her as someone
+  for whom *"a table costs her less than a sentence"*. A count is nearer a
+  table. One tension is named. The treatment gives Maalouf the voice in
+  E07C01 *"because the rest must be kept exactly"*, and under this choice
+  Vantry has kept rests since E02. The reading taken is that a count has one
+  rest, and a sentence has several, falling between stretches that only
+  Maalouf has heard at their length.
 - **Maalouf voices the sentence in E07C01**, as the outline has it, and is
   *"from Episode 7 the party's voice"* as the cast table says. She plays
   nothing. The glossary's line stands: *"A xenomusicologist on a Survey
@@ -755,8 +764,9 @@ keyed, a voice through a powered horn and anything that plays back fail it.
    and no held half of any name, its own included.
 2. **Any word across the gap.** From the camp it has numbers and rests. It
    cannot say what a number is a number of.
-3. **Anything it has not heard.** At a reach it can give back stretches of
-   the stand's speech and cannot build a new one.
+3. **Anything it has not heard.** At a reach the desk puts stretches it has
+   heard into an order, which is all that E06's *"the sentence the desk can
+   build"* can mean. It makes no new stretch.
 4. **A mention.** It knows one length of hold, the full measure, and does
    not know what a shorter one says. So everything it says is said at full
    weight. If a thing said in the dark binds, everything the party has said
@@ -889,7 +899,8 @@ outline is rewritten here.
   settle what was heard without printing it.
 - **E03.** *"One answers the camp's counts at once."* It holds: the camp's
   counts are the horn's. *"Next morning it keeps the count back"*: from
-  thirty metres, a voiced tally.
+  thirty metres, a voiced tally. Its second line, and E04's and E05's, are
+  untouched, since under choice 2 (a) the horn announces nothing.
 - **E04.** Nothing here touches it. The recorded cry is the last recorded
   sound played.
 - **E05.** *"The party has answered nine."* It holds. Each answer was a
