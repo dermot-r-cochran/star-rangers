@@ -1,3 +1,0 @@
-### Added
-
-- **The New Cotswolds thread treatment** (`story-bible/new-cotswolds-season-treatment.md`, indexed in `story-bible/open-questions.md`; 2026-12-16, drafted by Fable at Dermot's *"Start the New Cotswolds thread treatment"* (`origin: his`), reviewed by Opus). Proposed Season 20, *The Return Book*, 2826 to 2827 UCSD: Detective Anna Holloway's year of seven minor cases on the shelf, with no hull, no news and no Archive page. The design is `origin: extension`; twelve choices are open for him (`origin: recommendation`). No chapter is drafted, no thread is registered, and nothing under `src/` changes.

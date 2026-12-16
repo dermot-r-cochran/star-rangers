@@ -1,3 +1,0 @@
-### Changed
-
-- **The New Cotswolds thread treatment ruled** (`story-bible/intake-2026-12-16-new-cotswolds-treatment.md`, `story-bible/new-cotswolds-season-treatment.md`, `story-bible/open-questions.md`; 2026-12-16, Opus recording). Dermot took all twelve choices as recommended, verbatim *"Yes, all twelve"* (`origin: accepted`; the (b) and (c) of each are kept in the treatment, not taken): Season 20, *The Return Book*, thread `new-cotswolds`, 2826 to 2827, with no hull and the file kept closed. Two readings are `origin: extension`: the coming ecology row may not make the shelf naturally human-compatible, and Burdock is *it*. Owed: the ecology row, then E01. The thread is registered with the first chapter. Nothing under `src/` changes.
