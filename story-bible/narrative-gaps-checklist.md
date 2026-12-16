@@ -41,8 +41,9 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 | **The Infinite Castle and the Timeless Library** (Five Islands) | 13 | 13 | **Complete** — coda S13E08, a crowning entered three ways (28 November 2026) |
 | **The Quiet Houses** | 18 | 8 | **Season 18 complete** — registered 8 December 2026 with S18E01C01 *The Night's Line* (#2456); seven episodes, closed 9 December by the finale S18E07C01 *Go and Sit Down* and S18E07C02 *The Next Leaf* (#2492). Not tier-gated. Whether a second season follows is his, after he has read this one (treatment choice 16 (a)) |
 | **The Far Edge** | 19 | 8 | **Season 19 complete** — registered 15 December 2026 with S19E01C01 *The Long One* (#2860); seven episodes, closed 16 December by the finale S19E07C01 *The Last Night In* and S19E07C02 *The Reading Room* (#2889). Not tier-gated. |
+| **New Cotswolds** | 20 | 8 | **Season 20 complete** — registered 16 December 2026 with S20E01C01 *A Wall That Has Moved* (#2872); seven episodes, closed the same day by the finale S20E07C01 *The Reading* and S20E07C02 *On Its Footing* (#2893). Not tier-gated. |
 
-**Season 19 added 16 December 2026**, on its finale. The other rows are as counted on 14 December; Season 20 is in progress and has no row yet.
+**Seasons 19 and 20 added 16 December 2026**, on their finales, and the total re-counted from disk: 269 chapter files in twenty-one seasons (0 to 20) and eleven threads. The other rows are as counted on 14 December (253), and 253 + 8 + 8 = 269.
 
 **Re-counted from disk on 14 December 2026**, at `a7760540`: 253 chapter files in nineteen seasons (0 to 18), nine threads, the table above. Counted per `lib/storyline-threads.js`, chapters as `sNNeNNcNN.md` under each season; the per-season counts are in the note at the head of this file.
 
@@ -189,13 +190,16 @@ against `src/seasons/` on 20 October 2026 and held.
   (from its Episode 6) and 21 (*neither is drafted until Season 19 is
   finished*) ends with it.
 
-- [ ] **Season 20: *The Return Book*.** Treated 16 December 2026
+- [x] **Season 20: *The Return Book*.** Treated 16 December 2026
   (`new-cotswolds-season-treatment.md`), twelve choices ruled the same day,
   (a) on all (his *"Yes, all twelve"*). Episodes 1 to 5 landed the same day
   (#2872, #2876, #2878, #2880, #2882), the thread `new-cotswolds` registered
   with the first. Episode 6, *Green Stone*, landed the same day, its seven
   choices ruled, (a) on each (#2891; `intake-2026-12-16-s20e06.md`).
-  Owed: Episode 7, the finale in two chapters (Fable).
+  Episode 7, the finale in two chapters, *The Reading* and *On Its
+  Footing*, landed the same day, its nine choices ruled, (a) on each
+  (#2893; `intake-2026-12-16-s20e07.md`). The season is complete: seven
+  episodes, eight chapters.
 
 - [ ] **A first contact with the Ossiri: *The Measure*, working title.**
   Treated 15 December 2026 (`first-contact-season-treatment.md`;
