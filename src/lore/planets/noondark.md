@@ -14,6 +14,13 @@ locationType: "Moon"
 
 On Noondark the dark comes at midday and lasts about two hours. The night that follows is lit.
 
+<video controls preload="none" poster="/star-rangers/video/noondark-poster.jpg" style="width:100%;max-width:40rem;display:block;margin:1.5rem 0;background:#000">
+  <source src="/star-rangers/video/noondark.mp4" type="video/mp4">
+  Your browser does not support the video element. <a href="/star-rangers/video/noondark.mp4">Download the clip</a>.
+</video>
+
+*Ten seconds from a fixed camera on open ground at noon, looking across the plain to a far ridge as the last of the sunlight goes.*
+
 **Noondark** is a moon of a gas giant, and a frontier world. A charter colony landed there in 2801 UCSD under a settlement compact, and in 2826 UCSD it is still inside the generation that [a new world's power base takes to build](/star-rangers/lore/the-fusion-ceiling/). The moon is a cold nitrogen desert with ice in its ground. Nothing lives on it that the colony did not bring.
 
 ## The Moon and the Lamp
@@ -44,6 +51,6 @@ The colony holds the ground beneath the Lamp. Its needs are met, as they are eve
 
 ## What the Record Does Not Hold
 
-Noondark's star, and the giant's distance from it. Its distance from Sol and its place on the fold routes. The names of its settlement and of the ground around it. Who underwrote the founding. Its numbers. Whether the colony has yet sworn an officer of its own, and so whether the [Frontier Corps](/star-rangers/lore/star-rangers-frontier-corps/)' caretaker mandate there has ended. No picture of the moon is filed yet.
+Noondark's star, and the giant's distance from it. Its distance from Sol and its place on the fold routes. The names of its settlement and of the ground around it. Who underwrote the founding. Its numbers. Whether the colony has yet sworn an officer of its own, and so whether the [Frontier Corps](/star-rangers/lore/star-rangers-frontier-corps/)' caretaker mandate there has ended. The only picture of the moon on file is the ten seconds above. It shows open ground, and neither the settlement nor the Lamp.
 
 See also: [Saoirse Dunmore](/star-rangers/characters/saoirse-dunmore/), [Habitable, for Whom](/star-rangers/lore/habitable-for-whom/), [The Fusion Ceiling](/star-rangers/lore/the-fusion-ceiling/), [The Star Rangers Frontier Corps](/star-rangers/lore/star-rangers-frontier-corps/), [Titan](/star-rangers/lore/planets/titan/).

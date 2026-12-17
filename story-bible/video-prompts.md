@@ -5158,7 +5158,7 @@ What all four get right: the light falls on every part of the frame together, wi
 
 **RULED 17 December 2026** (`origin: accepted`): asked "Which way on for the Noondark clip?", he answered, verbatim, *"Set it in post"*. That is way 1. Ways 2 and 3 were not taken.
 
-**Set in post, 17 December 2026: passes its measured lines, and waits for his eye and ear before it is filed.** No generator was used for the motion. Everything is computed from the start frame by three scripts in the working folder (`post/relight.py`, `post/build.py`, `post/wind.py`).
+**Set in post, 17 December 2026: passes its measured lines. FILED the same day as `src/video/noondark.mp4`, at his *"Yes, file it"*.** No generator was used for the motion. Everything is computed from the start frame by three scripts in the working folder (`post/relight.py`, `post/build.py`, `post/wind.py`).
 
 - **The stones relit.** The lit left faces of the four large stones were darkened by hand-drawn masks, and their warmth pulled towards neutral, so their tops are now the lit parts. This removes the fault the takes may have followed.
 - **The fall.** One still, dimmed in linear light by the curve above, the same factor for every pixel. The sky lost the grain baked into the still, so that only live grain is seen.
@@ -5172,7 +5172,7 @@ What all four get right: the light falls on every part of the frame together, wi
 | Ground | 66 % | 36 % | 14 % | 1.4 % | 1.4 % |
 | Sky | 65 % | 36 % | 13 % | 1.1 % | 1.1 % |
 
-Every frame was measured. The light never comes back (largest rise 0.02 per cent of the first frame), nothing drifts by a pixel, the ground does not warm (red against blue 1.17 at the start, 1.20 at most), and the sky keeps its blue (0.16 to 0.25). Music scores 0.07 on the tagger and the spectrogram shows no tone. The tagger names no wind in it, and named none in take 3's either, so it is no evidence that this one sounds like wind. **Nobody has listened to it yet.**
+Every frame was measured. The light never comes back (largest rise 0.02 per cent of the first frame), nothing drifts by a pixel, the ground does not warm (red against blue 1.17 at the start, 1.20 at most), and the sky keeps its blue (0.16 to 0.25). Music scores 0.07 on the tagger and the spectrogram shows no tone. The tagger names no wind in it, and named none in take 3's either, so it is no evidence that this one sounds like wind. No session has listened to it. He was sent the clip and told so before he said to file it.
 
 Faults passed, named: some small stones keep slivers of sideways shadow; the large stones keep a soft dark patch at their right foot; and brightened seven times, the last seconds show faint blotches of colour from the compression. Tagged `composite-ai`.
 
