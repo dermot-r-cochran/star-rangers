@@ -170,7 +170,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   <p class="thread-section__description">
     And <a href="/star-rangers/threads/new-cotswolds/">New Cotswolds</a>, Season 20 — a limestone
     farming country in another galaxy, past the end of the Archive's file, told from inside by the
-    people who live there. One season, begun.
+    people who live there. One season.
   </p>
   <p class="thread-section__description">
     And <a href="/star-rangers/threads/dark-register/">The Dark Register</a>, Season 21 — a Survey
