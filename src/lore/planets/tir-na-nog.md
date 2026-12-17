@@ -4,7 +4,7 @@ title: "Tír na nÓg"
 revealed_by: s01e00c06
 category: "Locations"
 tags: [tir-na-nog, celtic-union, biosphere-planet, locations, human-compatible, anomaly, boirinn-uplands, donn, cliona, conjunction]
-description: "The flagship world of the Celtic Union of Planets — the only surveyed world in Solar System record naturally compatible with unmodified human atmosphere and gravity, and a standing scientific anomaly no institution has closed the file on."
+description: "The flagship world of the Celtic Union of Planets — the only surveyed world in Solar System record naturally compatible with unprotected human life in its atmosphere and gravity, and a standing scientific anomaly no institution has closed the file on."
 plain: "Tír na nÓg is the main world of the Celtic Union of Planets and the only known planet where humans can breathe the air and live without any help. Nobody knows why. Every other world surveyed needs domes, masks, engineering or at least a period of acclimatisation, and no explanation for this one exception has been proven; the file is still open. Its seasons, plants and animals all look close to Earth's, it has two moons and stony uplands, and Earth crops and animals now grow beside native life. The Survey Corps' interest in the world is said to be largely about that unexplained compatibility."
 known: common
 known_note: "The world and its unexplained fit for human life are common knowledge; the survey-data arrangements are specialist."
@@ -18,7 +18,7 @@ locationType: "Planet"
 
 Every other surveyed world in Solar System record asks something of a human first: a habitat dome, a filtration mask, a decade of atmospheric engineering, or at the very gentlest [Drithane's](/star-rangers/lore/planets/drithane/) weeks of acclimatisation to thin, cold air. No confirmed exception exists anywhere else in the catalogue. No other people surveyed is natively compatible with Earthlike gravity or atmosphere either, on their own world or anyone else's. Tír na nÓg is the one entry in that catalogue that doesn't fit. Its first colonists stepped off the ark and breathed before anyone had worked out why that should have been possible at all.
 
-**Tír na nÓg**, named for the Irish otherworld of eternal youth, is the flagship and most populous world of the [Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/). It is also the *only* surveyed world on record classified as **naturally human-compatible**: breathable atmosphere, non-toxic biochemistry, and a carbon-based biosphere stable enough to support unmodified human agriculture within the first settlement generation. It is the third planet of the **Mannán System**, named by its founders for Manannán mac Lir, the sea-god who was said to guard the way to Tír na nÓg in the first place.
+**Tír na nÓg**, named for the Irish otherworld of eternal youth, is the flagship and most populous world of the [Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/). It is also the *only* surveyed world on record classified as **naturally human-compatible**: breathable atmosphere, non-toxic biochemistry, and a carbon-based biosphere stable enough to support unprotected human agriculture within the first settlement generation. It is the third planet of the **Mannán System**, named by its founders for Manannán mac Lir, the sea-god who was said to guard the way to Tír na nÓg in the first place.
 
 ## An Anomaly Nobody Has Closed the File On
 
