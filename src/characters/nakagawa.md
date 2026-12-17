@@ -3,7 +3,7 @@ layout: character.njk
 title: "Hesper Nakagawa"
 id: nakagawa
 species: Human
-role: "Survey Lead, Fliade survey — Star Rangers Survey Corps"
+role: "Survey Lead — Star Rangers Survey Corps"
 status: "Active — on Fliade until the station was lifted in 2835 UCSD; in 2842 UCSD, survey lead of a contact party on Lentane"
 image: "nakagawa.jpg"
 image_alt: "Hesper Nakagawa, in middle age, standing still in a grey-green field coverall with a single pale tab at the collar on the floor of a frost-crusted cavern junction, hands empty at the sides, looking down at the stone; the relay unit stands upright on its base to the left, and two dark passage mouths open behind."
@@ -12,7 +12,7 @@ tags: [human, survey-corps, fliade, below-the-roof, first-contact, cavern-biosph
 description: "Survey Lead of the Fliade survey, who wrote half the rule that nothing stays on this world the planet would keep, refused to countersign the collar proposal because its instrument walked downward, struck the word young from the log the evening it was written, and after the relay was found at the line gave the standing order that the log say, every shift, that nothing happened."
 ---
 
-Hesper Nakagawa leads the [Fliade](/star-rangers/lore/planets/fliade/) survey, and reads the ground, which from the outside looks like standing still. The survey's doctrine on that world — slow everything down: the longest windows, the lightest presence, nothing on the surface that the planet would keep if the station were abandoned — is doctrine Nakagawa had a hand in writing and has since had to keep, which is the harder half.
+Hesper Nakagawa led the [Fliade](/star-rangers/lore/planets/fliade/) survey, and reads the ground, which from the outside looks like standing still. The survey's doctrine on that world — slow everything down: the longest windows, the lightest presence, nothing on the surface that the planet would keep if the station were abandoned — is doctrine Nakagawa had a hand in writing and has since had to keep, which is the harder half.
 
 ## What the Record Holds
 

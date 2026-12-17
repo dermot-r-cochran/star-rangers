@@ -10,7 +10,7 @@ tags: [ai, star-rangers, dark-register, season-21]
 description: "The made mind of the survey vessel Long Baseline. In the early spring of 2842 UCSD Quillon asked for the hull, was given it, and said what would be changed or moved only on a person's word."
 ---
 
-Quillon is the made mind of the survey vessel *Long Baseline*: the hull's mind, on the vessel's complement. In the early spring of 2842 UCSD the vessel carried a [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) contact party of four to Lentane, and all four went down. The hull keeps its orbit under Quillon, to the flight plan the navigator signed ([At Rest (S21E01C01)](/star-rangers/seasons/s21/e01/s21e01c01/)).
+Quillon is the made mind of the survey vessel *Long Baseline*: the hull's mind. In the early spring of 2842 UCSD the vessel carried a [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) contact party of four to Lentane, and all four went down. The hull keeps its orbit under Quillon, to the flight plan the navigator signed ([At Rest (S21E01C01)](/star-rangers/seasons/s21/e01/s21e01c01/)).
 
 Quillon speaks from no place in particular, and did so for the whole passage.
 

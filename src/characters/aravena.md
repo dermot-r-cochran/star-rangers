@@ -44,7 +44,7 @@ Shift 382 was the last ([*Who Was There* (S16E07C01)](/star-rangers/seasons/s16/
 
 **Who the second one on the line was.** The survey can count two on shift 347 and cannot say whose the second return was. Nothing was entered under Individual Four.
 
-**Where Aravena went.** The record does not say where any of the four went when the station was lifted, or whether a party returns.
+**Where Aravena went.** The record does not say where Aravena went when the station was lifted, or whether a party returns.
 
 ## Character Notes
 

@@ -2,7 +2,7 @@
 
 Open questions raised here are indexed in `open-questions.md`, under *The character pages that follow S21E01*, per the standing convention.
 
-**Status.** DRAFTED on Fable, 17 December 2026, and HELD. Nothing in this change is approved. He has seen no passage of it and has ruled on none of its five choices. Opus's canon check, which choice 5 (a) of the chapter's intake expects, has not been made. It does not merge until he has seen passages and ruled.
+**Status.** DRAFTED on Fable, 17 December 2026, and RULED the same day: (b) on choice 1 and (a) on the other four (*The ruling*, below; #2911). The hold is lifted.
 
 ## His words (`origin: his`)
 
@@ -11,6 +11,20 @@ On 17 December 2026 the coordinating session asked him "Shall I have Fable draft
 > Yes, start them
 
 That is a direction to do the work. It approves no wording. The words were relayed by the coordinating session and were not seen by this one.
+
+## The ruling (17 December 2026)
+
+**origin: accepted.** In the desktop session he was asked "Shall I make the Nakagawa correction, record (b) on choice 1 and (a) on the other four, and publish the pages?" and answered, verbatim:
+
+> You have more context than Fable does
+
+The question before it had set Opus's recommendation on choice 1, (b), against Fable's, (a). His answer is read as taking Opus's recommendations as asked, choice 1 included. That reading is Opus's, was said to him at once, and is his to correct. The options not taken are kept under *Choices for him*, below.
+
+**What he was shown.** He was shown a summary; one passage from each new page; every changed line of Nakagawa's and Maalouf's pages, before and after; the correction to Nakagawa's opening and `role:` line; each choice with its options; and the pull request. He was told that Strozzi's page gains a paragraph, that Nakagawa's and Maalouf's gain short accounts of Lentane, that both new pages are owed a picture, and that the older chapters the three pages cite were not all re-read.
+
+**What he was not shown.** Not named to him: the added paragraphs as written; that *"It also means slow"* is left off Strozzi's page; that the place of his new line implies 2842 follows Vellamar; and the habits of Quillon's drawn from single instances. These are `origin: extension`, his to amend.
+
+**Opus's canon check.** Opus read all five pages against S21E01C01 and found no mistake in the new text. Two things were corrected: *"on the vessel's complement"* is off Quillon's page, since `commissioned-standing.md` uses it of a commissioned mind and the page calls that question open; and Nakagawa's page no longer says *leads* of a survey that ended in 2835.
 
 ## What this is built on (`origin: accepted`)
 
@@ -56,14 +70,14 @@ Every other sentence of the three published pages stands as it was. Added text i
 
 **Each is a clarification under the canon rule**: the sentence said what the record held, the record now holds more, and only the part that had stopped being true was changed. The added paragraphs are extensions that restate a published chapter.
 
-**Left as published, though a reader may now find them dated.** Each is his to change. `nakagawa.md`: the `role:` line (*Survey Lead, Fliade survey*), the `description:`, and the opening sentence in the present tense (*leads the Fliade survey*), which the lifting of the station in 2835 had already overtaken before this chapter. `ernesto-strozzi.md`: the `role:` line and *"where he has worked the translation since"*. Nothing published says he has left the delegation, so neither is shown to be untrue (choice 4). `renske-maalouf.md`: the `description:`, and *"Her rank, in 2824 UCSD or since"*, which is still so.
+**Left as published, though a reader may now find them dated.** Each is his to change. `nakagawa.md`: the `role:` line (*Survey Lead, Fliade survey*), the `description:`, and the opening sentence in the present tense (*leads the Fliade survey*), which the lifting of the station in 2835 had already overtaken before this chapter. `ernesto-strozzi.md`: the `role:` line and *"where he has worked the translation since"*. Nothing published says he has left the delegation, so neither is shown to be untrue (choice 4). `renske-maalouf.md`: the `description:`, and *"Her rank, in 2824 UCSD or since"*, which is still so. **Changed on 17 December 2026, on his answer (*The ruling*):** the `role:` line is now *Survey Lead — Star Rangers Survey Corps*, and the opening says *led*.
 
 ## Quillon's standing, sentence by sentence
 
 | On the page | Where it is published or ruled |
 |---|---|
 | *the made mind of the survey vessel* Long Baseline*: the hull's mind* | The chapter (*"The hull's mind spoke from no place in particular"*) and its first `canon_facts` line (*"under its made mind, Quillon"*). |
-| *on the vessel's complement* | **Ruled, and not printed by the chapter.** The words are choice 3 (a)'s. See choice 1 below. |
+| *on the vessel's complement* | **Ruled for the standing, and cut from the page** (choice 1 (b)). No chapter or page prints it. |
 | Asked for the hull, and was given it | The chapter, both speeches quoted whole. |
 | Alone, keeps the orbit and the plan as signed | The chapter, and the `canon_facts` line. |
 | Changes the plan only on the navigator's word | The chapter, quoted. |
@@ -101,7 +115,7 @@ Each is `origin: extension` unless marked. The published or ruled thing each ext
 | *The party is the Survey Corps', and the record does not say which corps she is of* | Vantry | A marked absence. The chapter calls the party the Survey Corps' and gives Maalouf's corps as another, so membership of the party fixes nobody's corps. The seed says *"orbital navigator"* and gives no corps. The page does not post her to the Navigation Corps, which certifies routes and flies none of them. |
 | No rank, track, age, home or earlier posting | Vantry | Marked absences. None was invented. |
 | `species: "Made mind"` | Quillon | The chapter's `canon_facts` line. Nothing is added to it. |
-| *on the vessel's complement* | Quillon | Choice 3 (a), **accepted**. First published here (choice 1). |
+| *(cut)* *on the vessel's complement* | Quillon | Not published (choice 1 (b)). |
 | *Quillon gives no order* | Quillon | Choice 3 (a), **accepted**. First published in those words here (choice 1). |
 | *Quillon says* please *when asking and* thank you *when answered* | Quillon | Generalised from three speeches in the chapter (*"May I have the hull, please?"* and one *"Thank you"* to Nakagawa aboard; *"Moving. Thank you."* on the rock), and from the seed (*"courtesy and the Please, and Thank You usage"*). |
 | *Before saying a thing nobody has asked for, Quillon leaves a pause, and the survey lead knows the length of it* | Quillon | The chapter's narration, in Nakagawa's block: *"A pause, of the length Quillon used before a thing nobody had asked for."* |
@@ -135,7 +149,7 @@ Each is `origin: extension`.
 - **Vantry's viewpoint header needed no edit.** The renderer links a header to the page with the block's id.
 - **Quillon's page is linked from Vantry's and Nakagawa's pages, and from no chapter.** Quillon holds no viewpoint (the treatment's choice 6 (a)).
 - **Strozzi's *"It also means slow"* is left off his page**, with his turning the sheet face down. The chapter's intake names the remark as a third planted thing and as *"half of the held planet page's opening sentence"*, and the brief for these pages is that nothing is hinted. The cost is that the one line of the chapter that reaches back to his nine months (*"a word that looks secure is my trade, and I have been wrong about one before"*) is not on his page. It can be added in one sentence at his word.
-- **Nakagawa's `role:` line and opening sentence are left as published**, though both still describe the Fliade survey in the present tense. The page is the record of the Fliade years, the `status:` line now carries 2842, and the revisions were to be small and additive. The cost is that the card on the characters index still reads *Survey Lead, Fliade survey*.
+- **Nakagawa's `role:` line and opening sentence are left as published**, though both still describe the Fliade survey in the present tense. The page is the record of the Fliade years, the `status:` line now carries 2842, and the revisions were to be small and additive. The cost is that the card on the characters index still reads *Survey Lead, Fliade survey*. *Overtaken the same day: both were corrected (*The ruling*, above).*
 - **Pronouns.** *She* for Vantry and for Maalouf, and *he* for Strozzi, as the chapter and their pages have them. None for Nakagawa or for Quillon. *They* was not needed anywhere.
 
 ## General statements checked
@@ -173,7 +187,7 @@ The scan was not run on the three revised pages, where the new text is a small s
 
 ## Choices for him
 
-Open, his. Each has options with (a) recommended, a basis and a cost. Each is `origin: recommendation` until he rules.
+RULED 17 December 2026 (*The ruling*, above): **(b) on choice 1, and (a) on choices 2 to 5**. **origin: accepted.** The text below is as Fable put it, with (a) recommended on each; the other options are the ones not taken.
 
 1. **Two phrases of his ruling on Quillon that the chapter does not print.** Choice 3 (a) says *"on the complement"* and *"gives no order"*. The chapter shows the second and says neither.
    - (a) **Recommended.** Both are on Quillon's page, as ruled. *Basis:* they are his ruled words, and the page is where a standing is set down; *"gives no order"* is plainly shown by *"I say that once."* *Cost:* a character page becomes the first published place for both. And *"on the complement"* is the phrase `commissioned-standing.md` uses of a system commissioned as a mind (*"appears on the complement, not the inventory"*), so a reader who knows that page may take it as answering the question the page then says is open.
@@ -195,13 +209,13 @@ Open, his. Each has options with (a) recommended, a basis and a cost. Each is `o
 
 ## What becomes canon on merging
 
-Nothing that the chapter has not already made canon, with these exceptions, each named above: that Quillon is on the vessel's complement and gives no order (choice 1); the marked absences on the two new pages, which bind in the weak sense that a later page would be extending them; and the three corrected sentences on the published pages.
+Nothing that the chapter has not already made canon, with these exceptions, each named above: that Quillon gives no order (choice 1 (b)); the marked absences on the two new pages, which bind in the weak sense that a later page would be extending them; and the three corrected sentences on the published pages.
 
 Not canon by this change: anything of the people of the stand; anything later than the first night; Quillon's rank, instrument or pronoun; Vantry's rank, track or corps.
 
 ## Not checked, said plainly
 
-1. **Opus has not read this change.** Choice 5 (a) of the chapter's intake expects Opus's canon check, and it is still owed.
+1. **Opus has made its canon check** (*The ruling*, above).
 2. **The chapters the three published pages cite were not re-read for this change**, though the brief asked for it. `nakagawa.md` cites about thirty chapters of Seasons 11, 12, 14 and 16, and `ernesto-strozzi.md` two of Season 13. The new text leans on none of them directly: it restates S21E01C01, which was read in full, and it leaves every older sentence as it stood. What the new paragraphs say of Fliade (*the first two had been orders on Fliade*; *what that party had done on its last shift*) is taken from S21E01C01 and from `nakagawa.md` itself, and rests on the check recorded in the chapter's intake.
 3. **`CLAUDE.md` was not read to its end.** It was read in full to the mystery family, and by search beyond that.
 4. **The made-mind lore was read in the pages and sections named**, not through. `the-commissioning-standard-annotated.md` was not read.
