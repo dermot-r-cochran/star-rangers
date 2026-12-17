@@ -2,7 +2,7 @@
 
 Indexed in `open-questions.md`, under *The character pages after S21E02 to S21E04*, per the standing convention.
 
-**Status.** DRAFTED on Fable 5.2, 17 December 2026. HELD: an open pull request, not merged, for Opus's canon check and then for him. Nothing here is approved. No numbered choice is put to him (*Choices for him*, below); the wording and the selection are `origin: extension` and his to amend.
+**Status.** DRAFTED on Fable 5.2, 17 December 2026. RULED the same day: published as drafted (*The ruling*, below; #2922). The hold is lifted. No numbered choice was put to him; the wording and the selection are `origin: extension` and his to amend.
 
 ## His words (`origin: his`)
 
@@ -11,6 +11,20 @@ On 17 December 2026 the coordinating session asked him "Shall I start the update
 > Yes, start them
 
 That is a direction to do the work. It approves no wording and no choice. The words were relayed by the coordinating session and were not seen by this one.
+
+## The ruling (17 December 2026)
+
+**origin: accepted.** In the desktop session he was asked "Shall I publish the five character page updates as drafted, and file and publish pictures 3A and 4A?" and answered, verbatim:
+
+> Yes, publish all
+
+The second half of the question is the chapter pictures for Episodes 3 and 4, recorded in `images.md`, section 131. No numbered choice was put to him. He was told that the additions run over the guide of 300 words, with the recommendation to keep them, so the alternative not taken is the shorter pages.
+
+**What he was shown.** One sentence or two quoted from the new text of each of the five pages; a line on what each page gains; the correction of *one day* on Maalouf's and Vantry's pages; the length; that the pages tell what happens in Episodes 2 to 4; that Vantry's log of the days nobody came is left out; the sentence *"She knew which of the four of them had put a hand on the cord"*, as a possible hint, with the recommendation to keep it; and the pull request.
+
+**What he was not shown.** The added passages whole, and the other three places where the pages come near a limit. These are `origin: extension`, his to amend.
+
+**Opus's canon check.** Opus read the added text of all five pages against S21E02C01, S21E03C01 and S21E04C01, and checked the quotations against the chapters by script. It found nothing to correct.
 
 ## What this is built on (`origin: accepted`)
 
@@ -267,7 +281,7 @@ Not canon by this change: anything of the people of the stand beyond what the ch
 
 ## Not checked, said plainly
 
-1. **Opus's canon check is owed**, and is why the pull request is held.
+1. **Opus's canon check was owed when this was drafted.** It has since been made (*The ruling*, above).
 2. **The older chapters the pages cite were not re-read**: Seasons 11, 12, 14 and 16 for Nakagawa, Season 13 for Strozzi, the Codex entry *Heard Alone* for Maalouf. The one new sentence that leans on them, *"what was said each time on Fliade"*, rests on Nakagawa's page as published and on S21E04C01.
 3. **`CLAUDE.md` was not read to its end** (*What was read*).
 4. **The held pages and the design notes were not read**: `contact-design.md`, `language-design.md`, the treatment's outline rows and the two held pages. The limits were taken from the brief and from the three chapter intakes' sections on what stays held. So a sentence here could come near something held that those sections do not name.
