@@ -6,6 +6,8 @@
 // excluded-page placeholders with no build failure).
 const test = require("node:test");
 const assert = require("node:assert/strict");
+const fs = require("node:fs");
+const path = require("node:path");
 
 const {
   STORYLINE_THREADS,
@@ -75,4 +77,24 @@ test("church-space is gated to the contemplative tier - the one gated thread, by
   const gated = STORYLINE_THREADS.filter((t) => t.tier);
   assert.deepEqual(gated.map((t) => t.id), ["church-space"]);
   assert.equal(gated[0].tier, "contemplative");
+});
+
+// The /tiers/ page counts and names the threads in prose. The count went stale
+// twice in December 2026 as threads were registered, so it is pinned here.
+test("/tiers/ counts and names every registered thread", () => {
+  const page = fs
+    .readFileSync(path.join(__dirname, "..", "src", "tiers", "index.md"), "utf8")
+    .replace(/\s+/g, " ");
+  const sentence = /(\S+) are registered — (.*?) — and the/.exec(page);
+  assert.ok(sentence, "the 'N are registered' sentence is missing from src/tiers/index.md");
+  const words = [
+    "Zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten",
+    "Eleven", "Twelve", "Thirteen", "Fourteen", "Fifteen", "Sixteen", "Seventeen", "Eighteen",
+    "Nineteen", "Twenty"
+  ];
+  const expected = words[STORYLINE_THREADS.length] || String(STORYLINE_THREADS.length);
+  assert.equal(sentence[1], expected);
+  for (const thread of STORYLINE_THREADS) {
+    assert.ok(sentence[2].includes(thread.name), `${thread.name} is not named on /tiers/`);
+  }
 });
