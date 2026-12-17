@@ -5124,3 +5124,36 @@ Dermot, 16 December 2026, verbatim: *"Video clips as needed and as Grok Imagine 
 A fall that is even rather than steepening is a fault to name, not a failure. If both takes fail for the same cause, two more are not spent on rewording: the fall can be set in post over the start frame, from the curve above, and that is Dermot's call.
 
 **When it is filed** (only at his word): `src/video/noondark.mp4` with `noondark-poster.jpg`, the poster at 0 to 1 s and not 2 s so the land is still lit, both tagged and listed in `src/_data/provenance.json`; a line in `lib/videos.js`; the `<video>` block on *Noondark* after its opening; `src/video/README.md`; and the page's *No picture of the moon is filed yet* changed with it.
+
+**Start frame, 17 December 2026: three rounds, then the shadows healed by hand.**
+
+- **Round 1** (the prompt above, with the two references): both frames fail on the shadows, which run left. The low light came in with the references.
+- **Round 2**, an edit of round 1's second frame asking only for the light to be moved overhead: both frames keep the sideways shadows.
+- **Round 3**, the prompt without its references and the sentence about them: two frames, both with shorter sideways shadows. Frame 1 was used, for its narrow line of prints, the frost, and stones whose tops are the lit part.
+- **The heal.** The five shadow tails lying to the right of the stones were covered with lit ground cloned from the same rows of the same frame, leaving the dark under each stone. Scaled to 1600 wide and tagged `generated`.
+
+Against the image critic's ladder it passes: bare ground on a cold world at a glance, at full size and at 300 px, with no sun, plant, landmark or made thing. Faults passed, named: the left face of the stone at the right is a little warm, and some small stones keep a sliver of sideways shadow.
+
+**Run, 17 December 2026: four takes, none passes.** Grok Imagine in Dermot's browser, Video mode, 720p, 10 s, image to video from the start frame, the prompt above inserted whole. Two takes were made, then two more on the same prompt because both had failed. Every frame was measured for mean brightness (linear light, as a share of the first frame), colour balance and drift, then judged by eye from crops brought to the same brightness, then by the audio tagger and a spectrogram.
+
+| Take | Ground at 2, 4, 6, 8, 10 s | Shadows | Bootprints | Sound | Verdict |
+|---|---|---|---|---|---|
+| The curve | 65, 35, 12, 0, 0 % | still, beneath | kept | wind | |
+| 1 | 91, 71, 39, 11, 2 % | **Hold beneath the stones throughout** | Smear from about 3 s; a plain dark track by 6 s | Two horn-like tones, at 5.3 to 7 s and from 9.1 s (Music 0.57) | Fails on the prints and the sound |
+| 2 | 52, 25, 11, 4, 2 % | Grow to the right from about 1.5 s | Kept to about 5 s, then a green-brown cast | A steady tone near 500 Hz and a whistle from 8.8 s (Music 0.35) | Fails: a low sun |
+| 3 | 47, 24, 11, 4, 1 % | Grow to the right from about 1.5 s, the longest of the four by 4.5 s | Kept longest | Clean wind to about 9 s, then a tone (Music 0.53) | Fails: a low sun |
+| 4 | 53, 27, 14, 7, 3 % | Long to the right by 1.5 s, then shrink | Smear from about 4.5 s | A hum of several tones throughout (Music 0.61) | Fails: a low sun |
+
+What all four get right: the light falls on every part of the frame together, with no edge crossing the ground and no moment when it comes back; the camera holds to within a pixel; nothing warms; no sun, moon, figure, cloud or lettering; a few faint stars at the end.
+
+**The best take is 1**, because it alone keeps the sun overhead, which is the page's one fact about this dark. Its light holds up for longer than the curve and then falls away over the last four seconds. Its stones settle into the overhead light rather than out of it.
+
+**What it shows.** Asked for light that fails, Grok draws a sunset, even with the source named as overhead and the shadows told not to move: three takes in four grew low-sun shadows that the start frame did not have. The wording has nothing left to say, so no fifth take was run.
+
+**What happens next is Dermot's call**, and nothing is filed:
+
+1. **Set the fall in post** (recommended). The start frame, dimmed by the curve above, with grain that grows as the light goes, a few faint stars at the end and a made wind. Every judging line can be met exactly, since on this moon nothing in the view moves but the light. Tagged `composite-ai`.
+2. **Take 1 with its sound replaced** by a plain wind, the smeared prints accepted as a named fault. Tagged `composite-ai`.
+3. **Shelve it**, and offer the start frame as the page's picture instead, since the page has none.
+
+The four takes, the start frames, the measuring scripts, the strips and the spectrograms are in the working folder's `image-out/video/noondark/`, outside the repository.
