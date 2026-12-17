@@ -207,9 +207,11 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
-## *Noondark*: which way on for the clip — `video-prompts.md`, entry AD, 17 December 2026 — OPEN, his to choose
+## *Noondark*: which way on for the clip — `video-prompts.md`, entry AD, 17 December 2026 — RULED the same day, (a) (*"Set it in post"*, `origin: accepted`); made, and OPEN only on whether to file it
 
 Four Grok takes were run on his *"Video clips as needed and as Grok Imagine quota allows for"* (16 December 2026) and none passes. Nothing is filed. (a) Set the fall of light in post over the start frame (recommended): the fall, the ground shadows, the prints and the sound can then meet their judging lines, though the stones' left faces stay lit unless the frame is relit first. (b) Take 1 with its sound replaced by a plain wind and its smeared prints accepted as a named fault. (c) Shelve the clip and offer the start frame as the page's picture, since the page has none.
+
+**RULED 17 December 2026** (`origin: accepted`): (a). Asked "Which way on for the Noondark clip?", he answered, verbatim, *"Set it in post"*. The stones were relit first. The clip is made and passes its measured lines (entry AD). **Open:** whether to file it and put it on the page, after he has watched and heard it.
 
 ## Which peoples' own pages imply a limit on their lives — `mind-design.md`, *Youth and ageing, people by people*, 16 December 2026 — RULED the same day, (a) (*"(a), as recommended"*, `origin: accepted`)
 
