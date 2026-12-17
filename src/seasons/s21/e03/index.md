@@ -18,7 +18,7 @@ permalink: /seasons/s21/e03/
   A place at work. Through the long lens, the bare rock where the stand breaks has a ring of poles on it and heat kept on stone, and from that rock a line of set poles and cord starts out across the open ground toward the camp.
 </p>
 <p class="page-intro">
-  One chapter, and a whole short story: it begins with a shelf of rock three and a half kilometres off, seen through glass, and ends twelve days later at a screen and a seat, thirty metres from the shelter.
+  One chapter, and a whole short story: it begins with a shelf of rock three and a half kilometres off, seen through glass, and ends on ground day twenty-two at a screen and a seat, within thirty metres of the shelter.
 </p>
 
 {% set seasonNumber = "21" %}
