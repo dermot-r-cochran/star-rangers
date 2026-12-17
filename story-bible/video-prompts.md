@@ -5197,7 +5197,7 @@ The second run of the weekly task (Dermot, 8 December 2026, quoted under the fir
 - *One Word of Three* (S00E07C01), the book falling open. A camera can film a book falling open.
 - *Whichever Tense Turned Out to Be True* (S00E07C02), the staying. She does not move, and this file already refuses a held stillness (*Unauthorised, Therefore*, S00E02C01).
 - *In Case Eden Wanted One* (S02E12C01), the row going dark. It is the next evening and gives away the chapter's turn.
-- *On the Sill* (S03E06C01), the stoop. A departing back through a hatch is *Out* (S03E02C04), which is filed.
+- *On the Sill* (S03E06C01), the stoop. A departing back is already filed: the clip *Out*, on *Received* (S03E02C04).
 - *In Every One of Them* (S04E04C01), the drawer's two hands. The motion is the statement, but it says nothing without her words, and the record's clips carry no dialogue.
 - *Approach Familiarisation* (S06E06C01), the mark going by. Nothing is there and nothing may be drawn there, so a viewer sees a woman look at the sea.
 - *Placed on File* (S07E02C01), the leaf turned. One small gesture, which its still has.
@@ -5263,11 +5263,11 @@ If both takes fail on the fingers, no third is spent on rewording. Setting a han
 
 **When it is filed** (only at his word): `src/video/the-still-hour.mp4` with `the-still-hour-poster.jpg`. The poster is best at about 8 s, with the hands up, and not at 2 s. Both are tagged and listed in `src/_data/provenance.json`; a line goes in `lib/videos.js` and one in `src/video/README.md`; the `<video>` block goes in Tove Strand's second block, after *a little way above it*, and its caption says that it is a reconstruction.
 
-### AF. Both lit (S04E05C01, *Landing Short*; start frame made from `chapters/s04e05c01.jpg`, not yet made)
+### AF. Both lit (S04E05C01, *Landing Short*; start frame to be edited from `chapters/s04e05c01.jpg`, not yet made)
 
 Devised 17 December 2026, weekly task; not run; awaits his pick.
 
-**Why it earns a clip.** *It lit both. She came down on the far one. Custos put the near one out.* All season the Warden has lit one rib ahead of the raven, and she has thanked it for that. In this chapter it lit the wrong one seven times, and at the end it does not know which is hers, and says so with the lights. The filed still is the wrong landing, a bird on one rib and a light on another. Two lit ribs and a bird would not say which was chosen, or that the other went out because of it. The order is the meaning, and only a take has an order. It is the answer to *The light on the girder* (Y, filed), where the light came first and the bird followed. The note under the still in `images.md` names it.
+**Why it earns a clip.** *It lit both. She came down on the far one. Custos put the near one out.* All season the Warden has lit one rib ahead of the raven, and she has thanked it for that. In this chapter she has come down one rib short of the lit one seven times, and at the end the Warden does not know which is hers, and says so with the lights. The filed still is the wrong landing, a bird on one rib and a light on another. Two lit ribs and a bird would not say which was chosen, or that the other went out because of it. The order is the meaning, and only a take has an order. It is the answer to *The light on the girder* (Y, filed), where the light came first and the bird followed. The note under the still in `images.md` names it.
 
 **Read off the chapter first.**
 
