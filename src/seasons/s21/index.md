@@ -22,6 +22,9 @@ permalink: /seasons/s21/
 <p class="page-intro">
   Episode 2 opens on a sound: the voice of the ninth night, as the party's listener hears it. Two files of the same nine nights do not agree, and the hull's mind says why. With the silences put back, the stand is heard to count, and on the tenth night the navigator gives the count back on the camp's signal horn.
 </p>
+<p class="page-intro">
+  Episode 3 opens on a place at work: the rock where the stand breaks, through the long lens. From it a line of set poles and cord is built out across the open ground toward the camp, and the survey lead files three readings of it and chooses none. Two voices now answer the camp's count, and the party gets on faster with one of them. When the line ends forty paces from the shelter, one of the people of the stand comes out along it and calls from the last pole.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (21 | threadForSeason).id }}/">{{ (21 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "21" %}
