@@ -5224,7 +5224,7 @@ Devised 17 December 2026, weekly task; not run; awaits his pick.
 
 **Guessed, or his to decide.**
 
-- **The mount.** There was no camera. Calla Brede makes pictures and made none of this table (*Nobody at the table had been asked*, S19E01C01), and nothing is to come of these hours. So the clip is a reconstruction made afterwards, which this file allows (*What a generator may make*), and its caption should say so. **Whether the scene should be pictured at all, given that, is his first question here.**
+- **The mount.** There was no camera. Calla Brede makes pictures and made none of this table (*Nobody at the table had been asked*, S19E01C01), and nothing is to come of these hours. So the clip is a reconstruction made afterwards, which this file allows (*What a generator may make*), and its caption should say so. **Whether the scene should be pictured at all was put to him, and is ruled, 17 December 2026** (`origin: accepted`): *"Yes, reconstruct it"*, over leaving the hour unpictured.
 - **No face.** The sleeper has no portrait, and the record does not say how she looks. The frame is at the height of the table and stops below both chins. Her hands still have a colour and an age, and the start frame would be the first picture to give her either. *Brede* settles neither.
 - **The seating.** The two are side by side (*The reader sat beside the Ranger*). Which is on the left is a guess. Both are belted in their chairs; the belts are below the table top and out of frame, and the frame must not grow one.
 
