@@ -5064,3 +5064,96 @@ The clip (`image-out/video/it-fell/composite.mp4`) and everything that rebuilds 
 Whether it goes on the page is his call on the clip as it plays.
 
 **Filed, 11 December 2026, at his word on the playing clip (*"File it"*).** `src/video/it-fell.mp4` (re-encoded for the web, 3.6 MB) and `it-fell-poster.jpg` at 4 s are tagged `composite-ai` in their own metadata and listed in `src/_data/provenance.json`. The clip sits on *It Fell* in Stone-First's opening scene after *gone where it liked*, with the caption *Ten seconds from a small record camera low on the silt of the line: the mouth of the crack, a stone out of the dark of it, a knock on the bare rock, a smaller knock, a smaller one, and the stone where it came to rest.* It also has a line in `lib/videos.js` for its watch page, and a line in `src/video/README.md`.
+
+## A clip for the Noondark page, 17 December 2026, written before anything is generated
+
+Dermot, 16 December 2026, verbatim: *"Video clips as needed and as Grok Imagine quota allows for"*. The only clip the record owed was run elsewhere, and a partial look for pages whose subject is a motion turned up one candidate, this one. Written and run by Opus. The letter is AD, the next after AC. Nothing is filed or embedded without his word on the playing clip.
+
+### AD. The light goes at noon (lore *Noondark*; start frame made first, below)
+
+**Why it earns a clip.** *On Noondark the dark comes at midday and lasts about two hours.* And under *The Moon and the Lamp*: *at the middle of each of the moon's days the sun passes behind the Lamp and is gone for about two hours. That is the only true dark the settlement has, and the moon is named for it.* A still shows a dim land or a dark one. Only a take shows the one becoming the other with nothing in the picture having moved.
+
+**The physics, read off the page first.** The page gives the orbit (1.5 million km, 127 hours) and the Lamp's width in the sky (about ten of Earth's Moon, so a little over five degrees). From those, and no further canon:
+
+- **The crossing.** The sun moves against the Lamp at 2.83 degrees an hour, so a central crossing takes 1.8 hours, which is the page's *about two*.
+- **The sun and the land do not fit in one ordinary frame.** The settlement *stands almost directly beneath the Lamp*, so at noon the sun goes out almost straight overhead. A level camera there cannot hold both the last sliver and the ground. This clip was first asked for as both. It films the land and leaves the sun and the Lamp above the frame, which is also this file's rule (*the frame knows less than the scene*). Holding both would need a camera about 4,900 km away, where the Lamp stands 20 degrees up, and the record puts nobody there.
+- **The sun's apparent size is not recorded**, nor is the star or its distance. Any size is a guess, and by keeping the sun out of frame the clip draws none. For a sun between 0.2 and 1 degree wide (a guess; Earth's is about 0.5), the whole going-in takes 4 to 21 minutes, and the last ten seconds cover only the last 1 to 4 per cent of its width, with about 0.1 to 1.3 per cent of its light. So ten seconds at real speed opens on a land already dim. That does not depend on the guess.
+- **The shape of the fall.** A thin sliver's light goes as the time left to the power one and a half, whatever the sun's size. With the last light at the eighth second, the light stands at about 65 per cent at 2 s, 35 at 4 s, 12 at 6 s, and nothing from the sun at 8 s. It falls all the way down, slowest at the end in absolute terms, though to an eye or a camera, which read ratios, it plunges in the last two seconds.
+- **No edge of shadow crosses the ground.** The half-shadow is the sun's width times 1.5 million km, thousands of kilometres deep for any of the sizes above, so the whole view dims together.
+- **The shadows do not move.** The sun shifts 28 arcseconds in ten seconds, and it is overhead, so each stone's shadow stays in a small pool beneath it.
+- **The sky.** The air is nitrogen at six tenths of Earth's pressure under half its gravity, so there is slightly more of it above each square metre than on Earth, and a clear noon sky is blue, if the star is something like Earth's. The star is not on the record, so the blue sky and the neutral light are guesses too. The sky dims with the land. A few stars at the end are allowed and not required.
+
+**The mount and the place (guessed).** A fixed survey camera on open ground by the settlement. The page names neither the settlement nor its ground, and says no picture of the moon is filed. The trodden line of bootprints is a reading too: it gives the frame its size and says people walk there, and it asserts nothing else. Frost in the hollows is from *ice in its ground*.
+
+**The shared preamble, as used.** As in the chapter clips: the fixed mount displaces the camera drift, since a change of light alone can only be read against a frame that does not move, and deep focus displaces *shallow depth of field*. *Haunting* is left out, because over an empty dark plain it invites a figure.
+
+**Start frame.** It shows the lit start, since Grok begins a take from its image. Made with `scripts/image-edit.js` (Gemini, two takes), with two of Dermot's Tenerife frames, `126TNRFE/DSC_7823` and `DSC_7836` (29 January 2026), as references for rock and ground. They are references and not a plate because they were taken in low side light, and this light is overhead.
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, a moderately wide lens on a fixed survey mast at standing eye height, looking level across open ground on a cold frontier moon in the year 2826. The attached photographs are reference for the rock, the ridge and the bare volcanic ground only: take their real basalt, its colour and its broken texture, and do not copy their light, their plants, their snow or any landmark in them.
+>
+> The ground is a wide flat plain of bare dark gravel and fine grey-brown dust, completely lifeless, with a dull dusting of pale frost in the hollows between the stones. In the foreground, on the left and the right, stand a few waist-high angular basalt boulders with clean open ground between them. One narrow trodden path of old bootprints runs from the lower middle of the frame away across the plain towards the distance. Far off, a long rugged bare ridge of dark rock closes the horizon, low in the frame. The sky above it takes the upper half of the frame: clear, empty, deep dark blue, evenly dark from edge to edge, only a little paler low down, with nothing at all in it.
+>
+> The light is the point of the photograph. It is local noon and the light comes from straight overhead, from outside the top of the frame: the tops of the boulders and the flat ground are lit, the sides of the boulders are dark, and every boulder's shadow is a small, dense, very sharp-edged pool directly underneath it and nowhere else, with no shadow stretching to the left, to the right, towards the camera or away. The light is thin, cold and neutral, far weaker than full daylight, like the last minute before a total eclipse: the whole land dim and silvery but every part of it readable, with no warmth anywhere. Nobody is there. Deep focus, near stones and far ridge both sharp.
+>
+> Photographed, not rendered: a real camera, real rock and real dust, high-ISO grain heavier in the shadows, slight softness toward the corners, the exposure a touch under so the darks hold detail, muted natural colour: charcoal, grey-brown, pale grey, dark blue. Quiet, cold, enormous, expectant.
+>
+> Negative: a sun, a solar disc, a crescent, a corona, a ring of light, a moon, a planet, a ringed planet, stars, aurora, clouds, haze glow, lens flare, sunbeams; low sun, side light, golden hour, sunset, sunrise, warm light, orange horizon, long shadows, cast shadows stretching across the ground; plants, shrubs, grass, trees, moss, lichen, animals, birds; water, ice sheets, snowfields, snow-capped peak; a person, a figure, an astronaut, a spacesuit; buildings, domes, masts, antennas, poles, vehicles, wheel tracks, roads, fences, signs, lamps; a balanced rock, a stone arch, a landmark; readable text, lettering, numerals or symbols anywhere; holograms, screens. Render negatives: 3D render, CGI, octane render, video-game render, matte painting, space art, concept art, plastic sheen, airbrushed, over-smooth surfaces, miniature, tilt-shift. Landscape orientation.
+
+**Judging the start frame.** The image critic's ladder first. It fails if a shadow runs sideways; if a sun, a moon, a planet, a star or a warm horizon shows; if anything grows; if a landmark of Tenerife can be recognised; or if it reads as Mars, as the Moon under a black sky, or as a render.
+
+**The clip's prompt.**
+
+> Documentary footage from a fixed survey camera on a low mast at standing eye height on a cold, lifeless frontier moon, in the year 2826, looking level across a bare plain towards a far dark ridge; the camera does not move. Long unbroken take, one shot, no cuts, deep focus. Start exactly from the attached photograph and keep everything in it exactly where it is: the dark boulders, the small sharp shadows directly underneath them, the bare gravel and pale frost, the trodden line of bootprints, the far ridge, the empty dark blue sky and the framing. The only thing that changes in this shot is the amount of light. The light comes from straight overhead, outside the frame, and in these ten seconds it runs out. It fades smoothly and everywhere at once, the near stones, the plain, the far ridge and the sky all dimming together at the same rate, with no edge of shadow crossing the ground. It fades slowly at first and then faster: by the fourth second the land is at half its first brightness, by the sixth it is deep dusk with the boulders turning to dark shapes, and by the eighth second the last light is gone. The final two seconds are true night: the sky almost black, a few small faint steady stars in it, the ridge and the boulders black shapes against it, the ground barely visible. The colour does not warm: the light stays cold and neutral, and only gets weaker. The shadows under the boulders do not move, turn or lengthen; they stay where they are, sharp, and are lost as the ground around them goes dark. Nothing else moves at all. Diegetic light only: nothing glows. Matte surfaces, real materials. Deep shadow with detail retained in it. Restrained, patient, unhurried, quietly dramatic. Photographed, not rendered: real rock and real dust, fine filmic grain that grows heavier as the light goes, slight softness toward the corners, muted natural colour: charcoal, grey-brown, pale grey, dark blue. Sound: one thin, low, steady breath of cold wind over open stony ground, the same from beginning to end, not rising and not falling; nothing else. 24 fps, 16:9 landscape, 10 seconds. No sun in the frame, no solar disc, no crescent, no corona, no ring of light, no flash, no moon, no planet, no aurora, no shooting star. No sunset, no orange or pink horizon, no warm light, no long shadows, no shadow sweeping over the land, no light coming back. No clouds, no mist, no dust blowing, no snow falling. No person, no figure, no animal, no bird, no insect, no plant. No building, no lamp, no lit window, no vehicle, no distant lights. No on-screen text, letters, numbers, signage, subtitles or watermarks. No holograms, holographic displays, projected interfaces, glowing UI or floating icons. No lens flares, no light streaks, no volumetric god rays as decoration. No camera travel, no dolly, no pan, no tilt, no zoom, no following shot, no drone flythrough, no crash zoom, no whip pan, no camera passing through solid objects. No jump scares, no sudden movement toward camera, no gore, no horror imagery. No time-lapse, no time-lapse clouds, no star trails, no slow-motion explosion, no hyperspace star streaks. No rust, grime, dirt, peeling paint or debris, and no dials, bulbs or caged lamps. No voice, no music, no drone note, no crickets, no birdsong. Not a music-video montage, not a trailer.
+
+**Negatives as objects.** The prompt's own come first: the sun and its ring, the sunset, the sweeping shadow, the light coming back, the figure, the distant lights, the cricket. The shared negative follows, with *no camera travel* from the chapter clips.
+
+**Heard.** One thin wind over open ground, unchanged. No voice, no music or tone, and nothing alive: *Nothing lives on it that the colony did not bring.*
+
+**Judging a take.** Four frames cannot judge a fall of light, so read every frame. It fails if:
+
+- the mean brightness of the ground or of the sky rises at any point after the first second, or the light comes back;
+- the land has not reached near-dark by the end, or goes dark in a jump shorter than a second;
+- the horizon warms, or the red-to-blue balance drifts towards red as it dims, which makes it a sunset;
+- a sun, crescent, ring, flare, moon or planet appears;
+- a shadow edge crosses the ground, or the stones' shadows move, turn or lengthen;
+- the stones, the ridge or the bootprints are redrawn, or the camera moves;
+- cloud, mist or dust moves through, stars streak, or a light comes on;
+- a person, animal, plant, made thing or lettering appears;
+- by ear, there is a voice, music, a tone, a cricket or a bird. Run the audio tagger, then play it once.
+
+A fall that is even rather than steepening is a fault to name, not a failure. If both takes fail for the same cause, two more are not spent on rewording: the fall can be set in post over the start frame, from the curve above, and that is Dermot's call.
+
+**When it is filed** (only at his word): `src/video/noondark.mp4` with `noondark-poster.jpg`, the poster at 0 to 1 s and not 2 s so the land is still lit, both tagged and listed in `src/_data/provenance.json`; a line in `lib/videos.js`; the `<video>` block on *Noondark* after its opening; `src/video/README.md`; and the page's *No picture of the moon is filed yet* changed with it.
+
+**Start frame, 17 December 2026: three rounds, then the shadows healed by hand.**
+
+- **Round 1** (the prompt above, with the two references): both frames fail on the shadows, which run left. The low light came in with the references.
+- **Round 2**, an edit of round 1's second frame asking only for the light to be moved overhead: both frames keep the sideways shadows.
+- **Round 3**, the prompt without its references and the sentence about them: two frames, both with shorter sideways shadows. Frame 1 was used, for its narrow line of prints, the frost, and stones whose tops are the lit part.
+- **The heal.** The five shadow tails lying to the right of the stones were covered with lit ground cloned from the same rows of the same frame, leaving the dark under each stone. Scaled to 1600 wide and tagged `generated`.
+
+Against the image critic's ladder it passes: bare ground on a cold world at a glance, at full size and at 300 px, with no sun, plant, landmark or made thing. Faults passed, named: **the stones' left faces are still the lit ones**, so the shading says the light comes from the left although the ground shadows no longer do; the left face of the stone at the right is a little warm; and some small stones keep a sliver of sideways shadow.
+
+**Run, 17 December 2026: four takes, none passes.** Grok Imagine in Dermot's browser, Video mode, 720p, 10 s, image to video from the start frame, the prompt above inserted whole. Two takes were made, then two more on the same prompt because both had failed. Every frame was measured for mean brightness (linear light, as a share of the first frame), colour balance and drift, then judged by eye from crops brought to the same brightness, then by the audio tagger and a spectrogram.
+
+| Take | Ground at 2, 4, 6, 8, 10 s | Shadows | Bootprints | Sound | Verdict |
+|---|---|---|---|---|---|
+| The curve | 65, 35, 12, 0, 0 % | still, beneath | kept | wind | |
+| 1 | 91, 71, 39, 11, 2 % | **Hold beneath the stones throughout** | Smear from about 3 s; a plain dark track by 6 s | Two horn-like tones, at 5.3 to 7 s and from 9.1 s (Music 0.57) | Fails on the prints and the sound |
+| 2 | 52, 25, 11, 4, 2 % | Grow to the right from about 1.5 s | Kept to about 5 s, then a green-brown cast | A steady tone near 500 Hz and a whistle from 8.8 s (Music 0.35) | Fails: a low sun |
+| 3 | 47, 24, 11, 4, 1 % | Grow to the right from about 1.5 s, the longest of the four by 4.5 s | Kept longest | Clean wind to about 9 s, then a tone (Music 0.53) | Fails: a low sun |
+| 4 | 53, 27, 14, 7, 3 % | Long to the right by 1.5 s, then shrink | Smear from about 4.5 s | A hum of several tones throughout (Music 0.61) | Fails: a low sun |
+
+What all four get right: the light falls on every part of the frame together, with no edge crossing the ground and no moment when it comes back; the camera holds to within a pixel; the ground never warms; no sun, moon, figure, cloud or lettering; a few faint stars at the end.
+
+**The best take is 1**, because it alone keeps the sun overhead, which is the page's one fact about this dark. Its light holds up for longer than the curve and then falls away over the last four seconds. Its stones settle into the overhead light rather than out of it. One more fault to name: in its last second and a half the sky's blue drains towards neutral (red against blue goes from 0.20 to 0.92, where takes 3 and 4 reach 0.40), and the last frame, brightened, has a faint purple band over the ridge. The sky is below a tenth of its first brightness by then, so it hardly shows on playing, but it is the drift the judging line names.
+
+**What it shows, and what it does not.** Three takes in four grew shadows to the right, which the prompt forbids. Two causes are possible and this run does not separate them: Grok may draw any failing light as a sunset, or it may have followed the start frame, whose stones are still lit from the left. No start frame lit truly from overhead was obtained in six, so the first cause is not shown. A fifth take was not run, since the brief allowed four.
+
+**What happens next is Dermot's call**, and nothing is filed:
+
+1. **Set the fall in post** (recommended). The start frame, dimmed by the curve above, with grain that grows as the light goes, a few faint stars at the end and a made wind. The fall, the shadows on the ground, the prints and the sound can then meet their judging lines exactly, since on this moon nothing in the view moves but the light. The stones' lit left faces would stay unless the frame is relit first. Tagged `composite-ai`.
+2. **Take 1 with its sound replaced** by a plain wind, the smeared prints accepted as a named fault. Tagged `composite-ai`.
+3. **Shelve it**, and offer the start frame as the page's picture instead, since the page has none.
+
+The four takes, the start frames, the measuring scripts, the strips and the spectrograms are in the working folder's `image-out/video/noondark/`, outside the repository.
