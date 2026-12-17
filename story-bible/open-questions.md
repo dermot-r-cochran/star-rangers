@@ -207,6 +207,10 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## *Noondark*: which way on for the clip — `video-prompts.md`, entry AD, 17 December 2026 — OPEN, his to choose
+
+Four Grok takes were run on his *"Video clips as needed and as Grok Imagine quota allows for"* (16 December 2026) and none passes. Nothing is filed. (a) Set the fall of light in post over the start frame (recommended): the fall, the ground shadows, the prints and the sound can then meet their judging lines, though the stones' left faces stay lit unless the frame is relit first. (b) Take 1 with its sound replaced by a plain wind and its smeared prints accepted as a named fault. (c) Shelve the clip and offer the start frame as the page's picture, since the page has none.
+
 ## Which peoples' own pages imply a limit on their lives — `mind-design.md`, *Youth and ageing, people by people*, 16 December 2026 — RULED the same day, (a) (*"(a), as recommended"*, `origin: accepted`)
 
 His ruling of 15 December 2026 states no upper limit for a non-human people *"unless implied by their own biology or health risks"*, and the intake has applied the exception to the Ovruhn. **Ruled, (a):** it applies to the Ollune (*old age*, `ollune.md`) and the Prismeri (*a full natural lifespan*, `prismeri.md`) too, each with its length unstated. Not taken: (b) the Ovruhn only, until a chapter needs another. (c) Every people but the Mnemari and the Krenyi, on the strength of `mnemari.md`'s line on *every other species'* actuarial tables.

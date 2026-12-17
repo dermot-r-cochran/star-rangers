@@ -5081,7 +5081,7 @@ Dermot, 16 December 2026, verbatim: *"Video clips as needed and as Grok Imagine 
 - **The shape of the fall.** A thin sliver's light goes as the time left to the power one and a half, whatever the sun's size. With the last light at the eighth second, the light stands at about 65 per cent at 2 s, 35 at 4 s, 12 at 6 s, and nothing from the sun at 8 s. It falls all the way down, slowest at the end in absolute terms, though to an eye or a camera, which read ratios, it plunges in the last two seconds.
 - **No edge of shadow crosses the ground.** The half-shadow is the sun's width times 1.5 million km, thousands of kilometres deep for any of the sizes above, so the whole view dims together.
 - **The shadows do not move.** The sun shifts 28 arcseconds in ten seconds, and it is overhead, so each stone's shadow stays in a small pool beneath it.
-- **The sky.** The air is nitrogen at six tenths of Earth's pressure under half its gravity, so there is slightly more of it above each square metre than on Earth, and a clear noon sky is blue. It dims with the land. A few stars at the end are allowed and not required.
+- **The sky.** The air is nitrogen at six tenths of Earth's pressure under half its gravity, so there is slightly more of it above each square metre than on Earth, and a clear noon sky is blue, if the star is something like Earth's. The star is not on the record, so the blue sky and the neutral light are guesses too. The sky dims with the land. A few stars at the end are allowed and not required.
 
 **The mount and the place (guessed).** A fixed survey camera on open ground by the settlement. The page names neither the settlement nor its ground, and says no picture of the moon is filed. The trodden line of bootprints is a reading too: it gives the frame its size and says people walk there, and it asserts nothing else. Frost in the hollows is from *ice in its ground*.
 
@@ -5132,7 +5132,7 @@ A fall that is even rather than steepening is a fault to name, not a failure. If
 - **Round 3**, the prompt without its references and the sentence about them: two frames, both with shorter sideways shadows. Frame 1 was used, for its narrow line of prints, the frost, and stones whose tops are the lit part.
 - **The heal.** The five shadow tails lying to the right of the stones were covered with lit ground cloned from the same rows of the same frame, leaving the dark under each stone. Scaled to 1600 wide and tagged `generated`.
 
-Against the image critic's ladder it passes: bare ground on a cold world at a glance, at full size and at 300 px, with no sun, plant, landmark or made thing. Faults passed, named: the left face of the stone at the right is a little warm, and some small stones keep a sliver of sideways shadow.
+Against the image critic's ladder it passes: bare ground on a cold world at a glance, at full size and at 300 px, with no sun, plant, landmark or made thing. Faults passed, named: **the stones' left faces are still the lit ones**, so the shading says the light comes from the left although the ground shadows no longer do; the left face of the stone at the right is a little warm; and some small stones keep a sliver of sideways shadow.
 
 **Run, 17 December 2026: four takes, none passes.** Grok Imagine in Dermot's browser, Video mode, 720p, 10 s, image to video from the start frame, the prompt above inserted whole. Two takes were made, then two more on the same prompt because both had failed. Every frame was measured for mean brightness (linear light, as a share of the first frame), colour balance and drift, then judged by eye from crops brought to the same brightness, then by the audio tagger and a spectrogram.
 
@@ -5144,15 +5144,15 @@ Against the image critic's ladder it passes: bare ground on a cold world at a gl
 | 3 | 47, 24, 11, 4, 1 % | Grow to the right from about 1.5 s, the longest of the four by 4.5 s | Kept longest | Clean wind to about 9 s, then a tone (Music 0.53) | Fails: a low sun |
 | 4 | 53, 27, 14, 7, 3 % | Long to the right by 1.5 s, then shrink | Smear from about 4.5 s | A hum of several tones throughout (Music 0.61) | Fails: a low sun |
 
-What all four get right: the light falls on every part of the frame together, with no edge crossing the ground and no moment when it comes back; the camera holds to within a pixel; nothing warms; no sun, moon, figure, cloud or lettering; a few faint stars at the end.
+What all four get right: the light falls on every part of the frame together, with no edge crossing the ground and no moment when it comes back; the camera holds to within a pixel; the ground never warms; no sun, moon, figure, cloud or lettering; a few faint stars at the end.
 
-**The best take is 1**, because it alone keeps the sun overhead, which is the page's one fact about this dark. Its light holds up for longer than the curve and then falls away over the last four seconds. Its stones settle into the overhead light rather than out of it.
+**The best take is 1**, because it alone keeps the sun overhead, which is the page's one fact about this dark. Its light holds up for longer than the curve and then falls away over the last four seconds. Its stones settle into the overhead light rather than out of it. One more fault to name: in its last second and a half the sky's blue drains towards neutral (red against blue goes from 0.20 to 0.92, where takes 3 and 4 reach 0.40), and the last frame, brightened, has a faint purple band over the ridge. The sky is below a tenth of its first brightness by then, so it hardly shows on playing, but it is the drift the judging line names.
 
-**What it shows.** Asked for light that fails, Grok draws a sunset, even with the source named as overhead and the shadows told not to move: three takes in four grew low-sun shadows that the start frame did not have. The wording has nothing left to say, so no fifth take was run.
+**What it shows, and what it does not.** Three takes in four grew shadows to the right, which the prompt forbids. Two causes are possible and this run does not separate them: Grok may draw any failing light as a sunset, or it may have followed the start frame, whose stones are still lit from the left. No start frame lit truly from overhead was obtained in six, so the first cause is not shown. A fifth take was not run, since the brief allowed four.
 
 **What happens next is Dermot's call**, and nothing is filed:
 
-1. **Set the fall in post** (recommended). The start frame, dimmed by the curve above, with grain that grows as the light goes, a few faint stars at the end and a made wind. Every judging line can be met exactly, since on this moon nothing in the view moves but the light. Tagged `composite-ai`.
+1. **Set the fall in post** (recommended). The start frame, dimmed by the curve above, with grain that grows as the light goes, a few faint stars at the end and a made wind. The fall, the shadows on the ground, the prints and the sound can then meet their judging lines exactly, since on this moon nothing in the view moves but the light. The stones' lit left faces would stay unless the frame is relit first. Tagged `composite-ai`.
 2. **Take 1 with its sound replaced** by a plain wind, the smeared prints accepted as a named fault. Tagged `composite-ai`.
 3. **Shelve it**, and offer the start frame as the page's picture instead, since the page has none.
 
