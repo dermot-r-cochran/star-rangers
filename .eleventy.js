@@ -25,6 +25,7 @@ const {
   gatedThreadForPage,
   threadForPage,
   threadHasCarriedChapters,
+  seasonChaptersStatus,
   getRelatedContentUrls
 } = require("./lib/content-filter");
 const { resolveRelatedTerm, resolvedRelatedTerms } = require("./lib/related-terms");
@@ -1020,15 +1021,30 @@ module.exports = function(eleventyConfig) {
     comments: (data) => (isContentIncluded(data, contentFilter) ? data.comments : false),
     robots: (data) => {
       if (!isContentIncluded(data, contentFilter)) return "noindex, follow";
-      const t = emptyThreadLanding(data);
+      const t = emptyThreadLanding(data) || emptySeasonLanding(data);
       return t ? "noindex, follow" : data.robots;
     },
     // A thread landing page (src/threads/<id>/index.md) on an edition that
     // carries none of the thread's chapters: the domain that does, for the
     // page's one onward link (src/_includes/thread-empty.njk), or undefined.
     // Weekly unit review of starquest.site, 10 Dec 2026, his "All as recommended".
-    emptyThread: (data) => emptyThreadLanding(data)
+    emptyThread: (data) => emptyThreadLanding(data),
+    // The same for a season or episode index page whose chapters this edition
+    // leaves out (src/_includes/season-empty.njk). Weekly unit review of
+    // young.fianilchruinne.com, 17 Dec 2026, his "Sounds good".
+    emptySeason: (data) => emptySeasonLanding(data)
   });
+
+  function emptySeasonLanding(data) {
+    const m = /[\\/]seasons[\\/]s(\d+)[\\/](?:e(\d+)[\\/])?index\.md$/.exec((data.page && data.page.inputPath) || "");
+    if (!m) return undefined;
+    if (seasonChaptersStatus(m[1], m[2], contentFilter) !== "elsewhere") return undefined;
+    const thread = threadForSeason(Number(m[1]));
+    return {
+      path: `/seasons/s${m[1]}/${m[2] ? `e${m[2]}/` : ""}`,
+      domain: (thread.tier && thread.homeDomain) || DEFAULT_REFERENCE_DOMAIN
+    };
+  }
 
   function emptyThreadLanding(data) {
     const m = /[\\/]threads[\\/]([a-z0-9-]+)[\\/]index\.md$/.exec((data.page && data.page.inputPath) || "");

@@ -1,0 +1,11 @@
+{#- A season or episode index page on an edition that carries none of its
+    chapters (emptySeason, computed in .eleventy.js; the page is noindex and out
+    of the sitemap there). The including page sets `emptyKind`. Off-domain link
+    only where the edition may link off it, as in thread-empty.njk: the
+    children's editions carry an excludedNotice and never do. Weekly unit review
+    of young.fianilchruinne.com, 17 Dec 2026, Dermot's "Sounds good". -#}
+{%- if emptySeason and not edition.excludedNotice -%}
+  <p class="page-intro">This edition carries no chapters of this {{ emptyKind }}. They are on <a class="offsite-link" href="https://{{ emptySeason.domain }}{{ emptySeason.path }}" title="Not in this edition. Read it on {{ emptySeason.domain }}">{{ emptySeason.domain }}</a>.</p>
+{%- else -%}
+  <p class="page-intro">This edition carries no chapters of this {{ emptyKind }}.</p>
+{%- endif -%}

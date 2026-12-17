@@ -207,6 +207,17 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## The weekly unit review of young.fianilchruinne.com — #2910, 17 December 2026 — RULED the same day, his *"Sounds good"*; the new Seasons introduction waits for his read
+
+Six findings of the review were his. Each was put to him with its options and a recommendation, and he took the recommendations: *"Sounds good"* (`origin: accepted`).
+
+1. **The reading plan's Next.** (a): *"When that season closes, Orbital Five-O goes back to the ninth day"*, because Season 9 now has eight episodes.
+2. **The Seasons page's introduction.** (a): the edition gets its own. He sees the words before they go live, so it is a separate change.
+3. **Season and episode pages with no chapters in an edition.** (a), on every narrowed edition: noindex, out of the sitemap, one link to the domain that carries the chapters.
+4. **Eden on the lore shelf.** (a): Eden Space Habitat, The Ring-Rail and Spoke Car are tagged for the thread. Eden's revealing chapter (S00E02C01) is not in the edition, so its link goes to the main site.
+5. **The home page's newest lore.** (b): left as it is.
+6. **"The month".** (b): the hero line keeps it. The thread's description and the README row say *the first posting*. This amends *A month, not a year* in `intake-2026-11-09.md`, ruled when Season 9 covered thirty days.
+
 ## The character pages after S21E02 to S21E04 — `intake-2026-12-17-s21-character-pages-e02-e04.md`, 17 December 2026 — RULED on his *"Yes, publish all"*; published as drafted; nothing open
 
 Revisions to five published character pages (`nakagawa.md`, `ernesto-strozzi.md`, `renske-maalouf.md`, `vesna-vantry.md`, `quillon.md`) for Episodes 2, 3 and 4 of Season 21, drafted on his word of 17 December 2026, verbatim *"Yes, start them"*, answering "Shall I start the updates to those five character pages?" (`origin: his`). Published as drafted on his *"Yes, publish all"* of the same day (`origin: accepted`; #2922). The work is the treatment's choice 5 (a) and follows the precedent ruled for these pages after Episode 1, #2911 (`origin: accepted`). Every added sentence restates a published chapter; the selection and the wording are `origin: extension`.

@@ -53,7 +53,7 @@ permalink: /seasons/s11/e02/
 {% endfor %}
 </ul>
 {% if not hasEpisodeChapters %}
-  <p class="page-intro">This edition carries no chapters of this episode.</p>
+  {% set emptyKind = "episode" %}{% include "season-empty.njk" %}
 {% endif %}
 
 {% include "episode-nav.njk" %}
