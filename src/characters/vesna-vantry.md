@@ -10,7 +10,7 @@ tags: [human, star-rangers, dark-register, season-21]
 description: "The navigator of the survey vessel Long Baseline, who signed the flight plan its hull keeps, holds the ascent rating, and in the early spring of 2842 UCSD read the route certificate's day into a camp log on Lentane: one hundred and fourteen days, and ground day sixty for the throw."
 ---
 
-Vesna Vantry is the navigator of the survey vessel *Long Baseline*. She signed the flight plan the hull keeps in orbit, she holds the ascent rating, and she is the pilot of the vessel's [ascent javelin](/star-rangers/lore/ascent-javelins/). The record meets her in the early spring of 2842 UCSD, on Lentane, as one of a [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) contact party of four under Survey Lead [Hesper Nakagawa](/star-rangers/characters/nakagawa/). It holds her on one day, the party's first on the ground ([At Rest (S21E01C01)](/star-rangers/seasons/s21/e01/s21e01c01/)).
+Vesna Vantry is the navigator of the survey vessel *Long Baseline*. She signed the flight plan the hull keeps in orbit, she holds the ascent rating, and she is the pilot of the vessel's [ascent javelin](/star-rangers/lore/ascent-javelins/). The record meets her in the early spring of 2842 UCSD, on Lentane, as one of a [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) contact party of four under Survey Lead [Hesper Nakagawa](/star-rangers/characters/nakagawa/). It holds her from the party's first day on the ground ([At Rest (S21E01C01)](/star-rangers/seasons/s21/e01/s21e01c01/)).
 
 ## Known History
 
@@ -22,6 +22,11 @@ Vesna Vantry is the navigator of the survey vessel *Long Baseline*. She signed t
 - She stood for two of the shelter's loads herself, out in front of the carrier for ten minutes by the timepiece, and held a stand for [Renske Maalouf](/star-rangers/characters/renske-maalouf/) while the pressure heads were set.
 - She had the long lens for the afternoon. On the nearest stem at the stand's edge there was a shape, and she put a time on it before she looked at it properly. She took a frame on the hour and laid each one over the first. They agreed, and the bearing of the shape's fore end was the bearing of the camp, within two degrees. After five hours she fetched the survey lead, not sure what she was reporting: *a number, chiefly*. When the light went she made the entry five hours and ten minutes, capped the lens and went in.
 - On the first night she slept upright in her chair at the shelter's one table. She was awake while the voice from the stand was on the feed, and she looked at the feed and not at anyone.
+- On ground day ten she read *one hundred and two and three quarters*, and said the fraction as she said the rest of it ([The Length It Had (S21E02C01)](/star-rangers/seasons/s21/e02/s21e02c01/)).
+- That night she sounded the stand's own count back on the camp's signal horn, by hand: seven runs of one note, with six rests of twelve seconds, counted with nothing in the hand. [Ernesto Strozzi](/star-rangers/characters/ernesto-strozzi/), beside her in the dark, lost the count of a rest twice, and she did not.
+- When a line of poles and cord came out from the stand on the bearing of the camp, the fence was her reading of it: *It was the first thing I thought. I do not say it is right.* ([Forty Paces (S21E03C01)](/star-rangers/seasons/s21/e03/s21e03c01/)).
+- On ground day twenty-nine, walking out with two reserve bottles on her shoulder, she slid on the lip of a crack beside the line, and her right hand closed on one of the three cords that hold a pole to its stones ([No Silence in It (S21E04C01)](/star-rangers/seasons/s21/e04/s21e04c01/)). She knew the step was wrong before it landed, and by how much. A sound came from up the line, and she was on one knee and still before she had heard it as anything. Her entry ends: *The order was that nothing of ours touches the pole or the cord. Something of ours did, and it was my hand.* The next morning she gave the count, by voice. Her hands were not steady, and her count was.
+- From ground day thirty, two of the people of the stand kept level with the party on the line, and both turned to any one of the four who moved quickly. She kept a count: seven quick movements by the evening of ground day thirty-two, and seven turnings. In the shelter Strozzi and Maalouf each said how it felt. She said nothing. She knew which of the four of them had put a hand on the cord.
 
 ## Character Notes
 
@@ -34,6 +39,10 @@ Standing in front of the carrier was dull and not hard, and she rather liked it:
 Of the order that her figure goes into the log every morning and nowhere else, the record has that she found she did not mind. *A figure was easier to carry when nobody had to be told it.*
 
 She watched the descent from the second seat and saw that the survey lead read the ground the whole way down, which from there looked like doing nothing. She noted that nothing in it had been hard.
+
+She had counted every rest she had been given since the tenth night. She did not count how long she knelt beside the line on the twenty-ninth. Days later she thought of saying that nobody had a figure for it, and did not say it.
+
+When the sound of the twenty-ninth was played back from the shelter door, her hands shut on the legs of the long lens, and she found them shut afterwards. It had been the same the first time, and nobody had asked her about that.
 
 ## What the Record Does Not Hold
 

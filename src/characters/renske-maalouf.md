@@ -27,11 +27,17 @@ On the fifth day the linguist showed the chorus her sheets, and a keeper is rend
 
 ## On Lentane
 
-The second place is eighteen years on. In the early spring of 2842 UCSD she went down to Lentane from the survey vessel *Long Baseline*, one of a Survey Corps contact party of four under Survey Lead [Hesper Nakagawa](/star-rangers/characters/nakagawa/), and the record has her there for one day ([At Rest (S21E01C01)](/star-rangers/seasons/s21/e01/s21e01c01/)).
+The second place is eighteen years on. In the early spring of 2842 UCSD she went down to Lentane from the survey vessel *Long Baseline*, one of a Survey Corps contact party of four under Survey Lead [Hesper Nakagawa](/star-rangers/characters/nakagawa/), and the record has her there from the party's first day on the ground ([At Rest (S21E01C01)](/star-rangers/seasons/s21/e01/s21e01c01/)).
 
 She brought three pressure heads again. On the last morning aboard she was on the floor by the lock with their cases open, counting stands. By the survey lead's ruling the heads stay at the camp, and nothing that keeps sound goes forward of the shelter. She put them out on their stands close under the shelter's wall, and the navigator, [Vesna Vantry](/star-rangers/characters/vesna-vantry/), held a stand for her and asked what she wanted from them. She wanted everything at the length it had, with nothing raised so that she could hear it better and nothing closed up to save the sheet. Told that this was a great deal of sheet, she said yes.
 
 On the first night a voice came from the stand, and the feed from her heads was up at the shelter's table. She had her sheets. She did not look up, and her pen went on across the sheet.
+
+On the ninth night her sheet ran two hours and forty-two minutes, and the desk's file of the same night fifty-four ([The Length It Had (S21E02C01)](/star-rangers/seasons/s21/e02/s21e02c01/)). The desk's recorder had cut the silences to marks, and her sheets had them at their lengths. She had known since the third night that they were of one length, and had entered it as how the calling goes. How it went was her branch's and what it said was the desk's, and she had stayed on her side of that. Her entry the next morning says so: *Whether a length is part of what is said is the desk's to say, and I did not put it to the desk.* Nobody told her that it was all right, and she was glad of that. She calls the silences rests and their length a measure, which are her trade's words.
+
+In the days that followed two voices answered the camp's counts, and she had to write something at the head of each sheet ([Forty Paces (S21E03C01)](/star-rangers/seasons/s21/e03/s21e03c01/)). She wrote *lower voice* and *upper voice*, a musician's words for where a line lies, which say nothing about who is singing it. When one of the people of the stand called from the end of a line of poles and cord that they had set out toward the camp, thirty metres from the shelter, the caller did not move while a rest ran, and between rests the stance changed and was held. There was no line on her sheet for that, and she did not make one up. The next morning an answer came after twelve seconds with no crossing of the rock to take out, and she wrote the twelve in the column for measured things. When there was a crossing in it again she moved it back to the other column and did not remark on it.
+
+The sound that came from up the line when the navigator put a hand on a cord is one unbroken mark on her sheet, two and eight tenths seconds long ([No Silence in It (S21E04C01)](/star-rangers/seasons/s21/e04/s21e04c01/)). Everything else she has from the stand stops somewhere inside two seconds, if only for the width of the pen, and this does not.
 
 ## What the record does not hold
 
