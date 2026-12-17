@@ -1,0 +1,58 @@
+---
+layout: base.njk
+title: "Season 21"
+eleventyComputed:
+  description: "Episodes and chapters in Season 21 of {{ site.name }}."
+permalink: /seasons/s21/
+---
+<nav class="chapter-breadcrumb" aria-label="Season location">
+  <ol class="breadcrumb" role="list">
+    <li><a href="/star-rangers/seasons/">Seasons</a></li>
+    <li aria-current="page">Season 21</li>
+  </ol>
+</nav>
+
+<h1 class="page-title">Season 21</h1>
+<p class="page-intro">
+  The first season of The Dark Register, <em>The Measure</em>. A <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a> mapping pass followed a newly measured drift route to its far end and found a light world of tall stems. It named the world Lentane, for the stems, filed <em>sapience not excluded</em>, and asked for a contact party. This season is that party's time on the ground, in 2842: four people on open rock, an hour's walk from the stems, and a hull in orbit under its made mind. The route home is certified as of a date, and the certificate's day is fixed.
+</p>
+<p class="page-intro">
+  Episode 1 opens on a file: the mapping pass's page for the world, read on the last morning aboard. The party goes down at first light. The survey lead gives three standing orders on the rock before anything is unloaded, and the navigator reads the certificate's day into the camp log, as she will every morning. In the afternoon one figure stands off the nearest stem and does not move. After dark a voice comes from the stems.
+</p>
+<p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (21 | threadForSeason).id }}/">{{ (21 | threadForSeason).name }}</a></p>
+
+{% set seasonNumber = "21" %}
+{% include "season-portraits.njk" %}
+{% set hasSeasonChapters = false %}
+{% set currentEpisode = "" %}
+{% for chapter in collections.chapters %}
+  {%- if (chapter.data.season ~ "") == seasonNumber -%}
+    {%- if not hasSeasonChapters %}{% set hasSeasonChapters = true %}{% endif -%}
+    {%- set episodeValue = chapter.data.episode ~ "" -%}
+    {%- if episodeValue != currentEpisode -%}
+      {%- if currentEpisode %}</ul></div>{% endif -%}
+      {%- set currentEpisode = episodeValue -%}
+      <div class="season-block">
+        <h2 class="season-block__title">
+          <a href="/star-rangers/seasons/s21/e{{ chapter.data.episode | zeroPad }}/">Episode {{ chapter.data.episode }}</a>
+        </h2>
+        <ul class="chapter-list" role="list">
+    {%- endif -%}
+          <li class="chapter-list__item">
+            <a href="/star-rangers{{ chapter.url }}">
+              <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
+              <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
+              {%- if chapter.data.location -%}
+              <span class="chapter-list__loc">{{ chapter.data.location }}</span>
+              {%- endif -%}
+            </a>
+          </li>
+  {%- endif -%}
+{% endfor %}
+{% if hasSeasonChapters %}
+  </ul></div>
+{% else %}
+  <p class="page-intro">This edition carries no chapters of this season.</p>
+{% endif %}
+
+{% include "season-nav.njk" %}

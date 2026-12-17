@@ -172,6 +172,11 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
     people who live there. One season, begun.
   </p>
   <p class="thread-section__description">
+    And <a href="/star-rangers/threads/dark-register/">The Dark Register</a>, Season 21 — a Survey
+    Corps contact party at the far end of one drift route, standing off on open rock from a stand
+    of tall stems on a light world. One season, begun.
+  </p>
+  <p class="thread-section__description">
     <strong>Where:</strong> <strong>fianilchruinne.com</strong>, the canonical address,
     which shows every public page of the record; and
     <strong>sciencefiction.site</strong>, the same tier at its original address.
