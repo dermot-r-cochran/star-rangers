@@ -862,9 +862,9 @@ physics, with the working in the intake's tables), *assumed* (a value the
 record does not fix, taken so that the arithmetic can run) or *chosen*.
 Nothing here is canon until a chapter carries it. No name is coined: the
 vessel is *the vessel* until the drafts name it.
-*Note, 17 December 2026 (Fable).* The draft of S21E01C01 names it the
-*Long Baseline*, as a choice of his and not yet ruled
-(`intake-2026-12-17-s21e01.md`, choice 2).
+*Note, 17 December 2026 (Fable).* S21E01C01 names it the
+*Long Baseline*, ruled the same day
+(`intake-2026-12-17-s21e01.md`, choice 2 (a); #2909).
 
 - **What the published record holds, and all of it** (canon,
   `src/lore/ascent-javelins.md`; searched on `origin/main`, 16 December 2026).

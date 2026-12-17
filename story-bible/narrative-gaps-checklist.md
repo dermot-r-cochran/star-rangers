@@ -228,11 +228,10 @@ against `src/seasons/` on 20 October 2026 and held.
   answers*; `intake-2026-12-16-ossiri-language.md`). A count
   crosses the gap on a signal horn worked by hand and a voice is used over
   one reach. Opus has redone its sums.
-  Episode 1, S21E01C01 *At Rest*, drafted 17 December 2026 on his *"Yes,
-  start it"*, and HELD in an open pull request: he sees passages and rules
-  seven choices first (`intake-2026-12-17-s21e01.md`). The draft registers
-  the thread and names the vessel *Long Baseline*. Until it merges the
-  season is not counted in the tables above.
+  Episode 1, S21E01C01 *At Rest*, landed 17 December 2026, its seven
+  choices ruled, (a) on each (#2909; `intake-2026-12-17-s21e01.md`). It
+  registers the thread and names the vessel *Long Baseline*. The season
+  joins the tables above when its last chapter lands.
 
 ### Thread completion: the map of 27 November 2026
 
