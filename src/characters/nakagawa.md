@@ -3,16 +3,16 @@ layout: character.njk
 title: "Hesper Nakagawa"
 id: nakagawa
 species: Human
-role: "Survey Lead, Fliade survey — Star Rangers Survey Corps"
-status: "Active — on Fliade until the station was lifted in 2835 UCSD; the record does not say where since"
+role: "Survey Lead — Star Rangers Survey Corps"
+status: "Active — on Fliade until the station was lifted in 2835 UCSD; in 2842 UCSD, survey lead of a contact party on Lentane"
 image: "nakagawa.jpg"
 image_alt: "Hesper Nakagawa, in middle age, standing still in a grey-green field coverall with a single pale tab at the collar on the floor of a frost-crusted cavern junction, hands empty at the sides, looking down at the stone; the relay unit stands upright on its base to the left, and two dark passage mouths open behind."
 aliases: []
-tags: [human, survey-corps, fliade, below-the-roof, first-contact, cavern-biosphere, star-rangers]
+tags: [human, survey-corps, fliade, below-the-roof, first-contact, cavern-biosphere, star-rangers, dark-register]
 description: "Survey Lead of the Fliade survey, who wrote half the rule that nothing stays on this world the planet would keep, refused to countersign the collar proposal because its instrument walked downward, struck the word young from the log the evening it was written, and after the relay was found at the line gave the standing order that the log say, every shift, that nothing happened."
 ---
 
-Hesper Nakagawa leads the [Fliade](/star-rangers/lore/planets/fliade/) survey, and reads the ground, which from the outside looks like standing still. The survey's doctrine on that world — slow everything down: the longest windows, the lightest presence, nothing on the surface that the planet would keep if the station were abandoned — is doctrine Nakagawa had a hand in writing and has since had to keep, which is the harder half.
+Hesper Nakagawa led the [Fliade](/star-rangers/lore/planets/fliade/) survey, and reads the ground, which from the outside looks like standing still. The survey's doctrine on that world — slow everything down: the longest windows, the lightest presence, nothing on the surface that the planet would keep if the station were abandoned — is doctrine Nakagawa had a hand in writing and has since had to keep, which is the harder half.
 
 ## What the Record Holds
 
@@ -38,14 +38,18 @@ On shift 347, in [*Two Returns* (S16E04C01)](/star-rangers/seasons/s16/e04/s16e0
 
 Shift 382 was the last ([*Who Was There* (S16E07C01)](/star-rangers/seasons/s16/e07/s16e07c01/)). Going up the long passage ahead of Aravena, Nakagawa hears the boots behind stop at the bottom, where the third passage comes in, and begin again, and does not turn round, does not ask and enters nothing. The last entry in the survey's log for Fliade is in Nakagawa's hand. It has what happened at the line, in the words the log has always had for it; the counts, closed; and, at Ferrant's request, who of the station was there and where each stood. Nakagawa was at the junction, by the unit. Nothing is written under the names, and the entry has no account in it of what the knock was, what the people below are, or why the station left. The run lifted the station entire that day.
 
+In the early spring of 2842 UCSD, seven years after the run lifted the station from Fliade, Nakagawa leads a Survey Corps contact party of four down to Lentane from the survey vessel *Long Baseline* ([*At Rest* (S21E01C01)](/star-rangers/seasons/s21/e01/s21e01c01/)). With Nakagawa go the navigator [Vesna Vantry](/star-rangers/characters/vesna-vantry/), [Ernesto Strozzi](/star-rangers/characters/ernesto-strozzi/) of the Xenolinguistics Branch and [Renske Maalouf](/star-rangers/characters/renske-maalouf/) of the Music Corps. Nakagawa has read the mapping pass's page for the world on every day of the passage, hands the hull to the vessel's made mind, [Quillon](/star-rangers/characters/quillon/), and flies the landing craft down on the descent rating. On the rock, before anything is unloaded, Nakagawa gives three standing orders. The lightest presence: nothing is left that the world would keep, no stone of it is moved to hold anything of the party's, and no flame is carried. Every heavy movement is announced before it is made, by one of the party standing in the open in front of it, on the side toward the stand, for ten minutes by the timepiece, and each announcement is entered with a name; the landing, which came before the order, is entered as made without one. And the party's clock is its own affair: the route certificate's day is read into the camp log every morning and is put to nobody at the stand by any means. The first two had been orders on Fliade. The third had never been an order anywhere, and was only what that party had done on its last shift. Nakagawa stands the first ten minutes in person, forty paces out toward the stems, hands empty.
+
+That afternoon the camp's unit files a figure standing off the nearest stem as a large crown animal *at rest*, in the words of the pass's page. Nakagawa strikes the two words and enters what was measured: *Not moving, five hours. Fore end toward the camp, within two degrees.* *It has not moved. That is what was measured. Rest is a guess about why.* Nakagawa had read the same two words on the pass's page every day of the passage and let them by, and says so. By Nakagawa's order the camp shows no light after dusk and nobody moves outside in the dark. On the first night a voice comes from the stand, and the order is that nobody answers, *until we know what an answer would be*. The survey lead's column, written standing, says what is kept, on three fixed heads at the camp, and that a fixed head cannot tell whom a call is to: *That is the cost, and it is the survey lead's.* One line is entered last, as a reading its reader wants: that a call put out over bare rock toward a camp, on the first night there is a camp, is said to the camp.
+
 ## What the Record Does Not Carry
 
 **Which reading Nakagawa believes.** Both were filed as equals because that is what the survey knew, and Nakagawa has not said more. What the chapter adds is only that Nakagawa noticed the third reading had not been given, and by whom.
 
-**Where Nakagawa went.** The run lifted the station in 2835 UCSD with the surface party of three and the officer in attendance. The record does not say where any of the four went, or whether a party returns.
+**Where Nakagawa went.** The run lifted the station in 2835 UCSD with the surface party of three and the officer in attendance. The record does not say where the other three went, or whether a party returns. It has Nakagawa next in the early spring of 2842 UCSD, going down to Lentane, and holds nothing of the seven years between.
 
 ## Character Notes
 
 Nakagawa strikes things out, and lets things go, and knows the difference: *young* is struck because a guess in the log corrupts the log, and the party's *he* is let by because it does no harm in the party's mouth and there are only so many things a survey lead can strike in one evening before people stop hearing it. The posture is the record's own — filed, unhurried, nobody exclaiming — applied by the one person on Fliade whose job is to hold the party still. On a world where the mechanism of invitation has nothing to grip, the only protection the survey can offer is restraint, and Nakagawa is where the restraint lives.
 
-See also: [Fliade](/star-rangers/lore/planets/fliade/), [Teddy](/star-rangers/characters/teddy/), [Aravena](/star-rangers/characters/aravena/), [A Proposal to Collar the Anstolik, Refused at Countersign](/star-rangers/codex/proposal-to-collar-the-anstolik/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), [Marked Absences](/star-rangers/codex/marked-absences/).
+See also: [Fliade](/star-rangers/lore/planets/fliade/), [Teddy](/star-rangers/characters/teddy/), [Aravena](/star-rangers/characters/aravena/), [A Proposal to Collar the Anstolik, Refused at Countersign](/star-rangers/codex/proposal-to-collar-the-anstolik/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), [Marked Absences](/star-rangers/codex/marked-absences/), [Vesna Vantry](/star-rangers/characters/vesna-vantry/), [Quillon](/star-rangers/characters/quillon/).

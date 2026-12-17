@@ -232,6 +232,10 @@ against `src/seasons/` on 20 October 2026 and held.
   choices ruled, (a) on each (#2909; `intake-2026-12-17-s21e01.md`). It
   registers the thread and names the vessel *Long Baseline*. The season
   joins the tables above when its last chapter lands.
+  The pages that follow it landed on 17 December 2026 (#2911), on his
+  *"Yes, start them"*: pages for Vesna Vantry and Quillon and revisions to
+  four published pages, its five choices ruled. Both new pages owe a picture
+  (`intake-2026-12-17-s21-character-pages.md`).
 
 ### Thread completion: the map of 27 November 2026
 
