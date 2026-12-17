@@ -1,0 +1,3 @@
+### Added
+
+- **Journal: *Mythic in Register, Hard in Mechanism*** (2026-12-17, at Dermot's request, after his *"Leave it as is"* to keeping the site's genre label). An essay on why the work calls itself hard science fiction and not mythic science fiction: a genre label promises the mechanism, the register is free to sound mythic, and the record keeps the two apart, with the Levrils, the Caomhari, Tír na nÓg and *The Life of Saint Aoife* as worked cases. No canon changes. Its picture is Dermot's own *Gull on the Standing Stone* (Dublin, 2026), cropped so that no person and no lettering is in frame (`story-bible/images.md` § 54).

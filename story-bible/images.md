@@ -11049,6 +11049,7 @@ written to a page):
 | Fiction Is a Column | `journal/fiction-is-a-column.jpg` | *High-Water Marks*, Bohernabreena, 2026 | the second column beside the first essay's |
 | Gentle on People, Hard on the Universe | `journal/gentle-on-people-hard-on-the-universe.jpg` | *Gannet and Chick*, Wexford, 2026 | care on a bare ledge above a hard sea |
 | Kieme Means Gill | `journal/kieme-means-gill.jpg` | *Fish Eagle with a Catch*, Lake Naivasha, 2025 | the fish the word means, carried off |
+| Mythic in Register, Hard in Mechanism | `journal/mythic-in-register-hard-in-mechanism.jpg` | *Gull on the Standing Stone*, Dublin, 2026 | an old shape put to ordinary use (added with the entry, 17 December 2026; cropped to a 700 × 875 portrait from the portfolio's 1600 px file, which drops the people at the park gate, a bin and a shop sign) |
 | No One Is Minor | `journal/no-one-is-minor.jpg` | *Godwits Roosting*, Wexford, 2026 | a flock in which no bird is singled out |
 | Nothing Was Broken | `journal/nothing-was-broken.jpg` | *Brackets at the Root*, Wicklow, 2026 | decay at the root of a tree that looks well |
 | Questions a Researcher Might Ask | `journal/questions-a-researcher-might-ask.jpg` | *Killiney Bay to the Sugar Loaf*, Dublin, 2026 | the whole ground laid out, landmarks to point at |
