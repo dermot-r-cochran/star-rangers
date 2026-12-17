@@ -3,7 +3,7 @@ layout: lore-entry.njk
 title: "The Ring-Rail"
 revealed_by: s02e02c01
 category: "Technology"
-tags: [eden, ring-rail, orbital-habitats-compact, transit, infrastructure, eden-warden, technology]
+tags: [eden, ring-rail, orbital-habitats-compact, transit, infrastructure, eden-warden, technology, young-star-rangers]
 description: "Eden Space Habitat's circumferential commuter line — the ordinary, AI-scheduled way most residents actually move around the ring, and the one everyday system that quietly touches both of Eden's separate chains of authority."
 image: "eden-ring-rail.jpg"
 image_alt: "A clean rail platform on the inner rim of a ring habitat in morning light, a plain rounded grey train with its doors open and a few residents in plain coats boarding seen from behind, terraced gardens and low planted-roof houses beside the line, the land and the track rising away into haze under a long band of windows"

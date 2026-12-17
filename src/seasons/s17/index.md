@@ -52,7 +52,7 @@ permalink: /seasons/s17/
 {% if hasSeasonChapters %}
   </ul></div>
 {% else %}
-  <p class="page-intro">This edition carries no chapters of this season.</p>
+  {% set emptyKind = "season" %}{% include "season-empty.njk" %}
 {% endif %}
 
 {% include "season-nav.njk" %}

@@ -362,3 +362,23 @@ test("getRelatedContentUrls: an included character's bio links come along, site-
     assert.match(url, /^\/(lore|timeline|glossary)\//);
   }
 });
+
+// A narrowed edition's season and episode pages with no chapters on them go out
+// of the index and link to the domain that has them (17 Dec 2026). A season
+// nobody has written yet has nowhere to send a reader, so it is a third answer.
+test("seasonChaptersStatus: carried, elsewhere, or none written", () => {
+  const { seasonChaptersStatus, getContentFilter } = require("../lib/content-filter");
+  const saved = {};
+  const vars = { THREADS: "young-star-rangers", TOPICS: "", CHARACTERS: "", EDITION: "young-star-rangers" };
+  for (const k of Object.keys(vars)) { saved[k] = process.env[k]; process.env[k] = vars[k]; }
+  try {
+    const filter = getContentFilter();
+    assert.equal(seasonChaptersStatus("09", undefined, filter), "carried");
+    assert.equal(seasonChaptersStatus("09", "01", filter), "carried");
+    assert.equal(seasonChaptersStatus("01", undefined, filter), "elsewhere");
+    assert.equal(seasonChaptersStatus("01", "01", filter), "elsewhere");
+    assert.equal(seasonChaptersStatus("99", undefined, filter), "none");
+  } finally {
+    for (const k of Object.keys(vars)) { if (saved[k] === undefined) delete process.env[k]; else process.env[k] = saved[k]; }
+  }
+});

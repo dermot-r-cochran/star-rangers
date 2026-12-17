@@ -11,7 +11,7 @@ plain: "On a wheel-shaped space habitat the ring spins to give people weight, an
 related:
   - "The Ring-Rail"
   - "Eden Space Habitat"
-tags: [spoke-car, eden, transit, infrastructure, orbital-habitats-compact, technology]
+tags: [spoke-car, eden, transit, infrastructure, orbital-habitats-compact, technology, young-star-rangers]
 image: "glossary/spoke-car.jpg"
 image_alt: "Designed emblem card on a dark green-black ground: the category Technology in spaced capitals at the top, two small rings joined by one curved line in a soft glow at the centre, and below a short rule the title Spoke Car in pale serif capitals, with the line “A connector, not a commute”"
 ---
