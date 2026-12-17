@@ -207,6 +207,22 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## The character pages after S21E02 to S21E04 — `intake-2026-12-17-s21-character-pages-e02-e04.md`, 17 December 2026 — DRAFTED by Fable on his *"Yes, start them"*; HELD for Opus's canon check and then for him; no numbered choice
+
+Revisions to five published character pages (`nakagawa.md`, `ernesto-strozzi.md`, `renske-maalouf.md`, `vesna-vantry.md`, `quillon.md`) for Episodes 2, 3 and 4 of Season 21, drafted on his word of 17 December 2026, verbatim *"Yes, start them"*, answering "Shall I start the updates to those five character pages?" (`origin: his`). That starts the work and approves none of it. The work is the treatment's choice 5 (a) and follows the precedent ruled for these pages after Episode 1, #2911 (`origin: accepted`). Every added sentence restates a published chapter; the selection and the wording are `origin: extension`.
+
+**In brief.** Each page gains what the three chapters show of that person, in story order, each chapter linked: between about 345 and 510 words a page, which is over the brief's guide of 120 to 300. Three sentences are changed, each a clarification: Maalouf's *"for one day"* and Vantry's *"on one day"* now read *from the party's first day on the ground*, and one sentence is added to a note of Quillon's. No front matter is changed. No chapter is edited and no image is made.
+
+**No choice is put to him.** Strozzi's `role:` line, which places him at the Vellamar delegation, stands on choice 4 (a) of the precedent: the four chapters say nothing of his posting. It is one line to change at his word.
+
+**Kept off the pages.** The name of the people of the stand; any pronoun for one of them, for Nakagawa or for Quillon; the cradle's days set beside who came; the calls that stopped; the words exchanged over Strozzi's 12.4 seconds, of which his page has the figure as measured and nothing more; every likeness offered for the two who keep level; what the line is for, beyond three readings filed as equals.
+
+**Worklist items that needed a word.** Quillon's carrier was held for the morning of ground day twenty-two, said the evening before; *"Quillon's roster wanted the walk to the post"* does not say which roster; the sixth cradle check is in `canon_facts` only. None is on a page.
+
+**Not checked.** Opus's canon check is owed. The older chapters the pages cite, the held pages and the design notes were not read. `CLAUDE.md` was not read to its end.
+
+---
+
 ## S21E04, *No Silence in It* — `intake-2026-12-17-s21e04.md`, 17 December 2026 — DRAFTED by Fable on his *"start Episode 4 when Episode 3 is done"*; RULED the same day, (a) on each of seven (#2919)
 
 The fourth chapter of Season 21, *The Measure*, drafted on his word of 17 December 2026, verbatim *"start Episode 4 when Episode 3 is done"* (`origin: his`). The outline row and what it rests on are `origin: accepted`. Everything else in the chapter is `origin: extension`, and the seven choices below are ruled. The two held pages stay held, and the name of the stand's people is on no page.
