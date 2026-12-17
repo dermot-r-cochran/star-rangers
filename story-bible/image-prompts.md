@@ -7519,3 +7519,23 @@ The first attempt opened their eyes into a stare. Keep the eyelids lowered as in
 ```
 
 **What it taught.** When an edit goes too far, the second round names what must stay as it is in the photograph (the hair, the collar, the lids) instead of asking again for the change. A prompt that tells the generator the hair is white bleaches hair that photographs as grey.
+
+---
+
+## 17 December 2026 — Season 21, Episodes 1 and 2: the two chapter illustrations (Opus)
+
+Both prompts are in `images.md`, section 130, and ran once through `scripts/image-prompts.js`, four takes each. Each was then edited once from its own take 2 with `scripts/image-edit.js`, six takes each. Dermot chose from two of each, verbatim *"File 1A and 2A"*. Filed at finish strength 1 and tagged `generated`, since no frame of his is in either.
+
+### s21e01c01.jpg — edit paragraph as run
+
+```
+Edit this photograph. Keep the rock plain, the far dark line of stems, the pale sky, the light, the carrier in the near right corner, the framing and the film grain exactly as they are. Make one change: the standing person is much farther away. Remove the person from where they stand now, fill that place with the same cracked pale rock, and show the same person, same grey-green coverall, same dark hair, same band and slim flat pack, seen from directly behind, upright, arms loose, hands empty, standing about thirty metres from the camera, so that the whole figure from boots to head is only about one sixth of the height of the picture. The boots stand on the rock at the right place for that distance, a little below the far line, and the head rises a little above the far line into the sky. A little left of centre. One person only. Nothing else is added: no sun, no text, no other figures, no lamps.
+```
+
+### s21e02c01.jpg — edit paragraph as run
+
+```
+Edit this photograph. Keep the rock plain, the far dark line of stems, the dusk sky, the light, the shelter wall at the left edge, the seated man, his stool and the two bottles, the framing and the grain exactly as they are. Make two changes. First, replace the tall upright horn with a different signal horn: one plain smooth flared bell of matte dark grey composite, lying level at the height of the woman's hip, about as long as a person's arm, pointing straight away from the camera toward the far dark line, so that we look at it from behind and slightly to one side: the narrow end is nearest to us and the wide flared mouth is at the far end, facing away, its opening not visible. It rests on three short sturdy plain feet under a simple low stand. At its near narrow end is a small pleated dark grey hand bellows with one straight lever arm, and the woman's right hand rests on the end of that lever. Plain, modern and well made, not brass, not antique, not a camera, not a telescope. Second, turn the woman's head away from the camera toward the far line, so that we see only the back of her head, her tied dark hair, the grey ear covers and the mask's band, and no part of her face. Nothing else is added: no text, no lamps, no other figures.
+```
+
+**What it taught.** A distance written in metres does not place a figure; a fraction of the picture's height moves it closer to right. A figure moved by an edit can leave a ghost in a pale sky, seen only with the contrast raised.
