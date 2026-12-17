@@ -928,8 +928,8 @@ vessel is *the vessel* until the drafts name it.
   set before the descent, with the pass and the cover worked
   (`intake-2026-12-17-s21e02.md`, choice 1). Their mass and
   their return to the hull are not in the loop below.
-  *Note, 17 December 2026 (Fable; HELD, not ruled: `origin: recommendation`,
-  choice 5 of `intake-2026-12-17-s21e03.md`).* Proposed with S21E03C01: the
+  *Note, 17 December 2026 (Fable; ruled the same day, #2915, `origin: accepted`,
+  choice 5 of `intake-2026-12-17-s21e03.md`).* Settled with S21E03C01: the
   six relays ride the spine forward, between the cargo lock and the rotor.
   Each flies itself out and home on storable propellant, about 0.85 t
   fuelled at the most and 80 kg dry (both *assumed*), 5.1 t in all going
@@ -939,7 +939,7 @@ vessel is *the vessel* until the drafts name it.
   24, less where the plan calls the unneeded ones in early and sets the
   hour of the throw to suit. The cover sum was redone by a second method
   and agrees (never under 13 degrees; at most two relays; at most 0.39 s).
-  The return is argued, not simulated, and Opus's check is owed.
+  The return is argued, not simulated; Opus added it up again and agrees.
 - **The landing craft** (derived; masses *chosen*). A folding glider: a
   keel frame, a heat shield, wings that fold, and braking engines. It carries
   the javelin mated along its back, with the camp's kit in the javelin's own

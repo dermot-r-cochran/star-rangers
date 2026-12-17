@@ -913,9 +913,9 @@ on the damp and on the rest of the air, which are not established).
   crossing: about 10.75 seconds over the 3,630 m by day and about 11 at
   night, on an assumed speed of sound, and about a third of a second over
   one reach (`intake-2026-12-17-s21e02.md`, *Found on the way*).
-- *Note, 17 December 2026 (Fable; HELD, not ruled: `origin: recommendation`,
+- *Note, 17 December 2026 (Fable; ruled the same day, #2915, `origin: accepted`,
   choice 3 of `intake-2026-12-17-s21e03.md`).* **The speed of sound on the
-  open rock, proposed as the design's figure: about 337 m/s by day and about
+  open rock, the design's figure: about 337 m/s by day and about
   330 m/s at night.** The air it assumes is Lentane's own, at three tenths
   of an atmosphere, three tenths of it oxygen and the rest taken as nitrogen
   (*assumed*; a mean of 29.2 g a mole), dry, at about 285 K by day and
@@ -924,8 +924,7 @@ on the damp and on the rest of the air, which are not established).
   metres from the way's end to the shelter, and about 334 m/s and 10.9 s at
   dusk. The published crossings are unchanged. Episode 2's intake reached
   the same speeds on 30.4 g at 296 K and 284 K, and 30.4 g is the shelter's
-  air, six parts in ten oxygen, not the open rock's; that is put to him as
-  the choice.
+  air, six parts in ten oxygen, not the open rock's.
 - *The same note.* S21E03C01 calls the way *the line*, a standing pole a
   *fast pole*, and files three readings of it. No chapter has yet called it
   a way as fact. The three heads give a bearing and no distance, so a time
