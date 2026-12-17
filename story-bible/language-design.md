@@ -907,6 +907,15 @@ outline is rewritten here.
   counts are the horn's. *"Next morning it keeps the count back"*: from
   thirty metres, a voiced tally. Its second line, and E04's and E05's, are
   untouched, since under choice 2 (a) the horn announces nothing.
+  *Note, 17 December 2026 (Fable; ruled the same day, #2915, `origin: accepted`).*
+  In S21E03C01 (`intake-2026-12-17-s21e03.md`), *at once* is 22.3
+  to 23.0 seconds at the camp's heads, and the other voice is never under
+  34.1. Since the heads cannot range a voice, *"never answers inside a
+  measure"* is held as that figure with its condition. Two voices are told
+  apart as the lower and the upper. **No name is printed**: two are
+  settled (*Ilheru* the lower voice, *Uthem* the upper; its choices 1 and
+  2) and wait for about Episode 6, because the treatment's ceiling puts names *by the close*. No
+  word of theirs is coined, and no pronoun is used of either.
 - **E04.** Nothing here touches it. The recorded cry is the last recorded
   sound played.
 - **E05.** *"The party has answered nine."* It holds. Each answer was a

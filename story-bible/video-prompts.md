@@ -5177,3 +5177,129 @@ Every frame was measured. The light never comes back (largest rise 0.02 per cent
 Faults passed, named: some small stones keep slivers of sideways shadow; the large stones keep a soft dark patch at their right foot; and brightened seven times, the last seconds show faint blotches of colour from the compression. Tagged `composite-ai`.
 
 The four takes, the post version, the start frames, the measuring scripts, the strips and the spectrograms are in the working folder's `image-out/video/noondark/`, outside the repository.
+
+## Weekly clip check, 17 December 2026, written before anything is generated
+
+The second run of the weekly task (Dermot, 8 December 2026, quoted under the first, above). Opus. It writes prompts and nothing more: nothing is generated, filed or embedded, and which clip runs, if any, is his pick, each in its own session.
+
+**What was read.** Every chapter, lore page and Codex page merged since 11 December: Seasons 19 and 20 whole, the first two episodes of Season 21, and six lore and Codex pages. Then the older *Clip candidate* notes in `images.md`, again: last week's entry says they were asked the question, and gives its reasons for only four of them. The rest are answered here, so that they need not be read a third time.
+
+**No clip from the new pages, and why.**
+
+- *Season 19, but for* The Still Hour. Stories told at a table, a log, a count and a leaf on a wall: the prose carries them. *The Standing-Off Distance* (S19E03C01) has two motions, and neither is taken. The lights pass the port once in every turn of the house, but they are what the pilot will not speak of, and not what the chapter turns on. The other is the reader coming through the lit lock, which is the picture Calla Brede chose not to make, so a clip would make it for her.
+- *Season 20.* A wall relaid, a wick trimmed, rain on a footing and a common walked are things a camera can film, so they would be Dermot's own footage or nothing. The yard machines are not, but nothing turns on how they move: *The Last Three* wheels are counted on a shelf, and Burdock's day is a list.
+- *Season 21.* *At Rest* turns on a shape that does not move for five hours, and on people standing still for ten minutes. *The Length It Had* turns on a count and its silences, heard in the dark in a camp that shows no light: a clip would have to invent the voice, which is the record's to give. The people of the crowns are known only from one entry on an orbital pass's page, and no picture has yet tested the body ruled for them on 15 December.
+- *Stand One* and *The Inherited Hand* (lore): a wood in still air, and a theory. *Noondark* has its clip (AD). The three Codex pages are accounts and an argument; the galley lamp in *The Candleward Congregations* is turned down once, and a still of it lowered says the same.
+
+**No clip from the older notes, and why.**
+
+- *Counted* (S00E04C01), the hands going up. A dozen people each doing something slightly different with their hands is what Grok holds worst, and the two that stay down are in the filed still.
+- *One Word of Three* (S00E07C01), the book falling open. A camera can film a book falling open.
+- *Whichever Tense Turned Out to Be True* (S00E07C02), the staying. She does not move, and this file already refuses a held stillness (*Unauthorised, Therefore*, S00E02C01).
+- *In Case Eden Wanted One* (S02E12C01), the row going dark. It is the next evening and gives away the chapter's turn.
+- *On the Sill* (S03E06C01), the stoop. A departing back is already filed: the clip *Out*, on *Received* (S03E02C04).
+- *In Every One of Them* (S04E04C01), the drawer's two hands. The motion is the statement, but it says nothing without her words, and the record's clips carry no dialogue.
+- *Approach Familiarisation* (S06E06C01), the mark going by. Nothing is there and nothing may be drawn there, so a viewer sees a woman look at the sea.
+- *Placed on File* (S07E02C01), the leaf turned. One small gesture, which its still has.
+- *At the Change of Shift* (S07E06C01), the Cadet leaving the row. Several hundred people who must all stay as they were; Grok moves a crowd.
+- *The Going Out* (S08E04C01), the bees going up the sheet. It is the best motion in the list, and a camera can film it, so it is Dermot's own footage or nothing.
+- *One Interval* (S09E06C01), the fourth light. Its point is that ninety seconds are very long. Ten seconds would show the light come back and lose the waiting.
+- *The Light Way Round* (S09E07C02), the two hands on the rail. Neither hand moves; the rest is a train, which a camera can film.
+
+Two pages earn a clip.
+
+### AE. The weight going (S19E06C01, *The Still Hour*; start frame not yet made)
+
+Devised 17 December 2026, weekly task; not run; awaits his pick.
+
+**Why it earns a clip.** *Her hands had come up off the table and stayed where they were, a little way above it.* And of the reader beside her: *She had her hands flat on the table, and she kept them there.* The chapter is the hour in which the weight goes out of a room where nobody may speak. A still of two raised hands is a gesture: a woman holding her hands up. Only a take has them lying on the table first and then leaving it with nobody lifting them. The second pair, kept flat by someone awake, is the control in the same frame, as the reeds are for the leaves in AB.
+
+**The physics, from sheet I and the chapter's intake.** The rotor is braked from 3 rpm to rest in fifteen minutes by a steady push, and weight goes as the square of the turn, from 0.60 g.
+
+- **When the take stands.** About a minute and a half before the rotor is at rest. Weight is then 0.006 g, and ten seconds later 0.0047. At two minutes it is 0.011, and at one minute 0.0027.
+- **Nothing is speeded up.** The take is ten real seconds. What lifts the hands is the arms' own resting pull, which the weight no longer beats: a sleeping person without weight floats with the arms up and forward. **How fast they rise, and at which minute, is a guess**; a hand's breadth in five seconds is slow enough to be nobody's gesture.
+- **The sideways push** of the braking is 0.002 g throughout. It overtakes what is left of the weight at about 54 seconds before rest, so in this take it is still the smaller, and the hands go up and not along.
+- **The port is out of frame.** At a minute and a half the stars in it would still cross about 17 degrees in ten seconds, and the sheet does not say which way the port faces. A second motion would also take the eye from the hands.
+- **The jets are still on**, so the low sound in the floor runs from the first frame to the last and does not change.
+
+**Guessed, or his to decide.**
+
+- **The mount.** There was no camera. Calla Brede makes pictures and made none of this table (*Nobody at the table had been asked*, S19E01C01), and nothing is to come of these hours. So the clip is a reconstruction made afterwards, which this file allows (*What a generator may make*), and its caption should say so. **Whether the scene should be pictured at all was put to him, and is ruled, 17 December 2026** (`origin: accepted`): *"Yes, reconstruct it"*, over leaving the hour unpictured.
+- **No face.** The sleeper has no portrait, and the record does not say how she looks. The frame is at the height of the table and stops below both chins. Her hands still have a colour and an age, and the start frame would be the first picture to give her either. *Brede* settles neither.
+- **The seating.** The two are side by side (*The reader sat beside the Ranger*). Which is on the left is a guess. Both are belted in their chairs; the belts are below the table top and out of frame, and the frame must not grow one.
+
+**The shared preamble, as used.** As in the chapter clips: the fixed mount displaces the camera drift, since a small rise can only be read against a frame that does not move, and deep focus displaces *shallow depth of field*, since both pairs of hands must be sharp.
+
+**The start frame does not exist yet.** The chapter has no still. It is made first, at his pick, with `scripts/image-edit.js`, with `src/images/characters/tare.jpg` as the reference for the reader's hands and sleeves only:
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, from a small fixed camera at the height of a table top, looking level across the table at two women who sit side by side on its far side, close, so that their four hands and forearms on the table fill the middle of the picture. The top edge of the frame cuts both women off below the chin: no face, no mouth and no chin is in the picture. The place is the common berth of a working ice hauler far out in the Solar System in the year 2840 UCSD, eight centuries from now: a small, warm, well-kept room where seven people live.
+>
+> The table is old real wood, worn smooth, oiled and clean, mended along its near edge with one long let-in piece of a paler wood. There is nothing whatever on it but the four hands. On the left, the hands and forearms of a grown woman asleep in her chair: a plain grey knitted jersey with long sleeves to the wrist, both hands lying loose on the wood, palms down, the fingers a little curled and quite slack, the weight of the arms resting on the table, her shoulders gone soft. On the right, an arm's length from her, the hands and forearms of the woman in the reference photograph, awake and upright: the same undyed grey-brown woven tunic with long sleeves, both hands pressed flat on the wood, palms down, fingers straight and together, kept there on purpose. The two pairs of hands do not touch. Behind them, soft, the plain matte backs of their two chairs and a pale matte composite wall curving into the floor in one smooth cove, with nothing on it.
+>
+> The light is the room's own, soft and even, from no visible fitting, warm and quite low, as it is after an evening meal. Take from the reference photograph only that woman's hands, skin and sleeves; do not copy its desk, its ledger, its patched walls, its window or its light. Photographed, not rendered: real skin with its lines and small marks, short plain nails, wool with a real knit, cloth with a real weave, real wood grain, deep focus, high-ISO grain heavier in the shadows, slight softness toward the corners, muted natural colour. Quiet, ordinary, close.
+>
+> Negative: a face, a chin, a mouth, eyes; raised hands, floating hands, clasped hands, hands touching, praying hands, a seance, a third pair of hands, a sixth finger; rings, bracelets, a wristwatch, painted nails; cups, bowls, plates, cutlery, food, paper, a pen, a slate, a book, a candle, anything lying on the table; a seat belt, webbing, a buckle, an aircraft cabin, a lap tray; a window, a port, stars; a visible lamp, bulb, strip light or ceiling panel; screens, displays, holograms, dials, gauges, switches; rust, grime, stains, peeling paint, rivets, pipes, cables; a uniform, a badge, a name tape; readable text, lettering, numerals or signage anywhere. Render negatives: 3D render, CGI, video-game render, waxy skin, plastic sheen, airbrushed, over-smooth surfaces. Landscape orientation.
+
+**Judging the start frame.** It fails if a face or chin shows; if any hand is already off the wood; if a finger is wrong; if the sleeper's hands look placed and not let go; if anything else lies on the table; or if it reads as a seance, a prayer or an aircraft.
+
+**The clip's prompt.**
+
+> Documentary footage from a small fixed camera at the height of a table top in the common room of a working spacecraft, in the year 2840, eight centuries from now; the camera is fixed to the table's far side and does not move. Long unbroken take, one shot, no cuts, deep focus. Start exactly from the attached photograph and keep everything in it exactly where it is: the old mended wooden table with nothing on it, the two women side by side, cut off by the top of the frame below the chin, the grey knitted sleeves on the left, the grey-brown woven sleeves on the right, the pale wall, the light and the framing. The woman on the left is asleep. The spin that gives this room its weight is being stopped, and the weight is almost gone. For the first two seconds nothing moves. Then, from the second second, the sleeping woman's two hands leave the table by themselves, very slowly, the wrists first and the slack fingers trailing, as the arms of a sleeper float up in still water; they rise together, no faster than a breath, to about a hand's breadth above the wood, and by the seventh second they have stopped there. They stay there, loose and open, hardly stirring, to the end of the take. She does not wake, she does not lift them, and no finger grips, points or spreads. The hands of the woman on the right stay pressed flat on the table from the first frame to the last and do not move at all. The sleeper's two hands rising off the table is the only motion. Diegetic light only: the soft even light of the room, from no visible fitting, which does not change; nothing glows. Matte surfaces, real materials, clean and well kept. Deep shadow with detail retained in it. Photographed, not rendered: real skin, wool with a real knit, real wood grain, high-ISO grain, muted natural colour. Restrained, patient, unhurried, quiet, not eerie. Sound: the low even air of a small room, and under it one low steady sound far down in the floor, the same from beginning to end; nobody speaks; no music. 24 fps, 16:9 landscape, 10 seconds. No face, no chin, no mouth, no head coming into frame. No third woman, no other hand, no hand reaching in, no hands touching, no extra finger. No hand lifted on purpose, no gesture, no wave, no prayer, no seance, no conjuring. No table rising, no chair rising, no body floating up, no hair floating into frame. No cup, no pen, no paper, no drop of water, no object floating anywhere. No window, no stars. No light changing, no flicker, no glow under the hands. No on-screen text, letters, numbers, signage, subtitles or watermarks. No holograms, holographic displays, projected interfaces, glowing UI or floating icons. No lens flares, no light streaks, no volumetric god rays as decoration. No camera travel, no dolly, no pan, no tilt, no zoom, no following shot, no drone flythrough, no crash zoom, no whip pan, no camera passing through solid objects. No jump scares, no sudden movement toward camera, no gore, no horror imagery. No time-lapse clouds, no slow-motion explosion, no hyperspace star streaks. No rust, grime, dirt, peeling paint or debris, and no dials, bulbs or caged lamps. No voice, no breath close to the microphone, no music, no chord, no tone rising. Not a music-video montage, not a trailer.
+
+**Heard.** A small room's air, and the jets as *a low sound in the floor*, level throughout. Nobody speaks: it is the custom. No music and no swell as the hands rise.
+
+**Judging a take.** Grok's known fault is hands, so read every frame from 1.5 s to 8 s at full size. It fails if:
+
+- the sleeper's hands rise before the first second, faster than about two seconds in all, or by more than about two hands' breadths, or come back down;
+- they look lifted: a finger straightens, a wrist cocks, or one hand goes well before the other;
+- the reader's hands leave the wood at any frame, since she is the control;
+- a finger is gained, lost or merged, a hand changes owner, or a third pair appears;
+- a face or chin enters, the table or a body floats, or any object appears;
+- the light changes, the camera moves or any lettering appears;
+- it reads as a seance or as magic, which the tone rule refuses;
+- by ear, there is a voice, music or a tone that rises with the hands. Run the audio tagger. A track with a music bed is replaced by room air over one low even note of noise, and then goes to his ear.
+
+If both takes fail on the fingers, no third is spent on rewording. Setting a hand's rise in post is a harder cut than the stone of AC, so the chapter then keeps its words and no clip.
+
+**When it is filed** (only at his word): `src/video/the-still-hour.mp4` with `the-still-hour-poster.jpg`. The poster is best at about 8 s, with the hands up, and not at 2 s. Both are tagged and listed in `src/_data/provenance.json`; a line goes in `lib/videos.js` and one in `src/video/README.md`; the `<video>` block goes in Tove Strand's second block, after *a little way above it*, and its caption says that it is a reconstruction.
+
+### AF. Both lit (S04E05C01, *Landing Short*; start frame to be edited from `chapters/s04e05c01.jpg`, not yet made)
+
+Devised 17 December 2026, weekly task; not run; awaits his pick.
+
+**Why it earns a clip.** *It lit both. She came down on the far one. Custos put the near one out.* All season the Warden has lit one rib ahead of the raven, and she has thanked it for that. In this chapter she has come down one rib short of the lit one seven times, and at the end the Warden does not know which is hers, and says so with the lights. The filed still is the wrong landing, a bird on one rib and a light on another. Two lit ribs and a bird would not say which was chosen, or that the other went out because of it. The order is the meaning, and only a take has an order. It is the answer to *The light on the girder* (Y, filed), where the light came first and the bird followed. The note under the still in `images.md` names it.
+
+**Read off the chapter first.**
+
+- **Her wings are whole.** This is *forty days after the letter*, which gave her thirty-six for the moult. The still's two missing feathers are the summer's, and must not come with it.
+- **The near rib is the one she was landing short on**, and the far one is *the rib over the tug berths*. In the still the near one is at the lower right, with her on it, and the far one crosses above it, lit. She flies in over the near one.
+- **The clip opens with both lit.** The chapter has them come up while she is on her way in. Three lighting changes and a landing are too many for ten seconds, so the coming up is left out, and a caption can say it.
+
+**The mount (guessed).** A record camera bolted among the ribs, as Y's was. Y's second round found the words that hold it still, and they are used again.
+
+**The start frame does not exist yet.** The still has the bird already down and no channel on the near rib. It is made first, at his pick, with `scripts/image-edit.js` from `chapters/s04e05c01.jpg`:
+
+> Edit this photograph. Remove the black bird standing on the nearer rib at the lower right, and its shadow, and fill the place with the same smooth pale grey rib that surrounds it, its surface, light and grain continuous. Then give that nearer rib the same light that the farther rib already has: one narrow shallow channel running along the rib's upper edge for its whole visible length, with one low, even, steady band of soft pale light in it, the same width, colour and brightness as the band on the farther rib, lighting the top of the rib gently and nothing else. Keep everything else exactly as it is: the framing, the farther rib and its lit band, the roof behind it, the pale round deck far below, the two closed tug hulls in their clamps, the small figures, the soft dim light under the roof, the grain and the colour. The finished picture has two ribs, both lit alike, and nothing standing on either. Add nothing: no bird, no feather, no lamp, no bulb, no fitting, no cable, no spotlight, no light on the deck, no lettering.
+
+**Judging the start frame.** It fails if the two bands differ in colour, width or brightness, since the clip is about not knowing which; if any part of the bird is left; if a lamp or fitting shows; or if the farther rib or the deck has changed.
+
+**The clip's prompt.**
+
+> Documentary footage from a small record camera bolted rigid to a roof rib high in a habitat's dock ring, in the year 2828, eight centuries from now. The camera is part of the structure and cannot move: it does not turn, tilt, roll, drift or follow anything, and the two ribs, their channels and the round deck far below stay in exactly the same place in the picture from the first frame to the last. Long unbroken take, one shot, no cuts, deep focus. Start exactly from the attached photograph and keep everything in it: two broad smooth pale ribs crossing the frame one beyond the other, the nearer at the lower right, the farther above and beyond it; along the upper edge of each, one narrow channel with a low even band of soft pale light in it, both alike; the dim space under the roof; the pale deck far below, out of focus, with its two closed hulls and a few small figures. For the first two seconds both ribs are lit and nothing is on either. Then a raven flies in from the right edge of the frame, low over the nearer rib, passes it without touching it, and lands on the farther rib, near the middle of the frame, by the fifth second. She is a real raven with glossy black plumage, her wings whole and full, a plain metal band on one leg and a slim matte collar fitting at the back of her neck. She folds her wings, settles, and stands still, looking down at the deck. At the seventh second, when she has settled, the light in the nearer rib goes out, the whole length of it together, softly, in about half a second, and stays out; the nearer rib is then a plain grey shape in the dimness. The light in the farther rib, under her feet, does not change at any time. She does not look at either light or at the camera. Photographed, not rendered: real feathers with their small disorder, grain heavier in the shadows, muted natural colour. Restrained, patient, unhurried, no event arriving suddenly. Sound: the high quiet air of a large dock, footsteps faint far below, then wingbeats arriving, the scrape of claws on the rib and the small rustle of wings folding; no sound at all when the light goes out; no bird call and no music. 24 fps, 16:9 landscape, 10 seconds. No pan, no tilt, no roll, no orbit, no push in, no pull back, no handheld sway, no reframing, no camera travel, no dolly, no zoom, no drone flythrough, no crash zoom, no whip pan, no camera passing through solid objects. No raven on the nearer rib, no raven before the second second, no second bird, no raven taking off again. No light going out before she lands, no light that follows the bird, flashes, flickers, pulses or changes colour, no light coming back on, no third light, no spotlight beam, no lamp, bulb or visible fitting, no light on the deck. No injured bird, no missing feathers, no feathers falling. No cawing, no open beak. No crates, no carriers, no freight, no one lifting or carrying anything. No steel lattice girders, no rivets, no cables hanging, no cage. No screens, no holograms, no holographic displays, projected interfaces, glowing UI or floating icons. No on-screen text, letters, numbers, signage, subtitles or watermarks. No lens flares, no light streaks, no volumetric god rays as decoration. No jump scares, no sudden movement toward camera, no gore, no horror imagery. No time-lapse clouds, no slow-motion explosion, no hyperspace star streaks. No rust, grime, dirt, peeling paint or debris, and no dials, bulbs or caged lamps. Not a music-video montage, not a trailer.
+
+**Heard.** High dock air, wingbeats, claws on composite, wings folding. The light makes no sound as it goes: the Warden says nothing, and the record gives its lighting no tone.
+
+**Judging a take.** Read the frames at 0, 3, 6 and 9 seconds: both lit and empty; the bird in the air or arriving; the bird on the far rib with both lit; the bird on the far rib and the near one dark. It fails if:
+
+- she lands on the near rib, touches it on the way, or is in frame at the start;
+- the near light goes out before she has landed, or the far one dims, flickers or goes with it;
+- a light flashes, changes colour or comes back, or any light appears on the deck;
+- the two bands are not alike while both are lit;
+- her wing has a gap in it, she has no band, there is a second bird, or she calls or looks at the lens;
+- the camera moves, read by laying the frame at 0 s over the frame at 9 s;
+- any lettering appears;
+- by ear, a tone or chime marks the light, or there is a caw or music. Both of Y's last takes had music in them, so expect to replace the track with dock air and keep the landing, as was done there.
+
+If the landing is right and only the light is wrong, the light can be set in post: the near rib lies clear of the far one in the frame, so its band can be taken down over a take in which it stays lit. That is the one fault here with a cheap cure.
+
+**When it is filed** (only at his word): `src/video/landing-short.mp4` with `landing-short-poster.jpg` at 6 s, the bird down and both still lit; both tagged and listed in `src/_data/provenance.json`; a line in `lib/videos.js` and one in `src/video/README.md`; and the `<video>` block at the end of the Warden's last block, after its last line, so that nothing is seen before it is read.

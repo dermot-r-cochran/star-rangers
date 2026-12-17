@@ -241,6 +241,10 @@ against `src/seasons/` on 20 October 2026 and held.
   each of its ten choices (his *"Yes, as recommended"*)
   (`intake-2026-12-17-s21e02.md`). It settles how Quillon reaches the camp,
   twelve seconds for the measure, and one night outside to sound the count.
+  Episode 3, S21E03C01 *Forty Paces*, landed on 17 December 2026 (#2915),
+  on his *"Yes, start it"*, with (a) on each of its seven choices (his
+  *"Yes, as recommended"*; `intake-2026-12-17-s21e03.md`). Two names are
+  settled, *Ilheru* and *Uthem*, and the chapter prints neither.
 
 ### Thread completion: the map of 27 November 2026
 
