@@ -174,7 +174,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   <p class="thread-section__description">
     And <a href="/star-rangers/threads/dark-register/">The Dark Register</a>, Season 21 — a Survey
     Corps contact party at the far end of one drift route, standing off on open rock from a stand
-    of tall stems on a light world, told from the party's side. One season, begun.
+    of tall stems on a light world. One season, begun.
   </p>
   <p class="thread-section__description">
     <strong>Where:</strong> <strong>fianilchruinne.com</strong>, the canonical address,

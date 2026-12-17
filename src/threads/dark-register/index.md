@@ -1,7 +1,7 @@
 ---
 layout: base.njk
 title: "The Dark Register"
-description: "The Dark Register storyline thread — a Survey Corps contact party at the far end of one drift route, standing off on open rock from a stand of tall stems on a light world, told from the party's side."
+description: "The Dark Register storyline thread — a Survey Corps contact party at the far end of one drift route, standing off on open rock from a stand of tall stems on a light world."
 permalink: /threads/dark-register/
 ---
 <nav class="chapter-breadcrumb" aria-label="Thread location">
@@ -13,10 +13,10 @@ permalink: /threads/dark-register/
 
 <h1 class="page-title">The Dark Register</h1>
 <p class="page-intro">
-  The <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a> is trained that a people may not look like one until somebody has talked to them, and that the talking takes as long as it takes. This thread follows a contact party at the far end of one drift route: four people on open rock, standing off from a stand of tall stems on a light world, with a hull in orbit and a route home that is certified as of a date. It is told from the party's side.
+  The <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a> is trained that a people may not look like one until somebody has talked to them, and that the talking takes as long as it takes. This thread follows a contact party at the far end of one drift route: four people on open rock, standing off from a stand of tall stems on a light world, with a hull in orbit and a route home that is certified as of a date.
 </p>
 <p class="page-intro">
-  Its first season, <em>The Measure</em>, opens in the early spring of 2842 on the mapping pass's page for the world, read on the last morning aboard. The party goes down, sets its camp, and waits. Nobody is in danger and nobody is in the wrong. The thread stands alone, and a reader needs nothing from any other.
+  Its first season, <em>The Measure</em>, is told from the party's side. It opens in the early spring of 2842 on the mapping pass's page for the world, read on the last morning aboard. The party goes down, sets its camp, and waits. Nobody is in danger and nobody is in the wrong. The thread stands alone, and a reader needs nothing from any other.
 </p>
 
 {% set threadId = "dark-register" %}
