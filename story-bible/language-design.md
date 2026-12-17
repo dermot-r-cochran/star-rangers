@@ -108,6 +108,16 @@ channel shapes the language more than anything else about it.
   this one is deliberate, and its manner is that it only ever adds to what is
   said aloud.
 
+- **Ossiri** (story bible only: the people have no page and are not yet
+  met; *The Ossiri: how they speak, and how a party answers*, below) — in the light, a body that carries the stance of
+  a sentence and a voice that carries what it is about, used together. The
+  body's half costs time, since each pose is held for its measure, and it
+  costs the whole body, since a person standing out a pose can neither work
+  nor move. Voice alone is free and commits nobody. Out of sight the stance
+  is spoken and each hold becomes a counted silence, which is slower again.
+  The length of a hold is part of the word, so the one thing that cannot be
+  had at any price is a serious thing said quickly.
+
 *The question a season should ask first:* what does it cost this people to
 say a thing, and what is free? Everything in question 2 follows from it.
 
@@ -454,8 +464,541 @@ these four.
 
 ---
 
+## The Ossiri: how they speak, and how a party answers (16 December 2026, Fable) — three choices RULED 17 December 2026, (a) on each
+
+**Status: ruled on its three choices, and proposed otherwise.** On 16 December 2026 Dermot
+told the coordinating session to start this entry, verbatim *"Yes, start
+it"*, answering "Shall I have Fable start the language entry now?"
+(`origin: his` for the direction). On 17 December 2026 he
+ruled its three choices, (a) on each, verbatim *"All as recommended"*
+(`origin: accepted`) (#2898). They are marked *choice N* below and set out
+with the options not taken in `intake-2026-12-16-ossiri-language.md`. Everything else that is new here is
+`origin: extension`, and the rule each point extends is named beside it.
+
+**What this is not.** The Ossiri have no page and are not yet met. They stay
+off the site, the two held pages stay held (`ossiri-pages-draft.md`), and
+this entry edits neither. No word of their speech is given and none is
+coined. Nothing here is written to `src/`. Opus has redone the sums, and they
+agree.
+
+**What it is built on.** `species-design.md`, *The Ossiri, of Lentane*, whose
+six choices he ruled on 15 December 2026 (*"Yes, all six"*), above all *How
+they speak*; `contact-design.md`, section 1 (*the sounding pair*) and section
+6; `first-contact-season-treatment.md`, whose fourteen choices he ruled the
+same night; and `intake-2026-12-16-measure-design.md`, whose six he ruled on
+16 December (#2895). It is the line the Ossiri design listed as owed under
+question 1, and the item the treatment lists as *"How the party's sentences
+are sounded"*.
+
+**Marks.** **Ruled** is one of his rulings, cited. **Design** is the Ossiri
+section outside its ruled choices, which is `origin: extension` and his to
+amend. **Derived** follows from those by real physics or from this file's
+own rules. **Proposed** is a choice made here. **Not established** is left
+open on purpose. A figure is also marked *design*, *derived*, *assumed*
+(taken so that a sum can run) or *chosen*.
+
+### The seven questions, as far as the ruled design answers them
+
+**1. The channel, and what it costs.**
+
+- **In the light there are two channels, used together** (design). The body
+  carries the stance of a sentence: *"who it is to, whether it is offered,
+  asked or promised, how sure it is and how soon"*. The voice carries *"what
+  the sentence is about"*.
+- **The length of a hold is part of the word** (ruled, choice 3 (a),
+  *duration is grammar*). A pose is held for the measure, which is *"about
+  one swing of the home stem"* (ruled, choice 6 (ii)), about ten to fourteen
+  seconds on the two stems worked (design).
+- **What the body's half costs** (design). Time, since each pose is held for
+  its measure. And the whole body, since a person standing out a pose *"can
+  neither work nor move"*. So nobody speaks in full while working. Voice
+  alone is free, and commits nobody.
+- **What cannot be bought at any price** (design): a serious thing said
+  quickly. The grammar has no polite way to say *quickly*.
+- **The dark register** (design; named in ruled choice 3 (a) as *"a spoken
+  dark register counts the rests"*). At night, through cover and at a
+  distance the body cannot be seen. *"Then the stance is spoken in words, and
+  each hold becomes a counted silence."*
+
+  | Of a sentence in the light | In the dark | Mark |
+  |---|---|---|
+  | What it is about | Kept, in the voice as before | design |
+  | Its stance | Kept, and now spoken in words | design |
+  | The length of each hold | Kept, as a silence that is counted | design |
+  | The measure itself | Agreed aloud between strangers, since it differs from stand to stand | design |
+  | Whom it is to, shown by where the prow points | Not seen. It can be kept only by being said, as part of the stance | derived |
+  | The held half of a name | Lost. *"Out of sight a person is called by the voiced half, and everyone knows it is half a name"* | design |
+  | The pose's own form | Lost. Whether the spoken stance carries all that the pose did is **not established** | not established |
+  | The brace, and the courtesy about it | Not seen, so the courtesy has nothing to pass over | derived |
+  | Whether the sentence binds | Disputed among the Ossiri themselves. The argument *"is old and is not settled"* | design |
+
+- **What the dark register costs** (design; the last point derived). It is
+  *"slower and longer than speech in the light"*. Over a distance it also
+  costs loudness: a call that is to cross open ground has to be made as a
+  call.
+- **What a listener must do** (derived from the design, except where the
+  season's design is named).
+  1. **Keep the silences.** A rest is a word. A listener, or a recorder,
+     that closes them up leaves a transcript in which *"every statement in them
+     has been turned into a mention"*.
+  2. **Count them.** In the dark a hold that is being stood out and a
+     speaker who has finished sound the same, and only the count tells them
+     apart.
+  3. **Know whose measure it is.** The measure is the swing of the speaker's
+     home stems. A listener from elsewhere agrees the count aloud first.
+  4. **Be still and say nothing while a hold runs.** In the season's design
+     a stage *"was begun again whenever something in the camp moved during a
+     call"* (the treatment, E05). What a sound made into a
+     hold does to the sentence is **not established**.
+  5. **To receive it, answer for the same measure.** A statement is made
+     when it has been *"received for the same measure by the one it is
+     to"*. How a receiving is voiced in the dark is **not established**. The
+     treatment's reading, at a low band, is a count kept back whole.
+- **Not established:** how an Ossiri makes its voiced sound, in what range,
+  and how loud; how an Ossiri hears; what sounds their speech is made of;
+  whether pitch, loudness or the length of a *sound* carries meaning as the
+  length of a silence does. Section 6 takes a night call as about as loud as
+  a human long call, and marks that figure assumed.
+
+**2. What a statement is.** *"A sentence said in voice alone is a mention.
+It commits nobody."* A statement is made when its pose has been stood out
+for the measure and received for the same measure, so it *"takes two people
+and a length of time"* (design). Whether a thing said in the dark binds as a
+thing shown does is the old argument above. One consequence for a visitor
+is derived under *What the party cannot say*: a party that knows one length
+of hold cannot mention.
+
+**3. What the grammar marks and drops.** It marks duration, the one
+addressed, and *"whether a thing that happened had been shown first"*. It
+drops a polite *quickly*. One word needs no pose and has no silence in it,
+the cry for a thrown stem or a fall (design). **Not established:** how a
+number is voiced, and on what base they count. The design says only that
+*"a swing can be counted by both sides from the first day"*.
+
+**4. What leaks, and the courtesy.** The brace. Nobody remarks on another's,
+and whoever caused one stands still for a full measure (design). Nothing is
+added here.
+
+**5. What a record is.** *"A cord with knots, where the spacing between
+knots is the length of the hold"*, drawn through the clasp at the pace it
+was tied (ruled as a record, choice 6 (iv); the reading of it is design).
+Who may correct one is **not established**.
+
+**6. What they call what the survey named.** Humans are *the Unannounced*
+(ruled, choice 6 (iii)). Their word for the world is **not established**.
+
+**7. What a name is.** A voiced half and a held half (design). *Ossiri* is
+the people's own name *"as the survey renders its voiced half"* (ruled,
+choice 4 (a)), and a named Ossiri is written the same way (the treatment's
+choice 7 (a), ruled). One thing follows for this entry and is derived. A
+spelling made by a surveyor's ear is a rendering, as the spelling *Ollune*
+is. It says how a sound struck one listener. It gives no sound of
+theirs, and nothing may be built from its letters.
+
+**More than one language** (design). The spoken languages differ from stand
+to stand. Everything the party learns is one stand's.
+
+**No transcription.** The design gives no sound of their speech, so no
+system for writing it is designed, and none may be implied. The desk refers
+to a stretch of their speech by where it is kept: the night, the fixed head
+and the line of Maalouf's sheet, with its lengths in seconds. A rendering
+stands beside that reference with its band and its linguist's name. The
+ruled spellings of names are the one exception, and a chapter says once
+that each is half a name.
+
+### How a party's sentences are sounded
+
+The fixed facts are section 6's and the treatment's. An unaided voice from
+the camp reaches the stand's break at about 5 dB. Over one reach of the way
+it arrives at about 40 dB. No recorded voice is played after E04, and no
+device composes. A named person composes and a named person sounds. The camp
+shows no light after dusk.
+
+**The answer: each at its own distance** (*choice 1*, ruled (a)).
+
+| Distance | Sounded by | What it can carry |
+|---|---|---|
+| The whole gap, camp to stand's break, 3,630 m (E02; the nights before the way reaches the camp; ground day 60 from the cradle) | An instrument played by hand in the open | Number and rest, and nothing else: a count as that many notes, and a hold as a silence kept to the measure. No word |
+| One reach of the way or less, 120 m (E03 to E07C01) | A human voice, the mask lifted | A count as that many voiced notes, a hold, and from E07C01 whole stretches of the stand's own speech, given back as they were heard |
+
+- **Why the gap cannot have words** (derived). A word needs a voice, and a
+  voice does not cross it (*Figures*, table 1). Four voices together, or one
+  voice through a plain cone, do not cross it either.
+- **Why a count can cross without a word** (derived; *What does translate*,
+  above). Number is not a language. A run of five notes is five in the way a
+  plainmark's five strokes are. The party's count is a tally. Whether the
+  stand takes it as a number is shown by the count that comes back, and by
+  nothing else.
+- **Why a voice at one reach** (derived from ruled choice 4 (a)). Their
+  voiced speech is sound in air that a human ear takes in well enough to
+  write a name down. A human voice giving a stretch of it back is as near as
+  that spelling is, and as far. How near that is, to an Ossiri, is **not
+  established**, and the party does not know.
+
+**The instrument** (*choice 2*, ruled (a)).
+
+- **What kind** (proposed). A signal horn worked by a hand bellows: one
+  reed, one bell, one note. The player works the bellows with an arm, and
+  the note stops when the arm stops. It needs no breath, so the player stays
+  masked. It has one pitch, so it cannot copy the rise and fall of anyone's
+  speech and implies no sound of theirs. Its note is low, in the band of a
+  voice or under it, because a low sound loses least over distance.
+- **Brought, not made there** (proposed). It comes down in the camp's kit,
+  inside the 0.7 t that sheet J lists as the rest of the camp, and goes up
+  again. Nothing of Lentane is used in it or to hold it.
+- **Never meant for this** (proposed). It is the camp's own hand signal,
+  the back-up for calling a person in from the cradle or the way when a set
+  fails, since a voice does not carry two kilometres in this air (*Figures*,
+  table 1). It was packed for the party's own use. Nobody packed it to
+  answer, and on the first night the order is that nobody answers. In E02 it
+  is the one thing in the camp that can be heard at the stand and is played
+  by hand, so the count goes back on it. Nothing requires it to have been
+  sounded before then.
+- **It is not made the means of E01's second order** (proposed). E01 has the
+  party announce *"every heavy movement before it makes one"*, and nothing
+  read for this says by what (the treatment, sheet J, section 6 and both
+  intakes). Making the horn that means was weighed, and is option (b) of
+  choice 2. It was set aside because it touches four lines of the outline.
+  E03's and E04's second lines would gain a rival reading, since the stand
+  could be gathering to the horn and not to the raised cradle. E05's reading
+  of *"a going that did not follow"* would have to be told apart from that.
+  And in E07C01 the javelin is raised while all four are at the forward
+  post, 1,950 m from the horn, so either the order is broken that evening or
+  the horn gave up announcing in E05. By what means the second order is
+  carried out stays the outline's, and unsaid.
+- **Where it stands** (proposed). At the camp, in the open, a few paces from
+  the shelter on the side toward the stand, its bell toward the stand's
+  break. It does not go forward: section 6 lists what the forward post
+  holds, and this entry adds no instrument to it. On ground day 60 it is
+  at the cradle.
+- **How loud it must be** (derived; *Figures*, tables 2 and 3). The one
+  level the party knows to be enough for somebody is the stand's own call as
+  it reaches the camp, about 23 dB. To arrive at the stand's break no
+  fainter than that, a note must be 100 dB at one metre in Lentane's air. An
+  arm on a bellows gives about 113 dB, which arrives at about 36 dB. That is
+  13 dB in hand over the stand's call, and the margin is wanted because
+  **how an Ossiri hears is not established**.
+- **What it is not.** It is no voice, and no draft has it speak. It keeps no
+  sound and repeats none. Nothing is struck, on it or on the rock. And it
+  never gives the cry, which is voice alone and *"not the party's to use"*
+  (E04).
+
+**The test for *played by hand*** (proposed; from section 1's *"as a player
+voices an instrument"* and the treatment's reworded rule). Every sound
+begins and ends with a movement of the player's own hand. The energy in the
+sound is the player's. The instrument keeps nothing and repeats nothing. It
+stands in the open, where it can be seen for what it is. A sounder that is
+keyed, a voice through a powered horn and anything that plays back fail it.
+
+**Who composes and who sounds** (*choice 3*, ruled (a)).
+
+- **Strozzi composes**, and every composition carries his name and its band
+  (the treatment; section 6, *What crosses*). For a count that means how
+  many, and which rests.
+- **Vantry sounds the count**: on the horn from the camp in E02 and after,
+  as a voiced tally at the forward post from E03 to E06, and on the horn
+  from the cradle on ground day 60, where she is the javelin's pilot and
+  the last count has to cross 2,000 m. The treatment casts her as someone
+  for whom *"a table costs her less than a sentence"*. A count is nearer a
+  table. One tension is named. The treatment gives Maalouf the voice in
+  E07C01 *"because the rest must be kept exactly"*, and under this choice
+  Vantry has kept rests since E02. The reading taken is that a count has one
+  rest, and a sentence has several, falling between stretches that only
+  Maalouf has heard at their length.
+- **Maalouf voices the sentence in E07C01**, as the outline has it, and is
+  *"from Episode 7 the party's voice"* as the cast table says. She plays
+  nothing. The glossary's line stands: *"A xenomusicologist on a Survey
+  rotation is not there to perform"* (`src/glossary/xenomusicology.md`).
+- **Nakagawa's name is on every sounding**, by order.
+
+**How a human holds a length** (proposed; the error *assumed*).
+
+- **By counting it, with nothing in the hand.** The stand's measure is read
+  off Maalouf's sheets in seconds. Whoever sounds counts the silence in
+  beats, as a player counts a rest, standing still. No timepiece is watched
+  and nothing ticks. This is the treatment's reason for Maalouf in E07C01:
+  *"the rest must be kept exactly"*.
+- **How exact that is.** A practised person counting a silence of about
+  twelve seconds in beats is out by about half a second either way
+  (*assumed*, from real studies of timing, where the spread is a few per
+  cent of the length). The design's own unit moves more than that: the two
+  stems worked swing in 10.5 and 13.5 seconds, and a second person aboard
+  adds about one (*Figures*, table 4). How much shortening an Ossiri hears
+  as *"a shortened hold"* is **not established**.
+- **The spacing inside a count is the stand's.** The party gives a count
+  back in the spacing it heard, because what a short gap between notes says,
+  if anything, is **not established**.
+- **With the mask lifted, a sentence has a longest length** (derived; the
+  limit *assumed*). The E07C01 sentence runs about a minute and a half with
+  its holds and its receiving (*Figures*, table 5). Section 6 allows a voice
+  *"for the length of a sentence"* in air that matches about 7,000 m. Real
+  practice gives some minutes of clear head at that height. So the sentence
+  fits, with the mask lifted before it and replaced after, and a sentence
+  twice as long would not be tried.
+
+**What becomes of the posture half** (derived; the last point proposed).
+
+- **Nothing stands in for it.** The design has it that humans *"cannot
+  make"* the poses, so a human speaks *"only ever in the dark register"*.
+  That holds at noon as at midnight.
+- **Standing still is not a pose.** The one who sounds stands on the mark
+  and does not move through a hold, and in E07C01 all four do. That is the
+  absence of unshown movement. It says nothing in their channel that the
+  party knows of.
+- **No signs are made.** The party makes no gesture meant as a word. A set
+  of arm signals would be the *"vocabulary of signs"* that was the option
+  not taken under ruled choice 3, and it would put an unread statement into a channel the
+  party cannot read back.
+- **The stance can only be given back as heard.** In the dark the Ossiri
+  speak the stance in words, and the desk may hold a stretch it reads, at a
+  low band, as stance. A stance that was heard is the speaker's own. Given
+  back whole it may point the wrong way, as a child who repeats *I'll carry
+  you* is asking to be carried. The desk cannot turn it round without
+  knowing how it is built, and it does not know. So E06's *"its stance said
+  aloud"* is entered in the log as given back as heard, and not as composed
+  (proposed).
+
+**What the party therefore cannot say** (derived).
+
+1. **Anything in the light.** No pose, so nothing that only a pose carries,
+   and no held half of any name, its own included.
+2. **Any word across the gap.** From the camp it has numbers and rests. It
+   cannot say what a number is a number of.
+3. **Anything it has not heard.** At a reach the desk puts stretches it has
+   heard into an order, which is all that E06's *"the sentence the desk can
+   build"* can mean. It makes no new stretch.
+4. **A mention.** It knows one length of hold, the full measure, and does
+   not know what a shorter one says. So everything it says is said at full
+   weight. If a thing said in the dark binds, everything the party has said
+   binds, and it has no lighter way to speak. E05 finds this from the other
+   side.
+5. **Whom a sentence is to,** except by giving back a stance it cannot turn
+   round.
+6. **Why, and whether again** (the treatment's own limit).
+7. **The cry.**
+8. **Anything long.** The mask sets the length.
+
+### Figures
+
+Section 6's rule is used throughout: a level falls by 20 dB for every
+tenfold of distance, and the air takes 1.5 dB a kilometre (*assumed* there).
+Every level at a distance is the level at one metre, less 20 × log(distance
+in metres), less 1.5 × (distance in kilometres). Opus has redone
+these, and they agree; the assumed values are untested.
+
+**Table 1. What a voice does** (levels at one metre are section 6's,
+*assumed* there).
+
+| Source, at one metre | To | Distance | Spreading | Air | Arrives | Mark |
+|---|---|---|---|---|---|---|
+| The stand's long call, 100 dB | the camp | 3,630 m | 71.2 | 5.4 | **23 dB** | section 6 |
+| A human voice, mask lifted, 82 dB | the stand's break, from the camp | 3,630 m | 71.2 | 5.4 | **5 dB** | section 6 |
+| The same | the next standing pole | 120 m | 41.6 | 0.2 | **40 dB** | section 6 |
+| The same | the way's end, from the shelter | 30 m | 29.5 | 0.0 | 52 dB | derived |
+| The same | two reaches | 240 m | 47.6 | 0.4 | 34 dB | derived |
+| The same | four reaches | 480 m | 53.6 | 0.7 | 28 dB | derived |
+| The same | the stand's break, from the last forward post | 1,680 m | 64.5 | 2.5 | **15 dB** | derived |
+| The same | the way's end, from the cradle | 2,000 m | 66.0 | 3.0 | **13 dB** | derived |
+| Four voices together, 82 + 6 = 88 dB | the stand's break, from the camp | 3,630 m | 71.2 | 5.4 | 11 dB | derived |
+| One voice through a plain cone, 82 + 12 = 94 dB (the 12 *assumed*) | the same | 3,630 m | 71.2 | 5.4 | 17 dB | derived |
+| The stand's long call, 100 dB | the forward post, from the next standing pole | 120 m | 41.6 | 0.2 | 58 dB | derived |
+
+**Table 2. How loud the instrument must be.**
+
+| Step | Sum | Result | Mark |
+|---|---|---|---|
+| The level to arrive at | the stand's own call as it reaches the camp | 23 dB | chosen |
+| Lost over the gap | 71.2 + 5.4 | 76.6 dB | derived |
+| Needed at one metre, in Lentane's air | 23 + 76.6 | **about 100 dB** | derived |
+| As sound power over hard ground | 100 + 8.0 + 5.2 = 113.2 dB above a million-millionth of a watt | 0.21 W | derived |
+
+The 8.0 is 10 × log(2π), for sound spread over a half-sphere at one metre.
+The 5.2 is the intake's: thin air turns the same power into less pressure
+(`intake-2026-12-16-measure-design.md`, *Noise and heat*).
+
+**Table 3. What an arm on a bellows gives.**
+
+| Step | Sum | Result | Mark |
+|---|---|---|---|
+| Work put into the bellows during a note | | 100 W | assumed |
+| Share of it that leaves as sound | real reed horns and whistles run from a few tenths of a per cent to a few per cent | 1% | assumed |
+| Sound power | 100 × 0.01 | 1.0 W, 120.0 dB | derived |
+| Gain of the bell toward the stand | | 6 dB | assumed |
+| Level at one metre, on the bell's line | 120.0 − 8.0 − 5.2 + 6 | **112.8 dB** | derived |
+| At the stand's break, from the camp, 3,630 m | 112.8 − 76.6 | **36 dB** | derived |
+| At the way's end, from the cradle, 2,000 m | 112.8 − 66.0 − 3.0 | 44 dB | derived |
+| At the stand's break, from the cradle, 5,630 m | 112.8 − 75.0 − 8.4 | 29 dB | derived |
+| Over the stand's call as it reaches the camp | 36 − 23 | 13 dB | derived |
+| The same with a share of 0.3% | 107.6 dB at one metre | 31 dB at the stand's break | derived |
+| The same with a share of 3% | 117.6 dB at one metre | 41 dB at the stand's break | derived |
+
+At 113 dB at one metre the player covers the ears, as anyone does beside a
+signal horn.
+
+**The struck plate, for comparison** (an option not taken under
+choice 2).
+
+| Step | Sum | Result | Mark |
+|---|---|---|---|
+| A stroke | ½ × 1.0 kg × (8 m/s)² | 32 J | assumed |
+| Share that leaves as sound on Earth | | 1% | assumed |
+| The same in Lentane's air | thin air loads a moving surface three tenths as hard: 1% × 0.3 | 0.3%, 0.096 J | assumed |
+| Rung for half a second before the hand stops it | 0.096 / 0.5 | 0.19 W, 112.8 dB | derived |
+| Level at one metre | 112.8 − 8.0 − 5.2 | 99.6 dB | derived |
+| At the stand's break | 99.6 − 76.6 | **23 dB** | derived |
+
+A struck plate arrives at about the level of the stand's own call, with
+nothing in hand, and it rings into the hold unless a hand stops it.
+
+**Table 4. The measure against a human count.**
+
+| | Seconds | Mark |
+|---|---|---|
+| One swing, 45 m stem, its crown and one person | 10.5 | design |
+| One swing, 60 m stem, its crown and one person | 13.5 | design |
+| Added by a second person aboard | about 1 | design |
+| The measure's working figure | about 10 to 14 | design |
+| A practised human count of twelve seconds | out by about 0.5 either way | assumed |
+
+**Table 5. The length of the E07C01 sentence, mask lifted.**
+
+| Part | Seconds | Mark |
+|---|---|---|
+| Three voiced parts (*leaving*; the count of nights; the stance as heard) | 10 | assumed |
+| Three holds at the longest measure | 3 × 13.5 = 40.5 | derived |
+| Standing through the count kept back | 13.5 + 5 | assumed |
+| Standing through *"one more measure"* | 13.5 | derived |
+| **In all** | **about 83, a minute and a half** | derived |
+
+**Table 6. A night at the forward post** (E07C01; see the outline, below).
+
+| Step | Sum | Result | Mark |
+|---|---|---|---|
+| Time outside | a fifteen-hour night, with an hour before and after | 17 h, 1,020 min | chosen |
+| Breath at rest, at Lentane's pressure | | 10 litres a minute | assumed |
+| Share of it that is added oxygen, to make 60% from air that is 30% | (0.60 − 0.30) / (1 − 0.30) | 0.43 | derived |
+| Added oxygen, at Lentane's pressure | 10 × 0.43 | 4.3 litres a minute | derived |
+| The same at one atmosphere | 4.3 × 0.30 | 1.29 litres a minute | derived |
+| Over the night | 1.29 × 1,020 | 1,316 litres | derived |
+| As mass, at 1.33 g a litre | | 1.7 kg a person, **about 7 kg for four** | derived |
+
+### The outline, E02 to E07, against this
+
+Each episode was read against the answer above. Two lines of the outline no
+longer read literally: E02's count, which the treatment already notes, and
+E07C02's. Two hold only with a caution: E06's sentence, and the second
+saying in E07C01. One line of section 6 needs an exception. No line of the
+outline is rewritten here.
+
+- **E02.** *"The party counts back, and the count is agreed aloud."* It
+  holds, with the count on the horn, as the treatment's own note (3) already
+  allows. Two things follow. The count goes back at night, so whoever sounds
+  is in place before dusk and stays out until light, by section 6's rule.
+  And the stand's own count has to be recognisable as a count from outside.
+  How the stand voices a number is not established, so E02's draft must
+  settle what was heard without printing it.
+- **E03.** *"One answers the camp's counts at once."* It holds: the camp's
+  counts are the horn's. *"Next morning it keeps the count back"*: from
+  thirty metres, a voiced tally. Its second line, and E04's and E05's, are
+  untouched, since under choice 2 (a) the horn announces nothing.
+- **E04.** Nothing here touches it. The recorded cry is the last recorded
+  sound played.
+- **E05.** *"The party has answered nine."* It holds. Each answer was a
+  person standing on the post's mark for the measure and a voiced tally.
+- **E06.** *"Leaving, a count of nights, its stance said aloud, its hold
+  counted."* It holds at the lowest band, with two cautions. The stance is
+  given back as heard and may point the wrong way. And *of nights* needs
+  either a stretch the desk reads as *night*, at its band, or it rests on
+  the stand's own question of E02, *"a count asked for"*. The log says
+  which.
+- **E07C01.** *"Said once at dusk ... and once after dark."* **Section 6's
+  *"Nobody at night"* at the forward post cannot stand on this night**, and
+  nobody moves outside after dusk. Settled here on section 6's side, as an
+  extension: the four are at the post before dusk and stay until light.
+  Section 6 already has it that whoever is outside after dusk *"stays until
+  it comes back"*. The oxygen is about 7 kg for four (table 6). **Who hears
+  the second saying** is a second point. After dark the sentence reaches one
+  reach at 40 dB and the stand's break at 15 dB, which is under the stand's
+  own call as it reaches the camp. So it is heard only if one of the people
+  has stayed on the way. Whether one does is the draft's, and the Ossiri's.
+- **E07C01.** *"The count of nights is Vantry's."* It holds as the figure
+  being hers. The whole sentence, the count in it too, is in Maalouf's
+  voice, so that one sentence has one sounder.
+- **E07C02.** *"The javelin is raised and held to the count, and the count
+  is said."* **It cannot be said.** The cradle is 2,000 m from the nearest
+  pole, where one of the people stands, and a voice arrives there at 13 dB.
+  The count is sounded on the horn by Vantry, at about 44 dB at that pole,
+  before she boards.
+- **The cast table.** *"The listener, and from Episode 7 the party's
+  voice"* holds under choice 3 (a) and would not under 3 (b).
+
+### What the party can honestly claim to understand
+
+This file's rules decide it: a reading is a candidate with its confidence
+stated; the linguist owns the error; the original is the document and the
+conversion stands beside it; and nothing is smoothed. The treatment's list
+(*How long, and how much can be said*) is the ceiling. This sorts it by kind
+of claim.
+
+- **Shown by exchange, with no reading of meaning in it.** That the stand
+  counts. The length of its measure, in seconds. That a count sent was
+  followed by a count returned. These rest on *What does translate*: *"what a
+  first contact can establish without a translator is that the other side
+  counts"*.
+- **Readings, each with a band and Strozzi's name.** The handful of
+  renderings, none above the middle band. That a full hold answered by a
+  full hold is the form that binds, at the lowest band. The marking of E06,
+  at the lowest band. The treatment's words for the bands are used. No
+  published page was found that names a set of bands (`src/` searched for
+  *band*, 16 December 2026). Strozzi's page has that *"a confidence band is
+  a claim about the claimer, not the claim"*, and the Codex paper *Standing
+  Claims* grades claims, which is a different thing.
+- **What the party may say of its own sentences.** That a named person
+  composed this, a named person sounded it, at this place and hour, in these
+  notes and these rests, and that this followed. It may not say the sentence
+  was understood as it was meant. A count kept back shows that something was
+  received, and does not show what.
+- **What it may not claim at all.** Any pose, read or made. How near its
+  voice came. That its notes were taken for numbers, beyond the count that
+  came back. Whether its full holds bound it. What a stance it gave back was
+  taken to say.
+- **How the log keeps it.** The original of anything of theirs is the sound
+  the camp's fixed heads kept, with Maalouf's sheet for its lengths. The
+  original of anything of the party's is the log's line: composer, sounder,
+  notes, rests in seconds, band. The rendering stands beside each. Nothing
+  of theirs is written in letters but a name.
+
+### Traps
+
+- **The horn that talks.** One note. No draft has it rise, fall or answer
+  in kind.
+- **The musician with an instrument.** Maalouf listens, and in E07C01 she
+  speaks. She plays nothing.
+- **The drum, the bell and the knock on stone.** Nothing is struck.
+- **The signal lamp, and the code.** No light after dusk, and no system of
+  long and short notes that would stand in for letters.
+- **The speaking box.** Section 6's trap stands.
+- **The phrase book.** The desk holds stretches of sound it has tied to what
+  followed them. It holds no words.
+- **The mimic.** A human who says a stretch back well has not learned what
+  it says.
+
+### What a page would need
+
+Nothing now. When the people's page goes live in its first form, after the
+season's last chapter, its section on the dark register would take one
+sentence on how the first party answered, and only what a chapter has
+carried. `ossiri-pages-draft.md` is not edited by this entry.
+
+---
+
 ## What the record does not say — open, and his
 
+- **How a party's sentences to the Ossiri are sounded.** Three choices, put
+  to him on 16 December 2026 and not yet ruled: what carries the sentences,
+  what the instrument is, and who sounds it (*The Ossiri: how they speak,
+  and how a party answers*, above; `intake-2026-12-16-ossiri-language.md`).
+  **Open.**
 - **What two peoples speak across a table.** No page names a Federation
   working language, a trade tongue or a standard, and the trope default
   would refuse *Galactic Standard* on sight. Two honest shapes: (a) every
