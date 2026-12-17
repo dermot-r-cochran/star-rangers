@@ -217,7 +217,7 @@ Revisions to five published character pages (`nakagawa.md`, `ernesto-strozzi.md`
 
 **Kept off the pages.** The name of the people of the stand; any pronoun for one of them, for Nakagawa or for Quillon; the cradle's days set beside who came; the calls that stopped; the words exchanged over Strozzi's 12.4 seconds, of which his page has the figure as measured and nothing more; every likeness offered for the two who keep level; what the line is for, beyond three readings filed as equals.
 
-**Worklist items that needed a word.** Quillon's carrier was held for the morning of ground day twenty-two, said the evening before; *"Quillon's roster wanted the walk to the post"* does not say which roster; the sixth cradle check is in `canon_facts` only. None is on a page.
+**Worklist items that needed a word.** Quillon's carrier was held for the morning of ground day twenty-two, said the evening before; *"Quillon's roster wanted the walk to the post"* does not say which roster; the sixth cradle check is in `canon_facts` only. Quillon's page has the carrier as said that evening; the other two are on no page.
 
 **Not checked.** Opus's canon check is owed. The older chapters the pages cite, the held pages and the design notes were not read. `CLAUDE.md` was not read to its end.
 

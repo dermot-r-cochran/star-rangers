@@ -45,7 +45,7 @@ Five published pages are extended. No chapter is changed, no `canon_facts` line 
 
 ## Sentences changed, old and new
 
-Each is a **clarification** under the canon rule: the sentence said what the record held, the record now holds more, and only the part that had stopped being true was changed. Every other published sentence stands as it was.
+The first two are **clarifications** under the canon rule: the sentence said what the record held, the record now holds more, and only the part that had stopped being true was changed. The two on Quillon's page are **extensions**: a published sentence stands unchanged and one is appended in the same line or paragraph. Every other published sentence stands as it was.
 
 | Page | Before | After |
 |---|---|---|
@@ -107,7 +107,7 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 | *I found that those files read easily, and I took that for progress.* | E02, scene 3 | Quoted |
 | Reading from Maalouf's sheet, he filed that the stand counts, as shown and not read | E02, scene 3 | *"from the sheet this time"*; *"Shown, not read: the stand counts."* |
 | Of three readings of the line, the way was his: *Something to come along.* | E03, scene 1 | *"Then a way," he said. "Something to come along."* |
-| *come, with a place in it*, at a low band, the place not rendered | E03, scene 4 | The filing, quoted |
+| One of them called from the line's last pole; *come, with a place in it*, at a low band, the place not rendered | E03, scene 4 | The filing, quoted |
 | He said, in the tone he uses for it with everyone, what would have to be true for it to be wrong | E03, scene 4 | *"He gave the next part in the tone he used for it with everyone."* The page's own *Character Notes* have the question. |
 | One part of it: he had never seen it followed by one of the party | E03, scene 4 | *"And I have never seen it followed by one of us."* |
 | Three paces behind the navigator when she slid beside the line and put a hand on a cord | E04, scene 1 | *"Ernesto Strozzi had been three paces behind her and had seen all of it."* |
@@ -169,7 +169,7 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 | For nine nights Quillon filed the voice under the desk's rule, given by Strozzi on the first night, and cut every silence of more than two seconds to a mark | E02, scene 2; `canon_facts` 1 | *"The rule you gave me on the first night is the rule for a first corpus."* |
 | *"I closed them"*; each twelve seconds, within three tenths | E02, scene 2 | Quoted |
 | Two things kept apart; *"The rule was given to me … That part is mine."* | E02, scene 2 | Quoted whole |
-| After the pause: *"I tell each of you … May I put the silences back, please?"* | E02, scene 2 | *"Then a pause, the one that came before a thing nobody had asked for."*; quoted |
+| After a pause: *"I tell each of you … May I put the silences back, please?"* | E02, scene 2 | *"Then a pause, the one that came before a thing nobody had asked for."*; quoted |
 | The words went into the camp log as said, under Quillon's name | E02, scenes 2 and 3 | *"It goes in as said, under Quillon's name."* |
 | On the evening of ground day thirty-two, before leave was given, Quillon spoke unasked; the speech | E04, scene 3 | *"Survey Lead," said Quillon, a part of a second late, and after the pause.* Quoted whole. The evening is the cradle's day, the thirty-second; the leave is given the next morning. |
 | By the ninth night Strozzi had learned the length of the pause | E02, scene 2 | *"Strozzi had learned its length."* |
@@ -248,7 +248,7 @@ Nothing was found wrong in any of the four chapters or the five pages. Two thing
 
 `style-scan.py` on the added and changed lines together (extracted from the diff) against `src/characters` (228 files): no em dash, no exclamation mark, no *not X, but Y*, no *it is not … it is*, no *seemed* or *as if*, no *which is*. *does/did not* at 1.3 times the baseline (18 uses, most of them the chapters' own sentences about what a person did not do or say). One sentence opens *Not*, and it is Nakagawa's quoted *Not today.* -ly adverbs at 0.3 times. *eleven* flagged at three uses in the first draft (ground day eleven, twice, and eleven seconds), each a figure of the chapters; the final text has none. No semicolon and no dash is in the added text. The repeated phrases are the forms the limits ask for (*the people of the stand*, *one of the people*) and the chapter titles.
 
-Repairs made on re-reading, each one line: *"gave the desk the slip"* on Vantry's page, which reads as an idiom for escaping, became *"handed the desk the figures on a slip"*; *"nobody has a figure for it"*, which stated her thought as the record's, became what she thought of saying; *"the one furthest up the line"*, which the chapter does not say, became the distance; a quotation that broke its own italics was set in one run. The Benevolent Critic was not run as its own pass.
+Repairs made on re-reading, each one line: *"nobody has a figure for it"* on Vantry's page, which stated her thought as the record's, became what she thought of saying; a quotation that broke its own italics was set in one run and then cut; *"its last pole"* on Strozzi's page, where *its* could be read of one of the people of the stand, became *"the line's last pole"*; *"after the pause"* on Quillon's page became *"after a pause"*, since the pause is not introduced until the notes below it. The Benevolent Critic was not run as its own pass.
 
 ## Choices for him
 
