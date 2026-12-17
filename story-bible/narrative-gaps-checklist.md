@@ -236,6 +236,11 @@ against `src/seasons/` on 20 October 2026 and held.
   *"Yes, start them"*: pages for Vesna Vantry and Quillon and revisions to
   four published pages, its five choices ruled. Both new pages owe a picture
   (`intake-2026-12-17-s21-character-pages.md`).
+  Episode 2, S21E02C01 *The Length It Had*, is drafted, 17 December 2026,
+  on his *"start Episode 2 when the pages are done"*, and HELD: nine
+  choices are open and nothing in it is approved
+  (`intake-2026-12-17-s21e02.md`). It proposes how Quillon reaches the camp,
+  twelve seconds for the measure, and one night outside to sound the count.
 
 ### Thread completion: the map of 27 November 2026
 

@@ -908,6 +908,12 @@ on the damp and on the rest of the air, which are not established).
   reach. The rows it adds to this table are in that entry's *Figures*.
 - **At one reach it carries well.** The finale's sentence, said from the
   forward post to the next standing pole, arrives at about 40 dB.
+- *Note, 17 December 2026 (Fable; `origin: recommendation`, held).* This
+  table gives how loud a sound arrives and not when. S21E02C01 works the
+  crossing: about 10.5 seconds over the 3,630 m by day and about 10.75 at
+  night, on an assumed speed of sound, and about a third of a second over
+  one reach (`intake-2026-12-17-s21e02.md`, *Found on the way*). It is not
+  ruled.
 
 ### The marked way (proposed; the spacing derived from the body)
 
