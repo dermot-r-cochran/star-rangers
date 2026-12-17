@@ -25,6 +25,9 @@ permalink: /seasons/s21/
 <p class="page-intro">
   Episode 3 opens on a place at work: the rock where the stand breaks, through the long lens. From it a line of set poles and cord is built out across the open ground toward the camp, and the survey lead files three readings of it and chooses none. Two voices now answer the camp's count, and the party gets on faster with one of them. When the line ends forty paces from the shelter, one of the people of the stand comes out along it and calls from the last pole.
 </p>
+<p class="page-intro">
+  Episode 4 opens on a small accident: the navigator misjudges a step beside the line and puts a hand on a cord. One sound comes from up the line, with no silence in it, and everyone of the stand in sight takes hold. Nobody is hurt. For days afterwards two of the people of the stand keep level with the party wherever it goes. The linguist asks leave to have the sound played back once, low, to learn whether it is a word, and enters what came of it under his own name.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (21 | threadForSeason).id }}/">{{ (21 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "21" %}
