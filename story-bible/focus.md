@@ -67,6 +67,7 @@ Status for every line below: **approved 9 November 2026**.
 | `below-the-roof` | two peoples keep one line from opposite sides; what passes between them passes as manners, and neither crosses |
 | `five-islands` | three records of one kingdom, each whole to its keeper, and nobody entitled to say which is right |
 | `far-edge` | the long way out and back, where nothing can be hurried and nobody is short: what a company keeps on a leg, and what the people at the end of it keep instead (approved 15 December 2026, his *"Yes, all eighteen"* on the far-edge season treatment, choice 15; entered 15 December 2026, when the thread was registered with S19E01C01) |
+| `dark-register` | two peoples with a handful of words and one count between them: what can be said properly across a gap that neither side can shorten (approved 15 December 2026, his *"Yes to both, as recommended"* on the first-contact season treatment, choice 14; entered 17 December 2026, with the thread's registration in the pull request that carries S21E01C01, which is held for him) |
 | `church-space` | the same reality read through a Christian lens, never a different set of events, kept beside the record and never load-bearing for it |
 
 ## Seasons

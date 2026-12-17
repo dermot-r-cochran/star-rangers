@@ -387,6 +387,25 @@ test("new-cotswolds is an ungated general-tier thread: the general and contempla
   }
 });
 
+test("dark-register is an ungated general-tier thread: the general and contemplative tiers carry it, the rungs below do not", () => {
+  // Dermot, 2026-12-15 ("Yes to both, as recommended" on the first-contact
+  // season treatment): choice 4 (a), registered with the first chapter;
+  // choice 14 (a), the general rung, ungated. Season 21 by his "All as
+  // recommended" of 2026-12-16.
+  const { STORYLINE_THREADS } = require("../lib/storyline-threads");
+  const thread = STORYLINE_THREADS.find((t) => t.id === "dark-register");
+  assert.ok(thread, "the thread is registered");
+  assert.equal(thread.tier, undefined, "church-space stays the only gated thread");
+  assert.deepEqual(thread.seasons, [21]);
+  assert.ok(TIERS.general.threads.includes("dark-register"));
+  assert.ok(TIERS.contemplative.threads.includes("dark-register"), "the contemplative tier inherits it");
+  assert.ok(!TIERS["young-adult"].threads.includes("dark-register"));
+  assert.ok(!TIERS.children.threads.includes("dark-register"));
+  for (const id of ["starquest", "young-star-rangers", "pets", "the-told"]) {
+    assert.ok(!editionFor(id).threads.includes("dark-register"), `${id} keeps its own face`);
+  }
+});
+
 test("five-islands is seated young-adult and listed on the general tier, so no young-adult face gains it by accident", () => {
   // Dermot, 2026-09-19 ("young adult, listed on the general tier") and
   // 2026-10-10 ("Approved"): Season 13 sits on the young-adult rung of
