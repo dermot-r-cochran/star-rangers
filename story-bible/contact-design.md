@@ -930,7 +930,7 @@ on the damp and on the rest of the air, which are not established).
   a way as fact. The three heads give a bearing and no distance, so a time
   measured at the heads does not say where a voice stood
   (`intake-2026-12-17-s21e03.md`, *The three things Episode 2 left owed*).
-- *Note, 17 December 2026 (Fable; HELD, not ruled:
+- *Note, 17 December 2026 (Fable; ruled the same day, #2919:
   `intake-2026-12-17-s21e04.md`).* **One length is not free of the
   crossing.** 0.36 s each way is 0.71 s there and back, so across one length
   an answer begun after twelve seconds is heard at 12.7 s, at the post and
@@ -996,7 +996,7 @@ on the damp and on the rest of the air, which are not established).
   feels it. To the Ossiri that is their ground moved unshown, by someone who
   did not mean it. After E04 the party walks **two pole-gaps, 6 m, off the
   line** (proposed as Nakagawa's order).
-  *Note, 17 December 2026 (Fable; HELD, not ruled:
+  *Note, 17 December 2026 (Fable; ruled the same day, #2919:
   `intake-2026-12-17-s21e04.md`).* S21E04C01 has it as drafted: a hand on
   one of a pole's three cords at the 108th pole from the shelter end, on
   ground day 29, and the six-metre order the next morning, with no load
@@ -1031,7 +1031,7 @@ on the damp and on the rest of the air, which are not established).
   forward in the morning after a welcome was answered, and stands there until
   the next. It is struck whole in E07C02. Its last place, on the intake's
   calendar, is 1,680 m from the fire-rock.
-  *Note, 17 December 2026 (Fable; HELD, not ruled:
+  *Note, 17 December 2026 (Fable; ruled the same day, #2919:
   `intake-2026-12-17-s21e04.md`, choices 1 and 2).* **The published chapter
   carries it the same day,** after the count is answered and the caller has
   gone back one length (S21E03C01, ground day 22), and S21E04C01 follows

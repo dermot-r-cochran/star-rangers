@@ -918,7 +918,7 @@ outline is rewritten here.
   word of theirs is coined, and no pronoun is used of either.
 - **E04.** Nothing here touches it. The recorded cry is the last recorded
   sound played.
-  *Note, 17 December 2026 (Fable; HELD, not ruled:
+  *Note, 17 December 2026 (Fable; ruled the same day, #2919:
   `intake-2026-12-17-s21e04.md`).* In S21E04C01 the cry is played once, on
   ground day 33, from the shelter door on the shelter's own feed, on
   Nakagawa's leave, and Nakagawa's order of ground day 34 is that no kept

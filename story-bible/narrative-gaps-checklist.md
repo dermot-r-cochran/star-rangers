@@ -245,9 +245,10 @@ against `src/seasons/` on 20 October 2026 and held.
   on his *"Yes, start it"*, with (a) on each of its seven choices (his
   *"Yes, as recommended"*; `intake-2026-12-17-s21e03.md`). Two names are
   settled, *Ilheru* and *Uthem*, and the chapter prints neither.
-  Episode 4, S21E04C01 *No Silence in It*, is drafted and HELD (17 December
-  2026), on his *"start Episode 4 when Episode 3 is done"*, with seven
-  choices open (`intake-2026-12-17-s21e04.md`). It settles where the party
+  Episode 4, S21E04C01 *No Silence in It*, landed on 17 December
+  2026 (#2919), on his *"start Episode 4 when Episode 3 is done"*, with
+  (a) on each of its seven choices (his *"Yes, as recommended"*;
+  `intake-2026-12-17-s21e04.md`). It settles where the party
   stands to announce, how a length of the line is taken, and how one kept
   sound came to be played once and never again.
 
