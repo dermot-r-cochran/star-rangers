@@ -43,6 +43,8 @@ description: "The complete list of official Fian Ilchruinne deployments. If the 
   <strong>fellowshipoflight.online</strong> and <strong>fellowshipoflight.space</strong> (aliases of fellowshipoflight.org),
   <strong>church-space.online</strong> (an alias of church-space.site), and —
   all aliases of fianilchruinne.com — <strong>fian-ilchruinne.com</strong>,
+  <strong>fian-ilchruinne.site</strong>, <strong>fian-ilchruinne.space</strong>,
+  <strong>fian-ilchruinne.online</strong>, <strong>fian-ilchruinne.net</strong>,
   <strong>fianilchruinne.site</strong>, <strong>fianilchruinne.space</strong>,
   <strong>fianilchruinne.online</strong> and <strong>fianilchruinne.net</strong>.
 </p>
