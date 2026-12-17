@@ -219,14 +219,15 @@ against `src/seasons/` on 20 October 2026 and held.
   `starship-design.md`, the forward post and the marked way as section 6 of
   `contact-design.md`, the eight points answered in the treatment, and the
   figures worked in tables. Opus has redone the arithmetic.
-  Still owed before Episode 1: how the party's
-  sentences are sounded, the two Ossiri, the names and Quillon's standing.
+  Still owed before Episode 1: the two Ossiri, the names and Quillon's
+  standing, which come with its draft.
   How the party's sentences are sounded is written, 16 December 2026, on
-  his *"Yes, start it"*, and **held**: three choices are his and not ruled
+  his *"Yes, start it"*, and ruled on 17 December 2026, (a) on each of its
+  three choices (#2898)
   (`language-design.md`, *The Ossiri: how they speak, and how a party
-  answers*; `intake-2026-12-16-ossiri-language.md`). As proposed, a count
+  answers*; `intake-2026-12-16-ossiri-language.md`). A count
   crosses the gap on a signal horn worked by hand and a voice is used over
-  one reach. Opus has not checked its sums.
+  one reach. Opus has redone its sums.
 
 ### Thread completion: the map of 27 November 2026
 

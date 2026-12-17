@@ -1,6 +1,6 @@
 # Intake: the Ossiri's language entry, and how a party answers (16 December 2026)
 
-**Status.** HELD. Three choices are his and are not ruled. Nothing here is approved. Story bible only: nothing under `src/` changes, no chapter is drafted, no word of Ossiri speech is given or coined, and the two held pages stay held and unedited. **Opus has not checked the sums.** The choices and what is still owed are indexed in `open-questions.md`, under *The Ossiri: how they speak, and how a party answers*.
+**Status.** RULED 17 December 2026: (a) on each of the three choices (*The ruling*, below) (#2898). Story bible only: nothing under `src/` changes, no chapter is drafted, no word of Ossiri speech is given or coined, and the two held pages stay held and unedited. **Opus has redone the sums, and they agree.** The choices and what is still owed are indexed in `open-questions.md`, under *The Ossiri: how they speak, and how a party answers*.
 
 ## His words (`origin: his`)
 
@@ -9,6 +9,20 @@ On 16 December 2026 the coordinating session asked him "Shall I have Fable start
 > Yes, start it
 
 That is a direction to do the work. It approves none of it. The words were relayed by the coordinating session and were not seen by this one.
+
+## The ruling (17 December 2026)
+
+**origin: accepted.** In the desktop session he was asked "Shall I record (a) on all three choices and merge the language entry into the story bible?" and answered, verbatim:
+
+> All as recommended
+
+The answer to each of the three is (a). The options not taken are kept under *Choices for him*, below.
+
+**What he was shown.** He was shown a summary, not the files: what the pose, the voice and the hold carry; the dark register; the horn across the gap and the voice over one reach; that the party cannot speak lightly and cannot claim to have been understood; what changes in E02, E06 and both chapters of E07, the night at the forward post and the stance that may point the wrong way among them; every choice with its options; the one new fact about the Ossiri in 1 (a); that 2 (a) leaves E01's announcing unsaid; the glossary's sentence on performing, with Opus's view that one spoken sentence does not break it; and that how loud the horn is and how well a person counts rest on assumed values.
+
+**What he was not shown.** Not named to him: the rest of *Settled without asking him*, below (no timepiece; the horn kept back from the forward post; a count given back in the stand's own spacing; no gesture made as a word; how the desk refers to their speech; the test for *played by hand*), and the other points marked `origin: extension` in the table of assertions. These are his to amend.
+
+**Opus's check.** Opus read the entry in full against the ruled design and found no contradiction, and redid its sums, taking the assumed values as given: the sound levels at each distance, the horn, the struck plate, the length of the sentence and the night's oxygen. They agree. **Not checked:** the assumed values themselves (the arm's 100 W, the 1% and the bell's 6 dB, the half-second on a human count, the minutes of clear head at 7,000 m), which are from no source.
 
 ## What this is built on
 
@@ -22,7 +36,7 @@ No ruled choice is reopened.
 ## What was made (`origin: extension`, except the three choices)
 
 1. **The entry** in `language-design.md`: a bullet under question 1, and the section *The Ossiri: how they speak, and how a party answers*.
-2. **Pointer notes**, each dated and marked as held, in `species-design.md` (*How they speak*), `contact-design.md` (section 6, three places) and the treatment (*Design and figures owed before E01*). No ruled text is rewritten.
+2. **Pointer notes**, each dated, in `species-design.md` (*How they speak*), `contact-design.md` (section 6, three places) and the treatment (*Design and figures owed before E01*). No ruled text is rewritten.
 3. **This intake**, the section in `open-questions.md`, the line in `narrative-gaps-checklist.md` and the changelog fragment.
 
 ## The entry in brief
@@ -54,9 +68,9 @@ The sums are in the entry's *Figures*, in six tables. Marks are as in that entry
 | The E07C01 sentence, mask lifted | about a minute and a half | three voiced parts, three holds of 13.5 s, and two more measures standing | derived from assumed lengths |
 | Oxygen for four through a night at the post | about 7 kg | 17 hours, 10 litres a minute each, 43% of it added oxygen | derived from assumed values |
 
-## Choices for him (`origin: recommendation`)
+## Choices for him: three RULED 17 December 2026, each (a)
 
-Three. Each is a real fork: the outline, the cast or the first episode reads differently for each. (a) is recommended in each.
+His words are *"All as recommended"* (*The ruling*, above). **origin: accepted.** The text below is as it was put forward; the options that are not (a) are the ones not taken.
 
 1. **What carries the party's sentences.**
    - (a) **Recommended.** Each at its own distance. Across the gap, an instrument played by hand, carrying a count and its rests and no word. Over one reach, a human voice, carrying a count and stretches of the stand's speech given back as heard. *Basis:* the fixed facts leave nothing else that keeps the outline. A voice arrives at 5 dB across the gap and at 40 dB across a reach, and number is the one thing this file says two peoples share before a word. It also extends his ruled choice 4 (a): what a surveyor's ear could write down as *Ossiri*, a human voice can say back about as well. *Cost:* it says one new thing of the Ossiri, that their voiced speech is of a kind a human voice can roughly follow. How roughly is left not established. From the camp the party can never say what a number is a number of.
@@ -95,14 +109,14 @@ L is the entry in `language-design.md`.
 | 2 | The five things a listener must do | extension, derived |
 | 3 | A surveyor's spelling of a voiced half gives no sound of theirs, and nothing is built from its letters | extension, derived |
 | 4 | No transcription: speech is referred to by where it is kept | extension |
-| 5 | The party's sentences are sounded by an instrument across the gap and by a voice over one reach | recommendation (1) |
-| 6 | Their voiced speech is of a kind a human voice can roughly follow; how roughly is not established | recommendation (1) |
-| 7 | The instrument carries number and rest only, and a count is a tally | recommendation (1) |
-| 8 | A signal horn worked by a hand bellows, one note, brought | recommendation (2) |
-| 9 | The horn is the camp's own hand signal, and announces nothing | recommendation (2) |
+| 5 | The party's sentences are sounded by an instrument across the gap and by a voice over one reach | accepted (1) |
+| 6 | Their voiced speech is of a kind a human voice can roughly follow; how roughly is not established | accepted (1) |
+| 7 | The instrument carries number and rest only, and a count is a tally | accepted (1) |
+| 8 | A signal horn worked by a hand bellows, one note, brought | accepted (2) |
+| 9 | The horn is the camp's own hand signal, and announces nothing | accepted (2) |
 | 10 | The horn's figures: 100 dB needed, about 113 dB given, about 36 dB at the stand | extension, derived from assumed values |
 | 11 | The test for *played by hand* | extension |
-| 12 | Vantry sounds the counts; Maalouf voices E07C01; Strozzi composes | recommendation (3) |
+| 12 | Vantry sounds the counts; Maalouf voices E07C01; Strozzi composes | accepted (3) |
 | 13 | A hold is counted by a person, with nothing in the hand, to about half a second | extension, assumed |
 | 14 | A sentence with the mask lifted has a longest length, about a minute and a half used | extension, derived from assumed values |
 | 15 | Standing still is not a pose, and no signs are made | extension |
@@ -137,7 +151,7 @@ Assertion 6 says something of the Ossiri beyond the design, and it is inside cho
 
 ## Not checked or not derivable, said plainly
 
-1. **Opus has not redone the arithmetic.** It is laid out to be redone by hand.
+1. **The arithmetic has been redone by Opus and agrees** (*The ruling*). The assumed values have not been tested.
 2. **How an Ossiri hears is not in the design.** The horn's target is their own call as it reaches the camp, which itself rests on an assumed 100 dB.
 3. **The horn's three assumed values** (100 W, 1% and 6 dB) are taken from what real hand-worked signals do, from memory and not from a source read for this. The range given, 31 to 41 dB, covers the share only.
 4. **Thin air's effect on a reed** is taken as the intake takes it for any source of fixed power, 5.2 dB. A reed's own behaviour at three tenths of an atmosphere is not worked.
@@ -149,8 +163,8 @@ Assertion 6 says something of the Ossiri beyond the design, and it is inside cho
 
 ## Still owed before E01
 
-- **His ruling on the three choices,** after he has seen a summary. Nobody else can give it.
-- **Opus's check of the sums** in the entry's *Figures*.
+*His ruling and Opus's check of the sums are done (17 December 2026).*
+
 - **One figure for this stand's measure,** in seconds, inside the design's ten to fourteen. The entry fixes none.
 - **How the stand's own count is recognised as a count** in E02, without printing it.
 - **By what means the party announces a heavy movement** in E01. The outline leaves it unsaid, and so does choice 2 (a).

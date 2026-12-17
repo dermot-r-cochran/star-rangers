@@ -6358,8 +6358,9 @@ never drawn small, round or large-eyed.
 *Note, 16 December 2026 (Fable).* The line this section owed under question 1
 of `language-design.md` is written there, as *The Ossiri: how they speak, and
 how a party answers*, with what the dark register keeps, what a listener
-must do, and how a human party's sentences are sounded. It is **held for his
-ruling** on three choices (`intake-2026-12-16-ossiri-language.md`). Nothing
+must do, and how a human party's sentences are sounded. Its three
+choices were **ruled on 17 December 2026**, (a) on each
+(`intake-2026-12-16-ossiri-language.md`) (#2898). Nothing
 below is changed by it.
 
 1. **The channel and its cost.** In the light, two channels are used together.

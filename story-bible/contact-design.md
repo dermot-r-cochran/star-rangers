@@ -900,9 +900,9 @@ on the damp and on the rest of the air, which are not established).
   and at 3.6 km it arrives at about 5 dB. **So the count given back in E02,
   from the camp, cannot be an unaided voice.** This is put to the separate
   item on how the party's sentences are sounded, and is not settled here.
-  *Note, 16 December 2026 (Fable).* That item is written and **held for his
-  ruling**: `language-design.md`, *The Ossiri: how they speak, and how a
-  party answers*, and `intake-2026-12-16-ossiri-language.md`. As proposed
+  *Note, 16 December 2026 (Fable).* That item is written, and **ruled on
+  17 December 2026** (#2898): `language-design.md`, *The Ossiri: how they speak, and how a
+  party answers*, and `intake-2026-12-16-ossiri-language.md`. As ruled
   there, the count goes back on a signal horn worked by a hand bellows, which
   carries number and rest and no word, and a voice is used only over one
   reach. The rows it adds to this table are in that entry's *Figures*.
@@ -976,7 +976,7 @@ on the damp and on the rest of the air, which are not established).
   pegged, and no stone of Lentane is moved to hold it.
 - **Who is there.** Two of the party by day, since nobody stands alone two
   kilometres from the shelter on bottled oxygen. Nobody at night.
-  *Note, 16 December 2026 (Fable; proposed, held with the sounding item).*
+  *Note, 16 December 2026 (Fable; `origin: extension`, named to him with the sounding item and his to amend).*
   One night is an exception. E07C01 has the sentence said *"once after
   dark"*, and nobody moves outside after dusk, so on that night the four are
   at the post before dusk and stay until light (`language-design.md`, *The
@@ -992,8 +992,8 @@ on the damp and on the rest of the air, which are not established).
   Over the whole gap, their call to the camp, and from the camp whatever the
   sounding item decides.
   *Note, 16 December 2026 (Fable).* The sounding item proposes a count on a
-  horn played by hand, and no word (`language-design.md`; held for his
-  ruling).
+  horn played by hand, and no word (`language-design.md`; ruled
+  17 December 2026).
 - **As a thing kept:** nothing. No object passes either way, and the
   treatment refuses a gift in either direction. Nothing of the party's
   touches the way.

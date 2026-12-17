@@ -109,8 +109,7 @@ channel shapes the language more than anything else about it.
   said aloud.
 
 - **Ossiri** (story bible only: the people have no page and are not yet
-  met; *The Ossiri: how they speak, and how a party answers*, below, which
-  is held for his ruling) — in the light, a body that carries the stance of
+  met; *The Ossiri: how they speak, and how a party answers*, below) — in the light, a body that carries the stance of
   a sentence and a voice that carries what it is about, used together. The
   body's half costs time, since each pose is held for its measure, and it
   costs the whole body, since a person standing out a pose can neither work
@@ -465,21 +464,22 @@ these four.
 
 ---
 
-## The Ossiri: how they speak, and how a party answers (16 December 2026, Fable) — HELD: three choices are his and not yet ruled
+## The Ossiri: how they speak, and how a party answers (16 December 2026, Fable) — three choices RULED 17 December 2026, (a) on each
 
-**Status: proposed, and held for his ruling.** On 16 December 2026 Dermot
+**Status: ruled on its three choices, and proposed otherwise.** On 16 December 2026 Dermot
 told the coordinating session to start this entry, verbatim *"Yes, start
 it"*, answering "Shall I have Fable start the language entry now?"
-(`origin: his` for the direction). That started the work and approves none of
-it. Three choices in it are his (`origin: recommendation`). They are marked
-*choice N* below and set out with their options in
-`intake-2026-12-16-ossiri-language.md`. Everything else that is new here is
+(`origin: his` for the direction). On 17 December 2026 he
+ruled its three choices, (a) on each, verbatim *"All as recommended"*
+(`origin: accepted`) (#2898). They are marked *choice N* below and set out
+with the options not taken in `intake-2026-12-16-ossiri-language.md`. Everything else that is new here is
 `origin: extension`, and the rule each point extends is named beside it.
 
 **What this is not.** The Ossiri have no page and are not yet met. They stay
 off the site, the two held pages stay held (`ossiri-pages-draft.md`), and
 this entry edits neither. No word of their speech is given and none is
-coined. Nothing here is written to `src/`. **Opus has not checked the sums.**
+coined. Nothing here is written to `src/`. Opus has redone the sums, and they
+agree.
 
 **What it is built on.** `species-design.md`, *The Ossiri, of Lentane*, whose
 six choices he ruled on 15 December 2026 (*"Yes, all six"*), above all *How
@@ -614,7 +614,7 @@ it arrives at about 40 dB. No recorded voice is played after E04, and no
 device composes. A named person composes and a named person sounds. The camp
 shows no light after dusk.
 
-**The answer: each at its own distance** (*choice 1*, (a) recommended).
+**The answer: each at its own distance** (*choice 1*, ruled (a)).
 
 | Distance | Sounded by | What it can carry |
 |---|---|---|
@@ -635,7 +635,7 @@ shows no light after dusk.
   that spelling is, and as far. How near that is, to an Ossiri, is **not
   established**, and the party does not know.
 
-**The instrument** (*choice 2*, (a) recommended).
+**The instrument** (*choice 2*, ruled (a)).
 
 - **What kind** (proposed). A signal horn worked by a hand bellows: one
   reed, one bell, one note. The player works the bellows with an arm, and
@@ -690,7 +690,7 @@ sound is the player's. The instrument keeps nothing and repeats nothing. It
 stands in the open, where it can be seen for what it is. A sounder that is
 keyed, a voice through a powered horn and anything that plays back fail it.
 
-**Who composes and who sounds** (*choice 3*, (a) recommended).
+**Who composes and who sounds** (*choice 3*, ruled (a)).
 
 - **Strozzi composes**, and every composition carries his name and its band
   (the treatment; section 6, *What crosses*). For a count that means how
@@ -783,8 +783,8 @@ keyed, a voice through a powered horn and anything that plays back fail it.
 Section 6's rule is used throughout: a level falls by 20 dB for every
 tenfold of distance, and the air takes 1.5 dB a kilometre (*assumed* there).
 Every level at a distance is the level at one metre, less 20 × log(distance
-in metres), less 1.5 × (distance in kilometres). **Opus has not checked
-these.**
+in metres), less 1.5 × (distance in kilometres). Opus has redone
+these, and they agree; the assumed values are untested.
 
 **Table 1. What a voice does** (levels at one metre are section 6's,
 *assumed* there).
@@ -835,7 +835,7 @@ The 5.2 is the intake's: thin air turns the same power into less pressure
 At 113 dB at one metre the player covers the ears, as anyone does beside a
 signal horn.
 
-**The struck plate, for comparison** (the option not recommended under
+**The struck plate, for comparison** (an option not taken under
 choice 2).
 
 | Step | Sum | Result | Mark |
