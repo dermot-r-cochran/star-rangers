@@ -1,0 +1,3 @@
+### Added
+
+- **Chapter illustrations for S21E03 *Forty Paces* and S21E04 *No Silence in It*** (`src/images/chapters/s21e03c01.jpg`, `s21e04c01.jpg`; `story-bible/images.md` section 131; 2026-12-17). Nakagawa at the shelter wall with the last pole across the rock, and Vantry's own view after the fall, both palms down. Generated and tagged as such; nobody of the stand is shown. **origin: his** for the request (*"make the chapter images for Episodes 3 and 4"*); **origin: accepted** for the choice of frames (*"Yes, publish all"*, to 3A and 4A; not taken, 3B and 4B); **origin: extension** for the poles, the lens, the bottles and the worn camera as drawn.

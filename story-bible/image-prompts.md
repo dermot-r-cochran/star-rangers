@@ -7539,3 +7539,29 @@ Edit this photograph. Keep the rock plain, the far dark line of stems, the dusk 
 ```
 
 **What it taught.** A distance written in metres does not place a figure; a fraction of the picture's height moves it closer to right. A figure moved by an edit can leave a ghost in a pale sky, seen only with the contrast raised.
+
+---
+
+## 17 December 2026 — Season 21, Episodes 3 and 4: the two chapter illustrations (Opus)
+
+Both prompts are in `images.md`, section 131. Episode 3's ran once through `scripts/image-prompts.js`, four takes, and was edited from there. Episode 4's first prompt showed Vantry kneeling, from outside; the one in `images.md` replaced it and ran through `scripts/image-edit.js` with a round 1 take as its reference. Every later round was four takes. Dermot was shown two of each, 3A and 3B, 4A and 4B, with 3A and 4A recommended, and answered, verbatim, *"Yes, publish all"*. Filed at finish strength 1 and tagged `generated`, since no frame of his is in either.
+
+### s21e03c01.jpg — first edit paragraph as run (from round 1, take 3; take 2 kept)
+
+```
+Edit this photograph. Keep the person, the mask and pack, the shelter wall at the left, the rock plain, the far dark line of stems, the sky, the light, the framing and the film grain exactly as they are. Make two changes. First, the line of poles is much farther away from us. Remove every pole, cord and stone from where they are now and fill that ground and sky with the same cracked pale rock and the same plain sky. Then show the same line of poles farther off: the nearest pole now stands about thirty metres from the camera, right of the centre, so that its whole height from rock to top is only about one sixth of the height of the picture, its foot on the rock a little below the far dark line and its top a little above that line, against the sky. It is thin, no thicker than a forearm. The other poles run away behind it, three metres apart, close together at this distance, each smaller, slanting a little to the right, dwindling to nothing before the far dark line, with one thin cord running level from pole to pole. From the nearest pole exactly three thin cords slope down to three small flat stones on the rock. Between the person and the nearest pole there is a wide empty stretch of bare rock with nothing on it. Second, the long matte grey viewing lens on its three slim legs lies level on its stand, pointing toward the far line, with a plain cap on its far end, and is not upright. Nothing else is added: no sun, no text, no other figures, no creature, no lamps.
+```
+
+### s21e03c01.jpg — second edit paragraph as run (take 4 filed)
+
+```
+Edit this photograph. Keep the person, the mask and pack, the shelter wall at the left, the viewing lens on its stand, the rock plain, the far dark line of stems, the sky, the light, the framing and the film grain exactly as they are. Make one change: the line of poles is twice as far away, so it is drawn at half its present size. Remove every pole, cord and stone and fill that ground and sky with the same cracked pale rock and the same plain sky. Then show the same line farther off, at half the size: the nearest pole is now only as tall in the picture as the distance from the person's collar to the person's waist. Its foot stands on the rock only a little way below the far dark line, and its top is a little above that line. It is as thin as a pencil line. It stands right of the centre of the picture. Behind it the other poles run away, very close together, each smaller, dwindling to nothing before the far dark line, with one very fine cord from pole to pole. From the nearest pole exactly three very fine cords slope down to three small flat stones, one to the left, one toward us, one to the right. All the ground between the person and that pole is bare empty rock, a long open stretch. Nothing else is added: no sun, no text, no other figures, no creature, no lamps.
+```
+
+### s21e04c01.jpg — edit paragraph as run (from the new prompt's take 1; take 4 filed)
+
+```
+Edit this photograph. Keep both hands and sleeves, the rock, the pole, the line of poles, the cords, the three flat stones, the far dark line, the sky, the light, the framing and the film grain exactly as they are. Make one change: remove the two grey bottles from where they lie and fill that place with the same cracked pale rock. Then show the same two slim matte grey bottles lying on their sides on the rock close beside her left forearm, in the bottom left corner of the picture, larger because they are nearer to us, one of them partly cut by the bottom edge of the frame, as if they had slid off her shoulder and come to rest against her. There are exactly two bottles in the picture, both lying down. They touch no cord and no stone. Nothing else is added: no text, no figure, no creature, no lamps.
+```
+
+**What it taught.** Asked for half the size, the generator gives a little less than it had, so a distance is reached in steps. Where a pose will not come right after two rounds, change the viewpoint and not the wording.
