@@ -35,13 +35,13 @@ Five published pages are extended. No chapter is changed, no `canon_facts` line 
 
 | Page | Where the new text goes | Words added, links counted as their text |
 |---|---|---|
-| `nakagawa.md` | Three paragraphs at the end of *What the Record Holds*, one for each episode | about 420 |
-| `ernesto-strozzi.md` | Three lines at the end of *Known History*, one for each episode | about 400 |
-| `renske-maalouf.md` | Three paragraphs at the end of *On Lentane*; one sentence changed | about 360 |
-| `vesna-vantry.md` | Seven lines at the end of *Known History* and two *Character Notes*; one sentence changed | about 510 |
-| `quillon.md` | One sentence under the opening; a new section, *The Silences*; one sentence added to a *Character Note* | about 345 |
+| `nakagawa.md` | Three paragraphs at the end of *What the Record Holds*, one for each episode | about 470 |
+| `ernesto-strozzi.md` | Three lines at the end of *Known History*, one for each episode | about 440 |
+| `renske-maalouf.md` | Three paragraphs at the end of *On Lentane*; one sentence changed | about 380 |
+| `vesna-vantry.md` | Five lines at the end of *Known History* and two *Character Notes*; one sentence changed | about 420 |
+| `quillon.md` | One sentence under the opening; one sentence added to a line of *What Quillon Decides*; a new section, *The Silences*; one sentence added to a *Character Note* | about 340 |
 
-**These run over the brief's guide of 120 to 300 words a page.** The brief also asked that each page keep the proportion it gives an episode. After Episode 1 Nakagawa's page gave that one chapter about 400 words, Strozzi's about 130, Maalouf's about 190, and Vantry's and Quillon's pages were written from it whole. A first draft ran to between 470 and 730 words a page and was cut twice. Where the reviewer wants a page shorter, *What was left out* and the tables below say which sentences carry least.
+**These run over the brief's guide of 120 to 300 words a page.** The brief also asked that each page keep the proportion it gives an episode. After Episode 1 Nakagawa's page gave that one chapter about 400 words, Strozzi's about 130, Maalouf's about 190, and Vantry's and Quillon's pages were written from it whole. A first draft ran to between 470 and 730 words a page and was cut three times, the last on the advisor's read, which also asked that Vantry's and Quillon's be cut further. Where the reviewer wants a page shorter, *What was left out* and the tables below say which sentences carry least.
 
 ## Sentences changed, old and new
 
@@ -51,6 +51,7 @@ Each is a **clarification** under the canon rule: the sentence said what the rec
 |---|---|---|
 | `renske-maalouf.md`, *On Lentane*, first paragraph | *…and the record has her there for one day ([At Rest (S21E01C01)]…).* | *…and the record has her there from the party's first day on the ground ([At Rest (S21E01C01)]…).* |
 | `vesna-vantry.md`, opening paragraph | *It holds her on one day, the party's first on the ground ([At Rest (S21E01C01)]…).* | *It holds her from the party's first day on the ground ([At Rest (S21E01C01)]…).* |
+| `quillon.md`, *What Quillon Decides*, fourth line | *…The answer was "Moving. Thank you."* | The same line, unchanged, with one sentence added at its end: *On the evening of ground day twenty-one, with the carrier due at the plant in the morning: "I will hold it until one of you has said so." ([Forty Paces (S21E03C01)]…).* |
 | `quillon.md`, *Character Notes* | *Before saying a thing nobody has asked for, Quillon leaves a pause, and the survey lead knows the length of it.* | The same sentence, unchanged, with one added after it in the same paragraph: *By the ninth night on Lentane Strozzi had learned it too.* |
 
 Neither new wording gives a count of days, so neither goes out of date when Episode 5 lands.
@@ -73,23 +74,25 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 
 | On the page | Chapter | The phrase it rests on |
 |---|---|---|
-| The desk finds that its files have had every silence cut out of them | E02, scene 2 | *"A silence of more than two seconds … is cut to a mark. I kept it."*; `canon_facts` 1 |
+| The desk finds that its files have had the silences cut out of them, each to a mark | E02, scene 2 | *"A silence of more than two seconds … is cut to a mark. I kept it."*; `canon_facts` 1 |
 | *I do not change an order in the night a thing is found.* | E02, scene 2 | Nakagawa's words, quoted |
-| The recording order given a second time, on the desk's finding that what is kept is speech | E02, scene 3 | *"I give it again, knowing what it keeps"*; `canon_facts` 6: *"on the desk's finding that what is kept is speech"* |
+| On ground day ten the recording order is given a second time, on the desk's finding that what is kept is speech | E02, scene 3 (*"By the middle of the day"*, after the morning's entries) | *"I give it again, knowing what it keeps"*; `canon_facts` 6: *"on the desk's finding that what is kept is speech"* |
 | *That cost was mine … it is kept on purpose.* | E02, scene 3 | Nakagawa's words, quoted |
-| The order on answering changed; the stand's own count, by hand and in the open, the survey lead's name on it, nothing across that the stand did not send first | E02, scene 3 | *"We know what one would be, so the order changes … by hand, in the open … my name is on it … Nothing goes across that they did not send first."* |
+| The order on answering changed, on Nakagawa's ground that the party now knows what an answer would be; the stand's own count, by hand and in the open, the survey lead's name on it, nothing across that the stand did not send first | E02, scene 3 | *"We know what one would be, so the order changes … by hand, in the open … my name is on it … Nothing goes across that they did not send first."* |
 | A line of poles and cord set out across the open rock toward the camp | E03, scene 1 | `canon_facts` 1 and 2: *"The line ran toward the camp within two degrees"* |
 | Three readings from the table: a fence, a way, work of the stand's own | E03, scene 1 | Vantry's *"A fence"*, Strozzi's *"Then a way"*, Maalouf's *"It may be their own work"*; the log: *"Three readings, filed as equals"* |
 | Nakagawa files the three as equals and chooses none | E03, scene 1 | *"Three readings, filed as equals … None is chosen."* |
 | One of the people of the stand calls from the last pole, thirty metres from the shelter; Strozzi renders part of it as *come*, at a low band | E03, scene 4 | *"Rendered, low band: come, with a place in it."*; *"It stood thirty metres from the shelter wall."* |
-| The voice is not the one Nakagawa would have chosen; known for a preference; nothing entered | E03, scene 4 | *"It was still not the voice Nakagawa would have chosen to hear* come *from. That was a preference. Nakagawa looked at it long enough to know it for one, and entered nothing."* |
+| The voice is one that has given the desk nothing in ten days, and not the one Nakagawa would have chosen; known for a preference; nothing entered | E03, scene 4 | *"it was the upper voice that had come, the one that had given the desk nothing in ten days"*; *"It was still not the voice Nakagawa would have chosen to hear* come *from. That was a preference. Nakagawa looked at it long enough to know it for one, and entered nothing."* |
 | *Not today. Nobody goes forward on the day a thing is said.* | E03, scene 4 | Quoted |
 | The next morning's order chooses none of the three; *I have not found one under which it does harm.* | E03, scene 5 | *"It does not choose among the three readings"*; quoted |
-| After the navigator's hand on a cord, Nakagawa asks first whether she is hurt | E04, scene 1 | *"Are you hurt?" the survey lead asked her.* |
+| The navigator's hand on a cord; one sound from up the line; every one of the people of the stand in sight takes hold | E04, scene 1; `canon_facts` 3 and 4 | *"From up the line there was a sound."*; *"Every one of the people of the stand in sight drew in against a pole or a stem and held it"* |
+| Nakagawa asks first whether she is hurt | E04, scene 1 | *"Are you hurt?" the survey lead asked her.* |
 | The hand on the cord entered under each of the three readings, none struck | E04, scene 2 | *"It goes in under each of the three, as what happened. None of them is struck for it."* |
-| Strozzi asks leave to have a sound of the stand's played back once, to learn whether it is a word | E04, scene 3 | *"I want to give it back to them … Once."*; *"Whether it is a word."* |
+| Strozzi asks leave to have that sound played back once, to learn whether it is a word | E04, scene 3 | *"I want to give it back to them … Once."*; *"Whether it is a word."* |
 | Nakagawa answers with what was said each time on Fliade, that a knock is not changed to find out | E04, scene 3; the page's own Fliade paragraphs | *"On another world I was asked more than once … I said each time that a knock is not changed to find out."* The page has the phrase twice of Fliade (S11E04C01, S16E04C01). |
 | Leave given the next morning all the same, once, on the desk's ground and with terms | E04, scene 3 | *"Leave, once. It is given on the desk's ground …"* |
+| At the playing the three within hearing take hold | E04, scene 3 | *"They took hold. All three of them did"* |
 | Strozzi enters the ground as wrong | E04, scene 4 | *"The ground was wrong, and it is entered as mine."* |
 | One order: no kept sound, of the stand's or of the party's, played toward the line or the stand again by any means | E04, scene 4 | *"No kept sound is played toward the line or the stand again, of theirs or of ours, by any means."* |
 
@@ -110,7 +113,8 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 | Three paces behind the navigator when she slid beside the line and put a hand on a cord | E04, scene 1 | *"Ernesto Strozzi had been three paces behind her and had seen all of it."* |
 | One sound from up the line; every one of the people of the stand in sight took hold | E04, scene 1 | `canon_facts` 4: *"Every one of the people of the stand in sight drew in against a pole or a stem and held it with both long limbs."* The page's *took hold* is the chapter's own later word for it. |
 | Asked leave to have it played back once, low, from the shelter door, to learn whether it is a word | E04, scene 3 | *"If it goes back low, from our own door"*; *"Whether it is a word."* |
-| Said where his ground was weakest: that it might do, low and from the party, what it had done the first time | E04, scene 3 | *"That it does to them, low and from us, what it did on the twenty-ninth … That is where I am weakest, and I say so."* |
+| Said what would have to be true for that to be wrong: that it does, low and from the party, what it did the first time | E04, scene 3 | *"What would have to be true for that to be wrong. That it does to them, low and from us, what it did on the twenty-ninth."* |
+| His reason for thinking it would not was a reason from how things go *among us*; he heard the two words as he said them; *That is where I am weakest, and I say so.* | E04, scene 3 | *"It is not one among us." He heard the last two words as he said them. "That is where I am weakest, and I say so."* The weak place he names is the reasoning from the party's own usage, not the prediction. The page does not carry his word for what the sound might be. |
 | Leave given; the three within hearing took hold before the sound was half over | E04, scene 3 | *"They took hold. All three of them did, and before the sound was half over."* |
 | He did not speak for 12.4 seconds, as measured at the heads, and had not been counting | E04, scene 3; `canon_facts` 7 | *"From the end of it to your voice, twelve and four tenths."*; *"I was not counting."* |
 | He entered the lapse as his: *I asked the sheet … I did not ask the navigator, who had heard it.* | E04, scene 4 | The entry, quoted |
@@ -129,7 +133,7 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 | She calls the silences rests and their length a measure, her trade's words | E02, scene 3; `canon_facts` 2 | *"Maalouf calls the silences rests and the length a measure, which are her trade's words."* |
 | Two voices answered the camp's counts; she had to write something at the head of each sheet | E03, scene 2 | *"She had to write something at the head of each sheet."* |
 | *lower voice* and *upper voice*, a musician's words for where a line lies, saying nothing about who is singing | E03, scene 2 | *"They were a musician's words for where a line lies, and said nothing about who was singing it."* |
-| One of the people of the stand called from thirty metres off; the caller did not move while a rest ran; between rests the stance changed and was held | E03, scene 4 | *"While a rest ran, the one at the pole did not move at all. Between rests the stance changed … and then it was held."* |
+| One of the people of the stand called from the end of a line of poles and cord that they had set out toward the camp, thirty metres from the shelter; the caller did not move while a rest ran; between rests the stance changed and was held | E03, scene 4 | *"While a rest ran, the one at the pole did not move at all. Between rests the stance changed … and then it was held."* |
 | No line on her sheet for that, and she did not make one up | E03, scene 4 | *"There was no line on her sheet for that. She did not make one up."* |
 | The next morning an answer after twelve seconds with no crossing to take out; the twelve in the column for measured things | E03, scene 5 | *"Twelve seconds, measured, at thirty metres, with nothing to take out."*; *"She wrote the twelve beside them in the column for measured things."* |
 | When there was a crossing in it again she moved it back and did not remark on it | E04, scene 2 | *"At a hundred and twenty it was worked again. Maalouf had moved the figure to the other column and had not remarked on it."* |
@@ -141,17 +145,14 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 | On the page | Chapter | The phrase it rests on |
 |---|---|---|
 | On ground day ten she read *one hundred and two and three quarters*, and said the fraction | E02, scene 3 | *"She said the fraction as she said the rest of it."* |
-| Without being asked she worked the crossing of the rock and gave the desk a slip | E02, scene 3 | *"a slip the navigator had given him. Vantry had worked it without being asked."* |
 | Sounded the stand's own count on the signal horn, by hand: seven runs of one note, six rests of twelve seconds, counted with nothing in the hand | E02, scene 4; `canon_facts` 9 | *"seven runs of one note, one to seven, with six rests of twelve seconds, counted with nothing in the hand"* |
 | Strozzi lost the count of a rest twice, and she did not | E02, scene 4 | *"He lost the count of a rest himself, twice, and she did not."* |
 | The fence was her reading: *It was the first thing I thought. I do not say it is right.* | E03, scene 1 | Quoted |
-| *It answers like a figure*, of one of the two voices; Maalouf took it as warm | E03, scene 2 | *"It answers like a figure," said Vantry of the lower voice. From her that was warm.* (Maalouf's block) |
-| *If it is come, then somebody has been waiting since the middle of the morning.* Nobody answered her | E03, scene 4 | Quoted; *"Nobody answered her."* |
 | The step, the two reserve bottles, the lip of a crack, the right hand on one of the three cords | E04, scene 1; `canon_facts` 3 | *"The hand closed on a cord. It was one of the three that held the pole to its stones"* |
 | She knew the step was wrong before it landed, and by how much | E04, scene 1 | The chapter's first sentence |
 | On one knee and still before she had heard the sound as anything | E04, scene 1 | *"She was still before she had heard it as anything … She was on one knee"* |
 | Her entry ends *The order was … it was my hand.* | E04, scene 2 | Quoted |
-| The next morning she gave the count; her hands were not steady, and her count was | E04, scene 2 | *"Her hands were not steady, and her count was."* |
+| The next morning she gave the count, by voice; her hands were not steady, and her count was | E04, scene 2 | *"Her hands were not steady, and her count was."* |
 | From ground day thirty two of the people of the stand kept level with the party, and both turned to any one of the four who moved quickly | E04, scene 2; `canon_facts` 6 | *"Whenever one of the four moved quickly, both turned the fore end to that one"* |
 | Her count: seven quick movements by the evening of ground day thirty-two, and seven turnings | E04, scene 2 | *"By the evening of the thirty-second day there had been seven quick movements"* |
 | Strozzi and Maalouf each said how it felt; she said nothing; she knew which of the four had put a hand on the cord | E04, scene 2 | *"Vantry said nothing. She knew which of the four of them had put a hand on the cord."* |
@@ -164,10 +165,10 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 | On the page | Chapter | The phrase it rests on |
 |---|---|---|
 | On the ground the voice comes a part of a second late, by six relays set high before the descent | E02, scene 2; `canon_facts` 7 | *"The answer came a part of a second late … by way of six relays that had been set high before anyone went down."* |
-| For nine nights Quillon filed the voice under the desk's rule, given by Strozzi on the first night | E02, scene 2; `canon_facts` 1 | *"The rule you gave me on the first night is the rule for a first corpus."* |
+| The carrier, on the evening of ground day twenty-one: *"I will hold it until one of you has said so."* | E03, scene 4 | *"The carrier is due at the plant in the morning. I will hold it until one of you has said so."* Said that evening, of the next morning. |
+| For nine nights Quillon filed the voice under the desk's rule, given by Strozzi on the first night, and cut every silence of more than two seconds to a mark | E02, scene 2; `canon_facts` 1 | *"The rule you gave me on the first night is the rule for a first corpus."* |
 | *"I closed them"*; each twelve seconds, within three tenths | E02, scene 2 | Quoted |
 | Two things kept apart; *"The rule was given to me … That part is mine."* | E02, scene 2 | Quoted whole |
-| What a silence of twelve seconds is, Quillon did not say; *"I do not say that it is a word …"* | E02, scene 2 | Quoted |
 | After the pause: *"I tell each of you … May I put the silences back, please?"* | E02, scene 2 | *"Then a pause, the one that came before a thing nobody had asked for."*; quoted |
 | The words went into the camp log as said, under Quillon's name | E02, scenes 2 and 3 | *"It goes in as said, under Quillon's name."* |
 | On the evening of ground day thirty-two, before leave was given, Quillon spoke unasked; the speech | E04, scene 3 | *"Survey Lead," said Quillon, a part of a second late, and after the pause.* Quoted whole. The evening is the cradle's day, the thirty-second; the leave is given the next morning. |
@@ -186,6 +187,13 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 - **No pronoun for Nakagawa or for Quillon**, possessives included. *She* for Vantry and Maalouf and *he* for Strozzi, as their pages have them.
 - **Nothing of Lentane's star or orbit, nothing that looks toward a later episode or a later cycle, and no sentence that states the theme.** Two lines of the chapters that the Episode 4 ruling flagged as near the theme said aloud (*"Three people were holding on for a fall"*, and the sum about the silences taken out and the sound put in) are on no page.
 
+## Where the pages still come near a limit, each with the cut that takes it away
+
+1. **Strozzi's page has *"twelve seconds long, within three tenths"* in its first new line and *"12.4 seconds"* in its third.** Both are `canon_facts`, and the page sets neither beside the other. Cutting *"He did not speak for 12.4 seconds, as measured at the heads, and had not been counting"* removes it, at the cost of the one thing the chapter shows him do after the playing.
+2. **Vantry's *"She said nothing. She knew which of the four of them had put a hand on the cord"*** comes straight after the two who keep level. It is the chapter's own sentence and is hers, but a reader may take it as her reading of why they do. Cutting the last three sentences of that line removes it.
+3. **Maalouf's *"the caller did not move while a rest ran, and between rests the stance changed and was held"*.** Episode 3's intake lists it among things seen and not read. It is there for *"no line on her sheet for that, and she did not make one up"*. Cutting both sentences removes it.
+4. **Nakagawa's and Strozzi's *"to learn whether it is a word"*** is his ground in his words, and *take hold* is his rendering at a low band. No page says in the record's voice what the sound is.
+
 ## What was left out, and why
 
 **Left out because a page that carried it would point at something the chapters leave undrawn:**
@@ -195,6 +203,8 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 - Strozzi and Maalouf: *"One of their rests."* / *"Near enough."* / *"You were not doing anything."*
 - Strozzi: *"As you hold your hands to be passed something"*, *minded*; Maalouf: *looked after*; Vantry: the carrier with a fault. Four likenesses for the two who keep level, which together would amount to a reading.
 - Strozzi: *"This had a rest after it. I do not know what a rest does to it."*, which Episode 3's intake names as a place the chapter comes near.
+- Quillon: *"I do not say that it is a word. I say that wind does not keep one length."*, which Episode 2's intake names in the same way.
+- Vantry: *"If it is* come*, then somebody has been waiting since the middle of the morning"*, which Episode 3's intake names in the same way.
 - Maalouf: the figure of eleven and nine tenths between the two voices; counting at the forward post with no sheet.
 - All pages: the calls that stopped on ground days twenty-five and thirty-one.
 
@@ -203,14 +213,14 @@ Each is `origin: extension`: a restatement of a published chapter. Quotations in
 - Nakagawa: the ring of nineteen poles seen through the lens; the forward post and the ten minutes stood for it; the two orders of ground day thirty; the ten minutes stood for the playing; the count of seven entered with no reading; *"It is still done to find out."*
 - Strozzi: *a count asked for* at the lowest band; the composition of the count and the night at the horn; *"Is a bearing"*; *"People do answer at once"*; the asking for dusk only; five stretches placed and none rendered; *reserved*; *"Stay"*, and no second word; *"If it is a fence, we have now leaned on it"*; six hours on one line of one sheet; *"I do not ask for it back."*
 - Maalouf: the margin note of the first night; the thirty-four seconds measured and the twelve worked on the tenth night; *formal*; the sheet taken by the wind.
-- Vantry: the figures 101½, 90¼, 87¾, 79, 77¾, 74 and 72¾; the sum that left eight tenths of a second, and the bound; the forty paces; the count by voice with the mask lifted; the lens at seven hundred and fifty metres.
-- Quillon: five hundred and forty silences cut on the ninth night; the hull's twelve minutes in every hundred and three; the carrier held on the evening of ground day twenty-one; *"Playing. Thank you."* and *"Closed. Thank you."*; the level worked for the playing.
+- Vantry: the figures 101½, 90¼, 87¾, 79, 77¾, 74 and 72¾; the slip for the crossing of the rock; the sum that left eight tenths of a second, and the bound; *"It answers like a figure"*; the forty paces; the count by voice with the mask lifted; the lens at seven hundred and fifty metres.
+- Quillon: five hundred and forty silences cut on the ninth night; the hull's twelve minutes in every hundred and three; *"Playing. Thank you."* and *"Closed. Thank you."*; the level worked for the playing.
 
 ## Worklist items a chapter does not bear out, or bears out differently
 
 The worklist is Episode 4's *Owed*. Every item was found in its chapter. Four need a word.
 
-1. **Quillon, *"the carrier held on day 21"*.** It is said on the evening of ground day twenty-one about the next morning: *"The carrier is due at the plant in the morning. I will hold it until one of you has said so."* The item is right as to the day it was said; a page that put the holding on day twenty-one would be wrong by a day. It is not on the page.
+1. **Quillon, *"the carrier held on day 21"*.** It is said on the evening of ground day twenty-one about the next morning: *"The carrier is due at the plant in the morning. I will hold it until one of you has said so."* The item is right as to the day it was said; a page that put the holding on day twenty-one would be wrong by a day. The page has it as said that evening, with the carrier due in the morning.
 2. **Quillon, *"the roster wanting the walk to the post"*.** The chapter has *"because Quillon's roster wanted the walk to the post"* and *"She gave the figure to Quillon and closed the log."* It does not say which roster or what the figure is for. Episode 1 gives Quillon *"the roster for sleep"* and no other. Not used.
 3. **Vantry, *"the sixth, seventh and eighth checks"*.** The seventh and eighth are in her log in the chapter's body. The sixth, on ground day twenty-four, is in `canon_facts` 1 only. Not used.
 4. **Nakagawa, *"the ten minutes stood at the wall"* (Episode 3).** Borne out, with the reason the chapter gives: *"since forty paces out was no longer open rock"*. Not used, for length.
@@ -236,7 +246,7 @@ Nothing was found wrong in any of the four chapters or the five pages. Two thing
 
 ## Style read
 
-`style-scan.py` on the added and changed lines together (extracted from the diff) against `src/characters` (228 files): no em dash, no exclamation mark, no *not X, but Y*, no *it is not … it is*, no *seemed* or *as if*, no *which is*. *does/did not* at 1.6 times the baseline (21 uses, most of them the chapters' own sentences about what a person did not do or say). One sentence opens *Not*, and it is Nakagawa's quoted *Not today.* -ly adverbs at 0.3 times. *eleven* flagged at three uses in the first draft (ground day eleven, twice, and eleven seconds), each a figure of the chapters; the final text has none. No semicolon and no dash is in the added text. The repeated phrases are the forms the limits ask for (*the people of the stand*, *one of the people*) and the chapter titles.
+`style-scan.py` on the added and changed lines together (extracted from the diff) against `src/characters` (228 files): no em dash, no exclamation mark, no *not X, but Y*, no *it is not … it is*, no *seemed* or *as if*, no *which is*. *does/did not* at 1.3 times the baseline (18 uses, most of them the chapters' own sentences about what a person did not do or say). One sentence opens *Not*, and it is Nakagawa's quoted *Not today.* -ly adverbs at 0.3 times. *eleven* flagged at three uses in the first draft (ground day eleven, twice, and eleven seconds), each a figure of the chapters; the final text has none. No semicolon and no dash is in the added text. The repeated phrases are the forms the limits ask for (*the people of the stand*, *one of the people*) and the chapter titles.
 
 Repairs made on re-reading, each one line: *"gave the desk the slip"* on Vantry's page, which reads as an idiom for escaping, became *"handed the desk the figures on a slip"*; *"nobody has a figure for it"*, which stated her thought as the record's, became what she thought of saying; *"the one furthest up the line"*, which the chapter does not say, became the distance; a quotation that broke its own italics was set in one run. The Benevolent Critic was not run as its own pass.
 
@@ -246,7 +256,7 @@ None. No question in this change is a genuine dilemma, and none was made up to f
 
 Two things a reviewer may still want to turn, neither a choice among commitments:
 
-- **Length.** Each page runs over the brief's guide (*What was drafted*). The lists under *What was left out* and the tables say what could go.
+- **Length.** Each page still runs over the brief's guide (*What was drafted*). The lists under *What was left out* and the tables say what could go.
 - **Strozzi's `role:` line** stands on the precedent's choice 4 (a). If he would now sooner it named the contact party, that is one line and his word.
 
 ## What becomes canon on merging

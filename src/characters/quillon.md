@@ -14,7 +14,7 @@ Quillon is the made mind of the survey vessel *Long Baseline*: the hull's mind. 
 
 Quillon speaks from no place in particular, and did so for the whole passage.
 
-On the ground the voice comes a part of a second late, by way of six relays set high before the descent ([The Length It Had (S21E02C01)](/star-rangers/seasons/s21/e02/s21e02c01/)).
+On the ground the voice comes a part of a second late, by way of six relays set high before the descent.
 
 ## What Quillon Decides
 
@@ -23,15 +23,15 @@ The record has the standing in Quillon's own words, said to Survey Lead [Hesper 
 - **Quillon asked for the hull.** *"The craft is ready when you are. May I have the hull, please?"* The answer: *"From the hour we undock. Keep the orbit, and keep the plan. The plan is Navigator Vantry's."*
 - **Alone, Quillon keeps the hull:** the orbit, and the flight plan as [Vesna Vantry](/star-rangers/characters/vesna-vantry/) signed it.
 - **Quillon changes that plan only on the navigator's word.** *"If it wants changing I will ask her first and change nothing until she answers."*
-- **On the ground Quillon runs the camp's mechanisms, and moves none of them until a person has said so.** *"On the ground I move nothing of yours until one of you has said so."* On the first morning the survey lead stood the ten minutes of an announcement and then said *"Carrier, please."* The answer was *"Moving. Thank you."*
+- **On the ground Quillon runs the camp's mechanisms, and moves none of them until a person has said so.** *"On the ground I move nothing of yours until one of you has said so."* On the first morning the survey lead stood the ten minutes of an announcement and then said *"Carrier, please."* The answer was *"Moving. Thank you."* On the evening of ground day twenty-one, with the carrier due at the plant in the morning: *"I will hold it until one of you has said so."* ([Forty Paces (S21E03C01)](/star-rangers/seasons/s21/e03/s21e03c01/)).
 - **One thing needs nobody's leave.** *"If anything threatens the four of you I will act, and tell you after."* The survey lead answered that this last was not a survey lead's to give. *"No. I say it so that you know where it stops. Thank you."*
 - **Quillon gives no order.** On rest: *"You have slept five hours in the last thirty. I say that once."* Quillon keeps the party's roster for sleep, and tells each of the four, once, when they are past it.
 
 ## The Silences
 
-For the party's first nine nights on Lentane Quillon filed the voice from the stand under the rule every desk gives a recorder for a first corpus, given by [Ernesto Strozzi](/star-rangers/characters/ernesto-strozzi/) on the first night: a silence of more than two seconds is where nobody is speaking, and is cut to a mark. Asked on the ninth night what had been done with the silences, Quillon said *"I closed them"*, and that each had been twelve seconds long, within three tenths.
+For the party's first nine nights on Lentane Quillon filed the voice from the stand under the desk's rule for a first corpus, given by [Ernesto Strozzi](/star-rangers/characters/ernesto-strozzi/) on the first night, and cut every silence of more than two seconds to a mark. Asked on the ninth night what had been done with the silences, Quillon said *"I closed them"*, and that each had been twelve seconds long, within three tenths.
 
-Quillon kept two things apart, so that they could be entered apart. *"The rule was given to me, and I kept it as given. That part is not mine. The lengths went through me every night. The rule did not ask for them, and I did not look at them. One sum would have shown it. That part is mine."* What a silence of twelve seconds is, Quillon did not say: *"I do not say that it is a word. I say that wind does not keep one length."* Then, after the pause: *"I tell each of you when you are short of sleep, and nobody asks me for that either. I could have said this in the same way on the second night. May I put the silences back, please?"* The words went into the camp log as said, under Quillon's name.
+Quillon kept two things apart, so that they could be entered apart. *"The rule was given to me, and I kept it as given. That part is not mine. The lengths went through me every night. The rule did not ask for them, and I did not look at them. One sum would have shown it. That part is mine."* Then, after the pause: *"I tell each of you when you are short of sleep, and nobody asks me for that either. I could have said this in the same way on the second night. May I put the silences back, please?"* The words went into the camp log as said, under Quillon's name ([The Length It Had (S21E02C01)](/star-rangers/seasons/s21/e02/s21e02c01/)).
 
 On the evening of ground day thirty-two, before the survey lead gave leave for one sound of the stand's to be played back, Quillon spoke unasked. *"If I am told to play it, I will. I say one thing first, since I did not say it on the second night. It is the only thing I have kept from them that has no silence in it. I do not know what that means. Thank you."* ([No Silence in It (S21E04C01)](/star-rangers/seasons/s21/e04/s21e04c01/)).
 
