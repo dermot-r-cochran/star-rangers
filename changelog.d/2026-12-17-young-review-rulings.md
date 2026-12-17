@@ -1,3 +1,0 @@
-### Changed
-
-- **young.fianilchruinne.com: the review's findings, as recommended** (`lib/editions.js`, `.eleventy.js`, `lib/content-filter.js`, `src/_includes/season-empty.njk`, `src/sitemap.njk`, the season and episode index pages; 2026-12-17, Opus; origin: accepted, Dermot's *"Sounds good"*). The reading plan says where Next leads after Season 9. On every narrowed edition, a season or episode page with no chapters is noindex, out of the sitemap, and links to the domain that carries them. Eden Space Habitat, The Ring-Rail and Spoke Car join the edition. The thread's description and the README row say *the first posting*, not *the first month*.
