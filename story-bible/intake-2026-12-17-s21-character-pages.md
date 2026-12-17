@@ -2,7 +2,7 @@
 
 Open questions raised here are indexed in `open-questions.md`, under *The character pages that follow S21E01*, per the standing convention.
 
-**Status.** DRAFTED on Fable, 17 December 2026, and HELD. Nothing in this change is approved. He has seen no passage of it and has ruled on none of its choices. Opus's canon check, which choice 5 (a) of the chapter's intake expects, has not been made. It does not merge until he has seen passages and ruled.
+**Status.** DRAFTED on Fable, 17 December 2026, and HELD. Nothing in this change is approved. He has seen no passage of it and has ruled on none of its five choices. Opus's canon check, which choice 5 (a) of the chapter's intake expects, has not been made. It does not merge until he has seen passages and ruled.
 
 ## His words (`origin: his`)
 
@@ -26,7 +26,7 @@ No ruled choice is reopened. Every sentence on the five pages that is not a publ
 
 `CLAUDE.md`: *Authority and review boundary*, *Which model does which work*, the content pipeline, the lines on a chapter's cast and POV headers, and *Content authoring conventions* as far as the mystery family; the rest of that section in the lines on images, pronouns, made minds and the peaceable present. S21E01C01 in full, with its `canon_facts`. `intake-2026-12-17-s21e01.md` in full. `first-contact-season-treatment.md` in full. Both seed intakes of 8 December, and `intake-2026-12-15-seeds-first-pages.md` as far as its list of seeds left for later. Sheet J of `starship-design.md` in the lines on the complement and the certified crews. `intake-2026-12-16-measure-design.md` in the lines that name Vantry or Quillon.
 
-Published pages in full: `nakagawa.md`, `ernesto-strozzi.md`, `renske-maalouf.md`, `calla-brede.md`, `commissioned-standing.md` and `star-rangers-navigation-corps.md` (the page the seeds' intake said was owed a read before Vantry had a page). In part: the made-mind section of `star-rangers-command-hierarchy.md`; *Please, and Thank You* and the paragraph on restraint in `ai-safety-kernel.md`; the opening sections of `made-minds-and-the-ai-safety-archetype.md`. For form: `unit-of-bay-four.md` and `wyn.md` (a made mind's page and a mind's page without a portrait), `nuala-beirne.md`, and the opening of `xenon.md`. The `canon_facts` of every chapter that names Strozzi, Maalouf, Vantry or Quillon, by `scripts/list-canon-facts.js`.
+Published pages in full: `nakagawa.md`, `ernesto-strozzi.md`, `renske-maalouf.md`, `calla-brede.md`, `commissioned-standing.md` and `star-rangers-navigation-corps.md` (the page the seeds' intake said was owed a read before Vantry had a page). In part: the made-mind section of `star-rangers-command-hierarchy.md`; *Please, and Thank You* and the paragraph on restraint in `ai-safety-kernel.md`; the opening sections of `made-minds-and-the-ai-safety-archetype.md`. For form: `unit-of-bay-four.md` and `wyn.md` (a made mind's page and a mind's page without a portrait), and the openings of `xenon.md` and `karla-wender.md`. **No published page of another navigator was read through**, though the brief asked for one: the search for a navigator's `role:` found Karla Wender (*piloting and navigation track*), whose page was opened only at its front matter, and Nuala Beirne, who keeps a navigational light and is not a navigator; her page was read for form. The `canon_facts` of every chapter that names Strozzi, Maalouf, Vantry or Quillon, by `scripts/list-canon-facts.js`.
 
 The `narrative-prose`, `style-critic` and `pr-landing` skills.
 
@@ -56,7 +56,7 @@ Every other sentence of the three published pages stands as it was. Added text i
 
 **Each is a clarification under the canon rule**: the sentence said what the record held, the record now holds more, and only the part that had stopped being true was changed. The added paragraphs are extensions that restate a published chapter.
 
-**Left as published, though a reader may now find them dated.** Each is his to change. `nakagawa.md`: the `role:` line (*Survey Lead, Fliade survey*), the `description:`, and the opening sentence in the present tense (*leads the Fliade survey*), which the lifting of the station in 2835 had already overtaken before this chapter. `ernesto-strozzi.md`: the `role:` line and *"where he has worked the translation since"*. Nothing published says he has left the delegation, so neither is shown to be untrue (choice 5). `renske-maalouf.md`: the `description:`, and *"Her rank, in 2824 UCSD or since"*, which is still so.
+**Left as published, though a reader may now find them dated.** Each is his to change. `nakagawa.md`: the `role:` line (*Survey Lead, Fliade survey*), the `description:`, and the opening sentence in the present tense (*leads the Fliade survey*), which the lifting of the station in 2835 had already overtaken before this chapter. `ernesto-strozzi.md`: the `role:` line and *"where he has worked the translation since"*. Nothing published says he has left the delegation, so neither is shown to be untrue (choice 4). `renske-maalouf.md`: the `description:`, and *"Her rank, in 2824 UCSD or since"*, which is still so.
 
 ## Quillon's standing, sentence by sentence
 
@@ -71,15 +71,15 @@ Every other sentence of the three published pages stands as it was. Added text i
 | Acts without leave where the four are threatened, and tells them after | The chapter, with Nakagawa's answer and Quillon's reply. |
 | *Quillon gives no order* | **Ruled, and not printed by the chapter in those words.** The chapter shows it: *"I say that once."* See choice 1 below. |
 | Keeps the roster for sleep and tells each of the four once | The chapter (*"Quillon had the roster for sleep, and would tell each of them, once, when they were past it"*). |
-| No rank, no instrument, no pronoun, each said to be open | Choice 3 (a), and the seed's own open item (*"Whether Quillon is commissioned, and under which instrument"*). |
+| No rank and no instrument, each said to be open; no pronoun used | Choice 3 (a), and the seed's own open item (*"Whether Quillon is commissioned, and under which instrument"*), whose words the page follows: *whether and under which instrument Quillon is commissioned*. |
 
 **Not on the page, on purpose.** That Strozzi gave Quillon *"the desk's rule for a first corpus"*: it is the first of the two clues the chapter plants, and a page that repeated it would be pointing at it. Any word such as *commissioned*, *Kernel-compliant* or *lawful* in the record's own voice: the seed leaves commissioning open, and the forms of other made minds' pages (`xenon.md`'s `species:` line, for one) would have answered it by copying. How Quillon's voice reaches the camp between the hull's passes, which the chapter's intake lists as owed before E02. The seed's private list of stars (choice 2).
 
-**The pronoun.** The page uses none for Quillon, and no possessive. One line of the chapter is reported and not resolved here: *"The hull's mind spoke from no place in particular, as it had for the whole passage."* The nearest antecedent of *it* is the hull's mind. The chapter's intake says the chapter uses no pronoun for Quillon. If he reads that *it* as Quillon's, the page's sentence *"The record uses no pronoun for Quillon"* is wrong and should say so; the page would still use none.
+**The pronoun.** The page uses none for Quillon, and no possessive. One line of the chapter is reported and not resolved here: *"The hull's mind spoke from no place in particular, as it had for the whole passage."* The nearest antecedent of *it* is the hull's mind. The chapter's intake says the chapter uses no pronoun for Quillon. So the page claims nothing about the record's usage. It says only *"This page uses no pronoun for Quillon"*, which holds either way.
 
 ## What the pages must not give away, and how each was kept
 
-- **Nothing later than ground day one is stated or hinted.** Every sentence on the five pages is in the past of the first night, or is a standing fact the chapter itself states. No page says *yet*, *so far*, *for now* or *at first*. The one count of days ahead is the chapter's own: the throw on ground day sixty.
+- **Nothing later than ground day one is stated or hinted.** Every sentence on the five pages is in the past of the first night, or is a standing fact the chapter itself states. The second morning's figure on Vantry's page is given as the chapter gives it, as what the figure *would be* and what she meant to say. No page says *yet*, *so far*, *for now* or *at first*. The one count of days ahead is the chapter's own: the throw on ground day sixty.
 - **The third order is stated as an order and nothing more.** No page says it is a courtesy, a kindness, a mistake, a cost or a thing kept back. Vantry's page has her own two sentences about it, as the chapter has them. Nakagawa's has the order and where it came from, as the chapter has it.
 - **Maalouf's heads are stated flatly**: what she asked of them, in her own words turned into reported speech. The page does not say why it matters, and it does not carry the chapter's sentence about her pen and the silences in full. It says that her pen went on across the sheet.
 - **Nobody is named as the party's voice, and no count is exchanged.** The pages give each person's office and what each did on one day.
@@ -103,20 +103,20 @@ Each is `origin: extension` unless marked. The published or ruled thing each ext
 | `species: "Made mind"` | Quillon | The chapter's `canon_facts` line. Nothing is added to it. |
 | *on the vessel's complement* | Quillon | Choice 3 (a), **accepted**. First published here (choice 1). |
 | *Quillon gives no order* | Quillon | Choice 3 (a), **accepted**. First published in those words here (choice 1). |
-| *Quillon says* please *when asking and* thank you *when answered* | Quillon | Generalised from four speeches in the chapter (*"May I have the hull, please?"*, two *"Thank you"*s to Nakagawa aboard, *"Moving. Thank you."* on the rock), and from the seed (*"courtesy and the Please, and Thank You usage"*). |
+| *Quillon says* please *when asking and* thank you *when answered* | Quillon | Generalised from three speeches in the chapter (*"May I have the hull, please?"* and one *"Thank you"* to Nakagawa aboard; *"Moving. Thank you."* on the rock), and from the seed (*"courtesy and the Please, and Thank You usage"*). |
 | *Before saying a thing nobody has asked for, Quillon leaves a pause, and the survey lead knows the length of it* | Quillon | The chapter's narration, in Nakagawa's block: *"A pause, of the length Quillon used before a thing nobody had asked for."* |
 | *What Quillon has to say about a person's rest is said once* | Quillon | The chapter, twice (*"I say that once"*; *"would tell each of them, once"*), and the seed (*"exact about the crew's rest"*). |
-| *the record gives Quillon a voice and no place it comes from* | Quillon | The chapter (*"spoke from no place in particular"*). |
+| *the record gives Quillon a voice, and the voice comes from no place in particular* | Quillon | The chapter (*"spoke from no place in particular"*). |
 | Nothing of Quillon before the vessel, or of how long Quillon has kept it | Quillon | Marked absences. |
 | *seven years after the run lifted the station from Fliade* | Nakagawa | Arithmetic: 2835 to 2842. The chapter's intake states the same span. |
 | *holds nothing of the seven years between* | Nakagawa | A marked absence, and the treatment's own reason for the year (*"it leaves Nakagawa seven years the record does not account for"*, choice 3 (a), **accepted**). |
-| *The record does not say how his posting on Vellamar stood that year* | Strozzi | A marked absence (choice 5). |
+| *The record does not say how his posting on Vellamar stood that year* | Strozzi | A marked absence (choice 4). |
 | *The second place is eighteen years on* | Maalouf | Arithmetic: 2824 to 2842. |
 | *She brought three pressure heads again* | Maalouf | Her page (three pressure heads on Thavren) and the chapter (*"her three heads"*). The floor pickup of Thavren is not in the chapter and is not mentioned. |
 | The heading *On Lentane* | Maalouf | A heading only. |
 | The tag `dark-register` on all five pages, and `season-21` on the two new ones | all | The thread registered with the chapter (#2909). Calla Brede's page carries `far-edge` and `season-19` in the same way. See *Settled without asking him*. |
 
-**Deliberately not used, though published.** Strozzi's *"It also means slow"* (choice 4). His turning the sheet face down. The pass's page and its ecologist's name, which belong to no one of these five. Vantry's thought that the two would change seats in sixty days, which looks ahead. The guest-and-host sentence of Nakagawa's block, which gives the third order a reason the page does not need to repeat.
+**Deliberately not used, though published.** Strozzi's *"It also means slow"* (*Settled without asking him*). His turning the sheet face down. The pass's page and its ecologist's name, which belong to no one of these five. Vantry's thought that the two would change seats in sixty days, which looks ahead. The guest-and-host sentence of Nakagawa's block, which gives the third order a reason the page does not need to repeat.
 
 ## The portraits
 
@@ -134,12 +134,15 @@ Each is `origin: extension`.
 - **The character index is not edited.** `src/characters/index.md` is built from the collection, so both new pages appear on it.
 - **Vantry's viewpoint header needed no edit.** The renderer links a header to the page with the block's id.
 - **Quillon's page is linked from Vantry's and Nakagawa's pages, and from no chapter.** Quillon holds no viewpoint (the treatment's choice 6 (a)).
+- **Strozzi's *"It also means slow"* is left off his page**, with his turning the sheet face down. The chapter's intake names the remark as a third planted thing and as *"half of the held planet page's opening sentence"*, and the brief for these pages is that nothing is hinted. The cost is that the one line of the chapter that reaches back to his nine months (*"a word that looks secure is my trade, and I have been wrong about one before"*) is not on his page. It can be added in one sentence at his word.
+- **Nakagawa's `role:` line and opening sentence are left as published**, though both still describe the Fliade survey in the present tense. The page is the record of the Fliade years, the `status:` line now carries 2842, and the revisions were to be small and additive. The cost is that the card on the characters index still reads *Survey Lead, Fliade survey*.
 - **Pronouns.** *She* for Vantry and for Maalouf, and *he* for Strozzi, as the chapter and their pages have them. None for Nakagawa or for Quillon. *They* was not needed anywhere.
 
 ## General statements checked
 
 Every *every*, *never*, *always*, *only*, *first* and *no* about a person on the five pages was read against the chapter and the pages named above.
 
+- Vantry: *"would be"* and *"meant to say"*, of the second morning's figure, keep the chapter's own mood. The page does not state day two as having happened.
 - Vantry: *"she always has them"*, of figures. The chapter's own word (*"because she always had them"*), and the seed's. One chapter cannot contradict it.
 - Vantry: *"She had done the sum on every day since the fold"* and *"had not needed to read the certificate since the fold"*. Both are the chapter's.
 - Vantry: *"The reading is hers every morning"*. The order's own words; it says what the order requires and not that it was kept.
@@ -157,7 +160,7 @@ Every *every*, *never*, *always*, *only*, *first* and *no* about a person on the
 
 - **Nakagawa.** The page's years run 2832 to 2835; the station is lifted in 2835. 2842 is seven years on, as the treatment's choice 3 (a) intends. Nothing on the page is dated after 2835 but the new text.
 - **Maalouf.** Thavren is 2824. 2842 is eighteen years on. Her page gives no age and no rank, so nothing on it is strained by the span.
-- **Strozzi.** His page carries no UCSD year. Season 13's timestamps are *"the survey's third year on Vellamar, by the Archive's reckoning"* and the like, and neither his page nor the Five Islands' planet page gives that survey a UCSD year. So the record does not say whether 2842 falls after his years on Vellamar, during them or before them. The new line is written to hold either way: it gives the year of the contact party and says nothing of order. His portrait's alt text has him *"in his sixties"*, undated.
+- **Strozzi.** His page carries no UCSD year. Season 13's timestamps are *"the survey's third year on Vellamar, by the Archive's reckoning"* and the like, and neither his page nor the Five Islands' planet page gives that survey a UCSD year. So the record does not say whether 2842 falls after his years on Vellamar, during them or before them. The new line gives the year of the contact party and makes no statement of order. **Its place does imply one**: it is the last line of *Known History*, after the Vellamar lines, and a reader will take the list as running forwards. The basis for putting it there is the treatment's accepted fact 5 (*seconded from the Vellamar delegation*) and its choice 3 (a), that 2842 is *"later than every year a published chapter... carries"*; neither is on a published page in a form that dates Vellamar. If he would sooner the page did not imply it, the line can stand under a heading of its own. His portrait's alt text has him *"in his sixties"*, undated.
 - **Vantry and Quillon** carry no date but the chapter's.
 
 ## Style read
@@ -166,7 +169,7 @@ Every *every*, *never*, *always*, *only*, *first* and *no* about a person on the
 
 Repairs made on a second read, each one line. On Quillon's page: *"said in four sentences"* cut from the description, since the count was the drafter's; *"with nobody aboard"* cut, since the chapter does not print it; *"to each of the four"* cut from the line on *please* and *thank you*, since the chapter shows the words said to Nakagawa only; a sentence saying that what a person does with a fact is the person's was cut as a gloss of the drafter's; a link to the made mind's ceiling on the rank page was replaced, since the page says no rank is stated. On Vantry's page: *"on her word and on nobody else's"* became *"only on her word"*, which is the `canon_facts` wording. On Nakagawa's: a sentence tying the strike of *at rest* to the strike of *young* was replaced by Nakagawa's own three sentences, since the link was the drafter's. On Strozzi's: *"on what terms he came to it from Vellamar"*, which assumed where he came from, became a plain absence.
 
-The Benevolent Critic was not run as its own pass. The reader's-seat questions were asked of each page while drafting: does it tell a reader of E01 anything the chapter has not, and does it lean on a later episode. The answers are in *What the pages must not give away*, above.
+The scan was not run on the three revised pages, where the new text is a small share of each. The Benevolent Critic was not run as its own pass. The reader's-seat questions were asked of each page while drafting: does it tell a reader of E01 anything the chapter has not, and does it lean on a later episode. The answers are in *What the pages must not give away*, above.
 
 ## Choices for him
 
@@ -182,19 +185,13 @@ Open, his. Each has options with (a) recommended, a basis and a cost. Each is `o
 3. **Vantry's two seed traits, in the record's own voice.** The seed: ordinary talk is hard work for her, and her cost is *"drifting away from her own crew"*. The treatment's cast row repeats the first.
    - (a) **Recommended.** Neither is stated. The page gives the chapter's own lines (*for ten minutes nobody could ask her anything*; *a figure was easier to carry when nobody had to be told it*; a number, chiefly) and labels nothing. *Basis:* the house rule that the record describes how a person is and declines to label it; and the second trait is a cost the season has still to show, so a page that states it tells a reader where she is going. *Cost:* a reader of the page alone has to infer her.
    - (b) One sentence states the first trait and leaves the second. *Cost:* it is a diagnosis in the Archive's voice, from one day.
-4. **Strozzi's *"It also means slow"* on his page.** It ties to the page's own nine months: *"a word that looks secure is my trade, and I have been wrong about one before."*
-   - (a) **Recommended.** Left off. *Basis:* the chapter's intake names the line as a third planted thing and as *"half of the held planet page's opening sentence"*; a character page that quotes it gives it a second, more prominent place. *Cost:* the one line of the chapter that reaches back to his published history is not on his page.
-   - (b) Quoted in the new line, with his holding to the page. *Cost:* as above.
-5. **On what terms Strozzi and Maalouf joined the party.** The treatment's new fact 5 says *"Strozzi is seconded from the Vellamar delegation and Maalouf from the Music Corps"*, accepted with the other fourteen on 15 December as facts for the season, none canon until a chapter carries it. The chapter gives their branches and does not say *seconded*.
+4. **On what terms Strozzi and Maalouf joined the party.** The treatment's new fact 5 says *"Strozzi is seconded from the Vellamar delegation and Maalouf from the Music Corps"*, accepted with the other fourteen on 15 December as facts for the season, none canon until a chapter carries it. The chapter gives their branches and does not say *seconded*.
    - (a) **Recommended.** Strozzi's page says that the record does not say how his posting on Vellamar stood that year. Maalouf's says nothing of terms. His `role:` line and *"where he has worked the translation since"* stand. *Basis:* no chapter carries the word yet. *Cost:* his page now names two postings and declines to relate them.
    - (b) Both pages say *seconded*. *Cost:* a page publishes it before a chapter does.
-6. **A sentence on Aravena's page that this change makes untrue.** `aravena.md`, *Where Aravena went*: *"The record does not say where any of the four went when the station was lifted, or whether a party returns."* After S21E01 the record does say where one of the four is seven years later. The brief for this change named three pages, so that page was not touched. `toma-egede.md` (*"It does not say where Egede went"*) and the three `status:` lines of Aravena, Egede and Ferrant are still true as written.
+5. **A sentence on Aravena's page that this change makes untrue.** `aravena.md`, *Where Aravena went*: *"The record does not say where any of the four went when the station was lifted, or whether a party returns."* After S21E01 the record does say where one of the four is seven years later. The brief for this change named three pages, so that page was not touched. `toma-egede.md` (*"It does not say where Egede went"*) and the three `status:` lines of Aravena, Egede and Ferrant are still true as written.
    - (a) **Recommended.** That one sentence is changed in this pull request, on his word, before it merges: *"The record does not say where Aravena went when the station was lifted, or whether a party returns."* *Basis:* it is a clarification of the same kind as the one made on Nakagawa's page, and merging without it leaves two pages disagreeing. *Cost:* a fourth published page is touched.
    - (b) It follows as its own small change after this one merges.
    - (c) It stands: the sentence is about the day the station was lifted, and the record still does not say where anyone went that day.
-7. **Nakagawa's `role:` line and opening sentence.** Both still describe the Fliade survey in the present tense.
-   - (a) **Recommended.** Left as published. *Basis:* the page is the record of the Fliade years, the `status:` line now carries 2842, and he asked for small and additive revisions. *Cost:* the card on the characters index still reads *Survey Lead, Fliade survey*.
-   - (b) The `role:` line gains the contact party, and the opening sentence is put in the past tense. *Cost:* two published sentences are rewritten.
 
 ## What becomes canon on merging
 

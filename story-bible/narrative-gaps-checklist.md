@@ -234,7 +234,7 @@ against `src/seasons/` on 20 October 2026 and held.
   joins the tables above when its last chapter lands.
   The pages that follow it are drafted and held, 17 December 2026, on his
   *"Yes, start them"*: pages for Vesna Vantry and Quillon and revisions to
-  three published pages, with seven choices open and Opus's canon check owed
+  three published pages, with five choices open and Opus's canon check owed
   (`intake-2026-12-17-s21-character-pages.md`).
 
 ### Thread completion: the map of 27 November 2026

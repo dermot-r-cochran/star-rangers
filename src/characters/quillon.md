@@ -7,7 +7,7 @@ role: "The made mind of the survey vessel Long Baseline"
 status: Active
 aliases: []
 tags: [ai, star-rangers, dark-register, season-21]
-description: "The made mind of the survey vessel Long Baseline, which in the early spring of 2842 UCSD asked for the hull, was given it, and said what would be changed or moved only on a person's word."
+description: "The made mind of the survey vessel Long Baseline. In the early spring of 2842 UCSD Quillon asked for the hull, was given it, and said what would be changed or moved only on a person's word."
 ---
 
 Quillon is the made mind of the survey vessel *Long Baseline*: the hull's mind, on the vessel's complement. In the early spring of 2842 UCSD the vessel carried a [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) contact party of four to Lentane, and all four went down. The hull keeps its orbit under Quillon, to the flight plan the navigator signed ([At Rest (S21E01C01)](/star-rangers/seasons/s21/e01/s21e01c01/)).
@@ -35,8 +35,8 @@ What Quillon has to say about a person's rest is said once.
 
 ## What the Record Does Not Hold
 
-Whether Quillon holds a rank on the Corps' ladder, and under which instrument Quillon serves aboard, the record does not say. Both are open, and this page settles neither. The record uses no pronoun for Quillon, and this page uses none.
+Whether Quillon holds a rank on the Corps' ladder, and whether and under which instrument Quillon is commissioned, the record does not say. Both are open, and this page settles neither. This page uses no pronoun for Quillon.
 
-It holds nothing of Quillon before the *Long Baseline*, or of how long Quillon has kept that hull. The page carries no picture: the record gives Quillon a voice and no place it comes from.
+The record holds nothing of Quillon before the *Long Baseline*, or of how long Quillon has kept that hull. The page carries no picture: the record gives Quillon a voice, and the voice comes from no place in particular.
 
 See also: [Hesper Nakagawa](/star-rangers/characters/nakagawa/), [Vesna Vantry](/star-rangers/characters/vesna-vantry/), [The AI Safety Kernel](/star-rangers/lore/ai-safety-kernel/#please-and-thank-you), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/).

@@ -27,7 +27,7 @@ Vesna Vantry is the navigator of the survey vessel *Long Baseline*. She signed t
 
 She has the figures, because she always has them. She had not needed to read the certificate since the fold.
 
-A day on Lentane takes a day and a quarter from her count, so the second morning's figure is a hundred and twelve and three quarters. She says the fraction.
+A day on Lentane takes a day and a quarter from her count, so the figure for the second morning would be a hundred and twelve and three quarters. She meant to say the fraction.
 
 Standing in front of the carrier was dull and not hard, and she rather liked it: for ten minutes nobody could ask her anything.
 
