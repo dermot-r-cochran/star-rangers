@@ -19,6 +19,9 @@ permalink: /seasons/s21/
 <p class="page-intro">
   Episode 1 opens on a file: the mapping pass's page for the world, read on the last morning aboard. The party goes down at first light. The survey lead gives three standing orders on the rock before anything is unloaded, and the navigator reads the certificate's day into the camp log, as she will every morning. In the afternoon one figure stands off the nearest stem and does not move. After dark a voice comes from the stems.
 </p>
+<p class="page-intro">
+  Episode 2 opens on a sound: the voice of the ninth night, as the party's listener hears it. Two files of the same nine nights do not agree, and the hull's mind says why. With the silences put back, the stand is heard to count, and on the tenth night the navigator gives the count back on the camp's signal horn.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (21 | threadForSeason).id }}/">{{ (21 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "21" %}

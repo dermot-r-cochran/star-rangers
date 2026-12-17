@@ -923,6 +923,11 @@ vessel is *the vessel* until the drafts name it.
   would be 28,300 km up, and it serves a camp only at a low latitude. The
   camp's latitude is not given, so how Quillon's voice reaches the camp
   between passes is left to the drafts and no relay is designed here.
+  *Note, 17 December 2026 (Fable; ruled the same day, #2912, `origin: accepted`).* S21E02C01
+  sets six relays in two polar rings of three at the thirty-hour height,
+  set before the descent, with the pass and the cover worked
+  (`intake-2026-12-17-s21e02.md`, choice 1). Their mass and
+  their return to the hull are not in the loop below.
 - **The landing craft** (derived; masses *chosen*). A folding glider: a
   keel frame, a heat shield, wings that fold, and braking engines. It carries
   the javelin mated along its back, with the camp's kit in the javelin's own
