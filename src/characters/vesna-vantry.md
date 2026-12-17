@@ -1,0 +1,42 @@
+---
+layout: character.njk
+title: "Vesna Vantry"
+id: vesna-vantry
+species: Human
+role: "Navigator of the survey vessel Long Baseline, and pilot of its ascent javelin"
+status: Active
+aliases: []
+tags: [human, star-rangers, dark-register, season-21]
+description: "The navigator of the survey vessel Long Baseline, who signed the flight plan its hull keeps, holds the ascent rating, and in the early spring of 2842 UCSD read the route certificate's day into a camp log on Lentane: one hundred and fourteen days, and ground day sixty for the throw."
+---
+
+Vesna Vantry is the navigator of the survey vessel *Long Baseline*. She signed the flight plan the hull keeps in orbit, she holds the ascent rating, and she is the pilot of the vessel's [ascent javelin](/star-rangers/lore/ascent-javelins/). The record meets her in the early spring of 2842 UCSD, on Lentane, as one of a [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/) contact party of four under Survey Lead [Hesper Nakagawa](/star-rangers/characters/nakagawa/). It holds her on one day, the party's first on the ground ([At Rest (S21E01C01)](/star-rangers/seasons/s21/e01/s21e01c01/)).
+
+## Known History
+
+- The *Long Baseline* keeps its orbit under its made mind, [Quillon](/star-rangers/characters/quillon/), to the flight plan she signed. Quillon changes that plan only on her word.
+- She went down in the landing craft's second seat, on an endorsement, with her hands on her knees. Going down onto ground nobody had prepared was the survey lead's rating, and going up is hers. She had the figures for the descent all the same: twenty-nine tonnes with the javelin mated along the craft's back, and air at three tenths, so that the wing had to fly four tenths faster than the same wing at home.
+- When the camp log was opened on the rock, she read the route certificate's day into it: *"Route certificate, one hundred and fourteen days. Last day for the throw, ground day sixty. This is one."* The reading is hers every morning, by the survey lead's third standing order.
+- The sum under it is her own. The certificate ran three hundred days when the [Navigation Corps](/star-rangers/lore/star-rangers-navigation-corps/) issued it, and a hundred and eighty-six were spent. From the rest she takes six in which she will not fold on a route this new, nineteen for the staging, fourteen for the passage back to the staging site, and one to leave orbit. That leaves seventy-four standard days, which are fifty-nine of Lentane's and a morning, since a day there is thirty hours. She had done the sum on every day since the fold.
+- When the survey lead ordered that every heavy movement be announced before it was made, it was Vantry who named the landing, the heaviest the party would make until the last one. She was told that it had been made without an announcement, and that it was entered as that.
+- She stood for two of the shelter's loads herself, out in front of the carrier for ten minutes by the timepiece, and held a stand for [Renske Maalouf](/star-rangers/characters/renske-maalouf/) while the pressure heads were set.
+- She had the long lens for the afternoon. On the nearest stem at the stand's edge there was a shape, and she put a time on it before she looked at it properly. She took a frame on the hour and laid each one over the first. They agreed, and the bearing of the shape's fore end was the bearing of the camp, within two degrees. After five hours she fetched the survey lead, not sure what she was reporting: *a number, chiefly*. When the light went she made the entry five hours and ten minutes, capped the lens and went in.
+- On the first night she slept upright in her chair at the shelter's one table. She was awake while the voice from the stand was on the feed, and she looked at the feed and not at anyone.
+
+## Character Notes
+
+She has the figures, because she always has them. She had not needed to read the certificate since the fold.
+
+A day on Lentane takes a day and a quarter from her count, so the second morning's figure is a hundred and twelve and three quarters. She says the fraction.
+
+Standing in front of the carrier was dull and not hard, and she rather liked it: for ten minutes nobody could ask her anything.
+
+Of the order that her figure goes into the log every morning and nowhere else, the record has that she found she did not mind. *A figure was easier to carry when nobody had to be told it.*
+
+She watched the descent from the second seat and saw that the survey lead read the ground the whole way down, which from there looked like doing nothing. She noted that nothing in it had been hard.
+
+## What the Record Does Not Hold
+
+The record gives her no rank and no track. The party is the Survey Corps', and the record does not say which corps she is of. It holds no age for her, no home, no posting before the *Long Baseline*, and nothing of her life outside the vessel. The page carries no portrait.
+
+See also: [Hesper Nakagawa](/star-rangers/characters/nakagawa/), [Quillon](/star-rangers/characters/quillon/), [Ernesto Strozzi](/star-rangers/characters/ernesto-strozzi/), [Renske Maalouf](/star-rangers/characters/renske-maalouf/), [The Star Rangers Navigation Corps](/star-rangers/lore/star-rangers-navigation-corps/), [Ascent Javelins](/star-rangers/lore/ascent-javelins/).

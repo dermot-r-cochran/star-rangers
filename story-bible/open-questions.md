@@ -207,6 +207,24 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## The character pages that follow S21E01 — `intake-2026-12-17-s21-character-pages.md`, 17 December 2026 — DRAFTED by Fable on his *"Yes, start them"*; HELD: seven choices open, no passage shown to him yet, Opus's canon check owed
+
+Two new character pages, for Vesna Vantry and Quillon, and small revisions to `nakagawa.md`, `ernesto-strozzi.md` and `renske-maalouf.md`, drafted on his word of 17 December 2026, verbatim *"Yes, start them"*, answering "Shall I have Fable draft the character pages now?" (`origin: his`). The work is choice 5 (a) of the chapter's intake, and Quillon's standing is its choice 3 (a) (`origin: accepted`, his *"Yes, as recommended"*, #2909). Everything on the pages beyond the chapter is `origin: extension`. His word starts the work and approves no wording. The change is held until he has seen passages and ruled.
+
+**In brief.** Every page keeps to the first day on the ground. No later event of the season is stated or hinted, the people of the stand are not named, and no link points at either held page. No chapter is edited and no image is made. Three sentences of the published pages are changed because the chapter overtook them, each quoted before and after in the intake.
+
+Each choice is `origin: recommendation`, with (a) recommended.
+
+1. **Two phrases of his ruling on Quillon that the chapter does not print**, *"on the complement"* and *"gives no order"*. (a) Both on the page, as ruled. (b) *"gives no order"* only. (c) Neither. *Cost of (a):* a character page is the first published place for both, and *on the complement* is the phrase `commissioned-standing.md` uses of a system commissioned as a mind, so it leans on the question the page says is open.
+2. **The seed's private list of stars.** (a) Not on Quillon's page until a chapter shows it. (b) One sentence now.
+3. **Vantry's two seed traits in the record's own voice** (talk as hard work; drifting from her crew). (a) Neither is stated, and the page gives the chapter's own lines. (b) The first is stated in one sentence.
+4. **Strozzi's *"It also means slow"* on his page.** (a) Left off, since the chapter's intake names it as half of the held planet page's opening sentence. (b) Quoted.
+5. **On what terms Strozzi and Maalouf joined the party.** (a) Strozzi's page says the record does not say how his posting on Vellamar stood that year, and Maalouf's is silent. (b) Both say *seconded*, the treatment's word, which no chapter carries yet.
+6. **A sentence on `aravena.md` that the chapter makes untrue** (*"The record does not say where any of the four went"*). (a) Changed in this pull request on his word, before it merges. (b) Its own small change afterwards. (c) It stands, read as a sentence about the day the station was lifted.
+7. **Nakagawa's `role:` line and opening sentence**, which still describe the Fliade survey in the present tense. (a) Left as published. (b) The role gains the contact party and the sentence goes into the past tense.
+
+**Put to him plainly.** One line of the chapter may use *it* of Quillon (*"as it had for the whole passage"*), which the page reports and does not resolve. Strozzi's page carries no UCSD year, so the record does not say how 2842 stands to his years on Vellamar. The chapters the three published pages cite were not re-read. Vantry's page is owed a portrait and Quillon's a borrowed picture or card; neither was made or prompted.
+
 ## *Noondark*: which way on for the clip — `video-prompts.md`, entry AD, 17 December 2026 — RULED the same day, (a) (*"Set it in post"*, `origin: accepted`); made, and FILED the same day (*"Yes, file it"*); nothing open
 
 Four Grok takes were run on his *"Video clips as needed and as Grok Imagine quota allows for"* (16 December 2026) and none passes. Nothing is filed. (a) Set the fall of light in post over the start frame (recommended): the fall, the ground shadows, the prints and the sound can then meet their judging lines, though the stones' left faces stay lit unless the frame is relit first. (b) Take 1 with its sound replaced by a plain wind and its smeared prints accepted as a named fault. (c) Shelve the clip and offer the start frame as the page's picture, since the page has none.
