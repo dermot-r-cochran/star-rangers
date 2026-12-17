@@ -7230,3 +7230,270 @@ Prompt of record: `images.md` § 128, unchanged.
 - **Tool:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only maud-okoro --variations 4`; take 3 of four, at Dermot's *"Yes, use take 3"*. Verdicts in `images.md` § 128.
 - **Retouch:** none.
 - **Finish:** `import-image.ps1 -MaxEdge 1200 -Provenance generated`, strength 1.
+
+## 2026-12-16 — Season 17, all eight chapter pictures (Opus, desktop)
+
+Prompts of record: `images.md` § 129. Verdicts are there.
+
+- **Round 1:** Gemini `gemini-3.1-flash-image`, 2K, 16:9, via `node scripts/image-prompts.js --generate --only <name> --variations 4`, references as each entry lists. `s17e01c01.jpg` (take 1) and `s17e05c01.jpg` (take 4) were filed as generated.
+- **Edits:** the same model via `node scripts/image-edit.js --provenance generated`, prompts below.
+- **Finish:** `import-image.ps1 -MaxEdge 1600 -Provenance generated`, strength 1, all eight.
+- **Pick:** Dermot, *"Yes, publish all eight"*.
+
+### chapters/s17e02c01.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 3; take 1 of three.
+
+> Edit this photograph. Change only the book the woman is holding, and her hands on it. She has turned the open book right round, outward, away from herself, so that its open pages face the machine across the room and not her. From where the camera stands, behind her, only the outside of the book is seen: the plain dark cloth of its front and back covers spread open side by side with the rounded spine between them, held up upright in front of her chest, one hand at each lower corner. A thin pale line of page edges may show along the top of the covers; no page surface is visible anywhere, and there is nothing on the cover, no title and no mark. The book is large and flat, the size of a ledger. Keep everything else exactly as it is: the woman seen from behind, her pinned fair-grey hair, the dark slate-blue tunic, the young man, the machine, its upright post with the dark slot, the metal cylinder, the pale line on the floor, the room, the light and the grain. No text anywhere.
+
+### chapters/s17e03c01.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 2; take 1 of three.
+
+> Edit this photograph. Keep the raven exactly as she is, and keep the green door, the sand-coloured walls, the two people, the rail and the light. Change three things. First, the worn place on the green door, at the left beside the chain: make it a real worn patch, a hand's length high and narrow, where years of hands have rubbed the paint thin right at the door's left edge beside the chain, with soft uneven edges and a little of the pale surface underneath showing; not a round sprayed blot and not in the middle of the door. Second, the long loop of dull metal hand chain hangs down at the left side of the green door from the top of the door frame nearly to the deck, plain small links. Third, the neighbouring workshop to the right: remove the hinged doors, their handles and everything inside; in its place is one wide, flat, one-piece door of plain matte sand colour the same size and shape as the green one, closed, in the same rounded frame, with no chain and no handle. Remove the second chain and the pale badge on the woman's tunic. Under the woman's hand is the low push bar of a plain flat grey hand carrier. Real photograph, fine grain. No text, signs, labels or handles anywhere.
+
+### chapters/s17e04c01.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 3; take 1 of two.
+
+> Edit this photograph. Change only the papers on the table. The single pale sheet beside the dark case is blank heavy paper with one thin straight ruled line down its middle and nothing else: remove every trace of small printed lettering from its corners. The two small stacks of paper further along the table are plain and blank on top: remove every mark from them. Keep everything else exactly as it is: the woman seen from behind, her hand flat on the dark case, the man at the far end, the table, the window, the room, the light and the grain. No text, letters or marks anywhere.
+
+### chapters/s17e06c01.jpg — filed 16 December 2026
+
+- **Type:** generation with two references, `s17e01c01.jpg` and `characters/nazira-kadowaki.jpg`, take 4 of four; then one edit of it, take 1 of two.
+
+> Documentary photograph, 16:9 landscape, available light, a new closer viewpoint of the machine and the woman in the reference images. The first reference image shows a dock cargo-loader, a low rounded slab of matte mid-grey composite on four round pads with two flat arms folded on its back and one plain upright grey post with a narrow dark slot, standing in a plain grey room. The second reference image shows the woman: keep exactly her face, her hair in a low knot, her age and her long dark grey band-collared jacket; take nothing else from it.
+>
+> The picture: the camera is close, at kneeling eye height, looking along the machine from its front left corner. The short front end of the machine's body faces us in the left and centre of the frame, large, its smooth rounded outline whole and unbroken. In the middle of that front end there is one neat rectangular opening, about the size of an open book, with clean square edges, where a small flat panel has been removed; the panel, the same size as the opening, lies flat on the floor beside it. Nothing sticks out of the machine and nothing hangs out. Inside the opening, in shadow, close behind the edge, is one plain smooth solid grey block filling most of it, held by a slim plain metal frame. The woman kneels on one knee at the right of the opening, in three-quarter profile, large in the frame, her face clear and sharp. Her right hand reaches just inside the opening and holds a thin plain grey plate, the width of her palm, flat against the face of the block; one thin grey lead runs from the plate back over her wrist to a pocket of her jacket. Her left hand rests on her own knee. Her eyes are on the plate. Her face is composed, exact and patient. Above, the upright post of the machine rises out of the top of its body, its narrow dark slot turned toward her. The grey room behind is plain and soft: a smooth wall, part of a broad square pillar.
+>
+> Soft even grey working light with no visible source, normal exposure. Photographed, not rendered: real skin, real cloth with a weave, small honest marks of wear on the composite, fine grain, muted natural colour. Negative: a briefcase, a tool case, a latched plastic case, an open suitcase, a second panel, a drawer pulled out, machinery spilling out, cables hanging, hoses, pipes, circuit boards, glowing parts, screens, a keyboard, tools, gloves, a metal cylinder, a second person, a doctor, a car, wheels, text, numbers, labels.
+
+Then:
+
+> Edit this photograph. Change only the woman's right hand and the thin grey plate in it, and clean two small marks. Her right hand reaches just inside the square opening and holds the thin grey plate, the width of her palm, pressed flat and fully against the upright front face of the grey block inside the opening, her fingers spread lightly on the back of the plate, so that the plate lies parallel to the block and touches it all over. The thin lead runs from the plate back over her wrist. Remove any small lettering or marks on the machine. Keep everything else exactly as it is: her face, eyes on the plate, hair, jacket, her left hand, the machine, its upright post with the dark slot, the panel beside the opening, the room, the light and the grain. No text anywhere.
+
+### chapters/s17e07c01.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 4; take 3 of three.
+
+> Edit this photograph. Change only the two black clamp blocks that stand against the two ends of the grey machine. They have just let go of it and drawn back: move each of them outward along the floor, away from the machine, so that there is a clear wide gap of empty lit floor, about half a metre, between each black block and the machine's body, and nothing touches the machine at either end. Join the two blocks by one low flat dark matte rail set into the floor beneath the machine, so that they read as the two halves of one open cradle. Keep the machine itself exactly where it is and as it is, standing on its four round pads, with its folded arms, its upright post with the dark slot and its one white lamp. Keep the metal cylinder, the pale line on the floor, the grey room, the raised door, the bright terracotta and sea-green hall beyond, the light and the grain exactly as they are. Remove any bright light panels from the hall's roof, leaving plain roof. Nobody in the picture. No text.
+
+### chapters/s17e07c02.jpg — filed 16 December 2026
+
+- **Type:** edit of round 1, take 1, take 2 of four, with a machine reference (take 3 of three) generated first from `s17e01c01.jpg`; the reference is not filed.
+
+> Photograph of this same machine alone, full side view, on a plain pale grey floor against a plain pale grey wall, soft even light. Keep exactly its form: the low rounded slab of matte mid-grey composite about waist high, the four broad round flat pads on short thick struts, the one plain upright grey post with a narrow dark slot, the one small white lamp, the two flat arms with pale worn pads. Changes: the two black clamp blocks are gone, and so are the man, the stool and the metal cylinder. The two flat arms have swung over and reach straight out level in front of the machine's left end, side by side, low, like the two tines of a lifting fork, and on them, resting squarely on top of both arms and wholly in front of the machine's left end, sits one plain box of smooth pale grey composite, about waist high, with softly rounded edges, one fine seam round it and one small round dull bronze seal. The box is carried clear of the floor by a hand's width. The machine's whole body is visible behind the box, with all four pads on the floor and empty space around it. No wheels, no cradle, no blocks, no people, no text.
+
+Then:
+
+> Edit the first photograph, using the second as the reference for the machine. In the first photograph remove the grey machine, the two black clamp blocks at its ends and the pale box floating at its right. In their place, in the middle and right of the frame, put the machine from the second photograph, exactly in its form: a low rounded slab of matte mid-grey composite on four broad round flat pads, one plain upright grey post with a narrow dark slot facing left, one small white lamp, and two flat arms reaching straight out level in front of its left end like the tines of a lifting fork, with one squared pale grey box with a single seam and a small dull bronze seal resting squarely on them, carried just clear of the floor. The machine is walking toward the left, after the man, carrying the box in front of it; one of its pads is just lifted from the floor. It is at the same scale as before, its body about as high as the man's belt, and lit by the hall's own light, with a soft shadow under it. There is a clear gap of three paces of empty floor between the man and the box. Keep the man in the rust-coloured work clothes walking ahead with his back to us, the woman in teal writing at her bench by the dark measuring bed in the distance, the row of pale crates along the wall, the terracotta floor, the sea-green walls and ribs, and the viewpoint. On the measuring bed there is one thick coil spring of bright steel; nothing is lying on the bed. The light in the hall is a little lowered, as at the end of a shift, soft and even, with plain roof and no bright light panels. No black blocks, no cradle, no wheels, no text. Real photograph, fine grain, muted natural colour.
+
+## 2026-12-16 — Vitality: Sorcha and Lorien to be re-made (Opus, cloud; generation owed on the desktop)
+
+Dermot was asked whether the human portraits look healthy enough for the 29th century. A contact-sheet review of the 115 human portraits with finished pictures found most passing *Age reads healthy*, and two that read worn rather than healthy: `sorcha.jpg` (slumped, tired eyes) and `lorien-the-wanderer.jpg` (leathery, deeply lined). Fergus Aonghas, Breanainn Ó Sé and Cormac Dubhghlas were named as weathered but not failing, and are not re-made. His word, verbatim: *"Re-make Sorcha and Lorien, and add the vitality line"* (now *Vitality reads at every age* in `images.md`).
+
+Both are **edits of the filed frame** on the 30 November method, changing only the person, so the settings stay as they were won: `node scripts/image-edit.js --prompt <file> --out image-out/<name> src/images/characters/<name>.jpg`, two takes, then `import-image.ps1 -MaxEdge 1200 -Finish 1 -Provenance generated` (the filed frames are generated, not his photographs). If round 1 leaves the face almost unchanged, as it did on 30 November, run round 2 with its extra paragraph appended. Update each page's `image_alt` from the filed frame if what it shows changes.
+
+### sorcha.jpg — edit
+
+```
+Edit this photograph. Change only the woman; keep everything else exactly as it is: the stone room and its walls, the blanketed figure and the heavy wool blanket, the candlelight and its direction, the framing, the camera position, the grain and the colour.
+
+She is a healer in a century where people stay healthy, fit and full of energy long into later life. Keep her identity: the same face shape, the same long silver-fair hair tied back, the same undyed homespun clothes, the same worn leather satchel at her hip, the same hand resting flat on the blanket, her eyes on the patient and not on the viewer. Change how she reads: a strong, healthy woman absorbed in careful work, not an exhausted one. Her back is straighter and her shoulders square, kneeling upright and close rather than slumped over the bed. Her face keeps the lines of a lived, weathered face, but with good warm colour in the skin, firm cheeks, a strong neck, clear bright eyes with no bags or shadows under them, and steady, capable hands. Her expression is calm, intent and listening; whatever the work costs her shows only in how completely she attends, never as tiredness.
+
+Not frail, not gaunt, not thin, no slump, no stoop, no hollow cheeks, no sunken or red-rimmed eyes, no drawn, grey, exhausted or sad look. Not young either. Photographed, not rendered: real skin with pores and fine lines, real wool; no airbrushing, no smoothing, no make-up, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face and posture almost unchanged, so change them decisively. Raise her head and straighten her back so she kneels upright; redraw her face as a healthy face with good colour and firm skin, far fewer deep lines, no shadows under the eyes and no downturn of tiredness at the mouth. Keep the silver-fair hair, the face shape and her quiet, intent expression.
+```
+
+### lorien-the-wanderer.jpg — edit
+
+```
+Edit this photograph. Change only the woman; keep everything else exactly as it is: the compact ship's cabin, the flush locker doors, the small viewport onto stars, the light, the framing, the camera position, the grain and the colour.
+
+She is a long-range freelance captain in a century where people stay healthy, fit and full of energy long into later life. Keep her identity: the same face shape and features, the same short greying hair, the same worn brown leather flight jacket and the top under it, the same stance and her level, self-reliant look. Change how her skin and health read: weathered by years of travel but in vigorous good health, not hard-worn. Keep a few lines at the eyes and the forehead, but remove the deep creases and the leathery texture; give her skin good colour and an even, healthy tone, firm cheeks and a firm jaw, clear bright eyes, and the upright, energetic bearing of someone fit enough to fly alone for months.
+
+Not leathery, not deeply creased, not gaunt, not drawn, no hollow cheeks, no tired eyes, no sunburn or weather damage. Not young either: she is plainly a woman of middle years with greying hair. Photographed, not rendered: real skin with pores and fine lines, real leather; no airbrushing, no smoothing, no make-up, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face almost unchanged, so change it decisively. Redraw her face as the face of a fit, healthy woman of about fifty: smooth out the deep creases across the forehead and cheeks, keep only fine lines at the eyes, give the skin a warm, healthy, even colour. Keep the greying hair, the face shape and her level expression.
+```
+
+## 2026-12-16 — Vitality, three more: Cormac, Fergus and Bréanainn to be re-made (Opus, cloud; generation owed on the desktop)
+
+A full-resolution check of the three portraits named earlier the same day as weathered but not failing. Under *Vitality reads at every age* all three fail: `cormac-dubhghlas.jpg` reads gaunt (hollow cheeks, sunken temples), `fergus-aonghas.jpg` reads hard-living (puffy under the eyes, flushed nose and cheeks), and `breanainn-o-se.jpg` reads run-down (blotchy red cheeks and nose, heavy bags). His word, verbatim: *"Yes, add all three to the issue"*.
+
+The method is the same as the section above: an edit of the filed frame, two takes each, round 2 only if round 1 barely moves the face, filed with `import-image.ps1 -MaxEdge 1200 -Finish 1 -Provenance generated`.
+
+### cormac-dubhghlas.jpg — edit
+
+```
+Edit this photograph. Change only the man's face and neck; keep everything else exactly as it is: the crop rows, the stone longhouse and its conduits, the fence posts, the small drone in the air, the misty hills and the sky, his charcoal-green coat and moss-and-brown tartan scarf, his stance and where he looks, the light, the framing, the camera position, the grain and the colour.
+
+He is a farmer and clan head in his early sixties, in a century where people stay healthy, fit and full of energy long into later life, and his clan grows the food for a whole world. Keep his identity: the same face shape, the same short grey hair, the same grey beard, the same calm, patient expression looking out over the field. Change how his health reads: a well-fed, solid, healthy man, not a gaunt one. Fill out his cheeks and temples so there are no hollows, soften the sharp cheekbones, give his skin good warm colour and an even tone, firm the neck, and make his eyes clear and bright. Keep the lines of a weathered outdoor face at the eyes and forehead.
+
+Not gaunt, not thin, not hollow-cheeked, no sunken temples, no sinewy neck, no tired or drawn look. Not young either. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively. Redraw his face as the face of a strong, well-fed man of sixty: fuller cheeks and temples with no hollows at all, a broader jaw under the beard, healthy colour. Keep the grey hair, the grey beard and his quiet expression.
+```
+
+### fergus-aonghas.jpg — edit
+
+```
+Edit this photograph. Change only the man's face; keep everything else exactly as it is: the granite rock, the composite-lined mine portal, the grey tracked hauler, the late sun, his slate-grey work coat and dark-red and grey tartan scarf, his folded arms, his broad solid build, the framing, the camera position, the grain and the colour.
+
+He is a miner and clan head in his fifties, in a century where people stay healthy, fit and full of energy, and his work is hard on the body. Keep his identity: the same broad face, the same close-cropped greying hair, the same short greying beard, the same level, formidable expression. Change how his health reads: a tough, vigorous, healthy man, not a hard-living one. Remove the puffiness and bags under his eyes, take the flush out of his nose and cheeks and give his skin an even, healthy weathered colour, and make his eyes clear and bright. Keep his weight, his strength and the lines of an outdoor face.
+
+No puffy eyes, no bags, no red or flushed nose, no flushed or blotchy cheeks, no broken veins, no bloated look, no tired look. Not thin and not young. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively. Redraw the skin around his eyes as firm with no swelling, and give his nose and cheeks the same even, healthy outdoor colour as his forehead. Keep his build, his beard and his level look.
+```
+
+### breanainn-o-se.jpg — edit
+
+```
+Edit this photograph. Change only the man's face; keep everything else exactly as it is: the stone sea wall, the dark rocks, the low dock with its few lights, the calm water and the pale dusk sky, his long dark coat and scarf, his hands in his pockets, the way he looks out to the side, the framing, the camera position, the grain and the colour.
+
+He is a chaplain in his late fifties, in a century where people stay healthy, fit and full of energy long into later life. Keep his identity: the same broad face, the same heavy brows, the same cropped grey hair and short grey beard, the same steady, thoughtful expression. Change how his health reads: weathered by sea wind but in good health. Take away the blotchy red patches on his cheeks and nose and give his skin an even, healthy colour; remove the heavy bags under his eyes; make his eyes clear. Keep the lines of a lived face.
+
+No blotchy or red patches, no broken veins, no red nose, no heavy bags under the eyes, no drawn or tired look. Not young either. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively. Even out the colour across his whole face so the cheeks and nose match the forehead, and firm the skin under his eyes. Keep his grey hair, beard, brows and expression.
+```
+
+## 2026-12-16 — Vitality, the full check: seven more to be re-made (Opus, cloud; generation owed on the desktop)
+
+The remaining 104 human portraits with finished pictures were checked against *Vitality reads at every age*, from face crops and closer looks. Three failed clearly (Odile Ferrant, blotchy red; Petra Solano, thin and drawn; Wendell Albercombe, run-down), three were borderline (Sen, wan; Brother Fintan, thin; Mireille Achterberg, heavy-lidded), and Bram Tollick, lean and drawn, turned on whether the line reaches the Five Islands. His word, verbatim: *"Add all six, and re-make Bram too"* (the Five Islands ruling is in `images.md`). About twenty portraits show a figure too small or turned away for health to read, and were passed.
+
+The method is the same as the sections above: an edit of the filed frame changing only the face (and, for Fintan and Bram, the build), two takes each, round 2 only if round 1 barely moves it, filed with `import-image.ps1 -MaxEdge 1200 -Finish 1 -Provenance generated`.
+
+### odile-ferrant.jpg — edit
+
+```
+Edit this photograph. Change only the woman's face; keep everything else exactly as it is: the frozen tundra, the pale sky, the instrument post, the light, the framing, the camera position, the grain and the colour.
+
+This is a woman in her thirties, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep her identity: the same face shape and features, the short dark hair, the deep olive field shell with its small pale collar tab and chest plate, the pack on her back, her hand reaching into the tall pale grey instrument post. She works outdoors on a cold, windy world. Take away the blotchy bright red patches on her cheeks, nose and jaw and give her face an even, healthy colour, a little warm from the wind and no more; make her eyes clear.
+
+No red or blotchy patches, no raw or chapped skin, no broken veins, no tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### petra-solano.jpg — edit
+
+```
+Edit this photograph. Change only the woman's face; keep everything else exactly as it is: the coved ochre-grey chamber, the delegates behind her, the long low window onto rust-red ground, the light, the framing, the camera position, the grain and the colour.
+
+This is a woman of middle years, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep her identity: the same face shape and features, the grey hair drawn back, the dark band-collared jacket, her seat in the row of pale moulded gallery seats, her folded hands, her attention on the floor of the chamber off to one side. Fill out her cheeks so there are no hollows, firm her jaw and neck, give her skin good warm colour, make her eyes clear and alert, and let her sit tall with square shoulders. She stays composed and grave.
+
+Not thin, not gaunt, no hollow cheeks, no sinewy neck, no drawn or tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### wendell-albercombe.jpg — edit
+
+```
+Edit this photograph. Change only the man's face; keep everything else exactly as it is: the clean habitat bureau, the terraces through the windows, the plainmark panel on the wall, the light, the framing, the camera position, the grain and the colour.
+
+This is a middle-aged man, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep his identity: the same face shape and features, the plain brown jacket over the open blue shirt, his place in the rounded doorway, his sceptical, unimpressed expression. He is a grumbler by temperament, not unwell. Remove the bags and shadows under his eyes, firm the skin of his face, give it good colour, and make his eyes clear. Keep his rumpled hair and his world-weary, sceptical look, which is his manner and not his health.
+
+No bags or dark shadows under the eyes, no sallow or grey skin, no puffiness, no hungover or run-down look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### sen.jpg — edit
+
+```
+Edit this photograph. Change only the archivist's face; keep everything else exactly as it is: the warm, quiet room of the Survey Archive, the mug, the rust-coloured scarf over the chair, the light, the framing, the camera position, the grain and the colour.
+
+This is a senior archivist in their forties, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep their identity: the same face shape and features, the grey hair, the deep olive Survey Corps field shell with its small collar tab, their seat at the clear desk, the hand flat on the closed volume, their lowered, attentive gaze. Give their face good warm colour and firm skin, clear eyes with no shadows under them, and a straight, settled posture; still and attentive, never tired.
+
+Not wan, not pale, not drawn, no shadows under the eyes, no slump, no tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left their face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### brother-fintan.jpg — edit
+
+```
+Edit this photograph. Change only the man's face and build; keep everything else exactly as it is: the whitewashed stone hive-yard, the pale hives and the bees, the green hills in mist and the small point of light in the sky, the light, the framing, the camera position, the grain and the colour.
+
+This is a retired officer past seventy, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep his identity: the same face shape and features, the white hair and short white beard, the dark wool jumper, his hand flat on the top of the nearest hive, his head inclined toward it, his kind, absorbed expression. Make him a strong, fit man of about seventy rather than a thin one: a fuller face with firm cheeks, a strong neck, broader shoulders under the jumper, good outdoor colour in the skin and clear bright eyes. Keep the lines at his eyes and forehead and his white hair and beard.
+
+Not thin, not frail, not gaunt, no hollow cheeks, no sinewy neck, no stoop, no papery skin. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### mireille-achterberg.jpg — edit
+
+```
+Edit this photograph. Change only the woman's face; keep everything else exactly as it is: the plain windowless pale room and the table, the light, the framing, the camera position, the grain and the colour.
+
+This is a woman in her late fifties, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep her identity: the same face shape and features, the short grey hair, the dark grey jacket over the pale top, her hands resting beside the small cream device, her eyes lowered to the table. Lift her eyelids a little so her eyes read clear and alert rather than heavy, take away the shadows under them, give her skin good colour and firm cheeks, and let her sit upright. She stays composed, not sad.
+
+No heavy lids, no shadows or bags under the eyes, no drawn, sad or tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left her face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
+
+### bram-tollick.jpg — edit
+
+```
+Edit this photograph. Change only the man's face and build; keep everything else exactly as it is: the tall oak door, the stone keep, the dim hall, the grey daylight from the slit window, the light, the framing, the camera position, the grain and the colour.
+
+This is a man of about thirty-five, in a century where people are well fed, cared for by good medicine and stay healthy, fit and full of energy. Keep his identity: the same face shape and features, the untidy dark hair, the plain undyed wool tunic and leather belt, his hands pushing the heavy timber bar through the black iron brackets, his look away along the hall. Make him a strong, well-fed, healthy man rather than a lean, drawn one: fuller cheeks with no hollows, a firmer jaw, broader shoulders and arms that plainly have the strength to move the bar, good colour in the skin and clear eyes.
+
+Not lean, not gaunt, not drawn, no hollow cheeks, no sinewy neck, no tired look. Not young either. Not glamorous: no make-up, no styling. Photographed, not rendered: real skin with pores and fine lines; no airbrushing, no smoothing, no plastic sheen, no glamour lighting. No readable text anywhere.
+```
+
+Round 2, if needed, appends:
+
+```
+The first attempt left his face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
+```
