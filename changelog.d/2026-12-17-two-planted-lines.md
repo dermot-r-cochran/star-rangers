@@ -1,0 +1,3 @@
+### Changed
+
+- **Two rescues are now prepared for earlier** (2026-12-17, Opus; `origin: accepted`, Dermot's *"Yes, add both"*, with a third plant, the clear edge of the band in S03E02C01, offered as optional and held). *The Forty-Second Discrepancy* (S01E01C02) gains three short sentences in Rook-7's log on the inspection port that maintenance lists as decorative, which Dr. Vale uses in *Sightline Window* (S01E02C04). *A Fraction of a Second* (S05E06C02) gains two sentences in which Shepherd lays the readings down in her own ship's record, which is what Tobble builds from in S05E06C03. Nothing that stood is altered.
