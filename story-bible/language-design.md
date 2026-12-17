@@ -897,11 +897,10 @@ outline is rewritten here.
   And the stand's own count has to be recognisable as a count from outside.
   How the stand voices a number is not established, so E02's draft must
   settle what was heard without printing it.
-  *Note, 17 December 2026 (Fable; `origin: recommendation`, held).*
-  S21E02C01 is drafted and not ruled (`intake-2026-12-17-s21e02.md`). It
-  proposes twelve seconds for this stand's measure, a count heard as a
+  *Note, 17 December 2026 (Fable; ruled the same day, #2912, `origin: accepted`).*
+  S21E02C01 (`intake-2026-12-17-s21e02.md`) sets twelve seconds for this stand's measure, a count heard as a
   stepped tally of one sound, and one night outside for two of the party.
-  It also finds that sound takes about 10.75 seconds to cross the gap at
+  It also finds that sound takes about 11 seconds to cross the gap at
   night, so that point 5 of *What a listener must do* cannot be met from
   the camp as the stand would hear it, and a count is given back whole.
 - **E03.** *"One answers the camp's counts at once."* It holds: the camp's
