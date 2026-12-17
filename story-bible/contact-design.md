@@ -930,6 +930,17 @@ on the damp and on the rest of the air, which are not established).
   a way as fact. The three heads give a bearing and no distance, so a time
   measured at the heads does not say where a voice stood
   (`intake-2026-12-17-s21e03.md`, *The three things Episode 2 left owed*).
+- *Note, 17 December 2026 (Fable; ruled the same day, #2919:
+  `intake-2026-12-17-s21e04.md`).* **One length is not free of the
+  crossing.** 0.36 s each way is 0.71 s there and back, so across one length
+  an answer begun after twelve seconds is heard at 12.7 s, at the post and
+  at the camp's heads alike, and twelve is worked. Only at thirty metres
+  (0.18 s) was twelve measured with nothing to take out. **The one kept
+  sound ever played** (S21E04C01, ground day 33) is played from the shelter
+  door on the shelter's own feed at about 70 dB at one metre, so that it
+  reaches the way's end, 30 m off, at the 40 dB at which a voice crosses one
+  length. By this table's rule it is 37 dB at 45 m, 11 dB at 750 m and under
+  nothing at the stand's break. All the levels are assumed, as above.
 
 ### The marked way (proposed; the spacing derived from the body)
 
@@ -985,6 +996,19 @@ on the damp and on the rest of the air, which are not established).
   feels it. To the Ossiri that is their ground moved unshown, by someone who
   did not mean it. After E04 the party walks **two pole-gaps, 6 m, off the
   line** (proposed as Nakagawa's order).
+  *Note, 17 December 2026 (Fable; ruled the same day, #2919:
+  `intake-2026-12-17-s21e04.md`).* S21E04C01 has it as drafted: a hand on
+  one of a pole's three cords at the 108th pole from the shelter end, on
+  ground day 29, and the six-metre order the next morning, with no load
+  carried on the side toward the line. **One sentence above is loose.** *"A
+  step made with Earth's push stays in the air about a third longer"* is
+  true for the same rise, √(9.807 / 5.84) = 1.30. For the same speed at
+  leaving the ground it is 9.807 / 5.84 = 1.68, two thirds longer. The
+  chapter uses neither figure: her foot slides because grip is a share of
+  weight, which is six tenths, and a load's momentum is its mass, which is
+  whole. **And one drafted detail was removed against the body's own
+  figures:** a second turn of the line round the pole, which one turn of
+  0.91 m in a line of 1.35 m does not leave.
 
 ### The forward post (proposed)
 
@@ -1007,6 +1031,17 @@ on the damp and on the rest of the air, which are not established).
   forward in the morning after a welcome was answered, and stands there until
   the next. It is struck whole in E07C02. Its last place, on the intake's
   calendar, is 1,680 m from the fire-rock.
+  *Note, 17 December 2026 (Fable; ruled the same day, #2919:
+  `intake-2026-12-17-s21e04.md`, choices 1 and 2).* **The published chapter
+  carries it the same day,** after the count is answered and the caller has
+  gone back one length (S21E03C01, ground day 22), and S21E04C01 follows
+  that on days 23, 26, 27, 30 and 33. *"In the morning after"*, above, is
+  left as written and is not what the chapters do. The chapter's word for a
+  stage is *a length*. **Where the ten minutes of an announcement are
+  stood,** as drafted there: at the camp, two paces clear of the shelter
+  wall at the corner toward the line, and no nearer the line; at the cradle
+  and the plant, forty paces out in front of the thing, as before; and for
+  the post's own move, on the post's mark.
 
 ### What crosses
 

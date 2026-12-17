@@ -918,6 +918,16 @@ outline is rewritten here.
   word of theirs is coined, and no pronoun is used of either.
 - **E04.** Nothing here touches it. The recorded cry is the last recorded
   sound played.
+  *Note, 17 December 2026 (Fable; ruled the same day, #2919:
+  `intake-2026-12-17-s21e04.md`).* In S21E04C01 the cry is played once, on
+  ground day 33, from the shelter door on the shelter's own feed, on
+  Nakagawa's leave, and Nakagawa's order of ground day 34 is that no kept
+  sound, of the stand's or of the party's, is played toward the line or the
+  stand again by any means. Strozzi's rendering is at a low band: *take
+  hold*, made to nobody in particular, and *not the party's to use*. No
+  sound of theirs is described beyond its length, 2.8 seconds, and that it
+  has no silence in it. Vantry's voiced tally across one length is heard
+  back at 12.7 seconds, of which 0.7 is the length there and back.
 - **E05.** *"The party has answered nine."* It holds. Each answer was a
   person standing on the post's mark for the measure and a voiced tally.
 - **E06.** *"Leaving, a count of nights, its stance said aloud, its hold
