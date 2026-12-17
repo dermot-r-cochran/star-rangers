@@ -1,3 +1,0 @@
-### Fixed
-
-- **Weekly unit review of young.fianilchruinne.com, mechanical fixes** (`src/threads/young-star-rangers/index.md`, `src/tiers/index.md`, `src/official/index.md`, `lib/editions.js`, `test/storyline-threads.test.js`; 2026-12-17, Opus). The Young Star Rangers thread page no longer says Season 9 shares its year with Season 1, nor promises a cadet; it uses the Season 9 index's line, corrected at Dermot's direction on 27 September. The tiers page counts twelve threads and names all of them, gives Tissadelle Shepherd's Arc six seasons, and a test now pins the count and the names. The Official Editions page lists the four fian-ilchruinne aliases registered on 4 December. A code comment that said the Deputy did not exist yet is corrected.

@@ -1,3 +1,0 @@
-### Added
-
-- **Ruling recorded: the Krenyi are nothing like the Replicants** (2026-12-17; `story-bible/intake-2026-12-17-krenyi-not-replicants.md`). His words are `origin: his`: the Krenyi are *"most definitely not anything like the Replicants from Blade Runner"*, and the nearest equivalent is the *"discontinued Cyber Revenants"*. Read as `origin: extension`: *discontinued* is the published foreclosure of new revenant cases; Krenyi image prompts and prose carry no Replicant cues; the film is named only in the Journal. One sentence added to `CLAUDE.md`. Nothing under `src/` changes, and nothing is open.

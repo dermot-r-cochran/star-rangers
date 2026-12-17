@@ -1,3 +1,0 @@
-### Added
-
-- **A clip for *Noondark* is written and run, and not filed** (`story-bible/video-prompts.md`, clip AD; 2026-12-17, Opus, under Dermot's *"Video clips as needed and as Grok Imagine quota allows for"*). It films the land as the last sunlight goes at noon. The sun and the Lamp stay above the frame, because the page puts the settlement almost directly beneath the Lamp. Four takes were made from a new start frame and none passes: three grew the long shadows of a low sun, and the fourth smears the bootprints and has tones in its sound. The entry records the physics, the frames, the measurements and three ways on, which are Dermot's to choose between. Nothing on the site changes.
