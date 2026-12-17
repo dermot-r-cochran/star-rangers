@@ -273,6 +273,13 @@ Two new character pages, for Vesna Vantry and Quillon, and small revisions to `n
 
 **Put to him plainly.** Two things were settled on the brief's own terms and are his to overrule: Strozzi's *"It also means slow"* is left off his page, and Nakagawa's `role:` line and opening sentence, which still described the Fliade survey, were corrected on his answer. The new line on Strozzi's page is the last of his history, which implies that 2842 follows his years on Vellamar; no published page dates those years. One line of the chapter may use *it* of Quillon (*"as it had for the whole passage"*), which the page reports and does not resolve. Strozzi's page carries no UCSD year, so the record does not say how 2842 stands to his years on Vellamar. The chapters the three published pages cite were not re-read, and no other navigator's page was read through. Vantry's page is owed a portrait and Quillon's a borrowed picture or card; neither was made or prompted.
 
+## *The Still Hour*: whether the scene is pictured at all — `video-prompts.md`, entry AE, 17 December 2026 — OPEN
+
+Raised by the weekly clip check, on Opus. Clip AE would show the Ranger's hands leaving the table as the weight goes (S19E06C01). Nothing has been generated. No one at that table made a picture, and Calla Brede chose not to, so any picture of it is a reconstruction. It would also be the first picture to give her hands a colour and an age.
+
+- **(a) Picture it, as a reconstruction whose caption says so.** The runbook allows one, and the motion is the one thing a still of the scene cannot show. *Recommended, on that basis.*
+- **(b) Leave the hour unpictured.** The chapter keeps its words, and AE is struck.
+
 ## *Noondark*: which way on for the clip — `video-prompts.md`, entry AD, 17 December 2026 — RULED the same day, (a) (*"Set it in post"*, `origin: accepted`); made, and FILED the same day (*"Yes, file it"*); nothing open
 
 Four Grok takes were run on his *"Video clips as needed and as Grok Imagine quota allows for"* (16 December 2026) and none passes. Nothing is filed. (a) Set the fall of light in post over the start frame (recommended): the fall, the ground shadows, the prints and the sound can then meet their judging lines, though the stones' left faces stay lit unless the frame is relit first. (b) Take 1 with its sound replaced by a plain wind and its smeared prints accepted as a named fault. (c) Shelve the clip and offer the start frame as the page's picture, since the page has none.
