@@ -1,0 +1,3 @@
+### Changed
+
+- **Twelve character portraits re-made to look healthy at their own age** (`src/images/characters/`; 2026-12-17, Opus, issue #2900; Dermot's *"Yes, all twelve"*, choosing from the old frame beside two takes each). They are Sorcha, Lorien, Cormac, Fergus, Bréanainn, Odile Ferrant, Petra Solano, Wendell Albercombe, Sen, Brother Fintan, Mireille Achterberg and Bram Tollick. Each is an edit of the filed frame under *Vitality reads at every age* (`story-bible/images.md`): the same person, age and scene, without the worn, gaunt or blotchy look. Fergus changed only slightly. Three descriptions follow their pictures: Sorcha now has both hands on the blanket, Odile has a little wind colour instead of a reddened face, and Bram is no longer called lean.

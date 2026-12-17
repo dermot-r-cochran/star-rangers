@@ -7497,3 +7497,25 @@ Round 2, if needed, appends:
 ```
 The first attempt left his face almost unchanged, so change it decisively: redraw it as a plainly healthy face with good, even colour, firm skin and clear eyes, keeping the same features, hair and expression.
 ```
+
+## 2026-12-17 — Vitality: the twelve portraits re-made and filed (Opus, desktop)
+
+The run the three 16 December sections above owed (issue #2900). Each portrait is an edit of its filed frame by `scripts/image-edit.js` (`gemini-3.1-flash-image`, 2K, two takes a round, tagged `generated`), filed with `import-image.ps1 -MaxEdge 1200 -Finish 1 -Provenance generated`. Dermot saw a sheet of the old frame beside two takes for each person and chose the recommended one every time, verbatim *"Yes, all twelve"*. The verdict on each take is under its entry in `images.md`.
+
+- **Filed from round 1, prompts as written:** `sorcha` (take 1), `lorien-the-wanderer` (1), `cormac-dubhghlas` (1), `petra-solano` (2), `wendell-albercombe` (1), `mireille-achterberg` (1), `bram-tollick` (1).
+- **Filed from round 2, with the paragraph already written above:** `fergus-aonghas` (take 2), `breanainn-o-se` (2), `odile-ferrant` (1). Round 1 barely moved these three faces. Fergus is the weakest result: round 2 improved him only slightly, and a third round on the same prompt was not run.
+- **Filed from round 2, with a new paragraph:** `brother-fintan` (take 1) and `sen` (take 1). Round 1 had changed them too much rather than too little, so the paragraph written above was replaced.
+
+### brother-fintan.jpg — round 2 paragraph as run
+
+```
+The first attempt changed him too much: it bleached his hair, removed his shirt and made him a heavier, different man. Keep the man in this photograph recognisable: the same long face, the same nose, the same hair exactly as it is in colour, length and wave, the same beard, and the open pale shirt collar above the neck of the jumper. Change only this: fill out the hollow of his cheek a little, firm the neck, and give the skin a healthy outdoor colour. Trim and fit, not heavy.
+```
+
+### sen.jpg — round 2 paragraph as run
+
+```
+The first attempt opened their eyes into a stare. Keep the eyelids lowered as in this photograph: they are looking down at the closed volume under their hand, and the irises are only partly seen. Change only the health of the face: warm, even colour, firm skin, no shadows under the eyes, and the corners of the mouth at ease.
+```
+
+**What it taught.** When an edit goes too far, the second round names what must stay as it is in the photograph (the hair, the collar, the lids) instead of asking again for the change. A prompt that tells the generator the hair is white bleaches hair that photographs as grey.
