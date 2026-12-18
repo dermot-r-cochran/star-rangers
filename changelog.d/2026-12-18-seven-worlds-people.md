@@ -1,0 +1,3 @@
+### Added
+
+- **Story bible: a people of one root on seven worlds, designed as options** (2026-12-18, Fable; `story-bible/intake-2026-12-18-seven-worlds-people.md`). `origin: accepted` for the premise, Dermot's *"One root spread across seven worlds"*; `origin: extension` for the design. A new section in `species-design.md`, *Comitari (working name)*: the root carried by the people's own slow arks, a root world whose morning moves at a walking pace, three plans for the root body, seven worlds in a table, and what each world changed, kept or left to drift. Eight choices are open for him, the body first. Nothing under `src/` changes.

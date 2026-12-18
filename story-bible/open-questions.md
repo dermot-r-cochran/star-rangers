@@ -207,6 +207,23 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## One root, seven worlds (the Comitari, a working name) — `intake-2026-12-18-seven-worlds-people.md`, `species-design.md` (*Comitari (working name)*), 18 December 2026 — DESIGNED by Fable at his *"One root spread across seven worlds"*; OPEN: eight choices, the root body first
+
+His choice of 18 December 2026 (`origin: accepted`; the other alternatives he was offered were not relayed to the drafting session, and are owed to the intake): a non-human people of one ancestral stock on seven homeworlds. The design (`origin: extension`) is in the story bible only. Nothing is written to `src/`, and no image or prompt was made. In brief: the record refuses drifting seed, so the root was **carried**, by the people's own slow arks about sixty thousand years ago. The root world turns so slowly that its morning crosses the land at a walking pace, and the root stock walked with it. The seven worlds were chosen from home for their air, and differ in weight, light, pressure and day. Weight changed the build, the star the eye and hide, the air the trunk, and the hide's shading drifted. Two populations that look alike are not close kin. The one root is certain, and everything else the seven know of each other is late and partial. A people's designed body is his (`CLAUDE.md`, *Never without Dermot*), so the pull request waits.
+
+**The eight choices** (`origin: recommendation`; set out in full at the end of the section):
+
+1. **The root body.** A, the midline walker: a cross of four limbs, legs fore and hind on one line, arms on the flanks, steady in motion and at rest either propped or leaning on a partner; B, the flank walker; C, a six-limbed pacer. **Recommended: A.** Basis: derived from the endless walk, and it makes trust a fact of the stance. Reasoning only: the image study is owed (Opus).
+2. **How the dispersal happened.** (a) their own slow arks; (b) one system, seven grounds; (c) carried by another hand. **Recommended: (a).** Basis: the record's own ark history under another sun, with no new physics and a known origin. Its cost: a starfaring people sixty thousand years back, new to the record.
+3. **How long ago.** (a) about 60,000 years, one kind in seven builds; (b) about a million, seven kinds; (c) unsaid. **Recommended: (a).**
+4. **How they count themselves.** (a) one people on seven grounds, with no first ground; (b) seven kindred peoples; (c) left to differ by ground. **Recommended: (a), with (c) at the edges.**
+5. **Where they stand with the Federation, the Union and the Corps.** (a) long known, each ground deciding for itself; (b) newly met, told as a season; (c) left open. **Recommended: (a).** Basis: the Ossiri already hold the first-contact season.
+6. **The lineage line.** `cross-biosphere-taxonomy.md` heads a section *Never More Than One World*. (a) clarify, when a page needs it, that a lineage never leaves one biosphere, with humans as the standing case; (b) leave the page alone. **Recommended: (a).** The page is not edited here.
+7. **Names.** (a) *Comitari*, from Latin *comitari*, to go along with; (b) *Gradari*; (c) no name yet. **Recommended: (a).** One echo stated: *comitatus*, a war-band.
+8. **Smaller points, bundled:** the air and the two opposite masks; the seventh landing made from a colony; three digits on one world; the reversed shading on another; the *ahead, abreast, behind* marking; *the count is what has answered*. **Recommended: each as drafted.**
+
+**Owed:** the Opus check of the section's *Figures*; after his ruling, the image study, and notes in `ecology-design.md`, `mind-design.md` and `language-design.md`.
+
 ## The weekly unit review of young.fianilchruinne.com — #2910, 17 December 2026 — RULED the same day, his *"Sounds good"*; the new Seasons introduction MERGED 17 December 2026 at his *"Yes please"* (#2925)
 
 Six findings of the review were his. Each was put to him with its options and a recommendation, and he took the recommendations: *"Sounds good"* (`origin: accepted`).

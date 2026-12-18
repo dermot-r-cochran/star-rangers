@@ -6946,3 +6946,646 @@ a first portrait, from a prompt that is Opus's to write, which mends what the
 narrow pass left. And a line under question 1 of `language-design.md`, which
 the first *Where this goes* listed and which is still owed: it was not
 written with the world.
+
+## Comitari (working name) — one root, seven worlds, as options (18 December 2026, Fable, at Dermot's *"One root spread across seven worlds"*)
+
+**Status: proposed. Nothing below is ruled except the premise.** The premise
+is his choice of 18 December 2026, verbatim *"One root spread across seven
+worlds"* (`origin: accepted`), made when he was asked which origin a seed
+should take. The seed, as relayed to this session, was *"A non-human people
+with seven or twelve homeworlds"*. The other alternatives he was offered were
+not relayed, and the seed's own origin label is owed by the session that holds
+the exchange (`intake-2026-12-18-seven-worlds-people.md`). The working idea
+discussed with him that day is the frame for everything here: across planets
+the physics varies far more than it does across one Earth, so a trait under
+physics that the seven worlds share recurs on all seven, a trait under physics
+that differs is pulled seven ways, and the rest drifts by chance.
+
+`origin: extension` for everything else: it extends that choice under this
+file's own method (*The questions that actually decide a body*, the world
+first), the `people-body-design` loop and the seven questions of
+`language-design.md`. Drafted on Fable. Every point is marked **derived** (it
+follows from a page cited, or from real physics or biology applied to the
+proposal), **proposed** (a choice that fits, his to overrule) or **not
+established** (left open on purpose). A people's designed body is on the
+never-without-Dermot list (`CLAUDE.md`), so the root body is put to him as
+three options, and every other choice that is his is gathered at the end as a
+numbered list, each with a recommendation and its basis. Nothing is written to
+`src/`. No image was generated and no prompt is drafted: prompts are Opus's.
+No word is given in the people's own speech. Every name is a working name and
+is flagged where it appears. The figures were worked on Fable and are **not yet
+checked on Opus** (*Figures*, below).
+
+**Earth words.** *Morning*, *noon* and *night* are used of the root world as
+`cross-biosphere-taxonomy.md` uses *exoskeleton*: for a thing that does a
+similar job. *Spring*, *grass*, *herd* and *migration* are avoided, because
+each brings an Earth with it (this file, *The Earth smuggled in by a single
+word*). *Ark* is the record's own word for a sealed slow ship
+(`the-generation-ark-era.md`) and is used in that sense only.
+
+### What the choice, the rulings and the pages force (derived)
+
+- **Carried, never drifted.** *"No life in this record drifted between worlds
+  to seed them, and no two biospheres share a starting chemistry"*
+  (`what-the-record-refuses.md`, *Panspermia*). The refusal is of drifting
+  molecules. A people who took their own life with them in ships is a
+  different thing, and the record already holds one: humans, with *"Terran
+  crop stock"* and flocks that *"descend from Currach Fleet stock"* on
+  Aethelrock (`planets/aethelrock.md`). So one root on seven worlds is lawful
+  only if the root was **carried by hands**, and the section never lets it
+  read as a seeded galaxy.
+- **One chemistry on seven worlds, and it is theirs alone.** The seven share
+  one way of holding a boundary, running a metabolism and keeping a record
+  (`what-a-life-is-built-from.md`). That is the only chemistry in the record
+  found under more than one sun apart from Earth's own, and for the same
+  reason as Earth's: somebody brought it.
+- **Nothing eats across biospheres.** *"No life can prey on, or infect, a
+  life from another biosphere"* (same page). So no population could live on a
+  new world's own life. Each world carries a **web brought from the root**,
+  living beside whatever was there before, as Aethelrock's sward lives beside
+  its mosslike cover.
+- **One chemistry fixes what the seven worlds cannot differ in.** The solvent,
+  the band of temperature in which it stays liquid, and the gases the root
+  chemistry breathes are the same for all seven populations. Gravity, the
+  star's light, the pressure and thickness of the air, and the length of the
+  day and year are free to differ. That boundary is where *what all seven
+  share* is drawn, below.
+- **A lineage on more than one world.** `cross-biosphere-taxonomy.md` heads a
+  section *Lineages: Ancestry, and Never More Than One World*, and its
+  argument is about biospheres: *"within a single biosphere, common descent
+  is real"*. The human lineage already stands on many worlds by ark. So this
+  people is a **clarification** of that page and moves nothing: a lineage
+  never leaves one *biosphere*, and a carried biosphere can stand on several
+  worlds. It is put to him as choice 6, because the page's heading says
+  *world*.
+- **No world of the seven may sit in the human envelope, and no population
+  in Earth's.** *"No other people surveyed is natively compatible with
+  Earthlike gravity or atmosphere, on their own world or anyone else's"*
+  (`habitable-for-whom.md`), and Tír na nÓg is the only world naturally
+  compatible with unprotected human life (*A singular exception stays
+  singular*). Each world below states what it costs a human, and each
+  population what Earth air costs it.
+- **Not on the human frame, and not a second Krenyi.** The Krenyi are the
+  only other people on the human frame. They are also the people with no
+  homeworld, whose origin entry is *"empty on purpose"* (`krenyi.md`). This
+  people is the other end of that line and must not borrow from it: their
+  origin is **known, placed and dated**, nothing about it is withheld, and no
+  account of it involves Levrils, a maker or any shut mystery.
+- **Convergence stays the record's explanation of likeness.** *"Resemblance
+  is evidence of shared problems, not shared ancestry"* (`planets/trigrian.md`).
+  Here the rule turns inward. Two populations on two heavy worlds have come to
+  look alike, and they are not each other's nearest kin. The seven are the one
+  place where the record can show convergence and descent side by side in the
+  same people, with the descent known.
+- **No allegory, no hats.** A species must not summarise as *"they're
+  basically X"* for any human group, and one world must not mean one
+  temperament (this file, *Traps*). Two readings are close enough to name and
+  refuse: a human diaspora with a lost homeland, and seven human *races*.
+  *Traps*, below, says how each is shut.
+- **The present is peaceable.** No war is assumed of the dispersal, of the
+  sixty thousand years since, or of the reunion (`mind-design.md`, *War and
+  conflict are not universal*).
+- **It must look sapient**, with or without a face (his rule of 10 November
+  2026), and the pictures show no child, read age as healthy, and keep the
+  modesty bar and the tone rule (`CLAUDE.md`).
+
+### How the dispersal happened (choice 2; three options)
+
+**What any mechanism must supply** (derived). Hands to carry a whole web of
+life, not one species. Seven separate landings. And time enough afterwards,
+with little enough traffic between the worlds, for each world to work on the
+body.
+
+- **(a) Their own slow arks, about sixty thousand years ago. Recommended.**
+  The root world built sealed slow ships, as humans later did, and sent them
+  to the nearest stars whose air it could read from home. More were sent than
+  arrived. Seven landings took, six from the root and one from a colony
+  (*The seven worlds*, below). No faster channel existed for them then, so a
+  landing was the end of the traffic: a message took years each way and a
+  second ship took centuries. *Basis:* the record already holds this exact
+  history for humans and calls it survivable for *"the best-prepared and most
+  tight-knit crews"* (`the-generation-ark-era.md`), so it asks for no new
+  physics and no new kind of event. It also hands the people the record's own
+  ark sentence, turned round: the home system *"wrote all of them down as
+  lost"*, and here they were not. *Cost:* it puts a starfaring people sixty
+  thousand years before the present, which the record has not done before.
+  A search of `src/lore/`, `src/glossary/` and `src/story-engine/` on 18
+  December 2026 found no older starfaring people on a page and nothing that
+  bars one. It is not an elder race: they are
+  neither wiser nor fading, they lost the art and found it again, and nobody
+  in the present inherits anything from them.
+- **(b) One system, seven grounds.** All seven are worlds and moons of one
+  crowded system, reached by ordinary short-haul ships, and the isolation
+  afterwards is a long loss of spaceflight. *For it:* it needs only the
+  spacecraft of a people a century past its first rocket, and a season could
+  move among all seven in days. *Against it:* one star gives one light and
+  nearly one year, so two of the variables the idea rests on would not vary.
+  Seven living worlds round one star strains the physics. And isolation
+  between neighbours in plain sight of each other has to be held for sixty
+  thousand years by forgetting alone.
+- **(c) Carried by another hand.** Levrils, or an older people, moved the root
+  stock. **Not recommended, and not Fable's to propose:** it is the first
+  account of the Krenyi origin (*"lost and then rescued by Levrils"*,
+  `krenyi.md`) given to a second people, it brings a precursor people into a
+  record that has none, and it turns a known origin into a mystery. It is
+  listed so that the refusal is on file.
+
+**Why not shaped on purpose** (derived). A people could fit itself to a world
+by changing its own heredity in a few centuries. That would make the seven
+bodies designs, and the idea he chose rests on chance and physics. Every
+polity in the record also keeps the strictest rules for a change that breeds
+(`heritable-modification-protocols.md`). Whether the ark builders changed
+anything in themselves is **not established**, and the design does not need
+it.
+
+**How long, and how fast** (proposed; the arithmetic derived). About 60,000
+UCSD years. A generation is taken as about 14 years, so each population has
+had about 4,300 generations alone. On Earth, bodies of one species have
+moved a long way in far fewer under hard selection: a population of red deer
+shut on a small island fell to about a sixth of its mass in roughly 6,000
+years. So sixty thousand years gives seven clearly different builds of one
+kind, and not seven kinds. The record does not oblige this people's heredity
+to copy at Earth's rate (`what-a-life-is-built-from.md`), which leaves the
+figure free to move. A far deeper date, about a million years, is choice 3
+(b).
+
+### The root world, written for the body (proposed; physics derived)
+
+No page exists. The working handle is **the Old Ground**, a rendering in
+translation and not their word. Every fact is here because the body or the
+customs need it.
+
+1. **A slow turner** (proposed; the mechanics derived). An orange star,
+   smaller and cooler than the Sun. The world turns so slowly that its day,
+   sunrise to sunrise, is about 220 Earth days, longer than its own year of
+   173. It is not locked to its star: a thick atmosphere heated on one side
+   pushes against the star's pull, and a world can be held turning slowly by
+   that balance. Its air is about 2.2 times Earth's pressure.
+2. **Things weigh about eight tenths of what they weigh on Earth.**
+3. **The day is the season** (derived). With a day that long, each place has
+   one long growing time and one long dark in every turn. New growth comes up
+   behind the dawn line, which the section calls **the flush**. Towards noon
+   the air above the lit ground rises all day and the rain there does not
+   stop. After noon the ground floods and then dries. The dark is cold, and
+   nothing grows in it.
+4. **The morning moves at a walking pace** (derived; *Figures*). A belt of
+   land runs most of the way round the world at high latitude (proposed). At
+   58 degrees the dawn line crosses that land at about 90 km in an Earth day,
+   which is 3.7 km/h. The part of the morning worth living in, from the first
+   growth to the edge of the rains, is about 1,000 km wide, which is eleven
+   days of the dawn's travel.
+5. **So the root stock walked with the morning** (proposed). The large feeders
+   of the Old Ground never met noon or dark. They ate the flush and kept
+   pace with it, all the way round the world and round again. A body could
+   stop for some days and then had to make the distance up.
+6. **What kills a large animal there** (proposed, from 3 to 5). Not a hunter
+   and not a fall. It is **being overtaken**: a body that cannot walk for
+   longer than the morning is wide is passed by the rains and then by the
+   dark. An injury that would heal in three weeks kills.
+7. **The first buildings were for those who could not walk** (proposed). A
+   shelter strong enough to bring a body through the rains and the dark, left
+   stocked, with the promise that the walkers would be back when the morning
+   came round. The working name is a **waiting-house**. Settlement on the Old
+   Ground began as a kept promise with a term of 220 days. This is the root of
+   the customs below, and it is why this section ties so readily to the
+   record's core theme.
+8. **The air** (proposed; the consequences derived). Oxygen at about twice
+   the amount in a breath on Earth, and carbon dioxide at about sixty times
+   Earth's. The root chemistry's breathing is tuned to both.
+   - *A human there* can breathe for some days and cannot stay: that much
+     carbon dioxide brings headache and breathlessness within hours and harm
+     within weeks, and that much oxygen is near the most a human lung bears
+     over a long stay. A mask that scrubs the one and thins the other is enough. The
+     carbon dioxide is Ilenne's reason too (`planets/ilenne.md`), which is a
+     stated overlap.
+   - *One of them in Earth air* has too little oxygen in each breath, and
+     almost none of the gas that tells the body to breathe. They need a feed
+     of both. **The two masks do opposite work**, which is the plainest way to
+     show that neither envelope is the default (`habitable-for-whom.md`).
+
+**How this differs from the worlds on record.** Quern is locked and has no
+morning that moves (`planets/quern.md`). Aphel's long dark comes from its
+orbit, and the Convened answer it by gathering. Solsta's comes from its tilt.
+The drivers already used (Trígrian's suns, Ilenne's droughts, Caldra's
+vents, Clivane's relief, Lentane's stems) are not used. No world on file has
+a day that can be walked.
+
+### The root body: three plans on paper (choice 1)
+
+The skill's step 3 asks for three plans studied in images. This is the paper
+half only, and the image study is owed (Opus). Nothing else in the section
+depends on which plan is taken, except where a plan is named.
+
+**Common to all three** (proposed unless marked).
+
+- **Four limbs set as a cross** (the plan's deepest fact). One limb ahead,
+  one behind and one on each flank, round a trunk that stands taller than it
+  is long. No limb is one of a left-and-right pair set side by side as a
+  horse's or a human's legs are. The root lineage's bodies are built round an
+  upright axis with limbs at the quarters, and a life of walking one way gave
+  this branch of it a front.
+- **A trunk like a blade.** Narrow from side to side and deep from front to
+  back, tallest at the leading edge. No neck and no separate head.
+- **Two eyes at the top of the leading edge**, one on each side of it, small,
+  dark and deep-set under a brow ledge. The opening is a level slit (derived:
+  a level slit keeps a wide strip of ground and horizon sharp, and a walker's
+  hazards are all on the ground ahead; the sun on the Old Ground was always
+  low and behind).
+- **The hide** is bare and thick with a dry bloom on it. On the Old Ground it
+  is dark behind and pale ahead: the back took a low sun all its life and the
+  front never did.
+- **The hand.** A working limb ends in four long digits round a firm pad.
+- **Size.** On the Old Ground a grown person stands about 2.2 m at the
+  leading edge, on legs of about 1.3 m.
+- **The sign of a mind a still picture can show:** two people stood flank to
+  flank and working, or a load slung between two walkers.
+
+**Plan A, the midline walker. Recommended.** The fore limb and the hind limb
+are the legs, long and set one behind the other on the body's midline, so the
+feet fall in a single line. The two flank limbs are the arms. A person in
+motion is steady, as anything on one track is. A person standing still has
+two ways to stay up: put both arms down as props and stand on four points in
+a diamond, or stand flank to flank with someone and lean. *From the world:*
+feet in one line waste nothing in a walk that never ends, and a narrow body
+follows a narrow path through tall growth in single file. *What it gives the
+people:* **a person standing alone has no free hand, and two people leaning
+have four.** Standing work is done in pairs. A person alone works seated, with
+the legs folded and the trunk on the ground. That is this file's test for
+making, met by two bodies, and it puts trust into the stance itself. *How the
+seven vary:* clearly, and in ways a picture can show (below). *Attractors,
+untested:* in profile, a human walking or a wading bird; with the props down
+and seen from the side, a horse or a llama, since a fore leg and a hind leg in
+profile are what a quadruped shows (*four legs and a level back*, the skill's
+first attractor); head-on, a post on one leg; as an object, a pair of
+dividers. The plan may need the same help the Ossiri needed, a blockout.
+
+**Plan B, the flank walker.** The same cross, the other way round. The two
+flank limbs are long and are the legs, set wide, and the trunk swings through
+between them. The fore and hind limbs are short and are the hands: one works
+ahead of the body and one behind it. *For it:* the stance is stable without
+props or a partner, and a hand at the back can reach the person following,
+which suits a people who walk in file. *Against it:* two legs side by side
+under a tall trunk is the nearest of the three to the human frame and to a
+large flightless bird, and it loses the lean, so the stance says nothing.
+
+**Plan C, the six-limbed pacer.** Four walking limbs under a long level body
+and two working limbs at the leading end. *For it:* it is the most stable and
+the easiest to draw, and it carries the heaviest load. *Against it:* it is
+the plan that returns a horse or a llama at once, this file rejected a
+strider for the Mnemari for that reason, the Solstavi are already *"long, low
+and six-legged"* (`solstavi.md`), and it abandons the cross, so the seven
+populations would differ only in size.
+
+### The seven worlds (proposed; figures derived, check owed)
+
+The handles W1 to W7 are for this section only. They are not names, and a
+world is given no epithet on purpose: a world called *the heavy one* is half
+way to a hat. Each differs from the Old Ground in several things at once.
+*Light* names the star's colour to a human eye. *Air* gives the total
+pressure against Earth's at sea level, and the oxygen in a breath against
+Earth's. Carbon dioxide is close to the Old Ground's amount on all seven
+(*Why these seven*, below).
+
+| | Star | Weight | Light | Air | Climate where they live | Day; year (Earth days) | Costs a human |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| **W1**, the Old Ground | Orange dwarf | 0.83 | Orange | 2.2; oxygen ×2.1 | The moving morning; mild, damp | 220 days; 173 | Mask (carbon dioxide, oxygen); a dark of 110 days |
+| **W2** | Yellow star, a little cooler than the Sun | 1.49 | Near white | 3.0; ×2.6 | Warm, wet; island arcs in a wide sea | 19 hours; 275 | Half as heavy again; mask; air that thick may dull a human mind |
+| **W3** | White star, hotter than the Sun, strong in ultraviolet | 1.11 | Blue-white, hard | 0.8; ×1.4 | Cold dry uplands | 31 hours; 613 | Ultraviolet that burns in minutes; mask; cold |
+| **W4** | Small orange dwarf | 0.47 | Deep orange | 0.45; ×1.1 | Cold, dry, open, windy | 26 hours; 120 | Mask; cold; a body wastes at under half its weight |
+| **W5** | Red dwarf | 1.34 | Red, with flares | 1.3; ×1.5 | Temperate; a day of 77 days | 77 days; 39 | A third heavier; mask; flares |
+| **W6**, a moon of a giant planet | Orange dwarf | 0.59 | Orange, and the giant's reflected light | 1.5; ×1.6 | Warm; tides; an eclipse at every noon on the near side | 5.5 days; 232 | Mask; the giant's radiation belts on the way down |
+| **W7** | Red dwarf, a little brighter than W5's | 0.91 | Red | 1.8; ×1.6 | Locked to its star; they live in the ring of standing twilight | None; 62 | Mask; a sky that never changes |
+
+**Why these seven** (derived). An ark people chooses a target from home, by
+what a telescope can read: a star's kind, a world's size and the gases in
+its air. So the seven agree in **air chemistry** because they were chosen
+for it. Each already had oxygen and carbon dioxide in a range the root
+chemistry could breathe, which by this record's own rule means each already
+had light-driven life of its own, long established
+(`ecology-design.md`, the method, point 1). What a telescope could not tell
+them was what a weight, a light and a day would do to a body over four
+thousand generations. The sameness is the part they chose. The difference is
+the part nobody chose.
+
+**One carried web on seven living worlds** (derived; the amounts **not
+established**). Each of the six colony worlds has two webs: its own, and the
+one off the ark. Neither can eat the other. They compete for light, ground
+and water, which the record does not bar (`ecology-design.md`, *Aethelrock*).
+The carried web's first remains lie at a datable depth in each colony world's
+ground, the **landfall horizon**. The Old Ground has no such horizon: its
+record of this chemistry goes all the way down. That is how the order of the
+landings is known. This has a moral edge and the section states it. The
+Rangers' charter forbids remaking a living world and allows *"a colony that
+adapts to it"* (`frontier-transformation-protocols.md`). This people is
+that sentence at sixty thousand years: the bodies moved a long way, and the
+worlds were also changed, by a second web that has been spreading ever since.
+What their own traditions say of it is material for a mind note, and is
+theirs to disagree about.
+
+**How this set differs from the worlds on file** (derived). W4 is light with
+thin air, as Lentane is, and is open ground with no stands. W6 is a giant's
+moon, as Noondark is (`planets/noondark.md`), and is warm and alive. W7 is
+locked, as Quern is, and its people live in the still ring, not at the
+storm. W2 is heavy, as Veyr-3 is, and its ground is quiet. None is a
+single biome: *where they live* names the part of each world the people
+hold.
+
+**Which landing came from which** (proposed). Six arks from the Old Ground
+landed on W2 to W6 and, much later, a seventh landing was made on W7 by an
+ark from **W2**. So the people of W2 and W7 are each other's nearest kin.
+
+### What all seven kept, what each world changed, and what drifted
+
+Every trait is tagged **kept** (the plan, or physics the seven share),
+**selected** (a named variable that differs) or **drifted** (chance). All of
+it is proposed, with the direction of each selected trait derived. Plan A is
+assumed.
+
+**Kept, because it is the plan** (derived: four thousand generations move
+proportions and leave a body plan alone). The cross of four limbs. The blade
+of a trunk. Two eyes with a level slit. The hand of four digits (with one
+exception, below). How a child stands: by leaning on a parent's flank. The
+chemistry, and with it what they can eat and breathe.
+
+**Kept, because the physics is the same on all seven** (derived). The eye's
+size against the body, since a lens resolves by its width under any sun. The
+voice's place and working, since all seven have air thick enough to carry
+it. The breathing drive, since all seven were chosen for the same gases.
+The cooling of a walking body through bare hide, within the one band of
+temperature the chemistry allows.
+
+**Selected, by a named variable.**
+
+| Variable | Which worlds share it | What it did |
+| --- | --- | --- |
+| **Weight** | Heavy: W2, W5. Light: W4, W6 | A leg's natural pace goes with the square root of weight times length (derived). To walk at the Old Ground's pace a body needs longer legs where it is lighter and can afford shorter ones where it is heavier. Light-world people stand near 2.5 to 2.7 m and stay on the midline pair for hours. Heavy-world people stand near 1.7 to 1.8 m, thick in the leg, and walk with the flank limbs down, on four points in a diamond. Their hands are harder for it |
+| **Star's light** | Red: W5, W7. Hard blue-white: W3 | Under red stars the eye is larger and its pigments are shifted toward the red and the near infrared, where those stars give most of their light. On W3 the opening is narrow, the brow ledge is heavy, and the hide's bloom is thick and pale all over, as a screen |
+| **Air** | Thin: W3, W4. Thick: W1, W2 | The trunk is deeper front to back where each breath holds less. Voices are pitched for the air they carry in |
+| **Cold** | W3, W4 | Shorter flank limbs and a thicker hide. On W4 this pulls against the long legs the light weight allows, and the body shows both |
+| **The day** | No day to walk: W2, W3, W4, W6, W7. A day too fast to walk except near the poles: W5 | The root stock rested in halts of days, between stretches of days, with no daily sleep. On the worlds with short days the rest has broken into several short halts in each day. On W7 nothing sets it, and it is kept by custom |
+
+**Two things the table shows** (derived).
+
+- *Likeness is not kinship.* The people of W2 and W5 share a build and are
+  not close kin. The people of W2 and W7 are nearest kin and look least alike
+  of any pair. A stranger sorting the seven by eye gets the family wrong.
+- *No world is one trait.* Each population sits in several rows at once, and
+  no two sit in the same set.
+
+**Drifted** (proposed; chance, and meaning nothing).
+
+- **The shading of the hide.** Dark behind and pale ahead had a use under a
+  sun that never rose. Under suns that cross the sky it has none, and on six
+  worlds it has wandered: banded on one, mottled on another, pale throughout
+  on a third, and on W7 **reversed**, pale behind and dark ahead. The
+  markings are how a stranger tells the seven apart, and they are the one
+  difference with no reason behind it.
+- **A digit.** The people of W6 have three digits on each hand. Their ark's
+  survivors were few, and a rare form among them became the only form.
+- **Which hand leads**, the pitch at which a voice rests, and the shape of
+  the trunk's upper edge.
+
+A reader of the markings finds meaning in the chance, and a reader of the
+builds finds kinship in the physics. Both are wrong, and the ground says so.
+
+### One people or seven (proposed; choice 4 is how they count)
+
+- **What is true, and can be shown.** One root. The chemistry shows it on
+  every one of the seven worlds, the landfall horizons date the six landings,
+  and the Old Ground's record has no floor. None of this depends on anyone's
+  account.
+- **What nobody remembers.** Sixty thousand years is past any telling. Each
+  colony world came to its own account of where its people began, and for
+  most of that time each was wrong in its own way. Six of them then found the
+  truth from the ground under them, when their own students of life saw that
+  their people, their crops and their stock belong to one shallow web lying
+  on top of a deep one. The Old Ground found the opposite: that it had always
+  been there, and that some had left.
+- **How they found each other** (proposed). By radio, across gaps of four to
+  twelve light-years, with years between a question and its answer. Slow
+  ships followed. The faster channels came later, by contact with others
+  (choice 5). There is still no signal faster than a ship
+  (`ftl-mechanics.md`), so what one ground knows of another is always old.
+- **This is the record's core theme at the size of a people.** *"Truth stays
+  absolute, but trust is what the observer builds from partial evidence - and
+  it's never finished"* (his words, 23 November 2026; `CLAUDE.md`). The one
+  root is absolute. Everything the seven are to each other is built from
+  late, partial word, by people who do not look like kin and whose likenesses
+  point the wrong way.
+- **Customs that follow** (proposed; each from the waiting-house or the
+  stance).
+  - *The long answer.* Asked where they are from, a person gives the ground,
+    then the landing it came by, then the Old Ground. It is the first
+    courtesy between strangers. It is offered as what the body owes to a
+    world, and never as an account of the person. This is the Krenyi custom
+    turned exactly round, and a meeting of the two is worth a scene.
+  - *No first ground.* The people of the Old Ground take no precedence. It
+    is the oldest ground and they are not the eldest people: all seven lines
+    are the same age, and the ones who stayed have changed as much as the
+    ones who left (derived: their own world's morning is no longer walked by
+    most of them).
+  - *Left standing.* A visit between grounds is never closed. The visitor
+    leaves a piece of work part done, for whoever comes next to finish, as a
+    waiting-house was left stocked. The trust is kept by being left
+    unfinished.
+  - *The graded room.* No ground suits all seven bodies, so they meet in
+    rooms somebody built (`habitable-for-whom.md`): a turning habitat with a
+    deck for each weight. A gathering of the whole people is seven decks of
+    one wheel.
+  - *The count is what has answered.* More arks left than seven. The seven
+    do not say there are seven grounds. They say seven have answered.
+    Whether an eighth exists is **not established**, and should stay so
+    until a season wants it.
+- **Whether they can still have children together** is **not established**.
+  At this depth of time it is likely (derived), and where such a child could
+  live is the harder question.
+
+**How they speak** (proposed; question numbers are `language-design.md`'s).
+
+- *No one language* (the note's *Traps*). Each ground has many, and none is
+  the people's.
+- *What the comparative method cannot reach* (derived). The Union's linguists
+  rebuilt their Irish *"where the Irish had a gap and its sisters did not"*
+  (`celtic-union-of-planets.md`). That method reaches back some thousands of
+  years. Here the languages must be sisters, since the speakers are, and no
+  method can show it. The kinship is certain and the evidence for it is gone.
+- *The channel, and what the body gives it* (question 1). Voice, with two
+  signals the body makes on every ground and no one learns: the lean, and a
+  short call that sets a pace.
+- *What the grammar marks* (question 3). Every language of theirs so far
+  described marks, on each statement, whether the speaker is **ahead** of the
+  listener in knowing it, **abreast**, or **behind**. To speak as one ahead
+  is to owe a wait, until the listener is abreast. Whether all seven
+  inherited this or each made it again from the same body and the same
+  walk is **not established**, which is the idea he chose, met in grammar.
+- *What they speak between grounds* is **not established** (the note lists
+  the cross-people case as open).
+
+### Their place beside the Union and the Corps (proposed; choice 5)
+
+- **Known for some generations, through the Federation** (recommended). They
+  were met long enough ago that nobody in the present remembers the meeting,
+  and each of the seven grounds made its own decision about the Federation
+  (`federation-of-sentient-beings.md`): some are members and some are not.
+  That keeps them seven polities and one people, and leaves the count for a
+  page to settle.
+- **The Celtic Union** (proposed, as a seed and nothing more). The Union is
+  an ark people some centuries on, with a language lost and rebuilt. This is
+  an ark people at sixty thousand years. Neither is the other's lesson, and
+  the Union would want to know everything they know about two webs on one
+  ground.
+- **The Survey Corps** has to file them, and they stretch three of its tools
+  (derived). The lineage rank (choice 6). The habitability index, which
+  indexes by species and here needs seven envelopes for one. And the fitting
+  of a uniform shell, which is already *"modular"*
+  (`cross-biosphere-taxonomy.md`, *What It Is Actually For*).
+- **In the Corps.** Whether any serves is **not established**. What a posting
+  would cost is derived: the feed mask on any human deck, and weight. A
+  person of W2 or W5 is light on a human deck and well. A person of W4 or W6
+  weighs about double there and could not serve without a deck turned for
+  them.
+
+### Traps (proposed)
+
+- **The diaspora.** There is no lost home, no exile and no longed-for return.
+  The root world is known, lived on and unprivileged. *Left standing* is
+  about the next visit, not about going back.
+- **Seven races.** The differences are of weight, light and air, on bodies
+  that are not human. No ground is ranked, none has a temperament, and no
+  trait here maps to a human one. A draft that gives the heavy worlds
+  stolidity or the light ones grace has made a hat out of a gravity.
+- **The elder race.** They went to the stars first and it gave them nothing
+  the present can use. No wisdom, no relics, no warnings.
+- **The sacred number.** Seven is a count of answers.
+- **The homeland explains the person.** The long answer places a body, and
+  they would be the first to say it places nothing else.
+- **A second Krenyi mystery.** Nothing about their origin is withheld.
+
+### Numbered choices, his
+
+**1. The root body.** A, the midline walker: legs fore and hind on one line,
+arms on the flanks, and a stance that needs props or a partner. B, the flank
+walker: the same cross with the flank limbs as legs. C, the six-limbed pacer.
+**Recommended: A.** *Basis:* it is derived from the endless walk, it makes
+trust a fact of the stance, and it gives the seven populations differences a
+picture can show. Its costs are stated with it: three untested attractors,
+and reasoning only until the image study (Opus).
+
+**2. How the dispersal happened.** (a) their own slow arks; (b) one system,
+seven grounds; (c) carried by another hand. **Recommended: (a).** *Basis:* it
+is the record's own ark history under another sun, with no new physics, and
+it keeps the origin known. *Cost:* a starfaring people sixty thousand years
+back, which is new to the record.
+
+**3. How long ago.** (a) about 60,000 years: one kind, seven builds; (b)
+about a million years: seven kinds, sharing a plan and little else, with no
+children between them; (c) unsaid on any page. **Recommended: (a).** *Basis:*
+it is long enough for every difference above and short enough that *one
+people* is still a plain fact, where (b) makes it only a history.
+
+**4. How they count themselves.** (a) one people on seven grounds, with no
+first ground; (b) seven peoples who know they are kin; (c) left to differ by
+ground. **Recommended: (a) as the common view, with (c) true at the edges.**
+*Basis:* it is what the customs above derive, and a people with no dissent
+is a hat.
+
+**5. Where they stand with the Federation, the Union and the Corps.** (a)
+long known, seven separate decisions about the Federation, none yet in the
+Corps on a page; (b) newly met, the contact told as a season; (c) left open.
+**Recommended: (a).** *Basis:* the Ossiri already hold the season told as a
+first contact, and this people's story is among themselves.
+
+**6. The lineage line.** `cross-biosphere-taxonomy.md` says a lineage never
+leaves one world. (a) clarify, when a page needs it, that a lineage never
+leaves one *biosphere*, with humans as the standing case and this people as
+the second; (b) leave the page alone and file the seven as seven lineages by
+courtesy. **Recommended: (a).** *Basis:* it says better what the page already
+holds, and humans already stand on many worlds. The page is not edited here.
+
+**7. Names.** *Comitari*, a survey coinage from Latin *comitari*, to go along
+with, to keep company on a road. (a) *Comitari* as the working survey name,
+their own name left to the language note; (b) *Gradari*, from *gradus*, a
+pace; (c) no name until a page. **Recommended: (a).** *Basis:* it says the
+one thing true of all seven, and it follows the house form of *Clivari* and
+*Ossiri*. *The Old Ground*, *waiting-house*, *the flush* and *landfall
+horizon* are working terms in the Archive's register. *Echoes, stated for
+him:* two web searches on 18 December 2026 found no people, place or product
+called *Comitari*. The nearest words are Latin *comitatus*, a band of
+companions and, in English use, a war-band, and *comitia*, a Roman assembly.
+The war-band echo is the one to weigh, since no war is assumed of them.
+Inside the record no name here is in use. *Gradari* was not searched.
+
+**8. Smaller points, bundled, each as drafted unless he says otherwise:** the
+air chemistry and the two opposite masks; the seventh landing made from W2;
+three digits on W6; the reversed shading on W7; the ahead, abreast and behind
+marking; *the count is what has answered*.
+
+### Figures (worked on Fable; **check owed, Opus**)
+
+Units are Earth's: mass and radius against Earth, the star's mass and light
+against the Sun, distance in AU. Weight is mass over radius squared. Light
+received is the star's light over distance squared. The year is 365.25 days
+times the square root of distance cubed over the star's mass.
+
+| | Star mass; light | Distance | World mass; radius | Weight | Light received | Year (days) |
+| --- | --- | --- | --- | --- | --- | --- |
+| W1 | 0.78; 0.33 | 0.56 | 0.72; 0.93 | 0.83 | 1.05 | 173 |
+| W2 | 0.90; 0.62 | 0.80 | 2.60; 1.32 | 1.49 | 0.97 | 275 |
+| W3 | 1.20; 2.00 | 1.50 | 1.25; 1.06 | 1.11 | 0.89 | 613 |
+| W4 | 0.69; 0.16 | 0.42 | 0.21; 0.67 | 0.47 | 0.91 | 120 |
+| W5 | 0.44; 0.030 | 0.17 | 2.00; 1.22 | 1.34 | 1.04 | 39 |
+| W6 (the giant's orbit) | 0.85; 0.45 | 0.70 | 0.33; 0.75 | 0.59 | 0.92 | 232 |
+| W7 | 0.55; 0.060 | 0.25 | 0.80; 0.94 | 0.91 | 0.96 | 62 |
+
+- **Air.** Oxygen in a breath is total pressure times oxygen's share: W1 2.2
+  bar at 20 per cent, 0.44 bar; W2 3.0 at 18, 0.54; W3 0.8 at 36, 0.29; W4
+  0.45 at 50, 0.23; W5 1.3 at 24, 0.31; W6 1.5 at 22, 0.33; W7 1.8 at 19,
+  0.34. Earth's is 0.21. Carbon dioxide is 0.023 to 0.026 bar on all seven,
+  against 0.0004 on Earth. W4's breath is close to Earth's in oxygen, so a
+  person of W4 is kept off a human deck by weight and by carbon dioxide, not
+  by oxygen. A share of oxygen as high as W4's makes fire fierce, and what
+  that does to W4 is not worked.
+- **The Old Ground's day.** With a year of 173.3 days and a day of 220, the
+  world turns once against the stars in 96.9 days. Its radius is 5,925 km.
+  At 58 degrees the circle of latitude is 19,730 km, which the dawn crosses
+  at 89.7 km a day, 3.7 km/h. A band of 18 degrees of the sun's travel is
+  986 km wide and takes 11 days to pass. At 50 degrees the pace is 4.5 km/h
+  and at 65 degrees 3.0.
+- **W5's day.** Taken as two of its years, 77 days, as Mercury's is. Its
+  radius is 7,770 km. At 60 degrees its dawn moves at about 13 km/h. Only
+  above about 80 degrees does it fall under 5 km/h.
+- **Legs.** For the same walking pace, leg length goes as one over weight.
+  Against the Old Ground that asks for 1.77 times the leg on W4, 1.41 on W6,
+  0.62 on W5 and 0.56 on W2. The statures given take about half of that
+  change in the leg, with the trunk a little shorter on the heavy worlds, as
+  a proposal.
+- **Generations.** 60,000 years at 14 years is about 4,300.
+- **Not worked:** whether a thick atmosphere holds this world at a 220-day
+  day; the climate of any of the seven; W6's tides and radiation; the
+  distances between the seven stars, beyond *four to twelve light-years*; an
+  ark's speed and its years in transit.
+
+### What this section does not say
+
+The seven worlds' names, in anyone's speech. Where the seven stars are, and
+how far from any world on file. The people's own name. Their lifespan,
+reproduction, kinship, gender and any pronoun system. Their polities,
+devotions and dress. What they eat. What became of the arks that did not
+answer. When they regained spaceflight, when they met the Federation, and
+whether any serves in the Corps. Any individual. It claims no link to the
+Krenyi's origin, to Levrils or to any shut mystery, and the cosmology is
+untouched.
+
+### Where this goes
+
+Nothing is written to `src/`, and nothing is added to *Living with other
+life*, *Minds they make* or *In the Corps*, which gather peoples already on
+pages. `ecology-design.md` is not touched: its sections follow a ruled
+design or a published page, as Lentane's did.
+
+**Owed after his ruling, in order.** The Opus check of *Figures*. The image
+study of the root body he chooses, then of two populations far apart in
+build (prompts are Opus's). A section in `ecology-design.md` for the Old
+Ground and the carried web, a note in `mind-design.md`, and the seven
+questions in `language-design.md` (all Fable). Pages only when a chapter or
+he asks for them.
