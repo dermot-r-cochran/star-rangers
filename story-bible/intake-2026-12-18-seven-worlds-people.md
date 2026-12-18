@@ -4,7 +4,7 @@ The choices raised here are indexed in `open-questions.md`, under *One root, sev
 
 **What this is.** A new non-human people, designed in the story bible only, as a proposal for his ruling. The design is a new section at the end of `species-design.md`, *Comitari (working name) — one root, seven worlds, as options*. It follows that file's practice for a people not yet ruled (the Clivari, 10 December 2026; the Ossiri, 15 December 2026): a section marked *proposed*, with the choices gathered at its end. Nothing under `src/` changes. No image was generated and no image prompt was written: prompts are Opus's. Drafted by Fable. The figures are not yet checked on Opus (*Checks*, below).
 
-**Status.** OPEN. Eight numbered choices wait for him. The root body is one of them, and a people's designed body is on the never-without-Dermot list (`CLAUDE.md`), so the pull request does not merge until he rules.
+**Status.** PARTLY RULED. Choices 2 to 8 were ruled as recommended on 18 December 2026, his *"Yes, both"* (`origin: accepted`). Choice 1, the root body, is OPEN: he asked for an image study of Plan A before ruling. A people's designed body is on the never-without-Dermot list (`CLAUDE.md`), so the pull request does not merge until he rules.
 
 ## His choice
 
@@ -35,6 +35,12 @@ The choices raised here are indexed in `open-questions.md`, under *One root, sev
 - **Beside the Union and the Corps:** long known through the Federation, each ground having decided for itself; whether any serves in the Corps is not established.
 
 ## The choices put to him
+
+**His ruling, 18 December 2026.** Asked *"Shall I record choices 2 to 8 as recommended and run a Plan A image study before you decide the body?"*, he answered, verbatim:
+
+> Yes, both
+
+So choices 2 to 8 stand as recommended below (`origin: accepted`), and choice 1 waits on the study.
 
 **origin: recommendation**, each with its options in `species-design.md`, *Numbered choices, his*:
 

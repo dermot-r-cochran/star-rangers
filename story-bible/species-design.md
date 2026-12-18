@@ -7517,7 +7517,7 @@ above, and none adds a variable except W6's eclipse).
   they would be the first to say it places nothing else.
 - **A second Krenyi mystery.** Nothing about their origin is withheld.
 
-### Numbered choices, his
+### Numbered choices, his (2 to 8 RULED 18 December 2026, his *"Yes, both"* to recording choices 2 to 8 as recommended (`origin: accepted`); 1, the body, OPEN until the image study of Plan A)
 
 **1. The root body.** A, the midline walker: legs fore and hind on one line,
 arms on the flanks, and a stance that needs props or a partner. B, the flank
@@ -7532,40 +7532,40 @@ others are untested attractors, and reasoning only until the image study
 nearest to an Earth animal.
 
 **2. How the dispersal happened.** (a) their own slow arks; (b) one system,
-seven grounds; (c) carried by another hand. **Recommended: (a).** *Basis:* it
+seven grounds; (c) carried by another hand. **RULED: (a).** *Basis:* it
 is the record's own ark history under another sun, with no new physics, and
 it keeps the origin known. *Cost:* a starfaring people sixty thousand years
 back, which is new to the record.
 
 **3. How long ago.** (a) about 60,000 years: one kind, seven builds; (b)
 about a million years: seven kinds, sharing a plan and little else, with no
-children between them; (c) unsaid on any page. **Recommended: (a).** *Basis:*
+children between them; (c) unsaid on any page. **RULED: (a).** *Basis:*
 it is long enough for every difference above and short enough that *one
 people* is still a plain fact, where (b) makes it only a history.
 
 **4. How they count themselves.** (a) one people on seven grounds, with no
 first ground; (b) seven peoples who know they are kin; (c) left to differ by
-ground. **Recommended: (a) as the common view, with (c) true at the edges.**
+ground. **RULED: (a) as the common view, with (c) true at the edges.**
 *Basis:* it is what the customs above derive, and a people with no dissent
 is a hat.
 
 **5. Where they stand with the Federation, the Union and the Corps.** (a)
 long known, seven separate decisions about the Federation, none yet in the
 Corps on a page; (b) newly met, the contact told as a season; (c) left open.
-**Recommended: (a).** *Basis:* the Ossiri already hold the season told as a
+**RULED: (a).** *Basis:* the Ossiri already hold the season told as a
 first contact, and this people's story is among themselves.
 
 **6. The lineage line.** `cross-biosphere-taxonomy.md` says a lineage never
 leaves one world. (a) clarify, when a page needs it, that a lineage never
 leaves one *biosphere*, with humans as the standing case and this people as
 the second; (b) leave the page alone and file the seven as seven lineages by
-courtesy. **Recommended: (a).** *Basis:* it says better what the page already
+courtesy. **RULED: (a).** *Basis:* it says better what the page already
 holds, and humans already stand on many worlds. The page is not edited here.
 
 **7. Names.** *Comitari*, a survey coinage from Latin *comitari*, to go along
 with, to keep company on a road. (a) *Comitari* as the working survey name,
 their own name left to the language note; (b) *Gradari*, from *gradus*, a
-pace; (c) no name until a page. **Recommended: (a).** *Basis:* it says the
+pace; (c) no name until a page. **RULED: (a).** *Basis:* it says the
 one thing true of all seven, and it follows the house form of *Clivari* and
 *Ossiri*. *The Old Ground*, *waiting-house*, *the flush* and *landfall
 horizon* are working terms in the Archive's register. *Echoes, stated for
@@ -7575,7 +7575,7 @@ companions and, in English use, a war-band, and *comitia*, a Roman assembly.
 The war-band echo is the one to weigh, since no war is assumed of them.
 Inside the record no name here is in use. *Gradari* was not searched.
 
-**8. Smaller points, bundled, each as drafted unless he says otherwise:** the
+**8. Smaller points, bundled — RULED: each as drafted:** the
 air chemistry and the two opposite masks; the last landing made from W2,
 about twenty thousand years after the first;
 three digits on W6; the reversed shading on W7; the ahead, abreast and behind
