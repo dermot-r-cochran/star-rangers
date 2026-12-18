@@ -8,6 +8,26 @@ The format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 Entries for the next release are in [`changelog.d/`](changelog.d/), one file per change, and are gathered here when a release is cut (`scripts/gather-changelog.js`). Nothing is written under this heading.
 
+## [1.103.0] — 2026-12-18
+
+A small release of clarifications. Tír na nÓg is now described as compatible with unprotected human life, the lore page and its Journal entry both, and no part of the world was ever terraformed. A ruling sets the *never dystopian* rule against two named works that are darker than the story will ever be. The daily flaw check mends two chapter details and a stale line in the README.
+
+### Added
+
+- **Ruling recorded: more dystopian than he would ever write** (2026-12-18; `story-bible/intake-2026-12-18-more-dystopian-than-i-would-write.md`). His words are `origin: his`: *"Battlestar Galactica and Blade Runner are more dystopian than I would ever write"*. Read as `origin: extension`: a calibration of the 24 October *never dystopian* rule with two named reference points, met in the record by the Kernel, the truth-and-trust theme, the well-kept rule and the peaceable present; neither work's cues in prompts; neither named outside the Journal. Nothing under `src/` changes.
+
+### Changed
+
+- **Lore, *Tír na nÓg*: "unmodified human" clarified as "unprotected human"** (2026-12-17, at Dermot's *"Yes, change the lore page to unprotected too"*, after his *"Unprotected human would be closer to the intended meaning"*). The description now says *naturally compatible with unprotected human life in its atmosphere and gravity*, and the opening paragraph *unprotected human agriculture*. A clarification: it says better what the page already held, with no dome, mask or suit needed. The page is not locked; no other fact changes.
+
+- **Tír na nÓg: no terraforming anywhere, the whole world as found** (2026-12-17; `story-bible/intake-2026-12-17-tir-na-nog-unprotected.md`). `origin: accepted`, Dermot's *"No terraforming anywhere, the whole world as found"* (option 1 of three). The lore page gains one sentence: no part of the world was ever terraformed, not even in part, and ground poor for crops, such as Boirinn, is worked as it is. The Journal entry *Mythic in Register, Hard in Mechanism* adds *no terraforming* to its list. A clarification of what the page already implied; the page is not locked.
+
+- **Journal, *Mythic in Register, Hard in Mechanism*: "unmodified human" clarified as "unprotected human"** (2026-12-17, Dermot's wording, verbatim *"Unprotected human would be closer to the intended meaning"*). Tír na nÓg is now described as the only surveyed world where an unprotected human can breathe the air and live, with no dome, mask or suit and no period of getting used to it. An earlier version the same day said *"no change to their bodies"*, which is not what he meant, and it is removed. A clarification; nothing else changes.
+
+### Fixed
+
+- Daily flaw check, 18 December 2026. S03E03C01's timestamp said "the week a post fell open", but its second scene falls on the twelfth day after, as S03E03C02 sets out; it now says "the fortnight". In S03E05C01 Halvorsen thought of "the line about the spring" in Tamura's statement, which names no season (the spring is in Tamura's own thoughts only); the clause now points to the line she did read. The README's introduction still called Young Star Rangers "a raw Deputy's first month", which the 17 December ruling replaced with "first posting".
+
 ## [1.102.0] — 2026-12-17
 
 Season 21, *The Measure*, begins in the Dark Register thread: four chapters, from *At Rest* to *No Silence in It*, each with its picture, and character pages for Vesna Vantry and Quillon. The *Noondark* clip is set in post and filed, the clip on *Below the Bells* is replaced, and two more clips are written for Dermot's pick. Twelve character portraits are re-made to look healthy at their own age, under a new vitality line for every human portrait. Three moments in earlier chapters are now prepared for, the young edition's Seasons page has its own introduction, and the Journal gains an essay on why the work is hard science fiction.
