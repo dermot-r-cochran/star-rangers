@@ -7251,7 +7251,7 @@ strider for the Mnemari for that reason, the Solstavi are already *"long, low
 and six-legged"* (`solstavi.md`), and it abandons the cross, so the seven
 populations would differ only in size.
 
-### The seven worlds (proposed; figures derived, check owed)
+### The seven worlds (proposed; figures derived, checked on Opus 18 December 2026)
 
 The handles W1 to W7 are for this section only. They are not names, and a
 world is given no epithet on purpose: a world called *the heavy one* is half
@@ -7581,7 +7581,9 @@ about twenty thousand years after the first;
 three digits on W6; the reversed shading on W7; the ahead, abreast and behind
 marking; *the count is what has answered*.
 
-### Figures (worked on Fable; **check owed, Opus**)
+### Figures (worked on Fable; checked on Opus, 18 December 2026)
+
+**Checked.** Every weight, light received and year in the table was recomputed from its inputs and agrees to the figure given. The Old Ground's turn against the stars (96.9 days), its dawn pace at 50, 58 and 65 degrees (4.5, 3.7 and 3.0 km/h), the 986 km band and its 11 days, W5's 13 km/h at 60 degrees and its 5 km/h line near 79 degrees, the leg ratios, the oxygen in a breath and the generation count all hold. The stars' light is consistent with their masses on the main sequence. Nothing under *Not worked* was checked.
 
 Units are Earth's: mass and radius against Earth, the star's mass and light
 against the Sun, distance in AU. Weight is mass over radius squared. Light
@@ -7644,7 +7646,7 @@ life*, *Minds they make* or *In the Corps*, which gather peoples already on
 pages. `ecology-design.md` is not touched: its sections follow a ruled
 design or a published page, as Lentane's did.
 
-**Owed after his ruling, in order.** The Opus check of *Figures*. The image
+**Owed after his ruling, in order.** The image
 study of the root body he chooses, then of two populations far apart in
 build (prompts are Opus's). A section in `ecology-design.md` for the Old
 Ground and the carried web, a note in `mind-design.md`, and the seven

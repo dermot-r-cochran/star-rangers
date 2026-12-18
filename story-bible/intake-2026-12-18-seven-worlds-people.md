@@ -12,13 +12,16 @@ The choices raised here are indexed in `open-questions.md`, under *One root, sev
 
 > One root spread across seven worlds
 
-The seed, as relayed to the session that drafted this design, was:
+**origin: his.** The seed was his own words, the whole of his first message in that session, verbatim:
 
 > A non-human people with seven or twelve homeworlds
 
-**What was not relayed.** The drafting session was given his choice and the seed, and was not given the other alternatives he was offered, or whether the seed was his own words or a model's proposal. So the choice is labelled `accepted` on the strength of *"asked which origin, he chose"*, the alternatives are not named here, and the seed carries no label. The session that holds the exchange owes both: the list of alternatives offered, and the seed's own origin.
+**What he was offered** (filled in by the session that held the exchange, 18 December 2026). The session searched the record first and reported that no people has more than one homeworld, the Krenyi standing at the opposite end with none. It then put two things to him:
 
-**The working idea discussed with him** (relayed in paraphrase, not verbatim): across planets the physics varies far more than on Earth (gravity, the light's spectrum, atmosphere, temperature, the length of day and year), so traits under shared physics recur across the seven while the rest drifts by chance (mutation, drift, founder effects). Convergent evolution is the record's explanation for likeness, and the design respects it.
+- **Seven or twelve.** Seven was recommended, on two grounds: a reader can hold seven worlds and the prose can visit each, and *twelve* already stands in the record in the *Twelve Sultans of AI*. Twelve was described as the better natural experiment, with most worlds left as names. His answer names seven, so the count is his choice too.
+- **The origin, asked as the deciding question.** (1) One root spread across worlds, an ancient migration or seeding, the bodies drifting apart under each world's physics; or (2) separate origins that converged, seven unrelated lineages become one people by recognition rather than descent. No recommendation was given between these. He chose (1).
+
+**The working idea discussed with him** (in paraphrase; it came from his two questions of the same afternoon, on how much of evolution is chance rather than environment, and on how natural environments vary across many planets): across planets the physics varies far more than on Earth (gravity, the light's spectrum, atmosphere, temperature, the length of day and year), so traits under shared physics recur across the seven while the rest drifts by chance (mutation, drift, founder effects). Convergent evolution is the record's explanation for likeness, and the design respects it.
 
 ## The design
 
@@ -54,6 +57,6 @@ The seed, as relayed to the session that drafted this design, was:
 
 ## Checks
 
-- **Figures: owed, Opus.** Weights, light received, years, the Old Ground's dawn pace, W5's day and the leg scaling were worked on Fable and are set out in the section's *Figures*.
+- **Figures: checked on Opus, 18 December 2026.** Every computed figure in the section's *Figures* was recomputed and agrees. What is listed there as *not worked* was not checked.
 - **Names.** Two web searches on 18 December 2026 found no *Comitari*. *Gradari* was not searched.
 - **Not done:** the image study of any plan.

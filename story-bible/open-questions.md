@@ -222,7 +222,7 @@ His choice of 18 December 2026 (`origin: accepted`; the other alternatives he wa
 7. **Names.** (a) *Comitari*, from Latin *comitari*, to go along with; (b) *Gradari*; (c) no name yet. **Recommended: (a).** One echo stated: *comitatus*, a war-band.
 8. **Smaller points, bundled:** the air and the two opposite masks; the last landing made from a colony, about twenty thousand years after the first; three digits on one world; the reversed shading on another; the *ahead, abreast, behind* marking; *the count is what has answered*. **Recommended: each as drafted.**
 
-**Owed:** the Opus check of the section's *Figures*; after his ruling, the image study, and notes in `ecology-design.md`, `mind-design.md` and `language-design.md`.
+**Owed:** after his ruling, the image study, and notes in `ecology-design.md`, `mind-design.md` and `language-design.md`.
 
 ## The weekly unit review of young.fianilchruinne.com — #2910, 17 December 2026 — RULED the same day, his *"Sounds good"*; the new Seasons introduction MERGED 17 December 2026 at his *"Yes please"* (#2925)
 
