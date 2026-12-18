@@ -7295,9 +7295,12 @@ the human count. Everything in it is proposed unless marked.
   catches the body's forward fall. The fore limb is free for as long as the
   body moves.
 - *At rest* (the statics derived). With the fore limb lifted the body touches
-  the ground at two points, and its weight is ahead of the line between them.
-  Standing so is held by muscle and not by bone, as a human holds a crouch,
-  and lasts some breaths. There are two ways to halt that are held by bone.
+  the ground at two points, and its weight is ahead of the line between them,
+  so a body that simply stops tips forward. It can stand on its two legs only
+  by rearing back until its weight is over its feet, about 13 degrees
+  (*Figures*). That pose is held by muscle and not by bone, as a human holds
+  a crouch, and lasts some breaths. There are two ways to halt that are held
+  by bone.
   One is to put the fore limb down and stand on three points, which leaves no
   hand. The other is to face someone and lean, leading edge to leading edge,
   with the two brow ledges together. Each body is then the other's prop. Four
@@ -7363,7 +7366,15 @@ the human count. Everything in it is proposed unless marked.
   frames drew at the top of the blade, which Plan D does nothing to remove.
   The Ossiri cure is on file: the eyes deep under one low ledge, and the view
   turned so that one is seen.
-- *Costs, stated.* **One hand.** A people who built arks did it with one hand
+- *Costs, stated.* **Plan B's legs.** This file says of Plan B that two legs
+  side by side under a tall trunk are *"the nearest of the three to the human
+  frame and to a large flightless bird"*, and Plan D has two legs side by
+  side. What differs is that they stand under the rear of the trunk and not
+  under its middle, that the trunk overhangs ahead of them, and that there is
+  one limb ahead where a human has two at the sides and a bird has none. A
+  picture of one person walking will still pull toward the bird and the
+  biped, which is why the facing pair is the picture of record and the walk
+  is tried last. **One hand.** A people who built arks did it with one hand
   each. The design's answer is that they never worked standing alone, and
   that a seated person has a foot to hold with. Whether that is enough is his
   to weigh. **A second people on three limbs.** The Mnemari stand on three
@@ -7475,7 +7486,7 @@ temperature the chemistry allows.
 | **Weight** | Heavy: W2, W5. Light: W4, W6 | A leg's natural pace goes with the square root of weight times length (derived), so the root's leg walks slowly on a light world and a longer leg restores its pace. On a heavy world the driver is load, not pace: a long leg bone bends under a heavier body, and a short thick one bears it. No colony world has a morning to keep up with, so how strongly pace selects there is flagged for the Opus check. Light-world people stand near 2.5 to 2.7 m, walk on the two legs for hours with the fore limb free, and make a tall narrow arch when two face and lean. Heavy-world people stand near 1.7 to 1.8 m, thick in the leg, and walk with the fore limb down, on three points. Their hand is harder for it, and their arch is low and wide. (Under Plan A: *stay on the midline pair for hours*, and *walk with the flank limbs down, on four points in a diamond*) |
 | **Star's light** | Red: W5, W7. Hard blue-white: W3 | Under red stars the eye is larger and its pigments are shifted toward the red and the near infrared, where those stars give most of their light. On W3 the opening is narrow, the brow ledge is heavy, and the hide's bloom is thick and pale all over, as a screen |
 | **Air** | Thin: W3, W4. Thick: W1, W2 | The trunk is deeper front to back where each breath holds less. Voices are pitched for the air they carry in |
-| **Cold** | W3, W4 | A shorter fore limb and a thicker hide (under Plan A, *shorter flank limbs*). On W4 this pulls against the long legs the light weight allows, and the body shows both |
+| **Cold** | W3, W4 | A thicker hide, and shorter digits on the hand and the feet. The fore limb keeps its length, since it must still reach the ground as a prop (under Plan A, *shorter flank limbs and a thicker hide*, the flank limbs there being arms only). On W4 the long limbs the light weight allows lose the most heat, and its hide is the thickest of the seven |
 | **The day** | No day to walk: W2, W3, W4, W6, W7. A day too fast to walk except near the poles: W5 | The root stock rested in halts of days, between stretches of days, with no daily sleep. On the worlds with short days the rest has broken into several short halts in each day. On W7 nothing sets it, and it is kept by custom |
 
 **Two things the table shows** (derived).
@@ -7509,7 +7520,7 @@ builds finds kinship in the physics. Both are wrong, and the ground says so.
 **The seven bodies, world by world** (proposed; each line composes the rows
 above, and none adds a variable except W6's eclipse; revised 18 December 2026
 for Plan D, where the first draft had *four points*, *the midline pair* and
-*flank limbs*).
+*short flank limbs*).
 
 - **W1, the Old Ground.** The root's build, about 2.2 m, with the old
   shading, which still has its use there. It is the least changed and it
@@ -7522,10 +7533,10 @@ for Plan D, where the first draft had *four points*, *the midline pair* and
   19-hour day. Banded.
 - **W3.** About 2.0 m, a little shorter in the leg than the root. A narrow
   eye under a heavy brow, a thick pale bloom all over, a deep trunk for thin
-  air, a short fore limb and a thick hide for the cold.
+  air, short digits and a thick hide for the cold.
 - **W4.** About 2.7 m, long in the leg, walking on the two legs for hours. A
-  deep trunk for thin air. A short fore limb and a thick hide for the cold,
-  on the tallest body of the seven. Mottled.
+  deep trunk for thin air. Short digits and the thickest hide of the seven
+  for the cold, on the tallest body. Mottled.
 - **W5.** About 1.75 m, walking on three points. A large eye shifted toward
   the red. The root's rest in halts of days, kept, under a day of 77 days.
   Near its poles some still walk a morning. Dark throughout.
@@ -7676,12 +7687,15 @@ human count is four. Its defining feature is an outline, two bodies leaned
 into an arch with one limb each reaching in, where Plan A's was a matter of
 depth that all eight study frames lost. From the side of the arch, the two
 ways the generator failed on Plan A (a pair of arms for a single limb, legs
-side by side) give the same outline as the design. The record also shows the
-generator can hold *exactly three legs* when it is told to, in the Mnemari's
-filed frames. All of that is reasoning on paper. No image of Plan D exists,
+side by side) give the same outline as the design. The Mnemari's section
+records *exactly three legs* as a rule that its prompts learned, so a count
+of three has been asked of the generator before. All of that is reasoning on
+paper. No image of Plan D exists,
 and Plan A was also recommended on paper. Plan D's costs are stated with it:
-one hand to a person, a second people on three limbs beside the Mnemari, and
-a face at the top of the blade that this plan does not cure. *If D fails its
+two legs side by side, as Plan B has, which pull a walking figure toward a
+bird or a biped; one hand to a person; a second people on three limbs beside
+the Mnemari; and a face at the top of the blade that this plan does not
+cure. *If D fails its
 own study:* (A) as an artist's impression keeps the most of the design, and
 (C) is the most certain to be drawn and the nearest to an Earth animal.
 
@@ -7796,7 +7810,9 @@ times the square root of distance cubed over the star's mass.
     also took 0.7 m between that plan's legs).
   - *New, worked on Fable, owed a check:* the facing lean. Take each body as
     rigid and tilted 15 degrees forward about its feet, with its weight
-    centred 1.5 m up the body and 0.35 m ahead of the legs. The two brow
+    centred 1.5 m up the body and 0.35 m ahead of the legs. (On those same
+    two numbers, a person standing alone on two legs must rear back about 13
+    degrees to bring the weight over the feet.) The two brow
     ledges then meet about 1.9 m above the ground. The two pairs of feet
     stand about 2.5 m apart. The roots of the two fore limbs are about 0.5 m
     apart and 1.1 m up. Each body presses on the other with about 0.37 of its
