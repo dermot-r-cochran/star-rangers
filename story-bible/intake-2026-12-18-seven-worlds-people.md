@@ -65,4 +65,4 @@ So choices 2 to 8 stand as recommended below (`origin: accepted`), and choice 1 
 
 - **Figures: checked on Opus, 18 December 2026.** Every computed figure in the section's *Figures* was recomputed and agrees. What is listed there as *not worked* was not checked.
 - **Names.** Two web searches on 18 December 2026 found no *Comitari*. *Gradari* was not searched.
-- **Not done:** the image study of any plan.
+- **Image study of Plan A, 18 December 2026 (Opus, Gemini gemini-3.1-flash-image, two rounds of four, scratch only, nothing filed).** In none of the eight frames did the legs stand one behind the other on the midline. The generator gave either a human-shaped biped with the legs side by side, shoulders and a mouth (frames 1, 2, 4, 6), or a four-legged body (3, 5, 7, 8). Round 2 described the legs as two piers under the front and back edges and asked for no mouth; it moved frames to four legs, not to two in line. So text-to-image cannot show Plan A as designed, and where it shows something close, it reads as human. The frames and the sheet are in `F:\CLAUDE\Star Rangers Photo Fixes\comitari-plan-a-study\` (local scratch, not the record).
