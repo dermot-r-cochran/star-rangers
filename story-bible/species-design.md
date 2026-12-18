@@ -7808,7 +7808,7 @@ times the square root of distance cubed over the star's mass.
   - *New, proposed:* the fore limb is about 1.3 m, the same as a leg. The
     trunk is about 0.7 m deep at its base, front to back (the Plan A study
     also took 0.7 m between that plan's legs).
-  - *New, worked on Fable, owed a check:* the facing lean. Take each body as
+  - *New, worked on Fable; checked on Opus, 18 December 2026:* the facing lean. (Recomputed: rearing back atan(0.35/1.5) = 13.1 degrees; at 15 degrees the weight sits 0.73 m ahead of the feet; the brow, 2.2 m up and 0.7 m ahead in the body, stands 1.94 m high and 1.25 m out, so the feet are 2.49 m apart; a root 1.33 m up the leading edge stands 1.1 m high and 1.02 m out, 0.45 m from its partner's; the push is 0.73/1.94 = 0.37 of the weight, taking the contact as level and frictionless. All agree.) Take each body as
     rigid and tilted 15 degrees forward about its feet, with its weight
     centred 1.5 m up the body and 0.35 m ahead of the legs. (On those same
     two numbers, a person standing alone on two legs must rear back about 13
