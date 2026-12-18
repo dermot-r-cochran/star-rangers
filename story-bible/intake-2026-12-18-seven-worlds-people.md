@@ -26,8 +26,8 @@ The seed, as relayed to the session that drafted this design, was:
 
 - **Carried, never drifted.** The record refuses panspermia. One root on seven worlds is lawful only if hands carried it, as humans carried Earth's life by ark. So the mechanism recommended is the people's own slow arks, about sixty thousand years ago, with no faster channel and so no traffic afterwards.
 - **The root world**, the *Old Ground* (a working handle), turns so slowly that its morning crosses the land at a walking pace. The root stock walked with the morning all its life, and what killed there was being overtaken. The first buildings were *waiting-houses* for those who could not walk, left stocked against the walkers' return.
-- **The root body, as three plans.** All three are a cross of four limbs round an upright, blade-like trunk. A, the midline walker (recommended): legs fore and hind on one line, arms on the flanks, steady in motion, and at rest either propped on both arms or leaning on a partner. B, the flank walker. C, a six-limbed pacer.
-- **Seven worlds**, chosen from home for their air and differing in weight (0.47 to 1.49 of Earth's), light (orange, white, blue-white, red), air pressure (0.45 to 3.0 of Earth's) and day (19 hours to none). Weight changed the build, the star changed the eye and the hide, the air changed the trunk. The hide's shading and one digit drifted. Two heavy-world populations look alike and are not close kin; the two nearest kin look least alike.
+- **The root body, as three plans.** All three are a cross of four limbs round an upright, blade-like trunk. A, the midline walker (recommended): legs fore and hind on one line, arms on the flanks, steady in motion, and at rest either propped on both arms or leaning on a partner. Its stated cost is that it has the human count of limbs and eyes, arranged otherwise; whether that is far enough from the human frame is his. B, the flank walker. C, a six-limbed pacer.
+- **Seven worlds**, chosen from home for their air and differing in weight (0.47 to 1.49 of Earth's), light (orange, white, blue-white, red), air pressure (0.45 to 3.0 of Earth's) and day (19 hours to none). Weight changed the build, the star changed the eye and the hide, the air changed the trunk. The hide's shading and one digit drifted. Two heavy-world populations look alike and are not close kin; the two nearest kin differ in build, eye and shading.
 - **One people.** The one root is shown by the chemistry and dated by the ground. Everything else the seven know of each other is late and partial, which is the record's core theme (his words of 23 November 2026) at the size of a people.
 - **Beside the Union and the Corps:** long known through the Federation, each ground having decided for itself; whether any serves in the Corps is not established.
 
@@ -35,7 +35,7 @@ The seed, as relayed to the session that drafted this design, was:
 
 **origin: recommendation**, each with its options in `species-design.md`, *Numbered choices, his*:
 
-1. **The root body.** A, the midline walker; B, the flank walker; C, the six-limbed pacer. Recommended: A.
+1. **The root body.** A, the midline walker; B, the flank walker; C, the six-limbed pacer. Recommended: A, with the question it carries: is its arrangement far enough from the human frame?
 2. **How the dispersal happened.** (a) their own slow arks; (b) one system, seven grounds; (c) carried by another hand. Recommended: (a).
 3. **How long ago.** (a) about 60,000 years; (b) about a million; (c) unsaid. Recommended: (a).
 4. **How they count themselves.** (a) one people on seven grounds, with no first ground; (b) seven kindred peoples; (c) left to differ. Recommended: (a), with (c) at the edges.

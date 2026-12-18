@@ -7059,19 +7059,23 @@ body.
 - **(a) Their own slow arks, about sixty thousand years ago. Recommended.**
   The root world built sealed slow ships, as humans later did, and sent them
   to the nearest stars whose air it could read from home. More were sent than
-  arrived. Seven landings took, six from the root and one from a colony
-  (*The seven worlds*, below). No faster channel existed for them then, so a
+  arrived. Six landings took: five from the root and, some twenty thousand
+  years after the first, one from a colony (*The seven worlds*, below). With
+  the root itself that makes seven grounds. No faster channel existed for them then, so a
   landing was the end of the traffic: a message took years each way and a
-  second ship took centuries. *Basis:* the record already holds this exact
+  second ship took generations. *Basis:* the record already holds this exact
   history for humans and calls it survivable for *"the best-prepared and most
   tight-knit crews"* (`the-generation-ark-era.md`), so it asks for no new
   physics and no new kind of event. It also hands the people the record's own
   ark sentence, turned round: the home system *"wrote all of them down as
   lost"*, and here they were not. *Cost:* it puts a starfaring people sixty
   thousand years before the present, which the record has not done before.
-  A search of `src/lore/`, `src/glossary/` and `src/story-engine/` on 18
-  December 2026 found no older starfaring people on a page and nothing that
-  bars one. It is not an elder race: they are
+  A search of `src/lore/`, `src/glossary/`, `src/story-engine/` and the
+  story bible's intakes and `rulings-history.md` on 18 December 2026 found
+  no older starfaring people and nothing that bars one. The record's human
+  arks made *"a transit measured in decades"* (`the-generation-ark-era.md`),
+  and his rulings of 11 December 2026 on sublight voyages concern the second
+  cycle and are not touched. It is not an elder race: they are
   neither wiser nor fading, they lost the art and found it again, and nobody
   in the present inherits anything from them.
 - **(b) One system, seven grounds.** All seven are worlds and moons of one
@@ -7100,7 +7104,8 @@ it.
 
 **How long, and how fast** (proposed; the arithmetic derived). About 60,000
 UCSD years. A generation is taken as about 14 years, so each population has
-had about 4,300 generations alone. On Earth, bodies of one species have
+had about 4,300 generations alone, and the people of W7 about 2,900 since
+their own landing. On Earth, bodies of one species have
 moved a long way in far fewer under hard selection: a population of red deer
 shut on a small island fell to about a sixth of its mass in roughly 6,000
 years. So sixty thousand years gives seven clearly different builds of one
@@ -7200,7 +7205,8 @@ depends on which plan is taken, except where a plan is named.
 - **The sign of a mind a still picture can show:** two people stood flank to
   flank and working, or a load slung between two walkers.
 
-**Plan A, the midline walker. Recommended.** The fore limb and the hind limb
+**Plan A, the midline walker. Recommended, with one cost that is his to
+weigh.** The fore limb and the hind limb
 are the legs, long and set one behind the other on the body's midline, so the
 feet fall in a single line. The two flank limbs are the arms. A person in
 motion is steady, as anything on one track is. A person standing still has
@@ -7218,6 +7224,15 @@ and seen from the side, a horse or a llama, since a fore leg and a hind leg in
 profile are what a quadruped shows (*four legs and a level back*, the skill's
 first attractor); head-on, a post on one leg; as an object, a pair of
 dividers. The plan may need the same help the Ossiri needed, a blockout.
+*The cost that is more than a rendering risk:* counted plainly, Plan A has
+two legs, two arms, an upright trunk and two eyes at the top, which is the
+human count. What keeps it off the human frame is where everything is: the
+legs are one behind the other and not side by side, the arms leave the
+flanks at mid-height with no shoulders, there is no head and no neck, and
+the trunk is a blade. This file's test is *"could this be a human with
+features applied?"*, and whether Plan A passes it is a judgement about *A
+singular exception stays singular*. That judgement is his, and a picture
+will inform it better than this paragraph does.
 
 **Plan B, the flank walker.** The same cross, the other way round. The two
 flank limbs are long and are the legs, set wide, and the trunk swings through
@@ -7290,9 +7305,17 @@ storm. W2 is heavy, as Veyr-3 is, and its ground is quiet. None is a
 single biome: *where they live* names the part of each world the people
 hold.
 
-**Which landing came from which** (proposed). Six arks from the Old Ground
-landed on W2 to W6 and, much later, a seventh landing was made on W7 by an
-ark from **W2**. So the people of W2 and W7 are each other's nearest kin.
+**Which landing came from which** (proposed). Five arks from the Old Ground
+landed on W2 to W6. About twenty thousand years after the first of those, a
+sixth landing was made on W7 by an ark from **W2**. So the people of W2 and
+W7 are each other's nearest kin, and W7's people have had about forty
+thousand years on their own ground where the others have had sixty.
+
+**Weight alone does not keep every ground out of the human envelope**
+(derived). W1, W3 and W7 are within a fifth of Earth's weight. What keeps a
+human from living unprotected on those three is the air, and on W3 the light
+as well. The page's wording is *"gravity or atmosphere"*
+(`habitable-for-whom.md`), and for these three it is the atmosphere.
 
 ### What all seven kept, what each world changed, and what drifted
 
@@ -7307,8 +7330,7 @@ of a trunk. Two eyes with a level slit. The hand of four digits (with one
 exception, below). How a child stands: by leaning on a parent's flank. The
 chemistry, and with it what they can eat and breathe.
 
-**Kept, because the physics is the same on all seven** (derived). The eye's
-size against the body, since a lens resolves by its width under any sun. The
+**Kept, because the physics is the same on all seven** (derived). The
 voice's place and working, since all seven have air thick enough to carry
 it. The breathing drive, since all seven were chosen for the same gases.
 The cooling of a walking body through bare hide, within the one band of
@@ -7318,7 +7340,7 @@ temperature the chemistry allows.
 
 | Variable | Which worlds share it | What it did |
 | --- | --- | --- |
-| **Weight** | Heavy: W2, W5. Light: W4, W6 | A leg's natural pace goes with the square root of weight times length (derived). To walk at the Old Ground's pace a body needs longer legs where it is lighter and can afford shorter ones where it is heavier. Light-world people stand near 2.5 to 2.7 m and stay on the midline pair for hours. Heavy-world people stand near 1.7 to 1.8 m, thick in the leg, and walk with the flank limbs down, on four points in a diamond. Their hands are harder for it |
+| **Weight** | Heavy: W2, W5. Light: W4, W6 | A leg's natural pace goes with the square root of weight times length (derived), so the root's leg walks slowly on a light world and a longer leg restores its pace. On a heavy world the driver is load, not pace: a long leg bone bends under a heavier body, and a short thick one bears it. No colony world has a morning to keep up with, so how strongly pace selects there is flagged for the Opus check. Light-world people stand near 2.5 to 2.7 m and stay on the midline pair for hours. Heavy-world people stand near 1.7 to 1.8 m, thick in the leg, and walk with the flank limbs down, on four points in a diamond. Their hands are harder for it |
 | **Star's light** | Red: W5, W7. Hard blue-white: W3 | Under red stars the eye is larger and its pigments are shifted toward the red and the near infrared, where those stars give most of their light. On W3 the opening is narrow, the brow ledge is heavy, and the hide's bloom is thick and pale all over, as a screen |
 | **Air** | Thin: W3, W4. Thick: W1, W2 | The trunk is deeper front to back where each breath holds less. Voices are pitched for the air they carry in |
 | **Cold** | W3, W4 | Shorter flank limbs and a thicker hide. On W4 this pulls against the long legs the light weight allows, and the body shows both |
@@ -7327,8 +7349,9 @@ temperature the chemistry allows.
 **Two things the table shows** (derived).
 
 - *Likeness is not kinship.* The people of W2 and W5 share a build and are
-  not close kin. The people of W2 and W7 are nearest kin and look least alike
-  of any pair. A stranger sorting the seven by eye gets the family wrong.
+  not close kin. The people of W2 and W7 are nearest kin and differ in
+  build, in eye and in shading. A stranger sorting the seven by eye gets the
+  family wrong.
 - *No world is one trait.* Each population sits in several rows at once, and
   no two sit in the same set.
 
@@ -7336,10 +7359,12 @@ temperature the chemistry allows.
 
 - **The shading of the hide.** Dark behind and pale ahead had a use under a
   sun that never rose. Under suns that cross the sky it has none, and on six
-  worlds it has wandered: banded on one, mottled on another, pale throughout
-  on a third, and on W7 **reversed**, pale behind and dark ahead. The
-  markings are how a stranger tells the seven apart, and they are the one
-  difference with no reason behind it.
+  worlds it has wandered: banded on W2, mottled on W4, dark throughout on W5,
+  faded to a faint line on W6, and on W7 **reversed**, pale behind and dark
+  ahead. The markings are how a stranger tells the seven apart, and they are
+  the one difference with no reason behind it. W3's pale hide is the
+  exception: it is a screen against its star, and nothing in its look says
+  that it was selected where the others drifted.
 - **A digit.** The people of W6 have three digits on each hand. Their ark's
   survivors were few, and a rare form among them became the only form.
 - **Which hand leads**, the pitch at which a voice rests, and the shape of
@@ -7347,6 +7372,37 @@ temperature the chemistry allows.
 
 A reader of the markings finds meaning in the chance, and a reader of the
 builds finds kinship in the physics. Both are wrong, and the ground says so.
+
+**The seven bodies, world by world** (proposed; each line composes the rows
+above, and none adds a variable except W6's eclipse).
+
+- **W1, the Old Ground.** The root's build, about 2.2 m, with the old
+  shading, which still has its use there. It is the least changed and it
+  has changed: most of its people now live through the rains and the dark in
+  towns that began as waiting-houses, and their hide is thicker and their
+  trunk heavier than the ark-builders' remains show. Those remains are on
+  the Old Ground, so all seven can be measured against the same ancestor.
+- **W2.** About 1.7 m, thick in the leg, walking on four points with hard
+  hands. A shallow trunk for thick air. Rest in short halts through a
+  19-hour day. Banded.
+- **W3.** About 2.0 m, a little shorter in the leg than the root. A narrow
+  eye under a heavy brow, a thick pale bloom all over, a deep trunk for thin
+  air, short flank limbs and a thick hide for the cold.
+- **W4.** About 2.7 m, long in the leg, standing on the midline pair for
+  hours. A deep trunk for thin air. Short flank limbs and a thick hide for
+  the cold, on the tallest body of the seven. Mottled.
+- **W5.** About 1.75 m, walking on four points. A large eye shifted toward
+  the red. The root's rest in halts of days, kept, under a day of 77 days.
+  Near its poles some still walk a morning. Dark throughout.
+- **W6.** About 2.5 m, long in the leg. An eye with the widest range between
+  bright and dim of the seven, for a noon that goes dark at every eclipse
+  (selected, by a variable only this ground has). Three digits. The shading
+  faded.
+- **W7.** About 2.1 m, the nearest to the root in build, and arrived at
+  twice: its founders came from W2 already shortened by twenty thousand
+  years of weight, and their descendants lengthened again. A large eye
+  shifted toward the red. Rest kept by custom under a sun that does not
+  move. The shading reversed.
 
 ### One people or seven (proposed; choice 4 is how they count)
 
@@ -7468,8 +7524,12 @@ arms on the flanks, and a stance that needs props or a partner. B, the flank
 walker: the same cross with the flank limbs as legs. C, the six-limbed pacer.
 **Recommended: A.** *Basis:* it is derived from the endless walk, it makes
 trust a fact of the stance, and it gives the seven populations differences a
-picture can show. Its costs are stated with it: three untested attractors,
-and reasoning only until the image study (Opus).
+picture can show. Its costs are stated with it. The first is his alone: it
+has the human count of limbs and eyes, arranged otherwise, so he is being
+asked whether that arrangement is far enough from the human frame. The
+others are untested attractors, and reasoning only until the image study
+(Opus). If A is too near, C is the furthest from the human frame and the
+nearest to an Earth animal.
 
 **2. How the dispersal happened.** (a) their own slow arks; (b) one system,
 seven grounds; (c) carried by another hand. **Recommended: (a).** *Basis:* it
@@ -7516,7 +7576,8 @@ The war-band echo is the one to weigh, since no war is assumed of them.
 Inside the record no name here is in use. *Gradari* was not searched.
 
 **8. Smaller points, bundled, each as drafted unless he says otherwise:** the
-air chemistry and the two opposite masks; the seventh landing made from W2;
+air chemistry and the two opposite masks; the last landing made from W2,
+about twenty thousand years after the first;
 three digits on W6; the reversed shading on W7; the ahead, abreast and behind
 marking; *the count is what has answered*.
 

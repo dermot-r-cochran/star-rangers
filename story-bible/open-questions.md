@@ -213,14 +213,14 @@ His choice of 18 December 2026 (`origin: accepted`; the other alternatives he wa
 
 **The eight choices** (`origin: recommendation`; set out in full at the end of the section):
 
-1. **The root body.** A, the midline walker: a cross of four limbs, legs fore and hind on one line, arms on the flanks, steady in motion and at rest either propped or leaning on a partner; B, the flank walker; C, a six-limbed pacer. **Recommended: A.** Basis: derived from the endless walk, and it makes trust a fact of the stance. Reasoning only: the image study is owed (Opus).
+1. **The root body.** A, the midline walker: a cross of four limbs, legs fore and hind on one line, arms on the flanks, steady in motion and at rest either propped or leaning on a partner; B, the flank walker; C, a six-limbed pacer. **Recommended: A.** Basis: derived from the endless walk, and it makes trust a fact of the stance. Its cost, his to weigh: A has the human count of limbs and eyes, arranged otherwise, so the question is whether that is far enough from the human frame. Reasoning only: the image study is owed (Opus).
 2. **How the dispersal happened.** (a) their own slow arks; (b) one system, seven grounds; (c) carried by another hand. **Recommended: (a).** Basis: the record's own ark history under another sun, with no new physics and a known origin. Its cost: a starfaring people sixty thousand years back, new to the record.
 3. **How long ago.** (a) about 60,000 years, one kind in seven builds; (b) about a million, seven kinds; (c) unsaid. **Recommended: (a).**
 4. **How they count themselves.** (a) one people on seven grounds, with no first ground; (b) seven kindred peoples; (c) left to differ by ground. **Recommended: (a), with (c) at the edges.**
 5. **Where they stand with the Federation, the Union and the Corps.** (a) long known, each ground deciding for itself; (b) newly met, told as a season; (c) left open. **Recommended: (a).** Basis: the Ossiri already hold the first-contact season.
 6. **The lineage line.** `cross-biosphere-taxonomy.md` heads a section *Never More Than One World*. (a) clarify, when a page needs it, that a lineage never leaves one biosphere, with humans as the standing case; (b) leave the page alone. **Recommended: (a).** The page is not edited here.
 7. **Names.** (a) *Comitari*, from Latin *comitari*, to go along with; (b) *Gradari*; (c) no name yet. **Recommended: (a).** One echo stated: *comitatus*, a war-band.
-8. **Smaller points, bundled:** the air and the two opposite masks; the seventh landing made from a colony; three digits on one world; the reversed shading on another; the *ahead, abreast, behind* marking; *the count is what has answered*. **Recommended: each as drafted.**
+8. **Smaller points, bundled:** the air and the two opposite masks; the last landing made from a colony, about twenty thousand years after the first; three digits on one world; the reversed shading on another; the *ahead, abreast, behind* marking; *the count is what has answered*. **Recommended: each as drafted.**
 
 **Owed:** the Opus check of the section's *Figures*; after his ruling, the image study, and notes in `ecology-design.md`, `mind-design.md` and `language-design.md`.
 
