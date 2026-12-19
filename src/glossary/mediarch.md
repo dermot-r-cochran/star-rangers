@@ -50,7 +50,7 @@ Boundary anomalies are not counterexamples. [Boundary zones produce lawful disag
 
 The dual obligation above is not an administrative arrangement laid over the forces. It is the shape the forces already have.
 
-Each force-domain has a **local** aspect, the force behaving ordinarily inside one membrane, which is where a zone's Principal governs it. It also has a **continuity** aspect: that same force holding across boundaries and across universes, which runs up the Telearch line because only a trans-membrane office can hold a trans-membrane fact.
+Each force-domain has a **local** aspect, the force behaving ordinarily inside one zone, which is where that zone's Principal governs it. It also has a **continuity** aspect: that same force holding across boundaries and across universes, which runs up the Telearch line because only a trans-membrane office can hold a trans-membrane fact.
 
 **Gravity is the domain where the second aspect is measurable rather than merely structural.** Gravity is geometry, so it reaches between membranes through the [bulk](/star-rangers/glossary/local-bulk/) they share, and the [Common Manifold](/star-rangers/glossary/common-manifold/)'s 12–15 band spreads its strain. So a coherent mass registers across a narrowed [Interval](/star-rangers/glossary/interval/) as a [Membrane Shadow](/star-rangers/glossary/membrane-shadow/), and at the Type III extreme as a transient gravity tunnel. Electromagnetics and Nature are confined to their own membrane and have no reach; their continuity is real and never shows up on an instrument as a far-side effect. See [What Crosses the Interval, and Why](/star-rangers/lore/concordant-membranes/).
 
