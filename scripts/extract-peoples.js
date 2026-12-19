@@ -10,7 +10,13 @@
 //
 //   1. the people pages: every lore page in category "Species", the extra
 //      people pages scripts/extract-places-and-peoples.js names, and the
-//      peoples the place pages name without a page of their own;
+//      peoples the place pages name without a page of their own; and,
+//      since 19 December 2026 (Dermot's "update, add or extend skills and
+//      artifacts as needed"), the peoples designed in species-design.md
+//      that have no page anywhere in src/ yet, each shown as "design, no
+//      page yet" under the name its section heading gives it, with how that
+//      name stands (a working name, a working heading, the Survey's word)
+//      quoted from the record;
 //   2. src/lore/cross-biosphere-taxonomy.md's frames table, for each people's
 //      frame (or the people's own page, where it states one the table lacks);
 //   3. story-bible/species-design.md, for whether a people has a body section,
@@ -51,7 +57,21 @@ const STATUS = {
   undesigned: "portraits without a design",
   none: "no design yet",
   notRelevant: "body not relevant",
+  // A body section and no people page yet. Last, so the earlier statuses
+  // keep their places in the published page's colour key.
+  designOnly: "design, no page yet",
 };
+
+// The "## " sections of species-design.md that are about bodies in general,
+// not one people's body. Every other "## " section should be some row's
+// design (or hold it); one that is neither is reported as a warning, so a
+// people designed after this table was written is not missed.
+const GENERAL_SECTIONS = [
+  "Scope: where a homeworld may be", "The good news: most of it is already written",
+  "The questions that actually decide a body", "Is dexterity a requirement?", "Traps specific to this setting",
+  "The uniform equivalent", "Marks of belonging", "Where this goes",
+  "Living with other life", "Minds they make", "In the Corps",
+];
 
 // How a portrait stands against its people's design:
 //   agrees        made or judged against the design, as the record says;
@@ -82,6 +102,9 @@ const FORCED = "what the record already forces about the body (the 13 August not
 // and the sentence holding each is the line shown. `pageBody` is a sentence
 // from a page that carries the body itself. `portraits` gives each
 // character's check against the design, with a quote from the record.
+// A people with a body section and no page has `page: null`, and `naming`
+// says how its name stands, with a quote from species-design.md: the board
+// shows a working name as a working name. Such rows come after the others.
 const PEOPLES = [
   {
     id: "cerebraun", name: "Cerebraun", page: "src/lore/cerebraun.md", places: "cerebraun", species: ["Cerebraun"],
@@ -317,6 +340,62 @@ const PEOPLES = [
     pageBody: ["src/lore/solstavi.md", "A Solstavi is long, broad and low"],
     portraits: {},
   },
+  // Designed in species-design.md, no page yet (19 December 2026).
+  {
+    id: "caldra", name: "The people of Caldra", page: null, places: null, species: [],
+    naming: { standing: "working heading; no name yet", quote: "The people of Caldra (working heading; no name yet)" },
+    frame: null,
+    design: {
+      heading: "The people of Caldra (working heading; no name yet) — a body from the vent", scope: "body sheet",
+      date: { text: "2 December 2026; kept as drafted 3 December 2026", quote: "Read 3 December 2026: every chosen point kept as drafted" },
+      body: "The body stands astride a vent mouth on a ring of limbs rooted in the floor", colour: "The body's surfaces are mineral black, iron rust and silica white",
+    },
+    portraits: {},
+  },
+  {
+    id: "clivari", name: "Clivari (the Ensemble)", page: null, places: null, species: ["Clivari"],
+    naming: { standing: "working names", quote: "Clivari, the Ensemble, of Clivane — a life from the slope (working names" },
+    frame: null,
+    design: {
+      heading: "Clivari, the Ensemble, of Clivane — a life from the slope", scope: "body sheet; the body ruled as the ring of five",
+      date: { text: "10 December 2026; all six choices ruled 10 December 2026", quote: "Status: proposed; all six choices ruled (A to F), 10 December 2026" },
+      body: "Five limbs are set evenly round its rim", colour: null,
+    },
+    portraits: {},
+  },
+  {
+    id: "the-tessellate", name: "The Tessellate", page: null, places: null, species: ["Tessellate"],
+    naming: { standing: "the Survey's word, not their own name", quote: "The Tessellate (the Survey's word, not their own name)" },
+    frame: null,
+    design: {
+      heading: "The Tessellate (the Survey's word, not their own name) — the body, from his picture", scope: "body sheet; ruled A, one body, one unbroken tiling",
+      date: { text: "ruled 14 December 2026", quote: "Ruled 14 December 2026: the reading of bodies are energy" },
+      body: "One person is one body: a single gathering of some hundreds of empty many-sided cells", colour: "so the body is purple by the light that falls on it",
+    },
+    portraits: {},
+  },
+  {
+    id: "ossiri", name: "Ossiri", page: null, places: null, species: ["Ossiri"],
+    naming: { standing: "the people's own name, ruled 15 December 2026", quote: "Ossiri is the people's own name" },
+    frame: null,
+    design: {
+      heading: "The Ossiri, of Lentane — a body from the stand", scope: "body sheet; ruled Plan B, two clasps and a line",
+      date: { text: "15 December 2026; all six choices ruled 15 December 2026", quote: "Status: all six choices RULED, 15 December 2026." },
+      body: "A deep, broad fore-body about 0.9 m long", colour: "A dusky russet-plum for both stems and nap",
+    },
+    portraits: {},
+  },
+  {
+    id: "comitari", name: "Comitari", page: null, places: null, species: ["Comitari"],
+    naming: { standing: "working name", quote: "Comitari (working name)" },
+    frame: null,
+    design: {
+      heading: "Comitari (working name) — one root, seven worlds", scope: "body sheet; ruled Plan D2, image study owed",
+      date: { text: "18 December 2026; ruled in full 19 December 2026", quote: "Status, 19 December 2026: RULED in full." },
+      body: "Three limbs, alike in length and thickness, each about 1.3 m", colour: "On the Old Ground it is dark behind and pale ahead",
+    },
+    portraits: {},
+  },
 ];
 
 // ---------------------------------------------------------------------------
@@ -391,6 +470,7 @@ function proseText(raw) {
 
 function statusFor(p) {
   if (p.bodyNotRelevant) return STATUS.notRelevant;
+  if (p.design && p.page && !p.page.file) return STATUS.designOnly;
   const pictured = p.characters.filter(c => c.check !== "none");
   if (p.design) {
     if (p.characters.length && p.characters.every(c => c.check === "agrees" || c.check === "kept")) return STATUS.done;
@@ -469,10 +549,13 @@ function build(root = REPO_ROOT, peoples = PEOPLES, opts = {}) {
     const where = `people ${r.id}`;
     if (seen.has(r.id)) failures.push(`${where}: duplicate id`);
     seen.add(r.id);
-    const page = read(r.page);
-    if (!page) failures.push(`${where}: ${r.page} does not exist`);
+    const page = r.page ? read(r.page) : null;
+    if (r.page && !page) failures.push(`${where}: ${r.page} does not exist`);
+    if (!r.page && !r.design) failures.push(`${where}: a people with no page needs a design section`);
+    if (!r.page && !r.naming) failures.push(`${where}: a people with no page needs a naming rule`);
     if (r.places && !placesRules[r.places]) failures.push(`${where}: places slug ${r.places} is not in extract-places-and-peoples.js`);
-    const pageUrl = urlFor(r.page, page && page.data);
+    const pageUrl = r.page ? urlFor(r.page, page && page.data) : null;
+    const naming = r.naming && quoteIn(DESIGN_FILE, r.naming.quote, `${where} naming`) ? { standing: r.naming.standing, source: DESIGN_FILE, quote: r.naming.quote } : null;
 
     // Frame: the rule's, checked against its quote, else the table's row
     // whose members link this page.
@@ -552,7 +635,7 @@ function build(root = REPO_ROOT, peoples = PEOPLES, opts = {}) {
       else warnings.push(`${where}: ${r.page}'s image ${img} is not on disk`);
     }
     const people = {
-      id: r.id, name: r.name,
+      id: r.id, name: r.name, ...(r.naming ? { naming } : {}),
       page: { file: r.page, title: page && page.data.title ? String(page.data.title) : null, url: pageUrl, picture },
       frame, frameNote, design: des, designNote, pageBody, bodyNotRelevant: bnr, characters,
     };
@@ -564,6 +647,19 @@ function build(root = REPO_ROOT, peoples = PEOPLES, opts = {}) {
     if (claimed.has(c.id) || !c.species) continue;
     if (NOT_A_PEOPLE.some(s => c.species.startsWith(s))) continue;
     warnings.push(`${c.file}: species "${c.species}" names no people in the table`);
+  }
+
+  // Every "## " section of the design note is general, or some row's design
+  // (directly, or as the "## " a row's "### " design sits under).
+  const used = new Set();
+  for (const r of peoples) {
+    if (!r.design) continue;
+    const s = sections.find(x => x.heading.startsWith(r.design.heading));
+    if (s) used.add(s.level === 2 ? s.heading : s.parent);
+  }
+  for (const s of sections) {
+    if (s.level !== 2 || used.has(s.heading) || GENERAL_SECTIONS.some(g => s.heading.startsWith(g))) continue;
+    warnings.push(`${DESIGN_FILE}:${s.line}: the section "${checkText(s.heading).trim().slice(0, 80)}" is no row's design and not a general section`);
   }
 
   const count = Object.fromEntries(Object.values(STATUS).map(v => [v, out.filter(p => p.status === v).length]));
@@ -579,7 +675,7 @@ function build(root = REPO_ROOT, peoples = PEOPLES, opts = {}) {
   return { data, failures, warnings };
 }
 
-module.exports = { parseSections, parseFrames, sentenceAt, proseText, statusFor, build, PEOPLES, STATUS, CHECKS };
+module.exports = { parseSections, parseFrames, sentenceAt, proseText, statusFor, build, PEOPLES, STATUS, CHECKS, GENERAL_SECTIONS };
 
 if (require.main === module) {
   const outfile = process.argv[2];
