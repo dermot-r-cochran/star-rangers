@@ -16749,3 +16749,32 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
 - **Guessed:** the plain, the light and the carved post. The Old Ground is not drawn from a page.
 - **Flaws passed, named:** the eye has a lid and creases, where the design has a flush slit, and the slab reads a little as moulded. Both are worth a fix in the first portrait.
 - **What failed on the way:** in round 1, the pads grew toenails. Throughout, the facing pair's lifted pads came back as human fingers, so the pair is owed an artist's impression or a diagram, not another round.
+
+### 133. The Comitari, the leaning pair — an artist's impression, a reference frame owed to no page yet (written and filed 19 December 2026, Opus, desktop)
+
+**Why.** The facing pair failed in both photographic rounds of the blockout study (§ 132; `species-design.md`, *Plan D2 blockout study*), so under the rule ruled with the body it went to an artist's impression. Two painted rounds and a survey-plate round failed. Dermot asked for another try, verbatim *"Try again"*, and on seeing round 3 he said, verbatim, *"Yes, file it"*. Of the painting he said, verbatim, *"Looks odd, cute and also pleasingly different"*: odd and different are what *Strange is the success* asks for (`species-design.md`), and the cuteness comes mostly from the lidded eyes, named below as the flaw. As with § 132, the people has no page yet, so the frame is kept as a reference at `image-out/comitari-d2-pair-impression.jpg` (1200 px, `-Finish 0` as for every artist's impression, tagged *generated*). It is filed under `src/images/` when a page needs it, and its alt opens *An artist's impression*.
+
+- **Type:** an artist's impression (oil painting) from a 3D blockout, round 3, take 1.
+- **Tool:** Blender 5.2 (the pair scene of `scripts/blockouts/comitari-d2.py`, changed for this round so that the fore pads are plain discs pressed against the ends of a short drum), then `gemini-3.1-flash-image` at 2K through `scripts/image-edit.js --provenance generated`.
+- **References:** the blockout render only.
+- **Prompt of record:**
+
+> An artist's impression, painted in oils on canvas by a serious wildlife and expedition painter of the 29th century, in a restrained naturalist manner: visible brushwork, true colour, careful anatomy, a real painting and not a photograph, a render or an illustration for children. 16:9. Use the attached grey blockout only for the shapes, their places and proportions, and the camera; paint everything else.
+>
+> What it shows: two grown people of a non-human people working together on the open plain of their home world. Each body is one tall upright slab, a little taller than a person, flat-sided and blade-like, with a level top edge, standing on exactly three limbs and no more. The two face each other and lean together, so that the upper front corners of their slabs press together and the two bodies make an arch. Each stands on its two hind legs, set side by side at the back. Each has lifted its one front limb off the ground, and the two front limbs curve down under the arch and carry a short, round, tightly woven drum between them, about as long as it is wide, held only by the two front pads pressed flat against its two round ends. No head, no neck, no arms, no fourth limb, no tail.
+>
+> The front edge of each slab is blank: no face, no nose, no mouth, no opening. Where the two upper corners meet, the hide is thick, bare and worn paler. Each has one small dark eye on its flat side, a hand's breadth back from the front edge and a third of the way down: a small dark eye set flush in the hide, a narrow horizontal slit no bigger than a thumbnail, calm and level, with no eyelid, no lashes, no brow and no wrinkles round it, not round and not glossy.
+>
+> The limbs are long, thick and muscular, alike in thickness. The hind legs end in broad round pads set flat on the ground, with four short blunt digits round each pad lifted clear of the ground. Each front limb ends in one broad, round, smooth pad like the sole of an elephant's foot, pressed flat against one end of the drum so that the drum is squeezed between the two pads. Nothing grips, wraps, cups or curls: the drum is held by pressure alone. No digits show. Nothing in the picture looks like a hand, fingers, a thumb, a fist, knuckles or nails.
+>
+> The hide: bare, thick, weathered skin with a pale dusty bloom, finely creased; deep umber-brown over the back of each slab, shading to pale buff along the front edge.
+>
+> The place: a wide, damp plain under a low orange sun near the horizon, long shadows, the ground covered in short, dense, bright yellow-green new growth, a carved wooden post at the right. Calm, unhurried, quietly intimate.
+>
+> No lettering, no signature, no text. Not a cartoon, comic, anime, clip art, children's-book illustration, mascot, flat outline-and-fill or exaggerated proportions. It must not become a giraffe, bird, horse, elephant, ape, insect, robot, table, sign, standing stone or wardrobe.
+
+- **Canon the picture asserts:** two people facing, leaning together with the worn upper corners of their bodies bearing on each other, each on its two hind legs with its single front limb lifted and free; the two front pads working together; three limbs each, blank leading edges, one eye on each flank, the hide dark behind and pale ahead.
+- **Not what it shows, though it may seem to:** the front pads carry four long digits (*Plan D2*, *Every limb ends the same way*). They are drawn out of sight here on purpose, because every frame that showed them drew human fingers. The picture is not evidence of a people without hands.
+- **Guessed:** the drum, the plain, the light and the post.
+- **Flaws passed, named:** the eyes have a lid and creases, where the design has a flush slit.
+- **What failed on the way:** any grip, wrap or cupping by the front pads came back as human hands: crossed or steepled fingers, mittens, cupped palms. The survey-plate form drew four-legged, elephant-like bodies. A load pressed between two flat pads was the first framing that held.
