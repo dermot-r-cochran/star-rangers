@@ -16721,3 +16721,31 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
   - **Canon the picture asserts:** both palms on the rock, the hand already off the cord; the two bottles down beside her; *the cord ran straight and that the three stones lay as they had been laid*.
   - **Guessed:** a camera worn at her chest, which no page gives her; the bottles' size; the poles' colour and surface.
   - **Filed 17 December 2026**, as 4A, at Dermot's *"Yes, publish all"*: the prompt above run with round 1, take 4 as its reference, take 1, then one edit to lay the bottles beside her arm. Round 1 showed her kneeling, from the side; those takes, and two rounds of edits of them, were set aside because her face showed or the pose was unflattering. **Flaws passed, named:** the nearest pole runs out of the top of the frame; the cord between the poles sags; the bottles are large. The take passed over, 4B, had them smaller and farther off.
+
+### 132. The Comitari, one person on three — a reference frame owed to no page yet (written and filed 19 December 2026, Opus, desktop)
+
+**Why.** This is the image study of the ruled body, Plan D2 (`species-design.md`, *Plan D2 blockout study*). Shown the near pass, Dermot said, verbatim, *"Yes, file it"*. The people has no page yet, and the section's rule is that pages come only when a chapter or he asks. As with section 52, filing a frame under `src/images/` with no page to use it would fail `validate-content.js` on an unreferenced file. So the frame is kept as a reference, at `image-out/comitari-d2-alone.jpg` (1200 px, finish strength 1, tagged *generated*). It is filed under `src/images/` when a page needs it, and the prompt below is the prompt of record.
+
+- **Type:** a 3D blockout made photographic, round 2, take 1.
+- **Tool:** Blender 5.2 (`scripts/blockouts/comitari-d2.py alone`, Cycles, 1600×900), then `gemini-3.1-flash-image` at 2K through `scripts/image-edit.js --provenance generated`.
+- **References:** the blockout render only.
+- **Prompt of record:**
+
+> Make the attached grey blockout into a real photograph taken inside the world by a 29th-century camera, available light, 16:9. Keep every shape, its place and its proportion exactly, and the camera. There is one body: one tall upright slab, a little taller than a person, flat-sided and blade-like, with a level top edge, standing on exactly three limbs and no more: two long legs at the back, side by side, and one limb planted ahead of it on the ground. The three feet stand apart, two behind and one in front. Add nothing to the body: no head, no neck, no arms, no fourth limb, no tail. The only things to supply are living hide, light, the ground and the air.
+>
+> What it is: one grown person of a non-human people, standing still and looking out across the plain. They are a person and not an animal or a machine.
+>
+> The front edge of the slab is blank: no face, no eye, no nose, no mouth, no opening, no fold; at its upper corner the hide is thick, bare and a little worn. There is one small, dark, deep-set eye on its flat side, a hand's breadth back from the front edge and a third of the way down, with a narrow level slit and no eyelid, no lashes, no brow and no wrinkles round it, like the eye of a fish or a lizard set flush in the hide; from here only that one eye is seen.
+>
+> The limbs: long, thick, living limbs with real muscle and tendon, alike in thickness, slightly bowed. Each ends in a broad round pad set flat on the ground, with four short blunt digits lifted clear of the ground round the pad. No nails, no toenails, no claws, no hooves, no human fingers or toes, no bird toes.
+>
+> The hide: bare, thick, weathered living skin, matte and dry, with a dusty pale bloom on it like the bloom on a plum, finely creased and pitted, scuffed at the corners, over real weight. Plainly two-toned: deep umber-brown, almost black, over the whole back half of each slab, shading to pale buff only along the front edge. It must not look smooth, moulded, inflated, sculpted or like leather upholstery. No fur, no hair, no spots, no stripes.
+>
+> The place: a wide, open, damp plain on another world under a low orange sun near the horizon, to the left, throwing long shadows. The ground is covered in short, dense, fresh new growth, low and bright yellow-green. A carved wooden post stands behind the body. Natural full colour, normal exposure, deep focus. A real documentary photograph from a real camera: real lens rendering, slight grain, small imperfections, a little dust in the air, the bodies sitting in the light and shadow of the place, never a studio or CGI look.
+>
+> Nobody and nothing else in frame, no lettering, no text. It must not become a giraffe, ostrich, bird, horse, elephant, ape, insect, spider, robot, walking machine, table, stool, sign, standing stone, wardrobe, box, toy or puppet. No render, CGI, 3D model, clay, rubber, plastic or plush.
+
+- **Canon the picture asserts:** exactly three alike limbs, two behind side by side and one ahead on the centre line, under an upright slab with a level top; a blank leading edge; one eye on the flank; the hide dark behind and pale along the leading edge; broad pads on the ground with the digits lifted clear.
+- **Guessed:** the plain, the light and the carved post. The Old Ground is not drawn from a page.
+- **Flaws passed, named:** the eye has a lid and creases, where the design has a flush slit, and the slab reads a little as moulded. Both are worth a fix in the first portrait.
+- **What failed on the way:** in round 1, the pads grew toenails. Throughout, the facing pair's lifted pads came back as human fingers, so the pair is owed an artist's impression or a diagram, not another round.

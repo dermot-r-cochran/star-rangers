@@ -36,6 +36,8 @@ if anything makes it easier to apply. The one new caution is naming: a familiar
 animal in a species' name describes the observers who coined it, so it is never
 a licence to reach for that animal's body when briefing an image.
 
+**Strange is the success — 19 December 2026.** Dermot's direction, verbatim: *"If a non-human people look like strange beings from another world then that is a success. In the 29th century "alien" would mean non-conventional biology, in addition to being non-humanoid or non-terrestrial, for example the energy beings."* So the test a frame of a non-human people must pass is not only that it is not a human with features applied, and not an Earth animal. A frame that reads as a strange being from another world has succeeded, and it is not to be pulled back toward something familiar. In the record's present, *alien* names a biology that breaks the expected pattern: a body built on chemistry, energy or form unlike any Earth life. The Tessellate, whose bodies are energy, are the far end of that range, and they remain its singular exception.
+
 ## Scope: where a homeworld may be
 
 Dermot, 13 August 2026: **anywhere in the known Concordant, or elsewhere in the
@@ -6956,7 +6958,7 @@ written with the world.
 - **The count held.** All eight frames show exactly three limbs on each body, two behind and one ahead, with no ape, no human and no four-legged animal. Words alone drew a fourth limb or an ape in all sixteen frames of the Plan A and Plan D studies. Dermot, on round 1, verbatim: *"Those are the most unusual body shapes yet - which is actually good"*.
 - **The person alone is a near pass** (round 2, take 1). It has the count, pads without nails, and the hide dark behind and pale along the leading edge. The eye came back with a lid and creases, against the design's flush slit, and the slab still reads a little as a moulded thing.
 - **The pair fails on the hands.** In all four pair frames the two lifted pads came back as long fingers, crossed or steepled. That held when round 2 set the pads apart in the blockout and the prompt forbade fingers. The arch and the blank, worn bearing ridges read well in round 2.
-- **Owed.** Under the rule above, the pair goes to an artist's impression or a diagram. Whether the near pass of the person alone is filed is his pick.
+- **Owed.** Under the rule above, the pair goes to an artist's impression or a diagram. He picked it the same day, verbatim *"Yes, file it"*. It is kept as a reference frame until the people has a page (`images.md`, § 132).
 
 **Status as first drafted: proposed. Nothing below is ruled except the premise.** The premise
 is his choice of 18 December 2026, verbatim *"One root spread across seven
