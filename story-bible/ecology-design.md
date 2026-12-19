@@ -2957,12 +2957,16 @@ it, **derived** where it follows from the design by real physics or ecology,
 where it is left open on purpose. Nothing about the body moves. Nothing is
 written to `src/`. The two choices that are his are numbered 11 and 12,
 continuing that section's ten, and are set out in
-`intake-2026-12-19-comitari-ecology-mind-language.md`.
+`intake-2026-12-19-comitari-ecology-mind-language.md`. Both were ruled (a),
+as recommended, on 19 December 2026 (*Choices for him*, below).
 
 **The question this section was asked to carry.** Shown the body on 19
 December 2026, he remarked that these people look too clumsy to survive
 predators, and that their ecology is not Earth's (relayed to this session in
-paraphrase, so not quoted). The design's answer is its point 6: what kills a
+paraphrase, so not quoted as first written). His words, verbatim, added the
+same day from the session that held the exchange, with his slip in
+*non-terrestrial* corrected: *"They look too clumsy to have survived in a
+hostile environment with predators but their ecology is non-terrestrial"*. The design's answer is its point 6: what kills a
 large animal on the Old Ground is *"being overtaken"*, and *"Not a hunter and
 not a fall"*. This section has to make a web in which that is true for a
 reason, and it says below how far the reason is derived and where it becomes
@@ -3107,7 +3111,7 @@ where they first appear.
   graded band adds where: at the rear, in the last days before the rain.
   Where the belt narrows, walkers are pressed together, the ways are eaten
   bare and the slowest fall back soonest (derived, if the belt narrows:
-  choice 11).
+  choice 11, ruled (a) on 19 December 2026, so it does).
 
 ### Why nothing hunts a walker
 
@@ -3239,7 +3243,9 @@ table gives, and adds no climate).
 
 ### Figures to check
 
-Worked on Fable, 19 December 2026. **Owed an Opus check.** Earth's
+Worked on Fable, 19 December 2026. **Checked on Opus, 19 December 2026:
+all agree**, row by row below, recomputed with node; one wording fix, and no
+conclusion moves. (*As first written:* owed an Opus check.) Earth's
 yardsticks are used, as in the design's own *Figures*, and whether they suit
 this chemistry is not checked.
 
@@ -3255,9 +3261,24 @@ this chemistry is not checked.
   | 65° | 2.98 km/h, 0.83 m/s | 0.17 m | 0.34 m |
   | 75° | 1.82 km/h, 0.51 m/s | 0.06 m | 0.13 m |
 
-  The dawn's pace at each latitude is the circle of latitude (radius 5,925
-  km) over 220 days, as in the design. A leg of 1.3 m at 58 degrees walks
-  at a Froude number of about 0.10, which is a slow walk.
+  The dawn's pace at each latitude is the circle of latitude (the world's
+  radius of 5,925 km times the cosine of the latitude) over 220 days, as in
+  the design. A leg of 1.3 m at 58 degrees walks at a Froude number of about
+  0.10, which is a slow walk.
+
+  *Checked on Opus, 19 December 2026: agrees.* g = 0.83 × 9.81 = 8.142
+  m/s²; pace = 2π × 5,925 km × cos(latitude) / (220 × 86,400 s); shortest
+  leg = v² / (0.5 g); easy leg = v² / (0.25 g). 50°: 1.259 m/s, 4.53 km/h,
+  0.389 m, 0.779 m. 58°: 1.038 m/s, 3.74 km/h, 0.265 m, 0.529 m. 65°: 0.828
+  m/s, 2.98 km/h, 0.168 m, 0.337 m. 75°: 0.507 m/s, 1.82 km/h, 0.063 m,
+  0.126 m. The design's 1.3 m leg at 58° gives a Froude number of 0.102.
+  Eleven days at 89.7 km a day is 986 km. *Wording fixed:* the line first
+  read *"the circle of latitude (radius 5,925 km)"*; 5,925 km is the
+  world's radius (the design's *Figures*), and the circle at 58 degrees has
+  a radius of 3,140 km. The paces were worked from the right figure, so no
+  number changes. The Froude numbers of 0.5 for the change to a run and
+  about 0.25 for an easy walk are Earth yardsticks quoted from memory and
+  not checked here against a source.
 - **The walking tax.** With the design's two yardsticks (rest: 70 × mass to
   the power 0.75, in kilocalories a day; walking: 10.7 × mass to the power
   −0.316, in joules for each kilogram and metre) over 89,760 m a day:
@@ -3271,14 +3292,31 @@ this chemistry is not checked.
 
   The share falls slowly with size. So the sum by itself does not keep
   small bodies out of the walk. The leg does.
+
+  *Checked on Opus, 19 December 2026: agrees.* Rest = 70 × M^0.75 kcal a
+  day × 4,184 J / 86,400 s; walk = 10.7 × M^0.684 × 89,760 m / 86,400 s.
+  1 kg: 3.4 W, 11.1 W, 0.766. 10 kg: 19.1 W, 53.7 W, 0.738. 200 kg: 180.3
+  W, 416.7 W, 0.698. 1,000 kg: 602.8 W, 1,253.0 W, 0.675. At 200 kg the
+  whole is 597 W, the design's checked 600. The two yardsticks are the
+  design's, taken from Earth's literature, and were not checked here
+  against a source.
 - **A hunter's share.** A tenth of the walkers' intake, less the seven
   tenths spent keeping pace, is three hundredths, about a thirtieth. The
-  tenth is this file's own round figure.
+  tenth is this file's own round figure. *Checked on Opus, 19 December
+  2026: agrees.* The seven tenths is the walking share at 200 kg above
+  (0.698); 0.1 × (1 − 0.698) = 0.030, one part in 33. The tenth passed up
+  a food pyramid is an Earth rule of thumb, not checked here against a
+  source.
 - **Ground trodden.** A round pad 0.25 m across is assumed for the sum
   only. 192,300 footfalls a day cover about 9,400 m². If young growth
   stands at about 250 g of fresh weight on a square metre (an Earth
   figure, assumed), that ground holds about 2,400 kg, of which a walker
-  takes 23 kg: about a hundredth.
+  takes 23 kg: about a hundredth. *Checked on Opus, 19 December 2026:
+  agrees.* Pad area π × 0.125² = 0.0491 m²; × 192,300 = 9,440 m²; × 0.25
+  kg = 2,360 kg; 23.4 kg is 0.0099 of it. 23.4 kg over 192,300 footfalls
+  is 0.122 g. The footfalls and the 23.4 kg are the design's checked
+  figures; the pad and the 250 g are assumptions, as marked, and the 250 g
+  is not checked against a source.
 - **Not worked:** how much the flush grows in a day; how many walkers a
   kilometre of the belt carried; the cost of flight in that air; anything
   about the rains, the flood, the dry or the dark beyond the design's
@@ -3323,9 +3361,10 @@ takes a figure before Opus has checked it.
 ### Choices for him
 
 Numbered after the design's ten. Each is also in the intake and indexed in
-`open-questions.md`.
+`open-questions.md`. Both were ruled (a), as recommended, on 19 December
+2026 (`origin: accepted`).
 
-**11. Whether the way round the Old Ground is closed.** The design has a
+**11. Whether the way round the Old Ground is closed.** **RULED (a), 19 December 2026**, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`). The design has a
 belt of land that *"runs most of the way round the world"*, and a root stock
 that walked *"all the way round the world and round again"*. A walk that
 never ends needs unbroken ground at some latitude.
@@ -3340,7 +3379,7 @@ never ends needs unbroken ground at some latitude.
 - **(c) Leave it not established.** The web above stands either way, less
   the necks.
 
-**12. What the design's *"their crops and their stock"* covers.** The people
+**12. What the design's *"their crops and their stock"* covers.** **RULED (a), 19 December 2026**, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`). The people
 do not eat flesh by any ruled line: the intake takes growth.
 - **(a) Recommended: the stock are other walkers of the root web, kept and
   never eaten.** They are kept for carrying and drawing, since a person on

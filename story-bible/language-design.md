@@ -1026,9 +1026,9 @@ carried. `ossiri-pages-draft.md` is not edited by this entry.
 
 ---
 
-## The Comitari (working name): how they speak, how it is rendered, and how they are named (19 December 2026, Fable) — three choices OPEN
+## The Comitari (working name): how they speak, how it is rendered, and how they are named (19 December 2026, Fable) — three choices RULED (a), 19 December 2026 (first put as three choices OPEN)
 
-**Status: proposed, with three choices open for him.** On 19 December 2026
+**Status: choices 15 to 17 RULED (a), as recommended, on 19 December 2026**, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`); everything else here stays proposed. *As first written:* **proposed, with three choices open for him.** On 19 December 2026
 Dermot directed, verbatim, *"Hand the ecology, mind and language notes to
 Fable"* (`origin: his` for the direction; it approves none of what follows).
 This is the language entry that `species-design.md`, *Comitari (working name)
@@ -1250,7 +1250,7 @@ people:
 ### Traps
 
 - **No conlang.** Nothing of theirs is spelled except, if choice 16 (a) is
-  taken, a person's call as a surveyor's ear caught it.
+  taken (it was, 19 December 2026), a person's call as a surveyor's ear caught it.
 - **No arcane language** (his ruling of 14 December 2026). The pace call is
   not a word of command: it sets a pace as a yawn sets off a yawn, and it
   has no hold on anyone who does not take it up. The *long answer* is a
@@ -1275,13 +1275,13 @@ Nothing now. When the people's page is wanted, it takes from here the
 voice's place, the three ways of saying, the courtesy of coming abreast,
 whichever names he rules, and the pronoun decision, which has to be made
 before the page can be written. The glossary entries for the survey name
-and for their own name follow his ruling on choice 15, each with its *In
+and for their own name follow his ruling on choice 15 ((a), 19 December 2026), each with its *In
 Union Irish* line under the skill's rules for a people's own name and for a
 name that is already a translation.
 
 ### Choices for him
 
-**15. Their own name, in translation.** The design's ruled choice 7 (a)
+**15. Their own name, in translation.** **RULED (a), 19 December 2026**, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`). The design's ruled choice 7 (a)
 keeps *Comitari* as the survey's name and leaves their own to this note. No
 word of theirs is printed, so the choice is of a rendering.
 - **(a) Recommended: *the Abreast* for what a ground's languages call its
@@ -1302,7 +1302,7 @@ word of theirs is printed, so the choice is of a rendering.
   page needs one.
 - **(c) No rendering until a page.** *Comitari* stands alone for now.
 
-**16. How a person is named, and how the name is written.**
+**16. How a person is named, and how the name is written.** **RULED (a), 19 December 2026**, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`).
 - **(a) Recommended: two parts.** A **call**: short, voiced, made to carry
   to someone ahead on a way, given young and kept for life. A **laid
   name**: what others have come to say of how the person walks, works or
@@ -1323,7 +1323,7 @@ word of theirs is printed, so the choice is of a rendering.
 
 No person is named under any of the three.
 
-**17. How the marking of *ahead, abreast and behind* is put into English.**
+**17. How the marking of *ahead, abreast and behind* is put into English.** **RULED (a), 19 December 2026**, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`).
 - **(a) Recommended: in plain English where it bears on the scene, and
   silent elsewhere.** *I am ahead of you in this*; *we are abreast here*; *I
   am behind you, say it again*. A page says once that every statement in
@@ -1342,7 +1342,7 @@ No person is named under any of the three.
 ## What the record does not say — open, and his
 
 - **The Comitari's names and the rendering of their grammar.** Three
-  choices, put to him on 19 December 2026 and not yet ruled: their own name
+  choices, put to him on 19 December 2026 and ruled (a) the same day (first recorded here as not yet ruled): their own name
   in translation, how a person is named and written, and how *ahead,
   abreast and behind* is put into English (*The Comitari*, above;
   `intake-2026-12-19-comitari-ecology-mind-language.md`). Also open, and

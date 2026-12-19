@@ -796,7 +796,8 @@ says it, **derived** where it follows from the design or the web,
 **proposed** where it is a choice, and **not established** where it is left
 open on purpose. Nothing about the body moves, and nothing goes to `src/`.
 The two choices that are his are numbered 13 and 14, after the design's ten
-and the ecology's two.
+and the ecology's two. Both were ruled (a), as recommended, on 19 December
+2026 (*Choices for him*, below).
 
 **How to read a root sixty thousand years old.** The design says that span
 is *"past any telling"*. Nobody remembers the moving morning. Five of the six
@@ -814,7 +815,7 @@ note describes what the shared body and customs make likely. It gives no
 ground a temperament, and each answer is a centre that persons and
 traditions stand at different distances from.
 
-### What carries the mind (choice 13)
+### What carries the mind (choice 13, ruled (a))
 
 `src/lore/what-a-mind-is-carried-by.md` asks four things of any carrier.
 Three are answered by the ruled body, and the fourth is the page's own.
@@ -834,7 +835,7 @@ Three are answered by the ruled body, and the fourth is the page's own.
   the design bears on either. They hold for these people as the page says
   they hold for every mind on record, and this note adds nothing. The
   cosmology is not touched.
-- **The carrier itself** (proposed; choice 13 (a)). A nervous tissue in the
+- **The carrier itself** (proposed; choice 13 (a), ruled 19 December 2026). A nervous tissue in the
   record's sense of the word, *"a specialised tissue whose activity is the
   mind"*, in this people's own chemistry. It lies in the blade, high and
   toward the back edge, away from the bearing ridge (derived: a body does
@@ -1006,11 +1007,13 @@ design leaves it *"theirs to disagree about"*).
 
 Each is held on every ground. No ground holds one of them as its own.
 
-### 5. A machine is a thing trusted with your weight (choice 14)
+### 5. A machine is a thing trusted with your weight (choice 14, ruled (a))
 
 His question of 19 December 2026 was how a people whose only free pair of
 hands is the lean handle objects and use technology (relayed to this session
-in paraphrase, so not quoted). The record's answer so far is the design's:
+in paraphrase, so not quoted as first written). His words, verbatim, added
+the same day from the session that held the exchange: *"If they don't have
+hands then how do they manipulate objects or use technology"*. The record's answer so far is the design's:
 the fore limb's pad has four long digits; a person alone works seated, with
 *"the hand free and a foot's pad to hold with"*; and standing work is done
 in pairs. What follows goes further, and is proposed unless marked.
@@ -1035,7 +1038,7 @@ in pairs. What follows goes further, and is proposed unless marked.
   material as a human knows one by its feel and weight, and knows at a
   touch whether a thing is of their own web. What that makes of their
   study of matter is material for a page and is not designed here.
-- **The made rest and the made hold** (proposed; choice 14 (a)). Lift the
+- **The made rest and the made hold** (proposed; choice 14 (a), ruled 19 December 2026). Lift the
   fore limb and the body tips forward, and stops against whatever is there
   at the height of the bearing ridge. For a person of the Old Ground that
   is a push of about 0.37 of the body's weight at about 1.9 m (from the
@@ -1162,7 +1165,7 @@ page.
 
 ### Choices for him
 
-**13. What carries the mind.**
+**13. What carries the mind.** **RULED (a), 19 December 2026**, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`).
 - **(a) Recommended: a nervous tissue in the record's sense, in the blade,
   high and toward the back edge, with a knot at the root of each limb that
   sorts what the pad tastes.** *Basis:* it is the nearest case on
@@ -1176,7 +1179,7 @@ page.
   between two into one mind's housekeeping, and put a second case beside
   the record's plural and federated minds for no gain.
 
-**14. Whether a made thing may take the lean.** The design says *"a person
+**14. Whether a made thing may take the lean.** **RULED (a), 19 December 2026**, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`). The design says *"a person
 standing alone has no hand, and two people leaning have a pair"*. A rest
 changes the first half in practice, so it is his.
 - **(a) Recommended: the made rest and the made hold are old and

@@ -6960,7 +6960,7 @@ written with the world.
 - **The pair fails on the hands.** In all four pair frames the two lifted pads came back as long fingers, crossed or steepled. That held when round 2 set the pads apart in the blockout and the prompt forbade fingers. The arch and the blank, worn bearing ridges read well in round 2.
 - **Owed.** Under the rule above, the pair goes to an artist's impression or a diagram. He picked it the same day, verbatim *"Yes, file it"*. It is kept as a reference frame until the people has a page (`images.md`, § 132). The pair went to an artist's impression. A painting from the blockout, with the two front pads pressed flat on the ends of a drum carried between them, was filed the same day at his *"Yes, file it"* as a second reference frame (`images.md`, § 133). Its front digits are drawn out of sight on purpose, and the design keeps them.
 
-**The three notes owed, 19 December 2026 (Fable; drafted, seven choices open).** At his *"Hand the ecology, mind and language notes to Fable"* (`origin: his`), the notes this section lists as owed are drafted: `ecology-design.md`, *The Old Ground, and the carried web*; `mind-design.md`, *The Comitari (working name), answered as far as the design goes*, which answers the line below that leaves what carries the mind not established, as a choice; and `language-design.md`, *The Comitari (working name)*, to which choice 7 (a) leaves their own name. They raise seven choices, numbered 11 to 17 after this section's ten (`intake-2026-12-19-comitari-ecology-mind-language.md`). Nothing in this section is changed by them, and the body does not move. One reads on a ruled line here: choice 14 asks whether a made rest may take the lean, which would make *"a person standing alone has no hand"* true of the body unaided.
+**The three notes owed, 19 December 2026 (Fable; drafted, seven choices open).** At his *"Hand the ecology, mind and language notes to Fable"* (`origin: his`), the notes this section lists as owed are drafted: `ecology-design.md`, *The Old Ground, and the carried web*; `mind-design.md`, *The Comitari (working name), answered as far as the design goes*, which answers the line below that leaves what carries the mind not established, as a choice; and `language-design.md`, *The Comitari (working name)*, to which choice 7 (a) leaves their own name. They raise seven choices, numbered 11 to 17 after this section's ten (`intake-2026-12-19-comitari-ecology-mind-language.md`). Nothing in this section is changed by them, and the body does not move. One reads on a ruled line here: choice 14 asks whether a made rest may take the lean, which would make *"a person standing alone has no hand"* true of the body unaided. *Ruled, 19 December 2026:* all seven were ruled (a), as recommended, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`), and the notes' figures were checked on Opus and agree. The note on choice 14 stands beside the D2 line it qualifies, under *What it gives the people*.
 
 **Status as first drafted: proposed. Nothing below is ruled except the premise.** The premise
 is his choice of 18 December 2026, verbatim *"One root spread across seven
@@ -7502,6 +7502,12 @@ is marked *changed*. Everything is proposed unless marked.
   The feeding adds a cost that makes the lean a real gift: the intake takes
   at a footfall, so a person standing in the lean is not feeding, and gives
   that time to the work and to the other person.
+  - *Note, 19 December 2026 (choice 14 (a), ruled that day;
+    `intake-2026-12-19-comitari-ecology-mind-language.md`).* By the ruling
+    of choice 14, *"a person standing alone has no hand"* is true of the
+    body unaided. A made rest that takes the lean, with a made hold for the
+    work, lets one person do standing work (`mind-design.md`, the Comitari
+    note, question 5). The line above is not rewritten.
 - *From the world.* As Plan D for the lean, which began as the way a lamed
   walker was brought along. For the count: every limb is a foot that feeds,
   so the root stock kept every limb on the ground, and a limb came off it
