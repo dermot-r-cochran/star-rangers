@@ -186,18 +186,30 @@ const PEOPLES = [
   },
   {
     id: "ollune", name: "Ollune (the Held)", page: "src/lore/ollune.md", places: "ollune", species: ["Ollune"],
-    frame: null, design: null,
+    frame: null,
+    design: {
+      heading: "Ollune — a body from Cirrane", scope: "body sheet; the plan his (frame A3-3), the details proposed",
+      date: { text: "20 October 2026", quote: "Ollune — a body from Cirrane (20 October 2026" },
+      body: "One broad, low, lopsided gas envelope", colour: "Russet and ochre on the cap",
+    },
     pageBody: ["src/lore/ollune.md", "Lift is not a property an Ollune has. It is a bill an Ollune pays."],
     portraits: {
-      vellire: { note: "Filed 18 November 2026 at Dermot's word: Gemini with Ilyare's portrait as a body reference, round 2 take 2, after two Firefly rounds and one text-only Gemini round failed." },
+      ilyare: { check: "agrees", evidence: ["src/characters/ilyare.md", "a broad, low, lopsided gas envelope", IMAGES_FILE, "the two filed portraits in that body go as references for the body only"], note: "" },
+      vellire: { check: "agrees", evidence: ["src/characters/vellire.md", "a broad, low, lopsided gas envelope", IMAGES_FILE, "the two filed portraits in that body go as references for the body only"], note: "Filed 18 November 2026 at Dermot's word: Gemini with Ilyare's portrait as a body reference, round 2 take 2, after two Firefly rounds and one text-only Gemini round failed." },
     },
   },
   {
     id: "ovruhn", name: "Ovruhn (Deep-Sung)", page: "src/lore/ovruhn.md", places: "ovruhn", species: ["Ovruhn"],
-    frame: null, design: null,
-    designNote: ["The species note records the people as designed by its method straight onto the lore page", "Designed by this file's method, and a direct continuation"],
+    frame: null,
+    design: {
+      heading: "Ovruhn — the body the page already gives, consolidated", scope: "body sheet, consolidated from the page and the filed frames; it changes nothing",
+      date: { text: "31 October 2026", quote: "Ovruhn — the body the page already gives, consolidated (31 October 2026" },
+      body: "A broad, deep-chested quadruped mass", colour: "a quiet, uneven hide of muted mineral tones",
+    },
     pageBody: ["src/lore/ovruhn.md", "An Ovruhn is among the largest bodies in Corps service"],
     portraits: {
+      vhen: { check: "agrees", evidence: [DESIGN_FILE, "Where the fan roots is the forebody's lower front edge in vhen.jpg, mhoren.jpg and rhuven.jpg alike"], note: "" },
+      mhoren: { check: "agrees", evidence: [DESIGN_FILE, "Where the fan roots is the forebody's lower front edge in vhen.jpg, mhoren.jpg and rhuven.jpg alike"], note: "" },
       rhuven: { note: "Removed 9 November 2026 at Dermot's word, failed on aesthetics: the artist's impression of 29 October, a part-body survey plate of the flank and tendrils, filed after photographic rounds in two providers drew a horse with a saddle and the first painted round an elephant. The page is bare." },
     },
   },
@@ -252,9 +264,9 @@ const PEOPLES = [
   {
     id: "verdani", name: "Verdani", page: "src/lore/verdani.md", places: "verdani", species: ["Verdani"],
     design: {
-      heading: "Verdani — Verdance", scope: FORCED,
-      date: { text: "13 August 2026", quote: "Started 13 August 2026" },
-      body: "a body that presents area to the sky", colour: null,
+      heading: "Verdani — the body, as options", scope: "body sheet, three options; ruled A, the apron",
+      date: { text: "19 November 2026; ruled the same day", quote: "Ruled 19 November 2026: A, the apron." },
+      body: "The hide runs down on every side to the ground and lies out on it in a loose pleated hem", colour: "Colour is the strain's, green, olive-brown, pale or reddish",
     },
     pageBody: ["src/lore/verdani.md", "A Verdani is not humanoid, and the reason is arithmetic rather than aesthetics."],
     portraits: {
@@ -297,19 +309,29 @@ const PEOPLES = [
   },
   {
     id: "meridian-sapients", name: "Meridian sapients", page: "src/lore/meridian-sapients.md", places: null, species: ["Meridian sapient"],
-    frame: null, design: null,
+    frame: null,
+    design: {
+      heading: "Meridian sapients — a body from the Long Shelf", scope: "body sheet, ratifying the two filed frames; the rest proposed",
+      date: { text: "31 October 2026", quote: "Meridian sapients — a body from the Long Shelf (31 October 2026" },
+      body: "One long, low, segmented body, bilaterally symmetrical along its length", colour: "Mineral grey, matte, with a fine bloom",
+    },
     pageBody: ["src/lore/meridian-sapients.md", "the most advanced of the world's native crustacean lines"],
     portraits: {
-      "second-outwork": { note: "Filed 26 October 2026 (round 3, sixth-course.jpg as body reference; his pick); briefed from the planet page, as Sixth Course was." },
-      "sixth-course": { note: "Briefed from the planet page alone, since the record then had no species page for Meridian's people (it has one since 31 October 2026)." },
+      "second-outwork": { check: "agrees", evidence: [DESIGN_FILE, "both portraits were filed on these readings"], note: "Filed 26 October 2026 (round 3, sixth-course.jpg as body reference; his pick); briefed from the planet page, as Sixth Course was." },
+      "sixth-course": { check: "agrees", evidence: [DESIGN_FILE, "both portraits were filed on these readings"], note: "Briefed from the planet page alone, since the record then had no species page for Meridian's people (it has one since 31 October 2026)." },
     },
   },
   {
     id: "spiralites", name: "Spiralites", page: "src/lore/planets/corryn.md", places: null, species: ["Spiralite"],
-    frame: null, design: null,
+    frame: null,
+    design: {
+      heading: "Spiralites — three kinds of one people", scope: "body sheet, three kinds; its three choices ruled, the rest proposed; the body line is the walking kind's",
+      date: { text: "31 October 2026; three choices ruled 31 October 2026", quote: "Status: proposed, with its three choices ruled 31 October 2026" },
+      body: "A low arch: a thick bow of translucent tissue", colour: "one blue-green hue in every kind; the kinds differ by body tint",
+    },
     pageBody: ["src/lore/planets/corryn.md", "The indigenous people are the Spiralites: semi-translucent, with bioluminescent"],
     portraits: {
-      "inner-turn": { note: "Filed 31 October 2026 as an artist's impression (survey plate 3, his pick), after two photographic rounds failed; the walking kind." },
+      "inner-turn": { check: "agrees", evidence: [DESIGN_FILE, "Inner Turn is of the walking kind", "It is the frame for the portrait, filed 31 October 2026"], note: "Filed 31 October 2026 as an artist's impression (survey plate 3, his pick), after two photographic rounds failed; the walking kind." },
     },
   },
   {

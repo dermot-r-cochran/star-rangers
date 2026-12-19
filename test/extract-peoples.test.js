@@ -134,6 +134,14 @@ test("the rule table is well formed", () => {
       if (!p.design) assert.ok(!r.check, `${p.id} ${id}: no design, so the check is derived`);
     }
   }
+  // Since 19 December 2026 (his "Yes, point them") these rows read their own
+  // body sheets, not the 13 August note or no section at all.
+  const sheets = { ollune: "Ollune — a body from Cirrane", ovruhn: "Ovruhn — the body the page already gives", spiralites: "Spiralites — three kinds of one people", "meridian-sapients": "Meridian sapients — a body from the Long Shelf", verdani: "Verdani — the body, as options" };
+  for (const [id, heading] of Object.entries(sheets)) {
+    const p = PEOPLES.find(x => x.id === id);
+    assert.ok(p.design && p.design.heading.startsWith(heading), `${id} reads its body sheet`);
+    assert.ok(!p.designNote, `${id}: a row with a sheet carries no note saying it has none`);
+  }
   const told = PEOPLES.find(p => p.id === "the-told");
   assert.ok(Object.values(told.portraits).every(r => r.check === "agrees"), "the four frames were re-made on the body ruled 17 November 2026 and agree with it");
 });
