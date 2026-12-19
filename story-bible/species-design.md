@@ -6986,6 +6986,18 @@ body back for a revised plan, verbatim *"Yes, back to Fable"*
 and nothing of theirs is removed. Choice 1, the root body, is still open and is
 his. No image of Plan D exists and no prompt for it is drafted.
 
+**And since that one** (19 December 2026; the paragraph above is kept as
+written). Plan D was studied in images on Opus, eight frames in scratch. The
+facing pair read as an arch and no frame read as human, and every frame drew
+four limbs where the plan has three. He then made two observations, verbatim
+*"I don't see any mouth or way of feeding?"* and *"They look almost like a new
+kind of Great Ape"*, sent the body back a second time, *"Yes, back to Fable"*
+(`origin: accepted`), and gave two directions on feeding and chemistry
+(`origin: his`; quoted under *How it feeds, breathes and keeps its record*,
+below). This revision answers them. It adds **Plan D2**, which is Plan D
+revised, and **Plan E**, beside the others, and two new choices, 9 and 10.
+Choice 1 is still open and is his. Choices 2 to 8 are not touched.
+
 **Earth words.** *Morning*, *noon* and *night* are used of the root world as
 `cross-biosphere-taxonomy.md` uses *exoskeleton*: for a thing that does a
 similar job. *Spring*, *grass*, *herd* and *migration* are avoided, because
@@ -7185,18 +7197,23 @@ The drivers already used (Trígrian's suns, Ilenne's droughts, Caldra's
 vents, Clivane's relief, Lentane's stems) are not used. No world on file has
 a day that can be walked.
 
-### The root body: four plans on paper, one of them studied (choice 1; OPEN)
+### The root body: plans A to E on paper, A and D studied (choice 1; OPEN)
 
 The skill's step 3 asks for three plans studied in images. Plans A, B and C
 were the paper half, written first. **Plan A was then studied in images and
 could not be shown** (18 December 2026; the finding is under Plan A, below).
-**Plan D was written after that study and is the plan now recommended.** It is
-on paper only, and its own image study is owed after his pick (Opus). Nothing
+**Plan D was written after that study, and was then studied itself** (18 and
+19 December 2026; the finding is under Plan D, below). **Plans D2 and E were
+written after the second study, with the part on feeding, breathing and the
+record that follows them. D2 is the plan now recommended**, to be studied next
+from a blockout and not from words. Nothing
 else in the section depends on which plan is taken, except where a plan is
 named.
 
 **Common to Plans A, B and C** (proposed unless marked). Plan D keeps every
-point but the first, and changes the wording of the last.
+point but the first, and changes the wording of the last. Plans D2 and E also
+move the eyes to the flanks and leave the leading edge blank, and say so
+where they do.
 
 - **Four limbs set as a cross** (the plan's deepest fact). One limb ahead,
   one behind and one on each flank, round a trunk that stands taller than it
@@ -7277,9 +7294,20 @@ strider for the Mnemari for that reason, the Solstavi are already *"long, low
 and six-legged"* (`solstavi.md`), and it abandons the cross, so the seven
 populations would differ only in size.
 
-**Plan D, the propped walker. Recommended (18 December 2026), on paper only.**
-Written after the study of Plan A, to keep what that plan was for and to drop
-the human count. Everything in it is proposed unless marked.
+**Plan D, the propped walker. STUDIED 18 and 19 December 2026: the arch was
+shown and the limb count was not; revised below as D2.** *The study* (Opus,
+Gemini `gemini-3.1-flash-image`, two rounds of four, scratch only, framed as
+this plan advises): no frame read as human, and the facing pair read as an
+arch with daylight under it and the work held between. All eight frames drew
+four limbs, a pair at the front where the plan has one. The second round said
+*like a tripod*, *no front legs* and *nothing under the arch*, and the extra
+limb only moved, down to the ground or hanging free. Faint nostrils and a lip
+line stayed. He saw the sheet and said, verbatim, *"I don't see any mouth or
+way of feeding?"* and *"They look almost like a new kind of Great Ape"*
+(`origin: his`). The plan follows as first written, when it was headed
+*Recommended (18 December 2026), on paper only*. It was written after the
+study of Plan A, to keep what that plan was for and to drop the human count.
+Everything in it is proposed unless marked.
 
 - *The plan.* **Three limbs, and no more.** Two **legs** are set side by side
   at the rear of the trunk's base. One **fore limb** is set at the foot of the
@@ -7389,6 +7417,266 @@ the human count. Everything in it is proposed unless marked.
   from the study of Plan A and from other peoples' rounds, as Plan A's own
   lines were before its study.
 
+**What the two studies show together** (derived from sixteen frames, eight of
+each plan). The generator draws limbs in left-and-right pairs and in no other
+way. Plan A's two legs in line became two legs side by side or four legs.
+Plan D's single fore limb became a pair in every frame, whatever the words
+said. **So words alone will not show a limb that has no partner on the other
+side, and no further round of text should be spent on one.** Two routes are
+left for a body with such a limb. One is a blockout, which the skill gives as
+the next step when a prompt fails twice for one cause, and which has not been
+tried for this people. The Ossiri blockout removed limbs that words kept
+adding, in one narrow pass of four frames. The other is an artist's
+impression or a diagram, which shows whatever is drawn. The only other course
+is a body whose limbs are all in pairs, and that is Plan E.
+
+**What drew the ape** (derived from the study prompts and the sheet). Four
+things, and only the first was the generator's own doing: the second fore
+limb, which made a pair of arms; a body *"rising highest at its front edge"*
+that *"overhangs forward of its legs"* and *"leans forward over the front
+limb"*, which is a knuckle-walker's slope; a *"heavy brow ledge"* over two
+deep-set eyes at the top of the front; and a fore limb planted on a hand with
+the *"digits spread flat"*. The last three are Plan D's own words. Plans D2
+and E remove them.
+
+**Plan D2, Plan D revised. Recommended (19 December 2026), to be studied from
+a blockout.** It keeps Plan D's count, its lean and its one hand. What changes
+is marked *changed*. Everything is proposed unless marked.
+
+- *The plan.* Three limbs, alike in length and thickness, each about 1.3 m:
+  two behind, side by side, and one ahead on the centre line. *Changed:* the
+  trunk **stands upright over the middle of the three** and does not
+  overhang. Its upper edge is level from front to back, where Plan D's rose
+  to the front. Seen from the side it is a tall slab on three posts.
+- *The front is blank* (changed). The leading edge carries no eye, no brow, no
+  opening and no fold. At its upper corner the hide is thick and bare, and
+  this section calls that the **bearing ridge**: it is where two leaning
+  bodies meet. A blank front is this people's, as it is the Convened's, whose
+  front is blank because it pushes into a bank (this file, *The Convened*).
+  Here it is blank because it bears another person's weight.
+- *The eyes* (changed). Two, one on each flank of the blade, about a hand's
+  breadth behind the leading edge and a third of the way down, small, dark,
+  deep-set, with the level slit. No view but one from straight ahead shows
+  both. Each eye sees from the ground ahead round to the walker abreast.
+  (Plan D kept Plan A's two eyes at the top of the leading edge under a brow
+  ledge.)
+- *Every limb ends the same way* (changed). A broad round pad with four digits
+  round it, and in the middle of the pad the **intake** (below). The fore
+  limb's digits are long and the hind limbs' are short. The body treads on
+  the flat of the pad with the digits lifted clear, never on folded digits
+  and never on the digits spread.
+- *In motion* (changed). It walks on all three limbs, one moving at a time and
+  two always down, with the trunk upright. Plan D walked on its two legs,
+  pitched forward, with the fore limb free. That is given up for two reasons.
+  A limb off the ground is a limb not feeding (below). And two legs under a
+  pitched body were Plan B's legs, a bird's and a biped's.
+- *At rest, alone.* On three points, held by bone, with no free hand. This is
+  as Plan D had it, and it is not contrived: the body does not fall, it only
+  has nothing to work with.
+- *The lean* (the statics derived; the figures are Plan D's and stand). Lift
+  the fore limb and the body rests on two points with its weight 0.35 m ahead
+  of them, so it tips forward. Two people who face each other and lift their
+  fore limbs tip into each other, bearing ridge to bearing ridge, and stop
+  there. Four feet stand at the corners of a long rectangle, the bodies make
+  an arch, and the two fore limbs are free under it.
+- *What it gives the people.* As Plan D: **a person standing alone has no
+  hand, and two people leaning have a pair.** A person alone works seated,
+  with the trunk on the ground, the hand free and a foot's pad to hold with.
+  The feeding adds a cost that makes the lean a real gift: a person in the
+  lean feeds on two limbs where a walker feeds on three, and a person seated
+  does not feed at all.
+- *From the world.* As Plan D for the lean, which began as the way a lamed
+  walker was brought along. For the count: every limb is a foot that feeds,
+  so the root stock kept every limb on the ground, and a limb came off it
+  only when another body took the weight.
+- *How the seven vary.* As before: the length and thickness of the three
+  limbs, the height and width of the arch, the eye and the hide.
+- *How it would be framed.* From a blockout, since words have failed twice on
+  the count. Three posts and a slab are simple to build, and the blockout
+  fixes the one thing words could not. The first picture is the facing pair
+  from the side of the arch, which the Plan D study showed can be drawn. The
+  second is one person on three, from the front quarter and from a little
+  above the pads, so that the three stand apart. The blockout's surface must
+  carry grain and creases, since a smooth one comes back as a render (the
+  skill's list). If two blockout rounds fail on the count, the body is shown
+  by an artist's impression or a diagram, and no third body is drawn to suit
+  the generator.
+- *Attractors, named.* A fourth limb, until a blockout holds the count. From
+  the front quarter, a stool, a walking machine or a molar on its roots. A
+  slab on posts with no face may read as a made thing and not a living one:
+  a standing stone or a signboard. The facing pair may read as two animals
+  touching noses, which the four pair frames of the Plan D study came near,
+  and a blank bearing ridge with the eyes set back is the answer to that.
+  The Mnemari, in the record: both stand on three. A Mnemari's three legs
+  meet at a hub over a slung body with a neck and a head, and it took nine
+  rounds to get them (`images.md`), so its frames are no proof that words
+  hold a count of three.
+- *Costs, stated.* **One hand.** Opus's reading, which he saw, is that this is
+  the plan's weak point. The answer is the same as before, that standing
+  work was never done alone, and it is his to weigh. **It may never have a
+  photograph.** If the blockout fails, this people is shown by impression and
+  diagram only. **A second people on three limbs**, as under Plan D.
+
+**Plan E, the four-footed leaner. Offered as his call, because it takes back
+the limb count he agreed to drop on 18 December 2026.** It is the plan that is
+right when the generator draws four, and the facing pairs in frames 1, 2 and
+6 of the Plan D study are close to it already.
+
+- *The plan.* Plan D2 with the fore limb doubled: four alike limbs at the four
+  corners of the base, each a foot that feeds, the fore pair with long
+  digits. The trunk, the blank front, the bearing ridge and the eyes on the
+  flanks are D2's. It walks on four.
+- *The statics* (derived). With one fore limb lifted, the weight lies on the
+  edge of the triangle made by the other three feet, and a small shift
+  brings it inside. With both fore limbs lifted it is 0.35 m ahead of the
+  hind feet and the body tips, as in D2. **So a person standing alone has
+  one hand, and two people leaning have four.** The lean is still what frees
+  a pair of hands, and it is no longer what frees a hand.
+- *For it.* It can be drawn from words. It gives each person two hands, which
+  answers the weakness of one. Its lean figures are D2's unchanged.
+- *Against it.* It has four limbs, which is the human count and the count he
+  asked to drop. It is not the human arrangement, since no limb is an arm and
+  all four walk and feed, and whether that is enough is the question Plan A
+  first put to him. A person alone on four is a four-legged animal with a
+  tall back, and with the fore limbs drawn long it is the ape again. It says
+  less: a person alone is short of a hand, where in D2 a person alone has
+  none.
+
+### How it feeds, breathes and keeps its record (choices 9 and 10; proposed unless marked)
+
+**His words** (`origin: his`, all 19 December 2026). On the Plan D sheet: *"I
+don't see any mouth or way of feeding?"* Then, as a direction: *"Maybe a
+different way of feeding, ingesting or absorbing energy, perhaps even a
+different kind of biochemistry."* Then: *"each biosphere planet can have its
+own biochemistry and would not have DNA as we know it - they might be a
+different mechanism for encoding information about the environment"*. The last
+rests on pages already in the record: *"Nothing in this record obliges another
+biosphere to use DNA, or nucleic acids at all"* (`cross-biosphere-taxonomy.md`),
+DNA as *"one solution, found once"* (the same page), the four things any life
+does (`what-a-life-is-built-from.md`), and *"no other biosphere shares Earth's
+starting chemistry"* (`the-shape-of-a-life.md`). Nothing below restates those
+pages. It says what this one chemistry is, as far as the body needs.
+
+**What the body spends, so that the ways of feeding can be sorted** (worked on
+Fable, with Earth's animals as a yardstick only; **owed an Opus check**). Take
+a grown person of the Old Ground as about 200 kg (proposed; the section gave
+no mass until now). An Earth animal of that mass at rest spends about 180
+watts. Walking 90 km in a day at about 2 joules for each kilogram and metre
+adds about 415 watts. So a walker with the morning spends about 600 watts,
+which is about 52 million joules a day, and about 23 kg of fresh young growth
+if the growth yields what Earth's young grass does.
+
+**The ways of feeding weighed** (choice 9).
+
+- **(a) The treading intake. Recommended.** In the middle of each pad is a
+  slot with a hard lip. It opens only under the body's weight, takes a little
+  of the growth under the pad, and shuts as the limb lifts. The limb carries
+  what it takes up to the trunk. There is no mouth on the trunk at all. *From
+  the world:* the flush is low new growth, the root stock had to keep moving
+  over it, and a body that feeds with every footfall never has to stop for
+  food. *The arithmetic* (owed a check): 90 km at a stride of 1.4 m is about
+  64,000 footfalls for each limb in a day, about 190,000 on three limbs, so a
+  footfall has to take about an eighth of a gram. A person who no longer
+  walks with a morning spends less and treads on purpose: about 8 kg a day,
+  a few thousand footfalls on good growth. *What it gives the people:* a meal
+  is a walk taken together, over ground grown for it. The person who walks
+  behind another treads eaten ground, so people walk abreast, and the
+  grammar's *ahead*, *abreast* and *behind* (ruled, choice 8) has a ground
+  under it: the one ahead has had what the one behind has not. A lifted limb
+  does not feed, so the hand that works is not eating. *In a picture:*
+  nothing shows, since the intake is under the pad, and a prompt can say *no
+  mouth* and be true. *What it changes:* Plan D's line that one limb gathers
+  while two walk, which D2 drops. Nothing ruled. *Near it in the record:* the
+  Convened crop low mats *"by passing over them"*, with one mouth under the
+  body. This is a different organ in a different place, and the likeness is
+  stated.
+- **(b) A mouth on the underside, fed by the hand.** The candidate noted
+  when the gap was raised. It is the Convened's way almost exactly, it makes
+  the one hand a feeding limb for most of a walking day, and it leaves the
+  walk without a reason. Not recommended.
+- **(c) Light, taken by the dark back.** It would give the root's shading its
+  use. *As the main source it fails on the arithmetic* (owed a check): the
+  back edge of the blade is about a third of a square metre, a low sun
+  through air that thick puts perhaps 90 watts on it, and a living surface
+  keeps a few watts of that, under a hundredth of what a walker spends. *As
+  a supplement* it would make the shading a working organ, and then W7's
+  reversed shading would not be drift. That is ruled (choice 8), so this
+  would be his to reopen. It would also put a third light-fed people beside
+  the Verdani's partner and the Tessellate, who are *"fed by light"*. Not
+  recommended.
+- **(d) A partner that feeds it.** This is the Verdani's way, where *"kinbed
+  bonding passes a partner rather than a gene"*. A second people built on a
+  partner would thin the first. Not recommended.
+- **(e) Taking food through the hide or the pad from water or air.** The
+  people of Caldra's vents do this, in water that carries fuel to them. The
+  Old Ground's air and rain carry none. To supply some would change the
+  gases the seven worlds were chosen for and the two masks, which are ruled
+  (choice 8). Not recommended, and his to reopen.
+
+**Breath and voice** (proposed). Two rows of slits high on the back edge of
+the blade, one row on each side of it. Breath goes in and out there, and the
+voice comes from there. Nothing opens on the leading edge. The study drew
+nostrils and a lip line on the front in spite of the words, and a body that
+breathes and feeds somewhere else gives a prompt true things to say about
+where those are.
+
+**What this chemistry is, in the record's terms** (the body's needs only).
+
+- *Boundary and solvent* (derived). Carbon, in water. The Old Ground has rain
+  and floods, and the seven worlds were chosen in the one band of temperature
+  where that solvent is liquid.
+- *Metabolism* (derived from the ruled air). It burns what it treads with
+  oxygen, at about twice Earth's amount in a breath, and its breathing is
+  driven by carbon dioxide at about sixty times Earth's.
+- *Organisation* (proposed). Modular: built of bounded units, which are not
+  cells except in what they do (`what-a-life-is-built-from.md`).
+- *Frame* (derived). Endoskelia: a body that carries its weight on limbs in
+  air at eight tenths of Earth's weight wants a skeleton inside. As the page
+  says of that frame, it makes them nobody's kin.
+- *The record* (choice 10). Below.
+- *Not established:* the handedness of its molecules, the molecule the record
+  is written in, and what carries the mind (`what-a-mind-is-carried-by.md`;
+  a note in `mind-design.md` is owed).
+
+**The record, and his phrase** (choice 10). His words were *"a different
+mechanism for encoding information about the environment"*.
+
+- **(a) A record in two layers. Recommended.** The **written** layer is a long
+  molecule whose order is the account, copied with error, as on the lore
+  page's nearest cases, and it is not a nucleic acid. The **set** layer is a
+  pattern of marks laid on the written one during a life, by what that life
+  bore: the weight carried, the light, the air, the pace walked. The marks
+  are copied to the young with the rest, with more error, and fade in a few
+  generations unless each life lays them again. So a child is built partly
+  for the ground its parents lived on. *From the world:* the dawn crosses the
+  land at 4.5 km/h at 50 degrees and 3.0 at 65 (*Figures*), and a line of
+  walkers that moved between latitudes needed young built for the pace their
+  parents had kept, sooner than chance could supply them. *Against the lore
+  page:* it is an **extension**. The page asks for *"an account of how to
+  build a life, copied with error"*, and both layers are that. The error in
+  the written layer is still *"the only reason there is a history for a
+  lineage to have"*, and drift is untouched.
+- *What it changes in what is drafted.* Not the date, the 4,300 generations
+  or the builds. It changes how the builds came about: the set layer moved
+  each population's build within a few generations of landing, and selection
+  then wrote the change into the written layer over thousands, so the body
+  no longer needs the marks to hold it. It gives W7's line its mechanism, a
+  build *"arrived at twice"*. It gives the long answer a second meaning,
+  since a body does carry its ground. It makes the three tags of the next
+  part readable in a body: the written layer shows kinship, the set layer
+  shows the ground lived on, and the drifted traits are in the written layer
+  alone. A stranger who sorts the seven by build is reading the ground. And
+  it bears on a child of two grounds, whose build would follow where it and
+  its parents had lived. *Why not shaped on purpose* stands as written: the
+  set layer is nobody's design.
+- **(b) Leave the record unsaid**, as the section did until now. It costs
+  nothing and uses nothing of his phrase.
+- **(c) A record the ground writes directly**, with no copying error behind
+  it, so that what a parent acquired is what a child inherits. **Not
+  proposed, and his call:** it would take chance out of the premise he chose
+  on 18 December 2026, where *the rest drifts by chance*, and it would move
+  the lore page's sentence on copying error, where (a) extends it.
+
 ### The seven worlds (proposed; figures derived, checked on Opus 18 December 2026)
 
 The handles W1 to W7 are for this section only. They are not names, and a
@@ -7459,9 +7747,11 @@ as well. The page's wording is *"gravity or atmosphere"*
 
 Every trait is tagged **kept** (the plan, or physics the seven share),
 **selected** (a named variable that differs) or **drifted** (chance). All of
-it is proposed, with the direction of each selected trait derived. **Plan D is
-assumed** (revised 18 December 2026; this part was first written for Plan A,
-and each line that named Plan A's parts says below what it said). Under Plan A
+it is proposed, with the direction of each selected trait derived. **Plan D2
+is assumed** (revised 19 December 2026, after a revision for Plan D on 18
+December; this part was first written for Plan A, and each line that named
+an earlier plan's parts says below what it said). Under Plan E the lines hold
+with four limbs for three. Under Plan A
 the same variables act on the same parts in the same direction, with the
 midline pair of legs in place of the two legs and the two flank limbs in place
 of the fore limb.
@@ -7469,7 +7759,8 @@ of the fore limb.
 **Kept, because it is the plan** (derived: four thousand generations move
 proportions and leave a body plan alone). The three limbs, two legs behind and
 one fore limb ahead (under Plan A, *the cross of four limbs*). The blade of a
-trunk. Two eyes with a level slit. The hand of four digits (with one
+trunk. The intake in each pad, and the slits on the back edge. Two eyes with
+a level slit. The hand of four digits (with one
 exception, below). How a child stands: by leaning on a parent. The chemistry,
 and with it what they can eat and breathe.
 
@@ -7483,11 +7774,11 @@ temperature the chemistry allows.
 
 | Variable | Which worlds share it | What it did |
 | --- | --- | --- |
-| **Weight** | Heavy: W2, W5. Light: W4, W6 | A leg's natural pace goes with the square root of weight times length (derived), so the root's leg walks slowly on a light world and a longer leg restores its pace. On a heavy world the driver is load, not pace: a long leg bone bends under a heavier body, and a short thick one bears it. No colony world has a morning to keep up with, so how strongly pace selects there is flagged for the Opus check. Light-world people stand near 2.5 to 2.7 m, walk on the two legs for hours with the fore limb free, and make a tall narrow arch when two face and lean. Heavy-world people stand near 1.7 to 1.8 m, thick in the leg, and walk with the fore limb down, on three points. Their hand is harder for it, and their arch is low and wide. (Under Plan A: *stay on the midline pair for hours*, and *walk with the flank limbs down, on four points in a diamond*) |
+| **Weight** | Heavy: W2, W5. Light: W4, W6 | A leg's natural pace goes with the square root of weight times length (derived), so the root's leg walks slowly on a light world and a longer leg restores its pace. On a heavy world the driver is load, not pace: a long leg bone bends under a heavier body, and a short thick one bears it. No colony world has a morning to keep up with, so how strongly pace selects there is flagged for the Opus check. Light-world people stand near 2.5 to 2.7 m, long in all three limbs, and make a tall narrow arch when two face and lean. Heavy-world people stand near 1.7 to 1.8 m, thick in all three limbs and hard in the pads, and their arch is low and wide. (Under Plan D as first written: light-world people *walk on the two legs for hours with the fore limb free*, and heavy-world people *walk with the fore limb down, on three points*. Under Plan A: *stay on the midline pair for hours*, and *walk with the flank limbs down, on four points in a diamond*) |
 | **Star's light** | Red: W5, W7. Hard blue-white: W3 | Under red stars the eye is larger and its pigments are shifted toward the red and the near infrared, where those stars give most of their light. On W3 the opening is narrow, the brow ledge is heavy, and the hide's bloom is thick and pale all over, as a screen |
 | **Air** | Thin: W3, W4. Thick: W1, W2 | The trunk is deeper front to back where each breath holds less. Voices are pitched for the air they carry in |
 | **Cold** | W3, W4 | A thicker hide, and shorter digits on the hand and the feet. The fore limb keeps its length, since it must still reach the ground as a prop (under Plan A, *shorter flank limbs and a thicker hide*, the flank limbs there being arms only). On W4 the long limbs the light weight allows lose the most heat, and its hide is the thickest of the seven |
-| **The day** | No day to walk: W2, W3, W4, W6, W7. A day too fast to walk except near the poles: W5 | The root stock rested in halts of days, between stretches of days, with no daily sleep. On the worlds with short days the rest has broken into several short halts in each day. On W7 nothing sets it, and it is kept by custom |
+| **The day** | No day to walk: W2, W3, W4, W6, W7. A day too fast to walk except near the poles: W5 | Where no morning brings new growth to the feet, growth is sown to be trodden, and a meal is a walk over it (custom, not selection; choice 9). The root stock rested in halts of days, between stretches of days, with no daily sleep. On the worlds with short days the rest has broken into several short halts in each day. On W7 nothing sets it, and it is kept by custom |
 
 **Two things the table shows** (derived).
 
@@ -7520,7 +7811,9 @@ builds finds kinship in the physics. Both are wrong, and the ground says so.
 **The seven bodies, world by world** (proposed; each line composes the rows
 above, and none adds a variable except W6's eclipse; revised 18 December 2026
 for Plan D, where the first draft had *four points*, *the midline pair* and
-*short flank limbs*).
+*short flank limbs*; and again 19 December 2026 for Plan D2, where Plan D had
+*walking on three points with a hard hand* for W2 and W5 and *walking on the
+two legs for hours* for W4).
 
 - **W1, the Old Ground.** The root's build, about 2.2 m, with the old
   shading, which still has its use there. It is the least changed and it
@@ -7528,16 +7821,15 @@ for Plan D, where the first draft had *four points*, *the midline pair* and
   towns that began as waiting-houses, and their hide is thicker and their
   trunk heavier than the ark-builders' remains show. Those remains are on
   the Old Ground, so all seven can be measured against the same ancestor.
-- **W2.** About 1.7 m, thick in the leg, walking on three points with a hard
-  hand. A shallow trunk for thick air. Rest in short halts through a
+- **W2.** About 1.7 m, thick in all three limbs, with hard pads. A shallow
+  trunk for thick air. Rest in short halts through a
   19-hour day. Banded.
 - **W3.** About 2.0 m, a little shorter in the leg than the root. A narrow
   eye under a heavy brow, a thick pale bloom all over, a deep trunk for thin
   air, short digits and a thick hide for the cold.
-- **W4.** About 2.7 m, long in the leg, walking on the two legs for hours. A
-  deep trunk for thin air. Short digits and the thickest hide of the seven
+- **W4.** About 2.7 m, long in all three limbs. A deep trunk for thin air. Short digits and the thickest hide of the seven
   for the cold, on the tallest body. Mottled.
-- **W5.** About 1.75 m, walking on three points. A large eye shifted toward
+- **W5.** About 1.75 m, thick in all three limbs. A large eye shifted toward
   the red. The root's rest in halts of days, kept, under a day of 77 days.
   Near its poles some still walk a morning. Dark throughout.
 - **W6.** About 2.5 m, long in the leg and in the fore limb. An eye with
@@ -7664,49 +7956,52 @@ for Plan D, where the first draft had *four points*, *the midline pair* and
   they would be the first to say it places nothing else.
 - **A second Krenyi mystery.** Nothing about their origin is withheld.
 
-### Numbered choices, his (2 to 8 RULED 18 December 2026, his *"Yes, both"* to recording choices 2 to 8 as recommended (`origin: accepted`); 1, the body, OPEN: Plan A studied and not shown, Plan D put to him)
+### Numbered choices, his (2 to 8 RULED 18 December 2026, his *"Yes, both"* to recording choices 2 to 8 as recommended (`origin: accepted`); 1, the body, OPEN: Plans A and D studied, Plan D2 put to him; 9 and 10, feeding and the record, OPEN, added 19 December 2026)
 
-**1. The root body. OPEN; revised 18 December 2026 after the image study of
-Plan A.** Four options:
+**1. The root body. OPEN; revised 19 December 2026 after the image studies of
+Plans A and D.** The two gaps raised on 19 December are answered here and in
+choice 9: the mouth by the treading intake, and the ape by taking out of the
+body the three things in Plan D's own wording that drew it (*What drew the
+ape*, under *The root body*). Five options:
 
-**Two gaps the body ruling must also settle, raised 19 December 2026.** (1) *No mouth.* No plan in this section places a mouth or any way of feeding: the fore limb gathers the flush at a walk, but where the food goes is not said, and *What they eat* is listed as unsaid. The study prompts asked for no mouth only to keep a human face off the leading edge. A body needs one; a candidate, unworked, is a mouth low on the underside of the body that the fore limb feeds. (2) *A third pull in the Plan D study:* a heavy fore limb planted on its hand, with the body pitched over it, reads as a knuckle-walking great ape, and the generator's extra fourth limb makes the likeness stronger. That sits beside the human frame and the four-legged animal as attractors to weigh.
+- **(D2) Plan D revised, studied next from a blockout; an artist's impression
+  or a diagram if the blockout fails twice.** Three alike limbs under an
+  upright trunk, the front blank, the eyes on the flanks, one fore limb that
+  is the only hand. A person alone stands on three with no hand, and two
+  people leaning, bearing ridge to bearing ridge, have a pair.
+- **(E) Plan E, the four-footed leaner.** D2 with the fore limb doubled. A
+  person alone has one hand, and two people leaning have four. It can be
+  drawn from words. It takes back the limb count he agreed to drop on 18
+  December 2026, and it is the nearest of the five to the body he called an
+  ape.
+- **(A) Plan A, kept as an artist's impression only.** As before.
+- **(C) Plan C, the six-limbed pacer.** As before. The lean is given up.
+- **(B) Plan B, the flank walker.** As before. The lean is given up.
 
-- **(D) Plan D, the propped walker.** Three limbs: two legs behind and one
-  fore limb ahead, which is the only hand. A person walks on two, halts on
-  three with no hand free, and frees the hand by facing someone and leaning,
-  brow ledge to brow ledge. Two people leaning have a pair of hands.
-- **(C) Plan C, the six-limbed pacer.** Four walking limbs under a level body
-  and two working limbs at the leading end. The lean is given up.
-- **(A) Plan A, kept as an artist's impression only.** The midline walker
-  stays the body, and the record says that no photograph can show it. Its
-  pictures would be painted or technical, never cartoon-like (`images.md`,
-  *When a photograph keeps failing*).
-- **(B) Plan B, the flank walker.** As first written. The lean is given up.
+**Recommended: (D2).** *Basis:* it keeps both things he asked for on 18
+December, the leaning pair and a count that is not the human one, and it
+keeps the lean at full strength, since a person alone has no hand at all. It
+removes from the body the slope, the brow and the planted hand that the Plan
+D study drew as an ape. It does not pretend that words can draw it: sixteen
+frames in two studies paired every limb, so a single limb cannot be shown by
+text, and the recommendation is a blockout, which is the skill's next step
+and has not been tried, and an impression or a diagram after that. The
+blockout is untested for this body, and the Ossiri's passed narrowly. The
+costs are his to weigh: one hand to a person, which Opus read as the weak
+point; a people that may have no photograph; and a second people on three
+limbs beside the Mnemari. **If a body that words can draw matters more to him
+than the count, the choice is (E)**, and nothing else in this section would
+need to change but the number of limbs.
 
-**Recommended: (D).** *Basis:* it is the one option that keeps what he asked
-to keep and drops what he asked to drop. Its count is three limbs, where the
-human count is four. Its defining feature is an outline, two bodies leaned
-into an arch with one limb each reaching in, where Plan A's was a matter of
-depth that all eight study frames lost. From the side of the arch, the two
-ways the generator failed on Plan A (a pair of arms for a single limb, legs
-side by side) give the same outline as the design. The Mnemari's section
-records *exactly three legs* as a rule that its prompts learned, so a count
-of three has been asked of the generator before. All of that is reasoning on
-paper. No image of Plan D exists,
-and Plan A was also recommended on paper. Plan D's costs are stated with it:
-two legs side by side, as Plan B has, which pull a walking figure toward a
-bird or a biped; one hand to a person; a second people on three limbs beside
-the Mnemari; and a face at the top of the blade that this plan does not
-cure. *If D fails its
-own study:* (A) as an artist's impression keeps the most of the design, and
-(C) is the most certain to be drawn and the nearest to an Earth animal.
-
-*As first put, before the study* (kept as the record of what was weighed): A,
-B or C, with **A recommended** on the ground that it is derived from the
-endless walk, makes trust a fact of the stance, and gives the seven
-populations differences a picture can show. Its stated cost was the human
-count of limbs and eyes, arranged otherwise. The study answered a different
-question first: the arrangement could not be drawn at all.
+*As put on 18 December 2026, before the study of Plan D* (kept as the record
+of what was weighed): D, C, A as an artist's impression only, or B, with **D
+recommended** as the one option that kept the leaning pair and dropped the
+human limb count, on the reasoning that its defining feature was an outline
+and that the generator's two failures on Plan A would give the same outline
+from the side. The study bore out the outline and not the count. *As first
+put, before the study of Plan A:* A, B or C, with **A recommended**; its
+stated cost was the human count of limbs and eyes, arranged otherwise, and
+the study showed that the arrangement could not be drawn at all.
 
 **2. How the dispersal happened.** (a) their own slow arks; (b) one system,
 seven grounds; (c) carried by another hand. **RULED: (a).** *Basis:* it
@@ -7758,7 +8053,34 @@ about twenty thousand years after the first;
 three digits on W6; the reversed shading on W7; the ahead, abreast and behind
 marking; *the count is what has answered*.
 
-### Figures (worked on Fable; checked on Opus, 18 December 2026, except Plan D's, which are owed a check)
+**9. How it feeds. OPEN; added 19 December 2026 at his *"Maybe a different
+way of feeding, ingesting or absorbing energy, perhaps even a different kind
+of biochemistry"* (`origin: his`).** (a) the treading intake, a slot in each
+pad that takes a little of the growth under it at every footfall, with no
+mouth on the trunk; (b) a mouth on the underside, fed by the hand; (c) light
+taken by the dark back; (d) a partner that feeds it; (e) food taken through
+the hide or the pad from water or air. **Recommended: (a).** *Basis:* it
+follows from the flush and the walk, it gives the walk its reason and the
+grammar of *ahead, abreast, behind* a ground, it puts nothing on the leading
+edge, and it changes nothing ruled. (b) is the Convened's way. (c) cannot
+feed a walker, by about a hundredfold, and as a supplement would reopen W7's
+shading in choice 8. (d) is the Verdani's way. (e) would move the ruled air.
+The chemistry itself is the Old Ground's own, as the record already holds for
+every biosphere, and is named only as far as the body needs.
+
+**10. How it keeps its record. OPEN; added 19 December 2026 at his *"they
+might be a different mechanism for encoding information about the
+environment"* (`origin: his`).** (a) two layers, a written one copied with
+error and a set one of marks laid by the life lived, passed on and fading in
+a few generations; (b) unsaid, as before; (c) a record the ground writes
+directly, with no copying error behind it. **Recommended: (a).** *Basis:* it
+uses his phrase, it is derived from a morning whose pace differs with
+latitude, it extends `what-a-life-is-built-from.md` without moving it, and
+it leaves the date, the generations, the builds and the drift as ruled and
+drafted. (c) is not proposed: it would move that page and take chance out of
+the premise, so it is his call.
+
+### Figures (worked on Fable; the first set and Plan D's lean checked on Opus, 18 December 2026; the entries of 19 December owed a check)
 
 **Checked.** Every weight, light received and year in the table was recomputed from its inputs and agrees to the figure given. The Old Ground's turn against the stars (96.9 days), its dawn pace at 50, 58 and 65 degrees (4.5, 3.7 and 3.0 km/h), the 986 km band and its 11 days, W5's 13 km/h at 60 degrees and its 5 km/h line near 79 degrees, the leg ratios, the oxygen in a breath and the generation count all hold. The stars' light is consistent with their masses on the main sequence. Nothing under *Not worked* was checked.
 
@@ -7825,6 +8147,39 @@ times the square root of distance cubed over the star's mass.
     cheaply as the design says; how long a halt on two legs can be held; the
     abreast lean; the load on the fore limb of a heavy-world person who walks
     on three.
+- **Plan D2, Plan E and the feeding: what stands, what is new, and what is
+  owed an Opus check** (19 December 2026; nothing in this entry is checked).
+  - *Stand unchanged:* every stature, the 2.2 m, the limbs of about 1.3 m,
+    the trunk 0.7 m deep at its base, the *Legs* entry, and the whole of the
+    facing lean as checked. In D2 and E the weight is 0.35 m ahead of the
+    hind feet because the upright trunk stands over the middle of a base 0.7
+    m deep, where in Plan D it was there because the trunk overhung. The
+    number is the same, so the 13 degrees, the 1.9 m, the 2.5 m and the 0.37
+    carry over. **Owed a look** that nothing else in the check leaned on the
+    overhang.
+  - *New, proposed:* a grown person of the Old Ground is about 200 kg. A
+    walking stride is about 1.4 m.
+  - *New, worked on Fable, owed a check.* Earth yardsticks only, since this
+    chemistry is not Earth's. Rest: 70 times mass to the power 0.75, in
+    kilocalories a day, is about 3,700, or 180 watts. Walking: 10.7 times
+    mass to the power minus 0.316 is about 2.0 joules for each kilogram and
+    metre, so 200 kg over 89,700 m is about 36 million joules, 415 watts
+    over the day. Together about 600 watts and 52 million joules a day. At
+    2.2 million joules for a kilogram of fresh young growth, that is about 23
+    kg. Footfalls: 89,700 m over 1.4 m is about 64,000 for each limb, 192,000
+    on three and 256,000 on four, so about 0.12 g a footfall on three limbs
+    and 0.09 g on four. A person who does not walk with a morning: about 200
+    watts, about 8 kg a day. Light on the back: 1.05 times 1,361 is about
+    1,430 watts on a square metre above the air; a fifth of it reaching the
+    ground under a low sun is taken as a guess, giving about 290; on 0.3
+    square metres that is about 90 watts; at 5 per cent kept, about 4 watts,
+    against 600.
+  - *Plan E's statics:* with four feet at the corners of a rectangle and the
+    weight over its centre, lifting one foot leaves the weight on the edge of
+    the triangle of the other three (the rectangle's diagonal).
+  - *Not worked:* the three-beat walk and what it costs against a walk on
+    two or four; the lower weight's effect on the cost of walking; how fast
+    the set layer's marks fade; anything about the intake's working.
 - **Not worked:** whether a thick atmosphere holds this world at a 220-day
   day; the climate of any of the seven; W6's tides and radiation; the
   distances between the seven stars, beyond *four to twelve light-years*; an
@@ -7835,7 +8190,8 @@ times the square root of distance cubed over the star's mass.
 The seven worlds' names, in anyone's speech. Where the seven stars are, and
 how far from any world on file. The people's own name. Their lifespan,
 reproduction, kinship, gender and any pronoun system. Their polities,
-devotions and dress. What they eat. What became of the arks that did not
+devotions and dress. What they eat, beyond new low growth of their own web
+(choice 9), and how that growth is raised. What became of the arks that did not
 answer. When they regained spaceflight, when they met the Federation, and
 whether any serves in the Corps. Any individual. It claims no link to the
 Krenyi's origin, to Levrils or to any shut mystery, and the cosmology is
@@ -7849,9 +8205,10 @@ pages. `ecology-design.md` is not touched: its sections follow a ruled
 design or a published page, as Lentane's did.
 
 **Owed after his ruling, in order.** The image
-study of the root body he chooses (for Plan D, the facing pair first, then
-the lone person propped), then of two populations far apart in build
-(prompts are Opus's). An Opus check of Plan D's figures. A section in `ecology-design.md` for the Old
+study of the root body he chooses (for Plan D2, a blockout first, then the
+facing pair and the lone person on three; for Plan E, the same two pictures
+from words), then of two populations far apart in build (the blockout and the
+prompts are Opus's). An Opus check of the figures entered on 19 December. A section in `ecology-design.md` for the Old
 Ground and the carried web, a note in `mind-design.md`, and the seven
 questions in `language-design.md` (all Fable). Pages only when a chapter or
 he asks for them.
