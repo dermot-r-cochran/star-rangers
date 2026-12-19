@@ -1,0 +1,3 @@
+### Changed
+
+- **Concordant: what differs at an internal zone edge** (2026-12-19). The glossary entry's example of a station on an edge between two zones now says what differs there. The difference is zone-scoped: each zone's coherence envelope and the local values of its Etheric terms. The physical constants and the particle and force spectrum belong to the membrane and are the same on both sides, as *The Scope of Physical Law* already files them. This is a clarification under the canon rule. `origin: his` for the change, Dermot's *"Yes, add the clarification to the Concordant entry"*, given in answer to a proposed clarification.
