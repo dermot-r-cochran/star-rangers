@@ -8,6 +8,26 @@ The format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 Entries for the next release are in [`changelog.d/`](changelog.d/), one file per change, and are gathered here when a release is cut (`scripts/gather-changelog.js`). Nothing is written under this heading.
 
+## [1.104.0] — 2026-12-19
+
+A release about one new people. The Comitari, one root spread across seven worlds, are designed in the story bible and their body is ruled: three alike limbs under an upright body, eyes on the flanks, no mouth. A Blender blockout drew it where words had not, and two reference pictures are kept until the people has a page. The Peoples and Bodies board now shows peoples designed without a page, and reads five peoples' own body sheets. Nothing under `src/` changes.
+
+### Added
+
+- **Story bible: the first Comitari frame, kept for reference, and a ruling on what "alien" means** (2026-12-19, Opus). The near pass from the blockout study, one person standing on three, is filed at Dermot's *"Yes, file it"* as a reference frame. Its prompt of record is `images.md` § 132, and it waits outside `src/` until the people has a page. In `species-design.md`, his ruling the same day: a non-human people that looks like a strange being from another world is a success, and in the 29th century *alien* means unconventional biology. Nothing under `src/` changes.
+
+- **Story bible: an artist's impression of the Comitari leaning pair, kept for reference** (2026-12-19, Opus). The pair failed as a photograph, so after three painted rounds (the third at Dermot's *"Try again"*) an oil-painting impression is filed at his *"Yes, file it"*. Its prompt of record is `images.md` § 133, and it waits outside `src/` until the people has a page. The two front pads carry a drum pressed between them, with their digits drawn out of sight; the design keeps the digits. Nothing under `src/` changes.
+
+- **Story bible: the Comitari body studied from a blockout** (2026-12-19, Opus; `scripts/blockouts/comitari-d2.py`). This is the image study of the ruled Plan D2, run from a Blender blockout as agreed. In all eight frames each body held exactly three limbs, which words alone had not managed in sixteen. The person alone is a near pass. The facing pair fails because the pads come back as fingers, so that picture goes to an artist's impression or a diagram. The results are recorded in `species-design.md` and the intake. Nothing is filed and nothing under `src/` changes.
+
+- **Story bible: a people of one root on seven worlds, designed as options** (2026-12-18, Fable; `story-bible/intake-2026-12-18-seven-worlds-people.md`). `origin: accepted` for the premise, Dermot's *"One root spread across seven worlds"*; `origin: extension` for the design. A new section in `species-design.md`, *Comitari (working name)*: the root carried by the people's own slow arks, seven worlds in a table, and what each changed, kept or left to drift. Ruled in full on 19 December 2026, after two image studies, Dermot's *"Yes, as recommended"*: the body is Plan D2 (three alike limbs under an upright body, blank front, eyes on the flanks), feeding through the pads with no mouth, and a hereditary record in two layers. The intake keeps the history. Nothing under `src/` changes.
+
+### Changed
+
+- **Peoples and Bodies shows the peoples designed with no page yet** (`scripts/extract-peoples.js`, `test/extract-peoples.test.js`, 2026-12-19, Opus, at Dermot's *"update, add or extend skills and artifacts as needed"*). Five peoples with a body section in `story-bible/species-design.md` and no page in `src/` now have rows under a new last status, *design, no page yet*: the people of Caldra, Clivari, the Tessellate, the Ossiri and the Comitari. Each shows its section's date and its body-plan and colour lines, and a new `naming` rule quotes how its name stands. The extractor also warns about any `##` body section that no row reads. Engine tooling only; no story content changed.
+
+- **Peoples and Bodies reads five peoples' own body sheets** (`scripts/extract-peoples.js`, `test/extract-peoples.test.js`, 2026-12-19, Opus, at Dermot's *"Yes, point them"*). The Ollune, Ovruhn, Spiralite and Meridian rows had no design and now read their sections of `story-bible/species-design.md`. The Verdani row reads the options sheet ruled A, the apron, in place of the 13 August note. Each scope line says how far its sheet is ruled, and the portraits are checked against the sheets, each with a quote. Rhuven has no portrait, so the Ovruhn are *design, portraits pending*. The unclaimed-section warning is now silent. Every other row is unchanged.
+
 ## [1.103.0] — 2026-12-18
 
 A small release of clarifications. Tír na nÓg is now described as compatible with unprotected human life, the lore page and its Journal entry both, and no part of the world was ever terraformed. A ruling sets the *never dystopian* rule against two named works that are darker than the story will ever be. The daily flaw check mends two chapter details and a stale line in the README.
