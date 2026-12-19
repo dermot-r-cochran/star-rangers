@@ -1043,7 +1043,10 @@ in pairs. What follows goes further, and is proposed unless marked.
   at the height of the bearing ridge. For a person of the Old Ground that
   is a push of about 0.37 of the body's weight at about 1.9 m (from the
   design's *Figures*): some 600 newtons, the weight of a load of 74 kg
-  there. A stout post or a wall takes that. So does a machine built to. A
+  there (*checked on Opus, 19 December 2026: agrees*: 0.37 × 200 kg ×
+  8.142 m/s² = 603 N, and 0.37 × 200 kg = 74 kg, which holds on any deck,
+  since the push and the load scale with the same weight). A stout post or
+  a wall takes that. So does a machine built to. A
   **rest** frees the one hand of a person standing alone. A **hold**, which
   is a clamp or a cradle, does what the partner's hand did. Rest and hold
   together let one person do standing work.

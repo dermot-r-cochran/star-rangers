@@ -3306,7 +3306,11 @@ this chemistry is not checked.
   2026: agrees.* The seven tenths is the walking share at 200 kg above
   (0.698); 0.1 × (1 − 0.698) = 0.030, one part in 33. The tenth passed up
   a food pyramid is an Earth rule of thumb, not checked here against a
-  source.
+  source. One assumption is stated here and was not in the sum: the share
+  is the walk over the whole (walk plus rest), so the three tenths left
+  after the walk is the hunter's resting upkeep, and the thirtieth is
+  what it lives on in all, not a surplus for growing and breeding. That
+  makes such a hunter scarcer still, and moves no conclusion.
 - **Ground trodden.** A round pad 0.25 m across is assumed for the sum
   only. 192,300 footfalls a day cover about 9,400 m². If young growth
   stands at about 250 g of fresh weight on a square metre (an Earth
