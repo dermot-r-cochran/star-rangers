@@ -207,6 +207,24 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## The Comitari: ecology, mind and language notes — `intake-2026-12-19-comitari-ecology-mind-language.md`, 19 December 2026 — DRAFTED by Fable at his *"Hand the ecology, mind and language notes to Fable"*; seven choices OPEN, numbered 11 to 17 after the design's ten
+
+His direction of 19 December 2026 (`origin: his`). The three notes owed by the ruled design are drafted in the story bible only (`origin: extension`): `ecology-design.md`, *The Old Ground, and the carried web*; `mind-design.md`, *The Comitari (working name), answered as far as the design goes*; `language-design.md`, *The Comitari (working name): how they speak, how it is rendered, and how they are named*. Nothing under `src/` changes, nothing about the body moves, no word of their speech is given and no person is named. The pull request waits on him.
+
+**The seven choices** (`origin: recommendation`; options and basis in the intake and in each note).
+
+11. **Whether the way round the Old Ground is closed.** (a) broken in places, with at least one band of latitude that is land all the way round; (b) broken right across, by a strait the walkers crossed; (c) not established. **Recommended: (a).**
+12. **What *"their crops and their stock"* covers.** (a) other walkers of the root web, kept and never eaten, for carrying, drawing and keeping sown ground in growth; (b) no large stock; (c) not established. **Recommended: (a).**
+13. **What carries the mind.** (a) a nervous tissue in the record's sense, in the blade, high and toward the back edge, with a knot at each limb root that sorts what the pad tastes; (b) not established; (c) the leaning pair as one mind, on file as refused. **Recommended: (a).**
+14. **Whether a made thing may take the lean.** (a) the made rest and the made hold are old and ordinary, and the pair stays for work meant to bind; (b) no made thing takes a bearing ridge; (c) not established. **Recommended: (a).** It changes in practice the design's *"a person standing alone has no hand"*.
+15. **Their own name, in translation.** (a) *the Abreast* for a ground's own people, *the Answered* for the seven together, *the Both-Handed* as one ground's word for humans; (b) *the Abreast* only; (c) none until a page. **Recommended: (a).**
+16. **How a person is named and written.** (a) a call, spelled as the survey hears it, and a laid name that can lapse, rendered in translation; (b) everything in translation; (c) a spelled call only. **Recommended: (a).**
+17. **How *ahead, abreast and behind* is put into English.** (a) in plain English where it bears on the scene, silent elsewhere; (b) a fixed phrase on every statement; (c) a typographic mark. **Recommended: (a).**
+
+**Left open on purpose, and not choices yet:** how they hear, how the slits make sound, and whether the pad can take old growth (each the body's, and his); their pronouns, which wait on a page; violence and war among them; whether they make minds; the eighth question's other concepts.
+
+**Owed:** his ruling on the seven; an Opus check of the figures in `ecology-design.md`, *Figures to check*; and his own words for two remarks of 19 December 2026 that reached the drafting session in paraphrase (on predators, and on how they use technology), from the session that held the exchange.
+
 ## One root, seven worlds (the Comitari, a working name) — `intake-2026-12-18-seven-worlds-people.md`, `species-design.md` (*Comitari (working name)*), 18 December 2026 — DESIGNED by Fable at his *"One root spread across seven worlds"*; RULED in full 19 December 2026 (choices 1, 9 and 10 his *"Yes, as recommended"*, 19 December 2026 (`origin: accepted`)); choices 2 to 8 RULED 18 December 2026, his *"Yes, both"* (as recommended); choice 1, the body, OPEN: the Plan A image study could not show Plan A, he sent the body back (*"Yes, back to Fable"*), Plan D was studied and drew four limbs for three, he sent it back again with two gaps, and Plan D2 is put to him; choices 9 and 10 (feeding, the record) OPEN, added 19 December 2026
 
 His choice of 18 December 2026 (`origin: accepted`; the alternatives he was offered are now recorded in the intake): a non-human people of one ancestral stock on seven homeworlds. The design (`origin: extension`) is in the story bible only. Nothing is written to `src/`, and no image or prompt was made. In brief: the record refuses drifting seed, so the root was **carried**, by the people's own slow arks about sixty thousand years ago. The root world turns so slowly that its morning crosses the land at a walking pace, and the root stock walked with it. The seven worlds were chosen from home for their air, and differ in weight, light, pressure and day. Weight changed the build, the star the eye and hide, the air the trunk, and the hide's shading drifted. Two populations that look alike are not close kin. The one root is certain, and everything else the seven know of each other is late and partial. A people's designed body is his (`CLAUDE.md`, *Never without Dermot*), so the pull request waits.
@@ -226,7 +244,7 @@ His choice of 18 December 2026 (`origin: accepted`; the alternatives he was offe
 
 **The two gaps raised on 19 December 2026, and where each is answered.** (1) *No mouth:* choice 9. The body feeds through its feet, breath and voice are on the back edge, and nothing opens on the leading edge. (2) *The ape:* choice 1. Plans D2 and E take out of the body the three things in Plan D's wording that drew it.
 
-**Owed:** his ruling on the body (the image study of Plan A, asked for on 18 December 2026, is done); and on choices 9 and 10; then the study of the body he picks (for D2, from a blockout) and an Opus check of the figures entered on 19 December; and notes in `ecology-design.md`, `mind-design.md` and `language-design.md`.
+**Owed:** his ruling on the body (the image study of Plan A, asked for on 18 December 2026, is done); and on choices 9 and 10; then the study of the body he picks (for D2, from a blockout) and an Opus check of the figures entered on 19 December; and notes in `ecology-design.md`, `mind-design.md` and `language-design.md`. (19 December 2026: the three notes are drafted, with seven choices open; see *The Comitari: ecology, mind and language notes*, above.)
 
 ## The weekly unit review of young.fianilchruinne.com — #2910, 17 December 2026 — RULED the same day, his *"Sounds good"*; the new Seasons introduction MERGED 17 December 2026 at his *"Yes please"* (#2925)
 

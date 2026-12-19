@@ -780,6 +780,418 @@ argument. Who may correct a cord. And whether the measure is felt as a count,
 as a rhythm or as nothing at all, the way a human does not feel a heartbeat.
 None is needed before the treatment.
 
+## The Comitari (working name), answered as far as the design goes
+
+Written 19 December 2026 (Fable), at Dermot's direction of that day, verbatim
+*"Hand the ecology, mind and language notes to Fable"* (`origin: his` for the
+direction; it approves none of what follows). **The people have no page.**
+Like the Ossiri note above, this one is built on a ruled design and not on a
+published page: `species-design.md`, *Comitari (working name) — one root,
+seven worlds*, ruled in full on 19 December 2026, with the web in
+`ecology-design.md`, *The Old Ground, and the carried web*. It is the note
+that section lists as owed, and it answers the line there that leaves *"what
+carries the mind"* not established. Everything here is `origin: extension`,
+and his to amend. A point is marked **from the design** where that section
+says it, **derived** where it follows from the design or the web,
+**proposed** where it is a choice, and **not established** where it is left
+open on purpose. Nothing about the body moves, and nothing goes to `src/`.
+The two choices that are his are numbered 13 and 14, after the design's ten
+and the ecology's two.
+
+**How to read a root sixty thousand years old.** The design says that span
+is *"past any telling"*. Nobody remembers the moving morning. Five of the six
+colony worlds have no morning that can be walked, and most people of the Old
+Ground no longer walk theirs. So nothing below is a memory. Each answer is
+drawn from something that every generation on every ground is taught again
+by the same body, the same grammar or the same custom: the lean, the tread,
+the three-point stand with no free hand, the marking of *ahead, abreast and
+behind*, the waiting-house, *left standing*. Where a point rests on the Old
+Ground's past alone, it says so, and it is weaker.
+
+**One people, and no hats.** The design rules that they count themselves one
+people on seven grounds, with dissent true at the edges (choice 4). This
+note describes what the shared body and customs make likely. It gives no
+ground a temperament, and each answer is a centre that persons and
+traditions stand at different distances from.
+
+### What carries the mind (choice 13)
+
+`src/lore/what-a-mind-is-carried-by.md` asks four things of any carrier.
+Three are answered by the ruled body, and the fourth is the page's own.
+
+- **It registers** (from the design, with one point derived). Two eyes on
+  the flanks, each seeing *"from the ground ahead round to the walker
+  abreast"*. A pad on every limb that *"tastes what is under it"*, about
+  190,000 times in a walking day. The bearing ridge, which takes a third of
+  another body's weight (derived: a surface that bears a moving load
+  reports it, or the body would fall). Hearing is **not established**, and
+  is the body's to give (`language-design.md`, the Comitari section).
+- **It models** (derived). The model this sensorium pays for at every step
+  is of ground, pace and the body alongside. How deep its model of itself
+  goes is **not established**, and no figure of Inner World Depth is
+  proposed.
+- **It holds its shape under contradiction**, and **it couples.** Nothing in
+  the design bears on either. They hold for these people as the page says
+  they hold for every mind on record, and this note adds nothing. The
+  cosmology is not touched.
+- **The carrier itself** (proposed; choice 13 (a)). A nervous tissue in the
+  record's sense of the word, *"a specialised tissue whose activity is the
+  mind"*, in this people's own chemistry. It lies in the blade, high and
+  toward the back edge, away from the bearing ridge (derived: a body does
+  not keep what carries it under the place that takes another body's
+  weight). A knot of the same tissue at the root of each limb sorts what
+  the pad tastes before the person attends to it (derived: 190,000 reports
+  a day cannot each reach attention, and a walker must not stop to
+  consider a footfall). This is the nearest of the page's cases, it adds no
+  new kind of carrier, and it is the interior of a ruled body, so it is put
+  to him.
+- **One person to a body, and one body to a person** (proposed, and stated
+  because the lean invites the other reading). Two people in the lean are
+  two minds. The pair is not a person, a working or a federated body. The
+  page's *"More than one carrier, one mind"* is not used here.
+- **What the set layer does not carry** (derived from choice 10 (a)). Its
+  marks are laid by *"the weight carried, the light, the air, the pace
+  walked"*. They set a build. They carry no memory, no knowledge and no
+  temperament, and a child inherits nothing of what its parents knew or
+  were. A mind note that let the set layer hand down a way of thinking
+  would have written choice 10 (c), which is not proposed, and the design's
+  trap *the homeland explains the person*.
+
+### 1. Certain of the ground, the pace and the weight beside them; unable to know what is behind
+
+- **Certain without trying** (derived from the design). What is under each
+  pad: whether it is growth of their own web, whether it has been trodden,
+  and how lately. The pace, their own and that of anyone abreast. And in
+  the lean, everything the other body does with its weight. Two people
+  bearing ridge to bearing ridge each hold up a third of the other. A
+  shift, a tremor or a tiring arrives as load before it could be put in
+  words.
+- **Cannot know** (derived from the design). What is behind them: the eyes
+  do not reach it, and on the Old Ground nothing came from there but
+  weather (`ecology-design.md`, *Why nothing hunts a walker*). And what a
+  face says: they have none, and their front is the one part of them made
+  to carry nothing. A human's face is a surface they have no place for. So
+  they are not charmed through a face, and they will misjudge whatever a
+  human puts only there.
+- **What they read in its place** (derived). How a body stands and moves in
+  relation to theirs: ahead, abreast or behind, keeping pace or not, facing
+  square or standing at the flank. A human who stands square in front of
+  one of them has taken the place of a partner in the lean, and has asked
+  for something without knowing it.
+
+### 2. Thought is a place on a way; an argument is a wait
+
+The medium they perceive best is position along a shared line of travel.
+The ruled grammar marks every statement by whether the speaker is *"ahead of
+the listener in knowing it, abreast, or behind"*, and *"To speak as one
+ahead is to owe a wait, until the listener is abreast"* (from the design,
+choice 8).
+
+- **Knowing is somewhere a person has got to** (derived). To know a thing
+  first is to be ahead in it, which is a position and a debt, and not a
+  rank. The design's own gloss gives it a ground: *"the one ahead has had
+  what the one behind has not"*.
+- **An argument is not won. It is waited out** (derived). The one who is
+  ahead cannot go on until the other is abreast, or else must go on alone,
+  and going on alone is the thing the whole grammar marks as owing. So the
+  usual form of persuasion is to slow down. What they find hard to credit
+  in another people is a speaker who is ahead, says so, and keeps walking.
+- **Being wrong** (proposed) is having taken ground that was not what one
+  took it for. The pad makes that an everyday fact with no shame in it: a
+  pad refuses, and the walker steps elsewhere.
+
+### 3. First move: find who will take the other side of it
+
+From the design: *"Standing work is done by two, facing each other, each
+with its eyes on the same piece of work and on the other's hand."* The
+founding habit of the stance, applied to everything: a problem with one
+person on it has not yet been taken up. The first move is to find the one
+who will face it with them. The second is the waiting-house's habit, and it
+is as old: say what will be left, for whom, and when one will be back
+(derived from the design's *"a kept promise with a term"*). They set a term
+on an undertaking as readily as a human sets a price.
+
+### 4. Never scarce: a way to go, and company on it. Always scarce: margin, and a second hand
+
+- **Never scarce on the Old Ground** (derived, the root alone, so the weaker
+  kind of point). Food was under every footfall and could not be held back,
+  stored on a walk or taken from another. Direction was one. And nothing
+  hunted them. So three human motives have no root here: the hoard, the
+  held ground that others are kept off, and the fear of something that
+  wants you dead. Sixty thousand years of towns and sown ground have taught
+  them ownership, and they hold it as a learned thing.
+- **Never scarce on any ground since** (derived, from the body). Company. A
+  body that can free its hands only against another body is never long
+  without one. Solitude by choice is rarer among them than among humans,
+  and what it is taken to mean is **not established**.
+- **Always scarce** (derived). Margin: the time a body can stop before it
+  must go on. On the Old Ground it was at most eleven days. And a second
+  hand, which is always somebody else's and is given at a cost, since *"a
+  person standing in the lean is not feeding, and gives that time to the
+  work and to the other person"* (from the design).
+- **War** (the eighth question's last three, and the only part of it this
+  note answers). Disagreement: **present as we mean it**; the design gives
+  them an argument about how they count themselves, and this note another
+  about the two webs. Violence: **not established**. War: **not assumed**,
+  under his ruling of 18 September 2026, and the root gives it little to
+  start from. A scarcity worth the cost was missing where the root was
+  laid. A durable *them* is hard to hold for a people whose first courtesy
+  places every stranger on the same root. Whether any ground ever found
+  the concept in sixty thousand years is **not established**, and the
+  design assumes none.
+
+### What they value, and what they fear (proposed, from the four roots he named)
+
+**From walking with the morning.**
+- *Valued:* margin, and the one who makes it. To be early is to have
+  something to give. Keeping pace together, which is the design's *abreast*
+  made a virtue.
+- *Feared:* being overtaken. It is not death that the root fear is of. It
+  is falling behind one's own while they go on. Its present form is plain
+  in the design: *"what one ground knows of another is always old"*. Every
+  ground is always a little overtaken by the other six, and each knows it.
+
+**From the lean.**
+- *Valued:* bearing. A person is measured by what weight they have taken
+  and held, and the bearing ridge is where a life of it shows. The hand
+  given, because it is given hungry.
+- *Feared:* giving way. A person who shifts in the lean without notice
+  drops the other onto a front that has nothing to break a fall. Being
+  dropped is the injury their body knows first, and *to let someone fall*
+  is likely to be the root of their words for betrayal (proposed; no word
+  is given).
+
+**From the waiting-house.**
+- *Valued:* the kept term. The waiting-house was *"a kept promise with a
+  term of 220 days"*. What is admired is not the promise but the return on
+  the day. And provision made for someone the maker will not see, which is
+  what stocking a house was.
+- *Feared:* the term that runs out with nobody come. The arks are that fear
+  at full size: the design's home system *"wrote all of them down as
+  lost"*, and *"the count is what has answered"* is how a people speaks who
+  will not close a term on anyone. They do not say an ark was lost. They
+  say it has not answered.
+
+**From a record set partly by the life lived.**
+- *What it is to them* (derived from choice 10 (a)). Their own students of
+  life know that a child is built partly for the ground and the load its
+  parents lived under, and that the marks fade in a few generations unless
+  each life lays them again. Only the build is in question.
+- *Valued:* living where, and as, one would have one's children built for.
+  The design's *graded room*, a wheel with a deck for each weight, gives
+  this a place: people who mean to raise a child on another ground may live
+  a term at that ground's weight first (proposed).
+- *Feared:* handing on a build set for a ground the child will never
+  stand on. It is a practical fear and a bounded one, and the bound is the
+  consoling half of the same fact: nothing a life sets is permanent. What
+  is not laid again fades.
+- *What it does not license.* Reading a person from their build. The design
+  already says a stranger who sorts the seven by build *"is reading the
+  ground"*. They know this of themselves better than anyone, and the *long
+  answer* is offered *"as what the body owes to a world, and never as an
+  account of the person"*.
+
+**The two webs: three positions, and none is the people's** (proposed; the
+design leaves it *"theirs to disagree about"*).
+- *The house carried.* The carried web is a waiting-house brought along:
+  provision made by those who would not see it used. Nothing is owed for
+  it.
+- *The guest's ground.* The pad refuses what is not of their web, and this
+  position reads that as a rule of conduct already written in the body:
+  tread what was sown, and leave the rest. The carried web should be kept
+  to its ways.
+- *One ground now.* After sixty thousand years both webs are that world's
+  history, and to sort them into host and guest is to mistake a date for a
+  debt.
+
+Each is held on every ground. No ground holds one of them as its own.
+
+### 5. A machine is a thing trusted with your weight (choice 14)
+
+His question of 19 December 2026 was how a people whose only free pair of
+hands is the lean handle objects and use technology (relayed to this session
+in paraphrase, so not quoted). The record's answer so far is the design's:
+the fore limb's pad has four long digits; a person alone works seated, with
+*"the hand free and a foot's pad to hold with"*; and standing work is done
+in pairs. What follows goes further, and is proposed unless marked.
+
+- **What a body can do alone, in order of how old the answer is.**
+  1. *Walk, with no hand.* A limb that carries is a limb that does not walk
+     or feed (from the design). So nothing is carried in the hand on a
+     walk. A load is worn on the blade, or slung between two abreast (from
+     the design), or drawn behind. Their oldest made things are therefore
+     things that are worn and things that are drawn: the sling, the harness
+     and the sledge or wheel behind it come before the hand tool (derived).
+  2. *Sit, with one hand and a hold.* Seated, a person has the hand and a
+     hind pad to hold with. This is the lone maker's place, and fine work
+     is seated work.
+  3. *Stand on three, with nothing.* (From the design.)
+- **What two bodies can do** (from the design): stand in the lean with a
+  pair of hands between them, one to hold and one to act, both pairs of
+  eyes on the work.
+- **The hand knows a material by taste** (derived from the design: every
+  pad has the intake, and *"The pad tastes what is under it"*). The fore
+  limb's pad is the hand, so whatever is gripped is tasted. A maker knows a
+  material as a human knows one by its feel and weight, and knows at a
+  touch whether a thing is of their own web. What that makes of their
+  study of matter is material for a page and is not designed here.
+- **The made rest and the made hold** (proposed; choice 14 (a)). Lift the
+  fore limb and the body tips forward, and stops against whatever is there
+  at the height of the bearing ridge. For a person of the Old Ground that
+  is a push of about 0.37 of the body's weight at about 1.9 m (from the
+  design's *Figures*): some 600 newtons, the weight of a load of 74 kg
+  there. A stout post or a wall takes that. So does a machine built to. A
+  **rest** frees the one hand of a person standing alone. A **hold**, which
+  is a clamp or a cradle, does what the partner's hand did. Rest and hold
+  together let one person do standing work.
+  - *What the rest does not do.* A partner gives way a little, follows, and
+    watches the same work with a second mind. A rest does none of it. Work
+    done at a rest has one maker and no witness.
+  - *Where the pair stays* (proposed). In whatever is meant to bind or to be
+    trusted by others. A thing made in the lean has two makers, and each saw
+    the other's hand on it. Whether a given craft, on a given ground, asks
+    for the pair is custom and differs.
+- **So a machine is, first, a thing leaned on** (derived from the proposal).
+  To work a standing machine a person gives it a third of their weight. A
+  machine that gives way drops its user as a person would. Their first
+  demand of any made thing is the one they make of a partner: that it hold.
+  Whether it is clever comes second.
+- **Stations built for two** (derived from the design's pair). Where two
+  operators face each other across the work, each sees the other's hand on
+  it. A rule that some acts need two people is one humans had to invent and
+  write down. For these people it is the default shape of a workplace, and
+  the exception that needs a rule is the act one person may do alone.
+- **What is worked on a walk** (proposed). Worn on the blade and answered by
+  voice, or by pace and lean, since there is no hand. What is worked at a
+  halt is leaned into or sat to.
+- **What is read by two** (derived). Work lies between a facing pair, low,
+  under the arch, where both can see it. Anything they read together is
+  read from two opposite sides at once (`language-design.md`, question 5).
+- **Not established:** whether they make minds, and what a made mind is to
+  them. *Minds they make* in `species-design.md` gathers peoples on pages
+  and is not touched. What this note can say is which two questions they
+  would put to one first: will it hold, and will it wait.
+- **No look is designed.** How any of this appears is for a prompt under the
+  rulings on the record's present, and is Opus's.
+
+### 6. What a posting costs every day: nobody to lean on, and no ground to tread
+
+From the design: whether any serves in the Corps is **not established**, a
+posting on a human deck costs the feed mask, and a person of W4 or W6
+*"weighs about double there"*. What is missing as well (derived):
+
+- **A partner.** A human cannot take the lean. The push is the weight of
+  some 74 kg, met at 1.9 m, which is above most human heads. So a person
+  posted alone among humans has no pair of hands, and has one hand only
+  where a rest has been fitted. The rest is the fitting somebody has to
+  build, as the Ossiri's stem is.
+- **The meal.** There is no sown ground on a deck. A person there presses a
+  pad on cut growth laid out, which is how the design says the lamed were
+  fed in a waiting-house. So they eat every day as one who was left behind
+  eats, and alone, where a meal at home is a walk taken together. This is
+  the daily cost a human crew is least likely to see.
+- **Anyone abreast.** Humans face each other to talk and stand at arm's
+  length. Nobody on a human deck keeps pace at the flank, where the eye is.
+
+### 7. Youth is leaning before you can be leaned on
+
+From the design, among the traits all seven kept: *"How a child stands: by
+leaning on a parent."* So the lean is the first thing a body of theirs does,
+and it does it one way: the child gives weight and takes none. Growing up
+is becoming something that can be leaned on, first by a child and then, in
+the lean of work, by an equal (derived). A young person can give a hand
+before they can be trusted to bear, and the order matters to them.
+
+A second thing is true of the young, and it is from the record (derived
+from choice 10 (a)). A young person's build was set in part by the ground
+and the load its parents lived under. Their own life has not yet laid its
+own marks. Youth is living in a build that was set for someone else's life,
+and a grown person is one whose build has become their own. The design's
+generation is about 14 years. Lifespan, the stages of a life and how the
+young are raised are **not established**.
+
+### What a Comitari cannot do (each marked: from the design, or derived from it)
+
+- **Work standing, alone and unaided** (from the design). On three points
+  there is no hand.
+- **Carry in the hand and walk** (derived: the design's walk uses all three
+  limbs).
+- **Eat and work at once** (from the design). A lifted limb does not feed,
+  and a body in the lean is not feeding.
+- **Run** (derived: the design's walk has *"one moving at a time and two
+  always down"*, and a run needs a moment with fewer).
+- **See behind** (derived from the reach the design gives each eye).
+- **Show or read a face** (derived: the front is blank by the design).
+- **Take anything from another world's web** (from the design). The pad
+  refuses it.
+- **Hurry a listener who is behind,** without owing for it in their own
+  grammar (from the design, choice 8).
+
+### Traps
+
+- **The pair as one soul.** Two people who lean are not halves. No fated
+  partner, no person who is incomplete alone, no grief that ends a life
+  because a partner died. A person alone is whole and is short of a hand.
+- **The lean as romance.** The lean is how work is done and how a child
+  stands. It is no more a sign of love than a human handshake is.
+- **The noble walker.** They are not wise for having walked, and the walk
+  was not a pilgrimage. The design's *elder race* trap covers it.
+- **The people who never fight, so cannot.** No war is assumed. That is not
+  the same as no capacity, and the mind note's own trap of the
+  peaceful-because-primitive people applies.
+- **A ground with a temperament.** No answer above differs by ground. A
+  draft that makes the heavy grounds steadfast in the lean, or the locked
+  ground patient, has made a hat of a gravity, as the design warns.
+- **The build as a caste.** Nothing in the set layer ranks anybody.
+- **Helpless without a partner.** They built arks. One hand, a hold, a rest
+  and a second person when it matters is a different way of working, and
+  it is not a lack.
+
+### Open, and his
+
+The concepts of the eighth question other than conflict (relationships,
+life, death, family, career, role, status, legacy, individuality and
+personhood) are left open, as the Ossiri note leaves them. The design lists
+kinship, gender, reproduction, lifespan, polities and devotions as unsaid,
+and this note adds nothing to any of them. Their reading of the Cascade is
+not touched. What solitude by choice means to them. Whether any ground ever
+came to violence or to war. Whether they make minds. What their rest in
+halts of days is like from inside, and whether they dream in it as the
+page's fourth requirement suggests any mind may. None is needed before a
+page.
+
+### Choices for him
+
+**13. What carries the mind.**
+- **(a) Recommended: a nervous tissue in the record's sense, in the blade,
+  high and toward the back edge, with a knot at the root of each limb that
+  sorts what the pad tastes.** *Basis:* it is the nearest case on
+  `what-a-mind-is-carried-by.md`, it adds no kind of carrier, and both
+  placements are derived from the ruled body: away from the ridge that
+  bears, and close to the pads that report.
+- **(b) Leave it not established,** as the design does now. It costs
+  nothing until a medic in a chapter needs to know where not to press.
+- **(c) A mind carried by the leaning pair.** **Not proposed, and on file
+  as refused:** it would make the pair a person, turn the design's trust
+  between two into one mind's housekeeping, and put a second case beside
+  the record's plural and federated minds for no gain.
+
+**14. Whether a made thing may take the lean.** The design says *"a person
+standing alone has no hand, and two people leaning have a pair"*. A rest
+changes the first half in practice, so it is his.
+- **(a) Recommended: the made rest and the made hold are old and
+  ordinary, and the pair stays for work that is meant to bind or be
+  trusted.** The design's sentence then reads as true of the body unaided.
+  *Basis:* any people who can build an ark would have found the post, and a
+  design that had to forbid it would be asking for a taboo with no root.
+  It also gives the answer to question 5.
+- **(b) No made thing takes a bearing ridge.** The ridge is for persons,
+  by custom on every ground. Standing work stays paired without exception,
+  and their machines are worked seated or by two. It keeps the design's
+  sentence absolute, at the cost of a custom nothing derives.
+- **(c) Leave it not established,** and let the first chapter that shows a
+  workplace decide.
+
 ## How a people holds standing — social and functional order, people by people
 
 Dermot's question, 14 October 2026, verbatim: *"Social and functional
@@ -2031,6 +2443,11 @@ limit, *"unless it makes them seem like Tolkien Elves or mythical beings"*
   (`species-design.md`). DERIVED: one body carries old growth and new at once.
   PROPOSED: so *how old is this person* may have no single answer in the body.
   The lifespan is not established.
+- **The Comitari** (working name). *Youth* is leaning before you can be
+  leaned on, in a build still set for a parent's life (above, *The
+  Comitari*, 7; added 19 December 2026). A generation is about 14 years
+  (`species-design.md`). Lifespan and every stage of a life are not
+  established.
 
 ### Peoples the record is silent on
 
