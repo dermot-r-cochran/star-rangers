@@ -7418,11 +7418,15 @@ Everything in it is proposed unless marked.
   lines were before its study.
 
 **What the two studies show together** (derived from sixteen frames, eight of
-each plan). The generator draws limbs in left-and-right pairs and in no other
-way. Plan A's two legs in line became two legs side by side or four legs.
+each plan). On a body with a front, the generator draws limbs in
+left-and-right pairs. Plan A's two legs in line became two legs side by side
+or four legs.
 Plan D's single fore limb became a pair in every frame, whatever the words
-said. **So words alone will not show a limb that has no partner on the other
-side, and no further round of text should be spent on one.** Two routes are
+said. **So words alone will not show, on a body with a front, a limb that has
+no partner on the other side, and no further round of text should be spent
+on one.** (The Mnemari's filed frames were made from words and stand on
+three legs. Those legs are spaced evenly round a hub, with no front limb to
+pair, so they do not show otherwise.) Two routes are
 left for a body with such a limb. One is a blockout, which the skill gives as
 the next step when a prompt fails twice for one cause, and which has not been
 tried for this people. The Ossiri blockout removed limbs that words kept
@@ -7482,9 +7486,9 @@ is marked *changed*. Everything is proposed unless marked.
 - *What it gives the people.* As Plan D: **a person standing alone has no
   hand, and two people leaning have a pair.** A person alone works seated,
   with the trunk on the ground, the hand free and a foot's pad to hold with.
-  The feeding adds a cost that makes the lean a real gift: a person in the
-  lean feeds on two limbs where a walker feeds on three, and a person seated
-  does not feed at all.
+  The feeding adds a cost that makes the lean a real gift: the intake takes
+  at a footfall, so a person standing in the lean is not feeding, and gives
+  that time to the work and to the other person.
 - *From the world.* As Plan D for the lean, which began as the way a lamed
   walker was brought along. For the count: every limb is a foot that feeds,
   so the root stock kept every limb on the ground, and a limb came off it
@@ -7507,15 +7511,24 @@ is marked *changed*. Everything is proposed unless marked.
   a standing stone or a signboard. The facing pair may read as two animals
   touching noses, which the four pair frames of the Plan D study came near,
   and a blank bearing ridge with the eyes set back is the answer to that.
-  The Mnemari, in the record: both stand on three. A Mnemari's three legs
-  meet at a hub over a slung body with a neck and a head, and it took nine
-  rounds to get them (`images.md`), so its frames are no proof that words
-  hold a count of three.
+  A blank front is not stable: the Convened's record says so, after one
+  frame in three grew a head back, so the blank leading edge has to be
+  insisted on in every prompt and checked in every frame. The Mnemari, in
+  the record, and nearer than under Plan D (*Costs*, below).
 - *Costs, stated.* **One hand.** Opus's reading, which he saw, is that this is
   the plan's weak point. The answer is the same as before, that standing
   work was never done alone, and it is his to weigh. **It may never have a
   photograph.** If the blockout fails, this people is shown by impression and
-  diagram only. **A second people on three limbs**, as under Plan D.
+  diagram only. **A second people on three limbs, and now a second that walks
+on three.** The Mnemari's legs *"walk one at a time, two always down"*, and
+D2 walks the same way, where Plan D walked on two. What still differs is
+everything else. A Mnemari's legs arch up to a hub above a slung body, with
+a neck, a head and three working limbs besides, and its three legs are
+there so that it *"cannot topple"*. This body is an upright slab standing on
+its limbs, with no hub, neck, head or other limb, and it has to give up its
+footing to another person before it can use its one hand. The Mnemari were
+re-made *"through nine rounds"* (`images.md`), so the likeness would have to
+be kept apart in pictures as well as in words.
 
 **Plan E, the four-footed leaner. Offered as his call, because it takes back
 the limb count he agreed to drop on 18 December 2026.** It is the plan that is
@@ -7569,16 +7582,28 @@ if the growth yields what Earth's young grass does.
 **The ways of feeding weighed** (choice 9).
 
 - **(a) The treading intake. Recommended.** In the middle of each pad is a
-  slot with a hard lip. It opens only under the body's weight, takes a little
-  of the growth under the pad, and shuts as the limb lifts. The limb carries
-  what it takes up to the trunk. There is no mouth on the trunk at all. *From
+  slot with a hard lip. The pad tastes what is under it. The slot opens only
+  when the pad is pressed down on growth of its own web, takes a little of
+  it, and shuts as the limb lifts. The limb carries what it takes up to the
+  trunk. There is no mouth on the trunk at all. *From
   the world:* the flush is low new growth, the root stock had to keep moving
   over it, and a body that feeds with every footfall never has to stop for
   food. *The arithmetic* (owed a check): 90 km at a stride of 1.4 m is about
   64,000 footfalls for each limb in a day, about 190,000 on three limbs, so a
   footfall has to take about an eighth of a gram. A person who no longer
-  walks with a morning spends less and treads on purpose: about 8 kg a day,
-  a few thousand footfalls on good growth. *What it gives the people:* a meal
+  walks with a morning spends less and treads on purpose, on growth sown
+  thick, where a pad takes some grams at a press: about 8 kg a day, which at
+  3 g a footfall is under three thousand footfalls. *Those who cannot walk:*
+  the slot opens to a press and not only to a step, so a seated or lamed
+  person presses a pad onto cut growth laid in front of them. That is what a
+  waiting-house was stocked with. *On the six colony worlds* (derived from
+  *Nothing eats across biospheres*): the growth of a world's own web gives
+  this body nothing and may harm it, so the pad's taste is what refuses it,
+  and people tread only ground sown with their own web. The carried web
+  therefore went first where people walked, and its oldest ground on each
+  colony world is a net of treading ways. That adds a shape to the spread
+  already stated under *One carried web on seven living worlds*, and changes
+  nothing there. *What it gives the people:* a meal
   is a walk taken together, over ground grown for it. The person who walks
   behind another treads eaten ground, so people walk abreast, and the
   grammar's *ahead*, *abreast* and *behind* (ruled, choice 8) has a ground
@@ -7586,7 +7611,10 @@ if the growth yields what Earth's young grass does.
   does not feed, so the hand that works is not eating. *In a picture:*
   nothing shows, since the intake is under the pad, and a prompt can say *no
   mouth* and be true. *What it changes:* Plan D's line that one limb gathers
-  while two walk, which D2 drops. Nothing ruled. *Near it in the record:* the
+  while two walk, which D2 drops. Nothing ruled: the air, the two masks and
+  the two webs stand as they are. Neither this choice nor choice 10 touches
+  the Krenyi, whose origin stays empty on purpose, or the cosmology. *Near
+  it in the record:* the
   Convened crop low mats *"by passing over them"*, with one mouth under the
   body. This is a different organ in a different place, and the likeness is
   stated.
@@ -7630,9 +7658,11 @@ where those are.
   driven by carbon dioxide at about sixty times Earth's.
 - *Organisation* (proposed). Modular: built of bounded units, which are not
   cells except in what they do (`what-a-life-is-built-from.md`).
-- *Frame* (derived). Endoskelia: a body that carries its weight on limbs in
-  air at eight tenths of Earth's weight wants a skeleton inside. As the page
-  says of that frame, it makes them nobody's kin.
+- *Frame* (proposed). Endoskelia, an internal skeleton: a tall body that
+  carries its weight on a few limbs in air, and takes a third of another
+  body's weight on one ridge, is held up most simply from inside. A frame
+  *"carries no implication whatever of relatedness"*
+  (`cross-biosphere-taxonomy.md`), so it makes them nobody's kin.
 - *The record* (choice 10). Below.
 - *Not established:* the handedness of its molecules, the molecule the record
   is written in, and what carries the mind (`what-a-mind-is-carried-by.md`;
@@ -7751,7 +7781,8 @@ it is proposed, with the direction of each selected trait derived. **Plan D2
 is assumed** (revised 19 December 2026, after a revision for Plan D on 18
 December; this part was first written for Plan A, and each line that named
 an earlier plan's parts says below what it said). Under Plan E the lines hold
-with four limbs for three. Under Plan A
+with four limbs for three. The treading intake, choice 9 (a), is assumed
+too, and one line in the table says where. Under Plan A
 the same variables act on the same parts in the same direction, with the
 midline pair of legs in place of the two legs and the two flank limbs in place
 of the fore limb.
@@ -7775,7 +7806,7 @@ temperature the chemistry allows.
 | Variable | Which worlds share it | What it did |
 | --- | --- | --- |
 | **Weight** | Heavy: W2, W5. Light: W4, W6 | A leg's natural pace goes with the square root of weight times length (derived), so the root's leg walks slowly on a light world and a longer leg restores its pace. On a heavy world the driver is load, not pace: a long leg bone bends under a heavier body, and a short thick one bears it. No colony world has a morning to keep up with, so how strongly pace selects there is flagged for the Opus check. Light-world people stand near 2.5 to 2.7 m, long in all three limbs, and make a tall narrow arch when two face and lean. Heavy-world people stand near 1.7 to 1.8 m, thick in all three limbs and hard in the pads, and their arch is low and wide. (Under Plan D as first written: light-world people *walk on the two legs for hours with the fore limb free*, and heavy-world people *walk with the fore limb down, on three points*. Under Plan A: *stay on the midline pair for hours*, and *walk with the flank limbs down, on four points in a diamond*) |
-| **Star's light** | Red: W5, W7. Hard blue-white: W3 | Under red stars the eye is larger and its pigments are shifted toward the red and the near infrared, where those stars give most of their light. On W3 the opening is narrow, the brow ledge is heavy, and the hide's bloom is thick and pale all over, as a screen |
+| **Star's light** | Red: W5, W7. Hard blue-white: W3 | Under red stars the eye is larger and its pigments are shifted toward the red and the near infrared, where those stars give most of their light. On W3 the opening is narrow, each eye sits deep under a heavy ridge of its own on the flank, and the hide's bloom is thick and pale all over, as a screen (under Plans A and D, *the brow ledge is heavy*) |
 | **Air** | Thin: W3, W4. Thick: W1, W2 | The trunk is deeper front to back where each breath holds less. Voices are pitched for the air they carry in |
 | **Cold** | W3, W4 | A thicker hide, and shorter digits on the hand and the feet. The fore limb keeps its length, since it must still reach the ground as a prop (under Plan A, *shorter flank limbs and a thicker hide*, the flank limbs there being arms only). On W4 the long limbs the light weight allows lose the most heat, and its hide is the thickest of the seven |
 | **The day** | No day to walk: W2, W3, W4, W6, W7. A day too fast to walk except near the poles: W5 | Where no morning brings new growth to the feet, growth is sown to be trodden, and a meal is a walk over it (custom, not selection; choice 9). The root stock rested in halts of days, between stretches of days, with no daily sleep. On the worlds with short days the rest has broken into several short halts in each day. On W7 nothing sets it, and it is kept by custom |
@@ -7825,7 +7856,7 @@ two legs for hours* for W4).
   trunk for thick air. Rest in short halts through a
   19-hour day. Banded.
 - **W3.** About 2.0 m, a little shorter in the leg than the root. A narrow
-  eye under a heavy brow, a thick pale bloom all over, a deep trunk for thin
+  eye deep under its own ridge, a thick pale bloom all over, a deep trunk for thin
   air, short digits and a thick hide for the cold.
 - **W4.** About 2.7 m, long in all three limbs. A deep trunk for thin air. Short digits and the thickest hide of the seven
   for the cold, on the tallest body. Mottled.
@@ -8169,7 +8200,9 @@ times the square root of distance cubed over the star's mass.
     kg. Footfalls: 89,700 m over 1.4 m is about 64,000 for each limb, 192,000
     on three and 256,000 on four, so about 0.12 g a footfall on three limbs
     and 0.09 g on four. A person who does not walk with a morning: about 200
-    watts, about 8 kg a day. Light on the back: 1.05 times 1,361 is about
+    watts, about 8 kg a day, which at 3 g a footfall on thick sown growth is
+    about 2,700 footfalls and at a walker's 0.12 g would be about 65,000.
+    Light on the back: 1.05 times 1,361 is about
     1,430 watts on a square metre above the air; a fifth of it reaching the
     ground under a low sun is taken as a guess, giving about 290; on 0.3
     square metres that is about 90 watts; at 5 per cent kept, about 4 watts,

@@ -46,7 +46,7 @@ So choices 2 to 8 stand as recommended below (`origin: accepted`), and choice 1 
 
 > Yes, back to Fable
 
-This is a direction, and it rules no body. Plan D (`origin: extension`) is the revised plan, drafted on Fable under that direction. It is in `species-design.md`, *The root body*, beside A, B and C, and choice 1 is put to him again below with four options.
+This is a direction, and it rules no body. Plan D (`origin: extension`) is the revised plan, drafted on Fable under that direction. It is in `species-design.md`, *The root body*, beside A, B and C, and choice 1 was put to him again with four options (it now has five, after the second direction below).
 
 **His second direction on the body, 19 December 2026, after the study of Plan D.** He was shown the sheet of the eight Plan D frames (*Checks*, below).
 
