@@ -6949,7 +6949,9 @@ written with the world.
 
 ## Comitari (working name) — one root, seven worlds, as options (18 December 2026, Fable, at Dermot's *"One root spread across seven worlds"*)
 
-**Status: proposed. Nothing below is ruled except the premise.** The premise
+**Status, 19 December 2026: RULED in full.** All ten choices are ruled (2 to 8 on 18 December, 1, 9 and 10 on 19 December, each as recommended). The body is Plan D2, owed an image study from a blockout, with an artist's impression or a diagram if the blockout fails twice. The status paragraph as first drafted follows.
+
+**Status as first drafted: proposed. Nothing below is ruled except the premise.** The premise
 is his choice of 18 December 2026, verbatim *"One root spread across seven
 worlds"* (`origin: accepted`), made when he was asked which origin a seed
 should take. The seed, as relayed to this session, was *"A non-human people
@@ -7987,9 +7989,9 @@ two legs for hours* for W4).
   they would be the first to say it places nothing else.
 - **A second Krenyi mystery.** Nothing about their origin is withheld.
 
-### Numbered choices, his (2 to 8 RULED 18 December 2026, his *"Yes, both"* to recording choices 2 to 8 as recommended (`origin: accepted`); 1, the body, OPEN: Plans A and D studied, Plan D2 put to him; 9 and 10, feeding and the record, OPEN, added 19 December 2026)
+### Numbered choices, his (2 to 8 RULED 18 December 2026, his *"Yes, both"* to recording choices 2 to 8 as recommended (`origin: accepted`); 1, 9 and 10 RULED as recommended, his *"Yes, as recommended"*, 19 December 2026 (`origin: accepted`): D2, the treading intake, the record in two layers)
 
-**1. The root body. OPEN; revised 19 December 2026 after the image studies of
+**1. The root body. RULED: (D2), his *"Yes, as recommended"*, 19 December 2026 (`origin: accepted`), to be studied next from a blockout; revised 19 December 2026 after the image studies of
 Plans A and D.** The two gaps raised on 19 December are answered here and in
 choice 9: the mouth by the treading intake, and the ape by taking out of the
 body the three things in Plan D's own wording that drew it (*What drew the
@@ -8084,7 +8086,7 @@ about twenty thousand years after the first;
 three digits on W6; the reversed shading on W7; the ahead, abreast and behind
 marking; *the count is what has answered*.
 
-**9. How it feeds. OPEN; added 19 December 2026 at his *"Maybe a different
+**9. How it feeds. RULED: (a), the treading intake, his *"Yes, as recommended"*, 19 December 2026 (`origin: accepted`); added 19 December 2026 at his *"Maybe a different
 way of feeding, ingesting or absorbing energy, perhaps even a different kind
 of biochemistry"* (`origin: his`).** (a) the treading intake, a slot in each
 pad that takes a little of the growth under it at every footfall, with no
@@ -8099,7 +8101,7 @@ shading in choice 8. (d) is the Verdani's way. (e) would move the ruled air.
 The chemistry itself is the Old Ground's own, as the record already holds for
 every biosphere, and is named only as far as the body needs.
 
-**10. How it keeps its record. OPEN; added 19 December 2026 at his *"they
+**10. How it keeps its record. RULED: (a), the record in two layers, his *"Yes, as recommended"*, 19 December 2026 (`origin: accepted`); added 19 December 2026 at his *"they
 might be a different mechanism for encoding information about the
 environment"* (`origin: his`).** (a) two layers, a written one copied with
 error and a set one of marks laid by the life lived, passed on and fading in
