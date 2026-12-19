@@ -6951,6 +6951,13 @@ written with the world.
 
 **Status, 19 December 2026: RULED in full.** All ten choices are ruled (2 to 8 on 18 December, 1, 9 and 10 on 19 December, each as recommended). The body is Plan D2, owed an image study from a blockout, with an artist's impression or a diagram if the blockout fails twice. The status paragraph as first drafted follows.
 
+**Plan D2 blockout study, 19 December 2026 (Opus; two rounds, scratch only, nothing filed).** The blockout is `scripts/blockouts/comitari-d2.py` (Blender 5.2): two scenes, the facing pair from the side of the arch and one person on three from the front quarter. It measures a bearing-ridge height of 1.94 m and 2.49 m between the two pairs of feet, as the lean figures give. Its hind limbs are 1.15 m, short of the section's 1.3 m, because the slab's base sits at 1.15 m. Each scene was made photographic with `gemini-3.1-flash-image` through `scripts/image-edit.js`, two takes a round. The prompts and takes are kept outside the repository, in *Star Rangers Photo Fixes/comitari-d2-blockout-study*.
+
+- **The count held.** All eight frames show exactly three limbs on each body, two behind and one ahead, with no ape, no human and no four-legged animal. Words alone drew a fourth limb or an ape in all sixteen frames of the Plan A and Plan D studies. Dermot, on round 1, verbatim: *"Those are the most unusual body shapes yet - which is actually good"*.
+- **The person alone is a near pass** (round 2, take 1). It has the count, pads without nails, and the hide dark behind and pale along the leading edge. The eye came back with a lid and creases, against the design's flush slit, and the slab still reads a little as a moulded thing.
+- **The pair fails on the hands.** In all four pair frames the two lifted pads came back as long fingers, crossed or steepled. That held when round 2 set the pads apart in the blockout and the prompt forbade fingers. The arch and the blank, worn bearing ridges read well in round 2.
+- **Owed.** Under the rule above, the pair goes to an artist's impression or a diagram. Whether the near pass of the person alone is filed is his pick.
+
 **Status as first drafted: proposed. Nothing below is ruled except the premise.** The premise
 is his choice of 18 December 2026, verbatim *"One root spread across seven
 worlds"* (`origin: accepted`), made when he was asked which origin a seed
