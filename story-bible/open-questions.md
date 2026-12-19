@@ -207,6 +207,12 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## What sets a zone's timebase — `src/glossary/timebase.md`, 19 December 2026 — OPEN
+
+The *Timebase* glossary entry (added at his *"Yes, add the Timebase glossary entry"*) defines the word from the pages that already use it. Those pages place a timebase mismatch at the edge itself, between two Concordant Zones and at boundary zones, which implies that a zone's timebase belongs to its rule-set, the Worldwright's design. No page says so, and it could instead be only the local standard an institution keeps. The entry leaves this out. (a) **Recommended:** it belongs to the zone's rule-set, so a mismatch at an edge is physics, as the pages imply. (b) It is only an institutional standard, and the edge's mismatch is then a matter of calibration. (c) Leave it unestablished in the record, as a marked absence.
+
+---
+
 ## The Comitari: ecology, mind and language notes — `intake-2026-12-19-comitari-ecology-mind-language.md`, 19 December 2026 — DRAFTED by Fable at his *"Hand the ecology, mind and language notes to Fable"*; seven choices, numbered 11 to 17 after the design's ten, first put as OPEN; RULED (a) in full 19 December 2026, his *"Yes, as recommended"* and again *"All as recommended"* (`origin: accepted`)
 
 His direction of 19 December 2026 (`origin: his`). The three notes owed by the ruled design are drafted in the story bible only (`origin: extension`): `ecology-design.md`, *The Old Ground, and the carried web*; `mind-design.md`, *The Comitari (working name), answered as far as the design goes*; `language-design.md`, *The Comitari (working name): how they speak, how it is rendered, and how they are named*. Nothing under `src/` changes, nothing about the body moves, no word of their speech is given and no person is named. The pull request waited on him (as first written), until his ruling below.
