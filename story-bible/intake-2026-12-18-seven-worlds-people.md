@@ -60,7 +60,7 @@ This is a direction, and it rules no body. Plan D (`origin: extension`) is the r
 
 > Yes, back to Fable
 
-The alternatives he was offered beside that question, if any, were not relayed to the session that drafted this, and are owed by the session that held the exchange.
+**What he was offered** (filled in by the session that held the exchange). The question put one recommendation: send the body back to Fable to place a mouth, move it off the great-ape shape and settle whether a three-limbed body can be shown at all. The same message set out why a third text-to-image round on Plan D as it stood seemed unlikely to remove the fourth limb, so that was the alternative he passed over; the earlier options (Plan C, or Plan A as an artist's impression) stood unchanged in choice 1. After his yes he added two directions, recorded above.
 
 **origin: his** (direction). Two further lines the same day, verbatim, which widen the question of the mouth:
 

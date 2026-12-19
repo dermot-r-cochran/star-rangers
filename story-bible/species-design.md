@@ -7571,7 +7571,7 @@ starting chemistry"* (`the-shape-of-a-life.md`). Nothing below restates those
 pages. It says what this one chemistry is, as far as the body needs.
 
 **What the body spends, so that the ways of feeding can be sorted** (worked on
-Fable, with Earth's animals as a yardstick only; **owed an Opus check**). Take
+Fable, with Earth's animals as a yardstick only; checked on Opus, 19 December 2026). Take
 a grown person of the Old Ground as about 200 kg (proposed; the section gave
 no mass until now). An Earth animal of that mass at rest spends about 180
 watts. Walking 90 km in a day at about 2 joules for each kilogram and metre
@@ -7588,7 +7588,7 @@ if the growth yields what Earth's young grass does.
   trunk. There is no mouth on the trunk at all. *From
   the world:* the flush is low new growth, the root stock had to keep moving
   over it, and a body that feeds with every footfall never has to stop for
-  food. *The arithmetic* (owed a check): 90 km at a stride of 1.4 m is about
+  food. *The arithmetic* (checked on Opus, 19 December): 90 km at a stride of 1.4 m is about
   64,000 footfalls for each limb in a day, about 190,000 on three limbs, so a
   footfall has to take about an eighth of a gram. A person who no longer
   walks with a morning spends less and treads on purpose, on growth sown
@@ -7623,7 +7623,7 @@ if the growth yields what Earth's young grass does.
   the one hand a feeding limb for most of a walking day, and it leaves the
   walk without a reason. Not recommended.
 - **(c) Light, taken by the dark back.** It would give the root's shading its
-  use. *As the main source it fails on the arithmetic* (owed a check): the
+  use. *As the main source it fails on the arithmetic* (checked on Opus, 19 December): the
   back edge of the blade is about a third of a square metre, a low sun
   through air that thick puts perhaps 90 watts on it, and a living surface
   keeps a few watts of that, under a hundredth of what a walker spends. *As
@@ -8111,7 +8111,7 @@ it leaves the date, the generations, the builds and the drift as ruled and
 drafted. (c) is not proposed: it would move that page and take chance out of
 the premise, so it is his call.
 
-### Figures (worked on Fable; the first set and Plan D's lean checked on Opus, 18 December 2026; the entries of 19 December owed a check)
+### Figures (worked on Fable; the first set and Plan D's lean checked on Opus, 18 December 2026; the entries of 19 December checked on Opus the same day)
 
 **Checked.** Every weight, light received and year in the table was recomputed from its inputs and agrees to the figure given. The Old Ground's turn against the stars (96.9 days), its dawn pace at 50, 58 and 65 degrees (4.5, 3.7 and 3.0 km/h), the 986 km band and its 11 days, W5's 13 km/h at 60 degrees and its 5 km/h line near 79 degrees, the leg ratios, the oxygen in a breath and the generation count all hold. The stars' light is consistent with their masses on the main sequence. Nothing under *Not worked* was checked.
 
@@ -8179,7 +8179,7 @@ times the square root of distance cubed over the star's mass.
     abreast lean; the load on the fore limb of a heavy-world person who walks
     on three.
 - **Plan D2, Plan E and the feeding: what stands, what is new, and what is
-  owed an Opus check** (19 December 2026; nothing in this entry is checked).
+  checked on Opus** (19 December 2026). Recomputed: rest 3,723 kcal a day, 180 W; cost of transport 2.01 J/kg/m over 89,760 m, 36.0 MJ, 417 W; together 51.6 MJ, 597 W, 23.4 kg at 2.2 MJ/kg; 64,100 footfalls a limb, 192,300 on three, 0.122 g and 0.091 g a footfall; settled 7.9 kg, 2,620 footfalls at 3 g, 65,500 at 0.12 g; light 1,429, 286, 86 and 4.3 W. All agree. Not checked: whether Earth's yardsticks suit this chemistry, and the assumption of walking the whole day without a halt.
   - *Stand unchanged:* every stature, the 2.2 m, the limbs of about 1.3 m,
     the trunk 0.7 m deep at its base, the *Legs* entry, and the whole of the
     facing lean as checked. In D2 and E the weight is 0.35 m ahead of the
@@ -8190,7 +8190,7 @@ times the square root of distance cubed over the star's mass.
     overhang.
   - *New, proposed:* a grown person of the Old Ground is about 200 kg. A
     walking stride is about 1.4 m.
-  - *New, worked on Fable, owed a check.* Earth yardsticks only, since this
+  - *New, worked on Fable; checked on Opus.* Earth yardsticks only, since this
     chemistry is not Earth's. Rest: 70 times mass to the power 0.75, in
     kilocalories a day, is about 3,700, or 180 watts. Walking: 10.7 times
     mass to the power minus 0.316 is about 2.0 joules for each kilogram and
