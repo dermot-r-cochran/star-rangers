@@ -50,6 +50,13 @@ const DESIGN = [
   "",
   "- **B, the whiskered face.** A blunt face with very small eyes nearly hidden in the fur and a fan of long pale sensory whiskers, a body that feels its way in the dark.",
   "",
+  "## Comitari (working name) — one root, seven worlds, as options (18 December 2026, Fable, at Dermot's *\"One root spread across seven worlds\"*)",
+  "",
+  "**Status, 19 December 2026: RULED in full.** All ten choices are ruled.",
+  "",
+  "- *The plan.* Three limbs, alike in length and thickness, each about 1.3 m:",
+  "  two behind, side by side, and one ahead on the centre line.",
+  "",
 ].join("\n");
 
 const TAXONOMY = [
@@ -64,7 +71,7 @@ const TAXONOMY = [
 
 test("sections carry their subsections and know the ## heading above them", () => {
   const s = parseSections(DESIGN);
-  assert.deepEqual(s.map(x => x.level), [2, 3, 2, 3, 2]);
+  assert.deepEqual(s.map(x => x.level), [2, 3, 2, 3, 2, 2]);
   const veyr = s.find(x => x.heading.startsWith("Veyr Basaltborn"));
   assert.equal(veyr.parent, "The good news: most of it is already written");
   const mnemari = s.find(x => x.heading.startsWith("Mnemari — a body from Ilenne"));
@@ -104,13 +111,18 @@ test("status follows the design and the portraits", () => {
   assert.equal(statusFor({ design: null, characters: [c("no-design")] }), STATUS.undesigned);
   assert.equal(statusFor({ design: null, characters: [c("none")] }), STATUS.none);
   assert.equal(statusFor({ design: null, characters: [] }), STATUS.none);
+  assert.equal(statusFor({ design: { heading: "x" }, page: { file: null }, characters: [] }), STATUS.designOnly, "a design with no page");
+  assert.equal(Object.values(STATUS).indexOf(STATUS.designOnly), Object.values(STATUS).length - 1, "the new status comes last, so the page's colour key keeps its order");
 });
 
 test("the rule table is well formed", () => {
   const ids = new Set();
   for (const p of PEOPLES) {
     assert.ok(!ids.has(p.id), `duplicate id ${p.id}`); ids.add(p.id);
-    assert.match(p.page, /^src\/(lore|glossary)\/.+\.md$/, p.id);
+    if (p.page === null) {
+      assert.ok(p.design, `${p.id}: a people with no page is on the board only by its design`);
+      assert.ok(p.naming && p.naming.standing && p.naming.quote, `${p.id}: a people with no page says how its name stands`);
+    } else assert.match(p.page, /^src\/(lore|glossary)\/.+\.md$/, p.id);
     assert.ok(Array.isArray(p.species), p.id);
     if (p.design) {
       assert.ok(p.design.heading && p.design.body && p.design.date && p.design.date.quote, p.id);
@@ -156,11 +168,23 @@ const MNEMARI = {
 };
 const KRENYI = { id: "krenyi", name: "Krenyi", page: "src/lore/krenyi.md", places: "krenyi", species: ["Krenyi"], design: null, portraits: {} };
 const OPTS = { placesRules: { mnemari: {}, krenyi: {} }, extraPages: [] };
+const COMITARI = {
+  id: "comitari", name: "Comitari", page: null, places: null, species: ["Comitari"],
+  naming: { standing: "working name", quote: "Comitari (working name)" },
+  design: {
+    heading: "Comitari (working name) — one root, seven worlds", scope: "body sheet",
+    date: { text: "ruled in full 19 December 2026", quote: "Status, 19 December 2026: RULED in full." },
+    body: "Three limbs, alike in length and thickness", colour: null,
+  },
+  portraits: {},
+};
 
 test("a people is built from its design section, its frame and its characters", () => {
   const { data, failures, warnings } = build(fixture(), [MNEMARI, KRENYI], OPTS);
   assert.deepEqual(failures, []);
-  assert.deepEqual(warnings, []);
+  // The fixture's Told and Comitari sections belong to no row here; that
+  // warning is pinned in its own test below.
+  assert.deepEqual(warnings.filter(w => !/no row's design/.test(w)), []);
   const m = data.peoples[0];
   assert.equal(m.status, STATUS.done);
   assert.equal(m.frame.name, "Endoskelia");
@@ -174,6 +198,28 @@ test("a people is built from its design section, its frame and its characters", 
   assert.equal(k.status, STATUS.undesigned);
   assert.deepEqual(k.characters.map(c => [c.id, c.check]), [["syra", "no-design"], ["toval", "none"]]);
   assert.equal(data.counts.byStatus[STATUS.done], 1);
+});
+
+test("a people with a body section and no page is on the board, its name standing as the record says", () => {
+  const { data, failures, warnings } = build(fixture(), [MNEMARI, KRENYI, COMITARI], OPTS);
+  assert.deepEqual(failures, []);
+  assert.deepEqual(warnings.map(w => w.match(/the section "([^"(—]+)/)[1].trim()), ["The Told"], "its section is claimed; only the fixture's Told section is left");
+  const c = data.peoples[2];
+  assert.equal(c.status, STATUS.designOnly);
+  assert.deepEqual(c.page, { file: null, title: null, url: null, picture: null });
+  assert.equal(c.naming.standing, "working name");
+  assert.equal(c.design.body, "Three limbs, alike in length and thickness, each about 1.3 m: two behind, side by side, and one ahead on the centre line.");
+  assert.equal(c.design.colour, null);
+  assert.equal(data.counts.byStatus[STATUS.designOnly], 1);
+  assert.ok(!("naming" in data.peoples[0]), "a row with a page and no naming rule carries no naming field");
+});
+
+test("a body section no row claims is a warning; a page-less row without a design or a naming quote is a failure", () => {
+  const root = fixture();
+  assert.ok(build(root, [MNEMARI, KRENYI], OPTS).warnings.some(w => /Comitari \(working name\)/.test(w) && /no row's design/.test(w)));
+  assert.ok(!build(root, [MNEMARI, KRENYI], OPTS).warnings.some(w => /The good news/.test(w)), "a general section is not reported");
+  assert.ok(build(root, [MNEMARI, KRENYI, { ...COMITARI, design: null }], OPTS).failures.some(f => /no page needs a design/.test(f)));
+  assert.ok(build(root, [MNEMARI, KRENYI, { ...COMITARI, naming: { standing: "working name", quote: "Comitari (a settled name)" } }], OPTS).failures.some(f => /naming: quote not found/.test(f)));
 });
 
 test("the same record builds the same data twice", () => {
