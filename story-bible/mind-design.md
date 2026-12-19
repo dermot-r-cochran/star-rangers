@@ -848,7 +848,7 @@ Three are answered by the ruled body, and the fourth is the page's own.
 - **One person to a body, and one body to a person** (proposed, and stated
   because the lean invites the other reading). Two people in the lean are
   two minds. The pair is not a person, a working or a federated body. The
-  page's *"more than one carrier, one mind"* is not used here.
+  page's *"More than one carrier, one mind"* is not used here.
 - **What the set layer does not carry** (derived from choice 10 (a)). Its
   marks are laid by *"the weight carried, the light, the air, the pace
   walked"*. They set a build. They carry no memory, no knowledge and no
@@ -883,7 +883,7 @@ Three are answered by the ruled body, and the fourth is the page's own.
 
 The medium they perceive best is position along a shared line of travel.
 The ruled grammar marks every statement by whether the speaker is *"ahead of
-the listener in knowing it, abreast, or behind"*, and *"to speak as one
+the listener in knowing it, abreast, or behind"*, and *"To speak as one
 ahead is to owe a wait, until the listener is abreast"* (from the design,
 choice 8).
 
@@ -1030,7 +1030,7 @@ in pairs. What follows goes further, and is proposed unless marked.
   pair of hands between them, one to hold and one to act, both pairs of
   eyes on the work.
 - **The hand knows a material by taste** (derived from the design: every
-  pad has the intake, and *"the pad tastes what is under it"*). The fore
+  pad has the intake, and *"The pad tastes what is under it"*). The fore
   limb's pad is the hand, so whatever is gripped is tasted. A maker knows a
   material as a human knows one by its feel and weight, and knows at a
   touch whether a thing is of their own web. What that makes of their
@@ -1110,18 +1110,22 @@ and a grown person is one whose build has become their own. The design's
 generation is about 14 years. Lifespan, the stages of a life and how the
 young are raised are **not established**.
 
-### What a Comitari cannot do (from the design and the web)
+### What a Comitari cannot do (each marked: from the design, or derived from it)
 
-- **Work standing, alone and unaided.** On three points there is no hand.
-- **Carry in the hand and walk.**
-- **Eat and work at once.** A lifted limb does not feed, and a body in the
-  lean is not feeding.
-- **Run.** Two limbs are always down.
-- **See behind.**
-- **Show or read a face.**
-- **Take anything from another world's web.** The pad refuses it.
+- **Work standing, alone and unaided** (from the design). On three points
+  there is no hand.
+- **Carry in the hand and walk** (derived: the design's walk uses all three
+  limbs).
+- **Eat and work at once** (from the design). A lifted limb does not feed,
+  and a body in the lean is not feeding.
+- **Run** (derived: the design's walk has *"one moving at a time and two
+  always down"*, and a run needs a moment with fewer).
+- **See behind** (derived from the reach the design gives each eye).
+- **Show or read a face** (derived: the front is blank by the design).
+- **Take anything from another world's web** (from the design). The pad
+  refuses it.
 - **Hurry a listener who is behind,** without owing for it in their own
-  grammar.
+  grammar (from the design, choice 8).
 
 ### Traps
 

@@ -394,6 +394,7 @@ beside.
 | Caldra | 0 (added 3 December 2026) | 0 |
 | Lentane | 0 (no page; added 15 December 2026) | 0 |
 | New Cotswolds | 1 (S20E01C01, drafted 16 December 2026; the page itself is in the past tense; added 16 December 2026) | 1 |
+| The Old Ground, and the six colony worlds of the Comitari (working name) | 0 (no page; added 19 December 2026) | 0 |
 
 The four worlds at one chapter are all named in the same assembly scene, so
 they are ordered as the direction listed them. Trígrian has no chapter, and it
@@ -417,6 +418,11 @@ section here is the entry that design said it owed.
 New Cotswolds was added on 16 December 2026, before its first chapter, as
 choice 12 (a) of the Season 20 treatment asked. Its section covers a present
 the Archive cannot see, so nothing in it may reach a page.
+The Old Ground was added on 19 December 2026, with no chapter and no page: it
+is the root world of the Comitari (a working name), designed in
+`species-design.md` and ruled that day, and its section here is the entry
+that design said it owed. The same section carries the second webs of the
+six colony worlds.
 
 ---
 
@@ -2957,7 +2963,7 @@ continuing that section's ten, and are set out in
 December 2026, he remarked that these people look too clumsy to survive
 predators, and that their ecology is not Earth's (relayed to this session in
 paraphrase, so not quoted). The design's answer is its point 6: what kills a
-large animal on the Old Ground is *"being overtaken"*, and *"not a hunter and
+large animal on the Old Ground is *"being overtaken"*, and *"Not a hunter and
 not a fall"*. This section has to make a web in which that is true for a
 reason, and it says below how far the reason is derived and where it becomes
 a proposal.
@@ -2990,7 +2996,7 @@ where they first appear.
   shuts"*. There is no mouth (choice 9 (a), ruled). A walker with the
   morning spends about 600 watts and needs about 23 kg of young growth a day,
   an eighth of a gram at a footfall (*Figures*, checked on Opus).
-- On the six colony worlds *"each world carries a web brought from the
+- On the six colony worlds *"Each world carries a web brought from the
   root"*. Neither web can eat the other. They compete for light, ground and
   water. The carried web's first remains lie at a datable depth, the
   **landfall horizon**, and its oldest ground is *"a net of treading ways"*.
@@ -3066,7 +3072,7 @@ where they first appear.
   assumed for the sum, and not set here). At an eighth of a gram a footfall,
   one walker takes about a hundredth of what stands on the ground it treads
   in a day. So one walker leaves a way behind it that is hardly eaten. A
-  thousand in file leave one eaten bare. The design's *"the person who walks
+  thousand in file leave one eaten bare. The design's *"The person who walks
   behind another treads eaten ground"* is a fact about walking in company,
   and walking abreast is the answer of a body that lives in company.
 - **What a pad carries, it sows** (derived). Anything that clings to a pad is
@@ -3110,9 +3116,11 @@ of strength, and it does not claim more than it has.
 
 1. **The ruled body is the first evidence** (derived from the design). The
    body has no sight behind it: each eye sees *"from the ground ahead round
-   to the walker abreast"*. It cannot run, since it walks with two limbs
-   always down. Its front is blank and it carries nothing hard but the lip
-   of each intake. A lineage that had been hunted for long would show it in
+   to the walker abreast"*. It cannot run (derived: the design's walk has
+   *"one moving at a time and two always down"*, and a run needs a moment
+   with fewer). Its front is blank, and the design gives it nothing to
+   strike or fend with: the one hard part it names is the lip of each
+   intake. A lineage that had been hunted for long would show it in
    the body, as every hunted lineage on Earth does. This body shows that
    nothing came after its ancestors but weather. The ecology below has to
    be one in which that could be so.
@@ -3284,7 +3292,7 @@ this chemistry is not checked.
   no hunter follows, and the design bars *herd* and *migration*. A walker
   does not travel to a place and back. It stays in one morning for life.
 - **The gentle garden.** No hunter does not mean no death. The rate of
-  dying is whatever the rain takes, and the design's *"an injury that would
+  dying is whatever the rain takes, and the design's *"An injury that would
   heal in three weeks kills"* is harsher than most hunted lives.
 - **The clumsy prey.** The body is slow and blind behind because nothing
   ever selected otherwise. It is not helpless: it walked 90 km a day for

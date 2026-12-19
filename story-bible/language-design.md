@@ -1072,12 +1072,12 @@ established** is left open on purpose.
   call that sets a pace"*. Every ground has them. They are the body's, as a
   yawn or a flinch is a human body's, and they are not words.
 - **A voice that leaves the back is heard best from behind** (derived, real
-  acoustics). The whole blade, 0.7 m deep and over two metres tall, stands
+  acoustics). The blade, about 0.7 m deep from front to back, stands
   between the slits and anyone straight ahead. Sound bends round a body
   less the higher its pitch. So on a way, the one ahead is heard by those
   behind with no effort, and those behind are heard ahead less clearly.
   How strong the effect is depends on the pitch of their speech, which is
-  **not established**. The ruled grammar's *"to speak as one ahead is to owe
+  **not established**. The ruled grammar's *"To speak as one ahead is to owe
   a wait"* has this under it: the one ahead can be heard and cannot easily
   hear, until they slow and the other comes abreast.
 - **Breath and voice are one supply** (derived from the design). A walker
