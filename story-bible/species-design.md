@@ -7669,6 +7669,8 @@ for Plan D, where the first draft had *four points*, *the midline pair* and
 **1. The root body. OPEN; revised 18 December 2026 after the image study of
 Plan A.** Four options:
 
+**Two gaps the body ruling must also settle, raised 19 December 2026.** (1) *No mouth.* No plan in this section places a mouth or any way of feeding: the fore limb gathers the flush at a walk, but where the food goes is not said, and *What they eat* is listed as unsaid. The study prompts asked for no mouth only to keep a human face off the leading edge. A body needs one; a candidate, unworked, is a mouth low on the underside of the body that the fore limb feeds. (2) *A third pull in the Plan D study:* a heavy fore limb planted on its hand, with the body pitched over it, reads as a knuckle-walking great ape, and the generator's extra fourth limb makes the likeness stronger. That sits beside the human frame and the four-legged animal as attractors to weigh.
+
 - **(D) Plan D, the propped walker.** Three limbs: two legs behind and one
   fore limb ahead, which is the only hand. A person walks on two, halts on
   three with no hand free, and frees the hand by facing someone and leaning,

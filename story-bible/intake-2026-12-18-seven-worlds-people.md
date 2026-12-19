@@ -59,6 +59,8 @@ This is a direction, and it rules no body. Plan D (`origin: extension`) is the r
 7. **Names.** (a) *Comitari* as the working survey name; (b) *Gradari*; (c) no name yet. Recommended: (a), with the *comitatus* echo stated.
 8. **Smaller points, bundled,** as drafted.
 
+**Two gaps the body ruling must also settle, raised 19 December 2026.** (1) *No mouth.* No plan in this section places a mouth or any way of feeding: the fore limb gathers the flush at a walk, but where the food goes is not said, and *What they eat* is listed as unsaid. The study prompts asked for no mouth only to keep a human face off the leading edge. A body needs one; a candidate, unworked, is a mouth low on the underside of the body that the fore limb feeds. (2) *A third pull in the Plan D study:* a heavy fore limb planted on its hand, with the body pitched over it, reads as a knuckle-walking great ape, and the generator's extra fourth limb makes the likeness stronger. That sits beside the human frame and the four-legged animal as attractors to weigh.
+
 ## What it meets in the record
 
 - `what-the-record-refuses.md`, *Panspermia*, and `cross-biosphere-taxonomy.md`: the design extends neither and conflicts with neither, because the root was carried. One heading on the taxonomy page (*Never More Than One World*) is met by choice 6, as a clarification.
