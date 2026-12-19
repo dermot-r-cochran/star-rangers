@@ -2936,6 +2936,418 @@ is decided then.
 
 ---
 
+## The Old Ground, and the carried web
+
+Added 19 December 2026 (Fable), at Dermot's direction of that day, verbatim
+*"Hand the ecology, mind and language notes to Fable"* (`origin: his` for the
+direction; it approves none of what follows). **The Old Ground has no page,
+and neither do the people.** As with Lentane, the source is a ruled design
+and not a published page: `species-design.md`, *Comitari (working name) — one
+root, seven worlds*, ruled in full on 19 December 2026. Everything here is
+`origin: extension`, and the rule each part extends is that section and this
+file's method. A point is marked **from the design** where that section says
+it, **derived** where it follows from the design by real physics or ecology,
+**proposed** where it is a choice, his to overrule, and **not established**
+where it is left open on purpose. Nothing about the body moves. Nothing is
+written to `src/`. The two choices that are his are numbered 11 and 12,
+continuing that section's ten, and are set out in
+`intake-2026-12-19-comitari-ecology-mind-language.md`.
+
+**The question this section was asked to carry.** Shown the body on 19
+December 2026, he remarked that these people look too clumsy to survive
+predators, and that their ecology is not Earth's (relayed to this session in
+paraphrase, so not quoted). The design's answer is its point 6: what kills a
+large animal on the Old Ground is *"being overtaken"*, and *"not a hunter and
+not a fall"*. This section has to make a web in which that is true for a
+reason, and it says below how far the reason is derived and where it becomes
+a proposal.
+
+**Earth words.** The design's ban is kept: no *spring*, *grass*, *herd* or
+*migration*. *Morning*, *noon* and *dark* are used as the design uses them.
+*Walker* and *stayer* are this section's two plain words and are defined
+where they first appear.
+
+### What the design says
+
+- The Old Ground turns so slowly that its day is about 220 Earth days. *"The
+  day is the season"*: each place has one long growing time and one long
+  dark in every turn. New growth comes up behind the dawn line, and that is
+  **the flush**. Towards noon *"the rain there does not stop"*. After noon
+  *"the ground floods and then dries"*. *"The dark is cold, and nothing grows
+  in it"* (*The root world*, point 3).
+- A belt of land runs most of the way round the world at high latitude. At 58
+  degrees the dawn crosses it at 3.7 km/h. The part of the morning worth
+  living in is about 1,000 km wide, eleven days of the dawn's travel
+  (point 4).
+- *"The large feeders of the Old Ground never met noon or dark. They ate the
+  flush and kept pace with it"* (point 5). *"An injury that would heal in
+  three weeks kills"* (point 6).
+- The air is 2.2 times Earth's pressure, with about twice Earth's oxygen in
+  a breath and sixty times its carbon dioxide (point 8). Things weigh 0.83
+  of what they weigh on Earth.
+- The body feeds through a slot in each pad, which *"opens only when the pad
+  is pressed down on growth of its own web, takes a little of it, and
+  shuts"*. There is no mouth (choice 9 (a), ruled). A walker with the
+  morning spends about 600 watts and needs about 23 kg of young growth a day,
+  an eighth of a gram at a footfall (*Figures*, checked on Opus).
+- On the six colony worlds *"each world carries a web brought from the
+  root"*. Neither web can eat the other. They compete for light, ground and
+  water. The carried web's first remains lie at a datable depth, the
+  **landfall horizon**, and its oldest ground is *"a net of treading ways"*.
+
+### What it derives
+
+- **Energy base: starlight, taken low** (derived). Free oxygen at that level
+  is the mark of light-driven producers at work for a very long time (this
+  file's method, point 1). The sun at the flush is low, since the flush is
+  the first eleven days of a light 110 days long. So the producers of the
+  flush take a slanting light, and in the morning nothing gains by standing
+  tall: every producer there is the same few days old.
+- **A producer on the Old Ground lives one long day, and must be two things**
+  (derived). At any one place the light lasts about 110 days and the dark
+  110. A producer that stays in one place has to wait out the dark as a
+  resting body in or on the ground, and come up again at dawn. So the flush
+  is regrowth from what rested, all of it starting at once along the dawn
+  line, and this is why it is *"low new growth"* everywhere at the same
+  time.
+- **A producer is trodden once, and early** (derived from the walk). The
+  large feeders pass over any one place only in its first eleven days of
+  light. For the hundred days after that, nothing large feeds on it. A
+  producer that is taxed only in its first days and then left alone can
+  afford to be soft when young, and has no use for anything that keeps a
+  large feeder off for a whole life. What it grows into under the rains is
+  **not established**, and no walker ever saw it.
+- **Two ways of living: walkers and stayers** (derived, real biomechanics;
+  *Figures to check*). A **walker** keeps pace with the morning. A **stayer**
+  lives in one place, and takes each part of the long day as it comes. Which
+  one a body can be is set by the length of its legs. A legged body walks
+  only up to a pace fixed by its leg length and the world's weight, and past
+  that it must run. At 58 degrees the dawn moves at 1.04 m/s, and a leg
+  shorter than about 0.26 m cannot walk that fast on this world. A leg under
+  about 0.5 m walks it with effort. Nothing runs for 220 days. So the
+  morning's walkers are all long in the leg, and everything small is a
+  stayer.
+- **Size is sorted by latitude** (derived, from the same sum). The dawn is
+  slower toward the pole: 4.5 km/h at 50 degrees, 3.0 at 65, 1.8 at 75. The
+  shortest leg that can walk it falls with the square of the pace: about
+  0.39 m at 50 degrees, 0.17 m at 65, 0.06 m at 75. So the web is banded
+  across the walk. Long-legged walkers can hold the fast latitudes, and
+  shorter ones are found only poleward. How far the belt reaches toward the
+  pole is **not established** beyond the 50 to 65 degrees the design's
+  figures use.
+- **The young of a walker have short legs** (derived). So a walking kind has
+  two courses. Its young are born long enough in the leg to keep the pace of
+  the latitude they are born at, or they are borne where the morning is
+  slow and move to faster ground as they grow. The second is a line of
+  walkers moving between latitudes over a life, which is the case the design
+  gives as the root of the record's set layer (choice 10 (a), *From the
+  world*). Which course the people's root stock took is **not established**:
+  their reproduction is unsaid in the design, and this section adds nothing
+  to it.
+- **The band is graded from front to back** (derived). At the dawn line the
+  growth is hours old and thin. Eleven days behind, at the edge of the
+  rains, it is as thick as it will be while a walker can still reach it. So
+  food is best at the rear. Margin is best at the front: a body at the dawn
+  line can stop for eleven days before the rains reach it, and a body at the
+  rear cannot stop at all. Every walker chooses a place between thin and
+  safe, and thick and fatal. On Earth a feeder weighs food against being
+  hunted. Here it weighs food against the time left before the rain.
+- **A slow walker eats better until the rain reaches it** (derived, from the
+  last point). A lamed or tired body drops back through the band into
+  thicker growth. This is why the design's *"three weeks"* is the figure
+  that matters and not three days: a hurt walker is carried back across
+  eleven days of ever better feeding, and is overtaken well fed.
+- **Feeding and keeping pace are one act** (derived from choice 9 (a)). A
+  body that feeds at each footfall loses no time to feeding. On Earth a
+  large plant-eater spends most of its waking day feeding and cannot also
+  travel 90 km. Here the two are the same 190,000 footfalls. This is what
+  lets a walker be large on a world where it can never stop for long.
+- **A walker treads far more ground than it eats** (derived; the pad's size
+  assumed for the sum, and not set here). At an eighth of a gram a footfall,
+  one walker takes about a hundredth of what stands on the ground it treads
+  in a day. So one walker leaves a way behind it that is hardly eaten. A
+  thousand in file leave one eaten bare. The design's *"the person who walks
+  behind another treads eaten ground"* is a fact about walking in company,
+  and walking abreast is the answer of a body that lives in company.
+- **What a pad carries, it sows** (derived). Anything that clings to a pad is
+  set down again within a step, and 90 km on by the next day. So the
+  producers and the small life of the flush are spread along the belt
+  faster than they can grow apart. The web is nearly one web all the way
+  round the world along the walk, and differs across it, by latitude.
+- **Walkers carry the ground's wealth with them** (derived). A walker eats
+  here and sheds there, always further along the way the morning goes. Over
+  many turns what the producers are built from is carried right round the
+  belt and returned. What the limiting nutrient is, is **not established**.
+  The route is forced: it travels in walkers.
+- **The recycler is the afternoon** (derived from the design's point 3).
+  Everything the morning grew and did not lose to a pad, and every walker
+  that fell behind, is taken by the rains and then the flood. Warm, wet
+  ground returns the dead to the producers fast (real ecology). The small
+  life that does this work is made of stayers, and the wet half of the day
+  is theirs. Then the ground dries, and then the dark holds what is left.
+  The flush is rich because the afternoon did the returning and the dark
+  kept it. No name is given to any recycler. Nothing in the design needs one
+  yet.
+- **Whether the dry ground burns is not worked.** Air with that much oxygen
+  in a breath makes fire likely on dry dead growth, and fire is a recycler
+  on many worlds (this file's method, point 2). The design leaves the
+  climate unworked, and this section does not fill it. If the dry
+  afternoon burns, no walker ever met fire, and the first of the people to
+  meet it were those who stayed in a waiting-house.
+- **Seasonality: the day** (from the design). Whether the world has a tilt,
+  and so a second, shorter season of 173 days laid across the first, is
+  **not established**.
+- **What kills a large animal: being overtaken** (from the design). The
+  graded band adds where: at the rear, in the last days before the rain.
+  Where the belt narrows, walkers are pressed together, the ways are eaten
+  bare and the slowest fall back soonest (derived, if the belt narrows:
+  choice 11).
+
+### Why nothing hunts a walker
+
+This is the part of the design that his remark tests. It is set out in order
+of strength, and it does not claim more than it has.
+
+1. **The ruled body is the first evidence** (derived from the design). The
+   body has no sight behind it: each eye sees *"from the ground ahead round
+   to the walker abreast"*. It cannot run, since it walks with two limbs
+   always down. Its front is blank and it carries nothing hard but the lip
+   of each intake. A lineage that had been hunted for long would show it in
+   the body, as every hunted lineage on Earth does. This body shows that
+   nothing came after its ancestors but weather. The ecology below has to
+   be one in which that could be so.
+2. **A hunter of walkers pays the walking tax and cannot rest** (derived;
+   *Figures to check*). Its food never leaves the morning, so it cannot
+   either. A body of 200 kg spends about 420 of its 600 watts on keeping
+   pace. Earth's large hunters live by resting most of the day and paying
+   for a short chase out of what they have stored. Here an hour of rest is
+   an hour of ground to be walked back.
+3. **The pyramid makes such a hunter very rare** (derived, this file's
+   method, point 2). About a tenth of what the walkers take in is there for
+   whatever eats them. A hunter that walks with them spends about seven
+   tenths of its own takings on the walk. That leaves it about a thirtieth
+   of the walkers' income for growing and breeding. The sums make a hunter
+   of large walkers scarce. They do not forbid one.
+4. **What removes it is the back of the morning** (proposed, on the three
+   points above). On Earth a hunter earns its living by finding the weak
+   before anything else does. On the Old Ground the weak are never in
+   doubt and never need finding. Every hurt, sick or worn walker drops back
+   through the band and is at the edge of the rains within eleven days,
+   without being chased. There the stayers of the wet ground take it. They
+   pay no walking tax, and the rain did the killing. So flesh is eaten on
+   the Old Ground, and eaten well, by small bodies that stay where they
+   are, after the walker is dead. The living that a hunter makes elsewhere
+   is made here by the weather and collected by the afternoon. No hunter of
+   large walkers is proposed.
+5. **The lineage has no jaw to hunt with** (proposed). The design says the
+   root lineage's bodies are built round an upright axis with limbs at the
+   thirds. This section proposes that the treading intake is the lineage's
+   and not the people's alone: every large walker of the root web feeds by
+   its pads. A slot that takes an eighth of a gram of soft growth at a
+   press is a poor start for a bite that kills a body of 200 kg, and there
+   is no other mouth in the lineage for one to start from.
+6. **Not established:** small hunters of small life, among the stayers or
+   in the air. The air is thick and weight is low, so flight is cheap there
+   (derived), and whether anything flies with the morning is left open.
+   Nothing here says the Old Ground is gentle. It says that a large walker
+   on it dies of time.
+
+**How this differs from the worlds on file.** Trígrian's suns and Ilenne's
+droughts kill by season, and a body there can shelter. Lentane's *"Nothing
+here hunts from cover"* is a thin web under closed crowns. Here the web is
+rich, and the hunter's place in it is taken by the turning of the world.
+
+### Proposed
+
+- **Walker** and **stayer** (proposed, plain words of function, under this
+  file's rule for a name it proposes). They name two ways of living and no
+  kind of body. The people's root stock were walkers. Most of the people of
+  the Old Ground are now stayers who live in towns, and the design says so.
+- **The back of the morning** (proposed). The rear of the band, the last
+  days before the rains: the thickest feeding and no margin. It is where
+  the first waiting-houses stood, since it is where those who could not
+  keep pace were left (derived from the design's point 7).
+- **Other walkers shared the walk** (proposed; no body is designed for any).
+  Several kinds of large feeder kept pace with the morning, each of the
+  root lineage, each feeding by its pads, sorted front to back by how much
+  margin its body needed and across the belt by the length of its legs.
+  They are not named, numbered or drawn here.
+- **The carried web was a walk's worth of the root web, and no more**
+  (derived from the arks, then proposed). An ark carries what its people
+  need to live, and these people need young growth of their own web under
+  their pads. So each ark carried, at the least: the producers of the
+  flush; the small stayers that return the dead to those producers, without
+  which the producers run down (this file's method, point 2); and whatever
+  else the design's *"their crops and their stock"* covers (choice 12). It
+  did not carry the Old Ground's whole web. Each colony web is a part of
+  the root web, chosen for use, and has been drifting since.
+- **The native recyclers cannot take the carried dead** (derived from
+  *nothing eats across biospheres*). So on each colony world the carried
+  web's dead are returned only by the stayers that came with it. Where
+  those had not yet spread, carried growth died and lay. This is what the
+  landfall horizon is made of, and why it can be found and dated: a first
+  layer of remains that nothing on that world could eat.
+- **The two webs share the air and the rock, and nothing else** (derived).
+  Both breathe the oxygen and the carbon dioxide the seven were chosen for,
+  and both need the same few things from rock and water. The native
+  producers made each colony world's air and still keep most of it. The
+  carried web is a guest in air it did not make. What the two contest is
+  light, ground, water and what the rock gives (this file,
+  *Competition is not barred*, and *Aethelrock*). How much ground each holds on
+  any world is **not established**, as the design leaves it.
+- **A made morning** (proposed; the direction derived from choice 9 (a)).
+  The root stock never trod growth more than eleven days old, so nothing
+  ever selected the intake to take old growth. Whether it can is the body's
+  to say and is **not established**. This section assumes only that young
+  growth is what the pad takes best. On a world with no moving dawn,
+  nothing makes growth young again by itself, so the people do it: a piece
+  of sown ground is cut, flooded, covered or rested, and then let come up,
+  and the pieces are brought on in turn. A treading way runs round them in
+  the order they flush. The design's *"a meal is a walk taken together, over
+  ground grown for it"* is then a walk round a morning that people made.
+  On the Old Ground's towns the same is done through the light, and through
+  the dark people press cut growth laid up for it, as a waiting-house was
+  stocked (from the design). The cold of the dark keeps what the morning
+  cut (derived).
+- **The set layer is the web's, and not only the people's** (derived from
+  choice 10 (a), and his to overrule). A way of keeping the hereditary
+  record belongs to a biosphere, as Earth's belongs to all of Earth's life.
+  If the people's record has a layer set by the life lived, so has every
+  carried producer and stayer. That is a reason the carried web took at all
+  on six worlds unlike its own: its first generations on each were set for
+  the new light and weight before selection had time to act.
+
+**The six second webs** (proposed; each line uses only what the design's
+table gives, and adds no climate).
+
+| World | What the table gives | What follows for the carried web |
+| --- | --- | --- |
+| **W2** | Island arcs in a wide sea; a 19-hour day; heavy | The carried web is on the islands only, and each island was a separate sowing. The sea is all the world's own. Ground is short, so the two webs press hardest here |
+| **W3** | A hard blue-white star; cold dry uplands | The carried producers stand under a light their root never met, as the people's hide does. Their colour there is selected, and the direction is the hide's: a screen |
+| **W4** | Open, cold, dry, windy; half the air is oxygen | Fire. The design leaves it *"not worked"*, and so does this line. Sown ground on W4 would be kept in pieces with bare ground between, whatever the worked answer is |
+| **W5** | A day of 77 days; a dawn that can be walked only near the poles | The one colony world where carried growth still comes up behind a dawn. Near the poles the flush moves and can be followed, and the design has some people there who do. Elsewhere the morning is made |
+| **W6** | A giant's moon; tides; an eclipse at every noon on the near side | Shore ground that the tide covers and bares is made young again without a hand. Whether the carried web took the shores first is **not established** |
+| **W7** | Locked; the people live in the ring of standing twilight | A low sun that never moves is the Old Ground's morning light, held still. The carried producers have their root's light and no dawn to start them. Every morning there is made |
+
+### Figures to check
+
+Worked on Fable, 19 December 2026. **Owed an Opus check.** Earth's
+yardsticks are used, as in the design's own *Figures*, and whether they suit
+this chemistry is not checked.
+
+- **The pace a leg can walk.** A legged body changes from a walk to a run
+  near the pace where the square of its speed is half its leg length times
+  the world's weight (a Froude number of 0.5), and walks easily at about
+  half that figure. The Old Ground's weight is 0.83 × 9.81 = 8.14 m/s².
+
+  | Latitude | Dawn's pace | Shortest leg that can walk it | Leg that walks it easily |
+  | --- | --- | --- | --- |
+  | 50° | 4.53 km/h, 1.26 m/s | 0.39 m | 0.78 m |
+  | 58° | 3.74 km/h, 1.04 m/s | 0.26 m | 0.53 m |
+  | 65° | 2.98 km/h, 0.83 m/s | 0.17 m | 0.34 m |
+  | 75° | 1.82 km/h, 0.51 m/s | 0.06 m | 0.13 m |
+
+  The dawn's pace at each latitude is the circle of latitude (radius 5,925
+  km) over 220 days, as in the design. A leg of 1.3 m at 58 degrees walks
+  at a Froude number of about 0.10, which is a slow walk.
+- **The walking tax.** With the design's two yardsticks (rest: 70 × mass to
+  the power 0.75, in kilocalories a day; walking: 10.7 × mass to the power
+  −0.316, in joules for each kilogram and metre) over 89,760 m a day:
+
+  | Mass | At rest | Keeping pace | Share of the whole spent on the walk |
+  | --- | --- | --- | --- |
+  | 1 kg | 3.4 W | 11.1 W | 0.77 |
+  | 10 kg | 19 W | 54 W | 0.74 |
+  | 200 kg | 180 W | 417 W | 0.70 |
+  | 1,000 kg | 603 W | 1,253 W | 0.68 |
+
+  The share falls slowly with size. So the sum by itself does not keep
+  small bodies out of the walk. The leg does.
+- **A hunter's share.** A tenth of the walkers' intake, less the seven
+  tenths spent keeping pace, is three hundredths, about a thirtieth. The
+  tenth is this file's own round figure.
+- **Ground trodden.** A round pad 0.25 m across is assumed for the sum
+  only. 192,300 footfalls a day cover about 9,400 m². If young growth
+  stands at about 250 g of fresh weight on a square metre (an Earth
+  figure, assumed), that ground holds about 2,400 kg, of which a walker
+  takes 23 kg: about a hundredth.
+- **Not worked:** how much the flush grows in a day; how many walkers a
+  kilometre of the belt carried; the cost of flight in that air; anything
+  about the rains, the flood, the dry or the dark beyond the design's
+  words; and everything the design lists as not worked.
+
+### Traps
+
+- **The Serengeti.** A great crowd of large feeders crossing open ground,
+  with hunters at its edge. The nearest Earth picture, and wrong in each
+  part: the ground is not open plain of one kind but a band graded by age,
+  no hunter follows, and the design bars *herd* and *migration*. A walker
+  does not travel to a place and back. It stays in one morning for life.
+- **The gentle garden.** No hunter does not mean no death. The rate of
+  dying is whatever the rain takes, and the design's *"an injury that would
+  heal in three weeks kills"* is harsher than most hunted lives.
+- **The clumsy prey.** The body is slow and blind behind because nothing
+  ever selected otherwise. It is not helpless: it walked 90 km a day for
+  life.
+- **The scavenger as villain.** The stayers that take the overtaken are the
+  web's recyclers. They are not drawn as carrion-eaters waiting on the
+  dying, and no picture shows them at a body (the tone rule).
+- **The farm.** A made morning is not a field with a crop that is gathered
+  by hand. Nothing is picked or carried to a mouth. The growth is walked.
+- **The invasive species.** The carried web on a colony world is a second
+  web sixty thousand years old, and the people have their own arguments
+  about it (`mind-design.md`). The Archive does not call it a weed.
+- **A native people displaced.** The design says each colony world had
+  life of its own. It names no people on any of the six, and none is
+  proposed here. One would be a wound in this people's past that the record
+  does not hold, and it is not Fable's to add.
+
+### What a page would need
+
+Nothing now: the design's own *Where this goes* holds pages until a chapter
+or he asks. When a page for the Old Ground is wanted, it takes from here
+the long day's four parts, the band graded from front to back, walkers and
+stayers, the back of the morning, and what kills. A page for the people
+takes the made morning and the treading way. A page for a colony world
+takes its line of the table above and the landfall horizon. None of them
+takes a figure before Opus has checked it.
+
+### Choices for him
+
+Numbered after the design's ten. Each is also in the intake and indexed in
+`open-questions.md`.
+
+**11. Whether the way round the Old Ground is closed.** The design has a
+belt of land that *"runs most of the way round the world"*, and a root stock
+that walked *"all the way round the world and round again"*. A walk that
+never ends needs unbroken ground at some latitude.
+- **(a) Recommended: the belt is broken in places, and at least one band of
+  latitude is land all the way round.** Where the land narrows to that
+  band, every walker passes through one neck. *Basis:* it keeps both of the
+  design's sentences as written, needs no account of a crossing, and gives
+  the web its one crowded place.
+- **(b) The belt is broken right across, by a strait the walkers crossed.**
+  It needs a body that feeds through its feet to cross water for some days
+  without feeding, and a reason the strait can be crossed at all.
+- **(c) Leave it not established.** The web above stands either way, less
+  the necks.
+
+**12. What the design's *"their crops and their stock"* covers.** The people
+do not eat flesh by any ruled line: the intake takes growth.
+- **(a) Recommended: the stock are other walkers of the root web, kept and
+  never eaten.** They are kept for carrying and drawing, since a person on
+  the walk has no free hand (`mind-design.md`, question 5), and because
+  their treading and shedding keep sown ground in growth. No body is
+  designed for any of them, and *Living with other life* in
+  `species-design.md` is not touched until a page needs it. *Basis:* it
+  follows from the one hand and from the walk, and it uses the design's own
+  word.
+- **(b) No large stock.** The word covers only the small life the arks
+  carried to keep the ground.
+- **(c) Leave it not established.**
+
+---
+
 ## The rest, in one table
 
 What each page gives an ecology, and what it owes if a chapter ever calls for

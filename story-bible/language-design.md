@@ -118,6 +118,15 @@ channel shapes the language more than anything else about it.
   The length of a hold is part of the word, so the one thing that cannot be
   had at any price is a serious thing said quickly.
 
+- **Comitari** (working name; story bible only: the people have no page;
+  *The Comitari: how they speak*, below) — voice, from two rows of slits
+  high on the back edge of the body, which are also where it breathes. The
+  voice is nearly free on a walk and is heard best from behind. What costs
+  is the stance a thing is said from: a thing said in the lean is said
+  while bearing a third of another person's weight and while not feeding.
+  Two signals are the body's and are not learned, the lean and a short
+  call that sets a pace.
+
 *The question a season should ask first:* what does it cost this people to
 say a thing, and what is free? Everything in question 2 follows from it.
 
@@ -1017,8 +1026,328 @@ carried. `ossiri-pages-draft.md` is not edited by this entry.
 
 ---
 
+## The Comitari (working name): how they speak, how it is rendered, and how they are named (19 December 2026, Fable) — three choices OPEN
+
+**Status: proposed, with three choices open for him.** On 19 December 2026
+Dermot directed, verbatim, *"Hand the ecology, mind and language notes to
+Fable"* (`origin: his` for the direction; it approves none of what follows).
+This is the language entry that `species-design.md`, *Comitari (working name)
+— one root, seven worlds*, lists as owed, and the place to which its ruled
+choice 7 (a) leaves *"their own name"*. Everything new here is
+`origin: extension`, and the rule each point extends is named beside it.
+The three choices are numbered 15 to 17, after the design's ten, the
+ecology's two and the mind note's two, and are set out with their options in
+`intake-2026-12-19-comitari-ecology-mind-language.md`.
+
+**What this is not.** The people have no page. No word of any language of
+theirs is given, and none is coined: no sound, no spelling, no sign. No
+person is named. Nothing about the body moves, and where a question turns
+on a part of the body the design has not drawn, this entry says so and
+stops. Nothing here is written to `src/`.
+
+**What it is built on.** The ruled design, above all *How it feeds, breathes
+and keeps its record* (*"Two rows of slits high on the back edge of the
+blade, one row on each side of it. Breath goes in and out there, and the
+voice comes from there"*), *How they speak*, and the ruled choice 8 (the
+*ahead, abreast and behind* marking). `ecology-design.md`, *The Old Ground,
+and the carried web*, and `mind-design.md`, *The Comitari*, both of the same
+day. This file's seven questions, ten failure modes and traps. And the
+`language-design` skill's gathering of the rulings on non-human languages
+and on names, among them his ruling of 14 December 2026 against magical or
+arcane language.
+
+**Marks.** **From the design** is that section's own line, ruled or
+drafted, cited. **Derived** follows from it by real physics or by this
+file's rules. **Proposed** is a choice made here, his to overrule. **Not
+established** is left open on purpose.
+
+### The seven questions, as far as the ruled design answers them
+
+**1. The channel, and what it costs.**
+
+- **Voice, from the back of the body** (from the design). Breath and voice
+  share the two rows of slits high on the back edge. Nothing opens on the
+  front.
+- **Two signals nobody learns** (from the design): *"the lean, and a short
+  call that sets a pace"*. Every ground has them. They are the body's, as a
+  yawn or a flinch is a human body's, and they are not words.
+- **A voice that leaves the back is heard best from behind** (derived, real
+  acoustics). The whole blade, 0.7 m deep and over two metres tall, stands
+  between the slits and anyone straight ahead. Sound bends round a body
+  less the higher its pitch. So on a way, the one ahead is heard by those
+  behind with no effort, and those behind are heard ahead less clearly.
+  How strong the effect is depends on the pitch of their speech, which is
+  **not established**. The ruled grammar's *"to speak as one ahead is to owe
+  a wait"* has this under it: the one ahead can be heard and cannot easily
+  hear, until they slow and the other comes abreast.
+- **Breath and voice are one supply** (derived from the design). A walker
+  speaks out of the breath it is walking on. Speech on a way keeps the
+  time of the stride, and a long thing is said in lengths a breath allows.
+- **What the voice costs** (derived). On a way, almost nothing. A body that
+  walks to eat has all the hours of the walk to talk in, and the design's
+  *"a meal is a walk taken together"* makes the meal the usual place for
+  talk. The cost of speech lies in the stance it is said from, and that
+  is question 2.
+- **What the mask does** (derived from the ruled masks and the slits). In
+  human air one of them wears a feed of oxygen and carbon dioxide. The feed
+  goes where the breath goes, so it is worn high on the back, over the
+  slits, and their voice reaches a human room through it. A fitting that
+  feeds the breath has to pass the voice. What it does to the sound is
+  **not worked**.
+- **Where a listener stands** (derived). At the flank, a little behind the
+  eye: in sight, and where the voice carries. A human who stands square in
+  front is in the place of a partner in the lean, sees a blank surface, and
+  hears the voice come round the body.
+- **Not established, and the body's to give:** how the slits make sound;
+  whether the two rows can sound apart, so that a thing could be said to
+  one side; in what range they speak and how loud; and how they hear. The
+  design draws no organ of hearing. None is proposed here, because a
+  people's designed body is his.
+
+**2. What a statement is.** Three ways of saying, told apart by where the
+speaker stands and not by any word (proposed, on the design).
+
+- **Said on a way.** Abreast, walking, both feeding. It is free and it is
+  the common case. It commits the speaker to its grammar's mark and to
+  nothing more.
+- **Said as one ahead.** It owes a wait (from the design). The speaker has
+  undertaken to stay until the listener is abreast in knowing it. A thing
+  said as one ahead and then left is a debt, and they keep account of such
+  debts as humans do of money owed (proposed).
+- **Said in the lean.** Facing, each bearing the other, neither feeding. It
+  is the form in which a thing is undertaken (proposed). The reason is in
+  the stance and needs no rule: each feels at the ridge whether the other
+  holds steady while it is said, and each is spending a meal to say it.
+- **Between grounds, the lean is not to be had** (derived from the design).
+  A message crosses four to twelve light-years. Its sender is always ahead
+  of its reader, and by radio the wait between a question and its answer
+  was eight to twenty-four years. Nothing sent can be said in the lean. The
+  design's *left standing*, a piece of work left part done for the next
+  visitor, is how an undertaking is made to hold across that gap: by work,
+  where weight cannot reach.
+
+**3. What the grammar marks, and what it drops.**
+
+- **Marked** (from the design, ruled): on each statement, whether the
+  speaker is ahead of the listener in knowing it, abreast, or behind.
+- **Whether all seven inherited this or each made it again** is **not
+  established** (from the design), and stays so. It is the premise he chose,
+  met in grammar.
+- **On the Old Ground only, and weaker** (proposed). Where the root stock
+  walked one way for life, a place and a time were the same thing: a
+  stretch of ground was reached at its morning and at no other hour. The
+  Old Ground's languages may still use one set of words for *further on*
+  and *later*. Nothing is claimed for the six grounds that have no morning
+  to walk.
+- **Dropped:** **not established.** No language of theirs is described
+  closely enough to say.
+
+**4. What leaks, and the courtesy about it.**
+
+- **The ridge** (derived from the design). In the lean each bears a third of
+  the other, and a tremor, a tiring or a start arrives as load.
+- **The breath** (derived). The slits are at the back, so the one who walks
+  behind hears the breathing of the one ahead, and knows how they are
+  faring before they say so.
+- **The courtesy** (proposed, from the design's account of the lean). What
+  the ridge or the breath tells is not answered in words. It is answered
+  with the body: the one behind comes abreast and offers a flank. The
+  design gives this as the oldest use of the lean, *"the way a hurt walker
+  was brought along with the morning"*. To remark aloud on another's
+  breathing is the discourtesy, and to come abreast without remark is the
+  manners.
+- **What does not leak** (derived). The front. It is blank by design, and a
+  human will look there for a reading and find none.
+
+**5. What a record is, and who may correct it** (proposed throughout).
+
+- **The first records were what a waiting-house held**: what was stocked,
+  who was left, and when the walkers were due. A record began as provision
+  with a term on it.
+- **A record is left standing.** The custom of the unfinished piece of work
+  applies to what is written: a record is added to by whoever comes next,
+  and is not closed.
+- **Who may correct it:** anyone who has come abreast of it. A correction
+  is set beside the line it corrects and marked as ahead of it, and the
+  earlier line stays. This is close to the Archive's own rule (*What is
+  already fixed*, above), and the likeness is stated.
+- **Read by two** (derived from the facing pair; `mind-design.md`, question
+  5). What a pair reads lies between them and is seen from opposite sides.
+  How their writing meets that is **not established**, and no script or
+  sign is designed.
+
+**6. What they call what the survey named.**
+
+- ***Comitari* is the survey's** (ruled, choice 7 (a)), a Latin coinage. It
+  is kept in every filing, beside their own name and never in its place
+  (this file, question 6).
+- **Their own name** is choice 15. No one language is the people's, so
+  there is no one word. What can be given is what the words come to in
+  translation.
+- **The grounds have no shared list of names** (derived, from light-time
+  and the ruled *"the count is what has answered"*). Each ground heard the
+  other six answer in its own order, set by how far away each is. So
+  *which ground answered first* has seven true answers. A ground's names
+  for the others are its own, and no numbering of the seven belongs to all
+  of them, which is the design's *no first ground* arrived at by physics.
+  W1 to W7 are the design's handles and nobody's names. The Survey's names
+  for the seven worlds are owed when a page needs them, under the rule that
+  a name means what it says, and with no epithet that makes a world one
+  trait.
+- ***The Old Ground*** is a rendering and a working handle (from the
+  design). Whether its own people call it that is **not established**.
+
+**7. What a name is, and what it is for.** Choice 16. Two things a name is
+not (from the design): it is not the *long answer*, which places a body and
+*"never"* gives *"an account of the person"*, and it does not say a ground.
+
+**More than one language** (from the design). Each ground has many, and
+their kinship is certain and cannot be shown. What two grounds speak to
+each other is **not established** (from the design; this file lists the
+cross-people case as open).
+
+### How it is rendered in translation
+
+This file's three fixed rules decide most of it. What is particular to this
+people:
+
+- **No word of theirs is printed.** A rendering stands in English with its
+  band and its linguist's name. It is a rendering of one language of one
+  ground, and says which.
+- **The marking of *ahead, abreast and behind*** is the one feature a
+  reader has to meet, and how it is put into English is choice 17.
+- **The wait is shown, not said.** A speaker who is ahead stays. The prose
+  shows the staying.
+- **The stance a thing was said from is part of the record of it.** A
+  transcript that keeps the words and drops whether they were said on a
+  way or in the lean has made failure mode 2, the correct transcript and
+  the wrong meeting.
+- ***They*** is the record's translation default for a person of this
+  people, as it is for an Ovruhn or one of the Told (failure mode 9). It
+  claims nothing about a pronoun system. Theirs is a per-species decision
+  made once on the lore page (`CLAUDE.md`), their kinship and gender are
+  unsaid in the design, and it stays **open**.
+- **Where the voice comes from is told in the narration.** No typographic
+  device marks it.
+
+**The failure modes most at hand** (this file's numbers).
+
+- **4, an economy read as a temperament.** One of them who is ahead slows
+  down and waits. A human expert hears that as being talked down to. The
+  human who is ahead says so and walks on, and is heard as leaving a debt.
+  And the blank front is read by humans as coldness.
+- **3, answering the body.** A human who says *you sound out of breath* to
+  one of them has answered a leak in words.
+- **5, the courtesy mistaken for the fact.** *Ahead* rendered as *senior*,
+  *first* or *leading*. The marking is about one statement and one
+  listener, and it reverses with the next sentence.
+- **7, naming by resemblance.** Any Earth thing in a name for the body. The
+  design's attractors list the ones to refuse.
+- **1, filed as noise.** The pace call and the lean are the body's and are
+  not language. The failure here runs the other way: a survey that files
+  them as words.
+
+### Traps
+
+- **No conlang.** Nothing of theirs is spelled except, if choice 16 (a) is
+  taken, a person's call as a surveyor's ear caught it.
+- **No arcane language** (his ruling of 14 December 2026). The pace call is
+  not a word of command: it sets a pace as a yawn sets off a yawn, and it
+  has no hold on anyone who does not take it up. The *long answer* is a
+  courtesy, and it is not a formula that opens or obliges anything. A thing
+  said in the lean binds because two people bore weight while it was said,
+  and the words do no work of their own. No name compels, no saying acts,
+  and seven is *"a count of answers"*.
+- **The first tongue.** No language of the Old Ground is the original, the
+  pure or the sacred one. It has changed for sixty thousand years as the
+  other six grounds' have. *No first ground* holds in speech.
+- **The cadence.** A call that sets a pace is not a marching song, a drill
+  or a drum. The design states the war-band echo in *Comitari* as the one
+  to weigh, and no draft should feed it.
+- **The lean as mind-reading.** Weight is read at the ridge. Thought is
+  not.
+- **One voice.** No ground has one language, and the seven have none in
+  common on the record.
+
+### What a page would need
+
+Nothing now. When the people's page is wanted, it takes from here the
+voice's place, the three ways of saying, the courtesy of coming abreast,
+whichever names he rules, and the pronoun decision, which has to be made
+before the page can be written. The glossary entries for the survey name
+and for their own name follow his ruling on choice 15, each with its *In
+Union Irish* line under the skill's rules for a people's own name and for a
+name that is already a translation.
+
+### Choices for him
+
+**15. Their own name, in translation.** The design's ruled choice 7 (a)
+keeps *Comitari* as the survey's name and leaves their own to this note. No
+word of theirs is printed, so the choice is of a rendering.
+- **(a) Recommended: *the Abreast* for what a ground's languages call its
+  own people, and *the Answered* for the seven grounds together.** The
+  first is old on each ground and the second is as recent as their finding
+  each other. With it, as one ground's word for humans, *the Both-Handed*:
+  a plain observation, of a body that carries its own pair. *Basis:* each
+  says one true thing from the ruled design (*abreast* from choice 8 and
+  the walk, *answered* from *"the count is what has answered"*), each is a
+  rendering and claims no sound, and none names a homeland or a number.
+  *Echoes, stated:* the record already has *the Told*, *the Convened* and
+  the Ossiri's *the Unannounced* for humans, so this is a fourth people
+  named by a plain English word of that kind. *Answered* also stands in
+  the record in *the answered-prayer rule*, and nothing devotional is meant
+  here. A search of `src/` and the story bible on 19 December 2026 found
+  none of the three in use as a name.
+- **(b) *The Abreast* only,** with no name for the seven together until a
+  page needs one.
+- **(c) No rendering until a page.** *Comitari* stands alone for now.
+
+**16. How a person is named, and how the name is written.**
+- **(a) Recommended: two parts.** A **call**: short, voiced, made to carry
+  to someone ahead on a way, given young and kept for life. A **laid
+  name**: what others have come to say of how the person walks, works or
+  waits. A laid name is not given once. It holds for as long as people go
+  on saying it, lapses when it stops being true, and may be laid again
+  differently. On a page the call is written as the survey spells it, a
+  surveyor's ear, as *Ollune* and *Ossiri* are, and nothing may be built
+  from its letters. The laid name is rendered in translation, in plain
+  words, and given only where it matters. *Basis:* the house already
+  writes names both ways, and the two parts fall one to each. It is near
+  the Told's name, *"the first true thing said of a person that others
+  went on repeating"* (this file, question 3), and differs where it counts: the Told's is
+  extended and never replaced, and this one can lapse. That it lapses as
+  the record's set layer fades is this note's observation, and is not
+  offered as their own account of it.
+- **(b) Everything in translation,** the Told's way, with no spelling.
+- **(c) A spelled call only.**
+
+No person is named under any of the three.
+
+**17. How the marking of *ahead, abreast and behind* is put into English.**
+- **(a) Recommended: in plain English where it bears on the scene, and
+  silent elsewhere.** *I am ahead of you in this*; *we are abreast here*; *I
+  am behind you, say it again*. A page says once that every statement in
+  the original carries the mark and that the rendering keeps it only where
+  it matters, which is this file's practice for what a page cannot carry
+  (failure mode 9). *Basis:* it needs no notation, it puts the people's
+  own three words in front of a reader, and it follows the precedent of
+  the Undersong's contact marking, which the record *"lets go"*.
+- **(b) A fixed phrase on every rendered statement.** Faithful, and it
+  would turn their speech into a tic within a page.
+- **(c) A typographic mark.** A device the record has not used for any
+  people, and one a reader has to learn.
+
+---
+
 ## What the record does not say — open, and his
 
+- **The Comitari's names and the rendering of their grammar.** Three
+  choices, put to him on 19 December 2026 and not yet ruled: their own name
+  in translation, how a person is named and written, and how *ahead,
+  abreast and behind* is put into English (*The Comitari*, above;
+  `intake-2026-12-19-comitari-ecology-mind-language.md`). Also open, and
+  the body's: how they hear and how the slits sound. And their pronouns,
+  which wait on a page. **Open.**
 - **How a party's sentences to the Ossiri are sounded.** Three choices, put
   to him on 16 December 2026 and not yet ruled: what carries the sentences,
   what the instrument is, and who sounds it (*The Ossiri: how they speak,
