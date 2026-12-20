@@ -1,6 +1,14 @@
 # Design: the people who wake each morning in a new persona (19 December 2026)
 
-**Status.** PROPOSED, for his ruling. Designed by Fable on 19 December 2026 from `intake-2026-12-19-morning-persona-people.md`. Story bible only: nothing under `src/` changes, no Archive page learns of this people, and nothing here is canon until a page or chapter shows it. A people's designed body is on the never-without-Dermot list (`CLAUDE.md`), so the body in section 3 waits on him. Opus checks every figure (listed in section 11) before anything lands. No image prompt is written here: prompts are Opus's.
+**Status.** APPROVED by him on 20 December 2026, all choices as recommended (*"All as recommended"*; see *Ruled* below). Proposed until then. Designed by Fable on 19 December 2026 from `intake-2026-12-19-morning-persona-people.md`. Story bible only: nothing under `src/` changes, no Archive page learns of this people, and nothing here is canon until a page or chapter shows it. A people's designed body is on the never-without-Dermot list (`CLAUDE.md`), so the body in section 3 waits on him. Opus checks every figure (listed in section 11) before anything lands. No image prompt is written here: prompts are Opus's.
+
+**Ruled, 20 December 2026.** Dermot, verbatim: *"All as recommended"*, after asking for choice 4 to be explained (*"Explain Item 3"*). `origin: accepted` for each:
+
+- **1 (A), the rayed dome**: a plated dome on five arms, three down and two free. Not taken: (B) the wader; (C) the raft.
+- **2 (A), the dream seeds the persona**: the night's taking-apart of the day is the dream, and its residue seeds the morning's cast. Not taken: (B) a seed shared by sleepers in contact; (C) the evening bead called the seed.
+- **4 (A), carrying forward kept as bounded in section 5**: a statement pressed again and re-read over tens of mornings becomes known, never the day. Not taken: (B) only skills, places and persons build in.
+- **6 (A), Eskra and the Eskrani**, from *esker*. Their own name for themselves stays open. Not taken: (B) Varvane and the Varveni; (C) no name yet.
+- **3, 5 and 7 (A)**, settled on the recommendation by Opus's triage, now confirmed by his *"All as recommended"*.
 
 **Opus review, 19 December 2026.**
 

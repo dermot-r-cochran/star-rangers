@@ -47,3 +47,7 @@ Each is `origin: extension`, with the rule it extends named.
 - **How far the memory reaches.** "Very limited short-term memory" leaves open what long-term learning they form, and by what route. This is part of the design.
 - **Whether an individual of them may be plural.** Open, and not to be assumed either way.
 - **Which cycle and thread first meets them, and whether the Survey Archive has filed them.** Open until a chapter needs them. No page is drafted from this intake.
+
+## Addendum, 20 December 2026: the design ruled
+
+Fable designed the people at his *"Have Fable design the morning-persona people"*, with his steer *"Dream seeds"* (`origin: his` for both), in `design-2026-12-19-morning-persona-people.md`. He ruled every choice in it as recommended, verbatim *"All as recommended"* (`origin: accepted`): the rayed dome; the dream's residue seeds the morning's persona; carrying forward kept as bounded; the names Eskra and the Eskrani. The alternatives offered and not taken are named in that file's *Ruled* section. So the first open item above, the design, is settled, and so is how far the memory reaches. Whether an individual may be plural, and which thread first meets them, stay open.
