@@ -1,0 +1,3 @@
+### Added
+
+- **Story bible: what sets a zone's timebase** (2026-12-20; `story-bible/intake-2026-12-20-zone-timebase.md`). A zone's timebase is part of its rule-set, the Worldwright's design, so a timebase mismatch at an internal zone edge is physics, not a difference in calibration. `origin: accepted`, Dermot's *"As recommended"* to choice (a); the alternatives offered were an institutional standard only, and a marked absence. `origin: extension` for the readings: the constants stay membrane-scoped, gravity is unaffected, and a Mediarch runs the timebase without varying it. Nothing under `src/` changes here.
