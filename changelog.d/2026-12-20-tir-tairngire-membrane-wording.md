@@ -1,0 +1,3 @@
+### Fixed
+
+- **Tír Tairngire: a neighbouring membrane, not a neighbouring Concordant** (2026-12-20). The lore page explained the inhabitants' "almost exactly right" look as "a being built to a neighboring Concordant's own Etheric archetypal templates". Tír Tairngire is a neighbouring universe, and *Concordant* names only a zone inside one universe, so the phrase now reads "a neighbouring membrane's own Etheric archetypal templates", matching the next paragraph's "the Harmonic Membrane's templates". The spelling is also corrected to the house form. This is a terminology clarification and asserts nothing new. `origin: his` for the change, Dermot's *"Yes, fix the Tír Tairngire wording"*.
