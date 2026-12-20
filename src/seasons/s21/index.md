@@ -28,6 +28,9 @@ permalink: /seasons/s21/
 <p class="page-intro">
   Episode 4 opens on a small accident: the navigator misjudges a step beside the line and puts a hand on a cord. One sound comes from up the line, with no silence in it, and everyone of the stand in sight takes hold. Nobody is hurt. For days afterwards two of the people of the stand keep level with the party wherever it goes. The linguist asks leave to have the sound played back once, low, to learn whether it is a word, and enters what came of it under his own name.
 </p>
+<p class="page-intro">
+  Episode 5 opens on a count: the navigator's morning figures, of which the log wants one. She works the rate at which the forward post has gone out along the line, and finds that half the days were lost and that the losing was the party's own: nobody came on a day the javelin stood raised, and a call stopped whenever the camp's mast turned. She brings it to the survey lead as a table. The hull's mind asks leave to be seen before it moves anything, the linguist files two readings, and on the forty-first morning the tenth call is answered.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (21 | threadForSeason).id }}/">{{ (21 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "21" %}
