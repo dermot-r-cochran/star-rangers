@@ -313,3 +313,46 @@ The readers' own drops are in their reports, not repeated here.
 - **Throughout:** names, ranks and pronouns.
 
 **Ruled 13 December 2026** (his *"Yes, agreed"*): all six as recommended. Items 1–4 and the improvement were applied the same day. Item 5 is ruled, and the image edit is owed. The record is in `open-questions.md`, *Weekly flaw read, S05–S10*.
+
+## Weekly read, 20 December 2026 — S11–S14
+
+One Opus reader, working with one helper per season, read every chapter of S11 to S14 in full on 20 December 2026, with the episode indexes and the pages the chapters lean on. Opus checked each finding against both texts. Nothing in the block names a Levril or a Celestial. A check of those two definitions, asked for in the session, is recorded under *Outside the block* below.
+
+**Applied** (single repairs that change nothing that works):
+- `s14e01c04.md:19` (canon fact): Stone-First's answer has come in time *"on every working time since the first stone"* → *"… since the first stone but one"*. The exception is S11E05, where it came late (`s11e05c01.md:18`, `:101`).
+- `s14e02c02.md:12` (description): *"the one given two years ago"* → *"the one given a year ago"*. This matches its own canon fact at `:19` and `characters/nakagawa.md:31`. The order was given in the third year, in S12E02C03.
+- `s12e01c05.md:12`, `:18` (description, canon fact): Stone-First *"on the line"* → *"at the foot of the crack"* / *"at the foot of the squeeze"*. The prose has Stone-First step off the line, for the first time (`:52`, `:160`).
+- `s11/e02/index.md:28`: *"And the morning after"* → *"And the second morning after"*. This is the 20 November repair to `s11e02c03.md`, which the index had missed (Fable, one word).
+- `glossary/photographic-beings.md:27`: *"at a place the court chose"* → *"at a place the court left to the keeper"*. This follows `s13e01c02.md:16` and `s13e06c01.md:47` (Fable).
+
+**Put to him** (`open-questions.md`, *Weekly flaw read, S11–S14*):
+- The instrument log's *"three weeks"* against the harbour's *"a week"* (S13).
+- The week's improvement, as a proposal.
+
+**Dropped**, each on an in-story reading:
+- The *"glowing things"* in the up-people's hands (S11E01): lamp-lit handsets seen from the dark.
+- The small one *"out of the crack onto the silt"* (S11E01C04): one map holds.
+- *"Some weeks back"* for about 53 shifts (S12E06C01:83): about 18 weeks.
+- *"For the first time it says how many"* (S12E07): the handheld log form begins at shift 142.
+- *"Recurred seven times"* (S12E02C01:17): seven in all.
+- *"Four years"* against *"three"* within the fourth year (S14): rounding.
+- *"Since the first month"* against *"from the third month on"* (S11E02, S14E04): the boulders were logged from the first, and the interval measured from the third.
+
+**Outside the block, found in the session:**
+- `glossary/celestials.md:29` still presupposed monsters and *"other meta-dimensional beings"*, against the 10 December ruling (`CLAUDE.md`, *The Unfounded are re-derived*) and `glossary/levril.md:24`. The two sentences are repaired at the smallest edit (Fable). That Celestials act on an operation, never on a being, and that nothing above the Levrils is involved below the threshold, both stand.
+- `glossary/cosmic-cascade.md:9` (plain): Champions *"chosen by Levrils"* → *"chosen by Levrils or by Celestials"*, matching the same page's `:31` and the 8 December ruling.
+- The rest of the Celestial and Levril definitions agree across the glossary, the lore and the chapters. The lower Levril rank was renamed Lower Levrils the same day, at his word (#2965).
+
+**The improvement** (next-improvement, Opus, on the block).
+- **Good and must not move:**
+  - The Told's rule that a telling is settled by who was there, and kept whole across three seasons: S14E07's first telling told again *"without a word of it moving"*.
+  - Each S13 episode is whole on its own, with three records of one day in E08.
+  - The S14 log arithmetic: 164 entries over two years.
+  - Stone-First stepping off the line once, in S12E01C05.
+- **Lacking:** a way forward through the Below the Roof thread. Seasons 12 and 14 link back but not forward, and the season navigation leaves the thread.
+- **The one improvement:** one linked sentence on each page, put to him as proposal (a), on the 13 December precedent.
+- **Runners-up:**
+  - S13's instrument-log interval, item 1.
+  - Nothing else: the block is otherwise clean.
+
+**Found clean:** apart from the items above, the reader reported nothing against the S11 to S14 chapters. The near-misses it checked and dropped are listed above.
