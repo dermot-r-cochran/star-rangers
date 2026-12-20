@@ -218,7 +218,10 @@ blueprint figure not cited is a derivation from real physics and is marked
     The steel row is the 1970s O'Neill design, two cylinders 8 km across and
     32 km long. The last row is the McKendree cylinder (460 km radius) and the
     Bishop ring (1,000 km radius, 500 km wide), and assumes a bulk material
-    that is not made today. What follows from the formula and the table:
+    that is not made today. **Ruled 20 December 2026** (`origin: accepted`;
+    Dermot, verbatim: *"Allow nanotube hulls by 2826"*): by the record's
+    present the nanotube row can be built. What follows from the formula and
+    the table:
     - **The record's habitats are far inside the limit.** New London's tori
       (750 m radius), Antariksha's drums (600 m), Ligeia (about 400 m), and
       the majors of the geostationary ring (1.5 to 2 km across) are all
@@ -252,8 +255,9 @@ blueprint figure not cited is a derivation from real physics and is marked
       small body that feeds them.
     *So:* a habitat a picture or a page shows larger than a few tens of
     kilometres across needs a composite hull and a reason; one larger than
-    a few hundred kilometres needs a material the record has not yet named
-    (*Open items*); and a complex may be as large as its mining and its
+    a few hundred kilometres needs a nanotube hull, allowed by 2826, and a
+    better reason, since it is a world-sized work; none is larger than about
+    1,000 km in radius; and a complex may be as large as its mining and its
     radiators allow.
 
 ---
@@ -1182,7 +1186,7 @@ vessel is *the vessel* until the drafts name it.
   turns, no figure stated (`far-edge-season-treatment.md`, choice 8 (a)).
 - The Threshold-class shape (E).
 - Whether any ship in the record has windows at all beyond ports.
-- The record's strongest hull material (principle 16): whether any people in 2826 UCSD builds with a bulk nanotube-class composite, which any habitat more than a few hundred kilometres across would need. Until he rules, the record's hulls are composite, and its habitats stay within about a hundred kilometres of radius.
+- ~~The record's strongest hull material (principle 16).~~ Ruled 20 December 2026, verbatim: *"Allow nanotube hulls by 2826"*. Bulk nanotube-class hulls can be built by the record's present, so a habitat up to about 1,000 km in radius is possible. Who builds them, and whether any such habitat exists, is not ruled.
 - Antariksha's hub figures (G): its diameter and length, whether a spine runs the full axis, and where docking sits; the page fixes the drums and the hub's purpose and nothing else.
 - Ligeia's ring figures (H): its diameter and spin rate, how many spokes, how many people it holds, and whether its hub carries the Authority's docks alone or a landing-craft yard as well; the page fixes full spin gravity, high orbit around Titan and the ring, and nothing else.
 - The High Captain's command ship (principle 12): its class name, its size, how a session is hosted (whose ship, by rotation or by the Triumvirate's), and whether it gets a sheet (G) before any page or picture needs it.
