@@ -1,3 +1,0 @@
-### Added
-
-- **Story bible: a people who wake each morning in a new persona** (2026-12-19; `story-bible/intake-2026-12-19-morning-persona-people.md`). `origin: his` for the idea, Dermot's *"A people with a very limited short term memory and a new persona when they wake up each morning"*. `origin: accepted` for three choices, his *"As recommended"*: one person in a new register each morning, not a serial plural people or a new person each day; how a life carries across mornings left to Fable; the design queued for Fable, with the body coming back to him. `origin: extension` for the readings: never a disorder, not human, the memory never cured, the core theme shown and never stated. Nothing under `src/` changes.

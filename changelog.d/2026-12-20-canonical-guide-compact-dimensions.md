@@ -1,3 +1,0 @@
-### Fixed
-
-- **Canonical guide: a universe's compact dimensions, not a Concordant's** (2026-12-20). The scope rule beside the Common Manifold entry began "A Concordant's compact dimensions carry its templates at home". Compact dimensions belong to a universe's dimensional floor, as *The Common Manifold* and *Concordant Membranes* both say, and *Concordant* names only a zone inside one universe, so the rule now reads "A universe's compact dimensions". This is a terminology clarification in the editor's reference and asserts nothing new. `origin: his` for the change, Dermot's *"Yes, fix the canonical guide wording"*.
