@@ -225,13 +225,15 @@ An Opus reader read every chapter of S11 to S14 on 20 December 2026, and Opus ch
      - (a) **Recommended.** One linked sentence at the end of the second intro paragraph of each page. `src/seasons/s12/index.md`: *"The line goes on in Season 14."* `src/seasons/s14/index.md`: *"The line goes on in Season 16."* Each is derived from the next page's own opening, and neither spoils anything that page does not.
      - (b) Leave the way forward to the thread badge and the threads page.
 
-## Lower Levrils: the Irish for the new rank name — `intake-2026-12-20-lower-levrils.md`, 20 December 2026 — OPEN
+## Lower Levrils: the Irish for the new rank name — `intake-2026-12-20-lower-levrils.md`, 20 December 2026 — RULED 20 December 2026, (a), his *"Yes, record (a)"* (`origin: accepted`)
 
 His *"Lower or Ordinary Levrils"* renamed the lower Levril rank, and the rename is applied. The Irish line of `glossary/levril.md` still reads *"a Dragon is a dragan, plural dragain"*, unchanged until a form is chosen.
 
 1. **The Irish line.**
    - (a) **Recommended.** Keep *dragan* as the common word, and add the formal rank once a Union Irish form is checked per the `language-design` skill. The plain shape is an adjective after *Levril*, as *Levrilí íochtaracha*; it is not yet checked.
    - (b) Leave the Irish line naming only the common word.
+
+**RULED 20 December 2026, (a).** His words, at the rounds report: *"Yes, record (a)"*. *Dragan* stays in the Irish line as the common word. The formal rank's Union Irish form is added only after it has been checked through the `language-design` skill; until then `glossary/levril.md` is unchanged. *Levrilí íochtaracha* remains an unchecked working shape, not canon.
 
 ## What sets a zone's timebase — `src/glossary/timebase.md`, `intake-2026-12-20-zone-timebase.md`, 19 December 2026 — RULED 20 December 2026, (a), his *"As recommended"* (`origin: accepted`)
 
