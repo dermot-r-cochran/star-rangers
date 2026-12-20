@@ -314,7 +314,7 @@ The word **Etheric** was carrying three jobs at once — a causal layer, a set o
 ### Compact Dimensions
 - **Layer:** Universe Structure (Local Dimensional Floor)
 - **Definition:** The spatial dimensions of a universe too tightly wound to be traversed or observed at Material scale. The home universe has seven, giving a floor of eleven: three extended, seven compact, one timelike.
-- **Notes:** Ordinary space, not a layer or realm — nothing lives in them and nothing is sent through them. Etheric rule-templates have geometric extent through a Concordant's compact dimensions, which is *where a Layer 3 effect becomes measurable*, not what Layer 3 is made of. The count is a local fact: another Worldwright can author a different split, which changes that universe's admissible particle and force spectrum.
+- **Notes:** Ordinary space, not a layer or realm — nothing lives in them and nothing is sent through them. Etheric rule-templates have geometric extent through a universe's compact dimensions, which is *where a Layer 3 effect becomes measurable*, not what Layer 3 is made of. The count is a local fact: another Worldwright can author a different split, which changes that universe's admissible particle and force spectrum.
 - **Related Terms:** Etheric, the Common Manifold, Grand Ensemble Multiverse
 
 ### The Interval

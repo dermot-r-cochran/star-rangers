@@ -33,7 +33,7 @@ See: [Levrils](/star-rangers/lore/levrils/)
 - **[Caomhari](/star-rangers/glossary/caomhari/)** — the beings of [Tír Tairngire](/star-rangers/lore/universes/tir-tairngire/), the Celtic Union's Good People. No recorded encounter has harmed anyone.
 - **The crossers at [Sí Gaoithe](/star-rangers/lore/universes/si-gaoithe/)** — an unsettled case. Whether they are neighbours at all is not established; see that entry.
 
-**Not every shadow-shaped anomaly is a being.** A [Membrane Shadow](/star-rangers/lore/membrane-shadows/) presents as dark, roughly person- or creature-shaped, and seen at a boundary zone, but nothing has entered material space to produce it. It is a gravitational imprint leaking across a narrowed cosmic-membrane gap from a mass that stays entirely in its own Concordant. It falls outside this classification altogether.
+**Not every shadow-shaped anomaly is a being.** A [Membrane Shadow](/star-rangers/lore/membrane-shadows/) presents as dark, roughly person- or creature-shaped, and seen at a boundary zone, but nothing has entered material space to produce it. It is a gravitational imprint leaking across a narrowed cosmic-membrane gap from a mass that stays entirely in its own universe. It falls outside this classification altogether.
 
 ## The Withdrawn Classes
 
