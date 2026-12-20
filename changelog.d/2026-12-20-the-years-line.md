@@ -1,3 +1,0 @@
-### Added
-
-- **Codex: *The Year's Line, Jointly Filed*** (`src/codex/the-years-line.md`, 2026-12-20, Fable; `story-bible/intake-2026-12-20-the-years-line.md`). A joint field log by Agent Barsik and Trainee Bubochka, dated 2827 UCSD, Deep Winter. On the last small-livestock return of the year, Eden's bureau floor writes one plain line about each animal in the notes field, and Superintendent Oyelaran signs. `origin: accepted`, Dermot's *"Yes, as recommended"* to the custom and to a Codex entry; the alternatives offered were a glossary line or holding it for a later season. `origin: extension` for the wording, the hands and the set exercise. No `canon_facts`. A new title card, and the slug added to both authors' `known_codex`.

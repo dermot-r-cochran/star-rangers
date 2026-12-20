@@ -1,3 +1,0 @@
-### Fixed
-
-- **Mediarch: the local aspect of a force is a zone's, not a membrane's** (2026-12-19). The glossary entry's *Two Aspects of One Force* section said a force's local aspect is the force "inside one membrane, which is where a zone's Principal governs it". A membrane holds many Concordant Zones, and a Principal governs only its own zone, so the sentence now says "inside one zone, which is where that zone's Principal governs it". This is a clarification under the canon rule, matching the entry's own *Proxy Telearch* section and *Who Governs a Universe*. `origin: his` for the change, Dermot's *"Yes, reword it to say inside one zone"*, given in answer to a proposed fix.

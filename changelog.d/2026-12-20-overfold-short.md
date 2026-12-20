@@ -1,2 +1,0 @@
-### Fixed
-- **Overfold glossary short line** (`src/glossary/overfold.md`): no longer lists *Concordant* among the later names for the phenomenon. *Concordant* names a zone, and the entry's own body gives the three names as the Overfold, Etheric and Intermembrane Bleed. A clarification; the page is not locked. `origin: his` for making the fix (Dermot's "Yes, fix the Overfold short line"); `origin: extension` for the wording, under the terminology rule.

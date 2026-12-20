@@ -1,3 +1,0 @@
-### Added
-
-- **Glossary: Membrane Resonance** (2026-12-20). A new entry gives the faintest grade of Intermembrane Bleed its own page, so the term can be found by name. At a Type II boundary state a neighbouring universe's templates become detectable but displace nothing. It is not hazardous, recalibration does not resolve it, and Threshold Station is the standard case. Every fact comes from *Intermembrane Bleed*, *Concordant Membranes*, *Instrument Drift* and *Overfold*, and nothing new is asserted. The image is borrowed from *Boundary Zone*. `origin: his` for adding it, Dermot's *"Yes"* to the offer. `origin: extension` for the text, drawn from those pages.
