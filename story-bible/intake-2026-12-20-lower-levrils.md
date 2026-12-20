@@ -17,7 +17,11 @@ He then agreed the plan as put to him (*"Sounds good"*): the term swaps and the 
 
 `src/glossary/levril.md`, `src/lore/levrils.md`, `src/lore/cosmic-cascade.md`, `src/characters/the-kept-line.md`, `src/characters/turquoise-dove.md` and `src/story-engine/canonical-glossary-and-migration-guide.md`: the rank uses only. One Archive-voice line outside that list, `src/lore/fold-transit-catastrophic-failure.md:57`, now reads *"Dragons are Levrils"* instead of *"Dragons are low-ranking Levrils"*, true of the common word. Left as they are: the Turquoise Dove's description (*"one of the Cascade's senior dragons"*, the common word), the `dragon` tags, and a test fixture's sample string *"Levril (Dragon)"*. The wording of each line was drafted by Fable at the smallest edit and reviewed by Opus. These three points were put to him in chat, and he answered *"As recommended"* (20 December 2026, `origin: accepted`).
 
-## Open, for him
+## Ruled, 20 December 2026
+
+Point 1 is **RULED (a)**, his *"Yes, record (a)"* at the rounds report (`origin: accepted`). *Dragan* stays as the common word in the Irish line; the formal rank is added in Union Irish only once a form has been checked through the `language-design` skill. Until then `glossary/levril.md` is unchanged, and *Levrilí íochtaracha* is an unchecked working shape, not canon. Nothing in this intake is still open.
+
+## Was open, for him
 
 1. **The Irish for the new name.** `glossary/levril.md` reads *"a Dragon is a dragan, plural dragain"*. The Irish line is left as it stands until a form is chosen, per the `language-design` skill:
    - (a) **Recommended.** Keep *dragan* in the Irish line as the common word, and add the formal rank in Union Irish once the form is checked (an adjective after *Levril*, as *Levrilí íochtaracha*, "lower Levrils", is the plain shape; not yet checked).
