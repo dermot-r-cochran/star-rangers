@@ -1,6 +1,6 @@
 # Intake: a Cerebraun High Captain (20 December 2026)
 
-**Status.** One line of his, recorded as a story idea at his choice. Three choices are put to him below, each with a recommendation. This note designs nothing: the character's name, career, body in uniform and command ship are owed to a design session when he wants one. Unpublished. Nothing here reaches `src/`.
+**Status.** One line of his, recorded as a story idea at his choice. Three choices were put to him the same day, and he RULED all three as recommended (see *Ruled, 20 December 2026*, at the end). This note designs nothing: the character's name, career, body in uniform and command ship are owed to a design session when he wants one. Unpublished. Nothing here reaches `src/`.
 
 ## His words
 
@@ -83,3 +83,13 @@ These are design questions. They go to a design session when he wants the charac
 - **The command ship's air.** It must not name the Cerebraun preferred air, which stays unestablished.
 - **Age and length of service.** The record holds no Cerebraun lifespan. The command page's 110 is the human instance, and a Cerebraun's equivalent is the Medical Corps' to set (14 October 2026, choice 1). Neither is assumed.
 - **Which thread and chapter first meets them.** No page is drafted from this intake.
+
+## Ruled, 20 December 2026 (`origin: accepted`)
+
+He chose, verbatim, *"(a) The present (Recommended)"*, *"(a) Hegemony person (Recommended)"* and *"(a) First named (Recommended)"*.
+
+1. **They serve in the record's present.** They are one of the Council of High Captains in the years around 2826 to 2831, beside Karla Wender, and were confirmed by an Oversight Council whose seat the Hegemony still declines. Offered beside (b), the past, and (c), the Fifth Millennium.
+2. **They are a Hegemony person still, who came as an individual.** They joined by their own choice, through the Corps' recruiter and no channel the Hegemony keeps. The Hegemony is correct toward them as it is toward the Corps. Offered beside (b), from outside the Hegemony, and (c), one who left it.
+3. **They are the first Cerebraun the record names in the Corps.** Others may serve below flag rank, unnamed and not asserted. Offered beside (b), the only one ever, and (c), one of several.
+
+So the ladder page's *"Whether any Cerebraun has served in the Corps the record does not say"* is answered in the present by a page, when a chapter needs one. That page revises the sentence through `revised_by`, and this note edits nothing. Still open, for a design session: the items under *Open, with no question put yet*.
