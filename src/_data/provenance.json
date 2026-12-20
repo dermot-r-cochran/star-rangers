@@ -543,6 +543,7 @@
     {"path":"src/images/codex/the-warm-edge-correlation.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/the-width-before-the-reading.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/the-witness-who-was-never-wrong.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
+    {"path":"src/images/codex/the-years-line.jpg","source":"card","tool":"scripts/make-codex-cover.ps1","note":"Designed codex title card, lettering set by script; no generator","tagged":true,"iptc":"digitalCreation","updated":"2026-12-20"},
     {"path":"src/images/codex/three-claims-concerning-the-dead.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/three-disciplines-of-the-record.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/tir-na-nog-compatibility-survey-note.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-cards.js","record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},

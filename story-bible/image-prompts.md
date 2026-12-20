@@ -7565,3 +7565,11 @@ Edit this photograph. Keep both hands and sleeves, the rock, the pole, the line 
 ```
 
 **What it taught.** Asked for half the size, the generator gives a little less than it had, so a distance is reached in steps. Where a pose will not come right after two rounds, change the viewpoint and not the wording.
+
+## 2026-12-20 — Codex title card, The Year's Line (Fable, desktop)
+
+Drawn, not generated. Governments, offices and agencies family (`images.md` § 110): the Undercover Pets Detective Agency's own file, so the clay-rose accent and the `seal` mark, with the wording of its sibling *Deck Rounds and First Tunnel Survey*. Tagged `card` with `scripts/tag-provenance.js`. The command of record:
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "THE YEAR'S LINE" -Category "WORKING PAPERS" -Subtitle "Jointly Filed" -Institution "Undercover Pets Detective Agency" -Author "AGENT BARSIK AND TRAINEE BUBOCHKA" -Motif rules -Accent "#C8908A" -Symbol seal -Out src\images\codex\the-years-line.jpg
+```
