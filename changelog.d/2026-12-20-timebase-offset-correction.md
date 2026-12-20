@@ -1,0 +1,3 @@
+### Fixed
+
+- **Timebase: a mismatch can be an offset, not only a rate** (2026-12-20). The entry added on 19 December defined a timebase by its rate, then gave Threshold Station's forty seconds as its best-documented mismatch. *Instrument Drift* says that gap is an offset that re-establishes itself after every recalibration, not a difference in rate. The entry now defines a timebase by the reading and rate its standard keeps. It says a mismatch can be either a rate difference or a settled offset, says plainly that Threshold's is an offset whose size the record has not explained, and links *Instrument Drift*. Opus's own wording is corrected, and nothing new is asserted. `origin: his`, Dermot's *"Yes, correct the Timebase entry"*.
