@@ -281,6 +281,32 @@ Revisions to five published character pages (`nakagawa.md`, `ernesto-strozzi.md`
 
 ---
 
+## S21E05, *Twenty-Nine of Thirty-One* — `intake-2026-12-20-s21e05.md`, 20 December 2026 — DRAFTED by Fable on his *"Yes, start it"*; HELD, seven choices open
+
+The fifth chapter of Season 21, *The Measure*, drafted on his word of 20 December 2026, verbatim *"Yes, start it"* (`origin: his`). That starts the work and approves none of it. The outline row and what it rests on are `origin: accepted`. Everything else in the chapter is `origin: extension`, and the seven choices below are `origin: recommendation` until he rules. The pull request is held open. The two held pages stay held, and the name of the stand's people is on no page.
+
+**In brief.** One chapter, two viewpoints, Vantry and Nakagawa, about 4,500 words, ground days 40 and 41. It opens on a count: the navigator has three figures and the log wants one. At the cradle, raised for its tenth check, she works the rate at which the post has gone out along the line and finds that ten of twenty days were lost and that the losing was the party's: nobody came on a day the javelin stood raised, a call stopped whenever the camp's link mast turned, and one day was her hand on the cord. Her own interval for the checks was half of what the certificate asks. At that rate the post reaches the last fast pole thirty days after the throw, and at one length a day with none lost it stands at the twenty-ninth of thirty-one. She brings it to Nakagawa as a table and says that it is all in the table. Quillon asks leave to be seen before moving anything, and is given it. Strozzi files two readings: at a low band, that the raised javelin is taken for a thing about to go; at the lowest, that a call made whole and answered whole is the form that binds. The party has answered nine. Nakagawa holds both orders, and the tenth call is answered.
+
+In order of weight, the weightiest first.
+
+1. **How much Nakagawa sees on day 41, and what is held.** (a) Nakagawa has both halves, sees that the last row is no longer only a sum if the lowest reading is right, and holds both orders on the ground that an order is not changed on the lowest band, naming a condition for reading them again. (b) Nakagawa holds without joining the halves. (c) Nakagawa holds the answering and puts the third order in question, which takes Episode 6's recognition. *Ranks first: it is the hinge to the season's turn.*
+2. **What Vantry does with the sentence.** (a) She works out why she gave a table, has the sentence whole, and gives the count she was ordered to give; the chapter does not say whether she says it. (b) She says it at the log on day 41 and Nakagawa holds all the same. (c) She does not reach it here. *Ranks second: it binds the opening of Episode 6.*
+3. **The absence on a raised day comes before the raising.** (a) The hours are entered, the every-fourth-day beside them, and nothing joins them. (b) The party reads, at a low band, that the stand has counted the days. (c) Somebody comes at first light and goes back, against Episode 4 as published. *Ranks third: any answer but (a) asserts something of these people, and it decides days 44 and 48.*
+4. **What stopped the four calls, and whose it is.** (a) The camp's link mast on all four; the word the survey lead's and proper, the hours the navigator's plan, the not looking Quillon's. (b) A different thing each time. (c) Not said. *Ranks fourth: a new made thing and a new fact about a word given.*
+5. **The form of Quillon's notice.** (a) The first of the movement, a stop of twelve seconds by the unit's clock, then the movement; nothing moves during a call; the ten minutes stand. (b) The notice replaces the ten minutes. (c) Nothing moves during a call and nothing else changes. *Ranks fifth: the party keeps it through Episode 7.*
+6. **Two days, and a worked row for the days after.** (a) Days 40 and 41, with *"the stages come most days"* as the last row of her table. (b) The chapter runs on to about day 44, which moves the design's nine and tenth. *Ranks sixth: a departure from the row that the calendar nearly forces.*
+7. **The chapter's title.** (a) *Twenty-Nine of Thirty-One*. (b) *The Tenth Call*. (c) *Read as a Table*. The `comment_id` follows the title until the merge. *Ranks last: nothing in the story turns on it.*
+
+**Put to him plainly.** The row is not followed literally in three places, and the intake lists them: the chapter is two days and not the fortnight the row's middle implies; the morning figures are day 40's; and *"as it gathers for a showing"* is on the page only as a linguist's reading that the javelin is taken for a thing about to go. Nakagawa enters no lapse, and says one line about two lines of the log under one signature.
+
+**Whether the chapter reveals what the held pages are held for.** By observation and at stated bands only: that a thing about to move can be seen to be about to move, and one figure turns to a mast that waited; that the raised javelin is taken for a going; that an answered call may bind. The words *showing*, *brace*, *clasp*, *welcome* and *stage*, statement and mention, and the recognition stay off the page.
+
+**Checked, and not.** The sums are the drafter's. Opus has not read the chapter. `npm test`, `ruling-check.py` and the style scan were run. One weakness is flagged for Opus first: the relays go round once a day, so the hours at which the mast turns are not worked against four stopped calls in thirteen.
+
+**Still owed, and not decisions:** Opus's read; which of days 42 to 50 have a length taken, with days 44 and 48 decided; what Vantry does with the sentence; the two names; the character pages; a chapter image; the people's page's `description`.
+
+---
+
 ## S21E04, *No Silence in It* — `intake-2026-12-17-s21e04.md`, 17 December 2026 — DRAFTED by Fable on his *"start Episode 4 when Episode 3 is done"*; RULED the same day, (a) on each of seven (#2919)
 
 The fourth chapter of Season 21, *The Measure*, drafted on his word of 17 December 2026, verbatim *"start Episode 4 when Episode 3 is done"* (`origin: his`). The outline row and what it rests on are `origin: accepted`. Everything else in the chapter is `origin: extension`, and the seven choices below are ruled. The two held pages stay held, and the name of the stand's people is on no page.

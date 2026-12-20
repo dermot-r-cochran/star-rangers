@@ -251,6 +251,11 @@ against `src/seasons/` on 20 October 2026 and held.
   `intake-2026-12-17-s21e04.md`). It settles where the party
   stands to announce, how a length of the line is taken, and how one kept
   sound came to be played once and never again.
+  Episode 5, S21E05C01 *Twenty-Nine of Thirty-One*, is drafted and HELD
+  (20 December 2026), on his *"Yes, start it"*, with seven choices open
+  (`intake-2026-12-20-s21e05.md`). It settles where half of twenty days
+  went, how the hull's mind is seen before it moves anything, and that two
+  orders are held while a tenth call is answered.
 
 ### Thread completion: the map of 27 November 2026
 
