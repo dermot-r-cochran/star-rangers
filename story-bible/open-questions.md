@@ -207,6 +207,22 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## Weekly flaw read, S11–S14 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 20 December 2026* — OPEN
+
+An Opus reader read every chapter of S11 to S14 on 20 December 2026, and Opus checked each finding against the text. Five single repairs were applied (see the record, *Applied*). The two items below each have more than one shape, so they are his.
+
+1. **The instrument log's *"three weeks"* against the harbour's *"a week"* (S13).**
+   - `s13e02c02.md:69`: the log reaches the Abbey as *"Three weeks of it"*, on the day the reciter arrives *"by the next calm"* (`:37`).
+   - Against it: `s13e03c01.md:138`, the morning after Kell's second-calm crossing, *"the line had been in every salt-house on the harbour for a week"*. The salt-houses had the line from the day Wren landed (`:88`), and Wren left Krilzat the morning after the case was placed (`s13e01c02.md:161`). The log begins at placement (*"The log's first word is *Placed*"*, `s13e06c01.md:131`), so it cannot hold more time than has passed since then.
+   - Options:
+     - (a) **Recommended.** `s13e02c02.md:69`: *"Three weeks of it"* → *"A week of it"*. The harbour's week stays, and E04's *"the weeks after"* and its 26 returns fit either way.
+     - (b) `s13e03c01.md:138`: *"for a week"* → *"for three weeks"*. This stretches the calms between the crossings.
+2. **Proposal (the week's improvement, next-improvement).** The Below the Roof thread has no way forward from Season 12 or Season 14.
+   - The thread is Seasons 11, 12, 14 and 16. Season 14's page links back to 11 and 12, and Season 16's links back to 11, 12 and 14. Neither 12 nor 14 links forward, and the season navigation leads into Season 13 and Season 15, which belong to other threads. This is the gap the Season 7 page had, ruled 13 December 2026 (*Weekly flaw read, S05–S10*, item 6).
+   - Options:
+     - (a) **Recommended.** One linked sentence at the end of the second intro paragraph of each page. `src/seasons/s12/index.md`: *"The line goes on in Season 14."* `src/seasons/s14/index.md`: *"The line goes on in Season 16."* Each is derived from the next page's own opening, and neither spoils anything that page does not.
+     - (b) Leave the way forward to the thread badge and the threads page.
+
 ## Lower Levrils: the Irish for the new rank name — `intake-2026-12-20-lower-levrils.md`, 20 December 2026 — OPEN
 
 His *"Lower or Ordinary Levrils"* renamed the lower Levril rank, and the rename is applied. The Irish line of `glossary/levril.md` still reads *"a Dragon is a dragan, plural dragain"*, unchanged until a form is chosen.
