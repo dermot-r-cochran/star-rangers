@@ -281,7 +281,7 @@ Revisions to five published character pages (`nakagawa.md`, `ernesto-strozzi.md`
 
 ---
 
-## S21E05, *Twenty-Nine of Thirty-One* — `intake-2026-12-20-s21e05.md`, 20 December 2026 — DRAFTED by Fable on his *"Yes, start it"*; HELD, seven choices open
+## S21E05, *Twenty-Nine of Thirty-One* — `intake-2026-12-20-s21e05.md`, 20 December 2026 — DRAFTED by Fable on his *"Yes, start it"*; RULED 20 December 2026, (a) on all seven (his *"Yes, (a) on both"* three times and *"Yes, (a)"*); merged as #2964
 
 The fifth chapter of Season 21, *The Measure*, drafted on his word of 20 December 2026, verbatim *"Yes, start it"* (`origin: his`). That starts the work and approves none of it. The outline row and what it rests on are `origin: accepted`. Everything else in the chapter is `origin: extension`, and the seven choices below are `origin: recommendation` until he rules. The pull request is held open. The two held pages stay held, and the name of the stand's people is on no page.
 
