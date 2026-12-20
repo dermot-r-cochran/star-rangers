@@ -195,6 +195,67 @@ blueprint figure not cited is a derivation from real physics and is marked
     by this principle sits near a hub. Getting it right for everyone is the
     design brief of principle 9, and why such hulls are few.
 
+16. **How big a spun habitat can be, and how big a complex** (Dermot,
+    20 December 2026, verbatim: *"The largest realistic size for an Orbital
+    Habitat complex"*, and *"Yes please"* to recording the answer here).
+    Derived throughout; nothing here is canon until a page says it. A spun
+    ring or drum holds itself together by hoop stress in its hull. A thin
+    hoop at rim speed *v* carries stress ρ*v*² whatever its radius, so the
+    fastest rim a material survives is *v* = √(σ/ρ), with σ its working
+    strength and ρ its density. For 1 g at the rim, *v*² = *g r*, so the
+    largest radius is **r = σ / (ρ g)**: strength over density sets it,
+    and nothing else. The bare-hoop limit is a hull carrying only itself.
+    A habitat's hull also carries its floor, soil, water, air pressure and
+    shielding, and keeps a safety margin. Halving the limit once for each of
+    those two gives the working figure:
+
+    | Hull material | σ, ρ (working) | Bare-hoop radius | Working radius |
+    |---|---|---|---|
+    | High-strength steel | 1 GPa, 7,900 kg/m³ | about 13 km | **3 to 4 km** |
+    | Carbon-fibre or polymer-fibre composite | 6 to 7 GPa, 1,600 to 1,800 kg/m³ | about 380 to 400 km | **about 100 km** |
+    | Carbon-nanotube or graphene composite, in bulk | taken as 50 GPa, 1,300 kg/m³ | about 3,900 km | **about 1,000 km** |
+
+    The steel row is the 1970s O'Neill design, two cylinders 8 km across and
+    32 km long. The last row is the McKendree cylinder (460 km radius) and the
+    Bishop ring (1,000 km radius, 500 km wide), and assumes a bulk material
+    that is not made today. What follows from the formula and the table:
+    - **The record's habitats are far inside the limit.** New London's tori
+      (750 m radius), Antariksha's drums (600 m), Ligeia (about 400 m), and
+      the majors of the geostationary ring (1.5 to 2 km across) are all
+      within the steel row, and well within the composite row that the
+      record's *dull matte composite* hulls imply (principle 5, sheets G and
+      H). Their size is set by their purpose and their people, not by the
+      hull.
+    - **A large habitat turns very slowly.** By principle 6, 100 km of radius
+      at 1 g is about 0.09 rpm, one turn in about eleven minutes, and 1,000 km
+      about 0.03 rpm. Spin tolerance stops mattering above a few kilometres.
+    - **Above a few kilometres of radius, a closed habitat has weather.**
+      Cloud forms inside, and the far floor overhead fades into air. At the
+      top of the nanotube row the roof can go: the Bishop ring holds its air
+      with rim walls about 200 km high, by spin weight alone, and is open to
+      the sky.
+    - **A complex has no size limit of its own.** Each habitat is spun on its
+      own, so the hoop limit applies to each one, not to the cluster. A
+      complex is many habitats with non-rotating docks, foundries and farms
+      among them; principle 7's counter-rotating pairs keep it cheap to
+      steer. The geostationary ring of 360 majors is the record's example
+      of a complex.
+    - **What does limit a complex:** shielding, heat and material. A hull
+      that shields its people from cosmic radiation needs several tonnes of
+      mass over each square metre, so the mass grows with the floor area,
+      and mining small bodies matters more than the alloy. Every watt of
+      sunlight and industry leaves as heat, so radiator area grows with the
+      complex (principle 8). The end of the line is a star's worth of
+      habitats in their own orbits, sharing its light. Low orbit is the wrong
+      place for a large complex: drag, debris and tidal stress grow with
+      size, so the large ones sit high, at a Lagrange point, or beside the
+      small body that feeds them.
+    *So:* a habitat a picture or a page shows larger than a few tens of
+    kilometres across needs a composite hull and a reason; one larger than
+    a few hundred kilometres needs a material the record has not yet named
+    (*Open items*); and a complex may be as large as its mining and its
+    radiators allow.
+
 ---
 
 ## Blueprints
@@ -1121,6 +1182,7 @@ vessel is *the vessel* until the drafts name it.
   turns, no figure stated (`far-edge-season-treatment.md`, choice 8 (a)).
 - The Threshold-class shape (E).
 - Whether any ship in the record has windows at all beyond ports.
+- The record's strongest hull material (principle 16): whether any people in 2826 UCSD builds with a bulk nanotube-class composite, which any habitat more than a few hundred kilometres across would need. Until he rules, the record's hulls are composite, and its habitats stay within about a hundred kilometres of radius.
 - Antariksha's hub figures (G): its diameter and length, whether a spine runs the full axis, and where docking sits; the page fixes the drums and the hub's purpose and nothing else.
 - Ligeia's ring figures (H): its diameter and spin rate, how many spokes, how many people it holds, and whether its hub carries the Authority's docks alone or a landing-craft yard as well; the page fixes full spin gravity, high orbit around Titan and the ring, and nothing else.
 - The High Captain's command ship (principle 12): its class name, its size, how a session is hosted (whose ship, by rotation or by the Triumvirate's), and whether it gets a sheet (G) before any page or picture needs it.
