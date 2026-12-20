@@ -21,7 +21,7 @@ image_alt: "Designed codex title card in the house navy palette, with clay-rose 
 
 Eden's small-livestock return comes round every quarter. It is one page. Each animal has a line, a conduct box and a notes field, and on most returns the notes field is empty, because nothing has happened that the box cannot hold.
 
-The last return of the year is different. Eden has no weather. It has lamps, and when the lamps say deep winter and the return comes round, somebody on the bureau floor writes one plain line in the notes field about each animal's year.
+The last return of the year is different. Eden keeps its seasons by lamp. When the lamps say deep winter and the return comes round, somebody on the bureau floor writes one plain line in the notes field about each animal's year.
 
 I have looked for the order. There is none: no circular, no clause, no item number. Nobody is asked to do it and nobody is reminded. On a habitat where everything is ordered and most of it arrives late, this is not ordered and it is on time. The floor has no name for it. I have called it the year's line, so that it can be filed.
 
@@ -39,7 +39,11 @@ The second sentence is accurate. It has been on the record since the spring, in 
 
 I cannot correct either sentence. A cat who corrects a form is not a mascot for long. So the line stands, and I note its operational value, which is considerable. A mascot with a fond line on its return is more thoroughly a mascot. The agency could not have designed it better, and the agency did not design it.
 
-There was a line for the rabbit as well. I set the trainee the page as an exercise: *describe the last return as a document. What is on it, who wrote it, who signs. Findings not required.*
+There was a line for the rabbit as well.
+
+*Courtesy rabbit. Sat in a mug most of the year. The mug has made no complaint.*
+
+I set the trainee the page as an exercise: *describe the last return as a document. What is on it, who wrote it, who signs. Findings not required.*
 
 ## 3. The return, described
 
@@ -61,11 +65,7 @@ I have not copied the rabbit's line into this section. It is on the return.
 
 The description is complete and correct. She recorded two hands and did not name the second, which she could have done. She checked the mug.
 
-A joint log should hold the whole page, so I have copied the line she left.
-
-*Courtesy rabbit. Sat in a mug most of the year. The mug has made no complaint.*
-
-Her own log for the watch holds the exercise and stops there. The line is not in it. I have noted that, and I have not asked. It was written about her. It was not written to the agency.
+She did not copy her own line. It stands in section 2 because I read the page first, and for no other reason. Her own log for the watch holds the exercise and stops there. I have noted that, and I have not asked. The line was written about her. It was not written to the agency.
 
 No action is proposed. A habit nobody ordered cannot be found out of order, and I would not want this one noticed by anyone with a form for it.
 
