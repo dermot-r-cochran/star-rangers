@@ -8,7 +8,7 @@ status: Active
 aliases: []
 tags: [detective-agency, cat, eden, undercover-pets.com]
 description: "A detective agency field agent embedded at Eden Space Habitat, working undercover among its civilian research staff."
-known_codex: [filing-of-the-galley-door-specimen, deck-rounds-and-first-tunnel-survey]
+known_codex: [filing-of-the-galley-door-specimen, deck-rounds-and-first-tunnel-survey, the-years-line]
 image: agent-barsik.jpg
 image_alt: "Agent Barsik, a sleek black cat with amber eyes and a plain round tag on his collar, sitting upright in the middle of an empty desk in a warm, rounded Eden office, a plant on the sill and the habitat's terraces through the window behind him."
 plain: "Agent Barsik is a cat, and a field agent of the Undercover Pets Detective Agency on Eden Space Habitat. Eden's staff assume he is the station mascot, so he is left alone with the habitat's paperwork. He has read most of it before the committees do."
