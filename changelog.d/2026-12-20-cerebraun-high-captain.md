@@ -1,0 +1,3 @@
+### Added
+
+- **Story bible: a Cerebraun High Captain** (2026-12-20; `story-bible/intake-2026-12-20-cerebraun-high-captain.md`). `origin: his` for the idea, Dermot's *"A Cerebraun High Captain"*. `origin: accepted` for recording it as a story idea, not as a page or a portrait. It takes up the alternative left open on 14 October, a Cerebraun in the Corps, which the ladder page leaves unsaid. `origin: extension` for the readings: every rung climbed, *they*, neutral toward the Hegemony too, homeworld and air unestablished, ages set by the Medical Corps. `origin: recommendation` for three choices put to him: when they serve, how they stand with the Hegemony, and how singular they are. Nothing under `src/` changes.

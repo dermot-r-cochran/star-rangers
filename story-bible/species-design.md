@@ -4845,6 +4845,9 @@ Doreth are not gaps at all.
    Hegemony channel. **Recommended: A.** The absence is published, it is the
    Hegemony's distance shown in one line, and nothing needs it filled. B stays
    available for a chapter that wants a Cerebraun Ranger.
+   **Taken up 20 December 2026:** his *"A Cerebraun High Captain"* asks for a
+   Cerebraun Ranger, so the absence is to be filled when a chapter needs one
+   (`intake-2026-12-20-cerebraun-high-captain.md`, with three choices open).
 3. **An Ollune in the Corps.** (A) Not established, with the reason marked: no
    shared facility, and Cirrane's gift to the Corps is method. The charter does
    not close the door. (B) An Ollune serves from a hull kept at Cirrane's
