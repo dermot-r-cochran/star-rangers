@@ -88,7 +88,7 @@ Which of those templates a given universe carries, and through which compact dim
 
 And the value of each ε, loud here, zero there, is **Concordant**-scoped, since a Concordant is by definition a region where one physical and Etheric rule-set holds. A template's local values are the most local thing about it, and the only part of it an instrument has ever read.
 
-One consequence is worth drawing out, because it is where the spatial grammar misleads. A template has geometric extent through a Concordant's [compact dimensions](/star-rangers/glossary/compact-dimensions/), which is where a Layer 3 effect becomes measurable. The mathematics does not make the Etheric a place. A test is defined over configurations, and a configuration has a position. The test does not. What is spread through the compact dimensions is where the test is applied with non-zero weight, not the test. The Etheric remains a causal mode, and [its glossary entry](/star-rangers/glossary/etheric/) holds the line this page's mathematics only confirms.
+One consequence is worth drawing out, because it is where the spatial grammar misleads. A template has geometric extent through its universe's [compact dimensions](/star-rangers/glossary/compact-dimensions/), which is where a Layer 3 effect becomes measurable. The mathematics does not make the Etheric a place. A test is defined over configurations, and a configuration has a position. The test does not. What is spread through the compact dimensions is where the test is applied with non-zero weight, not the test. The Etheric remains a causal mode, and [its glossary entry](/star-rangers/glossary/etheric/) holds the line this page's mathematics only confirms.
 
 ## The Hand Without the Theorem
 

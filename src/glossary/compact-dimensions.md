@@ -57,7 +57,7 @@ One of the seven is the [local bulk](/star-rangers/glossary/local-bulk/)'s own: 
 
 **Seven is a local fact.** Nothing in [Worldwright](/star-rangers/glossary/worldwright/) design requires 3+7+1; another primary universe in the [Grand Ensemble](/star-rangers/lore/ensemble-multiverse/) can be built on a different split entirely, and how many compact dimensions it has helps determine which fundamental particles and forces can exist there coherently at all.
 
-**Not to be confused with:** the bands of [the Common Manifold](/star-rangers/lore/post-eleven-dimensional-manifold/), which lie *above* a universe's floor rather than inside it and carry effects *between* membranes. A Concordant's compact dimensions are where its templates reach at home; the trans-concordant constraint field is where they reach a neighbour.
+**Not to be confused with:** the bands of [the Common Manifold](/star-rangers/lore/post-eleven-dimensional-manifold/), which lie *above* a universe's floor rather than inside it and carry effects *between* membranes. A universe's compact dimensions are where its templates reach at home; the trans-concordant constraint field is where they reach a neighbour.
 
 **Example:** Elvira's chalk and thread work is done entirely in three extended dimensions, on ground she can stand on. The structure she is reading has extent through seven she cannot — which is why the work is procedural mapping rather than direct observation, and why she must test a boundary rather than simply look at one.
 
