@@ -12,7 +12,7 @@ image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosm
 
 When the local dimensions explain the injury but not why the clocks keep disagreeing, Survey Corps analysts look higher. That suspicion points into the Common Manifold.
 
-The **Common Manifold** is the higher-order spacelike and timelike structure that lies beyond any single universe's own dimensional floor, governing cross-[membrane](/star-rangers/lore/concordant-membranes/) coherence, causality buffering, and fold survivability. Every universe in the [Grand Ensemble](/star-rangers/lore/ensemble-multiverse/) is seated in it. It is the one piece of architecture they demonstrably share.
+The **Common Manifold** is the higher-order spacelike and timelike structure that lies beyond any single universe's own dimensional floor, governing cross-[membrane](/star-rangers/lore/concordant-membranes/) coherence, causality buffering, and fold survivability. Every universe the record has reached in the [Grand Ensemble](/star-rangers/lore/ensemble-multiverse/) is seated in it. It is the one piece of architecture they demonstrably share.
 
 Within it, each **coherent universe** occupies its own bounded [cosmic membrane](/star-rangers/lore/concordant-membranes/), whatever its origin, since coherence rather than authorship is the criterion. Each is separated from its neighbours by the [Interval](/star-rangers/glossary/interval/): manifold separation, measured across the Common Manifold rather than through either universe's own space. Concordant Zones are regions *inside* a membrane, not membranes themselves.
 
@@ -44,7 +44,7 @@ Note the division of labour with the local floor, since the two are easily confu
 
 The question comes up as soon as anyone learns the Cascade has authoring tiers in it: who built the manifold? The answer is that the question has the wrong shape, and the entry above already contains the reason.
 
-**No [Worldwright](/star-rangers/glossary/worldwright/) makes it.** A Worldwright creates a primary universe — the whole vessel at once, physics envelope, Etheric coupling, interaction regime and internal zone structure — which is one vessel. The manifold is what every vessel of every [archecluster](/star-rangers/glossary/archecluster/) and every [formcluster](/star-rangers/glossary/formcluster/) is seated in, shared regardless of dimensional floor and regardless of origin. It is also, in its 20+ band, what encodes the nonlocal boundary conditions **Worldwright and Telearch operations must satisfy** — and a condition something must satisfy is not a thing it built.
+**No [Worldwright](/star-rangers/glossary/worldwright/) makes it.** A Worldwright creates a primary universe — the whole vessel at once, physics envelope, Etheric coupling, interaction regime and internal zone structure — which is one vessel. The manifold is what every vessel of every [archecluster](/star-rangers/glossary/archecluster/) in its [formcluster](/star-rangers/glossary/formcluster/) is seated in, shared regardless of dimensional floor and regardless of origin. It is also, in its 20+ band, what encodes the nonlocal boundary conditions **Worldwright and Telearch operations must satisfy** — and a condition something must satisfy is not a thing it built.
 
 **So which tier does make it?** Three are involved, and separating them is the whole of the answer.
 
