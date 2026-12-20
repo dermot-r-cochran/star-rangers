@@ -207,7 +207,9 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
-## Weekly flaw read, S11–S14 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 20 December 2026* — OPEN
+## Weekly flaw read, S11–S14 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 20 December 2026* — RULED 20 December 2026, both as recommended (*"Both as recommended"*); applied
+
+**RULED 20 December 2026, both as recommended** (his *"Both as recommended"*; `origin: accepted`, each with the alternative listed below). Applied the same day: 1 (a), `s13e02c02.md:69` now reads *"A week of it"*; 2 (a), worded as proposed, on `src/seasons/s12/index.md` and `src/seasons/s14/index.md`.
 
 An Opus reader read every chapter of S11 to S14 on 20 December 2026, and Opus checked each finding against the text. Five single repairs were applied (see the record, *Applied*). The two items below each have more than one shape, so they are his.
 
