@@ -42,8 +42,8 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 - **Mediarchs** (commonly **Exarchs**; formerly "Dynarchs," and before that "higher celestials") encapsulate and govern physical laws and forces — Gravity, Electromagnetics, Nature. Co-created by both branches of the matrix; ranked between Concordant Principals and Celestials, standing under both the Telearchs and the Principals, with continuity prevailing on conflict. *Mediarch* and *Exarch* are both canonical; "Exarch" is the older devotional form. *Dynarch* is retired — see the Migration Map.
 - **Celestials** create or supervise systemic agents.
 - **Levrils** are cosmic functionaries and super-technicians.
-- Levrils divide into two subclasses — **Higher Levrils** and **Dragons** — ranked by seniority. Both hold full Cascade standing.
-- **Dragons** are low-ranking Levrils, not monsters.
+- Levrils divide into two subclasses — **Higher Levrils** and **Lower Levrils** (also **Ordinary Levrils**) — ranked by seniority. Both hold full Cascade standing.
+- **Lower Levrils** are the junior rank, not monsters. *Dragon* is the common word for any Levril seen, and an older name for this rank.
 - **Levrils are the only meta-dimensional beings the record has confirmed.** The Archive once filed Overbearers, Beautiful Monsters, Threnes and other sapient monsters, and non-sapient incursives, as meta-dimensional beings without Cascade standing. Those classes are withdrawn (2832 UCSD; [On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)); see *Withdrawn classifications* below.
 
 ---
@@ -265,10 +265,10 @@ Levril is a rank in the Cascade, not a single form. Two subclasses are recognize
 - **Definition:** The most senior Levrils, closest in authority to Celestials; entrusted with cross-Concordant coordination and the selection or mentorship of especially high-causal-relevance Champions.
 - **Classification Rule:** Distinct from Meta-Levrils (a Concordant-span property). "Higher" denotes rank within the Levril tier, not dimensional reach.
 
-### Dragons
+### Lower Levrils
 - **Layer:** Levril Subclass
-- **Definition:** Low-ranking Levrils specialized for constrained high-energy and frontier functions.
-- **Classification Rule:** Not monster-class entities. In Archive voice *dragon* means this rank and nothing else (ruled 2026-09-23). Common speech calls every Levril a dragon because Dragons are the Levrils people see; quote that use as speech, never adopt it.
+- **Definition:** The junior Levril rank, specialized for constrained high-energy and frontier functions. Also **Ordinary Levrils**; both names are canonical, and *Lower Levril* is used first.
+- **Classification Rule:** Not monster-class entities. *Lower Levril* is the Archive's name for this rank (ruled 2026-12-20, superseding the 2026-09-23 ruling that in Archive voice *dragon* meant this rank and nothing else). *Dragon* is an older name for the rank, standing in older records as *Frenar* stands for the Celestials. Common speech calls every Levril a dragon because Lower Levrils are the Levrils people see; quote that use as speech, never adopt it as the rank's name.
 
 ## Beings Met at a Boundary (Non-Levril)
 
@@ -645,13 +645,14 @@ about a pronoun system of their own.
 | “Solar System Concordant” (present-day usage) | Solar System Concord | Restyled 2790 UCSD. Pre-2790 documents keep the founding name and are quoted as written — the 2723 charter preamble is the standing example; the date, not the spelling, decides. |
 | “Concordant-wide” / “the Concordant period” / “the Concordant” (civil or civilizational sense) | Concord-wide / the Concord period / the Concord | The compact and the era it names both follow the 2790 restyling. Reserve *Concordant* for the cosmological zone alone. |
 | “Concordant-equivalent governance” (protouniverse) | independent Universal Authority | A protouniverse leaves parental Telearch jurisdiction when it stabilizes its own Universal Authority. |
-| “Dragon-class monster” | Dragon (low-ranking Levril) | Reclassify from monster taxonomy to Levril subclass. |
+| “Dragon-class monster” | Lower Levril (the junior Levril rank) | Reclassify from monster taxonomy to Levril subclass. |
 | “Boundary-State Class I / II / III”, or a bare “Class I / II / III” for a boundary | Type I / II / III (Boundary Types) | Renamed 2026-09-23. A pure rename with **no change of meaning**: *Class* now means only the being classes, of which only Class I, the Levrils, stands since 2026-12-10. The Class I Fold-Proximate Research Platform designation is a facility rating, not a boundary, and keeps its word. |
 | “Court-Fae” | Obligers (an Obliger) | Renamed 2026-09-23. A pure rename with **no change of meaning**. *Court* claimed a hierarchy the Unfounded cannot have, and *fae* collided with the Union's name for the Caomhari. Old URL 301s. Published prose where a character chooses the word *Court-Fae* stands as that character's word; official language (`canon_facts`, formal classifications, doctrine) says *Obligers*. |
 | “the Good People” / “Elves” (Archive voice) | Caomhari | Named 2026-09-23. *The Good People* stays as the Celtic Union's word and *elves* as off-world speech, both quoted, never adopted. |
 | “Demon(s)” (the Class II mode, Archive voice) | Overbearer(s) | Renamed 2026-09-23. A pure rename with **no change of meaning**: the confrontational predators that feed through intimidation and forced submission. The old word brought a devil-in-chief, a moral cosmology and a kind of being, all of which the record refuses. *Demon* stays in devotional voice; quote it there as written. The Overbearers were withdrawn with the rest of Class II on 2026-12-10. |
 | “Meta-dragon(s)” | Meta-Levril(s) | Renamed 2026-09-23. A pure rename with **no change of meaning**: the Concordant-span property, independent of rank. The old word gave *dragon* a meaning that cut across the rank it names. |
-| “dragon(s)” for every Levril, or “dragons and kin” (Archive voice) | Levril(s); *Dragon* for the lower rank only | Ruled 2026-09-23. Witness speech that calls a Levril a dragon is quoted as written. |
+| “dragon(s)” for every Levril, or “dragons and kin” (Archive voice) | Levril(s); *Lower Levril* for the lower rank | Ruled 2026-09-23; the lower rank's name amended 2026-12-20 (next row). Witness speech that calls a Levril a dragon is quoted as written. |
+| “Dragon(s)” as the formal name of the lower Levril rank (Archive voice) | Lower Levril(s); also Ordinary Levril(s) | Renamed 2026-12-20. A pure rename with **no change of meaning, rank, or property**. Both names are canonical, and *Lower Levril* is used first. *Dragon* stays as the common word for any Levril seen, and as an older name for the rank in older records, as *Frenar* is for the Celestials. Witness speech, chapters and Codex papers are quoted as written. Supersedes the 2026-09-23 ruling that in Archive voice *dragon* means this rank and nothing else. |
 | “Beautiful monster” (unqualified) | Beautiful Monsters (a withdrawn Class II name) | Both senses, the named type and the collective nickname, name a withdrawn classification since 2026-12-10. |
 | Unfounded, sapient monsters, non-sapient incursives, Obligers, Gilded Saints, cute predators, Overbearers, Beautiful Monsters, Threnes, Ghost-Witches, Disavowers (as existing beings, Archive voice) | a withdrawn classification; the pattern itself as what people, habits and institutions do | Withdrawn 2026-12-10 (in-world 2832 UCSD, [Syra's paper](/star-rangers/codex/withdrawing-the-predatory-classification/)). Not a rename: the beings are gone and the patterns stay. Codex, devotional and character voices keep the names as their own. The adjective *unfounded* stays current in Archive voice for any pattern of evil or suffering (nothing in the Cascade founded it), never as a noun for a being (10 December 2026). |
 | “Class III meta-dimensional fauna” (the tapers off Threshold Station) | a boundary phenomenon | Ruled 2026-12-10 (*"A, as recommended"*). The tapers are glowing knots the flexure throws off, measured and classed, and not alive. |

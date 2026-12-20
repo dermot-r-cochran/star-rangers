@@ -207,6 +207,14 @@ pigeon's team; and everything the 7 December triage left.
 
 ---
 
+## Lower Levrils: the Irish for the new rank name — `intake-2026-12-20-lower-levrils.md`, 20 December 2026 — OPEN
+
+His *"Lower or Ordinary Levrils"* renamed the lower Levril rank, and the rename is applied. The Irish line of `glossary/levril.md` still reads *"a Dragon is a dragan, plural dragain"*, unchanged until a form is chosen.
+
+1. **The Irish line.**
+   - (a) **Recommended.** Keep *dragan* as the common word, and add the formal rank once a Union Irish form is checked per the `language-design` skill. The plain shape is an adjective after *Levril*, as *Levrilí íochtaracha*; it is not yet checked.
+   - (b) Leave the Irish line naming only the common word.
+
 ## What sets a zone's timebase — `src/glossary/timebase.md`, `intake-2026-12-20-zone-timebase.md`, 19 December 2026 — RULED 20 December 2026, (a), his *"As recommended"* (`origin: accepted`)
 
 The *Timebase* glossary entry (added at his *"Yes, add the Timebase glossary entry"*) defines the word from the pages that already use it. Those pages place a timebase mismatch at the edge itself, between two Concordant Zones and at boundary zones, which implies that a zone's timebase belongs to its rule-set, the Worldwright's design. No page says so, and it could instead be only the local standard an institution keeps. The entry leaves this out. (a) **Recommended:** it belongs to the zone's rule-set, so a mismatch at an edge is physics, as the pages imply. (b) It is only an institutional standard, and the edge's mismatch is then a matter of calibration. (c) Leave it unestablished in the record, as a marked absence.
