@@ -23,7 +23,7 @@ Five published pages are extended. No published sentence is changed, no front ma
 | Page | Where the new text goes | Words added, about |
 |---|---|---|
 | `vesna-vantry.md` | Six lines at the end of *Known History* and one *Character Note* | 600 |
-| `nakagawa.md` | Two paragraphs at the end of *What the Record Holds* | 430 |
+| `nakagawa.md` | Two paragraphs at the end of *What the Record Holds* | 470 |
 | `ernesto-strozzi.md` | One line at the end of *Known History* | 280 |
 | `quillon.md` | A new section, *The Mast*, after *The Silences* | 300 |
 | `renske-maalouf.md` | One short paragraph at the end of *On Lentane* | 45 |
@@ -56,7 +56,7 @@ Each is `origin: extension`: a restatement of S21E05C01, *Twenty-Nine of Thirty-
 | On the page | Scene | The phrase it rests on |
 |---|---|---|
 | The table of twenty days: one slept on, nine taken, ten lost, as five, four and one | 2 | The table as printed |
-| The lens had thirty-eight or more at the stand's edge on each of the eight raised days | 2; `canon_facts` 3 | *"At the stand's edge on each, 38 to 45"* |
+| The lens had thirty-eight or more at the stand's edge on each of the eight days from ground day twelve on which the cradle was raised | 2; `canon_facts` 3 | *"At the stand's edge on each, 38 to 45"* |
 | Read as a table; the last row taken for the best case set under the remedies | 2 | *"Nakagawa took the last row for what the navigator's last rows generally were. It was the best case, set under the remedies"* |
 | *"Then they stay two entries."* | 2 | Quoted |
 | The cradle's line and the lens's line on one page on each of eight days; *"Both have my signature."* | 2 | Quoted. The page says it was said at the table and calls it nothing more |
@@ -121,7 +121,7 @@ The pages after Episodes 2 to 4 kept two things off every page: a raised day set
 
 **Left out because it is not on the worklist and would point:** the fore end turned to the mast that waited, entered as a bearing (on no page; Nakagawa's is where it would go); *"I am asking what it looks like"* and *"ten times it has stood like that and been laid down again"*; what would make the lowest reading matter, in Strozzi's *"we have been held to something nine times"*; what a call left unanswered might say.
 
-**Left out for length, and available at a word:** the counts at the stand's edge; the figures 85¼ to 70¼; the walk and the six hours; *"I do not order a pilot's interval, and I do not fault one"*; *"They were never in one column." "No. They are now."*; the list of what the leave covers; that the unit holds if the link is lost; Nakagawa counting the twelve; what would make the low reading wrong, in Strozzi's two cases; *Why lowest*; Quillon's line about the carrier; *"The mast has wanted to go over since first light"*; that Vantry had been the one who answered on nine mornings; the survey lead's own list from the first morning.
+**Left out for length, and available at a word:** the single counts at the stand's edge (forty-one, thirty-eight, forty-four, forty-two); the figures 85¼ to 70¼; the walk and the six hours; *"I do not order a pilot's interval, and I do not fault one"*; *"They were never in one column." "No. They are now."*; the list of what the leave covers; that the unit holds if the link is lost; Nakagawa counting the twelve; what would make the low reading wrong, in Strozzi's two cases; *Why lowest*; Quillon's line about the carrier; *"The mast has wanted to go over since first light"*; that Vantry had been the one who answered on nine mornings; the survey lead's own list from the first morning.
 
 ## Worklist items that needed a word
 
