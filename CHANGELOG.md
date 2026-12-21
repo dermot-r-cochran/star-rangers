@@ -8,6 +8,20 @@ The format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 Entries for the next release are in [`changelog.d/`](changelog.d/), one file per change, and are gathered here when a release is cut (`scripts/gather-changelog.js`). Nothing is written under this heading.
 
+## [1.106.0] — 2026-12-21
+
+A small release that follows Season 21's fifth chapter, *Twenty-Nine of Thirty-One*. Five character pages now carry what the chapter shows of each person, and Quillon's gains a section, *The Mast*. The weekly critic read makes three single-line repairs, and the story bible's open questions are triaged, with seven stale clauses closed.
+
+### Changed
+
+- **Five character pages revised after S21E05, *Twenty-Nine of Thirty-One*** (`src/characters/vesna-vantry.md`, `nakagawa.md`, `ernesto-strozzi.md`, `quillon.md`, `renske-maalouf.md`, 2026-12-21, Fable). Each page gains what the chapter shows of that person: the navigator's three figures, her table and the sentence she has; the survey lead's leave for Quillon and the two orders held; the linguist's two readings with their bands; Quillon's section *The Mast*; one sentence for Maalouf. Every added sentence restates the chapter, no published sentence is changed, and nothing is open for Dermot. `origin: extension`, under the treatment's choice 5 (a) and the precedents #2911 and #2922. Record: `story-bible/intake-2026-12-21-s21-character-pages-e05.md`.
+
+- **Open questions: triage of 21 December 2026** (`story-bible/open-questions.md`, Fable). Every line added or changed since 14 December was read against the repository. One point settled by recommendation, his to overrule: the word *Inspector* fits offices the record already uses (`origin: extension`, resting on the Eden bureau's ladder and the Inspectorate). Seven stale clauses closed: whether stars beyond fold and corridor exist (his word of 11 December), the morning-persona design owed (#2949), two counts of character seeds without pages (#2911), the Timebase entry's owed PR (#2952), Season 17 *being drafted*, and the early-drafts review still headed open (#1746). One index line added for habitat size and nanotube hulls. Nothing was put to Dermot, and nothing in `src/` changes.
+
+### Fixed
+
+- **Weekly critic read, 21 December 2026: three mechanical repairs** (Opus). `src/seasons/s21/e05/index.md`: the episode blurb counted the tenth count as given from the post's mark, but day 22's was given from the shelter wall; it now ends "with the tenth call answered", as the season index has it. `src/characters/tare.md`: born "at the mooring" (the place), not "the Mooring" (the founding day the Tally calendar counts from). `src/seasons/s21/e05/s21e05c01.md`: "the nine" is the lengths taken, as the chapter's table and the intakes define a length, not lengths of cord (the post is eight cords out). Four further findings are put to Dermot.
+
 ## [1.105.0] — 2026-12-20
 
 A release about the Measure and the shape of the record's universes. Season 21 gains its fifth chapter, *Twenty-Nine of Thirty-One*, and the Codex a joint field log, *The Year's Line*. Three glossary entries are new: Timebase, Coherence Envelope and Membrane Resonance. A sweep restores *Concordant* to its zone sense wherever a universe or membrane was meant, and the lower Levril rank is formally Lower Levrils. In the story bible, a people who wake each morning in a new persona is designed, a Cerebraun High Captain is ruled, and the Comitari gain ecology, mind and language notes.
