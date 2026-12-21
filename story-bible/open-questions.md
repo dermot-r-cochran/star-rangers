@@ -329,6 +329,27 @@ Six findings of the review were his. Each was put to him with its options and a 
 5. **The home page's newest lore.** (b): left as it is.
 6. **"The month".** (b): the hero line keeps it. The thread's description and the README row say *the first posting*. This amends *A month, not a year* in `intake-2026-11-09.md`, ruled when Season 9 covered thirty days.
 
+## S21E06, *Nobody Behind Them* — `intake-2026-12-21-s21e06.md`, 21 December 2026 — DRAFTED by Fable on his *"bring forward one fable task"*; ten choices OPEN; the pull request is held for his ruling
+
+The sixth chapter of Season 21, *The Measure*, drafted on his word of 21 December 2026, relayed verbatim as *"bring forward one fable task"* (`origin: his`). That starts the work and approves none of it. The outline row and what it rests on are `origin: accepted`. Everything else in the chapter is `origin: extension`, and the ten choices below are `origin: recommendation` until he rules. The two held pages stay held, and the name of the stand's people is on no page.
+
+**In brief.** One chapter, two viewpoints, Strozzi and Nakagawa, about 4,700 words, ground days 51 to 55. A squall crosses the stand during a call and everyone of the stand in sight takes hold; nobody is hurt. In what is called across the rock afterwards the desk hears two of them called by the others (*Ilheru*, the lower voice; *Uthem*, the upper) and finds one marking on the squall and on the camp, entered at the lowest band and not raised. On day 52 the navigator reads the sentence into the log. Nakagawa reads the third order of the first day against the file on four mornings, enters the lapse (their pace taken for their manners), withdraws the order on day 55, and enters last the reading its reader wants. Strozzi builds the sentence: going, five sounds, a closing stretch given back as heard, three counted rests.
+
+In order of weight, the weightiest first. (a) is recommended in each; the costs are in the intake.
+
+1. **Days 44 and 48.** (a) Day 44 is lost though the cradle lies flat, on day 48 one comes and goes back when it stands, and Strozzi files at a low band that they had counted the navigator's fourth day. (b) The design's table as it stands, the absence unexplained, with a new cause wanted for day 45. (c) As (a) with no reading filed.
+2. **What sends the order back to the file, and when Vantry speaks.** (a) She reads the sentence as an entry on day 52; the condition of day 41 is entered as not met; the orders are read again because a plain sentence has no band. (b) She said it on day 42 and Nakagawa held ten days. (c) She never says it.
+3. **How far the entry on the marking goes.** (a) Shown, not rendered, with five things in common listed and none chosen. (b) No list. (c) Rendered at the lowest band, which hands over the held page.
+4. **The ground of the reversal, the lapse and the last line.** (a) The order's own origin, the lapse on day 54, the withdrawal on day 55, and *asked* only as a reading its reader wants. (b) The reversal rests on the marking. (c) Withdrawn on day 52.
+5. **Days 52 to 54.** (a) The line is gone over after the squall and nobody calls. (b) Calls come and go unanswered by order. (c) Calls are answered, which moves the ruled 1,680 m.
+6. **The sound of day 29 in the squall, and the navigator.** (a) Heard; Vantry is down a third time, is asked, and it is entered at her word. (b) Not heard.
+7. **How the two names arrive.** (a) By the calling-over after the squall, attached to voices. (b) By each voice's own opening stretch. (c) Held to Episode 7.
+8. **The sentence.** (a) Three stretches as heard, five sounds, three rests; *of nights* rests on the hour. (b) It rests on E02's *a count asked for*. (c) No third stretch.
+9. **Maalouf is asked and not ordered.** (a) Her answer is Episode 7's. (b) She is ordered here.
+10. **The title.** (a) *Nobody Behind Them*. (b) *Four Mornings*. (c) *Not a Figure*.
+
+**Put to him plainly.** The row is not followed literally in three places, and the intake lists them: *"every night"* is every call since the first night; *"here the party was asked"* is on the page only as the survey lead's wish, entered last; and the reversal does not rest on the marking, which could not meet the condition Nakagawa named on day 41. The design's table for days 42 to 50 is changed by one exchange, days 44 and 45, and its total of seventeen stands.
+
 ## The character pages after S21E05 — `intake-2026-12-21-s21-character-pages-e05.md`, 21 December 2026 — DRAFTED by Fable in the weekly pass; no choice put to him; nothing open (#2976)
 
 Revisions to five published character pages (`vesna-vantry.md`, `nakagawa.md`, `ernesto-strozzi.md`, `quillon.md`, `renske-maalouf.md`) for Episode 5 of Season 21, which he ruled (a) on all seven choices on 20 December 2026 (#2964). The work is the treatment's choice 5 (a), his *"Yes to both, as recommended"* of 15 December 2026, with (b) and (c) not taken, and follows the precedents ruled for these pages, #2911 and #2922 (`origin: accepted`). He gave no new word for it. Every added sentence restates the chapter; the selection and the wording are `origin: extension`, his to amend.
