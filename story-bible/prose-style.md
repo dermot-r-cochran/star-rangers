@@ -239,6 +239,31 @@ someone a reader can actually stand next to."* The rule and its readings are in
 - **Integrity holds.** A disciplined person who fumbles is not emptied by it, and the
   mistake is never written as pathology or as a mask slipping.
 
+## 13. Subtle stakes the reader can feel
+
+*This is a direction, not a finding from the corpus.* Dermot, 2026-12-21, verbatim:
+*"My story is more realistic than most science fiction even if less dramatic or
+maybe just more subtle"*, and on the note below, *"Add that note about subtle stakes
+to the story bible"*.
+
+The record draws its tension from holding to real limits (sound that takes 22
+seconds to come back across the stand, a 440-day leg, contact counted only in
+exchanges both sides can be shown to have shared), not from crises the physics or
+the people would not allow. That is the quiet intensity of 8 December 2026, and it
+stays. Its one risk is that a reader misses what is at stake.
+
+- **The fix is never more drama.** No raised voice, staged reveal or late threat is
+  added to make a chapter feel important.
+- **Let the reader feel the cost of being wrong, even when nothing goes wrong.** A
+  chapter shows, in the record's own plain terms, what a misread count, a missed
+  relay hour or a word taken a rung too high would have cost, so that getting it
+  right lands as relief rather than routine.
+- **The cost is concrete and near.** A specific person, a specific day, a specific
+  thing that would not have been recoverable. Not the fate of worlds.
+- **The recognition carries it home.** The moments readers keep (a kept custom, a
+  quiet acknowledgement) work because the cost was felt first. §9's endings and §12's
+  working-out are where the stakes are paid off.
+
 ---
 
 ## For a drafter, in order of importance
@@ -249,6 +274,7 @@ someone a reader can actually stand next to."* The rule and its readings are in
 4. Give the theme to the **reader**, never to a character.
 5. **Short, short, long.** End on a plain sentence.
 6. Let the hero **drop the bag**, then show them working out why.
+7. Let the reader **feel the cost of being wrong**, even when nothing goes wrong.
 
 ## The tonal target this serves
 
