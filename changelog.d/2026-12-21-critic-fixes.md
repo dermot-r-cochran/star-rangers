@@ -1,0 +1,3 @@
+### Fixed
+
+- **Weekly critic read, 21 December 2026: three mechanical repairs** (Opus). `src/seasons/s21/e05/index.md`: the episode blurb counted the tenth count as given from the post's mark, but day 22's was given from the shelter wall; it now ends "with the tenth call answered", as the season index has it. `src/characters/tare.md`: born "at the mooring" (the place), not "the Mooring" (the founding day the Tally calendar counts from). `src/seasons/s21/e05/s21e05c01.md`: "the nine" is the lengths taken, as the chapter's table and the intakes define a length, not lengths of cord (the post is eight cords out). Four further findings are put to Dermot.
