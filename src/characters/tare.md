@@ -19,7 +19,7 @@ Her name in her own tongue is a word of the count, as her people's own name is, 
 
 ## Known History
 
-- Born in the hull at the Mooring, in a Tally year the record does not hold.
+- Born in the hull at the mooring, in a Tally year the record does not hold.
 - Reader of the ledgers at the Survey Corps' third showing: the pages turned in the hull, in her language, copies neither offered nor asked for.
 - Present in the hull in 2826 UCSD. Until 2839 the record places her nowhere else.
 - In the first weeks of 2838 UCSD the Tally asked the Survey Corps to be shown what the Survey's readers wrote at the three showings, and said which reader they would send to see those leaves where they are kept, on [Knarrheim](/star-rangers/lore/knarrheim/). The reader was Tare.

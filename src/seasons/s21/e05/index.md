@@ -18,7 +18,7 @@ permalink: /seasons/s21/e05/
   A count. On the fortieth morning the navigator has three figures and the camp log wants one of them. At the javelin's cradle she works the other two into a rate, lays her own log beside the camp's, and finds where half the days went.
 </p>
 <p class="page-intro">
-  One chapter, and a whole short story: it begins with a figure nobody asked for, and ends a day later with a count given from the post's mark for the tenth time.
+  One chapter, and a whole short story: it begins with a figure nobody asked for, and ends a day later with the tenth call answered.
 </p>
 
 {% set seasonNumber = "21" %}
