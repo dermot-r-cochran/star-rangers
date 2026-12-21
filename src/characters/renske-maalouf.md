@@ -39,7 +39,7 @@ In the days that followed two voices answered the camp's counts, and she had to 
 
 The sound that came from up the line when the navigator put a hand on a cord is one unbroken mark on her sheet, two and eight tenths seconds long ([No Silence in It (S21E04C01)](/star-rangers/seasons/s21/e04/s21e04c01/)). Everything else she has from the stand stops somewhere inside two seconds, if only for the width of the pen, and this does not.
 
-On the evening of ground day forty the navigator's table of the party's days was brought to the shelter's table, and Strozzi said a reading beside it. Nobody added to it. She had her pen still on the day's sheet ([Twenty-Nine of Thirty-One (S21E05C01)](/star-rangers/seasons/s21/e05/s21e05c01/)).
+On the evening of ground day forty the navigator brought the survey lead a table of the party's days, and Strozzi said a reading beside it. Nobody added to it. She had her pen still on the day's sheet ([Twenty-Nine of Thirty-One (S21E05C01)](/star-rangers/seasons/s21/e05/s21e05c01/)).
 
 ## What the record does not hold
 

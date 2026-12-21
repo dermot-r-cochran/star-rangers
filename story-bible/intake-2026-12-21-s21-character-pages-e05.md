@@ -40,7 +40,7 @@ Each is `origin: extension`: a restatement of S21E05C01, *Twenty-Nine of Thirty-
 
 | On the page | Scene | The phrase it rests on |
 |---|---|---|
-| The post had gone out nine lengths, one on each morning a call from the fast pole ahead was answered with her count | 1 and 4; `canon_facts` 1 | *"Nine lengths."*; *"On nine of those mornings she had then been the one who answered."* The page says *lengths taken*, by this week's critic reading of the chapter's line on the nine |
+| The post at the ninth fast pole; a length taken on each morning a call from the fast pole ahead was answered with her count | 1 and 4; `canon_facts` 1 | *"Nine lengths."*; *"On nine of those mornings she had then been the one who answered."* The page says *lengths taken*, by this week's critic reading of the chapter's line on the nine |
 | Three figures, and the log wanted one: 65¼, nine, twenty-two; nobody had asked for the other two | 1 | *"Vesna Vantry had three figures … and the log wanted one of them."*; *"Nobody had asked her for those."* |
 | The cradle raised for the tenth check; she worked the rate; on the thirty-second a finger down the last column, and this time across | 1 | *"On the thirty-second she had run a finger down the last column and closed the log. This time she read across."* |
 | Twenty days: one slept on, nine lengths, ten lost, five to the cradle, four to the mast, one to her right hand | 1; `canon_facts` 2 | *"Twenty days. One slept on, and nine on which a length was taken. Ten lost. Five to the cradle, four to the mast, and one to her right hand."* |
@@ -55,7 +55,8 @@ Each is `origin: extension`: a restatement of S21E05C01, *Twenty-Nine of Thirty-
 
 | On the page | Scene | The phrase it rests on |
 |---|---|---|
-| The table of twenty days, with its five and its four | 2 | The table as printed |
+| The table of twenty days: one slept on, nine taken, ten lost, as five, four and one | 2 | The table as printed |
+| The lens had thirty-eight or more at the stand's edge on each of the eight raised days | 2; `canon_facts` 3 | *"At the stand's edge on each, 38 to 45"* |
 | Read as a table; the last row taken for the best case set under the remedies | 2 | *"Nakagawa took the last row for what the navigator's last rows generally were. It was the best case, set under the remedies"* |
 | *"Then they stay two entries."* | 2 | Quoted |
 | The cradle's line and the lens's line on one page on each of eight days; *"Both have my signature."* | 2 | Quoted. The page says it was said at the table and calls it nothing more |
@@ -93,7 +94,7 @@ Each is `origin: extension`: a restatement of S21E05C01, *Twenty-Nine of Thirty-
 
 | On the page | Scene | The phrase it rests on |
 |---|---|---|
-| The table brought; Strozzi's reading beside it; nobody added to it; her pen still on the day's sheet | 2 | *"Nobody added to it. Maalouf had her pen still on the day's sheet."* The page keeps the chapter's words and does not settle whether *still* means unmoving or yet |
+| The table brought to the survey lead; Strozzi's reading beside it; nobody added to it; her pen still on the day's sheet | 2 | *"Nobody added to it. Maalouf had her pen still on the day's sheet."* The page keeps the chapter's words and does not settle whether *still* means unmoving or yet |
 
 ## What changed in the limits, and how each was kept
 
