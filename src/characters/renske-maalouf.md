@@ -39,6 +39,8 @@ In the days that followed two voices answered the camp's counts, and she had to 
 
 The sound that came from up the line when the navigator put a hand on a cord is one unbroken mark on her sheet, two and eight tenths seconds long ([No Silence in It (S21E04C01)](/star-rangers/seasons/s21/e04/s21e04c01/)). Everything else she has from the stand stops somewhere inside two seconds, if only for the width of the pen, and this does not.
 
+On the evening of ground day forty the navigator brought the survey lead a table of the party's days, and Strozzi said a reading beside it. Nobody added to it. Maalouf had her pen still on the day's sheet ([Twenty-Nine of Thirty-One (S21E05C01)](/star-rangers/seasons/s21/e05/s21e05c01/)).
+
 ## What the record does not hold
 
 Her rank, in 2824 UCSD or since. Her home world, her age, her road into the Corps and her service between Thavren and Lentane. Whether she had met Varga or only read her. Whether the branch sent anyone after her. Where on Thavren the chorus met, and which chorus it was; her file names neither. The record holds no picture of her, and the card on this page is the branch's.

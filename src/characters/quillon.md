@@ -35,6 +35,14 @@ Quillon kept two things apart, so that they could be entered apart. *"The rule w
 
 On the evening of ground day thirty-two, before the survey lead gave leave for one sound of the stand's to be played back, Quillon spoke unasked. *"If I am told to play it, I will. I say one thing first, since I did not say it on the second night. It is the only thing I have kept from them that has no silence in it. I do not know what that means. Thank you."* ([No Silence in It (S21E04C01)](/star-rangers/seasons/s21/e04/s21e04c01/)).
 
+## The Mast
+
+The camp's link mast turns to keep the link to the relays and the hull, on a word given once, on the first day. On ground day forty the navigator asked what had moved in the camp during one call from the line that had stopped before its end. Quillon answered, the link mast, and then, after a pause: *"You asked for one day."* Three more calls had stopped, and Quillon had now looked at those. *"The mast, each time."* On the nine mornings when the count was given it had not turned while the call ran. *"I had not looked before today. May I bring that to the survey lead myself, after you have brought yours?"*
+
+That evening Quillon again kept the parts apart. The word was the survey lead's, *"and a proper one"*, and the hours are in the navigator's plan. *"I move the mast on a word thirty-nine days old, and nobody stands. I did not look at what was being said when it moved. That part is mine."* Then Quillon asked leave to keep the mast still while a call runs, and at any other hour to be seen before moving, whatever was to be moved: *"It would make the first of its movement, and stop, and be still for twelve seconds, and then go. I do not say that this says anything to anyone."* Asked why twelve: *"It is the only length I have from them."*
+
+Leave was given the next morning, to stand until withdrawn. Quillon had held the mast since first light, since one of the people of the stand was at a fast pole. *"Nothing is being said yet. I would sooner it went now and then stood through the call. May I?"* ([Twenty-Nine of Thirty-One (S21E05C01)](/star-rangers/seasons/s21/e05/s21e05c01/)).
+
 ## Character Notes
 
 Quillon says *please* when asking and *thank you* when answered.
