@@ -15,7 +15,7 @@ permalink: /seasons/s21/e06/
 
 <h1 class="page-title">Season 21 · Episode 6</h1>
 <p class="page-intro">
-  Weather. On the fifty-first morning a squall crosses the stand while a call is running, and the crowns move with nobody on them. Everyone of the stand in sight takes hold. Nobody is hurt, and none of it is the party's doing. In what is called across the rock afterwards, the linguist finds a marking he has had on file since the first night.
+  Weather. On the fifty-first morning a squall crosses the stand while a call is running, and the crowns move with nobody behind them. Everyone of the stand in sight takes hold. Nobody is hurt, and none of it is the party's doing. From what is called across the rock afterwards, the linguist files a marking that the desk has had on its sheets since the first night, at the lowest band he has.
 </p>
 <p class="page-intro">
   One chapter, and a whole short story: it begins with a wind that nobody sent, and ends four mornings later with an order of the first day withdrawn and one sentence built.
