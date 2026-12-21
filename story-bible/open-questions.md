@@ -329,6 +329,20 @@ Six findings of the review were his. Each was put to him with its options and a 
 5. **The home page's newest lore.** (b): left as it is.
 6. **"The month".** (b): the hero line keeps it. The thread's description and the README row say *the first posting*. This amends *A month, not a year* in `intake-2026-11-09.md`, ruled when Season 9 covered thirty days.
 
+## The character pages after S21E05 — `intake-2026-12-21-s21-character-pages-e05.md`, 21 December 2026 — DRAFTED by Fable in the weekly pass; no choice put to him; nothing open
+
+Revisions to five published character pages (`vesna-vantry.md`, `nakagawa.md`, `ernesto-strozzi.md`, `quillon.md`, `renske-maalouf.md`) for Episode 5 of Season 21, which he ruled (a) on all seven choices on 20 December 2026 (#2964). The work is the treatment's choice 5 (a), his *"Yes to both, as recommended"* of 15 December 2026, with (b) and (c) not taken, and follows the precedents ruled for these pages, #2911 and #2922 (`origin: accepted`). He gave no new word for it. Every added sentence restates the chapter; the selection and the wording are `origin: extension`, his to amend.
+
+**In brief.** Vantry's page gains the three figures, the rate, the row written before it was known, her interval, the table, *"Nineteen days"*, the tenth count and the sentence she has. Nakagawa's gains the table read as a table, *"Then they stay two entries"*, the leave for Quillon with its terms, the one check on a reading its reader does not want, and the two orders held with their condition. Strozzi's gains his question to the navigator, the two readings with their bands, what he brought from the Ollune and the timepiece. Quillon's gains a section, *The Mast*. Maalouf's gains one sentence. Between about 280 and 600 words a page, Maalouf's apart. No published sentence and no front matter is changed.
+
+**No choice was put to him**, and no page needed a reading the record does not settle.
+
+**Kept off the pages.** The name of the people of the stand; any pronoun for one of them, for Nakagawa or for Quillon; any sentence joining the two entries of a raised day; that an answered call binds, in the record's own voice; what Vantry does with the sentence; anything of the days after ground day forty-one; the fore end turned to the mast that waited, which is not on the worklist.
+
+**Not checked.** No Opus canon read of the new text has been made; the quotations were checked by script against the chapter. The held pages and the design notes were not read.
+
+---
+
 ## The character pages after S21E02 to S21E04 — `intake-2026-12-17-s21-character-pages-e02-e04.md`, 17 December 2026 — RULED on his *"Yes, publish all"*; published as drafted; nothing open
 
 Revisions to five published character pages (`nakagawa.md`, `ernesto-strozzi.md`, `renske-maalouf.md`, `vesna-vantry.md`, `quillon.md`) for Episodes 2, 3 and 4 of Season 21, drafted on his word of 17 December 2026, verbatim *"Yes, start them"*, answering "Shall I start the updates to those five character pages?" (`origin: his`). Published as drafted on his *"Yes, publish all"* of the same day (`origin: accepted`; #2922). The work is the treatment's choice 5 (a) and follows the precedent ruled for these pages after Episode 1, #2911 (`origin: accepted`). Every added sentence restates a published chapter; the selection and the wording are `origin: extension`.
@@ -367,7 +381,7 @@ In order of weight, the weightiest first.
 
 **Checked, and not.** The sums are the drafter's. Opus has not read the chapter. `npm test`, `ruling-check.py` and the style scan were run. One weakness is flagged for Opus first: the relays go round once a day, so the hours at which the mast turns are not worked against four stopped calls in thirteen.
 
-**Still owed, and not decisions:** Opus's read; which of days 42 to 50 have a length taken, with days 44 and 48 decided; what Vantry does with the sentence; the two names; the character pages; a chapter image; the people's page's `description`.
+**Still owed, and not decisions:** Opus's read; which of days 42 to 50 have a length taken, with days 44 and 48 decided; what Vantry does with the sentence; the two names; a chapter image; the people's page's `description`. The character pages are done (`intake-2026-12-21-s21-character-pages-e05.md`).
 
 ---
 

@@ -1,0 +1,3 @@
+### Changed
+
+- **Five character pages revised after S21E05, *Twenty-Nine of Thirty-One*** (`src/characters/vesna-vantry.md`, `nakagawa.md`, `ernesto-strozzi.md`, `quillon.md`, `renske-maalouf.md`, 2026-12-21, Fable). Each page gains what the chapter shows of that person: the navigator's three figures, her table and the sentence she has; the survey lead's leave for Quillon and the two orders held; the linguist's two readings with their bands; Quillon's section *The Mast*; one sentence for Maalouf. Every added sentence restates the chapter, no published sentence is changed, and nothing is open for Dermot. `origin: extension`, under the treatment's choice 5 (a) and the precedents #2911 and #2922. Record: `story-bible/intake-2026-12-21-s21-character-pages-e05.md`.
