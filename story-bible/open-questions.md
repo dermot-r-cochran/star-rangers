@@ -329,7 +329,7 @@ Six findings of the review were his. Each was put to him with its options and a 
 5. **The home page's newest lore.** (b): left as it is.
 6. **"The month".** (b): the hero line keeps it. The thread's description and the README row say *the first posting*. This amends *A month, not a year* in `intake-2026-11-09.md`, ruled when Season 9 covered thirty days.
 
-## The character pages after S21E05 — `intake-2026-12-21-s21-character-pages-e05.md`, 21 December 2026 — DRAFTED by Fable in the weekly pass; no choice put to him; nothing open
+## The character pages after S21E05 — `intake-2026-12-21-s21-character-pages-e05.md`, 21 December 2026 — DRAFTED by Fable in the weekly pass; no choice put to him; nothing open (#2976)
 
 Revisions to five published character pages (`vesna-vantry.md`, `nakagawa.md`, `ernesto-strozzi.md`, `quillon.md`, `renske-maalouf.md`) for Episode 5 of Season 21, which he ruled (a) on all seven choices on 20 December 2026 (#2964). The work is the treatment's choice 5 (a), his *"Yes to both, as recommended"* of 15 December 2026, with (b) and (c) not taken, and follows the precedents ruled for these pages, #2911 and #2922 (`origin: accepted`). He gave no new word for it. Every added sentence restates the chapter; the selection and the wording are `origin: extension`, his to amend.
 
@@ -381,7 +381,7 @@ In order of weight, the weightiest first.
 
 **Checked, and not.** The sums are the drafter's. Opus has not read the chapter. `npm test`, `ruling-check.py` and the style scan were run. One weakness is flagged for Opus first: the relays go round once a day, so the hours at which the mast turns are not worked against four stopped calls in thirteen.
 
-**Still owed, and not decisions:** Opus's read; which of days 42 to 50 have a length taken, with days 44 and 48 decided; what Vantry does with the sentence; the two names; a chapter image; the people's page's `description`. The character pages are done (`intake-2026-12-21-s21-character-pages-e05.md`).
+**Still owed, and not decisions:** Opus's read; which of days 42 to 50 have a length taken, with days 44 and 48 decided; what Vantry does with the sentence; the two names; a chapter image; the people's page's `description`. The character pages are done (`intake-2026-12-21-s21-character-pages-e05.md`, #2976).
 
 ---
 

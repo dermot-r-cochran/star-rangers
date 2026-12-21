@@ -2,7 +2,7 @@
 
 Indexed in `open-questions.md`, under *The character pages after S21E05*, per the standing convention.
 
-**Status.** DRAFTED on Fable 5.2, 21 December 2026, in the weekly Fable pass, with him not present. No numbered choice is put to him, and nothing in the change is open. The wording and the selection are `origin: extension` and his to amend.
+**Status.** DRAFTED on Fable 5.2, 21 December 2026, in the weekly Fable pass, with him not present. No numbered choice is put to him, and nothing in the change is open (#2976). The wording and the selection are `origin: extension` and his to amend.
 
 ## What this is built on (`origin: accepted`)
 
@@ -146,7 +146,7 @@ Not canon by this change: anything Episode 5's intake lists as not canon by that
 1. **No Opus canon read of the new text has been made.** The quotations were checked by script against the chapter; the paraphrases were checked by the drafter against the chapter and its `canon_facts`.
 2. **The older chapters the pages cite were not re-read**, nor Episodes 1 to 4 beyond the search named above.
 3. **The held pages and the design notes were not read.** The limits were taken from Episode 5's intake.
-4. **This week's critic fix to the chapter's line on the nine was not on `main` when this was drafted.** The pages use its reading, *lengths taken*, and quote nothing from that line.
+4. **This week's critic fix to the chapter's line on the nine (#2975) landed while this was being drafted.** The branch was rebased onto it. The pages use its reading, *lengths taken*, and quote nothing from that line.
 5. **How the pages look on a built site** was not looked at. `npm test` builds them in a dry run.
 6. **The word counts** are approximate, taken by script from the diff with each link counted as its text.
 7. **The Benevolent Critic and the style critic were not run as separate passes.** The added text was searched for a dash, a semicolon, an exclamation mark and the held words.
