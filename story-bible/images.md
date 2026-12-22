@@ -16982,3 +16982,56 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
   - **The moment** is that table, and the instant of looking up. Her quarters, the cardigan and the mug go.
   - **Generated 22 December 2026, filed the same day.** Dermot, shown the pairs: *"File all six"*, which is **17A**. **Recommended: 17A** (round 1, take 2), for the delight in her face. **17B** (take 1) also passes; it has a paper cup and a ring. **Flaws named:** the pen and the ruled notebook are of our own time; the tables and chairs are plain enough to be.
   - **Alt, as filed:** *Kate Ukrainka, a woman in her sixties with thick silver-grey curls, in a deep plum jacket over a pale blue top. She sits at a white table in a bright, curved galley, a pen in her hand over an open blank notebook, looking up with a delighted smile. Plants grow from the wall, and a wide window shows the habitat's green terraces curving upward.*
+
+### 138. Missing portraits — High Captain Hevoran, a Cerebraun of the Survey Corps (written 22 December 2026, Opus, desktop)
+
+**Why.** Dermot's *"write the portrait prompt for High Captain Hevoran"* (22 December 2026), after the design was ruled the same day (`design-2026-12-22-cerebraun-high-captain.md`). The prompt only: nothing is generated. **No character page exists yet**, and an image under `src/images/` that no page uses fails `validate-content.js`. So a passing frame is kept as `image-out/hevoran.jpg`, as § 132 keeps its own, and is filed when a chapter or he asks for the page.
+
+**What the frame turns on.** The design's own sentence: *"At the Council's table every other High Captain's rank is at a collar. Theirs is on the table in front of them."* So the rank is in the picture, on the housing, and nothing at all is on the body.
+
+**Readings taken, all his to overrule** (`origin: extension`, of the ruled design and the body sheet):
+
+1. **The moment is an order just written, being read over.** From choice 3.6, their orders are written, by them.
+2. **The resting tone is a deep dusty blue.** Unlike Sohrel's slate-violet, Tavesh's grey-olive, Vaurel's sand-grey and Essaran's withdrawn umber, and unlike the five shell colours the uniform page lists (olive, ochre-brown, teal, dust brown, graphite). A tone never reads as rank or corps, so it must not look like a shell. It is a picture's choice, not canon.
+3. **The room is not named.** It could be any quiet working room. The *Sea Room* has no sheet, so no ship is shown or implied, and the room's shape is no evidence about any ship of theirs.
+4. **The rank mark is one small plain pale tab.** A ring cluster at this size would be invented marks, as § 66 held for rings and a later High Captain's portrait held for the cluster. No page gives the cluster's ring count, and this frame does not either.
+5. **The corps badge is on a face turned from us**, and the Council's seal is absent, since the Council is not sitting.
+
+- **`hevoran.jpg`** — Cerebraun, High Captain, Survey Corps; *their rank is on the table in front of them.*
+  > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed to camera, nothing that invites the viewer. Hevoran, a senior officer and a person of a people from another world, not an Earth animal of any kind, is reading over an order they have just written, at a low broad table in a quiet working room.
+  >
+  > The body: the whole body is in frame at a middle distance, settled on the floor behind the near corner of the table and to the right. It is soft and boneless, about the bulk of a seated adult human but low and spreading, more than twice as wide as it is tall, sagging under its own weight, its outline uneven everywhere. It has an upper side and an underside and no front: no head, no neck, no face, no mouth, no shoulders, no back, only a low central mass with eight limbs in two tiers of four. The lower four limbs are short, broad and thick, folded under the body and spread by its weight, resting on the floor. The upper four are longer, of unequal girth, and lie folded, curled and overlapping close against the body, so that the body is seen mostly as its own folded limbs. Every limb grows out of the body through a broad, deeply creased root in one continuous skin, and ends blunt, closed and plain, the same skin and the same colour as the rest, with no swelling, no pad, no digits and no claw.
+  >
+  > What they are doing: a thin rigid matte dark sheet lies flat on the table, turned away from the camera so that nothing on it can be made out, and a short plain stylus lies beside it. Two of the upper limbs come over the table's edge from different sides, low, and bend round the sheet, one along its far edge and one across its near corner, never side by side, their many small eyes all turned down to it. A third upper limb curves loosely round the foot of the small housing on the table, without covering its face. The fourth lies curled along the top of the body and touches nothing. The attention of the whole body is gathered on the sheet.
+  >
+  > The eyes: small, dark, matte and lidless, each no larger than a fingertip, set flush in the skin at uneven intervals along the limbs, several to a limb, never in pairs, easy to miss at first glance.
+  >
+  > The skin: living skin, dry, matte and coarse-grained, in loose folds and deep creases at every root and bend and across the sagging mass, a little dusty in the creases, slightly uneven in tone as any skin is. One quiet, deep, dusty blue over the entire body, clearly blue and not violet, grey or green, with no pattern, no patch, no second colour and no glow. Nothing is worn, and nothing rests on the body.
+  >
+  > The housing: one small sealed instrument case, about forty centimetres long and half as high, standing on the table by itself near the camera, sharp and plainly visible. It is a single smooth form with softly rounded edges and one fine honest seam, matte deep olive green all over. On the flat face turned toward us one small hard-edged pale metal tab is seated slightly proud of the surface, plain and unlit. There is nothing else on it: no lettering, no symbol, no screen, no light, no grille, no handle.
+  >
+  > The room: clean, well kept and plain, warm off-white, in one seamless matte composite, the walls meeting the floor in a wide rounded cove. The table is one broad low slab of the same material, its top level with the middle of the body. Behind, to the left, is one wide, low, dark, round-cornered doorway, broader than it is tall. No window.
+  >
+  > The light and the camera: one clear, strong light from high on the left, its source out of frame, raking across the folds of the skin and throwing one soft-edged shadow to the right. Natural full colour, normal exposure. The camera stands at a person's eye height a few metres away, a little above the top of the body and looking slightly down, with deep focus from the housing to the doorway. A real photograph from a real camera, with a real lens, slight grain and small imperfections.
+  >
+  > Nobody else in frame, no human, no hand, no second being. No lettering, numbers, emblem or flag. It must not become an octopus, squid, cuttlefish, elephant, trunk, walrus, seal, sloth, tortoise, slug, spider or starfish; no suckers, no wet gloss, no tapering tentacles. Not a crouching or hunched human, not a headless torso, not hands or fingers on a table. No harness, strap, collar, badge or clothing on the body. No chair, lamp, screen, paper, pen, cup or latched case. No sculpture, clay, leather upholstery, cushion, beanbag, toy, model, miniature, CGI or 3D render.
+  - **No reference in round one, on purpose.** A filed frame brings its pose: Essaran's third round came back as Sohrel's pose in another colour, and Tavesh's is Sohrel's too. Sohrel's own frame was made from words alone.
+  - **If the body fails in round one**, make round two an edit of the best frame, changing one or two named things. If no frame has a usable body, use a blockout adapted from `scripts/blockouts/vaurel-2.py`, with folds and sag built in, because a smooth blockout comes back as upholstery (§ 47).
+  - **The camera height is a compromise, and it is deliberate.** Level with the body, Sohrel's and Tavesh's frames can be read as a hunched human back. From high above, Essaran's body became a footstool. This asks for a little above and no more.
+  - **No limb holds the stylus.** A creased limb curled round a brush is an elephant painting. The act is the reading, and the stylus shows that the writing was theirs.
+  - **The sign of a mind** is attention: two limbs from different sides, with all their eyes on one sheet that is neither food nor light.
+  - **A unique face.** Told from `sohrel.jpg` (slate-violet, a night desk, a warm patch), `tavesh.jpg` (grey-olive, limbs laid on a pale housing) and `vaurel-2.jpg` (sand-grey, raised on its lower limbs, a capsule) by the blue, the low spread, the bright clean room and the small olive housing.
+  - **Triage, stopping at the first failure:**
+    1. The body: an Earth animal, a hunched human, a head on a limb, a hand, two limbs side by side like fingers, a limb not attached, or furniture.
+    2. The body is bare. Anything worn on it or resting on it fails.
+    3. A second figure.
+    4. The housing: on the body, lit, lettered, latched, not olive, or with more than the one tab.
+    5. Attention: the limbs are idle, or the eyes are paired or look at the lens.
+    6. Identity against the three filed frames.
+    7. The skin shows a patch, pattern or glow, or the tone is grey, violet or teal.
+    8. The room: a window, a ship's structure, a present-day object, a tall doorway, or legible writing.
+    9. The photograph: clay, render, toy, or a miniature's shallow focus.
+  - **If the filter refuses it**, shorten the last paragraph first, then reword *headless torso*. Record which change passed.
+  - **Proposed alt** (to be corrected to the frame): *Hevoran, a Cerebraun, settled low on the floor behind the corner of a broad pale table: a soft, headless, deep blue body, much wider than tall, its eight thick creased limbs folded against it, small dark eyes set along them. Two limbs bend round a thin dark sheet on the table. Near it stands a small, plain olive-green case with one pale metal tab on its face. The room is bare and off-white, with a wide low dark doorway.*
+  - **Written 22 December 2026** (Opus); not generated.
+  - **Desktop step:** `node scripts/image-prompts.js --generate --only hevoran`, four variations, then `image-critic` before he sees any. Two rounds at most, plus two more for a near miss.
