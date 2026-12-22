@@ -16822,7 +16822,7 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
 
 **Readings, Dermot's to overrule.** No page gives any of the three an age, a build or a heritage, except that Máire is *old, white-haired and straight-backed*. Those below are chosen against the filed cast and are written to no page.
 
-**Generator.** Brede's and Aireach's prompts need no reference and could have gone to Firefly or Grok. All were kept on Gemini, since the batch is small: about twenty frames, an estimated two or three euro. The month's total was not established; one top-up of €25 (16 December) is on record in the email.
+**Generator.** Brede's and Aireach's prompts need no reference and could have gone to Firefly or Grok. All were kept on Gemini, since the batch is small, about twenty frames.
 
 - **`vesna-vantry.jpg`** — Human, navigator of the *Long Baseline* and pilot of its ascent javelin; *a figure was easier to carry when nobody had to be told it.*
   References: `src/images/chapters/s21e02c01.jpg`
