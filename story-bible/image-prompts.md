@@ -7752,12 +7752,12 @@ Edit this photograph. Change only her clothes. The wrap-over blue garment with i
 
 **What the extra rounds taught.** When a filed face is the one Dermot likes, edit that frame and replace everything around the head: a reference for the face, with a new angle and light, gave a nearby person. *A robe that crosses over, with a sash* draws a dressing gown; a high closed collar and long pleats draw authority.
 
-## 2026-12-22 — High Captain Hevoran (Opus, desktop), waiting for Dermot's pick, nothing filed
+## 2026-12-22 — High Captain Hevoran (Opus, desktop), A kept by Dermot as the reference frame
 
-- **Target:** `hevoran.jpg`; there is no character page yet, so a pick is kept as a reference frame until there is one
+- **Target:** `hevoran.jpg`; there is no character page yet, so his pick is kept at `image-out/hevoran.jpg` until there is one
 - **Tool:** round 1, `image-prompts.js`, no reference; rounds 2 and 3, Blender 5.2 (`scripts/blockouts/hevoran.py`, Cycles, 1600×900), then gemini-3.1-flash-image at 2K as an image edit of the render; round 4, an edit of round 3, take 3
 - **Source:** `story-bible/design-2026-12-22-cerebraun-high-captain.md`; `images.md` § 138
-- **Run:** fifteen takes in four rounds. Words alone drew faces, an elephant and hands; the first blockout a collapsed headless person; the second, with curved limbs, held. Round 4, take 2 recommended.
+- **Run:** fifteen takes in four rounds. Words alone drew faces, an elephant and hands; the first blockout a collapsed headless person; the second, with curved limbs, held. Round 4, take 2 (A) kept, at his *"Keep A"*.
 - **Prompt / recipe:** both instructions of record are in `images.md` § 138; not duplicated here.
 
 ## 22 December 2026 — Four more dated portraits remade (Opus)

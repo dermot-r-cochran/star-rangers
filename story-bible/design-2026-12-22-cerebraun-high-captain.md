@@ -184,4 +184,4 @@ None of these is fixed here. Each is for a later, separate change.
 
 ## Still open after this note
 
-The first thread and chapter to meet them. Their chief of staff. The instrument's voice. A sheet for the command ship. The revision of the ladder page's sentence through `revised_by`, which a page makes when one is written. And the portrait: its prompt is written (`images.md` § 138, 22 December 2026) and not generated, and there is no character page yet to carry it.
+The first thread and chapter to meet them. Their chief of staff. The instrument's voice. A sheet for the command ship. The revision of the ladder page's sentence through `revised_by`, which a page makes when one is written. And the portrait: settled 22 December 2026 at his *"Keep A"* (`images.md` § 138), and kept as a reference frame until a character page carries it.
