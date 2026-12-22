@@ -394,6 +394,20 @@ In order of weight, the weightiest first. (a) is recommended in each; the costs 
 
 **Put to him plainly.** The row is not followed literally in three places, and the intake lists them: *"every night"* is every call since the first night; *"here the party was asked"* is on the page only as the survey lead's wish, entered last; and the reversal does not rest on the marking, which could not meet the condition Nakagawa named on day 41. The design's table for days 42 to 50 is changed by one exchange, days 44 and 45, and its total of seventeen stands.
 
+## The character pages after S21E06 — `intake-2026-12-22-s21-character-pages-e06.md`, 22 December 2026 — DRAFTED by Fable on the coordinating session's brief; no choice put to him; nothing open (#3000)
+
+Revisions to five published character pages (`nakagawa.md`, `ernesto-strozzi.md`, `vesna-vantry.md`, `quillon.md`, `renske-maalouf.md`) for Episode 6 of Season 21, which he ruled on 22 December 2026, his *"All as recommended"*, (c) on choice 1 and (a) on choices 2 to 10 (#2979). The work is the treatment's choice 5 (a), his *"Yes to both, as recommended"* of 15 December 2026, with (b) and (c) not taken, and follows the precedents for these pages, #2911, #2922 and #2976 (`origin: accepted`). He gave no new word for it. Every added sentence restates the chapter; the selection and the wording are `origin: extension`, his to amend.
+
+**In brief.** Nakagawa's page gains the navigator's entry and what the survey lead put beside it, the two held orders read again on a thing that has no band, the third order read against the file on four mornings, the lapse, the order withdrawn and the line entered last. Strozzi's gains his question to the navigator about the sound, the two spellings and the marking with their bands, and the sentence the desk can build. Vantry's gains her row of the forty-fourth, the sound a third time, her entry of ground day fifty-two and the count of nights. Quillon's gains a section, *The Squall*. Maalouf's gains the two spellings written by ear and her being asked. Between about 300 and 700 words a page. No published sentence and no front matter is changed.
+
+**No choice was put to him**, and no page needed a reading the record does not settle.
+
+**Kept off the pages.** Anything of Episode 7: what Maalouf answers and what Vantry wrote under the day's figure. Any reading on ground days forty-four and forty-eight, and Strozzi's guess. The second order set beside the third. Strozzi's list of what the squall and the camp have in common, and anything of what the marking marks. The name of the people of the stand; any pronoun for one of them, for Nakagawa or for Quillon. The two spellings on anything but a voice.
+
+**Not checked.** No Opus canon read of the new text has been made; the quotations were checked by script against the chapter. The held pages, the design notes and Episode 7 were not read.
+
+---
+
 ## The character pages after S21E05 — `intake-2026-12-21-s21-character-pages-e05.md`, 21 December 2026 — DRAFTED by Fable in the weekly pass; no choice put to him; nothing open (#2976)
 
 Revisions to five published character pages (`vesna-vantry.md`, `nakagawa.md`, `ernesto-strozzi.md`, `quillon.md`, `renske-maalouf.md`) for Episode 5 of Season 21, which he ruled (a) on all seven choices on 20 December 2026 (#2964). The work is the treatment's choice 5 (a), his *"Yes to both, as recommended"* of 15 December 2026, with (b) and (c) not taken, and follows the precedents ruled for these pages, #2911 and #2922 (`origin: accepted`). He gave no new word for it. Every added sentence restates the chapter; the selection and the wording are `origin: extension`, his to amend.
