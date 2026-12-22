@@ -11,7 +11,7 @@ tags: [farline, dock-seven, threshold-station, commercial, official-documents, l
 description: "The Farline Courier Guild's loss adjuster on the Threshold circuit, thirty-one years in the work by 2831 UCSD, who settled the bill for three hulls chartered off Dock Seven and wrote the word the pilots would not sign anything else for in the box marked Proximate Cause."
 known_codex: [dock-seven-loss-adjustment]
 image: "meret-kolhaas.jpg"
-image_alt: "Meret Kolhaas, a grey-haired woman in a brown jacket, seated at a plain desk filling in a printed form by hand beside a small cream-coloured device; rain streaks the window behind her, which looks onto a grey harbour."
+image_alt: "Meret Kolhaas, a woman with short iron-grey hair, in a deep blue collarless jacket over a coral top. She sits at a pale curved table with a pen over a blank sheet of paper, looking up with a small, dry smile. Behind her, rain-streaked windows curve round a bright room, and smooth grey craft lie low in a harbour."
 ---
 
 Meret Kolhaas settles bills. She is a claims officer of the Farline Courier Guild's claims and indemnity office, on the Threshold circuit, and she says in her own document that she has no standing to say anything about the Cosmic Cascade and no interest in acquiring any. By 2831 UCSD she had adjusted claims for thirty-one years.

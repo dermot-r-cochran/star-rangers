@@ -9,7 +9,7 @@ aliases: []
 tags: [ynys-wydrin, celtic-union, avallach-system, engineering, human]
 description: "A senior fabrication engineer at the Celtic Union's dome and life-support engineering base on Ynys Wydrin, whose recycler and cold-world agricultural designs have been exported to two later charter worlds — and who has never once visited either."
 image: "rhian-gwynne.jpg"
-image_alt: "A woman with dark curly hair in a pale insulated work shell working at a sealed fabrication housing in a dome workshop, her eyes on her own hands, tall growing frames lit green behind her and a frozen white plain beyond the misted glazing"
+image_alt: "Rhian Gwynne, a woman with dark curly hair pinned up, in a fitted pale green work jacket. She is fitting a green filter disc into the top of a smooth, rounded ivory recycler, her eyes on her hands. Behind her are a curved wall of growing crops and a clear dome, with a flat frozen plain beyond it."
 ---
 
 Rhian Gwynne has spent twenty local years designing systems for worlds she has never set foot on, and considers that entirely normal for the job.
