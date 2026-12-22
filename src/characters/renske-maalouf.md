@@ -57,7 +57,7 @@ She drew the sheet from the heads the next morning before she ate ([This Is Sixt
 
 ## What the record does not hold
 
-Her rank, in 2824 UCSD or since. Her home world, her age, her road into the Corps past one examination in her branch's school, and her service between Thavren and Lentane. Whether she had met Varga or only read her. Whether the branch sent anyone after her. Where on Thavren the chorus met, and which chorus it was; her file names neither. The record holds no picture of her, and the card on this page is the branch's.
+Her rank, in 2824 UCSD or since. Her home world, her age, her road into the Corps and her service between Thavren and Lentane. Whether she had met Varga or only read her. Whether the branch sent anyone after her. Where on Thavren the chorus met, and which chorus it was; her file names neither. The record holds no picture of her, and the card on this page is the branch's.
 
 ## See also
 

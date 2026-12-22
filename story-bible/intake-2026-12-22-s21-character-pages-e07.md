@@ -2,7 +2,7 @@
 
 Indexed in `open-questions.md`, under *The character pages after S21E07*, per the standing convention.
 
-**Status.** DRAFTED on Fable 5.2, 22 December 2026, on the coordinating session's brief, which relayed his words of that day: *"start the character pages after Episode 7"*. Held unmerged for the coordinating session's check against the chapters, by the brief. No numbered choice is put to him. Two published sentences are corrected, each listed below with its old and new text. The wording and the selection are `origin: extension` and his to amend.
+**Status.** DRAFTED on Fable 5.2, 22 December 2026, on the coordinating session's brief, which relayed his words of that day: *"start the character pages after Episode 7"*. Held unmerged for the coordinating session's check against the chapters, by the brief. No numbered choice is put to him. One published sentence is corrected, and is listed below with its old and new text. The wording and the selection are `origin: extension` and his to amend.
 
 ## His words (`origin: his`)
 
@@ -16,7 +16,7 @@ Relayed in the coordinating session's brief, 22 December 2026. They start the wo
 - **Episode 7**, `intake-2026-12-22-s21e07.md`, ruled on 22 December 2026, his *"All as recommended"*: (a) on all thirteen choices (#2999). The options not taken are kept there. Its *Still owed* lists the five pages, and gives no worklist for them, so the worklist here was drawn from the two chapters and from the brief's suggested centre for each page.
 - **The four precedents for these pages**, `intake-2026-12-17-s21-character-pages.md` (#2911, his *"You have more context than Fable does"*, (b) on choice 1 and (a) on choices 2 to 5), `intake-2026-12-17-s21-character-pages-e02-e04.md` (#2922, his *"Yes, publish all"*, with the shorter pages as the alternative not taken), `intake-2026-12-21-s21-character-pages-e05.md` (#2976, no choice put to him) and `intake-2026-12-22-s21-character-pages-e06.md` (#3000, no choice put to him). Their shape and limits are followed and none of their ruled choices is reopened.
 
-Every sentence added restates S21E07C01 or S21E07C02 in the page's own voice. The selection, the wording and the two corrections are `origin: extension` under the canon rule (extension, and for the two corrected sentences, clarification: each said that the record held nothing of a thing, and a chapter now holds one thing of it).
+Every sentence added restates S21E07C01 or S21E07C02 in the page's own voice. The selection, the wording and the one correction are `origin: extension` under the canon rule (extension, and for the corrected sentence, clarification: it said that the record held nothing of a thing, and a chapter now holds one thing of it).
 
 ## What was read
 
@@ -24,7 +24,7 @@ Every sentence added restates S21E07C01 or S21E07C02 in the page's own voice. Th
 
 ## What was drafted
 
-Five published pages are extended. No front matter is changed, no chapter is edited, no `canon_facts` line is added, no page is created, no image is made or prompted, and no thread's status is touched. `git diff --numstat` shows two deleted lines under `src/characters/`, which are the two corrected sentences below, and no other.
+Five published pages are extended. No front matter is changed, no chapter is edited, no `canon_facts` line is added, no page is created, no image is made or prompted, and no thread's status is touched. `git diff --numstat` shows one deleted line under `src/characters/`, which is the corrected sentence below, and no other.
 
 | Page | Where the new text goes | Words added, about |
 |---|---|---|
@@ -36,22 +36,18 @@ Five published pages are extended. No front matter is changed, no chapter is edi
 
 **These run to about twice what the pages gained after Episode 6**, for two chapters against one: about 5,100 words against 2,450, where the chapters are 8,800 words against Episode 6's one. A first draft ran to about 5,900 and was cut. *What was left out* says what went. Length is the first thing a reviewer may turn.
 
-## The two corrected sentences
+## The corrected sentence
 
-Each is the smallest change that keeps the sentence true. Nothing else that was published is altered.
+It is the smallest change that keeps the sentence true. Nothing else that was published is altered.
 
-1. **`vesna-vantry.md`, *What the Record Does Not Hold*.**
+- **`vesna-vantry.md`, *What the Record Does Not Hold*.**
    - Old: `It holds no age for her, no home, no posting before the *Long Baseline*, and nothing of her life outside the vessel.`
    - New: `It holds no age for her, no home, no posting before the *Long Baseline*, and of her life outside the vessel only that she *had lived with cats for most of her life before this hull*.`
    - Why: Episode 7's commitment 13. The new clause quotes the chapter's own words, so that the page does not choose what *this hull* takes in.
-2. **`renske-maalouf.md`, *What the record does not hold*.**
-   - Old: `Her home world, her age, her road into the Corps and her service between Thavren and Lentane.`
-   - New: `Her home world, her age, her road into the Corps past one examination in her branch's school, and her service between Thavren and Lentane.`
-   - Why: Episode 7's commitment 14. The chapter has her branch's school and an examination she passed there *"a long time ago"*. This one is the less certain of the two, since an examination in a school is not plainly a road into the Corps. Reverting it costs nothing, and the page's new first paragraph holds the fact either way.
 
 **Examined and left as they stand.** Each page's `description`, `status`, `role` and *does not hold* section was read against the sixteen `canon_facts`.
 - `nakagawa.md`: the `status` (*in 2842 UCSD, survey lead of a contact party on Lentane*) and *Where Nakagawa went* are still true. Neither says that the party is still there.
-- `renske-maalouf.md`: the `description`'s *"wrote down how it went and nothing of what it meant"* is said of Thavren in 2824 UCSD and is still true of it. Episode 7's commitment 15 says that the line now has a second half. The page's new paragraphs are that half. Her *"I have not said anything to anyone on this world"* is a dated quotation.
+- `renske-maalouf.md`: the `description`'s *"wrote down how it went and nothing of what it meant"* is said of Thavren in 2824 UCSD and is still true of it. Episode 7's commitment 15 says that the line now has a second half. The page's new paragraphs are that half. Her *"I have not said anything to anyone on this world"* is a dated quotation. In *What the record does not hold*, *her road into the Corps* was considered against Episode 7's commitment 14, the examination she passed in her branch's school, and left: a school of her branch is inside the Corps, so the road into it is still not held. A first draft changed the sentence, and a second read put it back.
 - `ernesto-strozzi.md`: nothing. The `role` is his posting on Vellamar, and the page already says that the record does not say how that posting stood in 2842 UCSD.
 - `vesna-vantry.md`: the `description` and the rest of *does not hold* are still true.
 - `quillon.md`: Quillon's *"I have never had it without"* of ground day fifty-one is a dated quotation, and the new section answers it. The image caption names the link mast *which Quillon runs*, in a picture of ground day forty-one. *This page uses no pronoun for Quillon* is still true.
@@ -98,13 +94,13 @@ Each is `origin: extension`: a restatement of S21E07C01, *As the Light Goes*, or
 - **What the five and the ninth night's line meant.** No page says it in the record's voice. The answer is on Nakagawa's, Strozzi's and Maalouf's pages as sounds, rests and two stretches. *When* is on Strozzi's page only, inside his own filing, at a low band, with both ways in which it may be wrong and the three things he does not render. Nakagawa's page says that Strozzi *reads a filing at a low band* and gives none of it.
 - **That the sentence was taken as meant, or binds anyone.** On Strozzi's page as *not rendered*, in his words. Nowhere else.
 - **Why nothing was said after the first saying.** The pages say that nothing was said, and Strozzi's has it as *not rendered*.
-- **Why one of the two went, or where.** Strozzi's page has the going, its time by his timepiece and *No reading of it was entered*. No page says that anyone was fetched or told.
+- **Why one of the two went, or where.** Strozzi's page has the going, its time by his timepiece and *No reading was entered*. No page says that anyone was fetched or told.
 - **Who answered, and from where.** *The upper voice*, on three pages. Maalouf's has *Uthem* against that voice, *in letters*, as *as much of a name as a voice carries*. Nakagawa's has that where the one who answered stood is not known, and that one being at the eighteenth fast pole at first light is a second entry. Vantry's has her figure for a sound over one length and *"I do not say that it was made from there."*
 - **What the figure marks.** Strozzi's page and Quillon's have the stretch of ground day fifty-eight at the lowest band, on one occasion, with why the figure is absent not rendered.
 - **What the closed eyes say.** Vantry's page has the closing, her count, the chapter's three sentences on the cats ending *She did not call it anything.*, and her entry ending *No reading.* The page calls it nothing.
 - **Whether the Corps accepts the word, and whether anyone comes again.** Nakagawa's page has *invited* inside the entry, written last as a reading its reader wants, with the chapter's sentence that who will read it is at the other end of the road. *Whether anyone comes again* is on the page only inside the entry's own list of what was not said.
 - **Heard.** The record's own word on these pages is that the upper voice *answers*. *That it was heard* is Nakagawa's line entered last, and Maalouf's wish.
-- **The people of the stand are not named**, and no link, tag or `related:` line points at either held page. No pronoun or possessive is used of any one of them, of Nakagawa or of Quillon. *Their* is used of the nine together, and of readers of the form, and stands inside quotations. *Ilheru* is not in the added text, since neither chapter has it.
+- **The people of the stand are not named**, and no link, tag or `related:` line points at either held page. No pronoun or possessive is used of any one of them, of Nakagawa or of Quillon. *They* is used once outside quotation, of whoever reads the form. *Ilheru* is not in the added text, since neither chapter has it.
 - **The season's recognition is not stated.** See the next section for the four places that stand nearest to it.
 - **Nothing is said of the link.** Opus noted that no page says what carries Quillon's word once the mast is down. Quillon's new section does not mention the mast coming down, the relays or the bay, and gives *"I have nothing left on the rock"* with no gloss.
 
@@ -113,7 +109,7 @@ Each is `origin: extension`: a restatement of S21E07C01, *As the Light Goes*, or
 1. **Vantry's cats.** *Vantry had lived with cats for most of her life before this hull. She knew what she would have called that, in a cabin, from an animal on top of a locker. She did not call it anything.* It is the chapter's own three sentences, ruled at choice 10 (a), and the page adds nothing to them. Cutting the second sentence leaves the fact and the refusal. The corrected sentence in *does not hold* stands either way.
 2. **Nakagawa's lens and cradle in one column.** *The lens and the cradle had always been on one page of the log. This time they are in one column.* The page has carried the two on one page since Episode 5 (*"Both have my signature."*). Cutting both sentences removes it.
 3. **Strozzi's hands**, which came away from his sides, open. Nobody remarks on it in the chapter, and the page does not. Cutting the one sentence removes it.
-4. **Strozzi's *reserved*.** It is a thing he thought and did not file. It is on his page because the page is the record of his own lapses, entered or not. Cutting the last four sentences of that line removes it.
+4. **Strozzi's *reserved*.** It is a thing he thought and did not file. It is on his page because the page is the record of his own lapses, entered or not. Cutting the last three sentences of that line removes it.
 5. **Nakagawa's eighteenth call.** *Each of the four broken calls before it had been made again from its first sound on another day, and this one is not.* It is the chapter's row, with no reading. Cutting from *Seventeen lengths* to that sentence removes it.
 
 ## What was left out, and why
@@ -128,8 +124,7 @@ Each is `origin: extension`: a restatement of S21E07C01, *As the Light Goes*, or
 2. **The heading *Until It Is Light*** on Quillon's page, for the leave asked on ground day fifty-five. The section also holds ground day fifty-eight and the last line aboard, which the heading does not name.
 3. **Where things sit.** The ground for saying it twice is whole on Strozzi's page and a clause on Nakagawa's. The terms for the log are whole on Maalouf's. The filing of ground day fifty-six is whole on Strozzi's and one sentence on Nakagawa's. The count on the horn and the lens are on Vantry's alone. The hour at six metres is on Nakagawa's alone.
 4. **The tense of each page is kept**: Nakagawa's in the present, the other four in the past.
-5. **The second correction**, on Maalouf's page, which a reviewer may revert.
-6. **Length.**
+5. **Length.**
 
 ## Found unsettled, and left for whoever checks the chapters
 
@@ -141,7 +136,7 @@ None of these needed a reading on a page, and none is put to him as a choice. Ea
 
 ## Choices for him
 
-None. Nothing here is a genuine dilemma, and no page needed a reading the record does not settle. What a reviewer may turn is length, the second correction, and the five cuts listed above.
+None. Nothing here is a genuine dilemma, and no page needed a reading the record does not settle. What a reviewer may turn is length, and the five cuts listed above.
 
 ## What becomes canon on merging
 
