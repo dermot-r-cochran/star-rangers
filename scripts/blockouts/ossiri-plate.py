@@ -1,5 +1,5 @@
 """Blender model of one Ossiri at a pole of the line, for the survey plate (an
-artist's impression; 22 December 2026; story-bible/images.md, section 143). The
+artist's impression; 22 December 2026; story-bible/images.md, section 144). The
 body is Plan B with the prow kept.
 
 LOCAL AUTHORING TOOL - not part of the build, not run by `npm test`, not

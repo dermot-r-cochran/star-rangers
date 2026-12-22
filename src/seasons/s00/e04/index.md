@@ -13,7 +13,7 @@ permalink: /seasons/s00/e04/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with three curved tiers of blue-cushioned benches facing a pale oval table that holds a shut grey case and a glass of water, a paler round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
+<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with plain white walls, three tiers of blue-cushioned benches beside a pale oval wooden table that holds a shut grey case and a glass of water, a faint round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
 <h1 class="page-title">Founding Era · Episode 4</h1>
 <p class="page-intro">
   Halyard Station, six weeks after the signing, 2723 UCSD. The charter has given the outer stations a seat on the one body the new corps answers to, and Halyard's council has settled who will fill it the way it settles everything: on a sheet, before the session. The delegate who wrote the limits comes home and will not take the seat. A council of people coming off shift has to decide something in the room, and count.

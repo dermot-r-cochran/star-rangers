@@ -12,7 +12,7 @@ permalink: /seasons/s00/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with three curved tiers of blue-cushioned benches facing a pale oval table that holds a shut grey case and a glass of water, a paler round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
+<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with plain white walls, three tiers of blue-cushioned benches beside a pale oval wooden table that holds a shut grey case and a glass of water, a faint round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
 <h1 class="page-title">Founding Era</h1>
 <p class="page-intro">
   Here is the fracture before the oath. The Founding Era follows the years that made the Star Rangers both necessary and possible, from 2712 to 2723 UCSD under the last stretch of Military Space Command rule.

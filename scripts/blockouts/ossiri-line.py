@@ -1,6 +1,6 @@
 """Blender blockout of one Ossiri going over the line of poles: the corrected
 model, after the candidates from ossiri-pole.py failed (22 December 2026;
-story-bible/images.md, section 143). The body is Plan B with the prow kept.
+story-bible/images.md, section 144). The body is Plan B with the prow kept.
 
 LOCAL AUTHORING TOOL - not part of the build, not run by `npm test`, not
 touched by CI. Needs Blender (5.2).

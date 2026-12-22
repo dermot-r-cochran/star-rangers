@@ -13,7 +13,7 @@ permalink: /seasons/s00/e01/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with three curved tiers of blue-cushioned benches facing a pale oval table that holds a shut grey case and a glass of water, a paler round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
+<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with plain white walls, three tiers of blue-cushioned benches beside a pale oval wooden table that holds a shut grey case and a glass of water, a faint round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
 <h1 class="page-title">Founding Era · Episode 1</h1>
 <p class="page-intro">
   Eden Space Habitat, 2712-2714 UCSD. A chief scientist's buried analysis sends one small crew through a fold corridor and returns them safely — then, two years later, sends a larger one past it, into ground nothing has ever measured. The gap between a correct finding and a confirmed one is the first thread of what will eventually force the Star Rangers into existence.
