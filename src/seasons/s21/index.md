@@ -31,6 +31,9 @@ permalink: /seasons/s21/
 <p class="page-intro">
   Episode 5 opens on a count: the navigator's morning figures, of which the log wants one. She works the rate at which the forward post has gone out along the line, and finds that half the days were lost and that the losing was the party's own: nobody came on a day the javelin stood raised, and a call stopped whenever the camp's mast turned. She brings it to the survey lead as a table. The hull's mind asks leave to be seen before it moves anything, the linguist files two readings, and on the forty-first morning the tenth call is answered.
 </p>
+<p class="page-intro">
+  Episode 6 opens on weather: a squall crosses the stand, and everyone of the stand in sight takes hold. From the voices afterwards the linguist files, at his lowest band, what two of them are called by the others, and one marking that is on the squall and on every call made toward the camp. The navigator reads a sentence into the log where she had given a table. The survey lead reads an order of the first day against the file on four mornings, enters where it came from, and withdraws it, and the desk builds the one sentence it can.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (21 | threadForSeason).id }}/">{{ (21 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "21" %}
