@@ -262,6 +262,12 @@ against `src/seasons/` on 20 October 2026 and held.
   (`intake-2026-12-21-s21e06.md`). It settles which of days 42 to
   50 had a length taken, what the navigator does with her sentence, where
   the third order of the first day came from, and what the desk can build.
+  Episode 7, S21E07C01 *As the Light Goes* and S21E07C02 *This Is Sixty*,
+  the season's finale, was drafted and RULED on 22 December 2026, *"All as
+  recommended"*: (a) on all thirteen (`intake-2026-12-22-s21e07.md`). It settles
+  Maalouf's answer, the two sayings and what came back, the raising for the
+  saying, what Vantry wrote, and the party's standing as Nakagawa entered it.
+  With it the season has all seven episodes written and ruled.
 
 ### Thread completion: the map of 27 November 2026
 
