@@ -1,3 +1,0 @@
-### Added
-
-- **Merith Anwen and the Navigation Standards Board** (`src/characters/merith-anwen.md`, `src/lore/navigation-standards-board.md`, `story-bible/intake-2026-12-22-merith-anwen.md`, 2026-12-22, Fable; figures for Opus to check). A third seed of 8 December (`origin: accepted`) gets a page, with no title, by his ruling of 15 December (*"All as recommended"*, point 5). The Concord board she sits on is new (`origin: extension`, every choice his to amend): it keeps the navigation standard and enforces nothing. Her change to a form in 2798 UCSD left twenty-three hulls in breach of a rule they could not have read, and her difference of 2799 holds a hull to the standard at its last port. No chapter and no image; a portrait is owed.

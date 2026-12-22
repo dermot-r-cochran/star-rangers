@@ -1,3 +1,0 @@
-### Added
-
-- **Chapter illustration for S21E06 *Nobody Behind Them*, and portraits of Vesna Vantry and Calla Brede** (`src/images/chapters/s21e06c01.jpg`, `src/images/characters/vesna-vantry.jpg`, `calla-brede.jpg`; `story-bible/images.md` sections 134 and 135; 2026-12-22, Opus). Quillon's page borrows the link mast picture of S21E05, with a caption, since a mind has no body to picture. All generated and tagged as such. The three pages no longer say that they carry no portrait or picture. A third round for Máire Aireach is recorded and nothing of hers is filed. **origin: his** for the request (*"image queue"*); **origin: accepted** for the choice of frames and the borrowed picture (*"Yes, as recommended"*).
