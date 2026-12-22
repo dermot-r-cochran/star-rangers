@@ -39,7 +39,15 @@ So it is their own word, and *magical* is their claim in their own voice, never 
 
 **The spelling is kept** (`origin: his`). He asked which starting letter would clash the least. Opus answered *N* (*Narsuni*) on clashes alone, and recommended keeping *B*, since the only mark against it is the faint *Barsoom* echo. He answered *"Keep Barsuni"*. Not taken: *Narsuni*, *Jarsuni*, *Zarsuni*.
 
-**Open: who the word covers.** (a) Recommended (`origin: recommendation`): it is their word for those who do the workings, and the visitors, asking who someone was, took it for the name of the whole people, an honest mistake for the record to correct later. (b) It is their word for all of them. This was put to him beside the spelling and he has not ruled on it.
+**Who the word covers** (`origin: his`, the same day). His words:
+
+> Almost all are practicioners, not all are considered Adept or highly Skilled
+
+(*practicioners*: practitioners.) So the name fits the whole people: almost all of them do workings, and what varies is skill. Only some are considered *Adept* or highly skilled. *Adept* was searched in the record and is not in use.
+
+Not taken: Opus's suggestion that the word meant only those who do the workings, and that the visitors mistook it for the name of the people.
+
+**Open:** who does the considering, and by what test; whether *Adept* is a standing or only a description; and who the few are that do no workings.
 
 **Not said, so open:** how it is said, the form for one person, and what their world is called.
 
@@ -67,7 +75,7 @@ No page was found that calls science an archetype. The search was by keyword ove
 
 ## Left open
 
-Who their name covers. Their body, world, ecology, mind and language, which are Fable's design. Who found them, when, and by what route. Whether they join the Community. Whether any season meets them. The thread `fifth-millennium` stays reserved and unregistered.
+How someone comes to be considered Adept. Their body, world, ecology, mind and language, which are Fable's design. Who found them, when, and by what route. Whether they join the Community. Whether any season meets them. The thread `fifth-millennium` stays reserved and unregistered.
 
 ## Who wrote it
 
