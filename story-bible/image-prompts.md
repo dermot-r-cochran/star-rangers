@@ -7683,3 +7683,45 @@ Edit this photograph. Make one change: her skin. The red patches on her cheek, e
 ```
 
 **What it taught.** A size given by a household object is drawn as that object: *the size of a rolling pin's handle* came back as a rolling pin. A count holds best when the things are stacked with their edges to us and named one by one from the bottom: *exactly seven* in loose piles never did, and seven named colours did in one take of two. Red patches on fair skin survive an edit that asks for them to go; ease them by script. Check where a sky's bodies stand before writing one in: Noondark's Lamp is overhead.
+
+## 22 December 2026 — Six portraits remade, out of domestic work and dated rooms (Opus)
+
+The prompts are in `images.md`, section 137. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js` with the filed portrait as the reference; two takes each, twenty-four frames in all, every one tagged `generated`. **Nothing is filed.** The takes wait for Dermot's pick in the working folder's `_portrait-picks/2026-12-22-image-queue-batch-3/`.
+
+### roisin.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Make four changes. First, her expression: she is laughing quietly and warmly at what she reads, eyes bright and creased with pleasure, a real open smile. Her skin is even and healthy with no red patches on the cheeks, nose or hands. Second, the street behind her: remove the parked car, the bollards and the tree stakes; the rounded houses are smooth and clean in a warm pale cream-white, with wide flush windows and no concrete stains, and the street is one smooth pale surface with no kerb. Third, the cloud streak in the sky: remove it, and high in the clear dawn sky is one very thin, straight, faint white line, like a hair. Fourth, the letter shows only its plain blank back, with no writing. Her coat closes invisibly down the front. Keep everything else in the photograph exactly as it is: the person, the age, the pose, the framing, the light and the film grain. Real skin texture stays, no make-up. No text, no other person added.
+```
+
+### ailbhe.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Make four changes. First, her jacket: the same deep russet red, but now an elegant, close-cut, smooth jacket of fine matt cloth with a soft high collar and one clean concealed closing, with no snaps, no zip, no flaps, no cuff straps, no hood and no visible stitching. Second, the packet under her arm is one flat, slim, crisp, sealed rectangular packet in smooth cream wrapping, like a wrapped book. Third, the ground: remove the fence, the wooden posts and the black tarmac; the road she walks on is one smooth pale surface, edged with grass. The thick mast among the houses is gone. Fourth, the sky: remove the rocket and its smoke, and in its place is one very thin, straight, faint white line high in the blue, that does not reach the ground. She looks glad, with a slight open smile, and her skin is even and fresh. Keep everything else in the photograph exactly as it is: the person, the age, the pose, the framing, the light and the film grain. Real skin texture stays, no make-up. No text, no other person added.
+```
+
+### ailbhe.jpg — edit paragraph as run (round 3, from round 2, take 2)
+
+```
+Edit this photograph. Make two changes. First, her clothes: take off the waterproof jacket altogether. In its place she wears a long, elegant, slim-cut coat to the knee in smooth matt russet-red wool, open at the front and moving a little in the wind, with a soft standing collar and clean plain edges, and under it a fine close-fitting high-necked top in pale grey. The coat has no zip, no flap, no snaps, no buttons, no cuffs straps, no pockets and no seams across it. The backpack is gone; nothing is on her shoulders. Second, the sky: only one very thin, straight, faint white line high in the blue, and nothing at its tip. Keep her face, her smile, her hair, the flat cream packet under her arm, the road, the hills, the rounded houses, the light and the film grain exactly as they are. Real skin texture, no make-up. No text, no other person.
+```
+
+### maire-aireach.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Make three changes. First, her head is turned a little toward the camera, so that we see her face in three-quarter view with both eyes, looking out past us to the left; the same woman in her eighties with the same white hair, but with a softer, fuller, feminine face, a gentler and slightly shorter nose, soft cheeks with good colour, bright eyes and a quiet, pleased smile. Second, the chair: remove it completely; the floor and wall there are plain and smooth. Third, the book in her hands is open, a little larger, with a plain dark blue cover, and we see only its cover and page edges. The dark window frame is gone: the glass meets the pale wall directly. Keep everything else in the photograph exactly as it is: the person, the age, the pose, the framing, the light and the film grain. Real skin texture stays, no make-up. No text, no other person added.
+```
+
+### sorcha.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Make four changes. First, remove the dark figure at the right edge completely and continue the grass and sky there. Second, her face: the same woman in her sixties, warmly feminine and in excellent health, with fuller, softer cheeks, no hollows, even good colour, and a kind, open expression, her eyes lively and the beginning of a warm smile, as if she has just seen the person she has come to meet. Third, the shelters behind her: instead of stained cloth tents they are three or four low, smooth, clean, rounded white buildings with wide flush windows softly lit, well kept, a little further away. Fourth, the satchel is smooth and plain, one clean rectangular shape of dark matt grey material with a single seam down its middle, no flap, no buckle, no clasp. The slim white markers are smooth and round-topped and evenly spaced. Keep everything else in the photograph exactly as it is: the person, the age, the pose, the framing, the light and the film grain. Real skin texture stays, no make-up. No text, no other person added.
+```
+
+### asteria-the-sage.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Make four changes. First, her expression: she is amused and warm, one eyebrow a little raised, a wry half-smile, bright clear eyes on her visitor, about to begin; still a commander, strong and assured. The same woman, white-haired and very old, but in excellent health, warmly feminine, with fuller cheeks, softer lines and even, good colour. Second, her raised hand is relaxed and natural, open, palm half up, fingers gently together, five fingers. Third, the reddish streak in the sky outside the window: remove it, leaving a clear pale blue sky with one very thin, straight, faint white line high in it. Fourth, the window has no frame: one very wide, rounded opening of clear glass set directly in the smooth pale wall. The visitor's shoulder at the right edge is a soft mid grey instead of black, and takes up less of the picture. Keep everything else in the photograph exactly as it is: the person, the age, the pose, the framing, the light and the film grain. Real skin texture stays, no make-up. No text, no other person added.
+```
+
+**What it taught.** A filed portrait sent as *a reference for the face and hair only*, with the room, clothes and task refused by name, gives a new scene with the same person in one round. A garment is swapped, not amended: *no zip, no flaps* left a waterproof jacket as it was twice, and *take the jacket off; in its place* changed it at once. *A craft climbing out of the atmosphere* now draws a rocket on a plume, and *one thin straight white line* draws an aeroplane's trail; neither is the ascent javelin's, and a wording that gets it is still wanted.
