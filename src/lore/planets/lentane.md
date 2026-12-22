@@ -31,7 +31,7 @@ Nothing the size of a person flies on Lentane. A wing lifts less than a third of
 
 ## The Stands
 
-Great stretches of Lentane's land are covered by stands of one kind of growth. The survey calls it the **swaystem**: a single unbranched stem carrying one crown, which takes the light. A grown swaystem is forty-five to sixty metres tall. It is four to five tenths of a metre thick at the foot and tapers evenly to a little over a tenth of a metre under its crown. Lighter gravity lets a stem stand about a fifth taller than the same stem could on Earth, and the swaystem spends the allowance on height. It bends.
+Great stretches of Lentane's land are covered by stands of one kind of growth. The Archive calls it the **swaystem**: a single unbranched stem carrying one crown, which takes the light. A grown swaystem is forty-five to sixty metres tall. It is four to five tenths of a metre thick at the foot and tapers evenly to a little over a tenth of a metre under its crown. Lighter gravity lets a stem stand about a fifth taller than the same stem could on Earth, and the swaystem spends the allowance on height. It bends.
 
 From above, a stand has no stems. It is all crown, closed, and it runs to the edge of what can be seen. The crowns take nearly all the light, so beneath them it is dusk at noon, with the glare of full day a short climb away. Wind is spent in the crowns, and the great stands grow only where winds are light in any case, so under the crowns the air hardly moves. Where steady wind begins, the stand ends.
 

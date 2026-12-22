@@ -27,7 +27,7 @@ That is `origin: his` for the direction: a draft, for him to read. It approves n
 ## What was drafted
 
 - **`src/lore/planets/lentane.md`**, about 1,870 words in its body. It is the draft of 15 December with the season's facts in its gaps, with the inside of a stand cut to what can be worked from the stems at the edge, and with every sentence about what the people mean or always do taken out.
-- **`src/lore/ossiri.md`**, about 3,730 words in its body. It is a new page on the old one's ground. The old page was written as the design; this one is written as a file.
+- **`src/lore/ossiri.md`**, about 3,790 words in its body. It is a new page on the old one's ground. The old page was written as the design; this one is written as a file.
 - **`ossiri-pages-draft.md`**, restructured: what the first form holds, what is still held and why, what is owed, and the pages of 15 December whole and unchanged.
 
 Every sentence on either page is one of four kinds, and the page says which: seen or measured and carried by a chapter; worked from figures; an officer's reading with a name and a band; or entered with no reading.
@@ -50,7 +50,7 @@ The fifteen `[HELD FOR THE SEASON]` markers, in the order of the treatment's tab
 | 10 | Ossiri, `revealed_by` | `s21e03c01` | No. Noted: the chapters first show one of the people in Episode 1 and first file speech in Episode 2. The ruled row is kept |
 | 11 | How, when and by whom met | Under Survey Lead Hesper Nakagawa, in the spring of 2842, by speech begun; nobody within reach; the nearest about six metres | The six metres is the chapters' |
 | 12 | The surveyor, named | Mirembe Oyama, the pass's ecologist. *Feline* and *long at rest* are both hers and both stand | No |
-| 13 | Which failures happened, to whom, at what cost | Five, each with its name: a stillness filed as rest (Oyama's page, the camp's unit; Nakagawa); the silences closed up (Strozzi, Quillon, Maalouf); a kept sound played back (Strozzi); the quick voice taken for the easy one (the desk); the pace taken for the manners (Nakagawa, with Vantry's table) | **Yes**, in three places, below |
+| 13 | Which failures happened, to whom, at what cost | Five, four of them in the log under a name and the fourth on nobody's file: a stillness filed as rest (Oyama's page, the camp's unit; Nakagawa); the silences closed up (Strozzi, Quillon, Maalouf); a kept sound played back (Strozzi); the quick voice taken for the easy one (the desk); the pace taken for the manners (Nakagawa, with Vantry's table) | **Yes**, in three places, below |
 | 14 | Whether any Ossiri has left Lentane or serves | *"No Ossiri serves with the Star Rangers, and the record knows of none who has left Lentane."* *Away from the Stand* stays held | No |
 | 15 | `image`, `image_alt` | Left out on both, which the build accepts. Owed | No |
 
@@ -64,7 +64,9 @@ The fifteen `[HELD FOR THE SEASON]` markers, in the order of the treatment's tab
 6. **The brace was not seen apart from the sound.** The treatment asks for *"the brace as seen"*. On each of three occasions the taking hold followed the sound, so the party cannot tell a reflex from an answer.
 7. **The names of the two voices** are at the lowest band, belong to voices and not bodies, and are *"as far as a voice carries it"*. The treatment's *"voiced halves of two names"* rests on *Names and Cords*, which is held.
 8. **Dates and figures.** Sixty days exactly; a thirty-hour day; four people; ground day 60 as the day of the launch.
-9. **The Codex working paper is not written.** The first form therefore names the two lowest-band readings as entries on file, with their band and with what is not rendered. It argues neither.
+9. **The line stops before the saying, not at it.** The treatment's recognition has the leaving said and *"the stages stop at once"*. By the rows, the last length was given up on ground day 50, the call of ground day 51 was broken by the squall and never made again, and nobody came to that pole on ground days 52 to 54, all before anything was said on ground day 55. The people's page gives the rows in that order and adds the never-remade call to what is entered with no reading.
+10. **The fourth failure has no entry.** The words *reserved* and *formal* were not entered, and no lapse was filed for them. The page says so.
+11. **The Codex working paper is not written.** The first form therefore names the two lowest-band readings as entries on file, with their band and with what is not rendered. It argues neither.
 
 ## The tension cases
 
@@ -92,13 +94,14 @@ Each is a sentence of the draft of 15 December that states as settled ground som
 
 **Held because nobody in the record could yet know it.**
 
-18. Forty-five kilograms. 19. The bristles as the organ of touch, the silent nap, the eye in the dim. 20. The leap timed to the swing. 21. What they eat. 22 to 24. The inside of a stand: its stores, its floor, *crown-shed*, no climbing growth, its hunters and its small animals. 25. Fire kept off every stand, and the narrowest and widest parts of their making. 26. Two lines of the planet's front matter. 27. Three items of the people's *Does Not Hold* that name held things.
+18. Forty-five kilograms (the page gives the length in the pass's words, *near a metre*, and not the design's nine tenths, which he was not shown). 19. The bristles as the organ of touch, the silent nap, the eye in the dim. 20. The leap timed to the swing. 21. What they eat. 22 to 24. The inside of a stand: its stores, its floor, *crown-shed*, no climbing growth, its hunters and its small animals. 25. Fire kept off every stand, and the narrowest and widest parts of their making. 26. Two lines of the planet's front matter. 27. Three items of the people's *Does Not Hold* that name held things. 28. What the slit eye and the stillness are for.
 
 **Kept on the ruling, and named so that he can see them.**
 
-- **The swing of a stem, ten to fourteen seconds, on the planet page.** No chapter gives it, and it is the reason the party never had. It is kept because the treatment publishes the planet page nearly whole, because it is a figure of the world and says nothing of what anyone means, and because Episode 2's commitment expects it (*"no chapter may give it one before the held pages go live"*).
+- **The swing of a stem, ten to fourteen seconds, on the planet page.** No chapter gives it, it is the reason the party never had, and he was not shown the figure when he ruled the design (`species-design.md`, *Settled with the world*). It is kept because the treatment publishes the planet page nearly whole, because it is a figure of the world and says nothing of what anyone means, and because Episode 2's commitment expects it (*"no chapter may give it one before the held pages go live"*).
 - **The worked figures of a crossing** (*What Kills There*) and the limits of the line (*The Body*). They are physics from a body and a stem that a lens can measure, and are said to be worked.
-- **The prow's negatives**: no neck, muzzle, outer ear or whisker, and no mouth showing from in front. The chapters give the blunt end, the absent neck, the brow and the eyes. The rest is the ruled body, and a lens at six to thirty metres for thirty days would have shown it.
+- **The prow's negatives, and the nap**: no neck, muzzle, outer ear or whisker, no mouth showing from in front, and a short, even nap. The chapters give the blunt end, the absent neck, the brow and the eyes. The rest is the ruled body, and a lens at six to thirty metres for thirty days would have shown it.
+- ***Swaystem***, as the Archive's word. `species-design.md` says of it and of *crown-shed* that both *"stay proposed until a page carries them"*, and that his ruling on names covered *Ossiri* and *Lentane* only. The held draft had *"The survey calls it"*. The pass's page, as Episode 1 reads it, says *stems*, so the first form has *"The Archive calls it"*.
 
 ## Which of the season's silences each page would still open
 
@@ -113,6 +116,14 @@ Said plainly, since the pages are held for exactly this.
 ## What the chapters' own pages will gain on merging
 
 `revealed_by` is authored on the lore page and read by the build. On merging, with no chapter edited, the page for S21E01C01 gains *Lentane* and the page for S21E03C01 gains *Ossiri* under *From the Archive*, each with its title, *first revealed here* and its `description`, and each chapter's *In the Archive* list gains the same page. So a reader of Episode 3 sees the word *Ossiri* beside the chapter, which no chapter prints. Each `description` was written to that reader. The season's other six chapters gain nothing until the mechanical pass.
+
+**What else the built site gains, checked on a build of this branch.** On `origin/main` the word *Ossiri* is in no file under `src/` or `lib/`, so nothing shows before a merge, and the only deploy workflow runs on a push to `main`. On merging:
+
+- **The home page's second button reads *Newest: Ossiri*** and links to the people's page. That is the home page's own rule for the newest lore page, and it is the most visible thing the merge does.
+- The lore index lists both pages, the atlas gains a card for Lentane, and the sitemap gains both addresses. The feed gains nothing.
+- Each page renders with no picture of its own. Its sharing card falls back to the site's home image, the ascent javelin.
+- The canonical site and the editions `sciencefiction`, `fellowship` and `church-space` carry both pages. No young-adult or children's edition does, so no build shows the `plain:` line alone.
+- `npm test` passes, with one new warning from the revelation ledger, which is not a failure: *"src/lore/ossiri.md: revealed_by s21e03c01, whose body never mentions \"Ossiri\""*. It is true, it is choice 2, and it was not added to the script's accepted list.
 
 ## Choices for him: five
 
@@ -153,7 +164,7 @@ Each is `origin: extension`, with the rule it extends.
 ## What these pages would commit the story to, if merged
 
 1. That the Archive files the people as *Ossiri* and their world as *Lentane*, and that both names are public.
-2. That the swaystem swings once in ten to fourteen seconds, and the other figures of the stem and the crossing. They are the design's, checked by Opus on 15 December 2026, and no chapter has carried them.
+2. That the stem is called the *swaystem*, which is proposed until a page carries it, and that it swings once in ten to fourteen seconds, with the other figures of the stem and the crossing. They are the design's, the main ones checked by Opus on 15 December 2026. No chapter has carried them, and he was not shown the ten to fourteen seconds.
 3. The Archive's four words: *clasp*, *line*, *measure* (as the listener's) and *the dark register*.
 4. That the first form is a first form: the people's page says so, and says that everything on it is one party's and one stand's.
 5. Nothing else that a chapter has not already made canon.

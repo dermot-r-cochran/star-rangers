@@ -32,27 +32,27 @@ It is the rule of 20 September 2026: *"An Archive page may hold only what the re
 |---|---|---|
 | Opening and first paragraphs | The name and its two senses; the drift route, the mapping pass of 2841 and its page, Mirembe Oyama, the certificate, the one contact party of 2842 | S21E01C01; the treatment's gap 5 |
 | *Light Ground, Thin Air* | As drafted on 15 December, with three chapter facts added: the staged pressure, the shelter's air, the thirty-hour day | The held draft; S21E01C01 |
-| *The Stands* | As drafted, with what a stand looks like from above and how its crowns are seen to move | The held draft; S21E01C01, S21E06C01 |
+| *The Stands* | As drafted, with what a stand looks like from above and how its crowns are seen to move. *Swaystem* is given as the Archive's word, since the pass's page as Episode 1 reads it says *stems* | The held draft; S21E01C01, S21E06C01 |
 | *The Layer Under the Crowns* | Only the geometry, and said to be worked and not seen | The held draft, cut; S21E01C01 for the lens order |
 | *What Kills There* | The worked figures for a crossing and a moved stem; the squall of ground day 51 as seen | The held draft, cut; S21E06C01 |
 | *Where the Stand Breaks* | The shelf and its ring of nineteen poles; the line of 1,201 poles; where the party stood and how far it came; the three readings; *invited* as the survey lead's entry; nothing left | S21E03C01 to S21E07C02; the treatment's gap 6 |
 | *What the Record Does Not Hold* | As drafted, less the day's length, plus the inside of a stand, what the line is and whether anyone has been back | |
 
-**`src/lore/ossiri.md`** (about 3,730 words in its body).
+**`src/lore/ossiri.md`** (about 3,790 words in its body).
 
 | Section | What it holds | Source |
 |---|---|---|
 | Opening | The pass's *long at rest* beside the party's five hours and ten minutes | S21E01C01 |
 | First paragraphs | By whom and when they were met; that the page is one party's and one stand's; the name as the Archive's filing; *they* | The treatment's gap 11; S21E01C01 |
-| *The Body* | The body as the pass and the party saw it, the worked limits of the line, how they move on rock, on poles and at speed | S21E01C01, S21E03C01, S21E07C01; the ruled design for the prow |
+| *The Body* | The body as the pass and the party saw it (its length in the pass's words, *near a metre*), the worked limits of the line, how they move on rock, on poles and at speed | S21E01C01, S21E03C01, S21E07C01; the ruled design for the prow |
 | *Whose Likeness* | *Feline* as Oyama's word; what the likeness rests on; *at rest* struck | S21E01C01; the treatment's gap 12 |
 | *A Rest of Twelve Seconds* | The measure as measured; the count; eight for seven; the body still through a rest; the twelve seconds set beside the stem's swing and not joined to it | S21E02C01, S21E03C01 |
 | *By Night and by Day* | The call and the talk at work; the dark register as the Archive's name for a call by voice alone; the two voices, *Ilheru* and *Uthem*, at the lowest band | S21E03C01, S21E06C01 |
 | *Before a Thing Moves* | The raised javelin and the stand's edge; the four stopped calls and the mast; Quillon's twelve seconds | S21E05C01, S21E06C01, S21E07C01 |
 | *The Sound With No Silence in It* | The sound, its three occasions, *take hold* at a low band | S21E04C01, S21E06C01 |
-| *How the Translation Failed* | Five failures as they happened, each with its name and what it cost, and one thing the party felt and could not read | S21E01C01 to S21E06C01; the treatment's gap 13 |
-| *What Was Said, and What Came Back* | The seventeen calls, *come*, the form that binds at the lowest band, the party's one sentence, the answer, *when* at a low band, the leaving | S21E03C01, S21E05C01 to S21E07C02 |
-| *Entered With No Reading* | Ten things the log holds with nothing under them | All eight chapters |
+| *How the Translation Failed* | Five failures as they happened, four in the log under a name and one on nobody's file, and one thing the party felt and could not read | S21E01C01 to S21E06C01; the treatment's gap 13 |
+| *What Was Said, and What Came Back* | The seventeen calls, *come*, the form that binds at the lowest band, the party's one sentence, the answer, *when* at a low band, the rows of the last ten days, the leaving | S21E03C01, S21E05C01 to S21E07C02 |
+| *Entered With No Reading* | Eleven things the log holds with nothing under them | All eight chapters |
 | *What the Record Does Not Hold* | As drafted, cut to what the first form can ask | |
 
 **Front matter, both pages.** `known: specialist`. `galaxy: "Milky Way"` on the planet and no `system`. No polity tag. `revealed_by` is `s21e01c01` for Lentane and `s21e03c01` for the Ossiri, as the treatment's table rules. Neither page has an `image`: the field is left out, which the build accepts, and a picture or a card is owed (part 3). Each `description` was written for the reader of its `revealed_by` chapter and tells that reader nothing the chapter has not.
@@ -121,6 +121,7 @@ These are the ruled or settled design, and nothing in a chapter contradicts them
 | 25 | *"so the Ossiri keep fire off the stand altogether. Their fires, and all their work that needs great heat, are on the bare rock where a stand breaks, and the work is done slowly and with many watching. It is the narrowest part of their making. The widest is the other half of engineering: cord, net and span, things held in tension between stems."* | One shelf of one stand was seen, and one line of poles. *All*, *altogether*, *narrowest* and *widest* speak for a people |
 | 26 | In the planet's `plain:`, *"The great danger there is a stem that somebody else has set swinging without warning."*; in its `description`, *"The home world of the Ossiri"* | The first is kept in the body as worked figures and left out of the line a children's build would show. The second would tell Episode 1's reader of a named people |
 | 27 | From *What the Record Does Not Hold* on the people's page: *"The held half of any Ossiri name, which no page can carry"*, *"Who may correct a cord"*, *"What they make of the Cascade"* | The first two name things held in 2.1. The third supposes that they know of it |
+| 28 | *"Each answers a problem that Lentane shares with the Earth animal: judging a jump in broken, dim light, turning in the air, and not disturbing what one stands on. None answers the problem Lentane does not share, which is the hunt."* | What the eye and the stillness are for is the design's inference and has not been tested. The page keeps only that the record shows no hunt |
 
 ### 2.4 The name
 
@@ -128,7 +129,7 @@ The draft of 15 December said: *"*Ossiri* is their own name, or the half of it t
 
 No chapter prints the name, and the record gives no hearing of it. The mapping pass had a lens and no sound. The party's log has *the people of the stand* throughout, and the only names it has are of two voices, at the lowest band (S21E06C01). `intake-2026-12-17-s21e03.md` says the two names are written *"as* Ossiri *is by ruled choice 4 (a)"*, which says how the name is spelt and not who heard it.
 
-So the first form says only that *Ossiri* is the name under which the Archive files the people, that the party's log does not use it, and that the page does not say whose word it is. **The ruled sentence stays held here until he says how the Archive came by the name.** It is choice 2 in the intake.
+So the first form says only that *Ossiri* is the name under which the Archive files the people, that the party's log does not use it, and that the page does not say whose word it is. It does not list the name under *What the Record Does Not Hold*, since by the ruling the record is not ignorant of it: the page withholds the sentence and does not deny it. **The ruled sentence stays held here until he says how the Archive came by the name.** It is choice 2 in the intake.
 
 ### 2.5 Colour
 

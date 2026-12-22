@@ -23,7 +23,7 @@ Everything on this page is that one party's, and one stand's. It is a first form
 
 ## The Body
 
-An Ossiri has a deep, broad fore-body about nine tenths of a metre long, carried level. Two long limbs are rooted at its sides, each longer than the fore-body, and each ends in a **clasp**: a broad pad with three long digits that close right round a stem or a pole. There are no hind limbs. Behind the fore-body the body continues as one thick **line**, at most half as long again as the fore-body.
+An Ossiri has a deep, broad fore-body near a metre long, carried level. Two long limbs are rooted at its sides, each longer than the fore-body, and each ends in a **clasp**: a broad pad with three long digits that close right round a stem or a pole. There are no hind limbs. Behind the fore-body the body continues as one thick **line**, at most half as long again as the fore-body.
 
 The line is what holds an Ossiri up. It takes one turn round a stem and carries the whole body, and the fore-body then stands off the stem into open air with both clasps free. The party saw work done that way for fifty days: a pole passed along in one clasp while the other held on, and both limbs at work over hot stone.
 
@@ -37,7 +37,7 @@ The mapping pass of 2841 saw them cross from stem to stem by a leap, limbs first
 
 The mapping pass's page uses one word for them: *feline*. It is the word of the pass's ecologist, Mirembe Oyama, given as a likeness, with a name under it. The record keeps it as what a human observer saw, by the rule that [a likeness belongs to whoever sees it](/star-rangers/lore/cross-biosphere-taxonomy/).
 
-What a human sees is the slit eye, the leap and the long stillness. The first two answer problems that a stand sets any large body: judging a jump in broken light, and landing on something that moves. Nothing in the record shows the hunt that the Earth animal's shape is for. The limb ends in a pad, and what the Ossiri eat is not on file. The likeness comes from the leap, and [Trígrian](/star-rangers/lore/planets/trigrian/) is where the record teaches what such a likeness is worth.
+What a human sees is the slit eye, the leap and the long stillness. Nothing in the record shows the hunt that the Earth animal's shape is for. The limb ends in a pad, and what the Ossiri eat is not on file. The likeness comes from the leap, and [Trígrian](/star-rangers/lore/planets/trigrian/) is where the record teaches what such a likeness is worth.
 
 The same page says *long periods at rest*. Those words are the pass's, and they stand under its name. When the contact party's own unit filed *at rest* on the first afternoon, the survey lead struck the two words and entered what had been measured.
 
@@ -57,7 +57,7 @@ The record has no entry of anyone's that gives the twelve seconds a reason. [Len
 
 Two kinds of speech reached the party, and it could tell them apart by the rests.
 
-One is the call. It is made toward someone, from a stem or a pole, and a rest follows every stretch of it. A call ran from twenty-six minutes to most of three hours. By night it came as a voice alone. By day it came as a voice and a body together. The Archive's name for the first, a call by voice alone with every rest kept as a counted silence, is the **dark register**. It is the only register in which the party could answer. A human can stand still for a rest and can make no part of whatever else the body says.
+One is the call. It is made toward someone, from a stem or a pole, and a rest follows every stretch of it. A call ran from twenty-six minutes to most of three hours. By night it came as a voice alone. By day it came as a voice and a body together. The Archive's name for the first, a call by voice alone with every rest kept as a counted silence, is the **dark register**. The party's own answers were a horn or a voice, and people standing still.
 
 The other is the talk of people at work. The people of the stand spoke while they set their poles, and the speaking did not stop the hands. That talk has no rest of twelve seconds in it.
 
@@ -71,7 +71,7 @@ The party announced each of its heavy movements by one of its people standing in
 
 On every day that the party raised its [ascent javelin](/star-rangers/lore/ascent-javelins/) on its cradle and counted the stand's edge, some forty of the Ossiri were there, on the stems of the break, with their fore ends toward it. The edge emptied inside the hour after the javelin was lowered. On other days the edge held two to five. Strozzi filed, at a low band, that they take the raised javelin for a thing about to go. It was raised and laid down again twelve times before it went. On a raised day no call was made from the line. On some days when the javelin lay flat, none was made either. Why is not rendered, and no entry joins the two.
 
-Four calls stopped before their end. On each of the four the camp's link mast had turned while the call ran, with nothing before it, and no stretch of the call was begun after. A broken call was not taken up where it stopped. It was made again from its first sound on another day.
+Five calls were broken off before their end. Four of them stopped when the camp's link mast turned while the call ran, with nothing before it, and no stretch of the call was begun after. None of the four was taken up where it stopped. Each was made again from its first sound on another day. The fifth was broken off by the squall of the fifty-first day, and was not made again.
 
 From the forty-first day the vessel's made mind, [Quillon](/star-rangers/characters/quillon/), moved nothing while a call ran. At any other hour each thing Quillon ran made the first of its movement, stopped, and was still for twelve seconds before it went on. Quillon chose twelve as the only length the party had from them. The first time the mast was seen to wait, the one at the last pole of the line turned the fore end to it from its first movement and kept both limbs on the pole. It was entered as a bearing. No call stopped for a movement of the camp's after that day.
 
@@ -87,7 +87,7 @@ It is not the party's to use, and the record says why under the third failure be
 
 ## How the Translation Failed
 
-Each of these happened once, to a named person, and each is in the log under that person's name.
+Five things went wrong on the party's side of the gap. Four are in the log under the name of whoever owned them. The fourth below is on nobody's file.
 
 **A stillness filed as rest.** The mapping pass's page has the people of the crowns *long at rest*. On the contact party's first afternoon one of them stood off the nearest stem with the fore end toward the camp and did not move for five hours and ten minutes, and the camp's unit filed it in the pass's words. Nakagawa struck *at rest* and entered the time and the bearing, since rest is a guess about why. The survey lead had read those two words on every day of the passage and let them by, and said so. What the stillness was has no reading on file.
 
@@ -95,7 +95,7 @@ Each of these happened once, to a named person, and each is in the log under tha
 
 **A kept sound played back.** On the thirty-third day, on Strozzi's ground and the survey lead's leave, the sound of the twenty-ninth day was played once, low, from the shelter door, to learn whether it was a word. The three Ossiri within hearing took hold before it was half over. Nothing had fallen. Strozzi stood where he was for 12.4 seconds, and had not been counting. He entered the lapse as his: he had asked the sheet what the sound was, and had not asked the navigator, who had heard it. No kept sound has been played toward the Ossiri since. What goes across is made by a person at the time, in the open.
 
-**The quick voice taken for the easy one.** The desk learned fast from the lower voice and placed nothing in the upper. After the third first light it asked that the count go at dusk only, since the lower voice was not heard at first light. In the shelter the upper voice was called reserved, and formal. Neither word was entered. Every one of the seventeen whole calls that brought the party forward was made in the upper voice. So was the one answer to the party's sentence.
+**The quick voice taken for the easy one.** The desk learned fast from the lower voice and placed nothing in the upper. After the third first light it asked that the count go at dusk only, since the lower voice was not heard at first light. In the shelter the upper voice was called reserved, and formal. Neither word was entered. Every one of the seventeen whole calls that brought the party forward was made in the upper voice. So was the one answer to the party's sentence. No lapse is entered for it.
 
 **The pace taken for the manners.** On the first morning Nakagawa ordered that the day of the party's leaving was its own affair, and that it be put to nobody at the stand by any means. The order came from another world, where a party had no means of putting a day to anyone. Of the first twenty days of calls the party also lost ten, and nine of them without seeing why: no call came on a day the javelin stood raised, and a call stopped whenever the mast turned. The navigator found both in the camp's own log and brought them as a table. On the fifty-fourth day the survey lead entered the lapse in the survey lead's own column: nothing in the file showed anyone at the stand asking the party to be slow, and the pace of the people of the stand had been taken for their manners. The order was withdrawn the next morning.
 
@@ -109,7 +109,7 @@ The party said one thing of its own. Strozzi built it from stretches the desk ha
 
 After the first saying nothing was said by anyone. After the second, one rest later, the upper voice answered from up the line: five short sounds, a rest, two stretches, a rest, and five again. The two stretches were those of one line of the ninth night, which the desk had filed at its lowest band as *a count asked for*. Strozzi raised that filing to a low band and finished it: the count asked for on the ninth night was the count given on the fifty-fifth. In one word, and the word is the desk's: *when*. No rendering of anything said to the party stands at a higher band. He entered two ways in which it may be wrong. He entered as not rendered that the sentence was taken as it was meant, that it binds anyone, and why nothing was said after the first saying and this after the second.
 
-From that night no call was made from the line and no length of it was given up or taken. The party left on its sixtieth day, the morning after the fifth night. It said nothing about why it went or whether anyone comes again, since it had no means of saying either.
+The last length of the line was given up on the fiftieth day. The call of the fifty-first was the one the squall broke off, and nobody came to that pole on the three days after. After the saying no call was made from the line at all. At first light on the fifty-sixth day one of the Ossiri was at that pole, made no call, and went back along the line without stopping at any fast pole. The party left on its sixtieth day, the morning after the fifth night. It said nothing about why it went or whether anyone comes again, since it had no means of saying either.
 
 ## Entered With No Reading
 
@@ -120,6 +120,7 @@ These are in the party's log as seen or measured, with nothing under them, and t
 - Why seven is answered with eight, and why the party's five was answered with five.
 - What the body says while the voice speaks. No pose has been read.
 - Why no call is made on some days, the days the javelin stood raised among them.
+- Why the call that the squall broke off was never made again, when each of the four before it was.
 - Why one of the two nearest the party went up the line at speed after the first saying, and where.
 - One short figure that closes the stretch on which every call toward the camp opened, and that was on what the whole stand said after the squall. Strozzi filed it at the lowest band as a marking. What it marks is not rendered. The first part of that stretch was heard once without the figure, on the fifty-eighth day, and filed at the same band.
 - Why the line of poles was gone over in the party's last days, each pole held, each cord drawn through a clasp to its stone and each stone touched, with nothing altered that could be seen.
@@ -128,6 +129,6 @@ These are in the party's log as seen or measured, with nothing under them, and t
 
 ## What the Record Does Not Hold
 
-Whose word *Ossiri* is, and what it means. Their own word for their world. What they call the visitors. What they eat. How an Ossiri is born and raised, how long one lives and how a life ends. Anything of sex, kinship or a pronoun system of their own. Whether they keep a written record. Whether they build machines, and whether they travel beyond their world. No Ossiri serves with the Star Rangers, and the record knows of none who has left Lentane. Their polity, their devotions and what they wear. Whether they have ever been at war: the record assumes nothing. Whether the sentence was understood. Whether the Navigation Corps has accepted the survey lead's word for the party's standing, which was *invited*. Whether anyone has gone back. A silence about any of these is not a finding of none.
+Their own word for their world. What they call the visitors. What they eat. How an Ossiri is born and raised, how long one lives and how a life ends. Anything of sex, kinship or a pronoun system of their own. Whether they keep a written record. Whether they build machines, and whether they travel beyond their world. No Ossiri serves with the Star Rangers, and the record knows of none who has left Lentane. Their polity, their devotions and what they wear. Whether they have ever been at war: the record assumes nothing. Whether the sentence was understood. Whether the Navigation Corps has accepted the survey lead's word for the party's standing, which was *invited*. Whether anyone has gone back. A silence about any of these is not a finding of none.
 
 See also: [Lentane](/star-rangers/lore/planets/lentane/), [Cross-Biosphere Taxonomy: Frames and Lineages](/star-rangers/lore/cross-biosphere-taxonomy/), [Trígrian](/star-rangers/lore/planets/trigrian/), [Xenolinguistics](/star-rangers/glossary/xenolinguistics/), [Xenomusicology](/star-rangers/glossary/xenomusicology/), [Meridian Sapients](/star-rangers/lore/meridian-sapients/), [Habitable, for Whom](/star-rangers/lore/habitable-for-whom/).
