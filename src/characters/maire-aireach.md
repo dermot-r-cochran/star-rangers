@@ -6,7 +6,7 @@ species: Human
 role: "Keeper of the vigil, and glazier, at Teach na Faire"
 status: Active
 image: "maire-aireach.jpg"
-image_alt: "Máire Aireach, a sturdy, straight-backed woman in her eighties with soft white hair drawn back into a plait and dark brows, in a cream wool top and a slate-blue apron. She holds a blowing iron level in both hands, a tube of glass glowing orange at its end, and looks toward it with a slight smile. Behind her are a white furnace with one round bright opening and, on a bench, a row of five clear lamp glasses."
+image_alt: "Máire Aireach, an upright woman with soft white hair drawn back into a plait and dark brows, in a long slate-blue jacket over a cream high-necked top. She stands in a bare, pale, curved room with an open blue book in her hands, looking up from it with a slight smile toward a tall window, where early sun falls on a frosted green hillside."
 aliases: []
 tags: [human, quiet-houses, fellowship-of-light, overfold, vigil, glazier, civilian, season-18]
 description: "The glazier of Teach na Faire, a working house of the Fellowship of Light, who in 2836 UCSD had kept its night vigil for forty years beside her trade: she reads each night's line, initials it, and gives the book to the day."
