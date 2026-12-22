@@ -5,6 +5,8 @@ id: ailbhe
 species: Human
 role: "Binder at Teach na Faire; in the turn of its sitters since her first vigil, on the longest night of 2836"
 status: Active
+image: "ailbhe.jpg"
+image_alt: "Ailbhe, a freckled young woman of twenty-four with copper-brown hair pinned up, in a green wool top and a linen apron. She sits at an old wooden bench smiling at the needle in her fingers as she sews a stack of folded pages on an upright wooden sewing frame. One thick closed book with a ribbon lies on the shelf above the frame."
 aliases: []
 tags: [human, quiet-houses, fellowship-of-light, vigil, binder, civilian, season-18]
 description: "A binder at Teach na Faire, a working house of the Fellowship of Light, raised over a bakehouse a day down the road, two years at the bench in 2836 UCSD, who asked at midsummer of that year to sit her first vigil on the longest night, said at the house's table that the asking was hers, and sat it."
@@ -52,6 +54,6 @@ She does not write the four words of a quiet night until she has looked.
 
 ## What the Record Does Not Hold
 
-The record gives no family name for her, and does not name the town she is from. It does not say why she asked on the day she did, and she has said that she does not know. The page carries no portrait.
+The record gives no family name for her, and does not name the town she is from. It does not say why she asked on the day she did, and she has said that she does not know.
 
 See also: [Máire Aireach](/star-rangers/characters/maire-aireach/), [The Fellowship of Light](/star-rangers/lore/fellowship-of-light/), [Overfold](/star-rangers/glossary/overfold/).

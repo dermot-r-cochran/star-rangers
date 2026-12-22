@@ -5,6 +5,8 @@ id: greta-almgren
 species: Human
 role: "Hull fitter and keeper of the watch book, the Hesketh yards"
 status: Historical
+image: "greta-almgren.jpg"
+image_alt: "Greta Almgren, a woman of about sixty with straight grey-blonde hair to the jaw, in blue-grey overalls over a cream knitted top. She sits at a long pale table writing in a thick bound book by the light of one small dimmed lamp. Seven plain cloth-bound books are stacked beside her, and behind her a rounded doorway opens on a softly lit passage."
 tags: [fellowship-of-light, imperium, contemplative, vigil, history, human, author]
 description: "A hull fitter of the Hesketh yards who kept her house's watch book and, in 2634 UCSD, set down how a contemplative house of the Fellowship of Light kept its watch in a station galley through the Imperium's years."
 known_codex: [the-candleward-congregations]

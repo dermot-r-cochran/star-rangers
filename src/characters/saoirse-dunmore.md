@@ -5,6 +5,8 @@ id: saoirse-dunmore
 species: Human
 role: "Teacher of the survival course, Noondark; formerly of the Star Rangers"
 status: "Retired — out of Corps service"
+image: "saoirse-dunmore.jpg"
+image_alt: "Saoirse Dunmore, a woman of about seventy with freckled brown skin and curly grey hair tied back, in a thick ochre insulated suit. She sits cross-legged on frosty ground under a dark slate-blue sky with a few stars, smiling through a clear breathing mask joined by a hose to the pack on her back, one gloved hand held out low, palm down."
 aliases: []
 tags: [human, noondark, frontier, teacher, survival, star-rangers, retired, civilian]
 description: "A retired Star Ranger, thirty years in uniform and never once in a fight, who since 2817 UCSD has taught the survival course on the frontier moon Noondark: water, shelter, and how not to panic."
@@ -38,6 +40,6 @@ She does not pass a class until every person in it has checked another's mask wi
 
 ## What the Record Does Not Hold
 
-The Corps' rolls hold her corps and her last rank, and the Archive has not been given either. The record gives no birth year, and so does not say whether she left the Corps at the age when a full pension opens or earlier, by agreement. It gives no family and no world of birth. It does not say why she chose Noondark, or who taught the course before her. It does not say what she looks like, and the page carries no portrait until it does.
+The Corps' rolls hold her corps and her last rank, and the Archive has not been given either. The record gives no birth year, and so does not say whether she left the Corps at the age when a full pension opens or earlier, by agreement. It gives no family and no world of birth. It does not say why she chose Noondark, or who taught the course before her. It does not say what she looks like.
 
 See also: [Noondark](/star-rangers/lore/planets/noondark/), [The Star Rangers Academy](/star-rangers/lore/star-rangers-academy/), [Rank and the Chain of Command](/star-rangers/lore/star-rangers-command-hierarchy/).
