@@ -31,7 +31,17 @@ Told that their name was his whenever one came to mind, he answered, the same da
 - **Searched on the web,** one plain search: no people, place or fictional species of that name was found, only similar surnames.
 - **One echo, noted and not an objection:** *Barsoom*, Edgar Rice Burroughs's Mars, shares the first four letters.
 
-**Not said, so open:** whether it is their own word for themselves or one the visitors use, what it means, how it is said, the form for one person, and what their world is called.
+**What it means** (`origin: his`, the same day). Asked whose word it is and what it means, he answered:
+
+> Their own word for magical powerful ones.
+
+So it is their own word, and *magical* is their claim in their own voice, never the record's (*What already binds*, below).
+
+**The spelling is kept** (`origin: his`). He asked which starting letter would clash the least. Opus answered *N* (*Narsuni*) on clashes alone, and recommended keeping *B*, since the only mark against it is the faint *Barsoom* echo. He answered *"Keep Barsuni"*. Not taken: *Narsuni*, *Jarsuni*, *Zarsuni*.
+
+**Open: who the word covers.** (a) Recommended (`origin: recommendation`): it is their word for those who do the workings, and the visitors, asking who someone was, took it for the name of the whole people, an honest mistake for the record to correct later. (b) It is their word for all of them. This was put to him beside the spelling and he has not ruled on it.
+
+**Not said, so open:** how it is said, the form for one person, and what their world is called.
 
 ## What already binds (`origin: extension`)
 
@@ -57,7 +67,7 @@ No page was found that calls science an archetype. The search was by keyword ove
 
 ## Left open
 
-What their name means and whose word it is. Their body, world, ecology, mind and language, which are Fable's design. Who found them, when, and by what route. Whether they join the Community. Whether any season meets them. The thread `fifth-millennium` stays reserved and unregistered.
+Who their name covers. Their body, world, ecology, mind and language, which are Fable's design. Who found them, when, and by what route. Whether they join the Community. Whether any season meets them. The thread `fifth-millennium` stays reserved and unregistered.
 
 ## Who wrote it
 
