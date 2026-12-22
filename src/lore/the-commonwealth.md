@@ -9,7 +9,7 @@ known: specialist
 known_note: "Known to its member communities and to New London, which hosts it; the record does not show it known beyond them."
 era: historical
 image: "the-commonwealth.jpg"
-image_alt: "A small meeting room in an orbital habitat with a long plain table and chairs, three cups at one end, bare walls, and a wide window onto the habitat's interior curve of terraces, water and trees far below"
+image_alt: "A light, bare meeting room in an orbital habitat: a long pale wooden table with rounded ends between two long green benches, four plain cups left at the near end, and a wide window with rounded corners onto terraces, trees, low houses and a river, the land rising on both sides toward a bright sky"
 ---
 
 The association outlived the country it was named for, the throne it was founded under, and most of the coastline its members came from. It has never seriously considered changing the name.

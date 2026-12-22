@@ -13,7 +13,7 @@ permalink: /seasons/s00/e02/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with tiers of pale upholstered seats facing a long pale table that holds a shut bound book, a glass and a carafe of water, a long thick window onto red Martian ground under a dusty sky, and a pale rectangle with bolt holes on the wall where something has been taken down" />
+<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with three curved tiers of blue-cushioned benches facing a pale oval table that holds a shut grey case and a glass of water, a paler round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
 <h1 class="page-title">Founding Era · Episode 2</h1>
 <p class="page-intro">
   Solar Command, Mars, 2715-2719 UCSD. A hearing convened to ask whether the Military Space Command can still answer for the conditions it governs, scheduled for three weeks, runs six months — and produces, alongside six years of unresolved findings, one honestly volunteered sentence that outruns all of them.
