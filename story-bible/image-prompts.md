@@ -7576,7 +7576,7 @@ Drawn, not generated. Governments, offices and agencies family (`images.md` § 1
 
 ## 22 December 2026 — Season 21, Episodes 5 and 6, and three portraits: two rounds each (Opus)
 
-The prompts are in `images.md`, sections 134 and 135: `s21e05c01`, `s21e06c01`, `vesna-vantry`, `calla-brede` and `maire-aireach`. Tool: `gemini-3.1-flash-image` at 2K, 16:9. Round 1 was two takes each from those prompts, with the references named there. Round 2 was one edit each, two takes, through `scripts/image-edit.js`: twenty frames in all, every one tagged `generated`, since no frame of his is in any. **Nothing is filed.** The takes wait for Dermot's pick in the working folder's `_portrait-picks/2026-12-22-image-queue/`, and the verdicts are under each entry.
+The prompts are in `images.md`, sections 134 and 135: `s21e05c01`, `s21e06c01`, `vesna-vantry`, `calla-brede` and `maire-aireach`. Tool: `gemini-3.1-flash-image` at 2K, 16:9. Round 1 was two takes each from those prompts, with the references named there. Round 2 was one edit each, two takes, through `scripts/image-edit.js`: twenty frames in all, every one tagged `generated`, since no frame of his is in any. Dermot's picks, the first four, were filed the same day. Aireach had a third round, recorded at the end of this section, and waits for his pick. The verdicts are under each entry.
 
 ### s21e05c01.jpg — edit paragraph as run (from round 1, take 2)
 
@@ -7609,3 +7609,11 @@ Edit this photograph. Keep the woman's pose, her hair and plait, her dark eyebro
 ```
 
 **What it taught.** *Folding seats* and *a field shelter* bring back a trestle table, metal chairs and a tent with a zip, whatever the negatives say; an edit that names the shape of each seat replaces them. *A stack of leaves* comes back as a notebook until the binding is refused. A group moved by an edit must be counted afterwards: one of two takes added a fifth person.
+
+### maire-aireach.jpg — round 3, edit paragraph as run (from round 2, take 1; waiting for the pick)
+
+```
+Edit this photograph. Keep the woman's pose, her white hair and plait, her dark eyebrows, her arched nose, the colours of her clothes, the iron, the bench with the lamp glasses, the window, the furnace, the oven door, the light, the framing and the film grain. Make three changes. First, her build: she is the same woman in her eighties with a bigger, more solid frame and good flesh on it. Her face is clearly broader and fuller, with rounded cheeks that carry no hollow and no shadow under the cheekbone, a strong wide jaw, a sturdy neck with no cords showing, broad shoulders, a deep chest and thick, strong, rounded forearms. Her skin has warm, healthy colour and fine lines. She looks well, vigorous and content, the mouth close to a smile. Her eyes are on the glass at the end of the iron. Second, the glass at the end of the iron is hot from end to end: the same slender hollow tube, glowing soft amber-orange along its whole length, brightest at the far end, with no clear cold part and no crack. Third, the wall at the left, under the window and behind the bench, is even, clean, freshly limewashed white with no marks, patches or grey stains. Nothing else is added: no flames, no text, no other person.
+```
+
+The second take was fresh, from the prompt in `images.md` with her build rewritten (*a big-framed, solidly built, well-fed woman … her face is broad and full, with rounded cheeks, a strong wide jaw*) and *long face* and *high forehead* taken out. It failed on soot, a hinged iron door and a stained apron. **What it taught:** negatives such as *not gaunt* do not outweigh a feature the prompt asks for. *A long face* on an old woman comes back lean; say the build that is wanted.
