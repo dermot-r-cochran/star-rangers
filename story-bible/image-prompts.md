@@ -7808,6 +7808,36 @@ Edit this photograph. Change one thing only: every book spine on every shelf is 
 
 **What it taught.** Naming the head as unchanged, with *only her skin is healthier*, holds a likeness while the clothes, the room and the light are all replaced: five of the eight landed in one round. *A turf roof and a rounded wall* draws an Iron Age roundhouse unless the wall is *smooth, pale, seamless* and the roof edge *thin and crisp*. *Racing kayaks the length of a bus* draws a harbour craft that belongs to no year of ours, which section 139's whale-backed hulls did not. *Coat with a soft collar* draws a raincoat; a funnel neck and one diagonal seam do not.
 
+## 22 December 2026 — Four first portraits: two rounds each (Opus)
+
+The round 1 prompts, picks and flaws are in `images.md`, section 141. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; sixteen frames, all tagged `generated`. Filed on Dermot's *"File all four"*: 30A to 33A.
+
+### kirsi-lund.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Change these things only. First, the people walking behind her: they are four separate people, a woman in a long clear-yellow coat, a man in a sea-blue tunic, and a couple in soft white and coral, each going a different way, all well apart and softly out of focus; no brown, no grey, no matching clothes. Second, the small round ceiling lamp and the wooden stake tied to the tree are gone. Third, her expression: one corner of her mouth has begun to lift, as at a question she likes. Fourth, her forefinger is slipped between the pages of the slim grey document near the back, keeping her place. Her face, hair, dark navy jacket and the plain grey cover, the rose-coloured walls, the trees, the vault and the light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+```
+
+### lukas-akande.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Change three things only. First, his eyes: he looks straight down at the grey sealed source under his hand, his lids lowered to it, exact and unhurried, his brow smooth. Second, the metal plate on the jacket is half its present size, a plain matte square with no screws, rivets or frame, with six short raised bars in two columns of three, in the same muted colour as now. Third, the open log's pages are completely blank and plain. His face, beard, hair, hands, dark slate-grey jacket, the three grey sealed sources, the bench, the shelter and the light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+```
+
+### signe-tamura.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Change three things only. First, the slate on the desk: it is a plain dark matte sheet covered with row upon row of small, separate, slightly uneven, upright pale strokes made by hand, like a tally scratched in chalk, nothing joined up, no maze, no circuit pattern, no boxes. Second, the metal plate on the jacket is half its present size, a plain matte square with no screws, rivets or frame, with six short raised bars in two columns of three, in the same muted colour as now. Third, the loose pale card at the lower left edge is gone. Her face, her listening look, her hair, the small shell at her ear, her hands, the pen, the olive jacket, the alcove, the port and the light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+```
+
+### osbern-kell.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Change two things only. First, his expression: the frown is gone; his brow is open and smooth, his eyes are wide, bright and warm, and he is saying a line he has loved for fifty years, his lips parted mid-word, with the start of a smile at the corners of his eyes. Second, his russet coat is perfectly plain at the front, closed with no buttons and no buttonholes at all, and it fits him well. His features, his white hair, his age, his raised hand with thumb and fingers touching, the green cloak and its cloth tie, the steps, the walls, the headland, the sea, the far island, the sky and the light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+```
+
+**What it taught.** *Plain clear colours* for people in the background draws matching brown; naming a colour and a garment for each does not. *Six short bars in two rows of three* came out right in three takes of four, so count them each time. An edit that asks for *the same muted colour as now* can still grey it.
+
 ## 22 December 2026 — Lentane and the Ossiri, candidates for two draft pages (Opus) — NOT PICKED
 
 For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 142. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. No verdict of Dermot's is logged, because the frames have not been seen.

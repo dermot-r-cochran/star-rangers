@@ -5,6 +5,8 @@ id: lukas-akande
 species: Human
 role: "Principal, general operations — the general operations department of the seventh Counterpane revisit"
 status: Active
+image: "lukas-akande.jpg"
+image_alt: "Lukas Akande, a man in his forties with deep brown skin, close-cropped hair greying at the temples and a short beard, in a dark slate-grey jacket with a small square badge of six bars. He leans at a pale curved bench, one finger under a line of an open book with blank pages, looking down at a smooth grey egg-shaped object held in his other hand. Two more stand along the bench."
 aliases: []
 tags: [human, star-rangers, general-operations, principal, counterpane, season-3]
 description: "A Principal of nineteen years on the Corps' lists, one of the fourteen names on the roster of the seventh Counterpane revisit, who lost four minutes of a custody watch in rehearsal and wrote them down."

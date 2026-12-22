@@ -5,6 +5,8 @@ id: kirsi-lund
 species: Human
 role: Officer cadet, Solar Command officer track, Solar System Defence Command (2723 UCSD)
 status: Historical
+image: "kirsi-lund.jpg"
+image_alt: "Kirsi Lund, a woman of about twenty with straight ash-blonde hair cut to the jaw, in a plain dark navy jacket with a high collar. She walks through a pale, rose-walled underground street on Mars, holding a slim grey document against her chest and looking aside with a slight, thoughtful smile. Behind her are green trees in a long raised bed and four people in yellow, blue, white and coral."
 aliases:
   - "Cadet Lund"
 tags: [ssdc, mars, sol-system, solar-command, founding, history, human]

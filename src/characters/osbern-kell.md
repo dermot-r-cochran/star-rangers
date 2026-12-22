@@ -5,6 +5,8 @@ id: osbern-kell
 species: Human
 role: "Reciter of the court's chronicle, Kalenjar, Ostrel — Kingdom of the Five Islands"
 status: Active
+image: "osbern-kell.jpg"
+image_alt: "Osbern Kell, a lean man in his seventies with short white hair and a weathered, ruddy face, in a plain russet coat and a dark green cloak blown back by the wind. He stands at the top of a long stone stair above the sea, speaking, his face bright and one hand raised with thumb and fingertips together. Behind him the steps run down a green headland, and a blue island lies across the water."
 aliases: []
 tags: [human, five-islands, reciters, kalenjar, ostrel, young-adult]
 description: "A reciter of the court's chronicle, seventy-three, living at Kalenjar on Ostrel, who took the line given in Pellam's time from the girl who carried it, and climbed the Abbey's steps to have it looked for."

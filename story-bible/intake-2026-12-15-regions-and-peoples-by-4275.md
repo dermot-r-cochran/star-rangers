@@ -48,6 +48,8 @@ On 14 December 2026 he ruled their arrival *undated within the Fifth Millennium*
 
 ## Left open, on purpose
 
+*One of the four, the Barsuni, was given a premise and a name on 22 December 2026 (`intake-2026-12-22-fifth-millennium-workings-people.md`), so three are open.*
+
 The other four peoples, the dozen regions, their names, who found them and when, and whether any of the peoples joins the Community. Each is design, and waits for a chapter that needs it.
 
 ## Who wrote it
