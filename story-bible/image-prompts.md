@@ -7759,3 +7759,27 @@ Edit this photograph. Change only her clothes. The wrap-over blue garment with i
 - **Source:** `story-bible/design-2026-12-22-cerebraun-high-captain.md`; `images.md` § 138
 - **Run:** fifteen takes in four rounds. Words alone drew faces, an elephant and hands; the first blockout a collapsed headless person; the second, with curved limbs, held. Round 4, take 2 recommended.
 - **Prompt / recipe:** both instructions of record are in `images.md` § 138; not duplicated here.
+
+## 22 December 2026 — Four more dated portraits remade (Opus)
+
+The round 1 prompts, picks and flaws are in `images.md`, section 139. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; fourteen frames, all tagged `generated`. Filed on Dermot's *"File all four"*: 18A, 19A, 20A and 21A.
+
+### wren-pellam.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Change three things only. First, her hands: no finger touches the thumb any more; both her arms are lowered and her two hands are loosely folded together in front of her waist, relaxed, empty. Second, her skin: smoother and healthier, with fresh even colour and a slightly fuller cheek, no hollow under the cheekbone, no hard crease beside the mouth; a healthy woman of thirty-five with bright eyes. Third, a little more soft light falls on her face from the far end of the hall. Her features, her braided hair, the angle of her head, her parted lips, the dress and the ancient stone hall stay exactly as they are. Photographed, not rendered: true skin texture, a few loose hairs, a little grain, natural colour. No text, letters, numerals or scribble anywhere, no screens, no glowing lines, no make-up, no jewellery, not airbrushed, not gaunt, not tired, no other person.
+```
+
+### meret-kolhaas.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Change four things only. First, her clothes: the grey collar at her throat is gone; she wears the same sharply cut petrol-blue jacket, but it now has a soft open V-shaped neckline with no lapels, over a plain fine top of soft warm coral-red with a simple round neck that leaves her throat bare. Second, her face: the same woman, with fresh, healthy, even colour, slightly fuller cheeks, and a small, dry, satisfied half-smile. Third, the sheet of paper is completely blank and plain, with no lines, no boxes and no marks at all. Fourth, the boats are gone from the window: on the grey rainy water beyond the glass lie only two large, smooth, featureless, pale grey rounded hulls, low in the water like the backs of whales, without windows, decks, cabins, rails, masts or fins, beside a smooth pale curved breakwater. Everything else, the curved room, the windows with the rain, the table, her hair, her hands, her pose and the light, stays exactly as it is. Photographed, not rendered: true skin texture, a few loose hairs, a little grain, natural colour. No text, letters, numerals or scribble anywhere, no screens, no glowing lines, no make-up, no jewellery, not airbrushed, not gaunt, not tired, no other person.
+```
+
+### winifred-adebayo.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Keep the woman exactly: the same face, smile, hair, pose, hands, sheet of paper, green top and charcoal jacket, and the same size and place in the frame. Change the light and the room. The light: soft bright daylight now falls full on her face from the front left, so her warm brown skin glows and her eyes, cheek and smile are clearly seen; no shadow over her face. The room: all the furniture, the carpet and the panelled walls are removed. The walls are now smooth, seamless and warm white, curving without a corner into the ceiling and the floor; the window opening is cut straight into that smooth wall, with no frame around it. In place of the wooden table is one thin, pale, curved slab with a rounded end, on a single smooth pedestal, bare except for two more plain cream sheets; in place of the chairs are two slender, one-piece, moulded shell chairs of pale wood with no upholstery. The floor is smooth and pale. The view of the inside of the habitat's ring, with its houses, gardens and channel, stays, a little clearer and greener. She wears no earrings. Photographed, not rendered: true skin texture, a few loose hairs, a little grain, natural colour. No text, letters, numerals or scribble anywhere, no screens, no glowing lines, no make-up, no jewellery, not airbrushed, not gaunt, not tired, no other person.
+```
+
+**What it taught.** *A thumb touching a fingertip* draws the *OK* sign. A pale high collar under a dark collarless jacket draws a priest. *Sleek courier craft* draws a present-day yacht, and *smooth, featureless, like the backs of whales* draws something close to whales: a harbour craft of the century still wants its own wording. A new photograph asked for from a reference keeps the reference's room unless the room is removed in an edit of its own.
