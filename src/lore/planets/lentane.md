@@ -11,6 +11,8 @@ known_note: "The mapping pass's page of 2841 UCSD and the contact party's file o
 era: recent
 galaxy: "Milky Way"
 locationType: "Planet"
+image: "planets/lentane.jpg"
+image_alt: "The edge of a stand of very tall, bare, slender grey-brown stems on open grey rock, with the sun low. Each stem carries one stiff, upright, dark bronze-brown crown, a few of them greyer, and the crowns meet in a nearly level roof. A few thin young stems stand apart at the right, and beyond them a line of poles and cord, tiny beside the stems, runs across the rock."
 ---
 
 *This page follows from [Season 21](/star-rangers/seasons/s21/). You may prefer to read that first.*

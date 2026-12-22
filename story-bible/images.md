@@ -17213,13 +17213,15 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
   - **Generated and filed 22 December 2026** as **33A**.
   - **Alt, as filed:** *Osbern Kell, a lean man in his seventies with short white hair and a weathered, ruddy face, in a plain russet coat and a dark green cloak blown back by the wind. He stands at the top of a long stone stair above the sea, speaking, his face bright and one hand raised with thumb and fingertips together. Behind him the steps run down a green headland, and a blue island lies across the water.*
 
-### 142. Candidates for two draft pages — *Lentane* and *The Ossiri* (generated 22 December 2026, Opus, desktop; NOT PICKED)
+### 142. Pictures for two draft pages — *Lentane* (PICKED and filed 22 December 2026) and *The Ossiri* (NOT PICKED) (Opus, desktop)
 
-**Why.** Both pages are drafts in PR 3009 with no picture. Dermot said *"All as recommended"* (22 December 2026) to making the pictures, with nothing published until they had been seen. Nothing below is filed: no page carries an `image:` line and nothing is under `src/images/`. The candidates and sheets are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-22-lentane-ossiri\`. Every round and prompt is in `image-prompts.md`, 22 December 2026.
+**Why.** Both pages are drafts in PR 3009 with no picture. Dermot said *"All as recommended"* (22 December 2026) to making the pictures, with nothing published until they had been seen. Lentane A was then picked and is on its draft page; nothing of the Ossiri is filed, and that page has no `image:` line. The candidates and sheets are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-22-lentane-ossiri\`. Every round and prompt is in `image-prompts.md`, 22 December 2026.
 
 #### Lentane: the edge of a stand
 
-- **State:** three candidates, A to C. **None passes every rung.** A is the nearest.
+- **State: A PICKED by Dermot on 22 December 2026**, verbatim *"Yes, do both"*, to *"Shall I put Lentane A on its draft page and run one more round of four for the Ossiri from a corrected 3D model, with nothing published?"* B and C were passed over. Filed as `src/images/lore/planets/lentane.jpg` (1600 px, finish strength 1, tagged `composite-ai`).
+- **What the pick settles.** The stiff, upright shape of the crown, the grey-brown stems and the dark bronze-brown crowns, as the picture shows them. No page states any of the three in words, and the page's text was not changed.
+- **Flaw passed and named:** the crowns are so even that they look a little like brooms.
 - **Tool:** `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`. The first rounds took a person-free crop of the filed S21E03 chapter picture as the reference for the rock and the light.
 - **A** is round 4, take 3, an edit of round 2, take 2, with the line of poles then drawn in by script (tagged `composite-ai`). Its last prompt:
 
@@ -17233,15 +17235,15 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
 >
 > A real photograph through a long lens, everything sharp, thin clear air, natural full colour, fine grain. Nobody and no creature anywhere, no lettering. No grass, palms, pines, bamboo, papyrus, mushrooms, brooms, brushes or baskets; not a render, a model or a miniature.
 
-- **The line in A.** The generator drew the poles about twice too large in every round and did not shrink them when asked. They were removed, and drawn again at 23 pixels to the metre, taking the tallest stems as 50 m and a pole as 3.3 m.
+- **The line in A.** The generator drew the poles about twice too large in every round and did not shrink them when asked. They were removed, and drawn again at 23 pixels to the metre, taking the tallest stems as 50 m and a pole as 3.3 m. `scripts/lentane-poles.py` draws them, and redraws A exactly from the take; the take itself is on the desktop, in the picks folder, at `work\lentane-r4\v3.jpg`.
 - **Canon the picture asserts:** unbranched stems with one crown each, the crowns closing into a roof, young slender stems at the edge, bare open rock, thin clear air, and a line of poles and cord that begins at the stand (S21E03C01).
-- **Proposed, and nowhere on a page:** the shape of the crown (stiff blades in an upright funnel) and every colour in it (grey-brown stems, dark bronze-brown crowns with a dull wine tint). Sections 130 and 131 give the stems no colour.
+- **Nowhere on a page in words:** the shape of the crown (stiff blades in an upright funnel) and every colour in it (grey-brown stems, dark bronze-brown crowns). Sections 130 and 131 give the stems no colour.
 - **Flaws named:** A's crowns are too regular and look made, like brooms or brushes (rung 1), with a knob where each joins its stem. The poles, drawn by script, read as a fence. B's crowns look grown but droop like palms or papyrus (rung 1), and its poles are too large (rung 4). C's crowns read as pines or pompoms (rung 1), its poles are too large, and it has grass at the foot and a second wood on the horizon.
-- **Proposed alt for A:** *The edge of a stand of very tall, bare, slender stems on open grey rock at low sun. Each stem carries one stiff, upright, dark brown crown, and the crowns meet in a nearly level roof. A few thin young stems stand apart at the right, and beyond them a line of poles and cord, tiny beside the stems, runs across the rock.*
+- **Alt, as filed:** *The edge of a stand of very tall, bare, slender grey-brown stems on open grey rock, with the sun low. Each stem carries one stiff, upright, dark bronze-brown crown, a few of them greyer, and the crowns meet in a nearly level roof. A few thin young stems stand apart at the right, and beyond them a line of poles and cord, tiny beside the stems, runs across the rock.*
 
 #### The Ossiri: one of them at the line
 
-- **State:** four candidates, A to D. **None passes every rung.** A and B are near misses at rung 2 (a sleeping face); C and D fail outright. The body held; the finish of the front failed. Plan B's body, with the prow kept.
+- **State:** eight candidates over two sheets, A to D and then E to H (below). **None is picked and none passes every rung.** A and B are near misses at rung 2 (a sleeping face); C and D fail outright. The body held; the finish of the front failed. Plan B's body, with the prow kept.
 - **Tool:** Blender 5.2 (`scripts/blockouts/ossiri-pole.py`, `az=29 frame=2.15 cz=1.97`), then `gemini-3.1-flash-image` as above. The round 1 prompt is the body's prompt of record; A is two edits on from it (rounds 2 and 3), B likewise.
 - **Round 1, from the blockout:**
 
@@ -17267,3 +17269,16 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
 - **Proposed alt for A:** *One of the Ossiri at work in full daylight, held to a tall wooden pole by a single turn of the long, thick hind part of the body. The body is level and plum-brown, with a short nap, a blunt front and one eye closed to an upright line. One of its two long limbs grips the pole and the other draws a stay cord, over bare grey rock, with a low, level grey-brown band far behind.*
 - **The round 5 study's faults:** the coil is mended (one clear turn), the seal reading is gone, and the coat is even in A and C, with faint stripes left in B. The gaze is only partly mended: the front bends toward the cord, but the eye is closed, so the work alone carries the attention.
 - **What it taught.** The blockout held the body in all sixteen frames, so what failed was the finish, not the design. Asking for *a low ledge of brow, plain and straight* draws a visor, and asking for an eye with *no lid* opens it. If none is picked, the next step is to model the brow and a flush eye slit in the blockout, not another edit.
+
+##### E to H: one more round, from a corrected model (22 December 2026; NOT PICKED, all four fail)
+
+Dermot's *"Yes, do both"*, quoted above, allowed one round of four and no more. The sheet is `ossiri-sheet-2.jpg`, with A first for comparison. Prompts: `image-prompts.md`, 22 December 2026, the round from `ossiri-line.py`.
+
+- **The model** (`scripts/blockouts/ossiri-line.py`): the body level along the cord, one limb reaching ahead of the front and one braced back to the pole; the eye a flat slit laid on the surface; the brow a low rise with no edge; the clasps open and flat; the stand built of stems and crowns. The front turns 20 degrees away from the lens. Measured as built: fore-body 0.91 m, limbs 1.17 and 1.04 m, line 1.41 m, a little over the 1.35 m the design allows. The bare render named no animal and showed no face.
+- **E: fails rung 2.** The best surface of the four, real hide with a short nap. The generator made the reaching limb a muscled human shoulder, elbow and forearm, so the frame reads as a person with a blank head. The free end of the line looks scabbed.
+- **F: fails rung 2.** The pads became hands with wrists and folds, as if gloved, and the hide reads as a wetsuit (also rung 3).
+- **G and H: fail rung 3.** Foam or felt models, with a slot for an eye. They do show the pole's foot and the stays' stones.
+- **In all four** the stand is too near and too regular, a paling fence or a barcode.
+- **What was mended:** the sleeping face, the fists on the cord, the monkey's outline, the colour (a quiet brown close to the pole's) and the sky, apart from a faint dot texture in F.
+- **What it taught.** The first model's hanging limbs drew a monkey, and this one's reaching limb drew a man. Two jointless limbs with digits, on a body with a blank front, are finished as arms whichever way they lie. A stand drawn stem by stem at true height comes forward; the plain band of the first model stayed back.
+- **The next option,** which is Dermot's and has not been started: an artist's impression (*When a photograph keeps failing*).

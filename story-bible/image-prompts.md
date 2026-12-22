@@ -7838,9 +7838,9 @@ Edit this photograph. Change two things only. First, his expression: the frown i
 
 **What it taught.** *Plain clear colours* for people in the background draws matching brown; naming a colour and a garment for each does not. *Six short bars in two rows of three* came out right in three takes of four, so count them each time. An edit that asks for *the same muted colour as now* can still grey it.
 
-## 22 December 2026 — Lentane and the Ossiri, candidates for two draft pages (Opus) — NOT PICKED
+## 22 December 2026 — Lentane and the Ossiri, for two draft pages (Opus) — Lentane A PICKED, the Ossiri NOT PICKED
 
-For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 142. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. No verdict of Dermot's is logged, because the frames have not been seen.
+For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 142. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. Dermot then saw both sheets and picked Lentane A, verbatim *"Yes, do both"*, to *"Shall I put Lentane A on its draft page and run one more round of four for the Ossiri from a corrected 3D model, with nothing published?"* Lentane B and C were passed over.
 
 ### Lentane, round 1, prompt a
 
@@ -7930,7 +7930,7 @@ A real photograph through a long lens, everything sharp, thin clear air, natural
 
 ### Lentane, extra round 2 (edit)
 
-Input: round 2a, take 2. 4 takes, much alike: still regular, still a knob at the join. Take 3 has the most sky between its stems and, with the poles drawn in by script, is candidate **A**.
+Input: round 2a, take 2. 4 takes, much alike: still regular, still a knob at the join. Take 3 has the most sky between its stems and, with the poles drawn in by script, is candidate **A**, PICKED and filed as `src/images/lore/planets/lentane.jpg`. The poles: `scripts/lentane-poles.py`.
 
 ```
 Edit this photograph. Keep the camera, the sky, the light, the grey rock with its cracks and all the bare stems in their places. Change three things only.
@@ -8063,3 +8063,49 @@ A real photograph through a long lens, natural full colour, normal exposure, fin
 ```
 
 **What it taught.** *Crown* draws a tree's head whatever follows it, and naming the plants to avoid did not stop them; an edit toward upright blades did, at the price of looking made. The generator will not hold a small thing small beside a large one: the poles, which should stand at about a fifteenth of the stems, came back at a sixth or more, so scale is better drawn in by script. A blockout with the two limbs doing different jobs held the count, the turn and the gap in all sixteen frames. A background can be replaced alone, with the body kept. A brow cannot be corrected in words: it became a visor in four takes of four.
+
+## 22 December 2026 — The Ossiri, one more round from a corrected model (Opus) — NOT PICKED
+
+Four frames, two prompts with two takes each, at Dermot's *"Yes, do both"*. Tool: Blender 5.2 (`scripts/blockouts/ossiri-line.py`), then `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; none refused, all tagged `generated`. All four fail; the verdicts are in `images.md`, section 142, *E to H*.
+
+### The Ossiri, corrected model, prompt a (close)
+
+Input: blockout render, `frame=1.85 cz=1.98 cx=-0.80`. Take 1 is candidate **E** (a human shoulder and arms). Take 2 is candidate **F** (gloved hands, a wetsuit).
+
+```
+Make the attached grey blockout into a real photograph taken inside the world by a 29th-century camera, available light, 16:9, through a long lens from thirty metres away. Keep every shape, its place, its proportion and its outline exactly, and the camera: one deep trunk lying level, its blunt front end at the left; one limb reaching far ahead of the front along the cord, and one braced back and down to the pole; and behind the trunk, with no break, the single thick line of the body running level to the pole, turning once round it, and ending in one short blunt free end. There are two limbs and no more. Add nothing to the body and take nothing away. The only things to supply are living hide, light, the rock, the sky and the surface of the pole and cords.
+
+What it is: one grown person of a non-human people, at work in the open. They are a person and not an animal. They are going over a line of set poles and cord that their people built, checking it by touch: one limb is braced against the pole, and the other is reached far out ahead along the cord, its flat pad laid on it, feeling along it a hand's length at a time. All of their attention is on that cord: the front of the body is held low and still over it.
+
+THE FRONT of the trunk stays exactly as it is in the blockout: a broad, blunt, smooth, rounded end with no neck behind it. It is plain hide with the same short nap as the back, and the only thing on it is one small, thin, straight, upright dark line, in the place where the blockout has it and no larger. That line is flat in the surface, like a short slit cut in cloth. There is nothing round it: no swelling, no socket, no eyelid, no fold, no wrinkle, no lash, no eyeball, no shine. Above it the body rises very slightly and smoothly; there is no ledge, no ridge, no peak and no eyebrow. No mouth, no mouth line, no nose, no nostril, no chin, no cheek, no ear, no whisker. It is not a head and not a face.
+
+THE LIMBS are thick where they leave the body and taper smoothly, in one long curve, with no elbow and no wrist, and flow without a joint into a flat pad. The pad on the left lies flat along the top of the cord, seen from its edge, and is one long blunt tapering blade there: no separate fingers can be seen in it. The pad on the right lies flat against the pole, and from it three long, thick, blunt digits, all alike and well apart, one above another, go round the pole side by side like three bands. No thumb, no fist, no knuckles, no nails, no claws, no human hand.
+
+THE HIDE: living skin over a heavy working body, covered everywhere, front, limbs, pads and line alike, in a short, dry, dense, even, matte nap a few millimetres long that lies flat, with fine creases where the body bends and long flat muscle just showing under it. The colour is a dark, dull, quiet brown with a little grey in it, very close to the colour of the weathered pole and only a little darker, so that the eye takes a moment to part the two. One even colour over the whole body: no plum, no red, no orange, no stripes, no bands, no blotches, no spots, no pale belly, no bare skin.
+
+THE PLACE: the pole is a plain bare grey-brown natural stem, unbranched, as thick as a forearm, dry and weathered. The cords are plain twisted fibre, pale brown and taut. The ground is wide, bare, level, pale grey rock in worn slabs with shallow cracks, quite empty. On the horizon, kilometres away, stands the edge of a stand of very tall, slender, bare stems with small dark crowns that meet in one level roof. It keeps the height it has in the blockout, and it is pale, soft and low in contrast with distance: grey-brown, finely lined from top to bottom, a growing thing and not a wall or a fence, and no single stem stands out. No grass, no bushes, no yellow or green anywhere. Above it a high, even, clean, pale sky with no pattern, dots or lines in it. It is the middle of a clear day in thin, dry air: plain full daylight from high up and a little behind the body, so that the side toward us is in soft open shade with a thin line of light along the level back. Natural full colour, normal exposure, fine natural grain, a real long lens, the body, the pole and the cord all sharp.
+
+Nobody and nothing else in frame, no other creature, no text, letters or numerals, no metal fittings, no lamps, no sun or moon. It must not become a monkey, ape, sloth, lemur, cat, panther, seal, whale, otter, lizard, chameleon, frog, salamander, snake or elephant, and not a person in a costume. No hind legs, feet, flippers, fins or wings. No render, CGI, 3D model, clay, rubber, plastic, plush, velvet, felt, fabric, puppet or toy.
+```
+
+### The Ossiri, corrected model, prompt b (wide)
+
+Input: blockout render, `frame=2.9 cz=1.34 cx=-1.0`. Take 1 is candidate **G** and take 2 candidate **H** (both foam models).
+
+```
+Make the attached grey blockout into a real photograph taken inside the world by a 29th-century camera, available light, 16:9, through a long lens from thirty metres away. Keep every shape, its place, its proportion and its outline exactly, and the camera: two tall poles with a cord between them, and high on the right-hand pole one deep trunk lying level, its blunt front end at the left; one limb reaching far ahead of the front along the cord, and one braced back and down to the pole; and behind the trunk, with no break, the single thick line of the body running level to the pole, turning once round it, and ending in one short blunt free end. There are two limbs and no more. Add nothing to the body and take nothing away. The only things to supply are living hide, light, the rock, the sky and the surface of the poles, cords and stones.
+
+What it is: one grown person of a non-human people, at work in the open. They are a person and not an animal. They are going over a line of set poles and cord that their people built, checking it by touch: one limb is braced against the pole, and the other is reached far out ahead along the cord, its flat pad laid on it, feeling along it a hand's length at a time. All of their attention is on that cord: the front of the body is held low and still over it.
+
+THE FRONT of the trunk stays exactly as it is in the blockout: a broad, blunt, smooth, rounded end with no neck behind it. It is plain hide with the same short nap as the back, and the only thing on it is one small, thin, straight, upright dark line, in the place where the blockout has it and no larger. That line is flat in the surface, like a short slit cut in cloth. There is nothing round it: no swelling, no socket, no eyelid, no fold, no wrinkle, no lash, no eyeball, no shine. Above it the body rises very slightly and smoothly; there is no ledge, no ridge, no peak and no eyebrow. No mouth, no mouth line, no nose, no nostril, no chin, no cheek, no ear, no whisker. It is not a head and not a face.
+
+THE LIMBS are thick where they leave the body and taper smoothly, in one long curve, with no elbow and no wrist, and flow without a joint into a flat pad. The pad on the left lies flat along the top of the cord, seen from its edge, and is one long blunt tapering blade there: no separate fingers can be seen in it. The pad on the right lies flat against the pole, and from it three long, thick, blunt digits, all alike and well apart, one above another, go round the pole side by side like three bands. No thumb, no fist, no knuckles, no nails, no claws, no human hand.
+
+THE HIDE: living skin over a heavy working body, covered everywhere, front, limbs, pads and line alike, in a short, dry, dense, even, matte nap a few millimetres long that lies flat, with fine creases where the body bends and long flat muscle just showing under it. The colour is a dark, dull, quiet brown with a little grey in it, very close to the colour of the weathered pole and only a little darker, so that the eye takes a moment to part the two. One even colour over the whole body: no plum, no red, no orange, no stripes, no bands, no blotches, no spots, no pale belly, no bare skin.
+
+THE PLACE: the poles are plain bare grey-brown natural stems, unbranched, as thick as a forearm and twice the height of a person, dry and weathered, each standing in a crack of the rock. From each, plain taut cords of pale brown twisted fibre run down to flat, rough, natural grey stones laid on the rock. The ground is wide, bare, level, pale grey rock in worn slabs with shallow cracks, quite empty. On the horizon, kilometres away, stands the edge of a stand of very tall, slender, bare stems with small dark crowns that meet in one level roof. It keeps the height it has in the blockout, and it is pale, soft and low in contrast with distance: grey-brown, finely lined from top to bottom, a growing thing and not a wall or a fence, and no single stem stands out. No grass, no bushes, no yellow or green anywhere. Above it a high, even, clean, pale sky with no pattern, dots or lines in it. It is the middle of a clear day in thin, dry air: plain full daylight from high up and a little behind the body, so that the side toward us is in soft open shade with a thin line of light along the level back. Natural full colour, normal exposure, fine natural grain, a real long lens, the body, the pole and the cord all sharp.
+
+Nobody and nothing else in frame, no other creature, no text, letters or numerals, no metal fittings, no lamps, no sun or moon. It must not become a monkey, ape, sloth, lemur, cat, panther, seal, whale, otter, lizard, chameleon, frog, salamander, snake or elephant, and not a person in a costume. No hind legs, feet, flippers, fins or wings. No render, CGI, 3D model, clay, rubber, plastic, plush, velvet, felt, fabric, puppet or toy.
+```
+
+**What it taught.** *Long flat muscle just showing under it*, on a limb that reaches forward, draws a man's arm. *No elbow and no wrist* did not hold in the close framing. A small figure in a wide frame keeps the shape of the model and its surface too, and so stays a model.
