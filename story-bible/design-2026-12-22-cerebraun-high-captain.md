@@ -16,17 +16,19 @@
 
 **Choice 1.1. Who rendered the name.**
 
-- **(a) Recommended: the Corps' own register.** The name was rendered at intake by the Xenolinguistics Branch, and it is the name on the quartermaster record. The record asserts nothing by its form, as on Essaran's page. Basis: they came *"through no channel the Hegemony keeps"* (ruled 20 December), so no Hegemony office gave the name out, and the Academy's rule is that the linguist decides *"what a word means"* and owns the error (`star-rangers-academy.md`).
+- **(a) Recommended: the Corps' own register.** The name was rendered at intake by the Xenolinguistics Branch, and it is the name on the quartermaster record. The record asserts nothing by its form, as on Essaran's page. Basis: they came through the Corps' recruiter and *"no channel the Hegemony keeps"* (ruled 20 December), so no Hegemony office gave the name out, and the Academy's rule is that the linguist decides *"what a word means"* and owns the error (`star-rangers-academy.md`).
 - (b) The Hegemony's register, as for the other four. This needs an office of the Hegemony to have named them to the Corps, which is a channel.
 - (c) A translated name that says something in English, on the Told's pattern (*Keeps-A-Hand-On-It*). This asserts that Cerebraun names are tellings, which no page says, and it makes them unlike the four already named.
 
 One reading under (a), not a choice: a rendering belongs to whoever made it, so if a Hegemony filing ever names this officer, its form may differ from the Corps', and the record would keep both side by side.
 
-**Choice 1.2. The name itself.** Three candidates, each checked against `src/` and `story-bible/` on 22 December 2026 and found nowhere, and each unlike the names of the people they share a room with (Wender, Arashobal, Syra, Sen Lovax).
+**Choice 1.2. The name itself.** Three candidates. Each was searched for in `src/` and `story-bible/` on 22 December 2026, with its nearest spellings, and none is on file. Each is unlike the names of the people they share a room with (Wender, Arashobal, Syra, Sen Lovax).
 
-- **(a) Recommended: Halemar.** *High Captain Halemar.* It shares an ending with none of the four, so it suggests no naming pattern the record would then have to explain, and it begins on a letter no Cerebraun and no flag officer on file uses.
-- (b) Dovesh. It ends as Tavesh does. Two names in *-esh* begin to look like a rule of Cerebraun naming.
-- (c) Limareth. It ends as Ilveth and Orisseth do, which are another people and a Prismeri person.
+- **(a) Recommended: Hevoran.** *High Captain Hevoran.* It shares an ending with none of the four, so it suggests no naming pattern the record would then have to explain, and no near form of it was found.
+- (b) Nohresh. It reads as kin to Sohrel and Tavesh at once, which makes it sound Cerebraun at a glance. The cost is that two names in *-esh* and two in *-ohr-* begin to look like a rule of Cerebraun naming, and the record asserts none.
+- (c) Halemar. The best sound of the three, with two marks against it: it rhymes with Vellamar, the royal seat island of the Five Islands, and its last syllable is the sea in several human languages, which leans toward the ocean reading of this people that the record declines.
+
+Two candidates were dropped before this list: Dovesh (*dove*, and Turquoise Dove is a person on file) and Limareth (the ending of Ilveth, a people, and Orisseth, a Prismeri person).
 
 No meaning is claimed for any of the three. *A name should mean what it says* (14 October 2026) governs coined terms and exonyms. A person's name in the translation register asserts nothing, by the page that set the register.
 
@@ -41,7 +43,7 @@ No meaning is claimed for any of the three. *A name should mean what it says* (1
 
 **Choice 2.1. Where the recruiter knew them.**
 
-- **(a) Recommended: on a world outside the Hegemony that keeps a local arrangement with a Hegemony world.** The record already has such places and does not name them: Hegemony worlds and Celtic Union charter worlds deal *"world by world"*, and where an arrangement needs a go-between *"both sides turn to the Star Rangers"*, who are *"called in when needed and not otherwise"* (`cerebraun-hegemony.md`). A Cerebraun working on the Hegemony's side of one of these arrangements would have watched Rangers do that work for years, and a recruiter living on the Union's side would have watched them. The world stays unnamed, as the Archive *"does not hold"* which worlds these are. What they did there before the Corps is left to a chapter.
+- **(a) Recommended: on a world outside the Hegemony that keeps a local arrangement with a Hegemony world.** The record already has such places and does not name them: Hegemony worlds and Celtic Union charter worlds deal *"world by world"*, and where an arrangement needs a go-between *"both sides turn to the Star Rangers"*, who are *"called in when needed and not otherwise"* (`cerebraun-hegemony.md`). A Cerebraun living on such a world, and working on the Hegemony's side of its arrangement, would have watched Rangers do that work for years. A recruiter is a Ranger who has gone home to a world the Corps may not enter, and reads sustained competence *"in a neighbour's kid"* (`planetary-liaisons-and-recruiters.md`). On that world the Cerebraun was the recruiter's neighbour. Neither page dates these arrangements, so the option bounds no span. The world stays unnamed, as the Archive *"does not hold"* which worlds these are. What they did there before the Corps is left to a chapter.
 - (b) On a relay station with humans aboard, under the Survey Corps data-exchange arrangement, as Halyx is. This sits inside Hegemony space, where a resident recruiter is hard to square with invitation-only.
 - (c) Unsaid. Safe, but it leaves the ruled *"through the Corps' recruiter"* with nowhere to have happened.
 
@@ -51,6 +53,8 @@ No meaning is claimed for any of the three. *A name should mean what it says* (1
   - It is the usual road. *"General operations is also the usual road from Chief to a first command"*, because on a post *"it is the general operations department, under its Chief Ranger, that runs the watch across every corps aboard"* (`star-rangers-command-hierarchy.md`). The officer is unusual in body. The route need not be.
   - The branch's doctrine is the command doctrine, learned early. Meteorology is the branch most shaped by having no message faster than a hull, *"since its subject outruns its reports"*, and what it produces is observers posted where the weather is (`star-rangers-survey-corps.md`). A High Captain's command ship exists for the same reason, and an order from command states the what and leaves the how to the rank that is there. The doctrine the Hegemony calls *"the least natural thing in the ladder"* is the first thing this branch teaches.
   - It is not a job a Cerebraun already holds in the record. Tavesh keeps a translation channel, Essaran drafts filings and Vaurel serves the Hegemony's survey service. A weather observer repeats none of them.
+
+  One echo to weigh: Survey Corps, general operations and Chief Ranger are Arashobal's corps, track and title. The usual road was open to her and she did not take it. This officer would be the one on file who did, seated on the same Council as the High Captain she serves. That is a pairing a chapter could use, or one resemblance too many.
 - (b) The Survey Corps, Xenolinguistics Branch, then general operations. The branch's standing case study is their own people's three-part answer, and a Cerebraun cadet sitting through it is a good small scene. But the non-human as translator is the stock role, and Tavesh has it.
 - (c) The Survey Corps, Archive Branch, then general operations. It fits the register of a three-part answer (a position, a reservation, a thing not supplied) to a branch that files what was shown and claims nothing more. It puts them beside Essaran's work and on Syra's ground.
 - (d) The specialist's road: one track to Chief in the Safety Corps, then the crossing. This is Wender's road, and the record has it.
@@ -82,9 +86,10 @@ Whether they hold one of the Triumvirate's three seats is not designed here. Rec
 
 **Choice 2.6. The command ship's name.**
 
-- **(a) Recommended: the *Holding Ground*.** Holding ground is a seaman's term for the bottom an anchor bites in. Good holding ground is where a ship can stay. It suits a hull that is *"a headquarters that moves"* and arrives last, it follows a ship name already in Wender's record (the relief hull *Steerage Way*, another working sea term), and it means what it says. The ship was not named for them: a command ship outlasts its High Captains, as the *Fel Trohen* did.
-- (b) A name the record does not gloss, on the *Fel Trohen*'s pattern. None is coined here.
-- (c) Unnamed until a chapter.
+- **(a) Recommended: the *Sea Room*.** Sea room is a seaman's term for open water enough to work a ship clear of danger. A headquarters whose orders state the what and stop short of the how gives its ships exactly that. The name follows a ship name already in Wender's record (the relief hull *Steerage Way*, another working sea term), and it means what it says. The ship was not named for them: a command ship outlasts its High Captains, as the *Fel Trohen* did. The phrase is not on file anywhere.
+- (b) The *Holding Ground*: the bottom an anchor bites in, for a hull that arrives last and stays. One mark against it: the Frontier Corps page uses the same two words in the soldier's sense the Corps refuses (*"no taking or holding ground"*).
+- (c) A name the record does not gloss, on the *Fel Trohen*'s pattern. None is coined here.
+- (d) Unnamed until a chapter.
 
 The ship's class, size and whether it gets a sheet stay open in `starship-design.md` (principle 12, *Open items*), and a sheet comes before any picture of it.
 
@@ -112,7 +117,7 @@ The housing itself is plain, sealed, matte and unlit, like every made thing of t
 
 **Choice 3.2. Where the housing is.**
 
-- **(a) Recommended: not on the body. It stands on the surface where they are working, and between rooms one upper limb carries it.** Basis: this is the people's own default, *"instruments are housings at a surface, not worn"* (`civilian-dress.md`, from Tavesh's filed frame), so the Corps' provision follows the body's habit. It keeps *nothing over the display skin* to the letter: a carried thing covers only the stretch of limb wrapped round it, as any tool does, and a limb holds by wrapping (ruled 13 October 2026). It answers the body having no front: *"facing someone is a courtesy of turning the signalling tier toward them"*, and turning the housing's face toward them is the same courtesy made with the mark. At the Council's table every other High Captain's rank is at a collar. Theirs is on the table in front of them. **Its cost:** the mark can be apart from the person. That is true of the voice too, and where the housing is not, they cannot speak to a human at all, so the two are lost together and found together. **What it invites in a picture:** a housing at a surface beside the whole body is the one arrangement a filed Cerebraun frame already holds. A limb drawn gripping it invites a human hand, so the limb rests near it or wraps it without digits.
+- **(a) Recommended: not on the body. It stands on the surface where they are working, and between rooms one upper limb carries it.** Basis: this is the people's own default, *"instruments are housings at a surface, not worn"* (`civilian-dress.md`, from Tavesh's filed frame), so the Corps' provision follows the body's habit. It keeps *nothing over the display skin* to the letter: a carried thing covers only the stretch of limb wrapped round it, as any tool does, and a limb holds by wrapping (ruled 13 October 2026). It answers the body having no front: *"facing someone is a courtesy of turning the signalling tier toward them"*, and turning the housing's face toward them is the same courtesy made with the mark. The nearest precedent for a carrier that is not the body is the Ollune line in *In the Corps*, where a tab would be *"seated on the hull"*. That line is PROPOSED there, not ruled. At the Council's table every other High Captain's rank is at a collar. Theirs is on the table in front of them. **Its cost:** the mark can be apart from the person. That is true of the voice too, and where the housing is not, they cannot speak to a human at all, so the two are lost together and found together. **What it invites in a picture:** a housing at a surface beside the whole body is the one arrangement a filed Cerebraun frame already holds. A limb drawn gripping it invites a human hand, so the limb rests near it or wraps it without digits.
 - (b) Seated on the upper side of the central body. It reads from every direction. But it sits where the upper limbs may root, which is not ruled, it rides a body that sags and spreads at rest, and in a picture an object on top of a headless body is a head, a lid or a helmet.
 - (c) A band at the root of one limb. It reads as a collar, covers display skin and eyes, and marks one of nine centres as the one that holds the rank.
 - (d) Slung beneath the body or carried as a pack. Hidden when they rest on the lower tier, and it needs straps across the skin.
@@ -121,7 +126,7 @@ Which upper limb carries it is not designed. It need not be the same one from da
 
 **Choice 3.3. How the marks sit on the housing.**
 
-- **(a) Recommended: one seating face, and the standard's marks on it as separate pieces.** The rank tab, which for a High Captain is the cluster, unaltered in size and form. A certification plate beside it, if they hold one. Decorations below. The corps badge on another face of the housing, since its only fixed requirement is that *"it never sits where that wearer's rank tab sits"*. The seal seated beside the tab when the Council sits, and not otherwise. This reads the proposal's *one seated plate* as one place to seat the marks, not as one mark. Basis: *"A robotic chassis wears the same tab standard as a human sleeve. It is simply bolted to a different surface"* (`rank-insignia-and-uniform.md`).
+- **(a) Recommended: one seating face, and the standard's marks on it as separate pieces.** The rank tab, which for a High Captain is the cluster, unaltered in size and form. A certification plate beside it, if they hold one. Decorations below. The corps badge on another face of the housing, since its only fixed requirement is that *"it never sits where that wearer's rank tab sits"*. The seal seated on the housing when the Council sits, and not otherwise, at whatever seat their quartermaster record gives it. This reads the proposal's *one seated plate* as one place to seat the marks, not as one mark. Basis: *"A robotic chassis wears the same tab standard as a human sleeve. It is simply bolted to a different surface"* (`rank-insignia-and-uniform.md`).
 - (b) One plate that combines rank, corps and qualification. This is the proposal read literally, and it breaks the rule the whole standard exists for.
 - (c) The rank tab alone. That is the Veyr and Pelagene precedent for a Ranger whose corps is off the record, and this officer's corps would be on it.
 
@@ -133,7 +138,9 @@ The number of rings in the cluster is not stated here. The pages say four for a 
 - (b) No corps colour, and the badge alone says the corps.
 - (c) A band of the colour worn on a limb. This is 3.2 (c) again.
 
-**And the skin never carries rank or corps.** Recommended as a rule beside 3.4, on the Verdani precedent that *"strain colour is never read as corps or rank"*: a Cerebraun's resting tone is their own, as a human's is, and nothing the display shows is ever read as a mark, by the Corps or by a prompt. The uniform page's *"It does not change its colour, and it shows nothing"* is said of the shell. For this officer it holds of the housing. The skin is the person's and not the uniform's, as a human officer's face is, and the Corps asks nothing of it.
+**And the skin never carries rank or corps.** Recommended as a rule beside 3.4, on the Verdani line that *"strain colour is never read as corps or rank"* (PROPOSED in *In the Corps*, not ruled): a Cerebraun's resting tone is their own, as a human's is, and nothing the display shows is ever read as a mark, by the Corps or by a prompt. The uniform page's *"It does not change its colour, and it shows nothing"* is said of the shell. For this officer it holds of the housing. The skin is the person's and not the uniform's, as a human officer's face is, and the Corps asks nothing of it.
+
+Choices 3.5 and 3.6 go a step past the three things asked. They are here because 3.1 and 3.2 raise them, and a page would meet them at once.
 
 **Choice 3.5. Sealing.**
 
@@ -158,7 +165,7 @@ No age, span or date of service is given anywhere above. These are the figures t
 5. The ruling dates cited: 7 August, 12, 13, 14 and 31 October, and 4 and 20 December 2026.
 6. The Triumvirate has three seats.
 7. Every quotation, against its page. In particular the Meteorology Branch wording in 2.2, the S05E00C02 lines in 2.3, 2.4 and section 3, and the `civilian-dress.md` line in 3.2.
-8. That *Halemar*, *Dovesh*, *Limareth* and *Holding Ground* appear nowhere else in the repository.
+8. That *Hevoran*, *Nohresh*, *Halemar* and *Sea Room* appear nowhere else in the repository, and that *holding ground* appears once, in ordinary prose on `star-rangers-frontier-corps.md`.
 9. That the record gives no date for first contact between humans and the Hegemony (searched 22 December 2026, none found).
 
 ## Conflicts and stale lines found in the record
@@ -172,6 +179,8 @@ None of these is fixed here. Each is for a later, separate change.
 5. **Machine translation and the refused translator.** `cerebraun.md` has every exchange pass through machine translation. The Academy page allows a machine candidate readings only. The two hold together for a diplomat. For an officer whose orders must be exact they need choice 3.6.
 6. **The recruiter.** A recruiter lives where they recruit and watches a candidate for years, and Rangers enter Hegemony space by invitation only. The ruling's *"through the Corps' recruiter"* needs a place. Choice 2.1.
 7. **Beside Wender.** The intake places them on the Council *"in the years around 2826 to 2831, beside Karla Wender"*, and Wender is a High Captain only from late spring 2831. Choice 2.5.
+
+8. **Confirmation by a Council seated by one system.** `open-questions.md` holds an open point, left as ruled at his choice A after the 19 October critic read: the Oversight Council's voting seats are one system's, yet it confirms every Star Captain and High Captain. This officer is its sharpest case, confirmed twice by a body their own polity declines to sit on. The note does not reopen it. A chapter that shows their confirmation would meet it.
 
 ## Still open after this note
 
