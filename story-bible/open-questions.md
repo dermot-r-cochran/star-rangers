@@ -243,7 +243,7 @@ reading*.
 
 ---
 
-## Weekly Benevolent Critic read, 21 December 2026: four findings left for him — the Opus read whose three mechanical repairs landed in #2975 — 1 OPEN for him, a genuine conflict; 2, 3 and 4 SETTLED BY FABLE 22 December 2026 (his to overrule): 2 (a), applied; 3 (b) and 4 (c), left as they stand
+## Weekly Benevolent Critic read, 21 December 2026: four findings left for him — the Opus read whose three mechanical repairs landed in #2975 — 1 OPEN for him, a genuine conflict; 2, 3 and 4 SETTLED BY FABLE 22 December 2026 (his to overrule): 2 (a), applied; 3 (b) and 4 (c), left as they stand (#2980)
 
 Opus left all four open and listed them to him in chat on 21 December 2026. He has not answered. Under *Who approves whom* (`CLAUDE.md`) Fable read each against `origin/main` on 22 December 2026. Three are not dilemmas, so they are settled here, and each keeps its options so he can overrule in a word. One sets his own rulings against chapters he approved, and it is his. The counter-critic test was run on every proposed change: one improvement landed (2), two changes withheld (3 and 4), no regression.
 
