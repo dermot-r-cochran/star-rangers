@@ -1,0 +1,3 @@
+### Added
+
+- **Cadet Ruairi Reyne** (`src/characters/ruairi-reyne.md`, `story-bible/intake-2026-12-22-ruairi-reyne.md`, 2026-12-22, Fable; figures for Opus to check). A fourth seed of 8 December (`origin: accepted`) gets a page, under his direction of 15 December to add new characters. He is a Cadet of the Survey Corps in his second year in 2826 UCSD, on the piloting and navigation track. He has failed the school's piloting assessment twice on the same finding, and has found four long-standing faults in its simulator bay. New (`origin: extension`, every choice his to amend): the assessment itself, as one of the examinations the Academy page already gives each school. No chapter and no image; a portrait is owed.
