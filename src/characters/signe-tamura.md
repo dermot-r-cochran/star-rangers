@@ -5,6 +5,8 @@ id: signe-tamura
 species: Human
 role: "Principal, Star Rangers Survey Corps — the Halyx liaison archive and its backlog queue"
 status: Active
+image: "signe-tamura.jpg"
+image_alt: "Signe Tamura, a woman of about forty with straight black hair tied low, in an olive jacket with a small square badge of six bars. She sits at a smooth brown desk with two fingers on a small silver shell at her ear, listening, her eyes on nothing. Her other hand holds a slim pen over a dark slate covered with rows of short pale strokes. Behind her a large round window shows black space and stars."
 aliases: []
 tags: [human, star-rangers, survey-corps, principal, halyx-system, sentinel, season-3]
 description: "The Survey Corps Principal who took the Halyx backlog queue in the late spring of 2828, and whose statement of two thousand streams heard and nothing found put a four-paragraph method into the Survey's library."
