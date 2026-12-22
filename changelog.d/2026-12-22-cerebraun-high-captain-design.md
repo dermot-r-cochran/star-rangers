@@ -1,0 +1,3 @@
+### Added
+
+- **Design: the Cerebraun High Captain, as choices** (`story-bible/design-2026-12-22-cerebraun-high-captain.md`, `story-bible/open-questions.md`, from `story-bible/intake-2026-12-20-cerebraun-high-captain.md`; 2026-12-22, Fable, at Dermot's *"Yes, all three"*; figures for Opus to check). Sixteen numbered choices with recommendations, all `origin: recommendation` and open for him: the name in the translation register, the career from recruiter to theatre and command ship, and how the rank tab and flag-ring cluster sit on the ruled one-form body. No age or service span is given, the homeworld and the air stay unnamed, and nothing under `src/` changes.
