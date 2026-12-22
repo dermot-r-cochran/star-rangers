@@ -7626,7 +7626,7 @@ Edit this photograph. Keep the woman's pose, her white hair in a plait, her clot
 
 ## 22 December 2026 — Six portraits, second batch of the day: two or three rounds each (Opus)
 
-The prompts are in `images.md`, section 136. Tool: `gemini-3.1-flash-image` at 2K, 16:9; edits through `scripts/image-edit.js`, two takes each; thirty frames in all, every one tagged `generated`. **Nothing is filed.** The takes wait for Dermot's pick in the working folder's `_portrait-picks/2026-12-22-image-queue-batch-2/`.
+The prompts are in `images.md`, section 136. Tool: `gemini-3.1-flash-image` at 2K, 16:9; edits through `scripts/image-edit.js`, two takes each; thirty frames in all, every one tagged `generated`. Filed the same day on Dermot's *"File all six"*: 6A, 7A, 8A, 9A, 10A and 11A (`images.md` gives the round and take of each).
 
 ### clemence-mwangi.jpg — edit paragraph as run (round 2, from round 1, take 2)
 

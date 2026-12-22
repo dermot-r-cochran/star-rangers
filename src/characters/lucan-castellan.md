@@ -5,6 +5,8 @@ id: lucan-castellan
 species: Human
 role: "Xenochemist, comparative chemistry unit, the Institute"
 status: Active
+image: "lucan-castellan.jpg"
+image_alt: "Lucan Castellan, a man in his late forties with light-brown skin, untidy black hair and a short greying beard, in a dark teal knitted top. He stands at a pale bench looking down, a short cylinder of black stone in both hands. More such stones lie in a row of pale cradles beside an open blank notebook, and outside the window green fields curve upward."
 aliases:
   - "Dr. Lucan Castellan"
   - "Dr. Castellan"
@@ -40,6 +42,6 @@ Asked what does set a world's hand, he says that he has shown one thing that doe
 
 ## What the Record Does Not Hold
 
-The record gives no birth year, no family and no world of birth, and does not say where he studied before the Institute. It does not say what he looks like, and the page carries no portrait until it does.
+The record gives no birth year, no family and no world of birth, and does not say where he studied before the Institute. It does not say what he looks like.
 
 See also: [The Inherited Hand](/star-rangers/lore/the-inherited-hand/), [Clemence Mwangi](/star-rangers/characters/clemence-mwangi/), [The Institute](/star-rangers/lore/the-institute/), [What a Life Is Built From](/star-rangers/lore/what-a-life-is-built-from/).

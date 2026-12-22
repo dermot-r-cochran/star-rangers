@@ -5,6 +5,8 @@ id: edda-fernhaugh
 species: Human
 role: "Forest ecologist, Stand One, Mars"
 status: Active
+image: "edda-fernhaugh.jpg"
+image_alt: "Edda Fernhaugh, a woman of about fifty with light golden-brown skin and a long dark braid, in a brown felted jacket and a rust-coloured scarf. She stands in a wood of tall slender trees with one hand on a trunk, looking at a thin pale core of wood held up in the other. Behind her are a red rock wall, some bare crowns and a pale pink translucent roof."
 aliases: []
 tags: [human, mars, stand-one, sol-system, ecologist, forests, civilian]
 description: "The ecologist of Stand One, the trial wood under a roofed rift on Mars, who since 2824 UCSD has followed a dieback through its oaks tree by tree and has not yet put a cause to it."
@@ -34,6 +36,6 @@ Visitors say that the wood is quiet. She says that it is a wood with no wind in 
 
 ## What the Record Does Not Hold
 
-The record gives no birth year and no family, and does not say whether she was born on Mars. It does not say where she trained, when she came to the wood, or who kept it before her. It does not say what she looks like, and the page carries no portrait until it does.
+The record gives no birth year and no family, and does not say whether she was born on Mars. It does not say where she trained, when she came to the wood, or who kept it before her. It does not say what she looks like.
 
 See also: [Stand One](/star-rangers/lore/stand-one/), [Mars](/star-rangers/lore/planets/mars/), [The Forest Is Waiting](/star-rangers/lore/the-forest-is-waiting/).
