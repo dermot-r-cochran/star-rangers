@@ -1080,11 +1080,11 @@ About a dozen distant regions and five new peoples, the tessellate beings among 
 
 **The tessellate beings' date:** (b) ruled, it stays open, as on 14 December 2026, and is fixed when the first season is planned. Four new peoples are known by 4275 without them. Not taken: (a) they arrived by 4275.
 
-## A people of the Fifth Millennium whose magic is empirical — `intake-2026-12-22-fifth-millennium-workings-people.md`, 22 December 2026 — RECORDED (*"Yes, record it"*, `origin: accepted`); the suggestions and the question about science are open
+## The Barsuni, a people of the Fifth Millennium whose magic is empirical — `intake-2026-12-22-fifth-millennium-workings-people.md`, 22 December 2026 — RECORDED (*"Yes, record it"*, `origin: accepted`); the suggestions and the question about science are open
 
 His words, verbatim: *"A newly discovered fifth millennium people with primitive or early medieval technology and an apparent system of magic based on empirical solutions without understanding of science."* They are one of the four new peoples known by 4275 besides the tessellate beings, so three are still open.
 
-**Open:** five suggestions (what a working is, a worked example, the duty to report a failed one, the mirror with the longevity treatment, who can agree to a contact); his question *"Is science an archetype and will all people discover it when ready?"*, with an answer offered and not ruled; and their name, which is his. **Owed (Fable):** body, world, ecology, mind and language.
+**Open:** five suggestions (what a working is, a worked example, the duty to report a failed one, the mirror with the longevity treatment, who can agree to a contact); his question *"Is science an archetype and will all people discover it when ready?"*, with an answer offered and not ruled; and what the name means and whose word it is. **Named** 22 December 2026: his *"Barsuni"* (`origin: his`). **Owed (Fable):** body, world, ecology, mind and language.
 
 ## An interstellar alliance by the time of the Fifth Millennium — `intake-2026-12-15-interstellar-alliance.md`, 15 December 2026 — RECORDED (`origin: his`); three readings RULED the same day: 1 (a) four voting seats and 2 (a) the habitats' seats continue (*"All as recommended"*, `origin: accepted`); 3 the name is *the Community* (*"The Community."*, `origin: his`)
 
