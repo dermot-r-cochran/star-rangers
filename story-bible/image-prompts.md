@@ -7810,7 +7810,7 @@ Edit this photograph. Change one thing only: every book spine on every shelf is 
 
 ## 22 December 2026 — Lentane and the Ossiri, candidates for two draft pages (Opus) — NOT PICKED
 
-For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 141. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. No verdict of Dermot's is logged, because the frames have not been seen.
+For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 142. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. No verdict of Dermot's is logged, because the frames have not been seen.
 
 ### Lentane, round 1, prompt a
 

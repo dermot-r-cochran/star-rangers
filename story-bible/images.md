@@ -17169,7 +17169,7 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
   - **Generated and filed 22 December 2026** as **29A**.
   - **Alt, as filed:** *Tare, a woman with straight black hair cut level at the jaw, in a fitted saffron-coloured wrapped jacket. She sits at a pale table, turning a leaf of a large open ledger ruled with faint empty columns. Behind her, dark blue ledgers stand in a row against a smooth, curving ivory wall with neat honey-coloured repairs, lit from a round window.*
 
-### 141. Candidates for two draft pages — *Lentane* and *The Ossiri* (generated 22 December 2026, Opus, desktop; NOT PICKED)
+### 142. Candidates for two draft pages — *Lentane* and *The Ossiri* (generated 22 December 2026, Opus, desktop; NOT PICKED)
 
 **Why.** Both pages are drafts in PR 3009 with no picture. Dermot said *"All as recommended"* (22 December 2026) to making the pictures, with nothing published until they had been seen. Nothing below is filed: no page carries an `image:` line and nothing is under `src/images/`. The candidates and sheets are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-22-lentane-ossiri\`. Every round and prompt is in `image-prompts.md`, 22 December 2026.
 
