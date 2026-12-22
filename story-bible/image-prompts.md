@@ -7623,3 +7623,63 @@ The second take was fresh, from the prompt in `images.md` with her build rewritt
 ```
 Edit this photograph. Keep the woman's pose, her white hair in a plait, her clothes, her arms and hands, the iron, the glowing glass, the bench with the lamp glasses, the window, the furnace, the oven door, the light, the framing and the film grain exactly as they are. Change only her face and hair. She is the same woman in her eighties, of Irish and Iranian descent, and she now looks clearly and warmly feminine, a handsome old woman in excellent health. Her nose is smaller and finer, straight with only a slight arch, in proportion to her face. Her jaw and chin are softer and rounder, her cheeks are full and lifted, with a natural healthy warmth. Her eyebrows are slimmer and gently curved, dark grey. Her eyes are larger, bright, clear and lively, looking at the glass. Her lips are a little fuller, naturally rosy, in a slight smile. Her neck is smooth and graceful. Her white hair is thick, soft and shining, with a natural loose wave drawn back from her face, a few soft strands loose at the temple and ear, going into the same plait. She is still plainly in her eighties: fine lines at the eyes, mouth and forehead, real skin texture. She is not made younger, not glamorous, no make-up, no jewellery, not smoothed. Nothing else is added: no text, no other person.
 ```
+
+## 22 December 2026 — Six portraits, second batch of the day: two or three rounds each (Opus)
+
+The prompts are in `images.md`, section 136. Tool: `gemini-3.1-flash-image` at 2K, 16:9; edits through `scripts/image-edit.js`, two takes each; thirty frames in all, every one tagged `generated`. **Nothing is filed.** The takes wait for Dermot's pick in the working folder's `_portrait-picks/2026-12-22-image-queue-batch-2/`.
+
+### clemence-mwangi.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Make three changes. First, her eyes and face: she looks straight at the small clear glass cell she is holding up, both eyes on it, and her expression is alive with interest, bright-eyed, the corners of her mouth just lifting. She is the same woman in her eighties, warmly feminine and in excellent health, with full soft cheeks, smooth rich brown skin with fine lines and good colour. Second, the grey object with handles lying on the bench: remove it, and in its place lies one plain smooth sealed capsule of matt pale grey ceramic, a simple cylinder with softly rounded ends, as long as her hand, with one fine seam around it near one end and no handles, knobs or caps. Third, the glass cell in her fingers is a small, clear, empty, sealed tube of clean glass as long as a finger, with light passing through it. Keep everything else in the photograph exactly as it is: the pose, the clothes, the light, the framing and the film grain. Real skin texture stays, no make-up, not made younger. Nothing else is added: no text, no other person.
+```
+
+### lucan-castellan.jpg — edit paragraph as run (second round, from round 1, take 2)
+
+```
+Edit this photograph. Make two changes. First, the long row of dark stone cores in their pale cradles is much shorter: there are only fourteen of them, evenly and more widely spaced, a clear gap of bare bench between each cradle and the next, beginning at the far end of the bench and ending before the open notebook; the near right corner of the bench is empty, bare and smooth. The one empty cradle and the notebook stay where they are. Second, a little more of the soft window light reaches his face, so that his skin shows even, healthy warm colour with no redness, and his eyes, looking down at the core in his hands, can be clearly seen. Keep everything else in the photograph exactly as it is: the pose, the clothes, the light, the framing and the film grain. Real skin texture stays, no make-up. Nothing else is added: no text, no other person.
+```
+
+### saoirse-dunmore.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Make three changes. First, remove the large striped planet from the sky completely. The sky is one deep, clear slate blue, a little lighter toward the ridge, with a very few faint small stars; there is no planet, no moon and no sun in it. Second, the light: it comes from high overhead, straight above her, soft, broad and silvery-gold like very bright moonlight, so that the top of her hair and shoulders are bright and her shadow lies short and close beneath her on the ground; her face is still clearly lit by the light coming back up from the pale frost. Third, her breathing mask: the face shell is perfectly clear and almost invisible, with only a very slim soft clear edge lying against her skin, no thick grey rim, no reflection across her eyes, so that her eyes and her warm encouraging smile are plain to see. She is the same woman of about seventy, feminine, fit and in excellent health. Keep everything else in the photograph exactly as it is: the pose, the clothes, the light, the framing and the film grain. Real skin texture stays, no make-up, not made younger. Nothing else is added: no text, no other person.
+```
+
+### edda-fernhaugh.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Make four changes. First, the wooden stick in her raised hand: remove it, and instead she holds lightly between her finger and thumb a very thin, straight, delicate core of pale wood, as thin as a drinking straw and only as long as her hand and wrist together, with fine close brown rings across it. It is slight and fragile. Second, her eyes: her face is turned toward the thin core and she is looking straight at it, counting its rings, intent, her mouth relaxed. She is a healthy, warmly feminine woman of about fifty with good colour in her cheeks and bright eyes. Third, the roof high above the trees: instead of a glasshouse with bars it is one smooth, seamless, softly glowing pale skin the colour of cream with the faintest pink, very far up, with no bars, no ribs, no panes and no frame. Fourth, the light in the wood is a little dimmer and warmer, as on an overcast noon. Keep the red rock wall at the left and the bare-crowned trees in the distance. Keep everything else in the photograph exactly as it is: the pose, the clothes, the light, the framing and the film grain. Real skin texture stays, no make-up, not made younger. Nothing else is added: no text, no other person.
+```
+
+### edda-fernhaugh.jpg — edit paragraph as run (round 3, from round 2, take 2)
+
+```
+Edit this photograph. Make two changes. First, her head and eyes: her head is turned a little more to the right and bent slightly down toward the thin wooden core in her raised hand, and both her eyes look directly at the core, which she holds nearer to her face, about a forearm's length away; she is reading its rings closely. The core stays as thin as a straw, straight, pale, with fine brown rings. Second, her face: the same woman of about fifty, warmly feminine and in excellent health, with fuller, softer cheeks and no hollow or shadow in them, good natural colour, bright eyes, and an absorbed, quietly pleased expression, her lips relaxed. Keep everything else in the photograph exactly as it is: the pose, the clothes, the light, the framing and the film grain. Real skin texture stays, no make-up. Nothing else is added: no text, no other person.
+```
+
+### greta-almgren.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Make four changes. First, the old books on the table: there are exactly seven of them, lying in two low neat stacks, bound in plain worn cloth of dull blue, green, brown and grey, and their covers and spines are completely plain, with no lettering, no labels, no lines and no marks. Second, her overalls: the same blue-grey cloth, but quite plain, with a soft round collar, no chest pockets, no sleeve pocket, no flaps, no snaps or buttons to be seen. Third, the room behind her: smooth, plain, clean pale walls and ceiling with no ceiling panels, no light fitting, no switch, no wires, no signs; the open doorway at the far end is one simple rounded opening with soft plain light in the passage beyond it, and nothing in the passage. Fourth, her face: the same woman of about sixty, healthy and warmly feminine, with even, natural colour in her cheeks instead of red patches, no earring, her eyes on the page she is writing, content. Her writing on the page is only faint grey strokes that cannot be read. Keep everything else in the photograph exactly as it is: the pose, the clothes, the light, the framing and the film grain. Real skin texture stays, no make-up, not made younger. Nothing else is added: no text, no other person.
+```
+
+### greta-almgren.jpg — edit paragraph as run (round 3, from round 2, take 2)
+
+```
+Edit this photograph. Make three changes. First, the old books: remove every one of the closed books from the table. In their place stands one single neat stack of exactly seven closed books lying flat one on top of another, all their plain cloth spines facing us, so that the seven spines can be counted from bottom to top: blue, grey, brown, green, grey, blue, brown. The spines are completely plain, with no lettering, no labels and no lines. The table round the stack is bare. Second, her face: the same woman of about sixty, warmly feminine and in excellent health, her skin one even, natural, light warm tone, with no red patch on her cheek, a slight content smile, her eyes on the page, and no earring. Third, the doorway at the far end stands open onto a plain softly lit passage that can be seen to go on and curve gently upward. The page at the right of the open book is blank, and the page she writes on carries only a few faint grey strokes. Keep everything else in the photograph exactly as it is: the pose, the clothes, the light, the framing and the film grain. Real skin texture stays, no make-up. Nothing else is added: no text, no other person.
+```
+
+### ailbhe.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Make four changes. First, her eyes: her head is bent a little and she looks straight at the needle and thread in her fingers and the book she is sewing, absorbed and content, the start of a smile at her mouth. Second, her skin: the same freckled fair young woman of twenty-four, clearly a grown woman, warmly feminine, in glowing health, with an even soft natural flush in her cheeks and arms instead of red blotches. Third, the walls are clean, even, freshly limewashed white with no stains, marks, cracks or patches, and the window at the left is a deep plain opening with small clear panes in a slim plain wooden frame, with no metal latch or handle. Fourth, the grey box on the wall behind her: remove it, and set there, quite flush in the white wall, one smooth pale panel with a fine seam all round and one very small round amber point of light, with no switch plate. Keep everything else in the photograph exactly as it is: the pose, the clothes, the light, the framing and the film grain. Real skin texture stays, no make-up, not made younger. Nothing else is added: no text, no other person.
+```
+
+### ailbhe.jpg — edit paragraph as run (round 3, from round 2, take 2)
+
+```
+Edit this photograph. Make one change: her skin. The red patches on her cheek, ear, neck, hands and forearms are gone. Her complexion is even, fresh and fair with light freckles, and only a slight soft pink in the middle of her cheek, the healthy colour of a young woman of twenty-four who sleeps and eats well. Her features, her smile, her hair and her gaze on the needle stay exactly the same. Keep everything else in the photograph exactly as it is: the pose, the clothes, the light, the framing and the film grain. Real skin texture stays, no make-up. Nothing else is added: no text, no other person.
+```
+
+**What it taught.** A size given by a household object is drawn as that object: *the size of a rolling pin's handle* came back as a rolling pin. A count holds best when the things are stacked with their edges to us and named one by one from the bottom: *exactly seven* in loose piles never did, and seven named colours did in one take of two. Red patches on fair skin survive an edit that asks for them to go; ease them by script. Check where a sky's bodies stand before writing one in: Noondark's Lamp is overhead.
