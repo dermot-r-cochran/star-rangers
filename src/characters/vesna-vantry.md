@@ -5,6 +5,8 @@ id: vesna-vantry
 species: Human
 role: "Navigator of the survey vessel Long Baseline, and pilot of its ascent javelin"
 status: Active
+image: "vesna-vantry.jpg"
+image_alt: "Vesna Vantry, a woman in her early forties with light brown skin and black hair tied back, in a grey-green field coverall. She stands inside a pale closed shelter with a soft grey breathing mask in her hands, looking away to one side. Three more masks hang from a rail behind her."
 aliases: []
 tags: [human, star-rangers, dark-register, season-21]
 description: "The navigator of the survey vessel Long Baseline, who signed the flight plan its hull keeps, holds the ascent rating, and in the early spring of 2842 UCSD read the route certificate's day into a camp log on Lentane: one hundred and fourteen days, and ground day sixty for the throw."
@@ -54,6 +56,6 @@ While the tenth call ran, and nothing was wanted from her but that she did not m
 
 ## What the Record Does Not Hold
 
-The record gives her no rank and no track. The party is the Survey Corps', and the record does not say which corps she is of. It holds no age for her, no home, no posting before the *Long Baseline*, and nothing of her life outside the vessel. The page carries no portrait.
+The record gives her no rank and no track. The party is the Survey Corps', and the record does not say which corps she is of. It holds no age for her, no home, no posting before the *Long Baseline*, and nothing of her life outside the vessel.
 
 See also: [Hesper Nakagawa](/star-rangers/characters/nakagawa/), [Quillon](/star-rangers/characters/quillon/), [Ernesto Strozzi](/star-rangers/characters/ernesto-strozzi/), [Renske Maalouf](/star-rangers/characters/renske-maalouf/), [The Star Rangers Navigation Corps](/star-rangers/lore/star-rangers-navigation-corps/), [Ascent Javelins](/star-rangers/lore/ascent-javelins/).

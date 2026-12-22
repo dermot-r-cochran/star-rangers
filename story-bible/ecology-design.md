@@ -2870,6 +2870,59 @@ Each is `origin: extension`, his to overrule.
   seed and unmodified people work in them, as the page's picture shows.
   Nothing closer is said, and no chapter remarks on either.
 
+### Ruled
+
+- **Care is met, and the long span is short** (Dermot, 22 December 2026,
+  verbatim *"add the story-bible line on Season 20 ageing"* and then *"Yes,
+  medicine ran out"*; `origin: accepted`, with the options he was offered in
+  `open-questions.md`, *Weekly Benevolent Critic read, 21 December 2026*,
+  point 1. The wording here is Fable's: chosen, not ruled, and his to amend).
+  A medical fabricator crossed on the hulls and still works. It is one of the
+  carried machines, *"repaired and never added to"* (her design, section 3),
+  and it mends injury and illness as a fabricator does anywhere, inside the
+  limits of `src/glossary/medical-fabricator.md`, where *"Ageing is not
+  undone"*. What held off the effects of ageing on the shelf was a medicine carried
+  as a supply, separate from the fabricator. The supply ran out, and the
+  shelf cannot make more. So ordinary
+  care is still met and nobody is left in pain, and only the long span is
+  short: the shelf's people grow old as the Season 20 chapters show them.
+  This is true of the shelf only, and it says nothing of how that medicine is
+  made or given anywhere else. When the supply ran out, how much crossed,
+  what the medicine is called, why the shelf cannot make it and how many
+  fabricators crossed are **not established**. A separate supply of such
+  medicine is new to the record with this ruling. **It is never stated on a
+  page**, and the season stays silent on it, as on everything in this
+  section.
+- **A slight lowness, and a solution ahead** (Dermot, 22 December 2026,
+  verbatim *"slightly depressed but they eventually find a solution"*;
+  `origin: his`. What follows is a **reading** of those words, the rounds'
+  and Fable's, and his to correct). The shelf's people are a little low in
+  spirits about the medicine having run out. It is slight: a quiet lowness
+  that goes about its work, and never despair, illness or misery. *"Nobody
+  lacks anything"* (her design, section 2) and care being met both stand.
+  They eventually find a solution. That lies ahead of Season 20, which is
+  written and stays as it is. Who finds it, how, when, in which season and
+  what it is are **open, and his to decide**; nothing here proposes one, and
+  no chapter or prompt anticipates one. Never stated on a page until he
+  says so.
+- **Lilias Holloway: type 2 diabetes and a long tiredness, for a later
+  story** (Dermot, 22 December 2026, verbatim *"Type 2 and chronic
+  fatigue"*, *"For the story"*, *"One character"* and then *"Record
+  Lilias"*; `origin: accepted`). The condition is his. That it belongs on the
+  shelf, and that the one character is Anna's mother, the keeper of the
+  Ambrey, 71 in 2826, were put to him and accepted. Not taken: Enoch
+  Garrowby, Mercy Tarrant, Edith Rudge. **The condition is never named on a
+  page**; a page may show the tiredness. For her alone, this is an exception
+  to *never illness* in the entry above: it is mild and managed, she is cared
+  for and in no pain, and nobody reads it as her fault. It begins after
+  *Kin at Home* (S20E02), or was there and only missed; that chapter shows no
+  sign of it, and Season 20 stays as written. Whether the medicine that ran
+  out had held it off, whether *chronic fatigue* is the tiredness of the
+  diabetes or a second condition, what a fabricator can do for it, whether
+  she has a part in the solution, and which story carries it are **open, and
+  his to decide**. The exemption for the old of the shelf in `images.md` is
+  not widened by this.
+
 ### Figures to check
 
 For Opus, by the 16 October 2026 rule. The husbandry and stone figures are

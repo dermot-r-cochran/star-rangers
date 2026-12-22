@@ -5,6 +5,8 @@ id: clemence-mwangi
 species: Human
 role: "Xenochemist, comparative chemistry unit, the Institute"
 status: Active
+image: "clemence-mwangi.jpg"
+image_alt: "Clemence Mwangi, a woman in her eighties with deep brown skin and short white hair, in a plum-coloured high-necked wool tunic. She sits at a long pale bench by a tall window, holding a small empty sealed glass tube up to the light. A closed grey capsule and an open blank notebook lie on the bench, and outside the window green fields curve upward."
 aliases:
   - "Dr. Clemence Mwangi"
   - "Dr. Mwangi"
@@ -50,6 +52,6 @@ When someone says *Mwangi's rule* in her hearing she tells them that it was a co
 
 ## What the Record Does Not Hold
 
-The record gives no birth year, and so no age. It gives no family and no world of birth. It does not say when she came to the Institute, or whether the unit was hers to found. It does not say what she looks like, and the page carries no portrait until it does.
+The record gives no birth year, and so no age. It gives no family and no world of birth. It does not say when she came to the Institute, or whether the unit was hers to found. It does not say what she looks like.
 
 See also: [The Inherited Hand](/star-rangers/lore/the-inherited-hand/), [Lucan Castellan](/star-rangers/characters/lucan-castellan/), [The Institute](/star-rangers/lore/the-institute/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/).

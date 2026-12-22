@@ -5,6 +5,8 @@ id: calla-brede
 species: Human
 role: "Outreach imager, Survey Corps liaison staff"
 status: Active
+image: "calla-brede.jpg"
+image_alt: "Calla Brede, a broad-shouldered woman in her thirties with mid-brown skin and wavy dark hair to the jaw, in a deep olive field jacket. She sits at a small fold-out desk in a plain pale berth, squaring a stack of blank cream sheets and looking at the wall in front of her. A short dark grey cylinder, her imager, lies by the sheets."
 aliases: []
 tags: [human, star-rangers, survey-corps, far-edge, knarr-line, season-19]
 description: "A Ranger of the Survey Corps' liaison staff who makes the pictures by which the Corps is shown to the public, and who in the early spring of 2838 UCSD rode out from Knarrheim on the far-edge run as the one passenger of a Knarr Line hauler."
@@ -49,6 +51,6 @@ A first picture of anyone she shows to its subject before it goes anywhere, and 
 
 ## What the Record Does Not Hold
 
-The record gives her no rank and no track, no age, no posting before the liaison staff, and nothing of her life outside the Corps. The page carries no portrait.
+The record gives her no rank and no track, no age, no posting before the liaison staff, and nothing of her life outside the Corps.
 
 See also: [Tove Strand](/star-rangers/characters/tove-strand/), [Tare](/star-rangers/characters/tare/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), [The Knarr Line](/star-rangers/lore/knarr-line/), [The Tally](/star-rangers/lore/the-tally/).
