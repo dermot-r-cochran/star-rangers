@@ -7576,7 +7576,7 @@ Drawn, not generated. Governments, offices and agencies family (`images.md` § 1
 
 ## 22 December 2026 — Season 21, Episodes 5 and 6, and three portraits: two rounds each (Opus)
 
-The prompts are in `images.md`, sections 134 and 135: `s21e05c01`, `s21e06c01`, `vesna-vantry`, `calla-brede` and `maire-aireach`. Tool: `gemini-3.1-flash-image` at 2K, 16:9. Round 1 was two takes each from those prompts, with the references named there. Round 2 was one edit each, two takes, through `scripts/image-edit.js`: twenty frames in all, every one tagged `generated`, since no frame of his is in any. Dermot's picks, the first four, were filed the same day. Aireach had a third round, recorded at the end of this section, and waits for his pick. The verdicts are under each entry.
+The prompts are in `images.md`, sections 134 and 135: `s21e05c01`, `s21e06c01`, `vesna-vantry`, `calla-brede` and `maire-aireach`. Tool: `gemini-3.1-flash-image` at 2K, 16:9. Round 1 was two takes each from those prompts, with the references named there. Round 2 was one edit each, two takes, through `scripts/image-edit.js`: twenty frames in all, every one tagged `generated`, since no frame of his is in any. Dermot's picks, the first four, were filed the same day. Aireach had a third round, recorded at the end of this section, and a fourth at Dermot's word, whose second take was filed the same day. The verdicts are under each entry.
 
 ### s21e05c01.jpg — edit paragraph as run (from round 1, take 2)
 
@@ -7610,10 +7610,16 @@ Edit this photograph. Keep the woman's pose, her hair and plait, her dark eyebro
 
 **What it taught.** *Folding seats* and *a field shelter* bring back a trestle table, metal chairs and a tent with a zip, whatever the negatives say; an edit that names the shape of each seat replaces them. *A stack of leaves* comes back as a notebook until the binding is refused. A group moved by an edit must be counted afterwards: one of two takes added a fifth person.
 
-### maire-aireach.jpg — round 3, edit paragraph as run (from round 2, take 1; waiting for the pick)
+### maire-aireach.jpg — round 3, edit paragraph as run (from round 2, take 1)
 
 ```
 Edit this photograph. Keep the woman's pose, her white hair and plait, her dark eyebrows, her arched nose, the colours of her clothes, the iron, the bench with the lamp glasses, the window, the furnace, the oven door, the light, the framing and the film grain. Make three changes. First, her build: she is the same woman in her eighties with a bigger, more solid frame and good flesh on it. Her face is clearly broader and fuller, with rounded cheeks that carry no hollow and no shadow under the cheekbone, a strong wide jaw, a sturdy neck with no cords showing, broad shoulders, a deep chest and thick, strong, rounded forearms. Her skin has warm, healthy colour and fine lines. She looks well, vigorous and content, the mouth close to a smile. Her eyes are on the glass at the end of the iron. Second, the glass at the end of the iron is hot from end to end: the same slender hollow tube, glowing soft amber-orange along its whole length, brightest at the far end, with no clear cold part and no crack. Third, the wall at the left, under the window and behind the bench, is even, clean, freshly limewashed white with no marks, patches or grey stains. Nothing else is added: no flames, no text, no other person.
 ```
 
 The second take was fresh, from the prompt in `images.md` with her build rewritten (*a big-framed, solidly built, well-fed woman … her face is broad and full, with rounded cheeks, a strong wide jaw*) and *long face* and *high forehead* taken out. It failed on soot, a hinged iron door and a stained apron. **What it taught:** negatives such as *not gaunt* do not outweigh a feature the prompt asks for. *A long face* on an old woman comes back lean; say the build that is wanted.
+
+### maire-aireach.jpg — round 4, edit paragraph as run (from round 3, take 1; take 2 filed)
+
+```
+Edit this photograph. Keep the woman's pose, her white hair in a plait, her clothes, her arms and hands, the iron, the glowing glass, the bench with the lamp glasses, the window, the furnace, the oven door, the light, the framing and the film grain exactly as they are. Change only her face and hair. She is the same woman in her eighties, of Irish and Iranian descent, and she now looks clearly and warmly feminine, a handsome old woman in excellent health. Her nose is smaller and finer, straight with only a slight arch, in proportion to her face. Her jaw and chin are softer and rounder, her cheeks are full and lifted, with a natural healthy warmth. Her eyebrows are slimmer and gently curved, dark grey. Her eyes are larger, bright, clear and lively, looking at the glass. Her lips are a little fuller, naturally rosy, in a slight smile. Her neck is smooth and graceful. Her white hair is thick, soft and shining, with a natural loose wave drawn back from her face, a few soft strands loose at the temple and ear, going into the same plait. She is still plainly in her eighties: fine lines at the eyes, mouth and forehead, real skin texture. She is not made younger, not glamorous, no make-up, no jewellery, not smoothed. Nothing else is added: no text, no other person.
+```

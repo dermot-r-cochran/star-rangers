@@ -5,6 +5,8 @@ id: maire-aireach
 species: Human
 role: "Keeper of the vigil, and glazier, at Teach na Faire"
 status: Active
+image: "maire-aireach.jpg"
+image_alt: "Máire Aireach, a sturdy, straight-backed woman in her eighties with soft white hair drawn back into a plait and dark brows, in a cream wool top and a slate-blue apron. She holds a blowing iron level in both hands, a tube of glass glowing orange at its end, and looks toward it with a slight smile. Behind her are a white furnace with one round bright opening and, on a bench, a row of five clear lamp glasses."
 aliases: []
 tags: [human, quiet-houses, fellowship-of-light, overfold, vigil, glazier, civilian, season-18]
 description: "The glazier of Teach na Faire, a working house of the Fellowship of Light, who in 2836 UCSD had kept its night vigil for forty years beside her trade: she reads each night's line, initials it, and gives the book to the day."
@@ -59,6 +61,6 @@ She does not look in at the door on the night of a first vigil. A keeper who did
 
 ## What the Record Does Not Hold
 
-The record gives no birth year and no family, and does not say where she was before the house or how she came to glass. It does not name the keeper before her. It names no world for the house. The page carries no portrait.
+The record gives no birth year and no family, and does not say where she was before the house or how she came to glass. It does not name the keeper before her. It names no world for the house.
 
 See also: [Ailbhe](/star-rangers/characters/ailbhe/), [Orsava](/star-rangers/characters/orsava/), [The Fellowship of Light](/star-rangers/lore/fellowship-of-light/), [Overfold](/star-rangers/glossary/overfold/).
