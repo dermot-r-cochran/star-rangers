@@ -18,7 +18,7 @@ permalink: /seasons/s21/e04/
   A small accident. On the walk out to the forward post the navigator's foot slides on the lip of a crack, and her hand comes down on one of the cords of the line. One sound comes from up the line, and every one of the people of the stand in sight takes hold of whatever carries them.
 </p>
 <p class="page-intro">
-  One chapter, and a whole short story: it begins with a step that was wrong before it landed, and ends five days later with two entries read into the camp log by the party's linguist, the second of them short.
+  One chapter, and a whole short story: it begins with a step that was wrong before it landed, and ends five days later with two entries read into the camp log by the party's linguist, the second of them a rendering.
 </p>
 
 {% set seasonNumber = "21" %}
