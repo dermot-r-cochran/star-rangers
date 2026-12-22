@@ -5,6 +5,9 @@ id: quillon
 species: "Made mind"
 role: "The made mind of the survey vessel Long Baseline"
 status: Active
+image: "chapters/s21e05c01.jpg"
+image_alt: "On a bare plain of cracked pale rock in early light, a tall pale mast on a three-toed foot tilts a flat grey head to the sky. Well behind it, at the corner of a low curved pale shelter, four people in grey breathing masks stand still in a row with their faces lifted."
+image_caption: "The camp's link mast on Lentane, which Quillon runs, and the four of the party; from Twenty-Nine of Thirty-One (S21E05C01)"
 aliases: []
 tags: [ai, star-rangers, dark-register, season-21]
 description: "The made mind of the survey vessel Long Baseline. In the early spring of 2842 UCSD Quillon asked for the hull, was given it, and said what would be changed or moved only on a person's word."
@@ -55,6 +58,6 @@ What Quillon has to say about a person's rest is said once.
 
 Whether Quillon holds a rank on the Corps' ladder, and whether and under which instrument Quillon is commissioned, the record does not say. Both are open, and this page settles neither. This page uses no pronoun for Quillon.
 
-The record holds nothing of Quillon before the *Long Baseline*, or of how long Quillon has kept that hull. The page carries no picture: the record gives Quillon a voice, and the voice comes from no place in particular.
+The record holds nothing of Quillon before the *Long Baseline*, or of how long Quillon has kept that hull. It holds no picture of Quillon: the record gives Quillon a voice, and the voice comes from no place in particular.
 
 See also: [Hesper Nakagawa](/star-rangers/characters/nakagawa/), [Vesna Vantry](/star-rangers/characters/vesna-vantry/), [The AI Safety Kernel](/star-rangers/lore/ai-safety-kernel/#please-and-thank-you), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/).
