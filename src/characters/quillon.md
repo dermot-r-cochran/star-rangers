@@ -6,7 +6,7 @@ species: "Made mind"
 role: "The made mind of the survey vessel Long Baseline"
 status: Active
 image: "chapters/s21e05c01.jpg"
-image_alt: "On a bare plain of cracked pale rock in early light, a tall pale mast on a three-toed foot tilts a flat grey head to the sky. Well behind it, at the corner of a low curved pale shelter, four people in grey breathing masks stand still in a row with their faces lifted."
+image_alt: "On a bare plain of cracked pale rock at dawn, a tall pale mast tilts a flat dark head to the sky, its three-toed foot braced and fixed to the rock. Well behind it, four people in grey breathing masks, three in grey-green and one in olive, stand at ease by the yellow door of a long, low, ribbed blue shelter, their faces lifted. Beyond them the rock runs to an empty horizon."
 image_caption: "The camp's link mast on Lentane, which Quillon runs, and the four of the party; from Twenty-Nine of Thirty-One (S21E05C01)"
 aliases: []
 tags: [ai, star-rangers, dark-register, season-21]
