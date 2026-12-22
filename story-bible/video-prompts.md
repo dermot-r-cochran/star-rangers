@@ -5402,3 +5402,36 @@ The speed of the movement is not changed, except that the stop and the start may
 **Judging the re-staged take.** The lines for either part above, and: it fails if the head turns less than about 110 degrees in all (twenty for the first movement, ninety at least after it), changes speed in lurches, or has not come to rest by the end. Two takes at most.
 
 **Judging the set clip.** It fails if the wait is not twelve seconds, give or take a quarter; if the head jumps, creeps or shimmers at the start, the end or the edges of the hold; if a border round the held head can be seen; or if any of the four jumps.
+
+**Re-staged run, 22 December 2026: two takes, neither passes as a clip; the head's movement is taken from take 2.** Same tool and settings, from `start-frame-3.jpg`.
+
+| Take | Head | The rest | Verdict |
+|---|---|---|---|
+| 1 | Rigid; still turning at the last frame | The hut and the ground creep for the whole ten seconds; the four move about | Fails: camera, and no rest |
+| 2 | Rigid, one tilt; turns the other way from the one asked, round past the lens, about 250 degrees by estimate, and rests from 9 s | Ground and hut settle after 4 s; the four keep their places, but their faces and legs go soft from about 6 s | Fails as a clip; the head's first four seconds are clean |
+
+Both carry a music bed (Music 0.86 and 0.71 on the tagger).
+
+**The foot of the mast.** Dermot, on seeing the frame, verbatim: *"Is the mast anchor secure enough?"* It was not: a pole 3.6 metres tall with a broad head, on a foot about 40 centimetres across, held by nothing. The foot was edited on a cut of its own (three takes, take 1 used) and set back: three low legs, each braced to a collar on the pole and pinned to the rock through a round pad. **Guessed**, as the first foot was. The filed chapter picture still has the small foot, the first hut and the even row. The edit asked for:
+
+> Edit this photograph. Change only the foot of the pole. The pole is the lower part of a slender mast 3.6 metres tall that carries a broad flat head at the top, so it catches the wind, and its present small foot could not hold it up. Give it a foot that plainly could, secured to the bare rock. The new foot, in the same matte warm ivory metal as the pole: a short strong round collar, a little thicker than the pole, sleeves the bottom of it. From the collar three straight, stout, flat legs spread out low over the rock, evenly spaced around the pole, one toward the left, one toward the right, and one toward the camera and a little to the left, each about as long as a person's arm, so that the whole foot is about seven times wider than it is now. From the middle of each leg one slim straight brace runs up at a steep angle to a second collar on the pole at about knee height. Each leg ends in a round flat pad, as wide as a hand, lying flush on the rock, and each pad is pinned down by one thick, plain, round-headed dark steel rock anchor driven through its centre into the stone. The feet sit true on the uneven rock with small soft contact shadows. Simple, exact, clean, strong, light enough for two people to carry. The pole itself stays exactly where it is, exactly as thick, as straight and as upright, meeting the top edge of the picture at exactly the same place. Keep the cracked rock, the cracks, the colours, the soft dawn light from the right, the softness and the grain exactly as they are, right up to every edge of the picture. Add nothing else: no guy ropes, no wires, no cables, no sandbags, no concrete, no boxes, no tools, no people, no text.
+
+**The clip as built (`link-mast-candidate.mp4`, 21 seconds, 1280x704, 24 fps).** A composite, no take shown whole:
+
+- **The picture** is the last start frame, checked at full size and at 300 pixels.
+- **The head** is take 2's, seconds 0 to 4.1, cut in with a soft border in the open sky and on the pole, its sky matched to the frame's. In-between frames were computed so that each start and stop could be eased over about a third of a second; between them the speed is the take's own.
+- **The timing:** rest to 2.1 s; the first movement, about twenty degrees, to 3.0 s; **the wait, 12.1 seconds measured in the finished file**; the turn, about 120 degrees, from 15.0 to 18.8 s; rest to 21 s. The angles are estimates from the shape of the head.
+- **The four** sway by a pixel or less, each at their own slow rate, made in post. They do nothing else.
+- **The grain** runs live over everything, the wait included. A first build had one faint pulse at 10.4 s, where the encoder began a new group of frames; the second build has none.
+- **The sound** is made: low open air, and a soft hush for as long as the head moves. No session has listened to it.
+
+**Against the judging lines it passes**, with one departure: the head turns by way of the camera's side and not behind the pole, so its upper face is seen. That way round was this entry's guess and not the chapter's.
+
+**Faults passed, named:**
+
+- The head ends tilted up toward the camera's right, dark blue and flat, and can be taken for a solar panel.
+- The four are nearly motionless; at full screen it may show that they are a still.
+- Dawn colour, hut, stances and foot all differ from the filed chapter picture beside which it would stand.
+- The coveralls may be thin for the hour. No page gives an air temperature; the season's working figures are about 285 K by day and 273 K at night, both assumed (`intake-2026-12-17-s21e03.md`), so first light is just above freezing. A light jacket would suit. Nothing was changed.
+
+**Waits on Dermot's eye and ear.** If he takes it, it is filed as `composite-ai`, not `generated`, with the poster at 9 s, inside the wait. The takes, the start frames, the edits and the scripts that rebuild the clip are in the working folder, outside the repository.
