@@ -2,7 +2,7 @@
 
 Indexed in `open-questions.md`, under *The character pages after S21E06*, per the standing convention.
 
-**Status.** DRAFTED on Fable 5.2, 22 December 2026, on the coordinating session's brief, with him not present. No numbered choice is put to him, and nothing in the change is open. The wording and the selection are `origin: extension` and his to amend.
+**Status.** DRAFTED on Fable 5.2, 22 December 2026, on the coordinating session's brief, with him not present. No numbered choice is put to him, and nothing in the change is open (#3000). The wording and the selection are `origin: extension` and his to amend.
 
 ## What this is built on (`origin: accepted`)
 
@@ -54,7 +54,7 @@ Each is `origin: extension`: a restatement of S21E06C01, *Nobody Behind Them*. Q
 | `quillon.md` | The cradle up after twelve seconds on ground day forty-eight | 3; 1 |
 | | *"I held everything."* | 2 |
 | | The match, shown unasked, in Quillon's words; the entry is Strozzi's, at the lowest band, and does not render what the figure marks | 2; 4 |
-| `renske-maalouf.md` | Twenty-six stretches; the fourth and the ninth; *Ilheru* and *Uthem* written by ear; *"It is on none of them."* | 2; 3 and 4 |
+| `renske-maalouf.md` | Twenty-six stretches; the fourth and the ninth; *Ilheru* and *Uthem* written by ear; the figure on none of her sheets of them speaking to one another | 2; 3 and 4 |
 | | Asked for; her pen stopped; *"I listen."*; asked and not ordered; *"By the middle of the day,"* | 5 |
 
 ## The limits, and how each was kept
@@ -87,9 +87,8 @@ Each is `origin: extension`: a restatement of S21E06C01, *Nobody Behind Them*. Q
 1. **Nakagawa's page says *Fliade*** where the chapter says *another world*. The page already names that world for the same order (*At Rest*) and carries the station's statement of shift 322.
 2. **The heading *The Squall*** on Quillon's page, for the day and nothing else.
 3. **Where days forty-four and forty-eight sit**: one on Vantry's page, one on Quillon's, and neither row on Nakagawa's.
-4. **Strozzi's three lines are cited on the first and the last.**
-5. **Maalouf's *"The letters are her ear and the Corps' alphabet"*** is Strozzi's sentence turned into the page's voice.
-6. **Length**, above all on Nakagawa's page and Strozzi's.
+4. **Maalouf's *"The letters are her ear and the Corps' alphabet"*** is Strozzi's sentence turned into the page's voice.
+5. **Length**, above all on Nakagawa's page and Strozzi's.
 
 ## Choices for him
 

@@ -394,7 +394,7 @@ In order of weight, the weightiest first. (a) is recommended in each; the costs 
 
 **Put to him plainly.** The row is not followed literally in three places, and the intake lists them: *"every night"* is every call since the first night; *"here the party was asked"* is on the page only as the survey lead's wish, entered last; and the reversal does not rest on the marking, which could not meet the condition Nakagawa named on day 41. The design's table for days 42 to 50 is changed by one exchange, days 44 and 45, and its total of seventeen stands.
 
-## The character pages after S21E06 — `intake-2026-12-22-s21-character-pages-e06.md`, 22 December 2026 — DRAFTED by Fable on the coordinating session's brief; no choice put to him; nothing open
+## The character pages after S21E06 — `intake-2026-12-22-s21-character-pages-e06.md`, 22 December 2026 — DRAFTED by Fable on the coordinating session's brief; no choice put to him; nothing open (#3000)
 
 Revisions to five published character pages (`nakagawa.md`, `ernesto-strozzi.md`, `vesna-vantry.md`, `quillon.md`, `renske-maalouf.md`) for Episode 6 of Season 21, which he ruled on 22 December 2026, his *"All as recommended"*, (c) on choice 1 and (a) on choices 2 to 10 (#2979). The work is the treatment's choice 5 (a), his *"Yes to both, as recommended"* of 15 December 2026, with (b) and (c) not taken, and follows the precedents for these pages, #2911, #2922 and #2976 (`origin: accepted`). He gave no new word for it. Every added sentence restates the chapter; the selection and the wording are `origin: extension`, his to amend.
 
