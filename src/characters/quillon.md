@@ -56,6 +56,18 @@ That evening, after the party had eaten, Quillon spoke again, with the pause bef
 
 Quillon showed the match and said nothing of what the figure is. The entry is Strozzi's, made that night at the lowest band the register admits, and it does not render what the figure marks ([Nobody Behind Them (S21E06C01)](/star-rangers/seasons/s21/e06/s21e06c01/)).
 
+## Until It Is Light
+
+On the afternoon of ground day fifty-five the javelin's cradle was to be raised for the saying of the party's one sentence, and stand the night. The navigator had asked Quillon for the cradle, and Quillon asked for one thing before being told ([As the Light Goes (S21E07C01)](/star-rangers/seasons/s21/e07/s21e07c01/)). *"Since the forty-first day I have held everything I run while a call of theirs is running. What is said tonight is not a call of theirs. I should like to treat it as one. From the hour the four of you are in place I would hold the mast, the carrier and the plant, and the cradle as it stands, until one of you tells me that it is light. May I, please?"*
+
+The survey lead asked about the link. *"With the mast still, I lose the camp for most of the night. The unit will hold what it has. You will not hear from me, and I will not hear you."* Then there was the pause again. *"So I cannot tell any of you tonight that you are short of sleep. All four of you are. I say it now, once, for the night."* Leave was given: *"Hold everything, from the hour we are in place until you are told."* The survey lead stood ten minutes in front of the cradle and asked for it. *"Lifting. Thank you."* The cradle was still for twelve seconds after the first of its lift.
+
+The four were at the forward post from an hour before dusk until first light. *"Quillon,"* said the survey lead then. *"It is light."* The answer took longer than a part of a second. *"Thank you. I have the camp again."* And after the pause: *"I could not see whether any of you slept. If none of you did, it is thirty-one hours. I say that once."* ([This Is Sixty (S21E07C02)](/star-rangers/seasons/s21/e07/s21e07c02/)).
+
+At dusk on ground day fifty-eight one of the two of the people of the stand at the last poles said a stretch before the dusk stretch, thirty metres from the shelter wall. Quillon brought it to the table after the party had eaten, with the pause before it. *"Principal Officer. The alignment has a thing tonight that I did not look for. May I show it?"* It was the first part of the stretch on which every call toward the camp has opened, without the short figure that has closed it on every sheet since the first night. Quillon showed it and gave no reading of it. The entry is Strozzi's, read into the log the next morning at the lowest band the register admits, on one occasion, and why the figure is absent is not rendered.
+
+The camp was struck on ground day fifty-nine. On the sixtieth morning the navigator read the certificate out, the log was closed, and Quillon spoke to her, a part of a second late. *"The hull is where your plan has it. I have nothing left on the rock. Thank you."*
+
 ## Character Notes
 
 Quillon says *please* when asking and *thank you* when answered.
