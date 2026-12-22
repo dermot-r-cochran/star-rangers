@@ -11,7 +11,7 @@ aliases:
 tags: [healer, constraint-literacy, boundary, etheric, conceptual-layer, itinerant, central-fatigue, medical]
 description: "An itinerant healer who works boundary-proximate settlements, treating the body by ordinary medicine and the pattern by constraint-literate craft. She is not a mystic, she is precise about which of the two she is doing, and she is running down a reserve nobody is screening."
 image: "sorcha.jpg"
-image_alt: "An older woman with grey-fair hair tied back, in plain homespun, leaning over a blanketed figure in a candlelit stone room, both hands resting on the blanket and a worn leather satchel at her hip."
+image_alt: "Sorcha, a woman in her sixties with long silver-fair hair loose in the wind, in a long moss-green coat over dark clothes, a plain dark satchel at her hip. She walks over frosted grass beside a line of slim white markers, beginning to smile at someone out of view. Behind her are low, rounded white buildings with lit windows, under a large pale moon."
 ---
 
 She arrives after the physicians have gone, which is not a criticism of the physicians. They treated what was there to treat. Sorcha's work begins with the part of the case that did not resolve when the injury did.

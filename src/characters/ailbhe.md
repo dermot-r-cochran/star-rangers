@@ -6,7 +6,7 @@ species: Human
 role: "Binder at Teach na Faire; in the turn of its sitters since her first vigil, on the longest night of 2836"
 status: Active
 image: "ailbhe.jpg"
-image_alt: "Ailbhe, a freckled young woman of twenty-four with copper-brown hair pinned up, in a green wool top and a linen apron. She sits at an old wooden bench smiling at the needle in her fingers as she sews a stack of folded pages on an upright wooden sewing frame. One thick closed book with a ribbon lies on the shelf above the frame."
+image_alt: "Ailbhe, a woman of twenty-four with long copper-brown hair blown back, in a long russet coat over a pale grey high-necked top. She walks up a pale hill road, smiling, with a flat cream packet under her arm. Behind and below her are rounded, plant-roofed houses in an autumn valley."
 aliases: []
 tags: [human, quiet-houses, fellowship-of-light, vigil, binder, civilian, season-18]
 description: "A binder at Teach na Faire, a working house of the Fellowship of Light, raised over a bakehouse a day down the road, two years at the bench in 2836 UCSD, who asked at midsummer of that year to sit her first vigil on the longest night, said at the house's table that the asking was hers, and sat it."
