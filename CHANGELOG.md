@@ -78,6 +78,8 @@ Season 21, *The Measure*, reaches its end: *Nobody Behind Them* and the two-chap
 
 ### Fixed
 
+- **The designs extractor reads Lorien's new portrait** (`scripts/extract-designs.js`, 2026-12-22, Opus). Its rule quoted the alt text of the portrait remade today, so the quote is updated to the page's present words.
+
 - **Weekly critic read of 21 December 2026: the four findings left open** (2026-12-22, Fable; `story-bible/open-questions.md`). One applied, as a clarification (an error of count): `src/seasons/s21/e04/s21e04c01.md` no longer calls Strozzi's second log entry *"shorter"* (it is 144 words to the first's 118), and `src/seasons/s21/e04/index.md` calls it *"a rendering"*, not *"short"*. `origin: extension`, under the canon rule; no canon fact changes. Two left as they stand, his to overrule: *"four jars of oil"* (S20E03) and *"the oldest woman on the shelf"* (S20E05). One is put to Dermot and nothing is changed for it: why Season 20's shelf people age as in our century.
 
 ## [1.106.0] — 2026-12-21

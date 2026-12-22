@@ -300,7 +300,7 @@ const DESIGNS = [
     owner: { text: "Lorien the Wanderer, independent contractor", quote: "She flies the Restless Verge, a stripped-down long-range courier hull refitted for solo operation" },
     era: { text: "in service at the record's present", quote: "She flies the Restless Verge" },
     sources: [["src/characters/lorien-the-wanderer.md", "She flies the Restless Verge, a stripped-down long-range courier hull refitted for solo operation"]],
-    images: [{ path: "characters/lorien-the-wanderer.jpg", check: "interior", evidence: ["src/characters/lorien-the-wanderer.md", "standing in the compact cabin of her courier ship"], note: "Her portrait, in the cabin." }],
+    images: [{ path: "characters/lorien-the-wanderer.jpg", check: "interior", evidence: ["src/characters/lorien-the-wanderer.md", "She stands in the small, smooth, pale cabin of her courier ship"], note: "Her portrait, in the cabin." }],
   },
   {
     id: "mereton", name: "Mereton", kind: "ship", sheet: null, principles: [],
