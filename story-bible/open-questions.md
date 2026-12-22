@@ -329,7 +329,9 @@ Six findings of the review were his. Each was put to him with its options and a 
 5. **The home page's newest lore.** (b): left as it is.
 6. **"The month".** (b): the hero line keeps it. The thread's description and the README row say *the first posting*. This amends *A month, not a year* in `intake-2026-11-09.md`, ruled when Season 9 covered thirty days.
 
-## S21E06, *Nobody Behind Them* — `intake-2026-12-21-s21e06.md`, 21 December 2026 — DRAFTED by Fable on his *"bring forward one fable task"*; ten choices OPEN; the pull request is held for his ruling
+## S21E06, *Nobody Behind Them* — `intake-2026-12-21-s21e06.md`, 21 December 2026 — DRAFTED by Fable on his *"bring forward one fable task"*; RULED 22 December 2026, all ten settled
+
+**RULED, 22 December 2026.** His words, verbatim: *"All as recommended"*. Choice 1 is **(c)**, the recommendation put to him, which keeps his Episode 5 ruling on choice 3 whole: the rows for days 44 and 48 stand and no reading is filed (Strozzi's guess, his filing, *"File it."*, the scene-4 echo and the matching `canon_facts` sentence are cut). Choices 2 to 10 are **(a)** as drafted; the title is *Nobody Behind Them*. Also landed with it: scene 4's *"The same morning's third order kept the day of it back"* is cut, as reaching E07C01's recognition early; and Vantry's *"eight mornings"* is *"nine mornings"* (days 52 to 60), as her Episode 5 count counted its own day. The full record is under *His ruling* in the intake.
 
 The sixth chapter of Season 21, *The Measure*, drafted on his word of 21 December 2026, relayed verbatim as *"bring forward one fable task"* (`origin: his`). That starts the work and approves none of it. The outline row and what it rests on are `origin: accepted`. Everything else in the chapter is `origin: extension`, and the ten choices below are `origin: recommendation` until he rules. The two held pages stay held, and the name of the stand's people is on no page.
 

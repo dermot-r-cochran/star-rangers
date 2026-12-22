@@ -257,8 +257,9 @@ against `src/seasons/` on 20 October 2026 and held.
   went, how the hull's mind is seen before it moves anything, and that two
   orders are held while a tenth call is answered.
   Episode 6, S21E06C01 *Nobody Behind Them*, is drafted (21 December 2026),
-  on his *"bring forward one fable task"*, and is NOT RULED: ten choices
-  are open (`intake-2026-12-21-s21e06.md`). It settles which of days 42 to
+  on his *"bring forward one fable task"*, and was RULED on 22 December
+  2026, *"All as recommended"*: (c) on choice 1, (a) on the other nine
+  (`intake-2026-12-21-s21e06.md`). It settles which of days 42 to
   50 had a length taken, what the navigator does with her sentence, where
   the third order of the first day came from, and what the desk can build.
 
