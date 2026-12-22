@@ -36,7 +36,7 @@ He spent his free watches in the simulator bay. The board at the fourth seat wen
 
 He noticed that it never went blank in the first hour. He asked the officer who keeps the bay whether he might sit at that seat through a whole watch with the housing open, and he wrote down the time of every blank. Each one came after the frame under the board had warmed. A connector behind it was seated a little proud. It held while the frame was cold and lost contact as the frame grew. Every test had been made on a cold frame. He reseated it under the officer's eye, and the board has not gone blank since.
 
-The officer then gave him the bay's list of faults that had been reported and cleared more than twice. There were seven on it. By the end of 2826 he has found the cause of four.
+The officer then gave him the bay's list of faults that had been reported and cleared more than twice. There were seven on it, the fourth seat's among them. By the end of 2826 he has found the cause of four, counting that one.
 
 ## Character Notes
 

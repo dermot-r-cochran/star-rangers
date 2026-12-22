@@ -2,7 +2,7 @@
 
 Open questions raised here are indexed in `open-questions.md`, in the section *Seven more character seeds, the Corps' world*.
 
-**What this is.** One more of the character seeds accepted on 8 December 2026 gets a character page. One page under `src/`, no lore page, no chapter, no image, no `canon_facts`, and no edit to any existing page under `src/`. Drafted by Fable. The figures are for Opus to check (`CLAUDE.md`, *Which model does which work*).
+**What this is.** One more of the character seeds accepted on 8 December 2026 gets a character page. He is the fifth of the seven with one, after Saoirse Dunmore, Lucan Castellan, Quillon and Merith Anwen. One page under `src/`, no lore page, no chapter, no image, no `canon_facts`, and no edit to any existing page under `src/`. Drafted by Fable. The figures are for Opus to check (`CLAUDE.md`, *Which model does which work*).
 
 ## His direction
 
@@ -47,7 +47,7 @@ What the record says:
 
 - The Academy page, *Colleges and Schools*: a college *"owns the corps' certification criteria and the examinations against them"*, and a school *"covers a branch inside that corps: the piloting and navigation track, the boundary-safety track, the research track, the security track"* and *"owns the specific competencies of one kind of work"*.
 - One page places that school in a college. Essarith is *"an instructor at the Survey Corps' college, in the school the Academy's page calls the piloting and navigation track"*, teaching cadets in 2826 UCSD.
-- Karla Wender *"entered as a Novice on the piloting and navigation track"*, so a Novice is already on a track.
+- Karla Wender's page: *"Entered the Corps as a Novice on the piloting and navigation track about 2800 UCSD"*. So a Novice is already on a track.
 - The Navigation Corps certifies routes. No page gives it a piloting school, and no page says that only one college has one.
 - The ladder, *Two Ladders, Fused*: advancement from Novice to Chief is *"documented, examined, and appealable"*. `guild-distinctions.md`: a certification *"is checked against a standard, it is passed or failed"*.
 - *As Flown* (S00E06C01, 2723 UCSD): the Safety Corps' first board certified a profile *"with turn-back criteria read before the threshold"*, and its assessor says of a judgement with no written criterion, *"I can't examine a trainee against it."* The record's own word for where such work is watched is *the simulator bay* (the same chapter).
@@ -75,7 +75,7 @@ Every item below is **origin: extension**, and the rule it extends is named with
 3. **Two sittings, early summer and autumn of 2826, failed on the same finding**, *turn-back not called at the criterion*. He called it thirty-one seconds late, then nine. Both times he had held the profile to find the cause of the fault, and both times he found it.
 4. **The fumble, by the rule of 12 December 2026** (*a hero drops the bag, and then works out why*). The mistake is his own and is a misreading: he took the first finding for a finding about speed, and spent four months getting faster at finding faults. The page shows the working-out. He put the two findings side by side and read them as a fault log, and saw that neither says what the fault was or whether he found it. It ends in understanding, and nobody is punished. He appealed neither finding.
 5. **The repair.** A board at the fourth seat of the bay went blank for about a second at a time. It was reported five times and cleared five times, each time correctly, since every test was made on a cold frame. He sat a whole watch at it with the housing open, logged each blank, and found a connector seated proud that lost contact as the frame warmed. He reseated it under the eye of the officer who keeps the bay. Extends the ladder's *"held under a qualified officer's supervision"*. The physics is ordinary thermal expansion.
-6. **The list.** The officer gave him the bay's faults that had been reported and cleared more than twice: seven, of which he has found the cause of four by the end of 2826.
+6. **The list.** The officer gave him the bay's faults that had been reported and cleared more than twice: seven, the fourth seat's among them. By the end of 2826 he has found the cause of four, counting that one.
 7. **Six character notes**, each an act. Two are his habits at a housing. Four are the newcomer's eye, and each shows a rule a page already states: he took a graphite shell for an engineer and learned to read the tab (`rank-insignia-and-uniform.md`); he looked for a commander's name on his confirmation and found the college's (Academy, *Intake*); he took returning instructors for a school that could not keep its teachers (Academy, *Instruction Is a Posting*); and he has asked that his two sittings be taught by name (Academy, *What Is Taught*). The page does not say whether the school has taken them.
 8. **Marked absent:** birth year, family, world of birth and who recommended him; where the college sits; the officer who supervises him and the officer who keeps the bay; whether he has sat in Essarith's room; how many sittings the school allows and whether he sits a third; whether his track changes; what he looks like.
 
@@ -125,7 +125,7 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 | The finding | *turn-back not called at the criterion* | Six words. The term *turn-back criterion* is the record's |
 | The late calls | Thirty-one seconds, then nine | Chosen |
 | The fault he found | A connector seated proud at the fourth seat's board; five reports, five clearances | Chosen |
-| The list | Seven faults; four found | Chosen |
+| The list | Seven faults, the fourth seat's among them; four found, counting it | Chosen |
 | Instructors gone back to the field | Three in his first year | Chosen |
 | His first-week mistake | A pilot in a graphite shell, asked about a pump | Chosen. Graphite is the Engineering Corps' shell and indigo the piloting tab |
 | Home | Not given | See *Open points*, 5 |
@@ -147,7 +147,7 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 3. **Four months between sittings.** Early summer to autumn of 2826. The page says *for four months* twice and *in those four months* once.
 4. **Six words.** *turn-back / not / called / at / the / criterion*, counting the hyphened word as one.
 5. **The seat.** Reported five times and cleared five times; the list is of faults reported and cleared *more than twice*, which five satisfies.
-6. **The list.** Seven faults, four found, three not. The page gives the first two figures only.
+6. **The list.** Seven faults, the fourth seat's included; four found, that one included; three not. The page gives the first two figures only, and the description's *four faults* is the same four.
 7. **The marks.** Two bars are a Cadet's. Deep olive is the Survey Corps' shell, graphite the Engineering Corps', and indigo the piloting and navigation tab (`rank-insignia-and-uniform.md` and the ladder page).
 8. **The physics of the fault.** A frame that warms grows, and a connector seated proud can hold cold and open warm. Whether *proud* and *as the frame grew* say that correctly is Opus's to check.
 9. **Whether a first sitting can fall about three months after confirmation.** Shepherd went from Cadet to Deputy inside 2826, so the ladder allows it. Whether the school would sit a Cadet that early is a judgement.
