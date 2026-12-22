@@ -2893,6 +2893,18 @@ Each is `origin: extension`, his to overrule.
   medicine is new to the record with this ruling. **It is never stated on a
   page**, and the season stays silent on it, as on everything in this
   section.
+- **A slight lowness, and a solution ahead** (Dermot, 22 December 2026,
+  verbatim *"slightly depressed but they eventually find a solution"*;
+  `origin: his`. What follows is a **reading** of those words, the rounds'
+  and Fable's, and his to correct). The shelf's people are a little low in
+  spirits about the medicine having run out. It is slight: a quiet lowness
+  that goes about its work, and never despair, illness or misery. *"Nobody
+  lacks anything"* (her design, section 2) and care being met both stand.
+  They eventually find a solution. That lies ahead of Season 20, which is
+  written and stays as it is. Who finds it, how, when, in which season and
+  what it is are **open, and his to decide**; nothing here proposes one, and
+  no chapter or prompt anticipates one. Never stated on a page until he
+  says so.
 
 ### Figures to check
 
