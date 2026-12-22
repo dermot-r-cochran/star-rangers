@@ -2,7 +2,7 @@
 
 Indexed in `open-questions.md`, under *The character pages after S21E07*, per the standing convention.
 
-**Status.** DRAFTED on Fable 5.2, 22 December 2026, on the coordinating session's brief, which relayed his words of that day: *"start the character pages after Episode 7"*. Held unmerged for the coordinating session's check against the chapters, by the brief. No numbered choice is put to him. One published sentence is corrected, and is listed below with its old and new text. The wording and the selection are `origin: extension` and his to amend.
+**Status.** DRAFTED on Fable 5.2, 22 December 2026, on the coordinating session's brief, which relayed his words of that day: *"start the character pages after Episode 7"*. Held unmerged for the coordinating session's check against the chapters, by the brief (#3006). No numbered choice is put to him. One published sentence is corrected, and is listed below with its old and new text. The wording and the selection are `origin: extension` and his to amend.
 
 ## His words (`origin: his`)
 
@@ -29,12 +29,12 @@ Five published pages are extended. No front matter is changed, no chapter is edi
 | Page | Where the new text goes | Words added, about |
 |---|---|---|
 | `nakagawa.md` | Eight paragraphs at the end of *What the Record Holds* | 1,500 |
-| `renske-maalouf.md` | Five paragraphs at the end of *On Lentane* | 1,060 |
+| `renske-maalouf.md` | Five paragraphs at the end of *On Lentane* | 980 |
 | `ernesto-strozzi.md` | Four lines at the end of *Known History* | 1,010 |
 | `vesna-vantry.md` | Eight lines at the end of *Known History* | 1,000 |
 | `quillon.md` | A new section, *Until It Is Light*, after *The Squall* | 500 |
 
-**These run to about twice what the pages gained after Episode 6**, for two chapters against one: about 5,100 words against 2,450, where the chapters are 8,800 words against Episode 6's one. A first draft ran to about 5,900 and was cut. *What was left out* says what went. Length is the first thing a reviewer may turn.
+**These run to about twice what the pages gained after Episode 6**, for two chapters against one: about 5,000 words against 2,450, where the chapters are 8,800 words against Episode 6's one. A first draft ran to about 5,900 and was cut. *What was left out* says what went. Length is the first thing a reviewer may turn.
 
 ## The corrected sentence
 
