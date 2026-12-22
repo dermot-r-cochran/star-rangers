@@ -243,13 +243,13 @@ reading*.
 
 ---
 
-## The Ossiri and Lentane: the first form of the two held pages — `intake-2026-12-22-ossiri-lentane-first-form.md`, `ossiri-pages-draft.md`, 22 December 2026 — DRAFTED by Fable at his *"Prepare the draft"*; NOT RULED, not published; five choices OPEN, his
+## The Ossiri and Lentane: the first form of the two held pages — `intake-2026-12-22-ossiri-lentane-first-form.md`, `ossiri-pages-draft.md`, 22 December 2026 — DRAFTED by Fable at his *"Prepare the draft"*; RULED 22 December 2026, (a) on all (*"All as recommended"*); not published, a picture owed on each
 
 The two lore pages held since 15 December, written in their first form now that Season 21 is finished: `src/lore/planets/lentane.md` and `src/lore/ossiri.md`, in a pull request opened as a draft and held for him to read. Merging it publishes both, and that is his decision. His words, verbatim, answering "Shall I prepare the two held pages as a draft for you to read?": *"Prepare the draft"* (`origin: his` for the direction). When they go live and what each gap becomes is `origin: accepted` (the treatment's choice 12 (a), his *"Yes to both, as recommended"*, 15 December 2026, with (b), (c) and (d) not taken), and so is the line at the top (his *"add the gentler line when those pages go live"*, 17 December 2026). The five choices below are `origin: recommendation`.
 
 **In brief.** Each page holds only what the mapping pass or the contact party saw or measured, what can be worked from that, an officer's reading with its name and band, or what was entered with no reading. Twenty-eight sentences or sections of the draft of 15 December stay held: seventeen because a chapter keeps the matter open, eleven because nobody in the record could yet know it. The seven the treatment already held stay held, and so does *Away from the Stand*. `ossiri-pages-draft.md` lists each with its reason and keeps the old pages whole.
 
-**Open, his, most important first.** (a) is recommended in each.
+**Ruled, 22 December 2026,** (a) on each, his *"All as recommended"*, with a sixth point: the people's page no longer sets the twelve seconds beside the swing of a stem. As they were put:
 
 1. **How much the first form explains.** (a) What was seen, measured, worked and read at a band, with the design's explanations held. (b) The design's account in the Archive's own voice, as first drafted. (c) As (a), with a closing section giving the design's account as a supposition.
 2. **How the Archive comes by the name *Ossiri*,** which no chapter prints. (a) The page says it is the Archive's filing name and does not say whose word it is; the ruled sentence stays held. (b) The ruled sentence now, with no hearing given. (c) His word on who heard it. (d) The record's own name for them, as *Pandoids* is, which reverses the ruling of 15 December.

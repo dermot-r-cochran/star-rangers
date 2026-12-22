@@ -2,7 +2,7 @@
 
 Open questions raised here are indexed in `open-questions.md`, under *The Ossiri and Lentane: the first form of the two held pages*, per the standing convention.
 
-**Status.** DRAFTED on Fable, 22 December 2026. **NOT RULED and not published.** The two pages are on the branch `lore/ossiri-lentane-first-form`, in a pull request opened as a draft and held for Dermot to read. Merging it publishes both pages, and that is his decision. Five choices are put to him below, each `origin: recommendation`.
+**Status.** DRAFTED on Fable, 22 December 2026. **RULED the same day, (a) on every point (*Ruled*, below); not published, since each page still owes a picture.** The two pages are on the branch `lore/ossiri-lentane-first-form`, in a pull request opened as a draft and held for Dermot to read. Merging it publishes both pages, and that is his decision. Five choices are put to him below, each `origin: recommendation`.
 
 ## His words
 
@@ -76,7 +76,7 @@ Each is a sentence of the draft of 15 December that states as settled ground som
 
 1. The people's page's opening, *they tell you where they are going … visitors have generally taken it for slowness*: held. It is the recognition, which no entry files.
 2. *The Showing* as a named custom: held. Published as the rows of the log and Strozzi's low-band reading of the raised javelin.
-3. The measure as *one swing of the home stem*: held. Twelve seconds as measured; the swing on the planet page; no entry joins them.
+3. The measure as *one swing of the home stem*: held. Twelve seconds as measured; the swing on the planet page; no entry joins them. *(As ruled, 22 December: the people's page no longer mentions the swing.)*
 4. *Haste is moving unshown*, and *rude to hurry*: held. Their manners are on no entry.
 5. The body carries the stance and the voice the matter: held. No pose has been read.
 6. *The length of a hold is part of the word*: held. The two voices' rests as measured.
@@ -125,6 +125,12 @@ Said plainly, since the pages are held for exactly this.
 - Each page renders with no picture of its own. Its sharing card falls back to the site's home image, the ascent javelin.
 - The canonical site and the editions `sciencefiction`, `fellowship` and `church-space` carry both pages. No young-adult or children's edition does, so no build shows the `plain:` line alone.
 - `npm test` passes, with one new warning from the revelation ledger, which is not a failure: *"src/lore/ossiri.md: revealed_by s21e03c01, whose body never mentions "Ossiri""*. It is true, it is choice 2, and it was not added to the script's accepted list.
+
+## Ruled, 22 December 2026
+
+His words, verbatim: *"All as recommended"*, on six points put to him with passages quoted: the five below, (a) on each, and one added by Opus's read. **The twelve seconds:** the people's page set them beside the swing of a stem and said that nobody had joined the two, which pointed at the answer. That comparison is cut; the first sentence, that no entry gives the twelve seconds a reason, stays, and the swing stays on the planet page. On point 5 he was also told that the page carries the two voices' names.
+
+Opus's read also corrected one count: the seven quick movements and seven turnings are counted to the evening of day 32 (S21E04C01), not to the party's leaving. The oxygen figures agree: three tenths of an atmosphere with three parts in ten of oxygen gives about the oxygen of six and a half thousand metres on Earth, and six parts in ten gives the shelter about that of 1,300 metres.
 
 ## Choices for him: five
 

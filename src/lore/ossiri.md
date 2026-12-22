@@ -51,7 +51,7 @@ The party gave that count back thirty-two times and was answered with eight on t
 
 A rest is kept in the light as well. At thirty metres, by day, the listener saw that the one calling did not move at all while a rest ran. Between rests the stance changed, in a limb, the free end of the line or the set of the fore-body, and was then held. Her sheet has no line for that, and she did not make one up.
 
-The record has no entry of anyone's that gives the twelve seconds a reason. [Lentane's](/star-rangers/lore/planets/lentane/) page gives the swing of a stem with a person on it as ten to fourteen seconds. The two figures stand on their two pages. No officer of the party filed anything that joins them, and this page does not.
+The record has no entry of anyone's that gives the twelve seconds a reason.
 
 ## By Night and by Day
 
