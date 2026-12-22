@@ -1,6 +1,6 @@
-# Intake: a people of the Fifth Millennium whose magic is empirical (22 December 2026)
+# Intake: the Barsuni, a people of the Fifth Millennium whose magic is empirical (22 December 2026)
 
-**Status.** The people and their place in the count are RECORDED (22 December 2026, *"Yes, record it"*, `origin: accepted`). Everything under *Proposed* is Opus's suggestion, `origin: recommendation`, and is not ruled. Story bible only: no page under `src/` changes, and no first-cycle page learns of them. Indexed in `open-questions.md`.
+**Status.** The people and their place in the count are RECORDED (22 December 2026, *"Yes, record it"*, `origin: accepted`). Their name is *the Barsuni* (the same day, `origin: his`). Everything under *Proposed* is Opus's suggestion, `origin: recommendation`, and is not ruled. Story bible only: no page under `src/` changes, and no first-cycle page learns of them. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
@@ -18,6 +18,20 @@ Asked *"Shall I record this people in the story bible as one of the four open pe
 2. **The premise is his, as quoted**: newly discovered; simple tools; what looks like a system of magic, and is a body of solutions that work, found by trying, with no scientific account of why.
 
 He was told in the same message that the suggestions below would be marked as proposals, so his yes does not rule them.
+
+## The name (`origin: his`)
+
+Told that their name was his whenever one came to mind, he answered, the same day:
+
+> Barsuni
+
+**They are the Barsuni.** Settled with it (`origin: extension`): the form is used for the people as a whole, as *Ossiri* is.
+
+- **Searched in the record** (`src/`, `story-bible/`, `lib/`, `CLAUDE.md`): not in use. The nearest word is *Barsik*, a cat's name (`src/characters/agent-barsik.md`).
+- **Searched on the web,** one plain search: no people, place or fictional species of that name was found, only similar surnames.
+- **One echo, noted and not an objection:** *Barsoom*, Edgar Rice Burroughs's Mars, shares the first four letters.
+
+**Not said, so open:** whether it is their own word for themselves or one the visitors use, what it means, how it is said, the form for one person, and what their world is called.
 
 ## What already binds (`origin: extension`)
 
@@ -43,7 +57,7 @@ No page was found that calls science an archetype. The search was by keyword ove
 
 ## Left open
 
-Their name, which is his. Their body, world, ecology, mind and language, which are Fable's design. Who found them, when, and by what route. Whether they join the Community. Whether any season meets them. The thread `fifth-millennium` stays reserved and unregistered.
+What their name means and whose word it is. Their body, world, ecology, mind and language, which are Fable's design. Who found them, when, and by what route. Whether they join the Community. Whether any season meets them. The thread `fifth-millennium` stays reserved and unregistered.
 
 ## Who wrote it
 
