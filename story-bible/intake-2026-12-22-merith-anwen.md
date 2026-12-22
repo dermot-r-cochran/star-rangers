@@ -126,7 +126,7 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 6. **The reading.** 12 + 5 = 17.
 7. **The enrolled words.** *at / its / last / port / on / the / day / it / left*: nine.
 8. **The years of the case.** The change of form is enrolled in 2798 and the answer in 2799; the character page calls the first *the draft of the year before*. 2798 − 2712 = 86, and the Board's page says *for more than eighty years*.
-9. **"For most of its life it was read nowhere else."** If the standard is as old as the compact, it had 2712 − 2543 = 169 years in one star system and has had 2826 − 2712 = 114 since. The page marks the year of the standard's first enrolment absent, so the sentence holds for any first enrolment before 2598 UCSD (2712 − 114). The Concord page puts navigation law under the compact from the founding.
+9. **"For most of its life it was read nowhere else."** If the standard is as old as the compact, it had 2712 − 2543 = 169 years in one star system and has had 2826 − 2712 = 114 since. The page marks the year of the standard's first enrolment absent, so the sentence holds for any first enrolment before 2598 UCSD (2712 − 114). **Changed at Opus review, 22 December 2026:** the page now says *"for a long time"*, which needs no founding year. The Concord page puts navigation law under the compact from the founding.
 10. **Whether tens of light-years is the right scale for trading ports.** The table in *Natural Limits of Reach* gives a polity of a thousand systems a radius of about 40 light-years, so ports beyond fifteen light-years are ordinary.
 
 ## Open points, as options
@@ -139,7 +139,7 @@ None of these is a dilemma. Each stands as drafted unless he says otherwise.
 4. **Where the Board sits.** (a) Marked absent, as drafted. (b) On Mars, in the chamber the Concord page's picture shows. (c) In rooms lent by subscribing governments in turn. **Recommended: (a)** until a chapter needs the room.
 5. **Her age.** (a) Not given, as drafted. (b) Given when a page needs it: she came to the Board at about twenty-five and is about sixty in 2826. **Recommended: (a).** Basis: either reading sits well inside the ages the ladder page gives for a working human life.
 6. **The Board's part in 2790.** (a) One sentence, as drafted. (b) Cut it. **Recommended: (a).** Basis: the Concord page already gives the navigational argument to the standards boards.
-7. **Links back from the Concord and Enrolled Text pages.** (a) None now, as the pages of 15 December did. (b) One *See also* line on each, as an extension. Neither page is locked. **Recommended: (b), as Opus's to add at review if it agrees.** Nothing in this change edits either page.
+7. **Links back from the Concord and Enrolled Text pages.** (a) None now, as the pages of 15 December did. (b) One *See also* line on each, as an extension. Neither page is locked. **Recommended: (b), as Opus's to add at review if it agrees.** **Opus review, 22 December 2026:** one *See Also* line added to the Concord page, which is where a reader would look for its boards; the Enrolled Text page is left alone.
 
 ## Owed
 

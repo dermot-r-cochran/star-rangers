@@ -10,7 +10,7 @@ known_note: "Every pilot and dock master works to its standard. Few people outsi
 era: historical
 ---
 
-The navigation standard was written for one star system, and for most of its life it was read nowhere else.
+The navigation standard was written for one star system, and for a long time it was read nowhere else.
 
 The **Navigation Standards Board** is one of the standards boards of the [Solar System Concord](/star-rangers/lore/solar-system-concord/). It keeps the navigation standard: how a vessel declares itself to a dock, how vessels behave near a dock and near one another, and how much notice a change to any of that must be given. The standard is not part of the Concord's compact. It is a standing instrument made under the compact's navigation-law clauses, and it is kept the way the compact is kept. Its founding text is never edited in place, and every change is enrolled beside it in [difference form](/star-rangers/lore/the-enrolled-text/).
 
