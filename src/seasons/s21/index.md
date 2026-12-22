@@ -34,6 +34,9 @@ permalink: /seasons/s21/
 <p class="page-intro">
   Episode 6 opens on weather: a squall crosses the stand, and everyone of the stand in sight takes hold. From the voices afterwards the linguist files, at his lowest band, what two of them are called by the others, and one marking that is on the squall and on every call made toward the camp. The navigator reads a sentence into the log where she had given a table. The survey lead reads an order of the first day against the file on four mornings, enters where it came from, and withdraws it, and the desk builds the one sentence it can.
 </p>
+<p class="page-intro">
+  Episode 7 opens on a sentence, and closes the season in two chapters. The party's listener, who has said nothing to anyone on this world, is asked to say the one thing the desk has built. The javelin is raised and left standing, the four go out to the forward post for the night, and the sentence is said from the post's mark as the light goes and again after dark. Then there are five days, in which the post and the camp are struck and nothing that was brought is left, and a sixtieth morning.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (21 | threadForSeason).id }}/">{{ (21 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "21" %}

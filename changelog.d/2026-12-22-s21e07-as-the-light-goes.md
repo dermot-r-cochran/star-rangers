@@ -1,0 +1,3 @@
+### Added
+
+- **S21E07, the two-chapter finale of Season 21, *The Measure*: *As the Light Goes* and *This Is Sixty*** (`src/seasons/s21/e07/`, 2026-12-22, Fable). Ground days 55 to 60. The party's listener says the one sentence the desk built, as the light goes and again after dark; a voice answers the second saying; the linguist files, at a low band, what a line of the ninth night had asked for. The post and the camp are struck, and the javelin is thrown on its day. Sixteen `canon_facts`. A draft, `origin: extension`: thirteen choices are open for Dermot and nothing is ruled. Record: `story-bible/intake-2026-12-22-s21e07.md`, indexed in `open-questions.md`.
