@@ -5303,3 +5303,64 @@ Devised 17 December 2026, weekly task; not run; awaits his pick.
 If the landing is right and only the light is wrong, the light can be set in post: the near rib lies clear of the far one in the frame, so its band can be taken down over a take in which it stays lit. That is the one fault here with a cheap cure.
 
 **When it is filed** (only at his word): `src/video/landing-short.mp4` with `landing-short-poster.jpg` at 6 s, the bird down and both still lit; both tagged and listed in `src/_data/provenance.json`; a line in `lib/videos.js` and one in `src/video/README.md`; and the `<video>` block at the end of the Warden's last block, after its last line, so that nothing is seen before it is read.
+
+## A clip for Season 21, Episode 5, 22 December 2026, written before anything is generated
+
+Dermot, 22 December 2026, verbatim: *"desktop tasks and image queue then video clips as needed"*, and then, asked among other points whether this clip should be made from the picture he had chosen, *"Yes, as recommended"*. `images.md` § 134 had named the motion as one a still cannot carry. Written and run by Opus. The letter is AG, the next after AF. Nothing is filed or embedded without his word on the playing clip.
+
+### AG. The wait before the turn (S21E05C01, *Twenty-Nine of Thirty-One*, scene 3; start frame `chapters/s21e05c01.jpg`)
+
+**Why it earns a clip.** *The head came round by the width of a hand and stopped.* Then *Nakagawa counted, though the unit was keeping it and did not need help. Twelve. Then the head went round the rest of the way, a third of a turn, and was still.* Until that morning a thing of the camp's was at rest and then it was moving, *and nobody watching has been given anything between*. The chapter turns on what is between. A still can show the head stopped; it cannot show that the stop is kept.
+
+**The start frame** is the filed picture, whose own line is the stopped head. The clip uses it as the moment before: the mast at rest, and the four *in place and still before it began*.
+
+**What the clip leaves out.** It looks back at the camp, as the picture does, with the line behind the camera (`images.md` § 134). Nothing out on the line is shown or hinted at, in the frame, the sound, the caption or the alt text.
+
+**The motion, read off the page.**
+
+- **The first movement** is *the width of a hand*. At the edge of a head as wide as a person's shoulders that is about twenty degrees.
+- **The wait** is twelve seconds, by the unit's clock. It is the point of the clip and is not shortened.
+- **The turn** is *the rest of the way, a third of a turn*, read as 120 degrees after the first movement. The words would also bear a third in all, so anything from about 90 to 150 degrees passes.
+- **The way it turns (guessed).** The head looks up and away to the left. It goes round to look up to the right, passing behind the pole as seen from here, so its face never comes to the lens. Both movements go the same way.
+
+**How the wait is made.** One take is ten seconds and cannot hold a movement, twelve still seconds, a turn and a rest. So the clip is two parts, joined inside the stillness:
+
+1. **Part 1**, from the start frame: two seconds of rest, the first movement, then stillness to the end.
+2. **Part 2**, from part 1's last frame: five seconds of stillness, the turn, then rest.
+
+The wait is measured from the last frame in which the head moves to the first in which it moves again, and must come to twelve seconds, give or take a quarter. It is brought to that length only by cutting still frames, never by changing the speed. **If the stillness creeps or runs short**, the fallback is a held frame: one frame from after the first movement, held for what is missing, with live grain laid over it. That is a composite (`composite-ai`), and whether to accept it is Dermot's call.
+
+**The mount (guessed).** A small fixed record camera on the open rock, where the picture's camera stands. The chapter names none, and the entry says nothing about whose it is.
+
+**The shared preamble, as used.** As in the chapter clips: the fixed mount displaces the camera drift, since a stop can only be read against a frame that does not move, and deep focus displaces *shallow depth of field*. *Haunting* gives way to the picture's own words, quiet, exact and expectant.
+
+**Part 1, the prompt.**
+
+> Documentary footage from a small record camera fixed rigidly to a heavy stand on open rock on another world, in the year 2842, eight centuries from now. The camera cannot move: it does not pan, tilt, drift, zoom or follow, and the horizon, the rock and the shelter stay in exactly the same place in the picture from the first frame to the last. Long unbroken take, one shot, no cuts, deep focus. Start exactly from the attached photograph and keep everything in it: the plain slender pale grey mast on its small three-toed foot at the right, the flat, thick, round-cornered dark grey head on top of it, tilted up at the sky to the left; the low pale fabric shelter at the left; the four people standing still in front of it in soft grey half masks; the bare pale cracked rock; the empty level horizon; the high thin pale sky just after first light. The mast's head is the only thing that moves, and it moves once. For the first two seconds nothing moves. Then the head turns a very little way on top of its pole, smoothly and level, about the pole as its axis, to the right, by only the width of a hand, about twenty degrees, in one second, and stops cleanly. It keeps its shape, its size and its tilt as it turns. The pole and the foot do not turn, bend or shake. After it has stopped, the head stays exactly where it is, perfectly still, for all the rest of the take, seven full seconds: it does not creep, does not swing back, does not start again. The four people stand upright and still the whole time with their arms at their sides, their faces lifted to the head of the mast; nobody walks, turns, points, nods or looks at the camera. The light does not change. Diegetic light only, soft and shadowless; nothing glows. Matte surfaces, real materials, clean and well kept. Photographed, not rendered, fine filmic grain, muted natural colour, a touch under-exposed. Quiet, exact and expectant. Sound: open air over bare rock, a very faint, low, even breath of wind, and one short soft smooth hush of a well-made bearing while the head turns; then only the air. 24 fps, 16:9 landscape, 10 seconds. No second movement of the head, no full turn, no spinning, no nodding, no wobble, no folding or unfolding, no change in the head's shape, no light on the mast, no beam, no blinking lamp. No other person, no animal, no bird, no plant, nothing on the horizon, no vehicle, no aircraft, no moon or planet in the sky, no other mast or pole, no wires, no dish, no aerials. No on-screen text, letters, numbers, signage, subtitles or watermarks. No holograms, glowing UI or floating icons. No lens flares, no light streaks, no god rays. No camera travel, no dolly, no pan, no zoom, no drone shot. No dust, no moving clouds, no time-lapse. No rust, grime or debris. No voice, no counting, no music, no tone, no beep. Not a trailer.
+
+**Part 2, the prompt.**
+
+> Documentary footage from a small record camera fixed rigidly to a heavy stand on open rock on another world, in the year 2842, eight centuries from now. The camera cannot move: it does not pan, tilt, drift, zoom or follow, and the horizon, the rock and the shelter stay in exactly the same place in the picture from the first frame to the last. Long unbroken take, one shot, no cuts, deep focus. Start exactly from the attached frame and keep everything in it: the plain slender pale grey mast on its small three-toed foot at the right with its flat, thick, round-cornered dark grey head; the low pale fabric shelter at the left; the four people standing still in front of it in soft grey half masks; the bare pale cracked rock; the empty level horizon; the high thin pale sky. The mast's head is the only thing that moves, and it moves once. For the first five full seconds nothing moves at all: the head is stopped and perfectly still. At the fifth second the head begins to turn on top of its pole, smoothly and level, about the pole as its axis, to the right, away from the camera and round behind the pole, at one slow even speed, through a third of a full turn in three seconds, until it is tilted up at the sky to the right instead of the left, its right-hand edge now the low one and its left-hand edge the high one. Then it stops cleanly and is still to the end. It keeps its shape, its size, its thickness and the steepness of its tilt all the way round, one rigid slab. The pole and the foot do not turn, bend or shake. The four people stand upright and still the whole time with their arms at their sides, their faces lifted to the head of the mast; nobody walks, turns, points, nods or looks at the camera. The light does not change. Diegetic light only, soft and shadowless; nothing glows. Matte surfaces, real materials, clean and well kept. Photographed, not rendered, fine filmic grain, muted natural colour, a touch under-exposed. Quiet, exact and expectant. Sound: open air over bare rock, a very faint, low, even breath of wind, and one soft smooth hush of a well-made bearing while the head turns; then only the air. 24 fps, 16:9 landscape, 10 seconds. No movement in the first five seconds, no spinning, no turning back, no nodding, no wobble, no folding or unfolding, no change in the head's shape, no light on the mast, no beam, no blinking lamp. No other person, no animal, no bird, no plant, nothing on the horizon, no vehicle, no aircraft, no moon or planet in the sky, no other mast or pole, no wires, no dish, no aerials. No on-screen text, letters, numbers, signage, subtitles or watermarks. No holograms, glowing UI or floating icons. No lens flares, no light streaks, no god rays. No camera travel, no dolly, no pan, no zoom, no drone shot. No dust, no moving clouds, no time-lapse. No rust, grime or debris. No voice, no counting, no music, no tone, no beep. Not a trailer.
+
+**Negatives as objects.** The prompts' own come first: the second movement, the spin, the lamp or beam on the mast, the counting voice, the beep, anything on the horizon. The shared negative follows, with *no camera travel* from the chapter clips.
+
+**Heard.** Thin open air, and a soft bearing for as long as the head moves (guessed; the chapter gives the mast no sound). Nakagawa's count is in the prose and is not heard.
+
+**Judging a take.** Four frames cannot judge a stop, so every frame is measured for change in three places: the head, the four, and the fixed ground. Two takes of each part at most, and part 2 is not run until a part 1 passes.
+
+Either part fails if:
+
+- the camera moves: the horizon, the rock or the shelter shifts by more than a pixel or two;
+- the head changes shape, size or tilt, grows or loses an edge, or comes off the pole; or the pole or foot turns or bends;
+- the head turns both ways, nods or wobbles;
+- anyone of the four walks, turns to the lens, raises a hand, loses a mask or comes to have a readable face, or there are not four. A small shift of weight is a fault to name;
+- any other person, an animal, a plant or anything on the horizon appears, or a light, lettering or a thing in the sky;
+- by ear, there is a voice, a count, a beep or a tone. A music bed is replaced with made open air, as in the other chapter clips.
+
+Part 1 also fails if the first movement is missing, if it is so large that it reads as the turn itself (more than about 40 degrees), or if the head moves again or creeps after it stops.
+
+Part 2 also fails if the head moves before the third second, if it turns less than about 90 degrees or more than about 150, or if it has not come to rest by the end.
+
+The joined clip fails if the wait is not twelve seconds, or if the join can be seen: a jump in the head, the four, the light or the grain.
+
+**When it is filed** (only at his word): `src/video/twenty-nine-of-thirty-one.mp4` with `twenty-nine-of-thirty-one-poster.jpg`, the poster taken inside the wait; both tagged and listed in `src/_data/provenance.json`; a line in `lib/videos.js` and one in `src/video/README.md`; and the `<video>` block after *Then the head went round the rest of the way, a third of a turn, and was still.*, so that nothing is seen before it is read. Proposed caption: *About twenty seconds from a small record camera on the open rock: the camp's link mast, the first of its movement, twelve seconds, and the rest of it.*
