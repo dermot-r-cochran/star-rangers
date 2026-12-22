@@ -13,7 +13,7 @@ description: "The Detective Inspector who leads the investigations unit of Halcy
 
 Deirdre Corrigan is a Detective Inspector in the detective bureau of Halcyon, one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). On Halcyon she is called Inspector. She came to the bureau in 2801 UCSD and worked a desk for eighteen years. Since 2819 she has led its investigations unit, which is four people: herself, a forensic analyst, a junior officer and a records clerk.
 
-The unit takes what the desks have set down. A desk that has done all it can on a matter and cannot close it writes *open, nothing further* on the file. When a file has stood a year under those words, it comes to her.
+The unit takes what the desks have set down. A file closes when the bureau can say what happened, or can say that the matter lies beyond Halcyon's wall. Now and then a desk can say neither, about a thing that happened on its own deck. It writes *open, nothing further* on the file. When a file has stood a year under those words, it comes to her.
 
 So nothing that reaches the unit is urgent, and nobody in any of its files is running. Whatever happened has already happened, and a desk has already asked what a desk asks. She does not read a file that has come to her as a desk's failure. Most of them were set down correctly.
 
@@ -31,7 +31,7 @@ A close from the unit says who found what.
 
 In the late summer of 2825 UCSD the records clerk, who had come to the unit the year before, finished making its index again. The unit had kept it as the desks do, by the name of the person who came to the bureau. The clerk ordered it by the day of the year. Four files fell in one week of early spring.
 
-Each was a loss from the same bank of forty-eight common lockers on one of Halcyon's public walks, in 2813, in 2817, in 2820 and in 2824. Each holder had left a thing behind a locked door, and had come back to the locked door and nothing behind it. Each time a desk had found the lock sound, the letting roll in order and nobody to ask, and had written *open, nothing further*, which was true. All four files named the bank. The three older ones had been read again on their days, year after year. None had been read beside another.
+Each was a loss from the same bank of forty-eight common lockers on one of Halcyon's decks, in 2813, in 2817, in 2820 and in 2824. Each holder had left a thing behind a locked door, and had come back to the locked door and nothing behind it. Each time a desk had found the lock sound, the letting roll in order and nobody to ask, and had written *open, nothing further*, which was true. All four files named the bank. The three older ones had been read again on their days, year after year. None had been read beside another.
 
 That week is the week in which the bank is emptied. Once a year a works crew takes everything out, so that the service way behind the lockers can be inspected. It holds each locker's things overnight under a tag with the locker's number, and puts them back the next day.
 
@@ -75,6 +75,6 @@ It is said in the bureau that her unit closes its cases by patience and not by p
 
 ## What the Record Does Not Hold
 
-The record gives no birth year, no family, and no account of where on Halcyon she lives. It does not say which desk she worked for eighteen years. It names none of the other three of the unit, and it does not name her Superintendent or her Commissioner. It gives [Eden's bureau](/star-rangers/lore/eden-bureau-uniform/) a ladder of four ranks and gives Halcyon's none in full, and it does not say what Halcyon's officers wear. It does not place her or the unit in the bureau's audit of 2827 or in the matter of the bonded hall's fourth bay in 2830. It does not say what she looks like, and the page carries no portrait until it does.
+The record gives no birth year, no family, and no account of where on Halcyon she lives. It does not say which desk she worked for eighteen years. It names none of the other three of the unit, and it does not name her Superintendent. It gives [Eden's bureau](/star-rangers/lore/eden-bureau-uniform/) a ladder of four ranks and gives Halcyon's none in full, and it does not say what Halcyon's officers wear. It does not place her or the unit in the bureau's audit of 2827 or in the matter of the bonded hall's fourth bay in 2830. It does not say what she looks like, and the page carries no portrait until it does.
 
 See also: [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/), [The Eden Bureau Uniform](/star-rangers/lore/eden-bureau-uniform/), [Detective Caetano Brandt](/star-rangers/characters/caetano-brandt/), [Evidence Keeper Marit Solheim](/star-rangers/characters/marit-solheim/).
