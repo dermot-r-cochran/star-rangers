@@ -98,6 +98,7 @@ Each is a sentence of the draft of 15 December that states as settled ground som
 
 **Kept on the ruling, and named so that he can see them.**
 
+- **Three sentences of *The Stands* on the planet page that nobody saw:** dusk at noon under the crowns, air that hardly moves, and *"every movement of the ground has an author"*. They follow from the closed crowns and the stem's figures, the page says they are worked and unseen, and they go with choice 3.
 - **The swing of a stem, ten to fourteen seconds, on the planet page.** No chapter gives it, it is the reason the party never had, and he was not shown the figure when he ruled the design (`species-design.md`, *Settled with the world*). It is kept because the treatment publishes the planet page nearly whole, because it is a figure of the world and says nothing of what anyone means, and because Episode 2's commitment expects it (*"no chapter may give it one before the held pages go live"*).
 - **The worked figures of a crossing** (*What Kills There*) and the limits of the line (*The Body*). They are physics from a body and a stem that a lens can measure, and are said to be worked.
 - **The prow's negatives, and the nap**: no neck, muzzle, outer ear or whisker, no mouth showing from in front, and a short, even nap. The chapters give the blunt end, the absent neck, the brow and the eyes. The rest is the ruled body, and a lens at six to thirty metres for thirty days would have shown it.
@@ -123,7 +124,7 @@ Said plainly, since the pages are held for exactly this.
 - The lore index lists both pages, the atlas gains a card for Lentane, and the sitemap gains both addresses. The feed gains nothing.
 - Each page renders with no picture of its own. Its sharing card falls back to the site's home image, the ascent javelin.
 - The canonical site and the editions `sciencefiction`, `fellowship` and `church-space` carry both pages. No young-adult or children's edition does, so no build shows the `plain:` line alone.
-- `npm test` passes, with one new warning from the revelation ledger, which is not a failure: *"src/lore/ossiri.md: revealed_by s21e03c01, whose body never mentions \"Ossiri\""*. It is true, it is choice 2, and it was not added to the script's accepted list.
+- `npm test` passes, with one new warning from the revelation ledger, which is not a failure: *"src/lore/ossiri.md: revealed_by s21e03c01, whose body never mentions "Ossiri""*. It is true, it is choice 2, and it was not added to the script's accepted list.
 
 ## Choices for him: five
 
@@ -178,4 +179,5 @@ Each is `origin: extension`, with the rule it extends.
 5. **The treatment's lines 372 to 443, *Design and figures owed*,** were not read.
 6. **No chapter of Fliade or Meridian was read.** What the pages say of either restates a chapter of Season 21.
 7. **No web search** was made for any wording.
-8. **The built pages were not looked at in a browser.**
+8. **The built pages were not looked at in a browser.** The site was built from this branch and its output searched: the two pages, the two chapters' Archive blocks, the home page, the lore index, the atlas, the sitemap and the feed. Which editions carry the pages was read from the edition check's own filter, not from an edition build.
+9. **The last corrections were made after the full local `npm test`.** Each of its checks was run again afterwards except the Eleventy dry run, which the pull request's own check covers.

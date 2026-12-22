@@ -33,9 +33,9 @@ Nothing the size of a person flies on Lentane. A wing lifts less than a third of
 
 Great stretches of Lentane's land are covered by stands of one kind of growth. The Archive calls it the **swaystem**: a single unbranched stem carrying one crown, which takes the light. A grown swaystem is forty-five to sixty metres tall. It is four to five tenths of a metre thick at the foot and tapers evenly to a little over a tenth of a metre under its crown. Lighter gravity lets a stem stand about a fifth taller than the same stem could on Earth, and the swaystem spends the allowance on height. It bends.
 
-From above, a stand has no stems. It is all crown, closed, and it runs to the edge of what can be seen. The crowns take nearly all the light, so beneath them it is dusk at noon, with the glare of full day a short climb away. Wind is spent in the crowns, and the great stands grow only where winds are light in any case, so under the crowns the air hardly moves. Where steady wind begins, the stand ends.
+From above, a stand has no stems. It is all crown, closed, and it runs to the edge of what can be seen. Crowns closed like that take nearly all the light and spend the wind, so by the figures it is dusk at noon beneath them and the air hardly moves. Nobody of the Star Rangers has stood there to see. Where steady wind begins, the stand ends.
 
-A stem therefore moves when something on it moves, and for no other reason. Inside a stand, every movement of the ground has an author. Seen from the open rock, the crowns of a stand move one at a time: somebody comes onto a stem, its crown goes over and comes back, and the next crown along stays where it was.
+By the same figures, a stem moves when something on it moves, and for no other reason. Inside a stand, every movement of the ground has an author. Seen from the open rock, the crowns of a stand move one at a time: somebody comes onto a stem, its crown goes over and comes back, and the next crown along stays where it was.
 
 A swaystem with a person on it swings once in ten to fourteen seconds, according to its height, and nothing on it can make it swing faster. The swing carries. At its end it has brought whatever is on the stem as near to the next stem as it will come, and holds it there for a moment, almost still.
 
