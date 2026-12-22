@@ -10,7 +10,7 @@ aliases:
 tags: [aethelrock, celtic-union, clan-o-ceallaigh, ridgemoot, human]
 description: "Clan head of Ó Ceallaigh on Aethelrock, holder of the coastal fjord country and its fishing fleets, and the Ridgemoot's most consistent broker between Rhiannon Ceridwen's faction and the clans demanding the old rotation back."
 image: "niamh-o-ceallaigh.jpg"
-image_alt: "Niamh Ó Ceallaigh on a granite quayside at first light, a woman in her fifties with grey-streaked hair pulled back, in a dark blue deck coat with a high collar and a sea-green tartan scarf, looking out across the water rather than at the viewer. Low grey fishing craft with blended wheelhouses lie moored along the quay, and the flat water of the fjord holds the cliffs upside down."
+image_alt: "Niamh Ó Ceallaigh, a woman in her fifties with grey-streaked hair pulled back, in a fitted sea-green jacket with a high open collar. She stands on a pale curved quay at first light, looking out across the water with a slight smile. Slim, low, pearl-grey fishing craft lie moored in a row behind her, and the flat water of the fjord holds the cliffs upside down."
 ---
 
 Niamh Ó Ceallaigh spends less time at the Ridgemoot table arguing than any other clan head, and more time afterward telling both sides what the other actually meant. It is not a role anyone assigned her. It is simply the one she noticed nobody else was doing.
