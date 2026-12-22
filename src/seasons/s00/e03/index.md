@@ -13,7 +13,7 @@ permalink: /seasons/s00/e03/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with three curved tiers of blue-cushioned benches facing a pale oval table that holds a shut grey case and a glass of water, a paler round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
+<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with plain white walls, three tiers of blue-cushioned benches beside a pale oval wooden table that holds a shut grey case and a glass of water, a faint round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
 <h1 class="page-title">Founding Era · Episode 3</h1>
 <p class="page-intro">
   Solar Command, Mars, 2723 UCSD. Four years after the Hearing, the Star Rangers Charter is ratified — decided not by what the new corps will be allowed to do, but by what an outer-station delegation refuses to let it become. The season's founding moment, from the inside.
