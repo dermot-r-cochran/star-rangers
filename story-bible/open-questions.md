@@ -243,6 +243,10 @@ reading*.
 
 ---
 
+## Lilias Holloway's condition (22 December 2026): RULED, five points left open, no decision owed now
+
+`intake-2026-12-22-lilias-holloway.md`. Type 2 diabetes and chronic fatigue in one character, his (*"Record Lilias"*). Never named on a page, and for a later story. Open and his when that story comes: whether the medicine that ran out had held it off, whether the fatigue is a second condition, what a fabricator can do, her part in the solution, and which story.
+
 ## Weekly Benevolent Critic read, 21 December 2026: four findings left for him — the Opus read whose three mechanical repairs landed in #2975 — 1 RULED 22 December 2026, (a), his *"add the story-bible line on Season 20 ageing"* and then *"Yes, medicine ran out"* (`origin: accepted`), with his *"slightly depressed but they eventually find a solution"* recorded and the solution left OPEN for him, no decision owed now; 2, 3 and 4 SETTLED BY FABLE 22 December 2026 (his to overrule): 2 (a), applied; 3 (b) and 4 (c), left as they stand (#2980)
 
 Opus left all four open and listed them to him in chat on 21 December 2026. He has not answered. Under *Who approves whom* (`CLAUDE.md`) Fable read each against `origin/main` on 22 December 2026. Three are not dilemmas, so they are settled here, and each keeps its options so he can overrule in a word. One sets his own rulings against chapters he approved, and it is his. (He ruled that one later the same day, in the rounds: point 1 below. Nothing in this section waits on a decision; what the shelf's eventual solution is stays his, for a later season.) The counter-critic test was run on every proposed change: one improvement landed (2), two changes withheld (3 and 4), no regression.
