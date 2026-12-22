@@ -33,7 +33,7 @@ A limestone farming country in another galaxy has kept its returns for ninety-on
 | **Enoch Garrowby** | Waller of Netherwold, 58. | The man Anna did not believe. He does not straighten his speech for her. Viewpoint in E01 and E07. |
 | **Sorrel Quenby** | His neighbour across the wall. | Honest throughout. Nobody in this season lies to Anna. |
 | **Edith Rudge** | Of Aldbury Parva. She crossed at about four and is past ninety-five. | One of *"a very few"* (design, choice 3(a)). Viewpoint in E05. |
-| **Lilias Holloway** | Anna's mother, keeper of the Ambrey, 71. | The design left her unnamed *"until a chapter needs her"*. Seen from outside. |
+| **Lilias Holloway** | Anna's mother, keeper of the Ambrey, 71. | The design left her unnamed *"until a chapter needs her"*. Seen from outside. For a later story she has type 2 diabetes and a long tiredness, never named on a page (22 December 2026; `intake-2026-12-22-lilias-holloway.md`). |
 | **Burdock** | The Holloways' carried yard machine. | A possible viewpoint, once (choice 6). *It*, as a yard machine (checked by Opus: the record gives a personal pronoun to a made mind with a character page, such as Xenon's *he*, and *it* to equipment; Burdock has no page). |
 | **Jem Tarrant** | Quarry hand of Sheercombe, 31. | Keeps the light at Coldharbour. Viewpoint in E03. |
 | **Peregrine Yarrow** | Miller; sits at the bench by turn. | The bench is given no more than the design gives it: a court of record. |
