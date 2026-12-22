@@ -2881,9 +2881,9 @@ Each is `origin: extension`, his to overrule.
   carried machines, *"repaired and never added to"* (her design, section 3),
   and it mends injury and illness as a fabricator does anywhere, inside the
   limits of `src/glossary/medical-fabricator.md`, where *"Ageing is not
-  undone"*. The medicine that elsewhere holds off the effects of ageing into
-  a person's eleventh decade is a separate thing. It came on the hulls as a
-  supply, the supply ran out, and the shelf cannot make more. So ordinary
+  undone"*. What held off the effects of ageing on the shelf was a medicine carried
+  as a supply, separate from the fabricator. The supply ran out, and the
+  shelf cannot make more. So ordinary
   care is still met and nobody is left in pain, and only the long span is
   short: the shelf's people grow old as the Season 20 chapters show them.
   This is true of the shelf only, and it says nothing of how that medicine is
