@@ -17309,7 +17309,7 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
   - **Generated and filed 22 December 2026** as **44A**.
   - **Alt, as filed:** *A bare white room with rounded corners, empty but for one sealed dark green case with a cream band on a single shelf in a tall green niche. A large window on the left looks onto black space and a pale orbital shipyard with a smooth white hull in it, and sunlight lies across the grey floor.*
 
-### 143. Pictures for two draft pages — *Lentane* (PICKED and filed 22 December 2026) and *The Ossiri* (NOT PICKED) (Opus, desktop)
+### 143. Pictures for two draft pages — *Lentane* (PICKED and filed 22 December 2026) and *The Ossiri* (NOT PICKED; a survey plate, J to M, awaits Dermot) (Opus, desktop)
 
 **Why.** Both pages are drafts in PR 3009 with no picture. Dermot said *"All as recommended"* (22 December 2026) to making the pictures, with nothing published until they had been seen. Lentane A was then picked and is on its draft page; nothing of the Ossiri is filed, and that page has no `image:` line. The candidates and sheets are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-22-lentane-ossiri\`. Every round and prompt is in `image-prompts.md`, 22 December 2026.
 
@@ -17339,7 +17339,7 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
 
 #### The Ossiri: one of them at the line
 
-- **State:** eight candidates over two sheets, A to D and then E to H (below). **None is picked and none passes every rung.** A and B are near misses at rung 2 (a sleeping face); C and D fail outright. The body held; the finish of the front failed. Plan B's body, with the prow kept.
+- **State:** eight photographic candidates over two sheets, A to D and then E to H (below), and then four of an artist's impression, J to M (at the end). **None is picked, and no photograph passes every rung.** A and B are near misses at rung 2 (a sleeping face); C and D fail outright. The body held; the finish of the front failed. Plan B's body, with the prow kept.
 - **Tool:** Blender 5.2 (`scripts/blockouts/ossiri-pole.py`, `az=29 frame=2.15 cz=1.97`), then `gemini-3.1-flash-image` as above. The round 1 prompt is the body's prompt of record; A is two edits on from it (rounds 2 and 3), B likewise.
 - **Round 1, from the blockout:**
 
@@ -17377,4 +17377,21 @@ Dermot's *"Yes, do both"*, quoted above, allowed one round of four and no more. 
 - **In all four** the stand is too near and too regular, a paling fence or a barcode.
 - **What was mended:** the sleeping face, the fists on the cord, the monkey's outline, the colour (a quiet brown close to the pole's) and the sky, apart from a faint dot texture in F.
 - **What it taught.** The first model's hanging limbs drew a monkey, and this one's reaching limb drew a man. Two jointless limbs with digits, on a body with a blank front, are finished as arms whichever way they lie. A stand drawn stem by stem at true height comes forward; the plain band of the first model stayed back.
-- **The next option,** which is Dermot's and has not been started: an artist's impression (*When a photograph keeps failing*).
+- **The next option** was an artist's impression (*When a photograph keeps failing*). Dermot asked for it the same day: *J to M*, below.
+
+##### J to M: an artist's impression, as a survey plate (22 December 2026; NOT PICKED, four candidates for Dermot)
+
+Dermot, 22 December 2026, verbatim: *"Make the survey plate"*, to *"Shall I make the artist's impression of the Ossiri as a survey plate, up to four versions for you to choose from, with nothing published?"* Nothing is filed and the page has no `image:` line. The sheet is `ossiri-plate-sheet.jpg`, with the full-size files beside it (`ossiri-plate-J.jpg` to `-M.jpg`). Commands and prompts: `image-prompts.md`, 22 December 2026, *The Ossiri, a survey plate*.
+
+- **How it is made.** The photographs failed because the generator redrew the limbs. Here the contour is not left to it. `scripts/blockouts/ossiri-plate.py` builds the body in Blender and writes down, for each pixel, what is there and which way it faces. `scripts/ossiri-plate-draw.py` draws the ink, the nap and the wash from those numbers, on plain pale paper. **J** and **K** are that drawing and nothing else. **L** and **M** are J and K with the penwork and wash finished by the generator, which held the contour; `scripts/ossiri-plate-mend.py` then put back one line it had lost.
+- **The model, changed from `ossiri-line.py`.** The two limbs bow opposite ways, one up over the back to the pole and one down to the stay cord, each in one curve with no elbow. That took away both the monkey and the man's arm. Each clasp is a broad pad with two digits closing from one side and one from the other. Measured as built: fore-body 0.93 m, limbs 1.01 m (near) and 1.15 m (far) from root to pad, line 1.26 m, inside the 1.35 m allowed.
+- **What the plate shows:** one adult, level on a set pole by one full turn of the line; the pole held in one clasp and a stay cord drawn through the other; small studies of an open clasp, a closed one (J and L only) and the turn seen from the far side. The pole and the cords give the scale. There is no text.
+- **J: passes, plain.** Side view. The body is exact and the nap is even. The brow is faint, the eye leans a little off the upright, the shading is coarser than L's and M's, and the bindings round the pole are drawn thinly.
+- **K: passes, plain.** Turned 30 degrees further toward us, so the brow shows as one low band and the eye is upright. The clasp on the cord is dark, and its two outer digits end in curls that are hard to read.
+- **L: near miss, rung 5.** The richest side view, but the nap stands out from the outline as a fringe and so looks longer than *short, even*. The tips of the digits on the pole have pale patches that lean toward nails, and one digit of the open clasp has two stray marks.
+- **M: passes, and is the session's pick.** K's view and K's contour, with the brow and the eye clear and the nap laid evenly to the tips of the digits. *Basis:* it is the only one of the four with both the finish of a drawn plate and nothing added to the body. Flaws passed: a slight fringe of nap along the outline, a smoother patch round the eye, K's curled digits on the cord, and a very faint dot texture in the paper at full size.
+- **In all four.** A clasp seen close still leans a little toward a hand, because three digits round a pole do. The attention is in the work alone: the eye is closed and the front is not turned to the cord. Only the near eye is seen.
+- **What the picture asserts and no page says:** the digits close two against one; the far limb can hold the pole above the turn; the colour, a dark greyed brown a little darker than the pole. The pads' short bristles (`species-design.md`, *The clasp*) are on no page, and are not drawn.
+- **Proposed alt for M:** *An artist's impression of one of the Ossiri, drawn in ink and brown wash on plain white paper. A deep, blunt-ended body with a short dark nap lies level beside a wooden pole, held to it by one full turn of the thick line of body behind. One long limb curves up over the back and grips the pole, and the other curves down and closes on a slanting stay cord. One eye shows, shut to an upright line under a low brow. Two small studies at the right show an open clasp, with three blunt digits, and the turn round the pole.*
+- **Proposed caption:** *An Ossiri at a pole of the line, drawing a stay cord through one clasp.*
+- **What it taught.** A generator that will not keep a body in a photograph kept it exactly when it was given a finished drawing and asked only for better penwork. Asked for a *nap*, it draws fur with a fringe; asking for *very small, fine, close, even strokes* and *one clean, continuous edge* lessened that and did not end it.

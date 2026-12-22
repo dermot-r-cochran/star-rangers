@@ -8133,3 +8133,64 @@ Nobody and nothing else in frame, no other creature, no text, letters or numeral
 ```
 
 **What it taught.** *Long flat muscle just showing under it*, on a limb that reaches forward, draws a man's arm. *No elbow and no wrist* did not hold in the close framing. A small figure in a wide frame keeps the shape of the model and its surface too, and so stays a model.
+
+## 22 December 2026 — The Ossiri, a survey plate (Opus) — NOT PICKED
+
+An artist's impression, at Dermot's *"Make the survey plate"*. Four candidates, J to M; the verdicts, flaws and proposed alt text are in `images.md`, section 143, *J to M*. Two rounds of four generated frames, none refused, each finishing a plate already drawn by script. Tool: Blender 5.2 and Python, then `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js --provenance edited-ai`.
+
+### The plates drawn by script (J and K; no generator)
+
+Each view of the model is first written out as numbers, then drawn. The two large views are run in eight bands, side by side (`band=0` to `band=7`).
+
+```
+blender -b -P scripts/blockouts/ossiri-plate.py -- main bands=8 band=N w=5504 h=3072 frame=2.0 cz=2.0 cx=-0.35
+blender -b -P scripts/blockouts/ossiri-plate.py -- mk   bands=8 band=N w=5504 h=3072 frame=2.0 cz=2.0 cx=-0.30 az=16
+blender -b -P scripts/blockouts/ossiri-plate.py -- open view=1 w=1000 h=960 frame=0.90 cz=1.96 cx=-0.03 az=-12 el=8
+blender -b -P scripts/blockouts/ossiri-plate.py -- shut view=2 w=960 h=960 frame=0.70 cz=2 cx=-0.06
+blender -b -P scripts/blockouts/ossiri-plate.py -- turn view=3 w=960 h=960 frame=0.76 cz=2.12 cx=0 az=150 el=14
+python scripts/ossiri-plate-draw.py J.png main.npy:0,0:main open.npy:2130,30:round shut.npy:2150,528:round turn.npy:2160,1030:round
+python scripts/ossiri-plate-draw.py K.png mk.npy:0,0:main open.npy:2130,230:round turn.npy:2140,840:round
+```
+
+### The Ossiri, survey plate, round 1 (finish the penwork)
+
+Input: J, two takes; K, two takes. J's take 1 is candidate **L**. J's take 2: bare skin on the front, and the cord lies over the digits that should close on it. K's take 1: bare patches on the front. K's take 2: long fur on the outline and a bare front.
+
+```
+The attached drawing is an unfinished survey plate by a scientific illustrator, in ink and restrained wash on plain, clean, white paper, 16:9. Finish the drawing. Keep every outline in it exactly where it is: the drawing has been measured, and nothing in it may be moved, reshaped, thickened, thinned, added or taken away. Only the penwork and the wash are to be brought to a finished standard.
+
+What it records, seen from the side: one body, lying level beside an upright wooden pole. The body is a deep, broad, blunt-ended mass at the left, which narrows toward the right into one thick round line of the same body; that line passes in front of the pole, goes once round behind it, and comes back across the front to end in one short, blunt, rounded tip. Two long, thick, smoothly curved limbs grow from its two sides: one bows up over the back to the pole, one bows down to a slanting cord. Neither limb has a joint anywhere along it. Each ends in a broad soft pad with three equal, blunt, round-ended digits, two closing from one side and one from the other. At the right of the sheet are the small separate studies that are already there.
+
+Penwork: fine, exact, varied ink line, light where the light falls and firmer in the shade; the short, even, dense nap of the body drawn with many small close strokes that lie along the form, finer and more regular than they are now. Wash: two or three thin transparent layers of quiet, dark, slightly greyed brown over the whole body, close in colour to the pole and a little darker, with soft edges, so that the roundness and weight of the body are clear. The pole is a bare, dry, weathered grey-brown stem with a fine upright grain. The cords are plain twisted pale fibre. The paper stays bare, white and new.
+
+The blunt left end stays as plain as it is: one small, thin, straight, upright dark line on it, flat in the nap, and above that a very soft low band of shade running across. Nothing else is there and nothing is to be added there: no eyeball, no eyelid, no lashes, no mouth, no nose, no nostril, no ear, no whisker, no face, no expression.
+
+It is the work of a careful modern natural-science illustrator, made with new materials. Not a cartoon, comic, anime, mascot, children's-book picture or logo; no outline filled with flat colour; not a photograph, a render, a 3D model, clay or plastic. No elbows, wrists, shoulders, muscles, knuckles, nails, claws, thumbs, human arms or human hands. No third limb, no legs, no feet, no tail other than the thick line that is there. No text, letters, numerals, labels, arrows, leader lines, scale bar, signature, stamp, border, frame or ornament. No cream, yellow, sepia, stained, aged or antique paper. No ground, no sky, no background, no other creature and no person.
+```
+
+### The Ossiri, survey plate, round 2 (a shorter nap, a clean edge)
+
+Input: J, two takes; K, two takes. K's take 2 is candidate **M**. J's take 1 and take 2: the front half bare, and the cord over the digits. K's take 1: cream paper, and a shiny bare front.
+
+```
+The attached drawing is an unfinished survey plate by a scientific illustrator, in ink and restrained wash on plain, clean, white paper, 16:9. Finish the drawing. Keep every outline in it exactly where it is: the drawing has been measured, and nothing in it may be moved, reshaped, thickened, thinned, added or taken away. Only the penwork and the wash are to be brought to a finished standard.
+
+What it records, seen from the side: one body, lying level beside an upright wooden pole. The body is a deep, broad, blunt-ended mass at the left, which narrows toward the right into one thick round line of the same body; that line passes in front of the pole, goes once round behind it, and comes back across the front to end in one short, blunt, rounded tip. Two long, thick, smoothly curved limbs grow from its two sides: one bows up over the back to the pole, one bows down to a slanting cord. Neither limb has a joint anywhere along it. Each ends in a broad soft pad with three equal, blunt, round-ended digits, two closing from one side and one from the other. The two outer digits come round from beyond the thing that is held and their round tips lie on top of it, in front of the pole or the cord; the middle digit crosses in front of it from the near side. The digits are plain, round, even rods, covered in the same nap to their tips, with no patch, crease, fold or line on them. At the right of the sheet are the small separate studies that are already there.
+
+Penwork: fine, exact, varied ink line, light where the light falls and firmer in the shade; the nap of the body is very short, only a few millimetres long, dense, dry, matt and lying flat, so at this size it is drawn with very small, fine, close, even strokes that lie along the form, much finer than they are now. It is exactly the same all over: on the blunt left end, on the limbs, on the pads and on the digits, with no bare or smooth patch anywhere and no longer hair anywhere. The outline stays one clean, continuous edge: no hairs, tufts or fringe stand out from it. Wash: two or three thin transparent layers of quiet, dark, slightly greyed brown over the whole body, close in colour to the pole and a little darker, with soft edges, so that the roundness and weight of the body are clear. The pole is a bare, dry, weathered grey-brown stem with a fine upright grain. The cords are plain twisted pale fibre. The paper stays bare, white and new.
+
+The blunt left end stays as plain as it is: one small, thin, straight, upright dark line on it, flat in the nap, and above that a very soft low band of shade running across. Nothing else is there and nothing is to be added there: no eyeball, no eyelid, no lashes, no mouth, no nose, no nostril, no ear, no whisker, no face, no expression.
+
+It is the work of a careful modern natural-science illustrator, made with new materials. Not a cartoon, comic, anime, mascot, children's-book picture or logo; no outline filled with flat colour; not a photograph, a render, a 3D model, clay or plastic. No elbows, wrists, shoulders, muscles, knuckles, nails, claws, thumbs, human arms or human hands. No third limb, no legs, no feet, no tail other than the thick line that is there. No text, letters, numerals, labels, arrows, leader lines, scale bar, signature, stamp, border, frame or ornament. No cream, yellow, sepia, stained, aged or antique paper. No ground, no sky, no background, no other creature and no person.
+```
+
+### The line put back (L and M)
+
+In both, the generator ran the far limb into the back, so that it seemed to grow from the top of the body and not from its far side. The line of the back is redrawn from the script's plate:
+
+```
+python scripts/ossiri-plate-mend.py J.png <round 1, J, take 1> L.jpg 977 1177 514 536
+python scripts/ossiri-plate-mend.py K.png <round 2, K, take 2> M.jpg 923 1113 535 560
+```
+
+J and K are tagged `card` (digitalCreation), L and M `composite-ai` (compositeWithTrainedAlgorithmicMedia).
