@@ -7838,9 +7838,33 @@ Edit this photograph. Change two things only. First, his expression: the frown i
 
 **What it taught.** *Plain clear colours* for people in the background draws matching brown; naming a colour and a garment for each does not. *Six short bars in two rows of three* came out right in three takes of four, so count them each time. An edit that asks for *the same muted colour as now* can still grey it.
 
+## 22 December 2026 — Eleven dated chapter, lore and banner pictures remade (Opus)
+
+The main prompts, picks and flaws are in `images.md`, section 142. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; forty-two frames, all tagged `generated`. Filed on Dermot's *"File all eleven"*: 34A to 44A.
+
+### s07e01c02.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Change only the room behind the woman: the dark old wooden table at the lower left edge is gone completely, and in its place is the same smooth pale stone floor and wall; the floor is pale, smooth, warm-grey stone instead of black slate; the stone walls inside are lighter, clean and even, sealed smooth. The daughter's grey wool coat at the right edge becomes a plain matt slate-blue jacket. Keep the woman, her face, her hair, her pose and her clothes, the daughter's red hair, the doorway, the counter, the two cups, the rounded vessel and its wisp of steam, the window, the view, the light and the grain exactly as they are. No text, no other person.
+```
+
+### s15e06c02.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit the first photograph. Change only the woman's head. She must be recognisably the same person as the woman in the second photograph and must not resemble any actress or other well-known person: a broader, rounder face, wide cheekbones, full soft cheeks, a short straight nose, blue eyes, a wide gentle mouth, and soft, full, silver-white hair swept back from her forehead and curling at the nape. She is about seventy, in splendid health, and looks past the wall toward the far figure in quiet three-quarter view, calm and attentive, her lips closed with the faintest warmth. The faint scribbled lines on the collar of her pale coat are gone; the collar is plain. Keep her body, coat, robe and hands, the wall, the frosted grass, the small seated figure far away, the sky, the light and the grain exactly as they are. True skin texture, no make-up, not airbrushed. No text, no other person.
+```
+
+### s15e04c01.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Change only the ceiling and floor of the dark aisle: the ceiling tiles and their grid are gone, and the ceiling is one smooth plain dark surface that fades into the darkness; the carpet is one smooth, matt, dark, plain floor. Keep the woman, her face, her hair, her blue robe and her hands, the ginger cat, the open blank book, the shelves and their blank volumes, the ledge, the dark end of the aisle, the light and the grain exactly as they are. No text, no other person.
+```
+
+**What it taught.** *Mineral*, *composite* and *stone* for a wall draw blotchy plaster, and an edit does not clear it; *smooth painted white walls*, in a new generation with no reference picture, does. *One-piece curved shell seats* draws a famous chair of the 1960s; a long bench does not. A picture with stonework or grass takes one edit; a second turns the texture painterly, so go back to the filed frame and make a new photograph.
+
 ## 22 December 2026 — Lentane and the Ossiri, for two draft pages (Opus) — Lentane A PICKED, the Ossiri NOT PICKED
 
-For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 142. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. Dermot then saw both sheets and picked Lentane A, verbatim *"Yes, do both"*, to *"Shall I put Lentane A on its draft page and run one more round of four for the Ossiri from a corrected 3D model, with nothing published?"* Lentane B and C were passed over.
+For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 143. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. Dermot then saw both sheets and picked Lentane A, verbatim *"Yes, do both"*, to *"Shall I put Lentane A on its draft page and run one more round of four for the Ossiri from a corrected 3D model, with nothing published?"* Lentane B and C were passed over.
 
 ### Lentane, round 1, prompt a
 
@@ -8066,7 +8090,7 @@ A real photograph through a long lens, natural full colour, normal exposure, fin
 
 ## 22 December 2026 — The Ossiri, one more round from a corrected model (Opus) — NOT PICKED
 
-Four frames, two prompts with two takes each, at Dermot's *"Yes, do both"*. Tool: Blender 5.2 (`scripts/blockouts/ossiri-line.py`), then `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; none refused, all tagged `generated`. All four fail; the verdicts are in `images.md`, section 142, *E to H*.
+Four frames, two prompts with two takes each, at Dermot's *"Yes, do both"*. Tool: Blender 5.2 (`scripts/blockouts/ossiri-line.py`), then `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; none refused, all tagged `generated`. All four fail; the verdicts are in `images.md`, section 143, *E to H*.
 
 ### The Ossiri, corrected model, prompt a (close)
 

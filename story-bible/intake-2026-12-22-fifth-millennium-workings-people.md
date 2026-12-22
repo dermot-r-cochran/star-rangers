@@ -39,7 +39,21 @@ So it is their own word, and *magical* is their claim in their own voice, never 
 
 **The spelling is kept** (`origin: his`). He asked which starting letter would clash the least. Opus answered *N* (*Narsuni*) on clashes alone, and recommended keeping *B*, since the only mark against it is the faint *Barsoom* echo. He answered *"Keep Barsuni"*. Not taken: *Narsuni*, *Jarsuni*, *Zarsuni*.
 
-**Open: who the word covers.** (a) Recommended (`origin: recommendation`): it is their word for those who do the workings, and the visitors, asking who someone was, took it for the name of the whole people, an honest mistake for the record to correct later. (b) It is their word for all of them. This was put to him beside the spelling and he has not ruled on it.
+**Who the word covers** (`origin: his`, the same day). His words:
+
+> Almost all are practicioners, not all are considered Adept or highly Skilled
+
+(*practicioners*: practitioners.) So the name fits the whole people: almost all of them do workings, and what varies is skill. Only some are considered *Adept* or highly skilled. *Adept* was searched in the record and is not in use.
+
+Not taken: Opus's suggestion that the word meant only those who do the workings, and that the visitors mistook it for the name of the people.
+
+**How someone comes to be considered Adept** (`origin: accepted`, the same day). Opus offered the idea, resting on the duty to report a failed working (*Proposed*, 3): *"an Adept would be someone whose record of failed workings is long, honest and open to anyone, not someone who claims never to fail."* He answered:
+
+> Record the Adept idea, an honest record of failures
+
+So an Adept is known by an honest record of failures. A claim never to have failed counts against a person, not for them (`origin: extension`).
+
+**Open:** who does the considering; how the record is kept, since nothing yet says whether they write; whether *Adept* is a standing or only a description; and who the few are that do no workings.
 
 **Not said, so open:** how it is said, the form for one person, and what their world is called.
 
@@ -61,13 +75,13 @@ No page was found that calls science an archetype. The search was by keyword ove
 
 1. **What a working is.** A recipe that survived. Each has its steps, a season, a place and a list of failures. Some steps matter and some are accidents nobody dares drop, and the people know they cannot tell which.
 2. **A worked example.** A wound is packed with a grey mould gathered only from the north side, with a verse spoken over it. The mould does the work, the north side keeps it damp, and the verse times the packing. A visitor who calls the verse superstition and leaves it out gets a worse result. Which side stays damp depends on their world, so the design may change it.
-3. **Their honesty.** A practitioner must report a failed working. The practice stands on it, and it meets the core theme of truth and trust.
+3. **Their honesty.** *(Leaned on by the accepted Adept idea, above: an honest record of failures needs failures to be told. Whether telling them is a duty on every practitioner is still not ruled.)* A practitioner must report a failed working. The practice stands on it, and it meets the core theme of truth and trust.
 4. **The mirror.** Many of the visitors are alive because of a longevity treatment that most of them could not explain. The record already calls the 29th century *"post-comprehension"* (`src/lore/civilisation-comparison.md`).
 5. **The quiet tension.** To explain why a working works is a gift that cannot be taken back. The Rangers act by invitation, and a people who do not know that other worlds exist cannot invite anyone from one. Who, then, can agree to it? The Pandoids of Fliade raise a near question that the record leaves open (`src/lore/pandoids.md`).
 
 ## Left open
 
-Who their name covers. Their body, world, ecology, mind and language, which are Fable's design. Who found them, when, and by what route. Whether they join the Community. Whether any season meets them. The thread `fifth-millennium` stays reserved and unregistered.
+Who considers someone Adept, and how the record of failures is kept. Their body, world, ecology, mind and language, which are Fable's design. Who found them, when, and by what route. Whether they join the Community. Whether any season meets them. The thread `fifth-millennium` stays reserved and unregistered.
 
 ## Who wrote it
 

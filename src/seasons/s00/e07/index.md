@@ -13,7 +13,7 @@ permalink: /seasons/s00/e07/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with tiers of pale upholstered seats facing a long pale table that holds a shut bound book, a glass and a carafe of water, a long thick window onto red Martian ground under a dusty sky, and a pale rectangle with bolt holes on the wall where something has been taken down" />
+<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with three curved tiers of blue-cushioned benches facing a pale oval table that holds a shut grey case and a glass of water, a paler round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
 <h1 class="page-title">Founding Era · Episode 7</h1>
 <p class="page-intro">
   Solar Command, Mars, and Eden Space Habitat, the last weeks of 2723 UCSD. The Charter is signed and the speeches are over. A request reaches a commodore's desk and is met the day it arrives; a log nobody ever asked for is signed out across a counter; a transit order goes up to a chief scientist at ten past two in the morning to be told whether it is right. The season's last episode, and the first days of the thing the other six were for.
