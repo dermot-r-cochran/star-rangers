@@ -7783,3 +7783,27 @@ Edit this photograph. Keep the woman exactly: the same face, smile, hair, pose, 
 ```
 
 **What it taught.** *A thumb touching a fingertip* draws the *OK* sign. A pale high collar under a dark collarless jacket draws a priest. *Sleek courier craft* draws a present-day yacht, and *smooth, featureless, like the backs of whales* draws something close to whales: a harbour craft of the century still wants its own wording. A new photograph asked for from a reference keeps the reference's room unless the room is removed in an edit of its own.
+
+## 22 December 2026 — The last eight dated pictures remade (Opus)
+
+The round 1 prompts, picks and flaws are in `images.md`, section 140. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; twenty-two frames, all tagged `generated`. Filed on Dermot's *"File all eight"*: 22A to 29A.
+
+### niamh-o-ceallaigh.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Change two things only. First, her clothes: the green raincoat with its shirt collar is taken off completely. In its place she wears a close-fitting, elegantly tailored jacket of deep sea-green cloth with a soft sheen, with a high, smooth, funnel-shaped neck that stands open in a narrow V at her throat, softly shaped shoulders and one clean, curved, diagonal seam across the front from shoulder to waist; no collar points, no buttons, no placket. Second, the small red building, the poles and the clutter on the far shore at the right edge are gone, leaving only rock and grass. Her face, smile and hair, the slim grey craft, the pale quay, the fjord, the cliffs and the light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+```
+
+### mairead-ni-dhalaigh.jpg — edit paragraph as run (round 2, from round 1, take 2)
+
+```
+Edit this photograph. Change two things only. First, the house behind her: the rough mud-plastered wall, the shaggy roof and the wooden windows are replaced by a low, elegant, 29th-century house: one smooth, pale, seamless, gently curving wall, a thin crisp roof edge with short neat grass growing on top, and one long, narrow, dark, frameless window with no light in it. Second, the wire fence and its posts in the field are gone; the grass runs unbroken up to the trees. Her face, hair, plait, jacket and hand, the slim pale bars of the gate, the moon, the sky, the bare wood and the moonlight stay exactly as they are. There is nothing among the trees: no light, no figure, no mist. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+```
+
+### ilsabet-corren.jpg — edit paragraph as run (round 2, from round 1, take 1)
+
+```
+Edit this photograph. Change one thing only: every book spine on every shelf is completely plain, smooth and blank, with no lettering, no labels, no lines, no bands and no marks of any kind, in the same quiet cream, sand and slate-blue colours. Everything else, the woman, her face, her smile, her hair, her cobalt-blue jacket, the register under her hand, the shelving, the room and the light, stays exactly as it is. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+```
+
+**What it taught.** Naming the head as unchanged, with *only her skin is healthier*, holds a likeness while the clothes, the room and the light are all replaced: five of the eight landed in one round. *A turf roof and a rounded wall* draws an Iron Age roundhouse unless the wall is *smooth, pale, seamless* and the roof edge *thin and crisp*. *Racing kayaks the length of a bus* draws a harbour craft that belongs to no year of ours, which section 139's whale-backed hulls did not. *Coat with a soft collar* draws a raincoat; a funnel neck and one diagonal seam do not.
