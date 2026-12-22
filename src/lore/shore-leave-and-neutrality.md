@@ -9,7 +9,7 @@ revealed_by: s06e00c03
 known: specialist
 era: historical
 image: "shore-leave-and-neutrality.jpg"
-image_alt: "A quiet bar on a habitat concourse in the afternoon, nearly empty, plain unlabelled bottles and glasses on plain shelves lit from behind, a jacket folded on a pulled-out stool with a half-finished drink on the counter, the concourse's matte panels beyond the opening"
+image_alt: "A pale stone bar curving along a bright habitat concourse, nearly empty: an unfinished amber drink stands before a vacant rust-coloured stool, with a dark olive jacket left over the next one. Farther along, two people sitting together have turned to look toward the empty place. Plain carafes and ferns stand in an alcove behind the bar, and people talk among trees beyond."
 ---
 
 An officer on leave is off duty, out of uniform, and still the only Star Ranger in the room. Nobody at the table forgets it, least of all the ones being kind about it.

@@ -13,7 +13,7 @@ permalink: /seasons/s00/e06/
   </ol>
 </nav>
 
-<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with tiers of pale upholstered seats facing a long pale table that holds a shut bound book, a glass and a carafe of water, a long thick window onto red Martian ground under a dusty sky, and a pale rectangle with bolt holes on the wall where something has been taken down" />
+<img class="page-hero-image" src="/star-rangers/images/hero/season-00-foundation.jpg" alt="An empty hearing chamber with three curved tiers of blue-cushioned benches facing a pale oval table that holds a shut grey case and a glass of water, a paler round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky" />
 <h1 class="page-title">Founding Era · Episode 6</h1>
 <p class="page-intro">
   Eden Space Habitat, three months after the signing, 2723 UCSD. The old Safety Standards Authority is a corps of the Star Rangers now, with the old heading struck through on its certificates, and its first board at Eden has to certify a transit only one of its candidates has ever flown. The method begins by asking what failure would look like. Nobody ever wrote that down.
