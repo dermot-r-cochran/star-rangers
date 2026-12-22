@@ -46,6 +46,16 @@ That evening Quillon again kept the parts apart. The word was the survey lead's,
 
 Leave was given the next morning, to stand until withdrawn. Quillon had held the mast since first light, since one of the people of the stand was at a fast pole. *"Nothing is being said yet. I would sooner it went now and then stood through the call. May I?"* ([Twenty-Nine of Thirty-One (S21E05C01)](/star-rangers/seasons/s21/e05/s21e05c01/)).
 
+The log's row for ground day forty-eight has the javelin's cradle up in the second hour, after twelve seconds ([Nobody Behind Them (S21E06C01)](/star-rangers/seasons/s21/e06/s21e06c01/)).
+
+## The Squall
+
+On the morning of ground day fifty-one a squall crossed the stand while a call was running from the line. The survey lead's account of it from the shelter wall ends on the mast and the cradle: *"Quillon moved nothing."* Quillon answered, a part of a second late. *"I held everything. A call was running. When it stopped I went on holding, since I could not tell that it had finished. Thank you."*
+
+That evening, after the party had eaten, Quillon spoke again, with the pause before it. *"Principal Officer. The alignment you rebuilt from the sheets on the tenth day runs each evening on the day's lines. Tonight it has a match that I did not look for and you did not ask for. May I show it?"* For the rest of that morning the stand had been full of voices. One stretch was in nearly all of it, from many voices, and it was on no sheet before that day. Each time it closed on one short figure, about a third of a second long. *"I have that figure on every sheet since the first night. It closes the short stretch that every call opens on. I had filed the two as one stretch, since I had never met either part without the other."* Asked for the first part of that stretch without the figure: *"I have never had it without. It opens every call that has been made toward the camp. It is on nothing else that I have kept."*
+
+Quillon showed the match and said nothing of what the figure is. The entry is Strozzi's, made that night at the lowest band the register admits, and it does not render what the figure marks ([Nobody Behind Them (S21E06C01)](/star-rangers/seasons/s21/e06/s21e06c01/)).
+
 ## Character Notes
 
 Quillon says *please* when asking and *thank you* when answered.
