@@ -2870,6 +2870,30 @@ Each is `origin: extension`, his to overrule.
   seed and unmodified people work in them, as the page's picture shows.
   Nothing closer is said, and no chapter remarks on either.
 
+### Ruled
+
+- **Care is met, and the long span is short** (Dermot, 22 December 2026,
+  verbatim *"add the story-bible line on Season 20 ageing"* and then *"Yes,
+  medicine ran out"*; `origin: accepted`, with the options he was offered in
+  `open-questions.md`, *Weekly Benevolent Critic read, 21 December 2026*,
+  point 1. The wording here is Fable's: chosen, not ruled, and his to amend).
+  A medical fabricator crossed on the hulls and still works. It is one of the
+  carried machines, *"repaired and never added to"* (her design, section 3),
+  and it mends injury and illness as a fabricator does anywhere, inside the
+  limits of `src/glossary/medical-fabricator.md`, where *"Ageing is not
+  undone"*. The medicine that elsewhere holds off the effects of ageing into
+  a person's eleventh decade is a separate thing. It came on the hulls as a
+  supply, the supply ran out, and the shelf cannot make more. So ordinary
+  care is still met and nobody is left in pain, and only the long span is
+  short: the shelf's people grow old as the Season 20 chapters show them.
+  This is true of the shelf only, and it says nothing of how that medicine is
+  made or given anywhere else. When the supply ran out, how much crossed,
+  what the medicine is called, why the shelf cannot make it and how many
+  fabricators crossed are **not established**. A separate supply of such
+  medicine is new to the record with this ruling. **It is never stated on a
+  page**, and the season stays silent on it, as on everything in this
+  section.
+
 ### Figures to check
 
 For Opus, by the 16 October 2026 rule. The husbandry and stone figures are
