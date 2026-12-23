@@ -1071,6 +1071,25 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*. **Closed 14 December 2026 (stale):** the hives and stand were edited and the image_alt changed in #2799 (13 December 2026).
 
+## S22E01, *Stops* — `intake-2026-12-23-s22e01.md`, 23 December 2026 — DRAFTED by Fable on his *"Start Episode 1"*; HELD for his reading; eight choices OPEN
+
+The first chapter of Season 22, *A Half Abroad*, of the thread *The Fifth Millennium* and of the second cycle, drafted on his word of 23 December 2026, verbatim *"Start Episode 1"* (`origin: his`). The treatment's fourteen choices and the designs' seven and twelve are `origin: accepted`. Everything else in the chapter is `origin: extension`. The eight choices below are `origin: recommendation` and none is ruled. **The pull request is held and must not be merged until he has read the chapter.**
+
+**In brief.** One chapter, three viewpoints (Late Salt, Juna Varrow, Sabine Greenward), about 3,600 words. A carrier home from a crossing rinses in the rain at the terrace and watches a visitor stand the first halt on the stair. The carrier sets a verse against the halt for the third time, calls it a working, and asks the keeper where it has failed. She answers that in thirteen years it has not. The carrier says *Given, from the visitors: their stops keep them* and takes it down the wall. Next morning the camp log is read in: thirteen years on the ground, no incident. The thread and Season 22 are registered. No lore, glossary or character page is written, the chapter links no Archive page, and no first-cycle page is changed.
+
+**Open, each with (a) recommended:**
+
+1. **The title:** (a) *Stops*; (b) *Given*; (c) *Where It Has Failed*. The `comment_id` follows the title until the merge.
+2. **The question's wording:** (a) *"The standing on the stair. Where has it failed?"*; (b) *"Your stops on the stair. Where have they failed?"*; (c) *"The standing on the stair. Where has it failed, and for whom?"*
+3. **The answer's wording:** (a) *"It has not failed."*, then after a wait *"Thirteen of our years. That is nine dries. In that time nobody who climbed by it has been hurt."*; (b) one line, *"It has not failed. Not in thirteen years."*; (c) in the carriers' own order, *"It has not failed: for us, on this wall, in nine dries."*
+4. **Who carries the question across the language:** (a) Juna, on a third of the speech, with Sabine hearing from the halt and not coming down; (b) Sabine renders it from the halt; (c) Late Salt asks in the party's speech.
+5. **Whether Late Salt says the received line aloud at the terrace:** (a) yes, once, and again on the stair; (b) only on the stair.
+6. **Sabine's age as a number in Episode 1:** (a) said flatly, twice; (b) not until Episode 4.
+7. **Whether the file's grades are named:** (a) *sole*, then *consistent* in the margin, the entry left as it stood; (b) *entered at its grade*.
+8. **The two focus lines** proposed in `focus.md`: (a) as written; (b) his wording; (c) held.
+
+**Owed, and not decisions:** a chapter image (none is filed, and no prompt is written; the prompt is Opus's); an Opus read of the chapter and its sums; before Episode 2, the master's voice and the two letters.
+
 ## The Fifth Millennium, its first season: *A Half Abroad* (proposed Season 22) — `fifth-millennium-season-treatment.md`, 23 December 2026 — TREATED by Fable at his *"start the Fifth Millennium treatment now"*; RULED 23 December 2026, all fourteen as recommended (*"All as recommended"*, `origin: accepted`); nothing drafted, nothing registered
 
 His words, relayed by the coordinating session on 23 December 2026 (`origin: his`): offered a second New Cotswolds season, no new season, or this thread, he chose *"Fifth Millennium"*, then *"start the Fifth Millennium treatment now"*. The treatment weighs five premises and recommends one. A Star Rangers survey voyage has stood on the Barsuni's world for thirteen years and has known its carriers for nine, with no incident on its log. A carrier asks where the visitors' own practice has failed. The season is the year in which the party comes to have an answer on show: a row of fired tallies, begun when its own recipe fails on its eldest member. It takes up *the mirror* and *the quiet tension*, which the Barsuni design's choice 12 (a) held for it. It explains no working, and it leaves his question about science open. No chapter is drafted before he rules. No figure has been checked by Opus.

@@ -68,6 +68,7 @@ Status for every line below: **approved 9 November 2026**.
 | `five-islands` | three records of one kingdom, each whole to its keeper, and nobody entitled to say which is right |
 | `far-edge` | the long way out and back, where nothing can be hurried and nobody is short: what a company keeps on a leg, and what the people at the end of it keep instead (approved 15 December 2026, his *"Yes, all eighteen"* on the far-edge season treatment, choice 15; entered 15 December 2026, when the thread was registered with S19E01C01) |
 | `dark-register` | two peoples with a handful of words and one count between them: what can be said properly across a gap that neither side can shorten (approved 15 December 2026, his *"Yes to both, as recommended"* on the first-contact season treatment, choice 14; entered 17 December 2026, with the thread's registration with S21E01C01, #2909) |
+| `fifth-millennium` | *proposed:* long lives, slow voyages and a people no route reaches: what a statement stakes, and what a stranger can check (proposed by Fable on 23 December 2026 with the thread's registration with S22E01C01, choice 8 of `intake-2026-12-23-s22e01.md`; not approved) |
 | `church-space` | the same reality read through a Christian lens, never a different set of events, kept beside the record and never load-bearing for it |
 
 ## Seasons
@@ -95,6 +96,7 @@ Status for every line below: **approved 9 November 2026**.
 | s18 | quiet-houses | a watch kept where the instruments no longer find the world running thin, handed on without proof it was ever needed, and kept on its last measured night by two kinds of attention that never call it the same thing (approved 8 December 2026, his *"All as recommended"* on the contemplative-season outline, choice 14) |
 | s19 | far-edge | a person carried and not counted, on a leg where nothing is asked of anyone: a count kept exactly where nothing needs it, and the room a company leaves for what it never enters (approved 15 December 2026, his *"Yes, all eighteen"* on the far-edge season treatment, choice 15; the thread was registered with the first chapter, S19E01C01, the same day) |
 | s21 | dark-register | a yes that comes a stage at a time and a day that will not move: what a guest keeps back to be polite, what each answer has promised meanwhile, and a leaving said in time to be received (approved 15 December 2026, his *"Yes to both, as recommended"* on the first-contact season treatment, choice 14; the thread is registered with the first chapter; moved from s20 to s21 on 16 December 2026, his *"All as recommended"*, since Season 20 is *The Return Book*, thread `new-cotswolds`) |
+| s22 | fifth-millennium | *proposed:* a clean record put to a people who ask first where a thing has failed: what a party has set where anyone can check it, and what it owes once it has said that something failed (proposed by Fable on 23 December 2026 with S22E01C01, choice 8 of `intake-2026-12-23-s22e01.md`; not approved) |
 
 **Notes on the seasons.**
 - **s02.** The line covers the season's Undercover Pets chapters. Episodes 1 and 2

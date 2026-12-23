@@ -276,6 +276,11 @@ against `src/seasons/` on 20 October 2026 and held.
   Fourteen choices, all ruled (a) the same day, his *"All as recommended"*. Nothing is
   drafted, the thread `fifth-millennium` is not registered, and the season
   is not counted in the tables above.
+  Episode 1, S22E01C01 *Stops*, was drafted on 23 December 2026 at his
+  *"Start Episode 1"* (`intake-2026-12-23-s22e01.md`). It registers the
+  thread and Season 22. It is held for his reading, with eight choices
+  open, and is not merged. The season joins the tables above when its last
+  chapter lands.
 
 ### Thread completion: the map of 27 November 2026
 

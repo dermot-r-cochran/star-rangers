@@ -12,6 +12,8 @@
 
 ---
 
+*Note, 23 December 2026 (Fable).* Episode 1 is drafted, at his *"Start Episode 1"*: S22E01C01, *Stops* (`intake-2026-12-23-s22e01.md`). It is held for his reading, with eight choices open, and is not merged. Four things in the E01 row are read as the intake says: the carrier is coming home and not going out; the keeper answers on her own third of the speech while the interpreter stands the halt; the *fixed time* is found with a verse, and only the first halt is seen; and the log is read in the next morning, by set. Episode 1 gives a reader one of the three wordings, *Given*, and leaves the other two to Episodes 4 and 5.
+
 ## Opus review, 23 December 2026
 
 A Benevolent Critic read, at his *"a friendly, benevolent, positive and constructive inner critic"* (`origin: his`).
