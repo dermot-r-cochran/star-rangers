@@ -17852,3 +17852,29 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **16:** *Two long grey-green limbs, creased and set with small dark eyes, reach in from the left across a pale speckled desk. The larger lies over the top edge of one blank dark sheet and draws it up out of a low box of others. The slimmer rests along the desk and curls round behind the box. Behind is a bright doorway in a dark wall.*
 - **24:** *Two people walk toward us along a pale, curving station corridor with a dark floor: a tall bearded man in olive, looking ahead, and a silver-haired woman in dark grey with a cloth bag, who turns her face aside. In the near right corner two creased grey-green limbs, set with small dark eyes, are drawn in close.*
 - **35:** *Seen along a broad, bare desk in a dim, dark-walled room, Signe Tamura, in an olive jacket, sits holding a small pearl-grey shell to her ear, looking at nothing. Her other hand rests at the edge of a dark slate crowded with small pale strokes. A round port in the wall behind her shows a thin green crescent.*
+
+### 150. Chapter illustration — Season 22, Episode 1, *Stops* (written, PICKED and filed 23 December 2026, Opus, desktop)
+
+**Why.** Dermot, 23 December 2026, verbatim: *"Start the picture"*, to *"Start the picture for Stops?"* Shown three candidates with a recommendation, he chose, verbatim, *"Use A"* (`origin: accepted`). Not taken: **B**, the same view with a rougher stair; **C**, Late Salt rinsing on the ledge. Prompts as run: `image-prompts.md`, 23 December 2026. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s22e01-stops-picture\`.
+
+- **`s22e01c01.jpg`** — *It stood on its two stands in the rain.*
+  S22E01C01, *Stops*. What Late Salt sees: the visitor keeping the first halt, at the seep turn, in the one place the cloud leaves clear.
+  - **Why this moment.** It is the stop the chapter is named for, and it is seen as the carrier sees it, with nobody saying what it is for. The carrier is not in the frame.
+  - **Canon the picture asserts:** the terrace in rain and cloud; the two loads unlaced, covered and tied down; the stair cut in the wall, turning where water crosses the treads; the visitor standing still, bagged hands, a tight mask, a load tied high.
+  - **Guessed:** the rock's colour, the shape of the ledge, that the loads are square, the visitor's blue shell.
+  - **Alt, as filed:** *Rain falls on a bare ledge of wet brown rock, high on a cliff inside thick white cloud. Two small loads wrapped in grey-green cloth and tied with cord stand at the left. Across the gap, where the cloud has opened, a worn stone stair turns back on itself, and one small person in blue, with a pack, gloves and a pale breathing mask, stands still at the turn.*
+- **Flaws passed, named.** The visitor stands about sixty metres off and not a hundred: at the true distance they would be a few pixels high. The underside of the upper flight is too regular and reads a little as masonry. The ledge is blotched near the loads.
+- **Changed after his pick, as he was told it would be:** the visitor's bare hands were gloved and the mask made visible, on an enlarged crop, and only the figure was set back in.
+
+**No alt or caption may say that the ledge is empty.** Late Salt is on it, behind the camera.
+
+**What failed: a Barsuni in travelling clothes, whole, in this scene.** Four rounds, thirty-one takes, from `scripts/blockouts/barsuni-ledge.py` (the ruled body of § 146, in the wrapping of `design-2026-12-23-half-abroad.md`, section 5). The count of limbs held in nearly every take. The nearest Earth animal did not go away:
+
+| round | change | what it read as |
+|---|---|---|
+| 1 | side view, stands bare, both working limbs held out in the rain | a small elephant: an eye above the fore stand, and two smooth limbs as trunks or tusks (C is the best of these) |
+| 2 | seen from behind, stands bound in cloth, no eye in view | no eye, but the one limb in view is a trunk, and the far fork over the ridge is a small eared head |
+| 3 | a higher camera, broader forks | each fork is a camel's or a duck's head |
+| 4 | working limbs folded over the bands | a horse's collar, or an ear |
+
+**What the next attempt must change.** A single smooth limb held away from the body reads as a trunk or a neck, whatever its end. So show a part of the body close, with both pads at work on one object, as section 3.3's *sign of mind* gives, and never the whole body from the side. The ruled body is not in question: the frame of § 146 stands.
