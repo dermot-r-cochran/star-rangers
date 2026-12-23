@@ -8489,9 +8489,9 @@ A third prompt, to put the figure on flat grey for a cleaner cut-out, was ignore
 The line, three renders, all with `dist=44 hor=625 saz=-135 sel=62 y0=440 y1=840 samples=64`:
 
 ```
-lentane-camp-line.py -- L25.png off=-25 face=52  px=1230 x0=0    x1=1450
-lentane-camp-line.py -- L30.png off=-30 face=52  px=1180 x0=0    x1=1400
-lentane-camp-line.py -- R25.png off=25  face=-52 px=1520 x0=1300 x1=2752
+lentane-camp-line.py -- L25.png off=-25 face=58  px=1230 x0=0    x1=1450
+lentane-camp-line.py -- L30.png off=-30 face=58  px=1180 x0=0    x1=1400
+lentane-camp-line.py -- R25.png off=25  face=-58 px=1520 x0=1300 x1=2752
 ```
 
 The four, by `lentane-camp-set.py <plate> <take 1> <plate 1> <line> <out>`, all with `box=1860,520,2120,1200`:

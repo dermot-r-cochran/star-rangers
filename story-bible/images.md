@@ -17575,32 +17575,32 @@ Dermot, 22 December 2026, verbatim: *"Make the survey plate"*, to *"Shall I make
 
 **Proposed alt for that picture, if it is made:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Some way beyond, a thin pole stands with three cords to three stones, the last of a line that runs away toward a low dark band on the horizon. On it and on the pole behind it are two small dark shapes.*
 
-**The same moment with the line set in by script: L to O (23 December 2026; one round of four; none passes, NOT PICKED).**
+**The same moment with the line set in by script: L to O (23 December 2026; one round of four; N recommended, NOT PICKED).**
 
 Made at Dermot's *"Yes, do both"* to picture A and up to four versions *"with the line drawn in by script"*. The generator made only the empty rock, the far band, the sky and Nakagawa. `scripts/blockouts/lentane-camp-line.py` renders the poles, cords, stones and the two of the stand's people; `scripts/lentane-camp-set.py` sets that and the figure into the plate. Prompts and commands: `image-prompts.md`, the same date.
 
-**Scale, which failed H to K, is now right** (figures from the finished frames and the script; camera height 1.62 m, focal length 3,240 px at 2,752 px wide):
+**Scale, which failed H to K, is now right.** The camera height is 1.62 m, the focal length 3,240 px at 2,752 px wide (chosen for the blockout and taken as true of the plate), and the horizon is at row 625. In N and O the rows were read by eye against a ruler in the finished frame, and the distances worked back from the horizon:
 
 | | plate | the line runs | Nakagawa | last pole | between them |
 |---|---|---|---|---|---|
-| **L** | 1 | left, 25 degrees off end-on | 380 px at 14.5 m, 1.70 m | 244 px at 44 m, 3.31 m | 30.1 m |
-| **M** | 2 | left, 25 degrees | 408 px at 13.5 m | 244 px at 44 m | 31.0 m |
-| **N** | 1 | right, 25 degrees | 393 px at 14.0 m | 244 px at 44 m | 30.5 m |
-| **O** | 2 | left, 30 degrees | 367 px at 15.0 m | 244 px at 44 m | 29.6 m |
+| **L** | 1 | left, 25 degrees off end-on | set at 14.5 m, 380 px | set at 44 m, 243 px | 30.1 m |
+| **M** | 2 | left, 25 degrees | set at 13.5 m, 408 px | set at 44 m, 243 px | 31.0 m |
+| **N** | 1 | right, 25 degrees | rows 608 to 996: 388 px, so 14.1 m off and 1.69 m tall | rows 501 to 743: 242 px, so 44.5 m off and 3.3 m tall | about 30.5 m |
+| **O** | 2 | left, 30 degrees | rows 609 to 970: 361 px, so 15.2 m and 1.69 m | rows 501 to 744: 243 px, so 44 m and 3.3 m | about 29.6 m |
 
-The poles are 3 m apart and 0.10 m thick; the cord is at about 1.8 m; the bodies are at 2.06 m and 2.14 m, level to within four degrees. Each reaches about 85 px, a little over a metre, to the side of its pole.
+The poles are 3 m apart and 0.10 m thick, *as thick as a forearm*, as in the approved plate (`contact-design.md`, section 6, has 0.14 m). The cord is at 1.96 m; the bodies are at 2.06 m and 2.14 m, level to within four degrees, with a fore-body of 0.93 m.
 
-| | first rung failed | other flaws |
+**The pose.** The first build had each of the two gripping the pole with both limbs spread wide, and at full size that read as a headless person holding out level from a pole by the arms. The spread was the script's and not the record's: they are *held to it by a single turn of the long hind part, with the deep body standing off level* (S21E03C01). The limbs were laid along the flanks and closed on the pole beside the turn, and the four were built again before anyone had seen them.
+
+| | verdict | flaws |
 |---|---|---|
-| **L** | rung 1: at 300 px the two are dark tangles, or birds, on a row of posts; at full size each is a headless person holding themselves out level from a pole by both arms (rung 2) | the front of the second body touches the last pole, so the two run together; the line reads as fence posts |
-| **M** | rung 1, the same | the same, on the harsher plate |
-| **N** | rung 1, the same; the digits of the upper limb show past the pole and read as a gloved hand | the figure is L's, turned round, so its light comes from the other side; the line crosses the right half |
-| **O** | rung 1, the same, though the two are clear of each other and are the most level | the widest line, and the plainest row of fence posts |
+| **L** | fails rung 1: the front of the second body meets the last pole, so the two read as one dark rail nailed across two posts | the line reads as fence posts |
+| **M** | fails rung 1, the same | the same, on the harsher plate |
+| **N** | **passes, narrowly** | at 300 px the two are only short, dark, level marks, and could be taken for timber on a post; at full size they are bodies. The figure is L's turned round, so the small highlights on the sleeve are on the wrong side for the shadow |
+| **O** | fails rung 2, narrowly: the two are clear of each other, but the near limb and the crease at its root read as a forearm and fist on the pole | the widest line, and the plainest row of posts |
 
-Flaws in all four: Nakagawa is one cut-out used four times, and at 200 per cent the edge of the sleeve and the knee is a little ragged; the ground is a fresh rendering of the ground in S21E01C01, crack for crack, which is right for the place but close to a filed picture; the far band was paled by script, for the distance and so that the bodies would show against it.
+Flaws in all four: Nakagawa is one cut-out used four times, and at 200 per cent the edge of the sleeve and the knee is a little ragged; the ground is a fresh rendering of the ground in S21E01C01, crack for crack, which is right for the place but close to a filed picture (the light, the figure's place and the line are different); the far band was paled by script, for the distance and so that the bodies show against it.
 
-**Why it fails, and why another angle would not mend it.** At thirty metres the body is some 85 px long. The turn round the pole, which is what tells it from an animal or a person, is about 25 px, and the two limbs reaching to the pole are longer and plainer than it is. What is left is a trunk and two arms. Seen dead along the line the bodies come toward us and are knobs again. Raising the hold to 2.6 m set them against the sky and read better, but it breaks the record's height of about 2 m (`contact-design.md`, section 6), and it was not kept.
+**N is recommended**, on rungs 1 and 2, which the others fail. This was the last attempt agreed.
 
-**None is recommended, and this was the last attempt agreed.** The chapter stands without a picture of this moment.
-
-**Alt for the picture, had one passed:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Thirty metres beyond, a thin pole stands with three cords to three stones, the last of a long line that runs away toward a low, pale band on the horizon. On it and on the pole behind it are two small dark shapes, held out level toward the open ground.*
+**Proposed alt for N:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Thirty metres beyond, a thin pole stands with three cords to three stones, the last of a long line that runs away toward a low, pale band on the horizon. On it and on the pole behind it are two small dark shapes, held out level toward the open ground.*

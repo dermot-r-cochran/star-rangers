@@ -39,11 +39,13 @@ for a in args[1:]:
 src = open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'ossiri-plate.py'), encoding='utf-8').read()
 src = src[:src.index('# --- what is held')]
 a, b = src.index("    # the near limb: out of the flank"), src.index("    print('MEASURE limbs near")
-src = src[:a] + '''    # both limbs on the pole: the near one below the turn, the far one above it, low over the back
-    pc = V((0, 0, HOLD - 0.52)); end = clasp(pc, Z, V((-0.80, -0.60, 0)), POLE_R, POLE_R, V((-1, 0, 0)))
-    near = limb(V((x0 + 0.50, y0 - 0.085, HOLD - 0.050)), V((-0.050, -0.110, -0.150)), end)
-    pc = V((0, 0, HOLD + 0.27)); end = clasp(pc, Z, V((-0.70, 0.71, 0)), POLE_R, POLE_R, V((-1, 0, 0)))
-    far = limb(V((x0 + 0.50, y0 + 0.120, HOLD - 0.030)), V((-0.060, 0.170, 0.075)), end)
+src = src[:a] + '''    # both limbs lie along the flanks and hold the pole close against the turn, so that
+    # the long level body and the turn are what is seen (S21E03C01: *held to it by a
+    # single turn of the long hind part, with the deep body standing off level*)
+    pc = V((0, 0, HOLD - 0.25)); end = clasp(pc, Z, V((-0.80, -0.60, 0)), POLE_R, POLE_R, V((-1, 0, 0)))
+    near = limb(V((x0 + 0.50, y0 - 0.085, HOLD - 0.050)), V((0.040, -0.035, -0.070)), end)
+    pc = V((0, 0, HOLD + 0.17)); end = clasp(pc, Z, V((-0.70, 0.71, 0)), POLE_R, POLE_R, V((-1, 0, 0)))
+    far = limb(V((x0 + 0.50, y0 + 0.120, HOLD - 0.030)), V((0.040, 0.060, 0.010)), end)
 ''' + src[b:]
 sys.argv = ['x', '--', 'unused']; exec(compile(src, 'ossiri-plate.py', 'exec'))
 ossiri = bpy.context.object; HOLD0 = HOLD; scn = bpy.context.scene
@@ -82,12 +84,12 @@ else:
             for z, x in ((0, 0), (top, lean)):
                 for s in range(8): vs.append((x + .05 * math.cos(s * math.pi / 4), y + .05 * math.sin(s * math.pi / 4), z))
             for s in range(8): fs.append((k + s, k + (s + 1) % 8, k + 8 + (s + 1) % 8, k + 8 + s))
-        if i < 60: rod((0, y, 1.82), (0, y + 1.5, 1.795), .006, cord); rod((0, y + 1.5, 1.795), (0, y + 3, 1.82), .006, cord)
+        if i < 60: rod((0, y, 1.96), (0, y + 1.5, 1.935), .006, cord); rod((0, y + 1.5, 1.935), (0, y + 3, 1.96), .006, cord)
         if i < 14:
             for q in range(3):
                 g = math.radians((205, 325, 85)[q]) + (random.uniform(-.25, .25) if i else 0); s = V((1.95 * math.cos(g), y + 1.95 * math.sin(g), .05))
                 
-                if i < 5: rod((0, y, 1.85), s + V((0, 0, .06)), .006, cord)       # farther off a stay is under a pixel
+                if i < 5: rod((0, y, 1.98), s + V((0, 0, .06)), .006, cord)       # farther off a stay is under a pixel
                 bpy.ops.mesh.primitive_ico_sphere_add(subdivisions=2, location=s); t = bpy.context.object; t.data.materials.append(stone); t.scale = (.21, .15, .09); t.rotation_euler = (0, .05, g + random.uniform(-.5, .5))
                 for v in t.data.vertices: v.co *= 1 + random.uniform(-.2, .14)
     me = bpy.data.meshes.new('far'); me.from_pydata(vs, [], fs); far = bpy.data.objects.new('far', me); bpy.context.collection.objects.link(far); me.materials.append(wood)
