@@ -3215,7 +3215,7 @@ The prompts of record are in `story-bible/images.md` § 64, with the references 
 - **Source:** `images.md` § 64.
 - **Run:** `scripts/image-edit.js`, round 1 of 1, variation 1 filed.
 
-### chapters/s03e01c02.jpg — filed 16 November 2026
+### chapters/s03e01c02.jpg — filed 16 November 2026; replaced 23 December 2026 (see that date)
 - **Kind:** generation from text alone
 - **Source:** `images.md` § 64.
 - **Run:** `scripts/image-edit.js`, round 1 of 1, variation 1 filed.
@@ -8505,9 +8505,11 @@ N  plate 1, R25  off=25 px=1520 nx=500  n=14 flip=1 mirror=1
 O  plate 2, L30  off=30 px=1180 nx=2130 n=15 cool=.5
 ```
 
-## 23 December 2026 — S03E01C02, the review chamber without the twins (Opus) — NOT PICKED
+## 23 December 2026 — S03E01C02, the review chamber without the twins (Opus) — P PICKED
 
-Dermot, 23 December 2026, verbatim, on the filed `chapters/s03e01c02.jpg`: *"Left and right symmetry or near identical characters is a tell for AI generated images"*. The filed frame stays until a pick. Four candidates, P to S, each an edit of the filed frame.
+Dermot, 23 December 2026, verbatim, on the filed `chapters/s03e01c02.jpg`: *"Left and right symmetry or near identical characters is a tell for AI generated images"*. Four candidates, P to S, each an edit of the frame then filed.
+
+**P picked and filed**, 23 December 2026, Dermot, verbatim: *"Publish P"*. Q, R and S were passed over. The old frame is kept in the git history only. Filed with `import-image.ps1 -Finish 0 -Provenance generated`, since most of P is the earlier filed frame and a second finish would change it. Passed and named in P: the room is still centred, and the tab on the woman's collar has a tiny squiggle at full size.
 
 - **Run:** `scripts/image-edit.js --n 2 --provenance generated`, Gemini `gemini-3.1-flash-image`, 2K, 16:9. Round 1: prompts 1 and 2 on the filed frame, two takes each. Round 2, for near misses: prompt 3 on prompt 1's take 2, prompt 4 on prompt 2's take 1, two takes each.
 - **Round 1:** prompt 1 gave the new officer and the chairs both times, but the three stayed evenly spaced. Prompt 2's take 1 put the new officer at the table's end, very pale; take 2 kept both women and so had four officers (fails the chapter's count).
