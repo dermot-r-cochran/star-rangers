@@ -1104,7 +1104,7 @@ His words, relayed by the coordinating session on 23 December 2026: *"All as rec
 2. **The form of a Barsuni name, and the first carrier's:** (a) a taste, in translation, said with its water: *Late Salt, of the Soft Water*; (b) the first failure a person fired; (c) a name in their own sounds.
 3. **The pronoun:** (a) *they* for every Barsuni; (b) no pronoun; (c) a form of his.
 4. **How one Barsuni is told from another by sight,** which the ruled design leaves unestablished: (a) by nothing that is the body: wrapping, load, wear and manner; (b) a bodily difference established now.
-5. **The four people's names:** (a) Thessa Greenward, Katrin Almeric, Juna Varrow and the Krenyi master Ondreva; (b) Sabine Tessaly, Liesel Sandre, Wenna Jory and Osharet; (c) his.
+5. **The four people's names:** (a) Sabine Greenward, Katrin Almeric, Juna Varrow and the Krenyi master Ondreva; (b) Sabine Tessaly, Liesel Sandre, Wenna Jory and Osharet; (c) his.
 6. **The Keeping's grades:** (a) the Survey Archive's four, carried forward; (b) new words of 4275; (c) none named.
 7. **The pressure the camp lives at:** (a) the plains' own 1.46 bar, with one bar only for going aboard; (b) one bar, as the treatment's figures read.
 

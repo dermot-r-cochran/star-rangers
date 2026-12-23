@@ -1,12 +1,33 @@
 # Design: what *A Half Abroad* needs before Episode 1 (23 December 2026)
 
-**Status. PROPOSED by Fable, 23 December 2026. Seven numbered choices wait for Dermot, and nothing here is ruled.** Nothing is canon until a chapter shows it. Story bible only: no page under `src/` changes, no thread is registered, and no chapter prose or image prompt is written. **Opus has checked no figure.** Indexed in `open-questions.md`.
+**Status. PROPOSED by Fable, 23 December 2026. Seven numbered choices wait for Dermot, and nothing here is ruled.** Nothing is canon until a chapter shows it. Story bible only: no page under `src/` changes, no thread is registered, and no chapter prose or image prompt is written. **Opus has recomputed the figures** (*Opus review*, below). Indexed in `open-questions.md`.
 
 **His words** (relayed by the coordinating session, 23 December 2026). On the season's fourteen choices, verbatim *"All as recommended"* (`origin: accepted`; the options not taken are kept in `fifth-millennium-season-treatment.md`, *Choices that are his*). Then, of the designs that treatment lists as owed, verbatim *"Start now"* (`origin: his`). That is a direction to do the work. It approves none of it.
 
 **Origin labels.** Each numbered choice is `origin: recommendation`. Everything else is `origin: extension`, and each section names the rule it extends. The ruled treatment and the ruled Barsuni design (`design-2026-12-23-barsuni.md`) are not reopened, and **the ruled body is not moved.**
 
 **Where the eight designs are.** The vessel (1) is sheet K of `starship-design.md`. The rooms, the wall and its table (2) are in `contact-design.md`, section 7, *The rooms of A Half Abroad*. Items 3 to 8 are here.
+
+## Opus review, 23 December 2026
+
+A Benevolent Critic read, with the figures.
+
+**What is good, and must not move.** *Late Salt, of the Soft Water*: a name that is a taste and carries its place, so the grammar is in the name. *Given: …* for nine years of honest talk, which makes the season's turn audible before anybody sees it. A row whose marks are pressed twice, so that the broken edge is the proof. A halt in the table that does nothing, and nobody has left out.
+
+**Figures.** The vessel, its wheel, the fuel, the orbit, the climb table line by line, the warm room's door and the quilt were recomputed and agree. Three notes:
+
+- **The ice works.** On its own figures the plant needs at least 2.4 MW to separate the deuterium by thermodynamics, and about 4 GW to warm and melt the ice if no heat is recovered. On the energy that heavy-water plants use today (from memory) it would be about 27 GW, too much for 1,500 t. So the works must be far better than ours and must win back most of its heat. That is a claim about 4275 and not a breach of physics. **It is eased here:** ice of the kind that long-period comets hold carries about twice the deuterium of Earth's seas, which halves the ice taken (1.2 to 4.8 km³) and the rate (about 3 to 13 t a second). A pellet of one part in four also needs about 94% of its deuterium burnt. That is very hard, so the leaner figures are the optimistic end.
+- **The drive's power.** 245 kW for each kilogram is what the published ark page implies at any size, since it depends only on the push and the exhaust. This sheet adds no new claim.
+- **The climb.** Real trials agree with the model. People saturated in air came straight up to the surface without illness from about 20.5 feet of sea water, a pressure ratio of about 1.6, and fell ill more often from deeper (a published analysis of 586 dives, read in summary only). The terrace to the plains is a ratio of 1.5. So the table is generous for ordinary bodies, and the eldest's shoulder is a real surprise. The season needs exactly that.
+
+**The kiln at the cloud belt** (Opus's check 3). It fires. The air there has nearly twice the oxygen of Earth's in each breath, but a smaller share of it, 18 parts in a hundred against 21. So a fire burns fast and a little cooler, and earthenware's 900 to 1,100 °C is within reach (reasoned, not computed). What goes differently is the clay: in air that never dries it holds its water, and a damp piece bursts in the fire. That gives Episode 5's first firing a cause of its own.
+
+**Names, searched outside the record** (one plain web search). No character called Juna Varrow, Katrin Almeric, Thessa Greenward, Sabine Greenward or Ondreva was found.
+
+**Repairs and suggestions:**
+
+1. **The eldest's given name** (changed in choice 5 (a)). *Thessa* sits very close to *Tissadelle*, and a reader could take it for a hint. **Sabine** has no such echo.
+2. **The ice belongs in the file** (*suggested, and taken only if he agrees to choice 1 (a)*). The party's rule is to do nothing that cannot be undone, and it took cubic kilometres of ice. One line in Episode 6: the keeper finds the ice entered, plainly, as a thing taken. It is not a failure and does not go in the row. The reader sees that thirteen clean years had one more thing in them.
 
 ## Choices that are his
 
@@ -28,7 +49,7 @@ Each is `origin: recommendation`, with its basis and its cost. The first four de
    - (a) **Recommended.** By nothing that is the body. The three are told apart by wrapping, by what is carried, by manner, and by where lacing and load have worn the bloom, which the design already allows wherever the body rubs (3.2, point 4). Section 5 is written this way. *Cost:* out of their wrappings two Barsuni look alike to a human, and the season says so if it must.
    - (b) A bodily difference is established now: size, the tone of hide or bloom, or the line of the ridge. *Cost:* it adds to a ruled body before any page needs it.
 5. **The four people's names,** as one bundle. *How the names sound* is in section 4.
-   - (a) **Recommended.** The eldest **Thessa Greenward**; the physician **Katrin Almeric**; the keeper **Juna Varrow**; the master **Ondreva**. *Basis:* each is said as it is spelled. None is in use in `src/`, `story-bible/` or `lib/` except *Greenward*, a habitat of the first cycle, used on purpose as a family's name fourteen centuries on. *Cost:* one first-cycle word in a season meant to stand without the first cycle.
+   - (a) **Recommended.** The eldest **Sabine Greenward** (first drafted as *Thessa*; changed by the Opus review); the physician **Katrin Almeric**; the keeper **Juna Varrow**; the master **Ondreva**. *Basis:* each is said as it is spelled. None is in use in `src/`, `story-bible/` or `lib/` except *Greenward*, a habitat of the first cycle, used on purpose as a family's name fourteen centuries on. *Cost:* one first-cycle word in a season meant to stand without the first cycle.
    - (b) **Sabine Tessaly**, **Liesel Sandre**, **Wenna Jory**, and the master **Osharet**. No first-cycle word.
    - (c) Names of his.
 6. **The Keeping's grades.**
@@ -160,4 +181,4 @@ Every sum on sheet K, the pellet's one part in four, the works' rate and the lan
 
 ## Who wrote it
 
-Fable 5.2, on 23 December 2026. Nothing was checked by Opus. No prose, prompt or image was made.
+Fable 5.2, on 23 December 2026. Opus reviewed it the same day (*Opus review*, above). No prose, prompt or image was made.

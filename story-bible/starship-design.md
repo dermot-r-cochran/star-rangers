@@ -1171,7 +1171,8 @@ Added 23 December 2026 for Season 22 (`fifth-millennium-season-treatment.md`,
 of the pulsed-drive figures on `src/lore/the-fusion-ceiling.md` and of
 principles 6, 7, 11, 13 and 14, except **how it gets home, which is choice 1
 of `design-2026-12-23-half-abroad.md` and not ruled**. Each figure is marked
-*canon*, *derived*, *assumed* or *chosen*. **Opus has not checked a sum.**
+*canon*, *derived*, *assumed* or *chosen*. **Opus has
+recomputed the sums, and they agree** (`design-2026-12-23-half-abroad.md`, *Opus review*).
 Nothing is canon until a chapter carries it. The vessel is not named, stays
 in orbit and is never on the page. This sheet belongs to 4275, and no
 first-cycle page learns of it.
@@ -1251,6 +1252,8 @@ first-cycle page learns of it.
   by the fuel and is not a date in the season,** which has no deadline. To
   go, it leaves orbit, mates with the stack and burns for ten years.
   **So the ice taken is between 2.4 and 9.5 km³,** by what a pellet is.
+  With ice as rich in deuterium as that of long-period comets, about twice
+  Earth's ratio, it is half that: 1.2 to 4.8 km³ (Opus, 23 December 2026).
   **The weakest figure on this sheet** is the works: whether 1,500 t of
   plant can pass 6 to 25 tonnes of meltwater a second and take the
   deuterium from it was not worked. For Opus.
@@ -1429,6 +1432,6 @@ first-cycle page learns of it.
   choice 1; (a) fuel made from ice at the far end is drawn on the sheet).
   Chosen and his to amend: every mass, the wheel's 110 m, the pellet's one
   part in four, the tanks full in 4274, and that the twelve change by need
-  with no schedule. Opus has checked nothing on it.
+  with no schedule. Opus has recomputed its sums. The works remain its weakest point.
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)
   once he has ruled on the open items; until then they are planning.

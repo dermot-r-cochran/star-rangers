@@ -1203,7 +1203,8 @@ Episode 1*, point 2), at his *"Start now"*. Every point is
 sections 1 and 8) and of the treatment, except **the pressure the camp lives
 at, which is choice 7 of `design-2026-12-23-half-abroad.md` and not ruled**.
 Figures are marked *design* (the ruled world), *derived*, *assumed* or
-*chosen*. **Opus has checked none.** The floor is never entered and nothing
+*chosen*. Opus has recomputed the climb and the door, and they agree
+(`design-2026-12-23-half-abroad.md`, *Opus review*). The floor is never entered and nothing
 is designed for it.
 
 **Three levels of one wall.**
