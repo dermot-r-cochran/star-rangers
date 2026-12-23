@@ -1,12 +1,31 @@
 # The Fifth Millennium: *A Half Abroad* (proposed Season 22, the second cycle's first)
 
-**Status.** TREATMENT, drafted by Fable on 23 December 2026. **Nothing here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, no thread is registered, `lib/storyline-threads.js` is not edited, and no prose or image prompt is written. Thirteen numbered choices are his. They are indexed in `open-questions.md`. No figure here has been checked by Opus.
+**Status.** TREATMENT, drafted by Fable on 23 December 2026. **Nothing here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, no thread is registered, `lib/storyline-threads.js` is not edited, and no prose or image prompt is written. Fourteen numbered choices are his (the fourteenth added by the Opus review). They are indexed in `open-questions.md`. Opus has recomputed every figure, and all agree (*Opus review*, below).
 
 **His words** (`origin: his`; both relayed by the coordinating session on 23 December 2026). Offered a second New Cotswolds season, no new season, or this thread, he chose, verbatim, *"Fifth Millennium"*. Then: *"start the Fifth Millennium treatment now"*.
 
 **Origin labels.** `origin: his`: the choice of thread and the instruction to start. Every numbered choice is `origin: recommendation`. Everything else is `origin: extension`, Fable's proposal inside the rulings cited beside it. The season title, the institution's name and the world's name are **chosen, not ruled**.
 
 **Who does what next.** The prose and every design listed under *Owed before Episode 1* are Fable's. The figures and any image prompt are Opus's.
+
+---
+
+## Opus review, 23 December 2026
+
+A Benevolent Critic read, at his *"a friendly, benevolent, positive and constructive inner critic"* (`origin: his`).
+
+**What is good, and must not move.** The carrier's question in Episode 1 is heard as a challenge and turns out to be the offer of a hearing. That is an ending that changes how the beginning reads. The three forms of a statement give the season an engine no earlier season has, and they carry the core theme without a line that says so. The failure is real, small and nobody's crime. The row ends short, which keeps it honest.
+
+**Figures.** All recomputed: the drive, dates, ages and bodies, the clock lag, the basin year and the climb. All agree. Two stay with the design still owed: how a hull that left at nineteen parts fuel to one gets home, and the real stops of the climb.
+
+**Names, searched outside the record** (one plain web search each). *A Half Abroad* and *Alvane*: no work or world found. *The Keeping*: several novels carry it as a title, and no institution was found. It is usable, and less distinctive than the other two.
+
+**Findings, with the repair made here:**
+
+1. **Episode 3's door** (UNSUPPORTED). The design says a thing rinsed in rain carries nothing and is a formal gift to a stranger, so a clean door could read as a courtesy. The outline now says what it was cleaned with.
+2. **The camp's thirteen uninvited years** (his, now choice 14). The charter's *"by invitation"* is load-bearing, and the draft had settled this without asking him.
+3. **The eldest's looks** (UNSUPPORTED). A body of about 95 could be drawn as frail. The line on her health now says how she is seen.
+4. **4275 is seen thinly** (UNSUPPORTED, a cost choice 1 (a) already names). *Suggested, and taken only if he agrees:* in Episode 2 one private letter comes with the Council's, to the eldest, from somebody at home. It is four years old and about ordinary things. It shows the Community as somewhere people live, for the price of a paragraph.
 
 ---
 
@@ -123,7 +142,7 @@ Seven episodes and no Episode 0. One chapter each, and the finale has two. Every
 |---|---|---|---|---|
 | **E01** *Stops* | **A watcher.** A carrier rests on the terrace and watches a visitor climb, stop, do nothing for a fixed time, and climb again | The carrier knows a working when they see one, and asks the keeper where it has failed. The keeper answers truthfully that in thirteen years it has not | The mirror. The reader sees the stops as a recipe before anyone says so | The carrier carries the answer down as *received*. The camp log is read in: thirteen years, no incident. *POVs:* the carrier, the keeper, the eldest |
 | **E02** *The Reply* | **A document.** The Council's reply, received by light | The reply is addressed to a party that had met two carriers once. It asks and commands nothing. The master and the keeper read it differently and neither is wrong | The Community, seen as a letter. Who at home can agree: nobody | The keeper enters it at its grade. The party's rule stands. *POVs:* the master, the keeper |
-| **E03** *The Warm Room* | **A place.** A room at the terrace, built nine years ago for worn carriers: floor pressure, floor heat, wet air, and cleaned of every trace | No carrier has ever gone in. The second carrier tastes the door, finds no maker on it, and stays outside. The physician takes that for wariness | A thing *"with no taste of a maker on it"* (design, section 4). Twice the room failed and she mended it unseen | She rinses the door in rain, which she has learned is how one gives to a stranger. Nobody goes in. *POVs:* the physician, the eldest |
+| **E03** *The Warm Room* | **A place.** A room at the terrace, built nine years ago for worn carriers: floor pressure, floor heat, wet air, and cleaned of every trace | No carrier has ever gone in. The second carrier tastes the door, finds no maker on it, and stays outside. It was cleaned by the camp's own process and not in rain, the one water every basin knows, so it does not even read as a courtesy. The physician takes that for wariness | A thing *"with no taste of a maker on it"* (design, section 4). Twice the room failed and she mended it unseen | She rinses the door in rain, which she has learned is how one gives to a stranger. Nobody goes in. *POVs:* the physician, the eldest |
 | **E04** *Here, Then* | **At work.** The physician at her bench with the table, the morning after | The eldest woke with pain in a shoulder after a long stay at the terrace. A day under pressure mends it. The physician works out why and cannot finish: no table was ever made for a body of these years, because there has never been one | The long life as a working still being tried | The first carrier asks after her and is told in the second form: *it failed, for her, here, then.* By that grammar the speaker owes a tally. *POVs:* the physician, the eldest, the carrier |
 | **E05** *Pressed* | **A custom.** The dry season. The carrier presses a tally of a failure of their own, to show the marks | The carrier may not press hers for her, and away from home water will say nothing in the first form. The physician presses the table's failure. The first firing fails at this height, and she presses that as well. She adds the room's two failures | Honesty as a thing a stranger can test. The clay does not do it for her | The eldest is handed her half. A row of four stands in the open beside the warm room. *POVs:* the physician, the carrier, the keeper |
 | **E06** *On File* | **An object.** The half on the shelter table | The keeper goes through the carried record for what else the party must show, and finds fourteen centuries of corrections kept beside their errors. One is *"cold sleep was tried in the sublight centuries and never once succeeded"* (`src/lore/humans.md`). She had taken them for housekeeping. But what the party has not itself tried is *received*, and does not go in the row | The Archive of 2826 as a distant past. The rule against a third treatment is on file aboard, and its history is not | The row stays short. The eldest says what she can of the long life: tried, not failed, not finished. *POVs:* the keeper, the eldest |
@@ -240,6 +259,10 @@ Each has a recommendation, (a) unless said, with its basis and its cost. **Choic
     (a) **Recommended.** Season 22, *A Half Abroad*, seven episodes with a two-chapter finale and no Episode 0, the thread registered with the first chapter.
     (b) An Episode 0 of three short introductions set in the Community: a clinic, a Council clerk, a relay. It shows home directly, and it opens the cycle away from its story.
     (c) Hold the number until Episode 1 is approved.
+14. **The camp's standing** (added by the Opus review; first settled without asking him). The Rangers *"enter a world by invitation"*, and the camp has stood for thirteen years without one.
+    (a) **Recommended.** As drafted: the party knew the world was lived in, camped on ground nobody uses, and would go if asked. The Council's letter in Episode 2 says plainly that this is not an invitation. *Basis:* Fliade, where a survey party worked five years on a world with nobody who could invite it. *Cost:* a reader may hold it against the party, and is meant to be able to.
+    (b) The camp was set before anyone knew. Cloud hid the floors, and the party learned the world was lived in when two carriers walked in. *Cost:* a survey from orbit missed terraces and kiln smoke, and the vessel's four years of looking come out poorly.
+    (c) The party stayed in orbit until a carrier could be asked. *Cost:* the first meeting then has no place to happen.
 
 ## Settled here without asking him, and his to overrule
 
@@ -248,11 +271,11 @@ Each is `origin: extension`.
 - **The party is a Star Rangers survey voyage.** His rulings keep the Corps and its Council into the Fifth Millennium. Which corps exist in 4275 is not said, and no rank is named until designed.
 - **No page is written for anyone or anything in the season.** The site holds one Archive, whose present is 2826. Where the second cycle's own pages would live is a question of structure for Opus, raised when a chapter first needs a page.
 - **Nobody goes to the floor.**
-- **The eldest reads as healthy,** by the standing rule on age.
+- **The eldest reads as healthy,** by the standing rule on age. Her body is about 95 by the arithmetic of the treatments, and she has full fitness and energy. She looks no older than about 75, in prose and in any picture.
 - **The span is one basin year.** Timestamps give the UCSD year and the basin's season, and no local month.
 - **No Barsuni is called Adept by the narration.** It is a description others give (design, choice 7).
 - **The carriers stop on the wall, at fixed terraces, for the length of fixed verses.** This is a new custom, added here for the mirror. The design leaves a carrier's rests undesigned, and says only that the crossing costs them. It is put as custom and never as need, so it adds nothing to the body. It is never explained.
-- **The camp's standing is a seam, and is left one.** The Rangers *"enter a world by invitation"*, and the camp has stood on the plains for thirteen years without one. The precedent is the Fliade survey, whose surface party stood five years on a world with *"no body"* that could invite it (`src/lore/pandoids.md`). The camp is a survey post on ground the people do not use, it is not a settlement, and it would go if a carrier asked. The season does not call that enough.
+- **The camp's standing is a seam, and is left one.** The Rangers *"enter a world by invitation"*, and the camp has stood on the plains for thirteen years without one. The precedent is the Fliade survey, whose surface party stood five years on a world with *"no body"* that could invite it (`src/lore/pandoids.md`). The camp is a survey post on ground the people do not use, it is not a settlement, and it would go if a carrier asked. The season does not call that enough. *(Now choice 14.)*
 - **The vessel is one crew, and not an ark.** Everyone who set out expected to arrive, which no ark's founders did. Those who left under about 120 can be home inside the lives his numbers allow: the physician would be 251 at the relay, with a body of about 90. The eldest chose a passage one way. A child born on the voyage is the one thing an ark also had, and it is flagged for him.
 - **No personal name is coined here.**
 - **No focus line is proposed.** It comes with Episode 1.
@@ -279,7 +302,7 @@ Each is `origin: extension`.
 5. Where a second-cycle page would live, if one is ever wanted.
 6. Any image prompt. None is written here.
 
-## Figures, with their working (unchecked)
+## Figures, with their working (recomputed by Opus, 23 December 2026: all agree)
 
 - **The drive.** `src/lore/the-fusion-ceiling.md` gives the generation arks an exhaust of about a thirtieth of light speed, a cruise of about a twentieth, ten years to reach it and ten to brake, *"some nineteen parts fuel to one part ship"*, and *"four light-years took about ninety years"*. Check: e^(0.1 ÷ 0.0333) = e³ = 20.1, which is nineteen parts to one. Distance under thrust: 2 × (½ × 0.05 × 10) = 0.5 light-years. Coast: 3.5 ÷ 0.05 = 70 years. Total 10 + 70 + 10 = 90 years.
 - **The dates.** Arrival 4262. Departure 4262 − 90 = 4172, which is after 4021, the earliest second stage. The first carrier, 4266. The report of that meeting reaches the relay in 4266 + 4 = 4270. The Council's reply leaves the relay in 4271 and arrives in 4271 + 4 = 4275. That assumes the relay, the Council and the relay again inside a year: a corridor moves a vessel *"on the order of a light-year a day"* (`src/lore/civilisation-comparison.md`), and where the relay lies is not designed. Years on the ground: 4275 − 4262 = 13. Years since the carriers: 4275 − 4266 = 9.
@@ -300,4 +323,4 @@ Each is `origin: extension`.
 
 ## Who wrote it
 
-Fable 5.2 wrote this treatment and worked its figures. Nothing was checked by Opus. No prose, prompt or image was made.
+Fable 5.2 wrote this treatment and worked its figures. Opus reviewed it the same day (*Opus review*, above), recomputed the figures and added choice 14. No prose, prompt or image was made.

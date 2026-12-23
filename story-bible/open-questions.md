@@ -1071,7 +1071,7 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*. **Closed 14 December 2026 (stale):** the hives and stand were edited and the image_alt changed in #2799 (13 December 2026).
 
-## The Fifth Millennium, its first season: *A Half Abroad* (proposed Season 22) — `fifth-millennium-season-treatment.md`, 23 December 2026 — TREATED by Fable at his *"start the Fifth Millennium treatment now"*; thirteen choices OPEN, waiting for his ruling; nothing drafted, nothing registered
+## The Fifth Millennium, its first season: *A Half Abroad* (proposed Season 22) — `fifth-millennium-season-treatment.md`, 23 December 2026 — TREATED by Fable at his *"start the Fifth Millennium treatment now"*; fourteen choices OPEN, waiting for his ruling; nothing drafted, nothing registered
 
 His words, relayed by the coordinating session on 23 December 2026 (`origin: his`): offered a second New Cotswolds season, no new season, or this thread, he chose *"Fifth Millennium"*, then *"start the Fifth Millennium treatment now"*. The treatment weighs five premises and recommends one. A Star Rangers survey voyage has stood on the Barsuni's world for thirteen years and has known its carriers for nine, with no incident on its log. A carrier asks where the visitors' own practice has failed. The season is the year in which the party comes to have an answer on show: a row of fired tallies, begun when its own recipe fails on its eldest member. It takes up *the mirror* and *the quiet tension*, which the Barsuni design's choice 12 (a) held for it. It explains no working, and it leaves his question about science open. No chapter is drafted before he rules. No figure has been checked by Opus.
 
@@ -1090,6 +1090,7 @@ His words, relayed by the coordinating session on 23 December 2026 (`origin: his
 11. **Made minds:** (a) the vessel has one, off the page, with nothing said of its law; (b) a character under the first cycle's Kernel; (c) none came.
 12. **The world's name:** (a) *Alvane*, chosen and not ruled; (b) none; (c) his.
 13. **Number, title and length:** (a) Season 22, *A Half Abroad*, seven episodes, no Episode 0; (b) an Episode 0 set in the Community; (c) hold the number.
+14. **The camp's standing** (added by the Opus review): (a) as drafted, thirteen years without an invitation, said plainly in Episode 2; (b) the camp was set before anyone knew the world was lived in; (c) the party stayed in orbit until a carrier could be asked.
 
 **Clashes reported in the treatment:** the tenth-of-light-speed bearing against the published fusion-ceiling figures; and whether light may carry news across a gap no fold reaches. **Owed before Episode 1:** eight designs (Fable) and six checks (Opus), listed there.
 
