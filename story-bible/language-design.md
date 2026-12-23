@@ -1404,7 +1404,10 @@ to every basin. Whether they write speech is not established.
 
 - **The Barsuni's names, and how *Barsuni* is said.** Not designed, and his
   (*The Barsuni*, above; `design-2026-12-23-barsuni.md`). They wait on a page.
-  **Open.**
+  **Open.** *23 December 2026:* a form of name, a pronoun and a rendering of
+  the three forms are RULED for Season 22 the same day
+  (`design-2026-12-23-half-abroad.md`, choices 2 and 3, and section 6).
+  How *Barsuni* is said is untouched.
 - **The Comitari's names and the rendering of their grammar.** Three
   choices, put to him on 19 December 2026 and ruled (a) the same day (first recorded here as not yet ruled): their own name
   in translation, how a person is named and written, and how *ahead,
