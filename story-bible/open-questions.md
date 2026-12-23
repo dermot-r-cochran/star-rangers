@@ -243,13 +243,13 @@ reading*.
 
 ---
 
-## The Cerebraun view of humans, dated; and a Cerebraun viewpoint storyline — `intake-2026-12-23-cerebraun-view-of-humans.md`, `cerebraun-viewpoint-treatment.md`, 23 December 2026 — DRAFTED by Fable at his two directions; OPEN, nine choices for him
+## The Cerebraun view of humans, dated; and a Cerebraun viewpoint storyline — `intake-2026-12-23-cerebraun-view-of-humans.md`, `cerebraun-viewpoint-treatment.md`, 23 December 2026 — DRAFTED by Fable at his two directions; OPEN, eight choices for him
 
 His words: *"Cerebraun view humans as having violent ancestors 300 years ago rather than in the 29th century"* and *"A reverse viewpoint storyline in which Cerebraun view humans as a potential threat at first"* (23 December 2026, `origin: his`). The first is read as a ruling on the published account, and is drafted as three small edits to `src/lore/cerebraun.md` and `src/lore/humans.md`. The second is a treatment, and no chapter is drafted before he rules. The 13 October intake carries a RULED note.
 
 **Part A, the correction** (`origin: recommendation`, (a) in each):
 
-1. **How the older direction and the new one are carried.** (a) Recommended, as drafted: keep both, the predator descent and the gods as the account's deep layer and the three centuries as its near end. (b) Replace, with the older version moved to the Codex as one author's opinion (his rule of 13 December). (c) As (a), with the wars named inside the account.
+1. **How the older direction and the new one are carried.** (a) Recommended, as drafted: keep both, the predator descent and the gods as the account's deep layer and the three centuries as its near end. (b) Replace, with the older version moved to the Codex as one author's opinion (his rule of 13 December); this would reopen *The Cerebraun account of humans in a Cerebraun voice*, far below, settled (A) by Fable on 19 October. (c) As (a), with the wars named inside the account.
 2. **Whether the Cerebraun now join *What Do They Tell Their Children About Us?*** (a) Recommended: not yet, decide after the storyline lands. (b) An eighth answer now, as a filing of the office. This reopens choice 3 of the section below, which he ruled (a) the same day, before this ruling.
 3. **Whether the Archive's own paragraph names the Coherence Wars.** (a) Recommended, as drafted: yes, as the Archive's count back, with what the Hegemony has not said beside it. (b) The span only.
 
@@ -262,7 +262,7 @@ His words: *"Cerebraun view humans as having violent ancestors 300 years ago rat
 5. **Who holds the viewpoint.** (a) Recommended: a new classifier, with Sohrel, and no human viewpoint. (b) Vaurel. (c) Essaran.
 6. **The children's page**, which is choice 2 of Part A.
 
-**Not a decision, and found on the way:** the record gives no date for first contact between humans and the Hegemony. It bounds it between the first interstellar fold routes of about 2712 UCSD and the human expedition to Meridian, whose year is not fixed. No chapter contradicts the ruling. S03E06 and S03E07 were not read, and that reading is owed before an eighth episode is drafted.
+**Not a decision, and found on the way:** the record gives no date for first contact between humans and the Hegemony. It fixes only that no human hull reached another star by fold before about 2712 UCSD, and that contact had happened by the time of the human expedition to Meridian, whose year is not fixed. No chapter contradicts the ruling. S03E06 and S03E07 were not read, and that reading is owed before an eighth episode is drafted.
 
 ## What each people tells its young about the others — `intake-2026-12-23-what-they-tell-their-children.md`, 23 December 2026 — DRAFTED by Fable at his request; RULED and published 23 December 2026 at his *"Publish it"*, (a) on 2 and 3
 

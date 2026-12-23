@@ -14,24 +14,25 @@ Written by Fable as planning. The sample near the end is marked NOT CANON and is
 
 - No human hull reached another star by fold before *"roughly 2712 UCSD"* (`the-generation-ark-era.md`). Before that there were only the arks, sublight and silent. The Coherence Wars, 2503 to 2543 UCSD, were fought inside one star system.
 - *"First contact with the Star Rangers came through the Survey Corps' fold-route mapping operations, decades after the Rangers' 2723 UCSD charter"*, and *"The Rangers arrived expecting to make first contact"* (`federation-of-sentient-beings.md`). That is the Federation's first contact. No page says the Hegemony's came before it or after it.
-- The human settlers at Meridian came after contact, by an unstated margin: *"the expedition had launched on files a generation stale"*, and those were Hegemony survey files. The record *"declines to fix the expedition's year or its charter more closely than the story needs"* (`planets/meridian.md`).
+- Contact had happened by the time of the human expedition to Meridian, since a Hegemony proxy arrives at it *"with translation instrumentation"*. The expedition *"had launched on files a generation stale"*. Whose survey files those were, and so whether contact came before the launch, the page does not say. The record *"declines to fix the expedition's year or its charter more closely than the story needs"* (`planets/meridian.md`).
 - By 2828 UCSD there is a standing data-exchange, and Halyx Relay Station has human staff.
 - The Celtic Union's worlds were settled from arks. Whether one of them met a Hegemony world before the Solar System did, no page says.
 
 **One line to read carefully, not a contradiction.** In S03E01C04 Sohrel thinks: *"Three centuries on a relay station, and the central brain could not recall a human doing it."* Read strictly, it puts Sohrel on a station for three centuries. It does not put humans there for all of them, and the bounds above say they were not.
 
-**The only span on record.** Sohrel has held one portfolio for about three centuries. The record gives no Cerebraun lifespan (ruled unsaid, 15 December 2026), but, as the survivors design puts it, *"the record already shows a Cerebraun life longer than a human one"*. The storyline leans on that one fact and on nothing more.
+**The only span on record.** Sohrel has held one portfolio for about three centuries. The record gives no Cerebraun lifespan (ruled unsaid, 15 December 2026), but, as the survivors design puts it, *"the record already shows a Cerebraun life longer than a human one"*. The storyline leans on that one fact and on nothing more. It does not make it a fact about every Cerebraun: the Sentinel filing stood *"through generations of classifiers"* (the 2528 timeline entry), so classifiers come and go inside Sohrel's span, whether they are people or instruments.
 
 **Evidence already on the pages**, none of it yet seen from the Hegemony's side:
 
 - At Meridian, *"By the time a Hegemony proxy arrived with translation instrumentation, the expedition had already re-embarked its equipment on its own judgement."*
+- The Long Shelf's petition holds the same fact from the city's side: *"It stopped, and went, before anyone came to tell it to."* (`what-came-in-the-water.md`)
 - The Hegemony once *"withdrawn that invitation without explanation and without objection from the Ranger crew involved"* (`cerebraun-hegemony.md`).
 - Vaurel teaches the Hegemony's classifiers that *"the first part is the reading, the second is what the reading has survived, and the third is what would unseat it"*, and that *"The grade is a statement about the reading's history, not about the world."*
-- Principal Signe Tamura, at Halyx in 2828 and 2829, heard 2,214 streams, found nothing, and filed that *"she could not say whether there had been nothing to hear"* (`signe-tamura.md`).
+- Principal Signe Tamura, at Halyx in 2828 and 2829, heard 2,214 streams, found nothing, and filed that *"she could not say whether there had been nothing to hear"* (`signe-tamura.md`). What she confirms, stream by stream, are the Hegemony survey service's own classifications. In her chapter the Hegemony's side sends her *"schedules, correctly worded, and never a line longer than it needed to be"* (S03E05C01), and no Cerebraun is in the room.
 
 ## Why the fear is reasonable
 
-Three centuries is an age to a human and a posting to a Cerebraun official. Nobody the Hegemony has shown the record changes much in one posting, so a file three centuries old reads, to the people who keep it, as recent. It describes forty years of war inside one system. No Hegemony officer has been sent to test it since, because nothing contradicted it. Its one later entry at Halyx is a human expedition that brought charges to the outwork of a living city. That they stopped is on the same line, and a careful reader can still take the line either way.
+Three centuries is an age to a human. On the Halyx file it is one signature: the Administrator-Voice who signed filings at the start of that span is still at the desk, and those filings are still in force. A reading that nobody has tested does not grow old on a file. It stands as it was filed until something unseats it. So a file three centuries old reads, to the officer who draws it, as recent. It describes a people long at war with itself. Nothing has tested it since, because nothing contradicted it. Its one later entry at Halyx is a human expedition that brought charges to the outwork of a living city. That they stopped is on the same line, and a careful reader can still take the line either way.
 
 A human body adds to it. A Cerebraun has no front and sees from every limb. A human has two eyes on one side, so whatever a human looks at, it is aimed at. And a human's second channel is plainly there and cannot be read.
 
@@ -39,7 +40,7 @@ The file is not a mistake. It is exact, and it is old. The reader should finish 
 
 ## Three premises
 
-**1. The regrading. Recommended.** The record's present: summer, 2829 UCSD, at Halyx Relay Station, with one scene before it in a survey-service teaching room that is given no world. After the Sentinel, Vaurel sets the oldest standing files for regrading, and a classifier draws the humans file. Its first part is the account. Its second part, what the reading has survived, is empty. Its source line is reserved by the office. The classifier is sent to the nearest humans, who are the first the classifier has met.
+**1. The regrading. Recommended.** The record's present: summer, 2829 UCSD, at Halyx Relay Station and nowhere else. A classifier of the Hegemony's survey service, trained on Vaurel's teaching filings, arrives with a standing file to regrade: the one on humans. Its first part is the account. Its second part, what the reading has survived, is empty. Its source line is reserved by the office. Halyx is where the nearest humans are, and they are the first the classifier has met. Vaurel appears only as the filings the classifier carries. No scene is set in the home cluster, so nothing leans on a world, an air or a gravity the record has not been given.
 
 - *Viewpoints:* the classifier, new and unnamed here; and Sohrel, the one Administrator-Voice on record who has reopened a filing and knows what it cost. No human holds a viewpoint.
 - *"At first"* means this officer's first humans, and the Hegemony's standing first reading of them.
@@ -55,7 +56,7 @@ A fourth was weighed and set aside: High Captain Hevoran's years before the Corp
 
 Four chapters, each a step of Vaurel's three-part form and then the filing.
 
-1. **The reading.** The teaching room. The file as the classifier first reads it, with three centuries read as *recently*. The source line reserved. The posting given.
+1. **The reading.** Arrival at Halyx. The file as the classifier first reads it, with three centuries read as *recently*. The source line reserved. Vaurel's question at the head of the teaching filing.
 2. **What it has survived.** Halyx. The first room with a human in it. The Meridian entry on the Halyx file, read as confirmation. Sohrel receives an officer from the centre who has come to regrade a filing.
 3. **What would unseat it.** The classifier asks the one question the file cannot answer: how many of the people it describes are alive. None. The humans' own record of those years is open, and it is harder on them than the file is. Tamura's count is the turn: a human who files what she did not find, and says what her finding has not survived.
 4. **The grade.** The filing, in three parts. The reading stands, as a reading of ancestors. What it has survived: no pass since it was made. What would unseat it: named, and not proposed.
@@ -73,7 +74,7 @@ No war is shown, nothing is threatened, and nothing is left hanging. The Hegemon
 ## Form and place
 
 - **(a) Recommended: one episode of four chapters, S03E08, timestamped 2829 UCSD, Summer.** Season 3's approved line is *"structure heard where the record filed noise, and the cost of being believed carried by whoever vouches"*, and this is that line from the other side of the channel. The season is already out of calendar order, and Tamura's S03E05 is the same summer. It reads whole on its own, as the episode rule asks. Cost: four chapters, one new character page, and a check that S03E07 still closes the season cleanly with an eighth episode beside it. That check has not been made.
-- (b) A Codex telling: the classifier's graded filing, in three parts, with a receiving note. One page, and no new season slot. But a filing is the first channel only, so the inside of the viewpoint, which is what was asked for, is lost.
+- (b) A Codex telling: the classifier's graded filing, in three parts, with a receiving note. One page, and no new season slot. It would also answer the question left with him on 13 October, whether the account should exist in a Cerebraun voice (`open-questions.md`, *The Cerebraun account of humans in a Cerebraun voice*). But a filing is the first channel only, so the inside of the viewpoint, which is what was asked for, is lost.
 - (c) A season of its own. Premise 3 would need it. Premise 1 does not have a season in it.
 - (d) Contemplative-tier viewpoint blocks added to the existing Season 3 chapters. This adds to published chapters, and a reader below that tier never sees it.
 
@@ -81,27 +82,27 @@ No war is shown, nothing is threatened, and nothing is left hanging. The Hegemon
 
 ## What it commits, what it must not touch, what is owed
 
-**Commits the story to:** a Hegemony classifier regrading the humans file in 2829; a survey-service teaching room, on no named world; Tamura and the station seen from outside; and an in-story reason for the account's three centuries.
+**Commits the story to:** a Hegemony classifier regrading the humans file at Halyx in 2829; that the survey service regrades standing files and treats an untested one as current, with no reason given for the year and no link drawn to the Sentinel, since Vaurel's page says the record *"makes no connection between Vaurel's teaching and the reopening"*; that this classifier was trained on Vaurel's filings; that Tamura met a Hegemony officer face to face that summer, where her own chapter shows only schedules from the Hegemony's side; and an in-story reason for the account's three centuries.
 
 **Must not touch:** the homeworld, the preferred air and the preferred gravity (ruled unestablished); a Cerebraun lifespan; whether Cerebraun speech is sound; the Hegemony's own dating; the Sentinel's authorship; Tamura's one stream; the date of first contact and the source of the file, unless he rules on choices 2 and 3; Hevoran; and the wars themselves, which stay off the page.
 
-**Owed before chapter 1:** the classifier's name, as a rendering that asserts nothing and is searched for first (`language-design`; Fable's to design); a character page in the same change, since every viewpoint header links one; a reading of S03E06 and S03E07; and, when the chapter pictures come, a prompt through `nonhumanoid-portrait-prompt`. The body is ruled (one form), so no body design is owed. No clip is planned.
+**Owed before chapter 1:** the classifier's name, as a rendering that asserts nothing and is searched for first (`language-design`; Fable's to design); a character page in the same change, since every viewpoint header links one; a full reading of S03E05, S03E06 and S03E07; and, when the chapter pictures come, a prompt through `nonhumanoid-portrait-prompt`. The body is ruled (one form), so no body design is owed. No clip is planned.
 
 ## A sample of the viewpoint (NOT CANON)
 
-*From what would be chapter 2. Not canon, not a draft of record, and not to be quoted as either. It leans on one thing no page states: that a Cerebraun would take the movement of a human face for a second channel.*
+*From what would be chapter 2. Not canon, not a draft of record, and not to be quoted as either. It leans on three things no page states: that a Cerebraun would take the movement of a human face for a second channel; that the survey service treats an untested reading as current; and that Tamura showed her count to a Hegemony officer.*
 
-> The file said three centuries, and the classifier had read that as *recently*. The Administrator-Voice this office answered to had held one portfolio for as long. Nothing in the classifier's training suggested that a people could be a different people at the end of a posting than at the start of it.
+> The file said three centuries, and the classifier had read that as *recently*. The Administrator-Voice this office answered to had held the portfolio that long, and filings signed at the start of it were still in force. A reading nobody had tested did not grow old. It stayed as it was filed.
 >
 > The human was already in the review chamber. It sat. That was the first thing: it folded in the middle and stayed folded, and the classifier's lower limbs, which had carried the whole body at this station's weight since the morning, took the posture for rest. The central brain thought they were probably wrong. The file had nothing on how humans rested.
 >
 > It had a front. The classifier had known this as a line in a description and had not known it as a thing in a room. Both of its eyes were on one side of it, and whatever they faced they were aimed at, and just now they were aimed at a slate. Two of the classifier's upper limbs kept their own eyes on the human without being asked. A third watched the door. The central brain noted the allocation and did not correct it.
 >
-> The instrument on the desk gave her words when she spoke. *Principal Tamura, Survey Corps. You asked for the queue's working notes.* Courteous, and non-committal. The skin of her face moved while the words came and moved differently after they stopped, and the classifier, who had read two channels since before reading anything else, understood that there was a second one here and that it could not be read. Nobody had trained for it.
+> The instrument on the desk gave her words when she spoke. *Principal Tamura, Survey Corps. You asked for the queue's working notes.* Courteous, and non-committal. The skin of her face moved while the words came and moved differently after they stopped, and the classifier understood that there was a second one here and that it could not be read. Nobody had trained for it.
 >
 > She turned the slate to face the nearest of the classifier's limbs. It was the wrong limb, and a courtesy all the same.
 >
-> It was a count. Two thousand two hundred and fourteen streams, each given one minute as sound, and against the total a single word the instrument rendered, after some delay, as *nothing*. Under it she had written that she could not say whether there had been nothing to hear.
+> It was a count. Two thousand two hundred and fourteen streams, each given one minute as sound, and against the total a single word the instrument rendered, after some delay, as *nothing*. Under it was a sentence she had sent to her own library: that she could not say whether there had been nothing to hear.
 >
 > The central brain read the line twice. The first part was her reading. The second was what the reading had survived. Nobody the classifier knew had taught her to file that way.
 >
@@ -109,7 +110,7 @@ No war is shown, nothing is threatened, and nothing is left hanging. The Hegemon
 
 ## Choices that are his
 
-Most important first. Each has a recommendation, (a) unless said, and its basis. `origin: recommendation` on all six until he rules.
+Most important first. Each has a recommendation, (a) unless said, and its basis. `origin: recommendation` on all six until he rules. The sixth is the intake's choice 2 again, so with the intake's three there are eight to answer in all.
 
 1. **The premise.**
    (a) **Recommended.** The regrading, as set out above. *Basis:* it is set in the record's present, where the ruling's three centuries is counted from; every piece of evidence it turns on is already on a page; it needs nothing the record has ruled unestablished; and it is Season 3's own line seen from the Hegemony's side.

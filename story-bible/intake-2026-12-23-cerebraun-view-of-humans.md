@@ -1,6 +1,6 @@
 # Intake: the Cerebraun view of humans, dated; and a Cerebraun viewpoint storyline (23 December 2026)
 
-**Status.** DRAFTED by Fable, 23 December 2026, in a draft pull request for him to read first. Part A corrects the published account and is not merged by a session. Part B is a treatment, `cerebraun-viewpoint-treatment.md`, and no chapter is drafted before he rules. Open for him: the three choices under Part A and the six in the treatment.
+**Status.** DRAFTED by Fable, 23 December 2026, in a draft pull request for him to read first. Part A corrects the published account and is not merged by a session. Part B is a treatment, `cerebraun-viewpoint-treatment.md`, and no chapter is drafted before he rules. Open for him: the three choices under Part A and the six in the treatment, eight in all, since the treatment's sixth is Part A's second.
 
 ## His words (`origin: his`)
 
@@ -59,7 +59,7 @@ That intake said the account *"commits nothing about human prehistory"*, and it 
 
 1. **How the two directions are carried.**
    - (a) **Recommended, and as drafted:** keep both. The predator descent and the gods are the account's deep layer. The three centuries are its near end, the last time the limb acted before the voice. Nothing is deleted. *Basis:* it adds without moving anything, and both sets of words are his.
-   - (b) Replace. The account speaks only of the ancestors of three centuries ago. The older version moves to the Codex as one Cerebraun author's opinion, under his rule of 13 December 2026, verbatim *"If I just introduced a contradiction then put the weaker version as an opinion in codex or even secret or top secret codex"*. This needs a named Cerebraun author and a new Codex page.
+   - (b) Replace. The account speaks only of the ancestors of three centuries ago. The older version moves to the Codex as one Cerebraun author's opinion, under his rule of 13 December 2026, verbatim *"If I just introduced a contradiction then put the weaker version as an opinion in codex or even secret or top secret codex"*. This needs a named Cerebraun author and a new Codex page, and it reopens the question settled by Fable on 19 October 2026, (A), whether the account should exist in a Cerebraun voice (`open-questions.md`, *The Cerebraun account of humans in a Cerebraun voice*).
    - (c) As (a), and the account itself names the wars. This would put a human name and a human date into a Hegemony account, and the record holds no conversion that would allow it.
 2. **Whether the Cerebraun now join the Codex page *What Do They Tell Their Children About Us?*** They were left out on 23 December because their account was hard, and *"repeating it would break the no-fear, no-ranking register"* (`intake-2026-12-23-what-they-tell-their-children.md`). The ruling removes part of that. An answer could now say that the humans of long ago fought among themselves, and that the ones a young Cerebraun would meet are their far descendants. What it does not remove: the record holds nothing on how the Cerebraun tell their young anything, and the account is still a ladder.
    - (a) **Recommended:** still leave them out, and decide after the storyline lands.
@@ -74,10 +74,11 @@ The treatment is `cerebraun-viewpoint-treatment.md`. In one line: in the summer 
 
 Its six choices are in the treatment under *Choices that are his* (`origin: recommendation`): the premise; how the Hegemony knows of the violent ancestors; the date of first contact; form and place; who holds the viewpoint; and the children's page, which is choice 2 above.
 
-**What was found on first contact.** The record gives no date for the first meeting of humans and the Hegemony. It bounds it: after the first interstellar fold routes of about 2712 UCSD, before the human expedition to Meridian, whose year the record declines to fix, and before 2828 UCSD. The treatment sets out the bounds with their pages.
+**What was found on first contact.** The record gives no date for the first meeting of humans and the Hegemony. It bounds it loosely. No human hull reached another star by fold before about 2712 UCSD. Contact had happened by the time of the human expedition to Meridian, whose year the record declines to fix, because a Hegemony proxy arrives at it with translation instrumentation. And there is a standing data-exchange by 2828 UCSD. Whether an ark or a Union world met the Hegemony earlier, no page says. The treatment sets out the bounds with their pages.
 
 ## Not checked
 
-- S03E06 and S03E07 were not read. Whether an eighth episode would disturb the season's close is owed before any chapter.
+- S03E05C01 was read for Tamura's strand and not line by line. S03E06 and S03E07 were not read. Whether an eighth episode would disturb the season's close is owed before any chapter.
+- The search for echoes of the account covered `src/`, `story-bible/`, `lib/` and the templates. The built site was not searched.
 - The treatment's sample was not put through the `benevolent-critic` or `style-critic` skills. It is a sample and not a draft.
 - No fluency or counter-critic pass was run on the three published edits.
