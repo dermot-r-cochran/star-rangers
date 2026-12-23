@@ -1086,6 +1086,23 @@ His words, verbatim: *"A newly discovered fifth millennium people with primitive
 
 **Open:** five suggestions (what a working is, a worked example, the duty to report a failed one, the mirror with the longevity treatment, who can agree to a contact); his question *"Is science an archetype and will all people discover it when ready?"*, with an answer offered and not ruled; and who considers someone *Adept*, and how the record of failures is kept. **Ruled** 22 December 2026: *"Almost all are practicioners, not all are considered Adept or highly Skilled"* (`origin: his`), so the name covers the whole people. An Adept is known by *"an honest record of failures"* (his *"Record the Adept idea"*, the same day; `origin: accepted`). **Named** 22 December 2026: his *"Barsuni"*, *"Their own word for magical powerful ones"*, spelling kept the same day (*"Keep Barsuni"*; `origin: his`). **Owed (Fable):** body, world, ecology, mind and language.
 
+**DESIGNED by Fable, 23 December 2026, as choices; nothing ruled** (`design-2026-12-23-barsuni.md`; `origin: recommendation` throughout, his words and the accepted points untouched). Twelve choices, each with options and one recommendation, the first three deciding the rest. The image study is owed, by Opus, after his ruling on the body. The figures are worked in the file for Opus to recheck.
+
+1. **The world:** (a) recommended, a dry world whose seas lie on the floors of deep closed basins, each sea its own chemistry, under 3 bar of hot wet air, with cold dry plains above and carbon dioxide ruling out every level for a human; (b) a locked ring world, which is Quern again; (c) an island world.
+2. **The body, three plans on paper:** (A) recommended, four stands in a diamond under a ridge, the fore one testing the ground and holding the work, two working limbs that never touch the ground; (B) the face on the long side; (C) the column.
+3. **How the record of failures is kept:** (a) recommended, fired clay tallies broken in two, one half in the practitioner's open bank and one with whoever the failure fell on; (b) one piece kept alone; (c) verse and memory.
+4. **What they are certain of:** (a) recommended, what a thing is made of, by taste in the working pads, with the tasteless cause as the blind spot; (b) ordinary senses; (c) an unreadable sense.
+5. **What a working is:** (a) recommended, a recipe that survived, with steps, water, height, season and failures; (b) a craft secret; (c) an observance.
+6. **Telling a failure:** (a) recommended, a duty where another person was involved and a choice otherwise; (b) always a duty; (c) never one.
+7. **Who considers someone Adept:** (a) recommended, nobody confers it, and it is a description earned by being consulted; (b) the carriers; (c) the Adepts.
+8. **The few who do no workings:** (a) recommended, carriers away from their own water, and the very young; (b) the young only; (c) unsaid.
+9. **What their word points at:** (a) recommended, the part of a working that holds for no cause anyone can taste, his meaning kept whole; (b) nothing said; (c) a devotional sense.
+10. **The speech:** (a) recommended, voice, with the trial and the place marked in the grammar and no cheap universal; (b) ordinary speech; (c) marks made by taste.
+11. **Smaller points:** *a Barsuni* for one person; *they* until a named person needs a pronoun; no name for the world yet; lifespan unsaid.
+12. **The mirror and the quiet tension** (the intake's fourth and fifth proposals): (a) recommended, held for a treatment; (b) rule now that nothing is explained; (c) rule now that it may be.
+
+**Not designed:** finder, date, route, any meeting, whether they join the Community, their own names, how they are born or how long they live, and his question about science, which stays open.
+
 ## An interstellar alliance by the time of the Fifth Millennium — `intake-2026-12-15-interstellar-alliance.md`, 15 December 2026 — RECORDED (`origin: his`); three readings RULED the same day: 1 (a) four voting seats and 2 (a) the habitats' seats continue (*"All as recommended"*, `origin: accepted`); 3 the name is *the Community* (*"The Community."*, `origin: his`)
 
 His words, verbatim: *"Solar System and Celtic Union do eventually form an Interstellar Alliance with the Federation of Sentient Beings and with the Cerebraun Hegemony, all of whom gain sets on the Oversight Council for the Star Rangers."* (*sets*: seats); *"by the time of the Fifth Millennium"*; *"The newly arrived energy beings are visitors or "aliens" to the Alliance"*; *"Some isolated colonies are like microstates within the European Union, not formally part of the Alliance but informally under its protection"*. Story bible only; the 2826 pages stay as they are.

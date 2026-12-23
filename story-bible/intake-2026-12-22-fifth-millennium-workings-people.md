@@ -81,6 +81,8 @@ No page was found that calls science an archetype. The search was by keyword ove
 
 ## Left open
 
+*Designed as choices on 23 December 2026 in `design-2026-12-23-barsuni.md` (Fable): the world, its ecology, three body plans, the mind, the speech, and how the record of failures is kept and judged. None of it is ruled.*
+
 Who considers someone Adept, and how the record of failures is kept. Their body, world, ecology, mind and language, which are Fable's design. Who found them, when, and by what route. Whether they join the Community. Whether any season meets them. The thread `fifth-millennium` stays reserved and unregistered.
 
 ## Who wrote it
