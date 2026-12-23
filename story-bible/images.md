@@ -17613,7 +17613,7 @@ The agent that made the four recommended N, on rungs 1 and 2, which the others f
 
 **The alt that was proposed for N, not in use:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Thirty metres beyond, a thin pole stands with three cords to three stones, the last of a long line that runs away toward a low, pale band on the horizon. On it and on the pole behind it are two small dark shapes, held out level toward the open ground.*
 
-### 148. Pictures for Season 23, *The Humans File*: Merovai's portrait and the four chapters (written 23 December 2026, Opus, desktop; the pictures for the second and third chapters, K and O, PICKED and filed the same day; the portrait and the pictures for the first and fourth NOT PICKED)
+### 148. Pictures for Season 23, *The Humans File*: Merovai's portrait and the four chapters (written 23 December 2026, Opus, desktop; the pictures for the second and third chapters, K and O, PICKED and filed the same day; the portrait and the pictures for the first and fourth NOT PICKED here, and made again in section 149, where 16, 24 and 35 were PICKED)
 
 **Why.** Dermot, 23 December 2026, verbatim: *"make the four chapter pictures and Merovai's portrait"*. Dermot picks before anything is filed. The sheets and full-size files are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-23-s23\`.
 
@@ -17762,7 +17762,7 @@ The agent that made the four recommended N, on rungs 1 and 2, which the others f
 - **O** is filed as `s23e01c03.jpg`. The only change is that the brown smear on the near plate is painted out by script (`s23-retouch.py plate`; pixels (1973, 1081) to (2083, 1125) of the 2752-wide take, and no other). **Flaws passed:** the room is a little like a catalogue, with matching stools; and the others named above.
 - **K** is filed as `s23e01c02.jpg`, from `c02-K2.jpg`: K with one object reshaped. **Flaws passed:** when small, the two limbs can read as elephants' trunks; and the others named above, the speaker apart.
 - **K fixes Merovai's look:** pale grey-green creased skin, with small dark eyes set wide apart.
-- **Not picked:** the portrait (A to D), the first chapter (E to J) and the fourth (R to V). They are being redone, because they show the whole body; the new ones show only Merovai's limbs.
+- **Not picked:** the portrait (A to D), the first chapter (E to J) and the fourth (R to V). They are being redone, because they show the whole body; the new ones show only Merovai's limbs. *Later the same day:* they are in section 149, and Dermot picked 16 (the portrait), 24 (the first chapter) and 35 (the fourth), verbatim: *"Publish all three"*.
 - **Passed over:** L, M, N, P and Q.
 
 **The instrument in K2.** The dark block looked like a present-day smart speaker. The liaison office's instrument already has a form in `s03e01c03.jpg` and `s03e01c04.jpg`: dark matt ceramic, one seam, a well of clear liquid and a pale stone disc in the top. K's block had none of these but the material. It is now that instrument, a small one: an uneven block, higher at the well and lower at the stone. Two things are Claude's choice (`origin: extension`). The filed one has a small pale indicator and this one has no light. And those pictures explain the well and the stone by the reef-cities' two channels, the chemical and the percussive, while here the instrument is translating for a human; it is taken to be the same office's instrument, or one of its kind.
@@ -17773,3 +17773,82 @@ The agent that made the four recommended N, on rungs 1 and 2, which the others f
 
 - **K:** *At a pale wooden table in a sand-coloured room with a curved wall, Signe Tamura, in an olive jacket, turns a dark slate crowded with small pale strokes. Two creased grey-green limbs with small dark eyes reach in from the right: one stops just short of the slate, the other lifts its tip toward the open doorway behind. At the left of the table is a small dark rounded instrument with a pale disc in its top.*
 - **O:** *From the dark edge of a doorway, a warm, plain room: eleven people of many ages are gathered along one long wooden table set with food, talking and laughing, while a dish of sliced meat is held out from one to the next. Beyond them a long window shows faint stars and the thin pale green crescent of a planet.*
+
+### 149. Season 23 again: Merovai's portrait, *Waiting for Its Grade* and *The Grade*, showing only the limbs (written 23 December 2026, Opus, desktop; 16, 24 and 35 PICKED and filed the same day)
+
+**Why.** Section 148's portrait and its pictures for the first and fourth chapters showed Merovai's whole body, and read as a person slumped over a desk, a tangle or a clay model. K, now filed for the second chapter, held because only two limbs show and each attends to something. Dermot, 23 December 2026, verbatim: *"Yes, as recommended"*, to publishing O and K and redoing the other three with only the limbs. K settled Merovai's look: pale grey-green, finely creased skin, small dark eyes set far apart along the limbs, blunt closed tips. The takes are numbered, so that none clashes with the letters of section 148; the sheets and all thirty-four full-size files are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-23-s23-redo\`. Prompts as run: `image-prompts.md`. Scripts: `scripts/blockouts/s23-redo.py`, `scripts/blockouts/s23-redo-retouch.py`.
+
+**What worked, and what did not.**
+
+- **The place first, the being second.** The corridor and the archive were each made as a photograph with only people in it, then the limb was added. Editing a picture that already looked rendered (R) kept the render.
+- **Paint the limb's course, then have it made real.** Words alone gave rings, knots and legs. A shaded shape painted on the photograph held the course; on the whole frame it still came back half as large again, so for C1 it was painted small, cropped, made real on the crop and set back. The same crop did not work for C4: without the room in view the generator made a new desk.
+- **No tip in the frame, or a tip hidden by the work.** Every free tip became a finger with a nail, a fist, a trunk or a snout.
+- **Two eyes and a fold near a bend make a seal's or a walrus's head.** The eyes belong on the straight part of the limb. *A tiny soft fold round it* in a prompt gives each eye a human lid; *one plain bead set flush* does not.
+
+**Verdicts.** The picks are 16, 24 and 29. None is a clean pass: each is the best of its set, with the reading that keeps it from one named, as A, E and K were in section 148.
+
+| take | what it is | verdict |
+|---|---|---|
+| **1** | portrait, round 1, from the blockout | fails rung 5: a third limb behind; the holding limb is a thick finger |
+| **2** | portrait, round 1, from the blockout | fails rung 5: a limb grows out of the desk top |
+| **3** | portrait, round 1, words only | near miss on rung 2: the lower limb is a human forearm and fist, and a shoulder shows; the act and the light are right |
+| **4** | portrait, round 1, words only | fails rung 1: an elephant's trunk hooked over a card |
+| **5** | C1, round 1 | fails rung 2: a hip and a leg at the right edge |
+| **6**, **7**, **8** | C1, round 1 | fail rung 1: great open loops, a knot of hose or an octopus; the corridor and the two people pass |
+| **9** | C4, round 1, an edit of R | fails rung 1: a snake with three lidded human eyes; the slate is a school slate in a wooden frame |
+| **10** | C4, round 1, an edit of R | fails rung 2: lidded eyes, and part of the old body left |
+| **11**, **12** | C4, round 1, edits of R | fail rung 1: a snake; the lidded eyes stand in a row |
+| **13** | portrait, round 2 | fails rung 2: the lower limb ends in a finger with a nail |
+| **14**, **15** | portrait, round 2 | fail rung 2: a human hand holds the sheet |
+| **16** | portrait, round 3; three eyes taken out and six lidded ones replaced with K's plain ones, by script | near miss on rung 1: at a glance the slimmer limb, going round the box, can be a tail or a snake; the best of the set, **my pick** |
+| **17** | portrait, round 3 | near miss on rung 1: an eye close behind the holding end makes a bird's head of it; a notch in the desk |
+| **18** | portrait, round 3 | near miss as 17; the desk has a step |
+| **19** | C1, round 2 | fails rung 5: three limbs, one like an elephant's leg |
+| **20** | C1, round 2 | fails rung 2: a seated person's thigh and knee |
+| **21** | C1, round 2 | fails rung 1: two elephant's legs |
+| **22**, **23** | C1, round 3 | fail rung 1: eyes and folds at the bend make a walrus's head |
+| **24** | C1, round 3, three eyes taken out and one added by script | near miss on rung 2: at thumbnail size the two bends can be the knuckles of a large hand; the best of the set, **my pick** |
+| **25** | C1, round 3 | fails rung 1 as 22, less strongly |
+| **26** | C1, round 3, one eye taken out and one added by script | near miss as 24; the folds are more like rings, the woman looks toward the man and not aside, and the bright opening can read as a window by day |
+| **27** | C4, round 2 | fails rung 1: a ringed trunk, greener than K, taking a third of the frame; false script on the slate |
+| **28** | C4, round 2, the slate redrawn by script | near miss as 29; Tamura is in full profile, less plainly herself; the slate is small and can read as a keyboard |
+| **29** | C4, round 2, the slate and the badge redrawn by script | near miss on rung 1: at thumbnail size, and without its eyes, the limb can be an elephant's trunk; the best of the set, **my pick** |
+| **30** | C4, round 2, the same retouches | near miss on rung 3: five eyes crowd one stretch, and the skin is lumpy |
+| **31** | C4, round 3, on a crop; never set back into the plate | fails rung 7: a wooden desk of our own century; lidded eyes |
+| **32** | C4, round 3, on a crop; never set back | fails rung 1: a caterpillar |
+| **33**, **34** | C4, round 3, on a crop, the limb alone set back into the plate | fail rung 8: the smaller limb is the better size, but it sits flat on the desk like a cut-out, and it is too olive |
+
+**What shows a mind.** **16:** a deliberate act on one thing out of many, with the second limb's eyes on the same thing. **24:** the limbs held back, and their eyes on the two people. **29:** a relation: a limb laid down at ease beside a person at work, its eyes toward her slate. This is the quietest of the three.
+
+**Other flaws in the picks, passed and named.** **16:** on the slimmer limb a deep fold can look, at full size, like a second limb lying under it; the replaced eyes are flat and matt, near to buttons, and the seventh, on the edge of the upper limb, keeps its lid; a small dark smudge stands above the eye nearest the box; the holding end is smooth; the skin is a little greyer than K's; the doorway is blown out. **24:** the speckled panels can read as cast stone, and the long floor boards as wood; the limbs lie in the lower corner, so a reader may meet the two people first; the man looks almost into the lens, which is where Merovai is. **29:** the limb is very large in the frame; its end leaves the picture, so *settled on the floor* is told only by the low camera; one eye stands on the skyline of the limb; the slate is larger than in K and in the portrait of Tamura.
+
+**The century.** **16:** a box of dark sheets on edge is near a card index of the twentieth century; the sheets are blank, rigid and unlit, which is the record's display, and nothing else in the frame carries the date. **24:** a clean panelled corridor could be a new public building of ours; the round-cornered door, the bend and Merovai carry it. **29:** the port and the crescent carry it.
+
+**What is script work.** **16:** joined from takes 13 and 15 before its last round, then the eyes. **24:** the limbs made on a crop, set back and darkened; three eyes taken out, one added. **29:** the strokes on the slate and the bars on the badge.
+
+**Rounds.** The portrait and C1 had two rounds after the first, and C4 had two. What earned them: in the portrait, take 3 failed on its lower limb and tip only; in C1, the corridor and the two people passed and only the limbs failed; in C4, the room and Tamura of R passed and only the limb failed, but the picture was then built afresh from the same references, since an edit of R stayed a render. Apart from the takes, nine pictures were made with no limb in them: four corridors, two cleaned corridors and three archives.
+
+**No twins, no mirror.** Checked at full size and flipped, for 16, 18, 24, 26, 29 and 30. The two in the corridor differ in age, build, origin, dress and where they look. No picture mirrors itself.
+
+**What a pick would settle.** **16:** how a Cerebraun without hands takes hold of a thing (it lays the limb over the edge); that the teaching set is a box of dark sheets on edge; a pale speckled desk. The office is unnamed: the text puts this act before Halyx, at the survey service. **24:** the look of Halyx's corridor (pale speckled panels, dark deck, one round-cornered door) and of the two people, drawn from E's in words, and not the same faces: the man is now bearded. **29:** the archive of S03E01C01 from the desk's far end; and that Merovai rests a limb on the desk in that minute.
+
+**Alts proposed, not in use.**
+
+- **16:** *Close at a pale desk, two long grey-green limbs, creased and set with small dark eyes, reach in from the left. The larger lies over the top edge of one blank dark sheet and lifts it out of a box of others. The slimmer rests along the desk and round the box, its eyes on the sheet. A bright doorway stands behind.*
+- **24:** *Two people walk toward us along a pale, curving station corridor: a tall bearded man in olive, looking ahead, and a silver-haired woman in dark grey, who turns her face aside. In the near right corner two creased grey-green limbs, set with small dark eyes, are drawn in close.*
+- **29:** *Seen from low at the end of a long desk in a dim, dark-walled room, Signe Tamura sits with a small pearl-grey shell held to her ear, looking at nothing. In front, near us, a thick grey-green limb with small dark eyes rests along the desk beside a slate of pale strokes. A round port shows a thin green crescent.*
+
+**Picked, 23 December 2026: 16, 24 and 35.** Dermot was asked: *"Shall I publish 16 as Merovai's portrait, 24 on Waiting for Its Grade and 35 on The Grade?"* The answer, verbatim: *"Publish all three"*. The verdicts and the settlements above were written before the pick, and are left as they were.
+
+- **16** is filed as `src/images/characters/merovai.jpg`, at 1200 px. The one change is that the dark smudge above the eye nearest the box, a notch left by the script, is filled with the skin beside it (`s23-redo-retouch.py smudge`; a strip about 64 by 14 pixels of the 2752-wide take, and nothing else). It replaces the Archive's card for the Hegemony on Merovai's page; the card stays in use elsewhere. **Flaws passed:** the limb that curls round the box can be a tail at a glance, and some of the eyes are flat; and the others named above, the smudge apart.
+- **24** is filed as `src/images/chapters/s23e01c01.jpg`, at 1600 px. **Flaws passed:** when small, the bends of the two limbs can be knuckles, and the man looks near the lens; and the others named above. **It settles the look of Halyx's corridors:** pale speckled panels and a dark floor.
+- **35** is filed as `src/images/chapters/s23e01c04.jpg`, at 1600 px. It is take 29 without the limb. The part of the desk where the limb lay is put back from the photograph 29 was made on (C4, plate 3), through a mask with a soft edge: a polygon through (0, 690), (900, 760), (1150, 900), (1200, 930), (1700, 1060), (1800, 1536) and (0, 1536) of the 2752-wide take, blurred by 35 pixels (`s23-redo-retouch.py c04-bare`). No generator was asked again. The joins were looked at at full size, and none shows. **It is what Merovai sees in that minute,** so Merovai is not in it, and the alt does not say otherwise. **Flaws passed:** it is seen from the height of the desk and not from the floor, and Merovai is not shown.
+- **29** was offered as the version with a limb, and not taken. All the other takes were passed over.
+
+All three are filed through `scripts/import-image.ps1` at the default finish, 1, and tagged `generated`.
+
+**Alts in use** (checked against the filed frames; they replace those proposed above).
+
+- **16:** *Two long grey-green limbs, creased and set with small dark eyes, reach in from the left across a pale speckled desk. The larger lies over the top edge of one blank dark sheet and draws it up out of a low box of others. The slimmer rests along the desk and curls round behind the box. Behind is a bright doorway in a dark wall.*
+- **24:** *Two people walk toward us along a pale, curving station corridor with a dark floor: a tall bearded man in olive, looking ahead, and a silver-haired woman in dark grey with a cloth bag, who turns her face aside. In the near right corner two creased grey-green limbs, set with small dark eyes, are drawn in close.*
+- **35:** *Seen along a broad, bare desk in a dim, dark-walled room, Signe Tamura, in an olive jacket, sits holding a small pearl-grey shell to her ear, looking at nothing. Her other hand rests at the edge of a dark slate crowded with small pale strokes. A round port in the wall behind her shows a thin green crescent.*
