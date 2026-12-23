@@ -13,11 +13,11 @@
 Each is `origin: recommendation`, with its basis and its cost. The first four decide the most.
 
 1. **How the vessel gets home.** The outward nineteen parts of fuel were burnt in arriving, and the return needs nineteen again (sheet K).
-   - (a) **Recommended.** The return fuel was made at the far end: deuterium and hydrogen from about 1.9 km³ of ice on a small body in the outer system, by works the vessel carried, from 4263 to 4274. *Basis:* it keeps the published nineteen to one, and it explains a stay of thirteen years. *Costs:* it adds one unnamed ice body to a system the Barsuni design gives only a star and a world. It is a taking that cannot be undone, in a lived-in system, by a party whose rule on the world forbids exactly that. And the plant's rate is the weakest figure on the sheet.
+   - (a) **Recommended.** The return fuel was made at the far end: deuterium and hydrogen from between 2.4 and 9.5 km³ of ice, by what a pellet is, on a small body in the outer system, by works the vessel carried, from 4263 to 4274. *Basis:* it keeps the published nineteen to one, and it explains a stay of thirteen years. *Costs:* it adds one unnamed ice body to a system the Barsuni design gives only a star and a world. It is a taking that cannot be undone, in a lived-in system, by a party whose rule on the world forbids exactly that. And the plant's rate is the weakest figure on the sheet.
    - (b) The return fuel came from home, and the way back is slow: a fortieth of light on e^1.5, so e^4.5 = 90 parts to one at departure (1.44 million t) and 5 + 155 + 5 = 165 years home. Nothing is taken from the system. *Cost:* the treatment's settled line that those who left under about 120 *"can be home inside the lives his numbers allow"* stretches. The physician would be 161 + 165 = 326 at the relay, at the edge of the record's bearings.
    - (c) It was never coming home, and everyone aboard knew. *Cost:* it contradicts that settled line outright, and the camp becomes a settlement in waiting.
 2. **The form of a Barsuni name, and the first carrier's name.** The design leaves what a name is *"not designed, and his"*.
-   - (a) **Recommended.** A name is a taste, given in translation. Each person is called by one short name for the steady taste their pads leave, likened to a substance of their own water and given by those who raised them. Away from home it is said with the water. The first carrier is **Late Salt, of the Soft Water**: the salts that drop last from a drying pan (design, 1.5). The second is **Clean Ash, of the Bitter Water**. The one from the floor is not named in the season. *Basis:* taste is the master sense (design, choice 4 (a)), and whatever a person handles already says *"who they are"*. The grammar marks place, so a name abroad carries its water. Nothing of their speech is coined. *Costs:* two plain words can read as the stock name of an invented tribe. What keeps it apart is that it names a substance and never an animal, a weather or a virtue. It also makes the sea below the camp a soda sea, which is chosen. Others on the same form: *Soft Lime*, *First Salt*.
+   - (a) **Recommended.** A name is a taste, given in translation. Each person is called by one short name for the steady taste their pads leave, likened to a substance of their own water. Who gives it is not designed. Away from home it is said with the water. The first carrier is **Late Salt, of the Soft Water**: the salts that drop last from a drying pan (design, 1.5). The second is **Clean Ash, of the Bitter Water**. The one from the floor is not named in the season. *Basis:* taste is the master sense (design, choice 4 (a)), and whatever a person handles already says *"who they are"*. The grammar marks place, so a name abroad carries its water. Nothing of their speech is coined. *Costs:* two plain words can read as the stock name of an invented tribe. What keeps it apart is that it names a substance and never an animal, a weather or a virtue. It also makes the sea below the camp a soda sea, which is chosen. Others on the same form: *Soft Lime*, *First Salt* (neither in use).
    - (b) A name is the first failure a person fired, said as its working. *Cost:* a name is then a mark on a person, which the design's answer to the pillory rules out (*"No mark is put on anyone's body"*).
    - (c) A name in their own sounds, spelled by the party. *Cost:* it coins a sample of a speech the record does not sample.
 3. **The pronoun.** A pronoun system is made once for a people.
@@ -49,7 +49,7 @@ Each is `origin: recommendation`, with its basis and its cost. The first four de
 
 ## 4. The party (extends the treatment's *Settled here*: no corps and no rank are named)
 
-- **Offices are named by the work, in lower case.** *The master* of the vessel. *The physician*. *The keeper*. *The interpreter*, who is the eldest: nine years of the carriers' travelling speech, learned as the record requires, slowly and with error bars. *A pilot* flies a landing craft or a javelin, and seldom both (`src/lore/ascent-javelins.md`). Nobody on the ground holds an office of command. The decision is with *"whoever is closest to the boundary"*, which on most days is whoever is at the terrace.
+- **Offices are named by the work, in lower case.** *The master* of the vessel. *The physician*. *The keeper*. *The interpreter*, who is the eldest: nine years of the Soft Water's speech as its carriers speak it, learned as the record requires, slowly and with error bars. *A pilot* flies a landing craft or a javelin, and seldom both (`src/lore/ascent-javelins.md`). Nobody on the ground holds an office of command. The decision is with *"whoever is closest to the boundary"*, which on most days is whoever is at the terrace.
 - **Address** is by name, given or whole. No prefix and no title of rank.
 - **How the names sound.** The speech of 4275 is not the reader's English, and the house renders it, as it renders 2826's. Names are left as they are. The form is still a given name and a family name, because the record that carries names was never unkept. Short old names have lasted, long ones have worn down, and some families carry the name of a place of the first cycle. Nothing is spelled that English cannot say at sight: no apostrophe, no doubled vowel, no accent.
 - **The master** is Krenyi, with one name, on the pattern of the Krenyi names the record holds. *He*, as existing usage allows for a Krenyi.
@@ -62,7 +62,7 @@ Each is `origin: recommendation`, with its basis and its cost. The first four de
 | | Wrapping | Carried | Wear | Manner |
 |---|---|---|---|---|
 | **Late Salt** | Bands of the Soft Water's undyed grey-green cloth, old, mended in a paler thread | A frame low on each side slope, full | Plate rims chipped by the plains' rock; bloom worn dark under the lacing | Stops short of a new thing and asks. Rinses what they hand over. At the terrace, unbags the pads |
-| **Clean Ash** | Bands in the Bitter Water's rust-dark dye, newer and laced tighter | The same frame, packed higher | Less of both | Keeps the pads bagged at the terrace. Keeps to the outer edge. Tastes a thing of the party's before stepping on it. Leaves first |
+| **Clean Ash** | Bands in the Bitter Water's rust-dark dye, newer and laced tighter | The same frame, packed higher | Less of both | At the terrace, unbags one pad, and only to taste. Keeps to the outer edge. Tastes a thing of the party's before stepping on it. Leaves first |
 | **The one from the floor** | No bands: a floor cloth, thin and wet through, and a borrowed breath-pad | Nothing but a half | Bloom whole, plates unchipped | Slow on the stair and often stopped. Cold. Counts aloud |
 
 The dye is each basin's own chemistry. Nobody chose it to mean anything, and it is not a mark of belonging, which the design leaves undesigned.
@@ -137,7 +137,8 @@ Each is `origin: extension`.
 
 - The sea below the camp is a soda sea, *the Soft Water*; the second carrier's is *the Bitter Water*.
 - The eldest's office is interpreter. The master is *he*. The vessel is not named.
-- Sheet K's wheel, masses and orbit; the tanks full in 4274 and no date of leaving; the twelve changing by sixes every third basin year.
+- Sheet K's wheel, masses and orbit; the tanks full in 4274 and no date of leaving; the twelve changing by need, with no schedule; the eldest and the physician down since 4262.
+- The interpreter learned the Soft Water's speech, which is one basin's and not a common tongue.
 - The camp 2 km from the rim and 1 km off the carriers' way; the table's five halts and its night; stays of about ten days, and the eldest's of more than forty before E04.
 - The dry room, which the treatment does not name; the warm room's size, inward door and two failures.
 - Two keepers admit a third, after one year kept beside.
@@ -155,7 +156,7 @@ Each is `origin: extension`.
 
 ## For Opus
 
-Every sum on sheet K, the pellet's one part in five and the works' rate above all. The Bühlmann coefficients, and whether that model may be used for a walker. The step to one bar and the day under pressure. The quilt. The names, searched outside the record.
+Every sum on sheet K, the pellet's one part in four, the works' rate and the landed mass above all. The Bühlmann coefficients, and whether that model may be used for a walker. The step to one bar and the day under pressure. The quilt. The names, searched outside the record.
 
 ## Who wrote it
 

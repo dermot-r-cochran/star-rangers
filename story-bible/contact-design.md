@@ -1165,6 +1165,8 @@ world Dermot ruled that day (choice 1 (a), *"All as recommended"*,
 `origin: accepted`). Nothing here is new. The world and its people, the
 Barsuni, have no page and belong to the second cycle, so they are left out of
 the table below. **No meeting is designed:** no finder, date, route or party.
+*(23 December 2026: Season 22's party and rooms are proposed below, in* The
+rooms of A Half Abroad*.)*
 
 - **On the floor, a human needs a cooled suit and its own breathing gas,** as
   a diver does (derived). The air is at 3 bar and 40 °C, close to saturated,
@@ -1175,7 +1177,8 @@ the table below. **No meeting is designed:** no finder, date, route or party.
 - **On the plains and the high ground,** a mask that scrubs carbon dioxide is
   enough, as on Ilenne.
 - **A Barsuni away from the floor** needs 3 bar, 40 °C and wet air: a room
-  somebody built. No such room is designed.
+  somebody built. No such room is designed. *(One is proposed below: the
+  warm room.)*
 - **The cloud belt is nobody's ground.** At 24 °C and 2.2 bar a human needs a
   tight scrubbing mask and nothing more. A Barsuni is cold there and can bear
   it, as the carriers do. Neither is at ease.
@@ -1259,6 +1262,11 @@ walks it. It hangs no line and builds nothing on it.
 | Lifted straight to one bar | 1.70 ÷ 1.00 = 1.70, against a limit of 1.27 and the old halving rule's 0.79 × 2 = 1.58 | derived |
 | Walked in one push, no stops | 1.52 ÷ 1.459 = 1.04 | derived |
 | Walked by the table | 1.40 ÷ 1.459 = 0.96 | derived |
+
+A tissue of any half-time, however slow, starts at 1.70 bar, so lifted
+straight to the plains it stands at 1.17 at the most, under the limit. **No
+slower tissue in this model accounts for E04.** The model does not explain
+the eldest's shoulder, and it should not be mended until it does.
 
 **The table, as it came with the vessel** (chosen; the last column derived).
 It is for a stay of more than sixty-four hours, six half-times of the slow

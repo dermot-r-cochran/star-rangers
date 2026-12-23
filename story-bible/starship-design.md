@@ -1233,16 +1233,16 @@ first-cycle page learns of it.
 
   | Quantity | Working | Value | Mark |
   |---|---|---|---|
-  | What a pellet is | one part deuterium, burnt; four parts ordinary hydrogen, thrown | 1 : 4 | assumed; the page does not say |
+  | What a pellet is | one part deuterium, burnt; three parts ordinary hydrogen, thrown | 1 : 3, the leanest that closes | assumed; the page does not say |
   | Energy the exhaust needs | ½ × (9.99 × 10⁶ m/s)² | 5.0 × 10¹³ J/kg | derived |
   | Energy in deuterium burnt through | | 3.45 × 10¹⁴ J/kg | assumed |
-  | Share that must reach the exhaust | 5.0 ÷ (3.45 × 10 ÷ 5) | 72% | derived |
-  | Deuterium for the return | 305,400 ÷ 5 | 61,100 t | derived |
+  | Share that must reach the exhaust | 5.0 ÷ (34.5 ÷ 4) | 58%, against about 62% of a full deuterium burn that is not carried off by neutrons (from memory) | derived; the 62% assumed |
+  | Deuterium for the return | 305,400 ÷ 4 | 76,350 t | derived |
   | Deuterium in a tonne of water | 2 × 1.56 × 10⁻⁴ × 2.014 ÷ 18.015 | 34.9 g (Earth's ratio, assumed) | derived |
-  | Water passed | 61,100 t ÷ 34.9 g/t | 1.75 × 10⁹ t: 1.9 km³ of ice, a block 1.24 km on a side | derived |
-  | Rate, over eleven years | 1.75 × 10⁹ t ÷ (11 × 3.156 × 10⁷ s) | 5.0 t a second | derived |
-  | Ordinary hydrogen | 244,300 t ÷ 0.112 | from 2.2 million t of the same water | derived |
-  | If a pellet were all deuterium | 305,400 t ÷ 34.9 g/t | 8.8 km³ of water, 25 t a second | derived |
+  | Water passed | 76,350 t ÷ 34.9 g/t | 2.19 × 10⁹ t: 2.4 km³ of ice, a block 1.34 km on a side | derived |
+  | Rate, over eleven years | 2.19 × 10⁹ t ÷ (11 × 3.156 × 10⁷ s) | 6.3 t a second | derived |
+  | Ordinary hydrogen | 229,050 t ÷ 0.112 | from 2.0 million t of the same water | derived |
+  | If a pellet were all deuterium | 305,400 t ÷ 34.9 g/t | 8.8 km³ of water, 9.5 km³ of ice, 25 t a second | derived |
 
   The ice is a small body beyond the star's snow line (assumed to exist; it
   is not named, placed or described). The tank stack was left there in 4263
@@ -1250,9 +1250,10 @@ first-cycle page learns of it.
   tanks were full in 4274 (chosen). **When the vessel leaves is not fixed
   by the fuel and is not a date in the season,** which has no deadline. To
   go, it leaves orbit, mates with the stack and burns for ten years.
+  **So the ice taken is between 2.4 and 9.5 km³,** by what a pellet is.
   **The weakest figure on this sheet** is the works: whether 1,500 t of
-  plant can pass five tonnes of meltwater a second and take the deuterium
-  from it was not worked. For Opus.
+  plant can pass 6 to 25 tonnes of meltwater a second and take the
+  deuterium from it was not worked. For Opus.
 - **Down and up** (canon, `src/lore/ascent-javelins.md`: never the same
   vehicle). Down by a folding glider with braking engines, as sheet J. Up
   by a field javelin that comes down on the glider's back with its
@@ -1266,10 +1267,13 @@ first-cycle page learns of it.
   | Mass ratio, rocket alone | e^(10.0 ÷ 4.4) | 9.7 | derived |
   | A javelin of 14 t with six aboard | 14 × 9.7 | 136 t at the throw | derived; an upper bound, since the air-breathing leg is not credited |
 
-  A climb is costly, so it is rare. **The twelve change by sixes every
-  third basin year** (chosen; 3 × 1.42 = 4.27 years): in about 4266, 4270
-  and late 4274, and next in about 4279. No craft flies in the season. A person
-  going up spends a day in the pressure shelter first
+  The glider then lands about 170 t (136, a glider of 25 assumed, and a
+  twentieth more for braking), against sheet J's 29. It is not sized. For
+  Opus. A climb is costly, so it is rare and has no schedule (chosen).
+  People go up by need, six to a javelin, and nobody is made to. The
+  eldest and the physician have been down since the first landing in
+  4262. The master comes down by turn. **No craft flies in the season.**
+  A person going up spends a day in the pressure shelter first
   (`contact-design.md`, section 7). The landing ground is bare rock 3 km
   from the camp, and a throw leaves steam and a heated rock.
 - **What is lit.** Nothing, but the plume of a throw.
@@ -1424,7 +1428,7 @@ first-cycle page learns of it.
   is his and not ruled:** how it gets home (`design-2026-12-23-half-abroad.md`,
   choice 1; (a) fuel made from ice at the far end is drawn on the sheet).
   Chosen and his to amend: every mass, the wheel's 110 m, the pellet's one
-  part in five, the tanks full in 4274, and the change of the twelve every
-  third basin year. Opus has checked nothing on it.
+  part in four, the tanks full in 4274, and that the twelve change by need
+  with no schedule. Opus has checked nothing on it.
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)
   once he has ruled on the open items; until then they are planning.

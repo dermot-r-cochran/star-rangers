@@ -1100,7 +1100,7 @@ His words, relayed by the coordinating session on 23 December 2026: *"All as rec
 
 **Open, his** (each `origin: recommendation`, (a) recommended):
 
-1. **How the vessel gets home:** (a) fuel made from ice in the outer system by works it carried, the tanks full in 4274; (b) fuel carried from home and a slow return of 165 years; (c) it was never coming home.
+1. **How the vessel gets home:** (a) fuel made from 2.4 to 9.5 km³ of ice in the outer system by works it carried, the tanks full in 4274; (b) fuel carried from home and a slow return of 165 years; (c) it was never coming home.
 2. **The form of a Barsuni name, and the first carrier's:** (a) a taste, in translation, said with its water: *Late Salt, of the Soft Water*; (b) the first failure a person fired; (c) a name in their own sounds.
 3. **The pronoun:** (a) *they* for every Barsuni; (b) no pronoun; (c) a form of his.
 4. **How one Barsuni is told from another by sight,** which the ruled design leaves unestablished: (a) by nothing that is the body: wrapping, load, wear and manner; (b) a bodily difference established now.
