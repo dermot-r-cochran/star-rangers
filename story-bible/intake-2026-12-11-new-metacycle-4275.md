@@ -201,7 +201,7 @@ His words, later the same day, verbatim: *"no upper limit for non-human peoples 
 
 ## Cross-reference: the first season, as a treatment (23 December 2026)
 
-His words, relayed by the coordinating session on 23 December 2026 (`origin: his`): *"Fifth Millennium"*, chosen over a second New Cotswolds season and over no new season, then *"start the Fifth Millennium treatment now"*. **TREATED by Fable the same day** in `fifth-millennium-season-treatment.md`: a proposed Season 22, *A Half Abroad*, with fourteen numbered choices, each `origin: recommendation`, none ruled. Two of them belong to this intake: the name and nature of the second cycle's institution (ruling 2), and whether Toval, Syra or any named person of 2826 appears (*Ruled, 15 December 2026*). The thread stays reserved and unregistered, and no chapter is drafted before he rules. Indexed in `open-questions.md`.
+His words, relayed by the coordinating session on 23 December 2026 (`origin: his`): *"Fifth Millennium"*, chosen over a second New Cotswolds season and over no new season, then *"start the Fifth Millennium treatment now"*. **TREATED by Fable the same day** in `fifth-millennium-season-treatment.md`: a proposed Season 22, *A Half Abroad*, with fourteen numbered choices, all RULED (a) the same day, his *"All as recommended"* (`origin: accepted`), the institution's name, *the Keeping*, among them. Two of them belong to this intake: the name and nature of the second cycle's institution (ruling 2), and whether Toval, Syra or any named person of 2826 appears (*Ruled, 15 December 2026*). The thread stays reserved and unregistered, and no chapter is drafted before he rules. Indexed in `open-questions.md`.
 
 ## Who wrote it
 

@@ -273,7 +273,7 @@ against `src/seasons/` on 20 October 2026 and held.
   title.** Treated 23 December 2026 (`fifth-millennium-season-treatment.md`)
   at his *"start the Fifth Millennium treatment now"*: a proposed Season 22,
   the second cycle's first, set in 4275 to 4276 UCSD on the Barsuni's world.
-  Fourteen choices wait for his ruling (`open-questions.md`). Nothing is
+  Fourteen choices, all ruled (a) the same day, his *"All as recommended"*. Nothing is
   drafted, the thread `fifth-millennium` is not registered, and the season
   is not counted in the tables above.
 
