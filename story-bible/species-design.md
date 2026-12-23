@@ -8268,3 +8268,31 @@ prompts are Opus's). An Opus check of the figures entered on 19 December. A sect
 Ground and the carried web, a note in `mind-design.md`, and the seven
 questions in `language-design.md` (all Fable). Pages only when a chapter or
 he asks for them.
+
+---
+
+## The Barsuni — a body from the basin world (23 December 2026, Fable's design, at Dermot's *"All as recommended"*) — RULED: Plan A
+
+**Status.** RULED 23 December 2026 (`origin: accepted`). The full design, with every option, the figures and the reasons, is `design-2026-12-23-barsuni.md`; this section carries its ruled body (choice 2) here, beside the other peoples, and adds nothing to it. The name is his (*"Barsuni"*, *"Their own word for magical powerful ones"*). They belong to the second cycle, *The Fifth Millennium*. No page under `src/` learns of them until a first season of that thread is planned. A point marked *proposed* there is still his to amend.
+
+**What the world forces** (`ecology-design.md`, *The basin world*). Two things kill a large animal there, and neither is a hunter: bad air lying in hollows, and a wound that never dries. The first decides where the body breathes and how it enters low ground. The second decides its skin.
+
+**The body.**
+
+- **A ridge.** A compact body whose back is a ridge running fore and aft, highest in the middle. The crest is about 1.0 m up at a walk and about 1.4 m when the body straightens at a hollow. About 60 kg (proposed).
+- **Exactly four stands, in a diamond.** One before, one behind, one out to each side, and never two pairs. Each ends in a round mineral sole-plate about 0.3 m across, which grows from its rim as a hoof grows. On mud it presses at about 2.3 kPa, where a human there would press at about 19 and sink.
+- **The fore stand goes first, alone, and is also the holder.** It is set down, tastes the ground, and takes weight only then. At work it holds the pot or the stone still.
+- **The fore foot has a coarse taste.** A ring of pores tells sound ground from bad and sweet air from sour. The pores sit in a groove just above the plate's rim, close when the foot takes weight, and open only when it is lifted or resting lightly (RULED the same day, *"Yes, record it"*). It has no eye.
+- **Exactly two working limbs.** Rooted high on the fore slopes, one to each side, folded against the slope and never touching the ground. Each ends in two blunt lobes with a taste pad between them. The pads are the fine sense.
+- **Breath, eyes and mouth.** One closing slit at the top of the crest. Two small, dark, lidless eyes, one low on each fore slope. The mouth is under the fore point and is not seen from in front.
+- **The hide.** Bare, thick and sealed: deep wine-brown under a pale, dusty, blue-grey bloom that is shed in flakes and made again, worn away where the body rubs. The body runs at about 46 °C, warmer than the floor's air.
+
+**Sign of mind,** for a picture: the fore foot steadying a thing on the ground while a pad tastes it, or the body stopped at the lip of a hollow with the fore limb reached down and its foot turned up to the air.
+
+**Not taken.** (B) *The face on the long side:* two alike ends, with eyes and working limbs all on one side. It reads as a crab, and it answers the wall where the forebears lived more than the floor. (C) *The column:* an upright trunk on a ring of short feet. It reads as a robed figure, which for this people is the worst picture there is.
+
+**Nearest neighbours on file.** The Comitari have one fore limb that is their only hand, under an upright trunk on three limbs. The Clivari stand on a ring of five. Plan A has four stands, two working limbs besides, a low ridge and a front.
+
+**Pictures.** Studied on 23 December 2026 from a blockout (`scripts/blockouts/barsuni-a.py`), twelve takes. The count held in all of them. The attractor is an **elephant**: a single thick limb in front with an eye near it draws a head and a trunk. He said, verbatim, *"Keep it, use A"*, and the view at a hollow is the reference frame. Its flaws, and what the next prompt should do, are in `images.md` § 146.
+
+**Not established.** Birth and rearing, sex, lifespan, how one person is told from another by sight, their frame on the taxonomy, marks of belonging, and any uniform equivalent.

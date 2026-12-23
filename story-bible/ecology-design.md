@@ -395,6 +395,7 @@ beside.
 | Lentane | 0 (no page; added 15 December 2026) | 0 |
 | New Cotswolds | 1 (S20E01C01, drafted 16 December 2026; the page itself is in the past tense; added 16 December 2026) | 1 |
 | The Old Ground, and the six colony worlds of the Comitari (working name) | 0 (no page; added 19 December 2026) | 0 |
+| The basin world, home of the Barsuni (a handle, not a name) | 0 (no page, second cycle; added 23 December 2026) | 0 |
 
 The four worlds at one chapter are all named in the same assembly scene, so
 they are ordered as the direction listed them. Trígrian has no chapter, and it
@@ -423,6 +424,9 @@ is the root world of the Comitari (a working name), designed in
 `species-design.md` and ruled that day, and its section here is the entry
 that design said it owed. The same section carries the second webs of the
 six colony worlds.
+The basin world was added on 23 December 2026, with no chapter and no page: it
+is the home of the Barsuni, a people of *The Fifth Millennium*, designed in
+`design-2026-12-23-barsuni.md` and ruled that day.
 
 ---
 
@@ -3449,6 +3453,79 @@ do not eat flesh by any ruled line: the intake takes growth.
 - **(b) No large stock.** The word covers only the small life the arks
   carried to keep the ground.
 - **(c) Leave it not established.**
+
+---
+
+## The basin world
+
+Added 23 December 2026 (Opus, carrying Fable's design). **The world has no
+page and no name;** *the basin world* is a handle only (choice 11). It is the
+home of the Barsuni, a people of the second cycle. As with Lentane, the
+source is a ruled design and not a published page:
+`design-2026-12-23-barsuni.md`, sections 1 and 2, whose choice 1 (a) Dermot
+ruled on 23 December 2026 (*"All as recommended"*, `origin: accepted`).
+Nothing here is new. The figures are worked in that file's section 10. Three
+things there are asserted and not computed: the fall of 6.5 °C for each
+kilometre up the wall, the climate that gives a floor of 40 °C, and the use
+of an Earth rule for how a boil weakens with height.
+
+**The world in brief.** 1.30 Earth masses, 1.11 times Earth's weight, a day
+of 27 hours and a year of 519.5 Earth days, under a star a little larger and
+hotter than the Sun. It has ocean basins and almost no ocean. The little
+water has run to the basin floors, 5 to 6 km below the plains, and lies there
+in small seas, each closed and far from the next.
+
+| Level | Mean temperature | Pressure | Carbon dioxide | Water boils at |
+| --- | --- | --- | --- | --- |
+| The floor and the shore | 40 °C | 3.00 bar | 0.090 bar | 133.5 °C |
+| The lower terraces, 1 km | 33.5 °C | 2.65 bar | 0.080 bar | 129.3 °C |
+| The cloud belt, 2.5 km | 24 °C | 2.19 bar | 0.066 bar | 123.0 °C |
+| The plains, 5.5 km | 4 °C | 1.46 bar | 0.044 bar | 110.5 °C |
+
+**No level fits an unmodified human.** Carbon dioxide rules out every one of
+them, and on the floor for most of the year the heat cannot be shed either.
+
+**The web, from the energy source outward.**
+
+- **Energy.** Starlight. The air holds 18 parts in a hundred of oxygen.
+- **Producers, in two belts.** On the wet walls between about 2 and 3 km,
+  **wallhang** (a working name), which hangs down the rock and is the
+  people's fuel and much of their food. On the shore, **bandmat** (a working
+  name): films and mats in coloured bands that follow the strength of the
+  water, so a shore's colour says what its water holds.
+- **Consumers.** Small grazers of the mats, filterers in the brine, browsers
+  on the walls and few hunters. None is designed. Any that reaches a page is
+  named by what it does.
+- **The recycler.** Rot, within days. The commonest is **greyfelt** (a
+  working name), a grey film that covers what it consumes and keeps rival
+  films off. The design's worked example packs a wound with it (proposed).
+- **The limiting nutrient** differs from basin to basin, since each sea keeps
+  whatever its own streams bring down.
+- **Seasons.** One wet and one dry in the long year. In the dry one the shore
+  walks out about two kilometres and its pans drop their salts in order. *A
+  season, there, is a separation.*
+
+**The poisoned larder.** Growth in water that carries arsenic, boron, fluorine
+and selenium takes them up. The people eat nearly everything that grows,
+because they treat it first: soaked, leached, soured, dried, roasted, in an
+order that differs by basin. This is why almost all of them are
+practitioners.
+
+**What kills a large animal.** Bad air in hollows on a still day, and the
+wound that stays wet. Both shaped the body (`species-design.md`, *The
+Barsuni*).
+
+**Traps.** The world shares Ilenne's carbon dioxide, and the mask on its high
+ground. A locked world was considered and not taken, because Quern already is
+one. No first-cycle page names it.
+
+**Not designed, and his.** A deep, layered sea can give up its gas at once.
+An event of that kind would be a named loss, and none is placed.
+
+### What a page would need
+
+Nothing until a first season of *The Fifth Millennium* is planned. The world
+then needs a name.
 
 ---
 

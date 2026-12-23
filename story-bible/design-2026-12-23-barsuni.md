@@ -533,7 +533,7 @@ None of these is fixed here. Each is a cost he should see before ruling.
 ## Where this goes
 
 - **Now:** this file, its index entry in `open-questions.md`, and a pointer in the intake.
-- **On his ruling:** the ruling is recorded in the intake with `record-a-ruling`. The body he takes is written into `species-design.md` as a section, with the plans not taken kept. The world gets an entry in `ecology-design.md`, the mind in `mind-design.md`, the speech in `language-design.md` and the rooms in `contact-design.md`. Each of those is owed and none is written here.
+- **On his ruling:** the ruling is recorded in the intake with `record-a-ruling`. The body he takes is written into `species-design.md` as a section, with the plans not taken kept. The world gets an entry in `ecology-design.md`, the mind in `mind-design.md`, the speech in `language-design.md` and the rooms in `contact-design.md`. Each of those is owed and none is written here. **Done 23 December 2026** (Opus): a Barsuni section stands in each of the five, and adds nothing to this file. Where one of them and this file differ, this file is right.
 - **Then:** the image study of the chosen plan (Opus), from a blockout if words pair the limbs.
 - **No page under `src/`** until a first season of *The Fifth Millennium* is planned.
 

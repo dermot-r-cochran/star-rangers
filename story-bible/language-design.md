@@ -1339,8 +1339,72 @@ No person is named under any of the three.
 
 ---
 
+## The Barsuni: how they speak, and how it is rendered (23 December 2026, Fable's design) — RULED (a), 23 December 2026
+
+Added by Opus, carrying `design-2026-12-23-barsuni.md`, section 5, whose
+choices 9 to 11 Dermot ruled on 23 December 2026 (*"All as recommended"*,
+`origin: accepted`). Nothing here is new. **No word of theirs is coined
+beyond *Barsuni*,** which is his, and no sound or spelling is given. The
+people have no page.
+
+**Not one language.** The seas are far apart and no river joins them, so each
+basin has a speech of its own, or more than one. What follows is only what
+they share, which is proposed to be the part that travels with the carriers.
+
+1. **The channel and its cost.** Voice, from the crest, in dense still air
+   that carries it far. Speaking is nearly free. The cost is in the form.
+2. **What a statement commits the speaker to.** A statement about a working
+   takes one of three forms, and the form cannot be left off.
+   - *Tried, and it held:* the speaker stakes their bank on it.
+   - *Tried, and it failed:* the speaker reports, and owes a tally if none is
+     fired.
+   - *Received:* the speaker passes on what they were given and stakes
+     nothing.
+
+   Using the first form for a thing only received is the plainest lie the
+   language has.
+3. **What the grammar marks, and what it drops.** It marks the trial, the
+   place and the season: which water, how high, wet or dry. It drops the
+   **cheap universal**. *Everywhere and always* can be said only as a list of
+   places. There are two words where English has *because*: one for a cause
+   that can be tasted, and one, nearer *and so far it has*, for the rest.
+4. **What leaks.** Whatever a person has handled carries their taste for a
+   while: who they are, and something of how they were. The maker may be
+   named and the state may not. A thing rinsed in rain carries nothing, and
+   is the formal way to give to a stranger.
+5. **The record.** A working is kept in **verse**, which anyone may say. A
+   failure is kept in **fired clay** (`mind-design.md`, *The Barsuni*). A
+   working is corrected only by adding a failure to it.
+6. **What they call what a visitor names first:** not designed.
+7. **What a name is:** not designed, and his.
+
+**The verse is a clock and a list, and it never acts.** It holds the steps in
+order and takes a known time to say. This keeps his ruling of 14 December
+2026 against magical or arcane language.
+
+**How the rendering fails.**
+
+- *The flattened claim.* A statement for one water, height and season comes
+  out as a law.
+- *The received form heard as hearsay, or as a lie.* It is the honest form
+  for what one has not tried.
+- *The visitor's universal heard as a boast.* *Water boils at a hundred
+  degrees* is a claim about everywhere from someone who gave no list, and on
+  their floor it is wrong by more than thirty degrees.
+- *Magical.* The English word reads as a claim about the world. In their
+  mouths it marks what is not understood.
+
+**Smaller points.** *A Barsuni* is one person. *They* is the record's default
+until a named person needs a pronoun. *Barsuni* is the carriers' word, common
+to every basin. Whether they write speech is not established.
+
+---
+
 ## What the record does not say — open, and his
 
+- **The Barsuni's names, and how *Barsuni* is said.** Not designed, and his
+  (*The Barsuni*, above; `design-2026-12-23-barsuni.md`). They wait on a page.
+  **Open.**
 - **The Comitari's names and the rendering of their grammar.** Three
   choices, put to him on 19 December 2026 and ruled (a) the same day (first recorded here as not yet ruled): their own name
   in translation, how a person is named and written, and how *ahead,
