@@ -75,7 +75,7 @@ Nothing in Season 3 is edited, and its dates and close stand. The season sits af
 
 ## Owed, and not done here
 
-- **Pictures.** Four chapter pictures (S23E01C01 to C04) and a portrait of Merovai, by `nonhumanoid-portrait-prompt`; until then the character page carries the Archive's card for the Hegemony, as Essaran's does. No prompt has been written.
+- **Pictures.** Four chapter pictures (S23E01C01 to C04) and a portrait of Merovai, by `nonhumanoid-portrait-prompt`; until then the character page carries the Archive's card for the Hegemony, as Essaran's does. No prompt has been written. *Done the same day:* all five are filed (`images.md`, sections 148 and 149).
 - **Known History lines**: done with the publication, on `sohrel.md`, `tavesh.md`, `signe-tamura.md` and `vaurel.md`, with a section on `halyx-relay-station.md`.
 - **The children's page.** His ruling keeps the Cerebraun out of *What Do They Tell Their Children About Us?* until this story is written. It is now written and published, so the question is open again and is not answered here.
 - **`narrative-gaps-checklist.md`** and the season tables, when the season lands.
