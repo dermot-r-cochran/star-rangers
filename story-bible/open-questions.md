@@ -252,7 +252,7 @@ Open (`origin: recommendation`, (a) in each; bases in the intake):
 1. **The classifier's name.** (a) Recommended: Merovai. (b) Oduvane. (c) Thuvain. (d) His own.
 2. **The thread.** (a) Recommended, as drafted: its own thread, `hegemony-side`, ungated, general rung. (b) A late season of `tissadelle-arc`.
 3. **The titles.** (a) Recommended, as drafted: *The Humans File*; *Waiting for Its Grade*, *What It Has Survived*, *What Would Unseat It*, *The Grade*. (b) His own.
-4. **Whether a human names the Coherence Wars on the page.** (a) Recommended, as drafted: Tamura names them once; the Hegemony's file still names no war. (b) The span only.
+4. **Whether a human names the Coherence Wars on the page.** (a) Recommended, as drafted: no; Tamura gives the span and the dead, unnamed. (b) She names them once.
 5. **A sentence on meat for the published account.** (a) Recommended: none. (b) One sentence in `cerebraun.md`, drafted in the intake.
 
 Owed: four chapter pictures and Merovai's portrait; Known History lines on four character pages and the station's page; and, now the story is drafted, whether the Cerebraun join the children's page.
