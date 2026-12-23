@@ -8,9 +8,8 @@ status: Active
 aliases: []
 tags: [cerebraun, cerebraun-hegemony, halyx-system, hegemony-side, non-humanoid]
 description: "A classifier of the Cerebraun Hegemony's survey service who asked leave to finish the standing reading on humans, was posted to Halyx Relay Station to do it, and filed a grade that unseated nothing."
-image: "lore/cerebraun-hegemony.jpg"
-image_alt: "Designed cover for The Cerebraun Hegemony: a teal hexagonal emblem in a ringed seal, on a dark background."
-image_caption: "The Archive's card for the Cerebraun Hegemony"
+image: "merovai.jpg"
+image_alt: "Two long grey-green limbs, creased and set with small dark eyes, reach in from the left across a pale speckled desk. The larger lies over the top edge of one blank dark sheet and draws it up out of a low box of others. The slimmer rests along the desk and curls round behind the box. Behind is a bright doorway in a dark wall."
 ---
 
 The record renders Merovai as *they*, as it renders every Cerebraun person, and the chapters told from inside Merovai's nine centres keep to the name. *Merovai* is the name as the liaison office's instrument gives it, and the record asserts nothing by its form.

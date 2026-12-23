@@ -1,4 +1,4 @@
-"""Script steps of the second Season 23 round (images.md, *Merovai's portrait and the pictures for chapters 1 and 4, again*).
+"""Script steps of the second Season 23 round (images.md, section 149).
 
 LOCAL AUTHORING TOOL - not part of the build, not run by `npm test`. Needs
 Python with numpy and Pillow.
@@ -12,6 +12,8 @@ paste:  the answers set back into the plates and darkened to the near light.
 c04-crop, c04-paste: the same for C4, with one smaller limb (round 3).
 eyes:   K's plain eyes in place of the portrait's lidded ones; the third argument is K.
 heal:   eyes healed off the portrait and C1; plain strokes on C4's slate, six bars on its badge.
+smudge: the dark notch above the eye nearest the box, on take 16; the third argument is take 16. The filed portrait.
+c04-bare: take 29 with its limb replaced by the plate it was made on: take 35, the filed picture. The third argument is take 29.
 The folder holds the generator's answers under the names used below. The
 result is still a generated picture: tag it with
 `node scripts/tag-provenance.js <out.jpg> --source generated`.
@@ -178,5 +180,14 @@ elif STEP == 'c04-paste':
         g=np.clip(.34+.50*X/1100-.10*(Y-1050)/480,.3,.84)[...,None]*np.array([1.0,.965,.90])
         o=B*(1-m)+L*g*m; Image.fromarray(np.clip(o,0,255).astype('uint8')).save(T+'c4-3b/c%d.jpg'%v,quality=95)
         slate(T+'c4-3b/c%d.jpg'%v,T+'c4-3b/h%d.jpg'%v,[(1309,755),(1722,763),(1803,896),(1207,884)],(2063,585,2085,621))
+elif STEP == 'smudge':
+    im = Image.open(sys.argv[3]).convert('RGB'); a = np.asarray(im, float); m = Image.new('L', im.size, 0)
+    ImageDraw.Draw(m).polygon([(2139, 1212), (2170, 1208), (2203, 1205), (2203, 1217), (2139, 1219)], fill=255)
+    m = np.asarray(m.filter(ImageFilter.GaussianBlur(1)), float)[..., None]/255; m[1224:] = 0
+    Image.fromarray((a*(1-m) + np.roll(a, (-6, 60), (0, 1))*m + .5).astype('uint8')).save(T+'m16h.png')
+elif STEP == 'c04-bare':
+    im = Image.open(sys.argv[3]).convert('RGB'); m = Image.new('L', im.size, 0)
+    ImageDraw.Draw(m).polygon([(0, 690), (900, 760), (1150, 900), (1200, 930), (1700, 1060), (1800, 1536), (0, 1536)], fill=255)
+    Image.composite(Image.open(T+'c4-plate/v3.jpg').convert('RGB').resize(im.size), im, m.filter(ImageFilter.GaussianBlur(35))).save(T+'c04-35.png')
 else:
     sys.exit('unknown step ' + STEP)

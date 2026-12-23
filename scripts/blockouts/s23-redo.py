@@ -1,4 +1,4 @@
-"""Blender blockout for the second portrait of Merovai (images.md, *Merovai's portrait, C1 and C4 again*).
+"""Blender blockout for the second portrait of Merovai (images.md, section 149).
 
 LOCAL AUTHORING TOOL - not part of the build, not run by `npm test`, not
 touched by CI. Needs Blender (5.2 used, 23 December 2026).

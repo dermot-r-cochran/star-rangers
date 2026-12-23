@@ -8505,7 +8505,7 @@ N  plate 1, R25  off=25 px=1520 nx=500  n=14 flip=1 mirror=1
 O  plate 2, L30  off=30 px=1180 nx=2130 n=15 cool=.5
 ```
 
-## 23 December 2026 — Season 23, The Humans File: Merovai's portrait and four chapters (Opus) — O and K PICKED; the portrait and chapters 1 and 4 NOT PICKED
+## 23 December 2026 — Season 23, The Humans File: Merovai's portrait and four chapters (Opus) — O and K PICKED; the portrait and chapters 1 and 4 made again (section 149 of `images.md`)
 
 Scenes, first-round prompts, verdicts and proposed alts: `images.md`, section 148. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Blockouts: `scripts/blockouts/s23-humans-file.py`. The takes are not in the repository; the candidates are in `F:\CLAUDE\_portrait-picks\2026-12-23-s23\`. Every input is itself a generator's or a blockout, so every take is tagged `generated`.
 
@@ -8765,7 +8765,9 @@ Everyone else stays exactly the same and in the same place: the red-haired woman
 There are exactly three officers. A real photograph with real skin and cloth. No other person, no text, letters, numerals or emblems, no jewellery, no spectacles.
 ```
 
-## 23 December 2026 — Season 23 again: Merovai's portrait and chapters 1 and 4, only the limbs showing (Opus) — NOT PICKED
+## 23 December 2026 — Season 23 again: Merovai's portrait and chapters 1 and 4, only the limbs showing (Opus) — 16, 24 and 35 PICKED
+
+**16, 24 and 35 picked and filed**, 23 December 2026, Dermot, verbatim: *"Publish all three"*. Filed as `characters/merovai.jpg`, `chapters/s23e01c01.jpg` and `chapters/s23e01c04.jpg` with `import-image.ps1` at finish 1. **35** has no prompt of its own: it is take 29 with the limb replaced by the plate it was made on (C4, plate 3), by script (`s23-redo-retouch.py c04-bare`). 16 has one small script repair (`smudge`). 29 was offered as the version with a limb, and not taken; the rest were passed over.
 
 Why, verdicts and proposed alts: `images.md`, section 149. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. The takes are not in the repository; they are in `F:\CLAUDE\_portrait-picks\2026-12-23-s23-redo\`. K and R are section 148's takes. Every input is itself a generator's or a script's, so every take is tagged `generated`. A take is a finished picture: a plate and the limb added to it count once.
 
