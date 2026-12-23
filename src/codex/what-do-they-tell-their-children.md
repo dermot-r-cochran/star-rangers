@@ -37,7 +37,7 @@ You have the first part already. The loud people do not mean most of what their 
 
 You will hear the pump in one of them going hard. You will want to go and stand close, and sing low. Do not. The pump goes hard for a stair, or for a joke, and they cannot hear it themselves. Answer it, and they feel you have opened a thing they keep shut. Answer the words. Where the words and the pump disagree, keep it as unread, and wait to be told.
 
-*(The chorus confirms. The under-song here is amusement.)*
+*(The chorus confirms. The low sound their bodies make under the words is amused.)*
 
 We had this from the cold people of Sardain, who see what a body says as we hear it, and let it go by. One of them can watch a friend flicker with tiredness and say nothing at all. On Thavren that would be leaving someone alone in it. Among them it is the oldest kindness they have. It took us a long time.
 
@@ -49,13 +49,13 @@ The loud people tell their own young that we are made of pieces of their animals
 
 *(An [Ilveth](/star-rangers/lore/ilveth/). Given in click-speech, under a roof, and rendered by a Survey Corps reader.)*
 
-This is the day's work, so it is in clicks.
+We can speak in warmth, and it costs. This is the day's work, so it is in clicks.
 
 The young on my floor ask about the lanterns. A lantern is warm all the time, all over, and none of it is speech. They go bright for a greeting, for a stranger, for a wall. Among us, warming for someone is spending on them. They spend on everybody, and they cannot help it. So do not feel rich when one glows at you. Do not feel poor that you have nothing to glow back.
 
 I tell them what I can see. I see that a body is warm, and where the warmth is going. I do not see why. A fever and a fury are the same brightness. The lanterns believe we know what they think. We know they are there.
 
-There is another people, whom I have not met. I have this from one of ours who went into the dark with the Rangers and came back. Under the sky I would not spend on another's telling. This is clicks, under a roof, and I have said whose it is. They hear what a body says, as we see it, and their rule runs the other way: you answer, at once, and silence is the rudeness. She found that hard for many nights. Then she and one of them were sent into the same fallen building, and came to the same living person from two sides, she by the warmth and the other by the sound of a heart. After that she did not mind so much.
+There is another people, whom I have not met. I have this from one of ours who went into the dark with the Rangers and came back. It is her telling and not mine. They hear what a body says, as we see it, and their rule runs the other way: you answer, at once, and silence is the rudeness. She found that hard for many nights. Then she and one of them were sent into the same fallen building, and came to the same living person from two sides, she by the warmth and the other by the sound of a heart. After that she did not mind so much.
 
 ---
 
@@ -99,7 +99,7 @@ Here is who is in the air, for when you can hold your depth.
 
 The dry ones. They can put a thing. I watched one set a cup on a table and leave, and come back, and the cup was there, and she was not surprised. They ask where a thing is. Tell them which way it is going and they ask again. They are not slow. Where they come from, an answer holds still long enough to be worth having.
 
-The lattice people, the [Veyr](/star-rangers/lore/veyr-basaltborn/). They look as if a draught would snap them. They are stronger than anything here was built for, and so they touch everything as if it were asleep. Their ground shook all their lives, as ours drifted. I have worked a junction beside one of them. When a panel sounds wrong to them, they trust the sound until the readout agrees. I ask which way the thing is moving. We have never once meant the same thing, and the junction has never leaked.
+The lattice people, the [Veyr](/star-rangers/lore/veyr-basaltborn/). They look like something a draught would snap. They are stronger than anything here was built for, and so they touch everything as if it were asleep. Their ground shook all their lives, as ours drifted. I have worked a junction beside one of them. When a panel sounds wrong to them, they trust the sound until the readout agrees. I ask which way the thing is moving. We have never once meant the same thing, and the junction has never leaked.
 
 ---
 
@@ -131,13 +131,13 @@ The Ilveth can see in the dark, and they can see what you are thinking, so there
 
 The Ovruhn are huge and made of bits, a bit of one animal and a bit of another. It says so in a book on the shelf. They can hear your heart. If it goes fast they come and hum at you.
 
-The Veyr are as thin as wire, so do not lean on one.
+The Veyr are as thin as wire, so do not lean on one. Our aunt is in the Corps, and she works with one.
 
 The Mnemari never forget anything, which must be the best thing there is. You would win every argument.
 
 The Chthonari are small, and you cannot creep up on one if you are both on the same floor.
 
-The Krenyi look like us. Our aunt is in the Corps, and she says that is exactly the trouble, and would not say more.
+The Krenyi look like us. Our aunt says that is exactly the trouble, and would not say more.
 
 Then he asked what they tell their small ones about us. I did not know. So I wrote to you.
 
@@ -147,7 +147,7 @@ Then he asked what they tell their small ones about us. I did not know. So I wro
 
 *Filed Cultural Record, each answer valid for its author and for nobody else. Where two tellers say different things about the same people, the desk has not chosen between them. Keep both.*
 
-*Some of this the Archive already holds in its own voice, on each people's page. A human body is loud to an Ovruhn ear, and its sound and its words need not agree. Nothing in an Ovruhn is a blend of anything. The Ilveth see heat and not meaning, and count it bad manners to answer what a body says. Nothing reaches a Chthonari through the air. The Ollune stay up only by paying for it, sleep held by one another, and keep what binds in the near word. The slender look of a Veyr deceives. A Mnemari's memory does not fade, and those who have it call it a load.*
+*Some of this the Archive already holds in its own voice, on each people's page. A human body is loud to an Ovruhn ear, and its sound and its words need not agree. Nothing in an Ovruhn is a blend of anything. The Ilveth see heat and not meaning, and count it bad manners to answer what a body says. Nothing reaches a Chthonari through the air. The Ollune stay up only by paying for it, and sleep held by one another. What they cry aloud binds nobody. What binds them is marked slowly, close to, and is called the near word. The slender look of a Veyr deceives. A Mnemari's memory does not fade, and those who have it call it a load.*
 
 *The rest is the tellers' own: the cup, the fallen building, the junction, the table, the sound of a human walking on a deck, and everything the far word said. The desk has corrected nothing in the reader's answer. The reader had not seen the others when it was written, and has them now.*
 

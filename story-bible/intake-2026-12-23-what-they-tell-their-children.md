@@ -35,7 +35,7 @@
 
 ## New in the draft (`origin: extension`, each his to strike)
 
-None is a custom of a people. Each is one teller's own.
+These are the ones that matter most. Every other addition is marked **EXTENSION** in the claims table at the end. No lesson, rite, game, song, school or stage of life is added for any people. Three of the additions do say something general about a people, and are named as such (10, 11 and 12).
 
 1. **The letter.** The Ceridwen Archive's young readers' shelf writes to the Survey Archive, and the desk sends the question back to the reader. The shelf is published; the correspondence is new.
 2. **The fallen building.** An Ilveth Ranger and an Ovruhn Ranger reach the same living person from two sides, she by warmth, the other by the sound of a heart. Idrun Hesk has it at second hand and says so. The two skills are published; the incident is new, and is the largest invention on the page.
@@ -46,6 +46,12 @@ None is a custom of a people. Each is one teller's own.
 7. **The Ovruhn had the courtesy from the Ilveth.** The page says they were a long time acquiring it. *From* is Vhen's.
 8. **The human reader's household:** a small brother, and an aunt in the Corps. No name, age or pronoun.
 9. **The Told's telling for a small one.** *"They came from up"* rests only on the name *up-people*. It keeps to the first coming and stops before the fourth year, when one of the up-people was told a telling.
+10. **"Silence is the rudeness"** among the Ovruhn. The page says answering is *"the whole of good manners"*; the converse is Idrun Hesk's, at second hand.
+11. **A human "may say nothing" when the air goes wrong,** because to say it is to own it. `ollune.md` says the Ollune have no equivalent of this; that humans do it is drawn from that, and is cried in the far word, which binds nobody.
+12. **Human children are told the Ovruhn are made of bits of animals,** and a book on the shelf says so. The published coinage is the press's *the hybrid people*.
+13. **Two published lines in new mouths.** *"You will remember this better than I will"* was said to Osune at a door; the Mnemari teller says it will be said to the young. That what a human keeps of a thing is *"a description"* is Ulessa's.
+
+**Two unnamed Rangers a reader may try to name.** Vela's Veyr colleague trusts a panel's sound over its readout, which `veyr-basaltborn.md` says of any Veyr and `qiren-tal.md` says of Qiren Tal; Vela gives no name and no station for the junction. The Ilveth who came back from the Corps is not Suvra Kel, who is still serving; Idrun Hesk gives no name.
 
 ## Mistakes made on purpose, and where the page answers them
 
@@ -55,11 +61,191 @@ The reader says the Ilveth see what you are thinking (Idrun Hesk: *"I do not see
 
 - The draft said *nobody of the survey hears their tellings* and that the Told *have met one other people*. `pandoids.md` has one of the up-people told a telling in 2834 UCSD. It now says the survey holds not one word of their tellings, and that ours is the only other people *the record knows them to have met*.
 - A hint in the `plain:` line that told the reader to compare the tellers was cut.
+- Reader's-seat and style repairs, each a line: the under-song, the click-speech and the near word are now explained where they stand; the reader knows of the Veyr through the aunt in the Corps, since the human record holds that people as *specialist* knowledge; one of two *as if* comparisons standing together was varied. They were not put through a separate counter-critic.
 - 157 of the 158 quotations in the drafter's source list were found in the published pages by script. The other is in the unpublished `verse-design.md`.
 - Reading level: Flesch-Kincaid grade 3.5 for the page (children's band 2 to 5). The desk's closing note is the hardest part, at 5.7.
+
+## Settled by the drafter, his to overrule
+
+- **The reader's last lines.** As drafted: *"Then he asked what they tell their small ones about us. I did not know. So I wrote to you."* The alternative, set aside because it comes close to saying the theme aloud: *"I said I supposed they tell them we are the ordinary ones. Then I was not sure. So I wrote to you."*
+- **The title.** Alternatives: *Hold On to the Yet*; *Only Partly About Us*.
+- **The card's family.** The Survey Archive's pale blue, since its desk compiled the page. The other fit is *Other peoples, in their own voice* (sage green).
 
 ## Open for Dermot
 
 1. **Publish it?** Recommended: yes.
 2. **Which sites carry it.** (a) Recommended, and as filed: the main site, *Young Star Rangers* (`young.fianilchruinne.com`), the Told children's site (`told.fianilchruinne.com`), and the general and contemplative sites above them. Two existing tags do it, `young-star-rangers` and `below-the-roof`, the way *The Legend of Saint Aoife* and *Where the Tellings Run Out* are placed. No tier or gate moves. (b) The pets site and `starquest.site` as well, by the `undercover-pets.com` tag. Not recommended: nothing on the page is about the pets.
 3. **The Cerebraun.** (a) Recommended: leave them out of this page. (b) Add an eighth answer in their three-part form, written with his direction on how hard it may be.
+
+## The claims table (Fable's, as drafted, before the review's repairs)
+
+Each claim in the draft, with the published words that support it, or **EXTENSION** where the record does not say it.
+
+### Desk notes and frame
+
+| Claim in draft | Support |
+| --- | --- |
+| A young readers' shelf at the Ceridwen Archive on Aethelrock | `src/codex/the-legend-of-saint-aoife.md`: *"Young readers' shelf, Ceridwen Archive, Aethelrock"*; `src/characters/sile-ni-bhriain.md`: *"sits on the young readers' shelf of the Ceridwen Archive"* |
+| A reader wrote to the Survey Archive from that shelf; the desk passed the question on; the desk sent it back to the reader | **EXTENSION** (the brief's settled form). No page has the Ceridwen Archive writing to the Survey Archive |
+| "by the ordinary routes, the ones each teller's earlier account came in by" | Each route is the earlier entry's: recital by consent (`the-two-songs…`), Survey Corps reader on Sardain (`shown-to-the-sky.md`), Corps vessel and translating set (`nothing-turned.md`), courier hull and Federation record (`the-thing-that-did-not-fall.md`), Corps rolls and her own section (`where-it-was-put.md`), a reader of the Federation record on Ilenne (`by-the-chair-of-that-day.md`). That each was used again is **EXTENSION** |
+| Closing note, "the Archive already holds in its own voice": human body loud, sound and words need not agree | `src/lore/ovruhn.md`: *"A human body, to an Ovruhn ear, is a continuous broadcast"*; *"a human's are two, and they disagree constantly"* |
+| "Nothing in an Ovruhn is a blend of anything" | `ovruhn.md`: *"nothing in an Ovruhn is hybrid"* |
+| Ilveth see heat and not meaning; bad manners to answer a body | `src/lore/ilveth.md`: *"They see heat, not meaning"*; *"it is bad manners to answer what a body says instead of what a person says"* |
+| "Nothing reaches a Chthonari through the air" | `src/characters/akkit.md`: *"nothing in the airborne layer reaches a Chthonari"*; `chthonari.md`: *"a Chthonari does not hear the world. It feels it"* |
+| Ollune stay up by paying, sleep held, near word binds | `src/lore/ollune.md`: *"an Ollune body stays up only for as long as it keeps paying to"*; *"they sleep in **holds**"*; *"**The near word binds everything.**"* |
+| "The slender look of a Veyr deceives" | `src/lore/veyr-basaltborn.md`: *"**the slender look deceives.**"* |
+| Mnemari memory does not fade; they call it a load | `src/lore/mnemari.md`: *"There is no natural fading"*; *"framed as a liability they have learned, slowly, to carry"* |
+| "The reader had not seen the others when it was written, and has them now" | **EXTENSION** |
+| "The Krenyi and the Veyr are spoken of here and were not asked" | True of the draft. Brief excludes Krenyi as tellers; Oshek Var was my cut |
+| The record's note: survey never told the name; nobody of the survey hears the tellings | `src/lore/pandoids.md`: *"It is not a name they gave the survey, and the survey has not been told it"*; `where-the-tellings-run-out.md`: *"Nobody of the survey heard it. Nobody took it down, and nobody translated it"* |
+| "The Told have met one other people, and call them the up-people" | `pandoids.md`: *"the survey party, whom they call the up-people"*. That they have met **only** one is the brief's statement; the pages do not say it in words (other Told communities are *"not established"*). **EXTENSION** in the strict sense |
+
+### Vhen (Ovruhn)
+
+| Claim | Support |
+| --- | --- |
+| "for the young keepers"; "Check me" | `the-two-songs…`: *"I state it so the young keepers hear it stated"*; *"Check me."* |
+| First part, verbatim | same: *"they do not mean most of what their bodies say, and they cannot stop their bodies saying it"*, *"told first as we tell it to children"* |
+| "the pump", going hard; humans cannot hear it | same: *"a human at rest is a working pump"*; *"deaf to their own loudness"* |
+| Wanting to stand close and sing low | `ovruhn.md`: *"Comfort, among Ovruhn, arrives before it is asked for"*; *"a low, steady under-song settling through a crowded shelter deck"*. As advice to the young: **EXTENSION** |
+| "The pump goes hard for a stair, or for a joke" | **EXTENSION**. Rests on *"A fever and a fury look alike"* (said of the Ilveth) and the language note's *"None of them reads meaning without learning it"* |
+| "they feel you have opened a thing they keep shut" | `the-two-songs…`: *"They experienced this… as being read without consent"*; `ovruhn.md`: *"being experienced as intrusive"* |
+| "keep it as unread, and wait to be told" | `the-two-songs…`: *"File it as unread, and stay ready to be told"* (there said of a quiet human; widened here: **EXTENSION**) |
+| Chorus confirms; under-song amusement | same device, same entry: *"(The chorus confirms. The under-song here is recorded as amusement…)"* |
+| Ovruhn had the courtesy from the Ilveth, and it took a long time | `ovruhn.md`: *"The learned courtesy of the Ilveth, that what a body says was not addressed to you, took the Ovruhn a long time to acquire"*. "We had this from" them as teachers: **EXTENSION** (the page says acquired, not from whom) |
+| Ilveth "see what a body says"; flicker with tiredness; say nothing | `ilveth.md`: *"An exhausted, ill or frightened Ilveth flickers involuntarily, visible to every other Ilveth present"* |
+| "On Thavren that would be leaving someone alone in it" | `ovruhn.md`: *"answering it is the whole of good manners"*. The feeling is **EXTENSION** |
+| "the oldest kindness they have" | `ilveth.md`: *"Sardain's oldest courtesy"*. *Kindness* is Vhen's word: **EXTENSION** |
+| Humans tell their young the Ovruhn are made of pieces of their animals; the reply | `ovruhn.md`: *"the press collapsed the menagerie into the hybrid people"*; *"A species that files the unfamiliar by resemblance, their keepers note, has told you how it files"*. That it is told to human children: **EXTENSION**, supplied on the page by the reader's telling |
+
+### Idrun Hesk (Ilveth)
+
+| Claim | Support |
+| --- | --- |
+| Clicks for the day's work, under a roof | `the-wall-that-said-one-thing.md`: *"the craft is the day's work. So I give it in clicks, under a roof"* |
+| "The young on my floor ask" | same: *"The young ask how they will know when they are good."* That they ask about humans: **EXTENSION** |
+| "lanterns" | `ilveth.md`: *"lanterns that cannot be put out"* |
+| Warm all the time, none of it speech; bright for a stranger, a wall; cannot help it | `shown-to-the-sky.md`: *"a people who warm a sentence for every stranger and every wall and the sky itself"*; *"we understood that you could not help it"* |
+| Warming for someone is spending on them | `ilveth.md`: *"an Ilveth who warms a sentence for you has spent on you"* |
+| "do not feel rich… do not feel poor" | `shown-to-the-sky.md`: *"we were ashamed to be so poor beside you… and the shame went the other way for a while"*. As advice to the young: **EXTENSION** |
+| Sees that a body is warm and where the warmth goes, not why; fright and fever alike | `ilveth.md`: *"reads **presence, temperature, and flow**"*; *"A fever and a fury look alike in the pits"* (used as the page has it) |
+| "The lanterns believe we know what they think" | `ilveth.md`, *The Thing Outsiders Get Wrong*: *"That they read minds"* |
+| She has not met the Ovruhn | `src/characters/idrun-hesk.md`: *"Has never… left Sardain or served in any corps"*; `planets/sardain.md`: *"no Federation standing for Sardain"* |
+| Has it from an Ilveth who went with the Rangers and came back | `shown-to-the-sky.md`: *"Some of ours went with you… I have not met one who regretted it."* A returned Ranger who told her this: **EXTENSION** |
+| She relays another's telling | `shown-to-the-sky.md`: *"I will not spend on another's telling"* was said under the sky, at full price. Here she says so, and that this is clicks under a roof, and names whose it is. Still **EXTENSION** |
+| Ovruhn hear what a body says; their rule is to answer | `ovruhn.md`: *"The under-song is addressed to everyone, and answering it is the whole of good manners"* |
+| "silence is the rudeness" | **EXTENSION** (the converse of the line above) |
+| "She found that hard for many nights" | **EXTENSION**. *Nights* is her measure (*"watches and nights"*) |
+| The fallen building: one finds the living by warmth, the other by a heart | `ilveth.md`: *"Through smoke, through blackout, through collapsed structure, an Ilveth finds the living"*; `ovruhn.md`: *"atmosphere-side search through smoke and collapse"*, *"the heart beating in a chest"*. The joint incident: **EXTENSION** |
+| Not said: that an Ovruhn is warm, or that an Ilveth senses the under-song | Deliberately left out; neither is on any page |
+
+### Akkit (Chthonari)
+
+| Claim | Support |
+| --- | --- |
+| "what stands in the air"; struck; the set says where it stopped | `nothing-turned.md`: *"You are standing in the air"*; *"Where the set declined to render a strike it says so"* |
+| "If a young one asks me" | Conditional on purpose: no page says there are young at Tsittak. **EXTENSION** only in that Akkit would be asked |
+| A human is known by footfall through the deck, two limbs, by weight | **EXTENSION**. Rests on `chthonari.md`: *"reads the structure's own resonant behavior continuously"* and `humans.md`: *"two arms, an upright stance"* |
+| Humans speak in the air where nothing reaches a Chthonari | `akkit.md`: *"nothing in the airborne layer reaches a Chthonari, so Akkit takes a statement at its stated content"* |
+| "Their young learn the marks first and the floor after" | `nothing-turned.md`: *"the young learn their letters first and the floor after"* |
+| "they were kind" | same: *"The humans were kind."* |
+| Ollune have never touched a solid thing; live in the air of a great world | `ollune.md`: *"An Ollune has never touched a solid structure"*; *"native to the upper atmosphere of Cirrane, a gas giant"* |
+| Nobody has stood with one | `ollune.md`: *"no shared facility exists"*; *"Contact is therefore conducted through hulls and viewports"* |
+| The set declines the Ollune's word for the Chthonari way of living, politely | `ollune.md`: *"in terms Chthonari translators have declined, politely, to render precisely"*. That Akkit asked, and the set's remark: **EXTENSION** |
+| Does not know where the Ollune keep an account | **EXTENSION** (deliberate gap; see section 3) |
+| Ollune hold one another asleep so nobody sinks | `ollune.md`: *"tethered clusters… in which the waking carry the sinking"* |
+| "That part I did not need the set for" | `nothing-turned.md`: *"A crew on a deck off the Belt has each other through the plating"*. The fellow-feeling: **EXTENSION** |
+
+### Vellire (Ollune)
+
+| Claim | Support |
+| --- | --- |
+| Far word at a courier's flank; instruments; a mark saying it was theirs | `the-thing-that-did-not-fall.md`, desk note and near word: *"The far word cried at this flank… was this body's"* |
+| "I answer for having cried it. I do not answer for any of it being so" | same: *"The body answers for having cried it. It does not answer for any of it being so."* |
+| "The young in my hold" | same: *"some of the young in my hold"* |
+| Knows of floors and sleeping unheld from carriers | `src/characters/vellire.md`: *"the account speaks of both from what carriers have told them"* |
+| Peoples who sleep unheld on a thing that does not drift; do not thank it | `ollune.md`: *"There is nothing to lie down on"*; Vellire: *"You do not thank the air for holding your lift"*. The picture of others: **EXTENSION** |
+| They put things down and still own them | `ollune.md`: *"There is no setting it down, no storehouse, no floor."* Converse: **EXTENSION** |
+| "nobody among them is ever called heavy. The far word would." | `ollune.md`: *"word for a rich individual translates as heavy, and is not flattering"*; Vellire: *"The far word says we are good at this. The far word would."* The rumour: **EXTENSION**, and marked as far word |
+| A human's spoken word can bind them | `ollune.md`: *"being bound by one's word… a category error other species have somehow built institutions on"*; *"Warning and committing are not two uses of one faculty. They are two organs."* |
+| A human may say nothing because to say it is to own it | `ollune.md`: *"no Ollune equivalent of staying quiet because speaking up would mean owning the problem"*. Said of humans by name: **EXTENSION** |
+| "The stone people… shut in, touching a thing that never moves"; the word not rendered | `ollune.md`: *"enclosed, unmoving, in permanent contact with something that does not drift"*; *"declined, politely, to render"*. "The desk follows them": **EXTENSION** |
+| Krenyi come to the matter; never make a lesson of the Ollune; restful | `ollune.md`: *"moves directly to material terms"*; *"constitutionally incapable of saying it"*; *"restful company"* |
+| "the quiet carriers" | `ollune.md`: *"Krenyi working Cirrane carriage"*; `krenyi.md` title: *"Krenyi (Quiet-Built)"* |
+
+### Vela of the Seam (Pelagene)
+
+| Claim | Support |
+| --- | --- |
+| Not at the seam; posted to Threshold; wrote it herself | `vela-of-the-seam.md`: *"posted to Threshold Station"*; `where-it-was-put.md`: *"She wrote it herself, in the Archive's working language"* |
+| "the ones I would tell this to are" there | **EXTENSION**. She names no young |
+| "a written thing stays" | `where-it-was-put.md`: *"A thing written stays where it is put"* |
+| "when you can hold your depth" | same: *"Holding is what growing up is… that is the day you are let do something else"* |
+| "The dry ones"; "They can put a thing" | same: *"Dry. What you are."*; *"Still. What you can do that we cannot: put a thing down and come back to it."* |
+| The cup | **EXTENSION** (an instance of the line above) |
+| They ask where a thing is; told which way, they ask again | same: *"Your boards ask what a system is, and we tell them what it is doing, and they ask again"* |
+| "Where they come from, an answer holds still long enough to be worth having" | **EXTENSION**, from *"Where a thing was put is, for you, where it is."* |
+| Veyr look fragile; are strong | `veyr-basaltborn.md`: *"a body that looks too fine for the world it stands on"*; *"A lattice carries compression the way solid bone never could"* |
+| "stronger than anything here was built for… touch everything as if it were asleep" | `what-it-will-carry.md`: *"everything I touch here will carry less than my limbs expect"*; `veyr-basaltborn.md`: *"extremely careful in low gravity"*. The simile: mine |
+| "Their ground shook all their lives, as ours drifted" | `veyr-basaltborn.md`: *"continuous micro-shocks"*; `pelagene-littoral.md`: *"Nothing on Nerath ever stays where it was put"* |
+| She has worked a junction beside a Veyr | **EXTENSION**. Nobody the record names: not Oshek Var (posting withheld at their asking) and not Qiren Tal. No coolant, no station named for the junction. Postings overlap on the pages: Veyr at *"hull junctions, coolant transit nodes"*; Pelagene *"extraordinarily good with corrosion, coolant, sealing"* |
+| When a panel sounds wrong, the Veyr trusts the sound until the readout agrees | `veyr-basaltborn.md`: *"If a panel sounds wrong under strain, a Veyr trusts the resonance until the readout can be reconciled with it"* |
+| "the junction has never leaked" | **EXTENSION** |
+
+### The Mnemari teller
+
+| Claim | Support |
+| --- | --- |
+| A Set-Down Mnemari who teaches the very young | `mnemari.md`: *"**the Held Roles**… tending archives, teaching the very young, sitting as a witness of last resort"*. This person: **EXTENSION** (new, unnamed) |
+| *She*; reader of the Federation record; by mouth | Register of `by-the-chair-of-that-day.md` and `ulessa.md` (*"She is she on the Federation record"*) |
+| Osune not used | `by-the-chair-of-that-day.md`: *"I teach nothing"* |
+| "people whom time takes": humans, Ovruhn, Ollune only | `humans.md`: *"born, grown, aged and dead"*; `ovruhn.md`: *"No Ovruhn is exempt from time"*; `ollune.md`: *"old age"*. No other people is named as mortal, per mind-design rule 2 |
+| "they seldom will" say it | **EXTENSION** |
+| The human at the table whose later account differed | **EXTENSION** (her room). Rests on `mnemari.md`: *"cannot drift the way institutional record-keeping, translation, and self-interested retelling all tend to drift"* |
+| "by the chair of that day" | `by-the-chair-of-that-day.md`: *"I give each room by the chair of that day"* |
+| A description, and they manage well on it | `the-part-not-played.md`: *"a description is what your people have of most things after some years, and that you manage very well on it"* (Ulessa's, there "I am told"). Reused in another Mnemari's mouth: **EXTENSION** |
+| "So they write" | `ovruhn.md`: *"External symbol-storage — writing"*. As a Mnemari's reading: **EXTENSION** |
+| "I did not correct her. Nothing rested on it." | **EXTENSION**; cf. Ulessa, *"I do not say so at the time"* |
+| Ovruhn keep by singing together; lasts as long as someone has it; a music for the loss | `ovruhn.md`: *"a fact dies with its last keeper"*; *"mourned in a register their music keeps for nothing else"* |
+| Ollune not in the room; word by courier, late, in another's voice; raised and noted | `by-the-chair-of-that-day.md`: *"Cirrane's delegate is not in the room, that Cirrane's position will arrive by courier, lagged, and be read by someone who is not Ollune"*; *"At every session a witness of Ilenne is requested to"* |
+| "you will remember this better than I will" / "Say yes" | same: *"You will remember this better than I will." I said: "Yes."* Osune's room; here given as a thing that will be said to the young: **EXTENSION** |
+| "stays as heavy as the day you took it" | `mnemari.md`: *"Grief, betrayal, and loss stay exactly as sharp as the day they happened"* |
+| "not… a reason to sit anywhere else" | **EXTENSION** |
+| Addressing Mnemari young directly ("You will sit…") | **EXTENSION**. Nothing on how the role teaches; I kept it to *I tell you* and gave no lesson, rite or number of pupils |
+
+### The reader (human)
+
+| Claim | Support |
+| --- | --- |
+| A reader of the Aethelrock valleys, a small brother, an aunt in the Corps | **EXTENSION**. `humans.md`: *"The Celtic Union supplies the largest share of the Corps' officers from beyond the Concord"*. No name, age or pronoun given |
+| Ilveth see in the dark | `ilveth.md`: *"see warmth as light, in no light at all"* |
+| Ilveth see what you are thinking | **Deliberate mistake** (section 3) |
+| Ovruhn huge | `ovruhn.md`: *"among the largest bodies in Corps service"* |
+| "made of bits… of one animal and… another. It says so in a book" | **Deliberate mistake**; `ovruhn.md`: *"the hybrid people"*. No animal is named |
+| Hear your heart; "come and hum at you" | `ovruhn.md`: *"the heart beating in a chest"*; *"stopping mid-negotiation to offer comfort"*. Out of date by Vhen's telling |
+| Veyr "thin as wire, so do not lean on one" | **Deliberate mistake** |
+| Mnemari never forget; "the best thing there is" | First half `mnemari.md`; second half **deliberate mistake** |
+| Chthonari small; cannot be crept up on across a shared floor | `chthonari.md`: *"stands small"*; *"reads the structure's own resonant behavior continuously"*. The inference: **EXTENSION** |
+| Krenyi look like us; "that is exactly the trouble" | `krenyi.md`: *"the only other people… built on the human frame, and it is the frame… that makes them the strangest"* |
+| "I did not know. So I wrote to you." | **EXTENSION** (the frame) |
+
+### The Told
+
+| Claim | Support |
+| --- | --- |
+| The coming of the up-people is told to small ones | `pandoids.md`: *"A small one is told the first warm seep, the long dark, the coming of the up-people"* |
+| "told by someone who was there" | `where-the-tellings-run-out.md`: *"told… by someone who was there"* |
+| "Sit where you can hear the ground" | `pandoids.md`: *"The people hear the ground"*. The opening line: **EXTENSION** |
+| The light swung; three; small; loud; lights that moved; humming stone asleep | `where-the-tellings-run-out.md`: *"The light came down the long passage. It swung."*; *"Then the loud. Then three of them, small… with lights that moved and a humming stone they left asleep on the floor"* |
+| They could not hear the ground | `went-round.md`: *"a stranger who cannot hear the ground cannot ask"* |
+| "You could have moved every stone… and they would not have known" | **EXTENSION** from the line above |
+| Moved no stone; did not ask; stayed longer than the seep takes to tell, many times; left to them | `where-the-tellings-run-out.md`: *"longer than the first warm seep takes to tell, many times over. We left it to them. They did not ask."*; `went-round.md`: *"came below the roof and moved no stone"* |
+| Stone-First's saying, in italics, closed with "That is what was said then" | same: *"they are people who have not been told. That is a different thing from not being people."* |
+| "They came from up. Nobody below the roof knew that up had anybody in it." | **EXTENSION**. The name *up-people* is the only ground |
+| "I cannot tell you who else is there. I was not there. Nobody was." | `pandoids.md`: *"an argument nobody was there for stays unsettled"* |
+| Last line | `where-the-tellings-run-out.md`: *"A stranger is somebody who has not yet been told. Hold on to the yet."* Verbatim |
+| Nothing said of the up-people now | `the-told.md`: *"what the people say of the up-people since, the record has not been told"*. The telling is all past tense and stops before the line |
+
+### How a people treats its young (every instance)
+
+All are a teller's *I tell*, none a custom. Recorded: Ovruhn *"as we tell it to children"*; Ilveth young on one floor who ask; Chthonari young and the floor; young in an Ollune hold; a Pelagene holding a depth; Mnemari *"teaching the very young"*; Told small ones told the tellings. Added by the draft, all **EXTENSION**: that any of these young ask about other peoples; a young one at Tsittak; pupils of the Mnemari teller; that Vela's seam would be sent a letter; the reader's brother. No school, game, rite, song, family form or stage of life is invented.
