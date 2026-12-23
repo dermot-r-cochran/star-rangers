@@ -8457,3 +8457,48 @@ The light is the middle of the day in thin, dry air, with a high, very thin veil
 
 No other people. No sun, moon, planet or star in frame, no dusk, sunset or dawn colours, no deep blue sky. No tent, shelter, wall, mast, craft, rocket, frame, crate, bottle, seat, sheet, tool, instrument, vehicle or bag. No footprints, tracks, drag marks, tent marks, rings, stains, litter, holes or patches on the rock. No plants, grass, moss, trees, water or hills. No fence, wire, netting, rails, power line or flags. No military look, no text, letters, numerals, emblems or markings. Not a render, CGI, a model, a toy, a film set or a painting.
 ```
+
+### The second chapter, with the line set in by script (L to O; NOT PICKED)
+
+Gemini `gemini-3.1-flash-image`, 2K, 16:9. Verdicts: `images.md`, section 147.
+
+The plates: two takes from each of two blockouts (`lentane-finale.py -- c02-ground out.png 1` and `2`), with `src/images/chapters/s21e01c01.jpg` second, for the rock. Both takes from blockout 1 were used; of blockout 2's, one came back broken in half and one has the figure too large.
+
+```
+Make the first attached picture, a plain grey blockout, into a real photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed. Keep its camera, its horizon and its one person at exactly their place, size and proportion: the person is as small in the picture as in the blockout, and the left two thirds of the picture hold nothing but bare rock, the thin dark line along the horizon, and sky. Add nothing. The thin lines on the ground of the blockout only stand for cracks in rock: do not copy them.
+
+The second attached picture is a real photograph of the same place at another time of day. Take from it only the surface of the rock and the quality of a real photograph: pale grey rock in broad, low, worn slabs with shallow cracks, dry and clean, with its fine natural detail. Take nothing else from it: not its person, its load, its light or its composition.
+
+What is happening: a camp stood on this ground for weeks and was carried away this morning. The survey lead walks over the place alone, and there is nothing to see: nothing was left. The person is in the middle of an easy, slow, short step, going away from us and a little to the left, seen from behind and a little from the side, so that no face is seen. The head is up and level, the back straight, the eyes on the ground far ahead: unhurried, attentive and at ease, finishing ordinary work with care. Not bowed, not sad, no salute. One person in middle age, slim and healthy, of ordinary height, with short, straight, black, plainly cut hair, in a well-kept, plain, grey-green field coverall gathered at the waist, with one slim, flat, matte grey pack no thicker than a book between the shoulder blades, one soft, matte grey half mask over nose and mouth held by one plain narrow grey band round the back of the head, and plain dark boots flat on the rock. Both hands are empty and bare and hang loosely.
+
+The ground: a wide, bare, level plain of open pale grey rock running away for kilometres, quite empty. Along the horizon lies one low, thin, even, dark line, the edge of a stand of very tall stems more than three kilometres off, exactly as thin and as level as in the blockout, a little pale and blue with distance, with no tree, trunk or treetop to be made out in it.
+
+The light is the middle of the day: the sun is very high, out of frame, behind us and to the right, through a very thin even veil of high cloud. Cool, clear, neutral white daylight, a pale blue-white sky, slightly bluer toward the top and just as cool at the horizon. The person's shadow is short and soft and lies close at the feet, a little to the left. The rock is a light neutral grey. Natural, restrained full colour, normal exposure. A natural lens at standing eye height, everything in focus from the nearest rock to the horizon, no blur in the distance, fine grain, small irregularities everywhere: a real photograph.
+
+Nobody else and no creature. No pole, post, stick, stake, fence, cord, wire, rope, loose stone, boulder, marker or mast anywhere. No sun, moon, planet or star in frame, no dusk, sunset or dawn colours, no yellow, pink or orange in the sky. No tent, shelter, wall, craft, crate, bottle, seat, sheet, tool, instrument, vehicle or bag. No footprints, tracks, drag marks, tent marks, rings, stains, litter, holes or patches on the rock. No plants, grass, moss, trees, water or hills. No military look, no text, letters, numerals, emblems or markings. Not a render, CGI, a model, a toy, a film set or a painting.
+```
+
+The plates cleared of the person, from each used take (plates 1 and 2):
+
+```
+Edit this photograph. Take the person away completely, together with their long shadow on the ground. Where they stood there is only more of the same bare pale grey rock with its shallow cracks, continuing what is on either side, the same thin dark line of the distant stand along the horizon, unbroken and level, and the same sky. Change nothing else at all: keep the camera, the framing, the horizon, every crack in the rock, the light, the colours, the sharpness and the grain exactly as they are. Nobody and nothing stands or lies on the rock. A real photograph.
+```
+
+A third prompt, to put the figure on flat grey for a cleaner cut-out, was ignored by the generator and not used.
+
+The line, three renders, all with `dist=44 hor=625 saz=-135 sel=62 y0=440 y1=840 samples=64`:
+
+```
+lentane-camp-line.py -- L25.png off=-25 face=52  px=1230 x0=0    x1=1450
+lentane-camp-line.py -- L30.png off=-30 face=52  px=1180 x0=0    x1=1400
+lentane-camp-line.py -- R25.png off=25  face=-52 px=1520 x0=1300 x1=2752
+```
+
+The four, by `lentane-camp-set.py <plate> <take 1> <plate 1> <line> <out>`, all with `box=1860,520,2120,1200`:
+
+```
+L  plate 1, L25  off=25 px=1230 nx=2230
+M  plate 2, L25  off=25 px=1230 nx=2270 n=13.5 cool=.5
+N  plate 1, R25  off=25 px=1520 nx=500  n=14 flip=1 mirror=1
+O  plate 2, L30  off=30 px=1180 nx=2130 n=15 cool=.5
+```

@@ -17574,3 +17574,33 @@ Dermot, 22 December 2026, verbatim: *"Make the survey plate"*, to *"Shall I make
 **None is recommended.** The next attempt, if one is wanted, should not ask the generator for the line. It would take the rock and the figure from a take of this kind with no poles in it, and set the line and the two small shapes in at true size by script, from the blockout, as the line in *Lentane* was (section 145; that would make it `composite-ai`).
 
 **Proposed alt for that picture, if it is made:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Some way beyond, a thin pole stands with three cords to three stones, the last of a line that runs away toward a low dark band on the horizon. On it and on the pole behind it are two small dark shapes.*
+
+**The same moment with the line set in by script: L to O (23 December 2026; one round of four; none passes, NOT PICKED).**
+
+Made at Dermot's *"Yes, do both"* to picture A and up to four versions *"with the line drawn in by script"*. The generator made only the empty rock, the far band, the sky and Nakagawa. `scripts/blockouts/lentane-camp-line.py` renders the poles, cords, stones and the two of the stand's people; `scripts/lentane-camp-set.py` sets that and the figure into the plate. Prompts and commands: `image-prompts.md`, the same date.
+
+**Scale, which failed H to K, is now right** (figures from the finished frames and the script; camera height 1.62 m, focal length 3,240 px at 2,752 px wide):
+
+| | plate | the line runs | Nakagawa | last pole | between them |
+|---|---|---|---|---|---|
+| **L** | 1 | left, 25 degrees off end-on | 380 px at 14.5 m, 1.70 m | 244 px at 44 m, 3.31 m | 30.1 m |
+| **M** | 2 | left, 25 degrees | 408 px at 13.5 m | 244 px at 44 m | 31.0 m |
+| **N** | 1 | right, 25 degrees | 393 px at 14.0 m | 244 px at 44 m | 30.5 m |
+| **O** | 2 | left, 30 degrees | 367 px at 15.0 m | 244 px at 44 m | 29.6 m |
+
+The poles are 3 m apart and 0.10 m thick; the cord is at about 1.8 m; the bodies are at 2.06 m and 2.14 m, level to within four degrees. Each reaches about 85 px, a little over a metre, to the side of its pole.
+
+| | first rung failed | other flaws |
+|---|---|---|
+| **L** | rung 1: at 300 px the two are dark tangles, or birds, on a row of posts; at full size each is a headless person holding themselves out level from a pole by both arms (rung 2) | the front of the second body touches the last pole, so the two run together; the line reads as fence posts |
+| **M** | rung 1, the same | the same, on the harsher plate |
+| **N** | rung 1, the same; the digits of the upper limb show past the pole and read as a gloved hand | the figure is L's, turned round, so its light comes from the other side; the line crosses the right half |
+| **O** | rung 1, the same, though the two are clear of each other and are the most level | the widest line, and the plainest row of fence posts |
+
+Flaws in all four: Nakagawa is one cut-out used four times, and at 200 per cent the edge of the sleeve and the knee is a little ragged; the ground is a fresh rendering of the ground in S21E01C01, crack for crack, which is right for the place but close to a filed picture; the far band was paled by script, for the distance and so that the bodies would show against it.
+
+**Why it fails, and why another angle would not mend it.** At thirty metres the body is some 85 px long. The turn round the pole, which is what tells it from an animal or a person, is about 25 px, and the two limbs reaching to the pole are longer and plainer than it is. What is left is a trunk and two arms. Seen dead along the line the bodies come toward us and are knobs again. Raising the hold to 2.6 m set them against the sky and read better, but it breaks the record's height of about 2 m (`contact-design.md`, section 6), and it was not kept.
+
+**None is recommended, and this was the last attempt agreed.** The chapter stands without a picture of this moment.
+
+**Alt for the picture, had one passed:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Thirty metres beyond, a thin pole stands with three cords to three stones, the last of a long line that runs away toward a low, pale band on the horizon. On it and on the pole behind it are two small dark shapes, held out level toward the open ground.*
