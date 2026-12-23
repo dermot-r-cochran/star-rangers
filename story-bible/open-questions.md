@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## Season 23, *The Humans File*: the regrading, drafted — `intake-2026-12-23-s23-the-humans-file.md`, 23 December 2026 — DRAFTED by Fable at his ruling; OPEN, five choices for him
+## Season 23, *The Humans File*: the regrading, drafted — `intake-2026-12-23-s23-the-humans-file.md`, 23 December 2026 — RULED 23 December 2026, *"Publish as recommended"*; published; one question reopened
+
+**RULED 23 December 2026** (`origin: accepted`). Given the four chapters in full and asked *"Once you've read them, shall I publish the four chapters with all five choices as recommended?"*, he answered, verbatim: *"Publish as recommended"*. All five below are (a). **Open again, and not answered:** whether the Cerebraun now join *What Do They Tell Their Children About Us?*, which he ruled would wait until this story was written. Still owed: four chapter pictures and Merovai's portrait.
 
 His words: *"Yes, all as recommended"* (23 December 2026, `origin: accepted`), on the treatment; and two directions of the same day (`origin: his`): *"The present day humans still eat meat but are less violent in general"* and *"So they almost view the humans as dangerous aliens at first"*. Four chapters, S23E01C01 to C04, a character page for the classifier, and a thread, as a draft pull request. Nothing is canon until he says so.
 

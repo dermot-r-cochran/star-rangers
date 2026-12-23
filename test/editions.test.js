@@ -409,7 +409,7 @@ test("dark-register is an ungated general-tier thread: the general and contempla
 test("hegemony-side is an ungated general-tier thread: the general and contemplative tiers carry it, the rungs below do not", () => {
   // Dermot, 2026-12-23 ("Yes, all as recommended" on the Cerebraun viewpoint
   // treatment): the regrading as a short season of its own, Season 23. The
-  // thread itself is a choice of the draft, not yet ruled
+  // thread of its own by his "Publish as recommended" of the same day
   // (story-bible/intake-2026-12-23-s23-the-humans-file.md, choice 2).
   const { STORYLINE_THREADS } = require("../lib/storyline-threads");
   const thread = STORYLINE_THREADS.find((t) => t.id === "hegemony-side");

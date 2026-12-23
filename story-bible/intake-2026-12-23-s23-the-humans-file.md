@@ -1,6 +1,6 @@
 # Intake, 23 December 2026: Season 23, *The Humans File* (the regrading), drafted for him
 
-**Status: DRAFT, waiting for Dermot.** Four chapters, S23E01C01 to C04, one character page, one thread and the season's registration. Nothing here is merged. The chapters are in `src/seasons/s23/e01/` so that the build and the checks run on them; they are not canon until he says so.
+**Status: RULED and published, 23 December 2026** (`origin: accepted`). He was given all four chapters in full and asked *"Once you've read them, shall I publish the four chapters with all five choices as recommended?"*. His answer, verbatim: *"Publish as recommended"*. So ruled, (a) on each of the five choices below: the classifier is **Merovai**; the thread is its own, ***The Hegemony's Side***; the titles stand as drafted; **Tamura does not name the Coherence Wars**; and **no sentence on meat is added to the published account**. Also offered and not taken: Oduvane and Thuvain, a late season of `tissadelle-arc`, other titles, Tamura naming the wars once, and a sentence in `cerebraun.md`. He was told what publishing settles: Halyx's human weight and air and its mess; Sohrel's limb on the door and the roll never set beside the reading; the grade noted and the file unchanged. He was also told that the season's events would be added to the pages for Sohrel, Tavesh, Tamura, Vaurel and Halyx, with no pictures for now. The chapters are canon as published. The sections below are kept as drafted, as the record of what was offered.
 
 ## His words
 
@@ -76,8 +76,8 @@ Nothing in Season 3 is edited, and its dates and close stand. The season sits af
 ## Owed, and not done here
 
 - **Pictures.** Four chapter pictures (S23E01C01 to C04) and a portrait of Merovai, by `nonhumanoid-portrait-prompt`; until then the character page carries the Archive's card for the Hegemony, as Essaran's does. No prompt has been written.
-- **Known History lines** on `sohrel.md`, `tavesh.md`, `signe-tamura.md` and `vaurel.md`, and a paragraph on `halyx-relay-station.md`, once the chapters are his.
-- **The children's page.** His ruling keeps the Cerebraun out of *What Do They Tell Their Children About Us?* until this story is written. It is now drafted, so the question is open again and is not answered here.
+- **Known History lines**: done with the publication, on `sohrel.md`, `tavesh.md`, `signe-tamura.md` and `vaurel.md`, with a section on `halyx-relay-station.md`.
+- **The children's page.** His ruling keeps the Cerebraun out of *What Do They Tell Their Children About Us?* until this story is written. It is now written and published, so the question is open again and is not answered here.
 - **`narrative-gaps-checklist.md`** and the season tables, when the season lands.
 
 ## Not checked
