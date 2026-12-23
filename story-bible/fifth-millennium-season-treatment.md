@@ -12,13 +12,12 @@
 
 ## Where the record stands
 
-- **The cycle.** About 4275 UCSD, in the first membrane, 1,449 years after the record's present. It *"keeps its own record, through an institution of its own time"*, with the Survey Archive of 2826 as *"its distant past"* (`intake-2026-12-11-new-metacycle-4275.md`, rulings 1 and 2). That record changed hands *"by succession, with no break and no date"* (`design-2026-12-14-timeline-2900-to-4275.md`, Question 1 (a), ruled).
-- **Long lives.** Two treatments, at about 30 and about 50, and no third. In 4275 the eldest treated people have lived about 255 to 304 years, and *"nobody in 4275 can yet say how long a treated life lasts"* (`intake-2026-12-11-fifth-millennium-longevity.md`). His words on what follows: *"This enables much longer journeys of discovery even at sublight speeds"*, to systems *"not directly reachable through fold transit and not discovered through quantum space harmonics"*.
-- **The Community.** Four polities, each with voting seats on the Star Rangers' Oversight Council (`intake-2026-12-15-interstellar-alliance.md`). The Council *"may ask and the Corps must answer, but it cannot command a Ranger"* (`src/lore/the-oversight-council.md`).
-- **The peoples.** About a dozen distant regions and five new peoples are known to the Community (`intake-2026-12-15-regions-and-peoples-by-4275.md`). One is the Barsuni, ruled today in all twelve choices (`design-2026-12-23-barsuni.md`). The tessellate beings' date is *"fixed when the first season is planned"* (`intake-2026-12-14-metaphasic-energy-beings.md`, ruling 3), which is now (choice 9).
+- **The cycle.** About 4275 UCSD, in the first membrane. It *"keeps its own record, through an institution of its own time"*, with the Survey Archive of 2826 as *"its distant past"* (`intake-2026-12-11-new-metacycle-4275.md`, rulings 1 and 2). The record changed hands *"by succession, with no break and no date"* (`design-2026-12-14-timeline-2900-to-4275.md`, Question 1 (a), ruled).
+- **Long lives.** Two treatments and no third. *"Nobody in 4275 can yet say how long a treated life lasts"*. His words on what follows: *"This enables much longer journeys of discovery even at sublight speeds"* (`intake-2026-12-11-fifth-millennium-longevity.md`).
+- **The Community.** Four polities with voting seats on the Oversight Council (`intake-2026-12-15-interstellar-alliance.md`), which *"may ask and the Corps must answer, but it cannot command a Ranger"* (`src/lore/the-oversight-council.md`).
+- **The peoples.** Five new peoples are known, the Barsuni among them, ruled today in all twelve choices (`design-2026-12-23-barsuni.md`). Its choice 12 (a) holds *the mirror* and *the quiet tension* for this treatment. The tessellate beings' date is *"fixed when the first season is planned"* (`intake-2026-12-14-metaphasic-energy-beings.md`, ruling 3): choice 9.
 - **Survivors.** Toval and Syra are alive in 4275 and *"not placed in any story"*. Everyone else of 2826 is unsaid (the 4275 intake, *Ruled, 15 December 2026*).
-- **Held for this treatment.** *The mirror* and *the quiet tension* (Barsuni design, choice 12 (a)).
-- **Open, and left open.** His question, *"Is science an archetype and will all people discover it when ready?"* (`intake-2026-12-22-fifth-millennium-workings-people.md`). No option below answers it.
+- **Left open.** His question, *"Is science an archetype and will all people discover it when ready?"* (`intake-2026-12-22-fifth-millennium-workings-people.md`). No option below answers it.
 
 ## What earlier seasons already did
 
@@ -27,8 +26,8 @@
 | S11, S12, S14, S16, *Below the Roof* | Two peoples keep one line, each waiting to be asked. No word crosses. The party is lifted at the end | Turn on who asks whom, or on access. Nobody here is waiting to be let in, and speech crosses from the first page |
 | S18, *The Closing Count* | A climax in which nothing happens | End on a night kept |
 | S19, *The Long Leg* | A long hull voyage, told from aboard | Show the voyage. It is over thirteen years before Episode 1 |
-| S20, *The Return Book* | A record kept for an absent reader. A finding corrected aloud in open sitting | Rest on waiting for word from home, or end on a statement in a room. Home's word arrives in Episode 2 and settles nothing |
-| S21, *The Measure* | A first contact, a road that closes on a fixed day, a thing kept back out of courtesy, a climax that is one sentence | Show a first meeting, run to a date, or keep anything back. Nothing has a deadline. The party answers every question it is asked |
+| S20, *The Return Book* | A record kept for an absent reader. A finding corrected aloud in open sitting | Rest on waiting for word from home, or end on a statement in a room. Home's word arrives in Episode 2 and settles nothing. One echo stays, and is a cost under choice 1: an error set down in an open record |
+| S21, *The Measure* | A first contact, a road that closes on a fixed day, a thing kept back out of courtesy, a climax that is one sentence | Show a first meeting or run to a date. No fact is refused to anyone who asks. One echo stays, and is a cost under choice 1: a care that kept something out of sight |
 | The Told of Fliade (lore) | The charter's open question: *"there is no body on Fliade that can issue an invitation in any form the charter recognises"* (`src/lore/pandoids.md`) | Resolve that question. It asks it of a people who can speak, and leaves it larger |
 
 What no season has used, and this people supply: **a grammar that asks of every statement whether the speaker has tried it.**
@@ -51,7 +50,7 @@ What no season has used, and this people supply: **a grammar that asks of every 
 - **It shows 4275 through work.** One camp holds a human of 270, one of 160, one of 34 born on the voyage, and a Krenyi. The Community appears as a document that took four years to arrive.
 - **It carries both held themes without a lecture.** The mirror is a human stopping on a climb by a table she cannot derive. The tension is a question nobody at home can answer for the party.
 - **It rests on his own accepted idea,** that an Adept is known by *"an honest record of failures"*.
-- **It is not Season 21.** There is no first meeting, no deadline and nothing withheld.
+- **It is not Season 21's shape.** There is no first meeting and no deadline. Two echoes of earlier seasons remain, and choice 1 (a) names them as costs.
 - **It moves nothing on the *Never without Dermot* list** (checked below).
 
 **Why not B.** It shows the most of 4275 and holds the least. Seven settings are seven sets of design, and a keeper on a circuit is a guide, which is exposition with a name. An episode must also stand as a story, and a tour does not help it. It is the main alternative, and choice 1 (b).
@@ -82,15 +81,15 @@ In Episode 4 the party's own recipe fails, in a small way, on its eldest member.
 
 **The mirror, as scenes.** The eldest climbs out of the cloud and stops at fixed heights for fixed times, by a table that came with the vessel. Nobody in the camp could derive it. Carriers on the same wall stop at fixed terraces for the length of fixed verses. The season never says whether the carriers' stops do anything for their bodies. The second instance is the long life itself: two treatments, never a third, and no one yet knows how long it lasts. In the Barsuni frame it is a working still being tried, by everyone, with nothing yet in the bank. The eldest is one of the first to try it. The season says only what his rulings say. It gives the treatment no mechanism and does not say how a third came to be known as dangerous. Both stay undesigned, as ruled, and no character aboard can supply either.
 
-**The quiet tension, as scenes.** In Episode 2 the Oversight Council's reply arrives. The party asked in 4266 what it may say to a people who cannot know what they would be agreeing to. The reply is four years old and answers a question nine years old. Under choice 5 (a) it asks and does not command. It restates that the Rangers *"enter a world by invitation"* and says that from four light-years it cannot tell what an invitation is in this people's form. The decision stays with *"whoever is closest to the boundary"* (`src/lore/star-rangers-decision-and-communication.md`). After that the question never leaves the camp. The physician knows why a boiling working fails up the wall. Nobody asks her why. They ask where things have failed. She can answer that in full without telling anyone why anything works, and she finds that harder than she expected.
+**The quiet tension, as scenes.** In Episode 2 the Oversight Council's reply arrives. The party asked in 4266 what it may say to a people who cannot know what they would be agreeing to. The reply is four years old and answers a question nine years old. Under choice 3 (a) it asks and does not command. It restates that the Rangers *"enter a world by invitation"* and says that from four light-years it cannot tell what an invitation is in this people's form. The decision stays with *"whoever is closest to the boundary"* (`src/lore/star-rangers-decision-and-communication.md`). After that the question never leaves the camp. The physician knows why a boiling working fails up the wall. Nobody asks her why. They ask where things have failed. She can answer that in full without telling anyone why anything works, and she finds that harder than she expected.
 
 **No working is explained to the reader as a solved puzzle.** Where a visitor holds a cause, it is given in that visitor's head as what she was taught, at the grade she can support. The design's own caution applies: its heat figures are *"an analogy and not a finding"*, because *"the basin world's rot is its own"* (design, 1.6).
 
-**The Barsuni are not teachers.** Their workings carry dead steps and some are wrong (design, section 12). Episode 5 shows a carrier's own failure fired. The visitors' knowledge of causes is real and stays real. Keeping corrections on file is the visitors' own oldest practice: the Archive of 2826 undertook to keep *"the migration on record rather than correcting the past silently"* (`src/lore/the-archive.md`). What the party had not seen is that its conduct on this world showed none of it.
+**The Barsuni are not teachers.** Their workings carry dead steps and some are wrong (design, section 12), and Episode 5 shows a carrier's own failure fired. Keeping corrections on file is also the visitors' own oldest practice: the Archive of 2826 undertook to keep *"the migration on record rather than correcting the past silently"* (`src/lore/the-archive.md`). The party had not seen that its conduct on this world showed none of it.
 
 ## Whose record this is
 
-The season is a file of the second cycle's own record, kept on the spot by a keeper who came with the vessel. Under choice 2 (a) the institution is **the Keeping**: an office and not a house. Keepers are admitted by other keepers. A keeper goes where the work goes, enters each account under a name and at a grade, and keeps every correction beside what it corrects. No seat, founder or founding year is given, because the ruled succession has none. It cites the Survey Archive of 2826 as a later author cites an earlier one. No first-cycle page learns of it.
+The season is a file of the second cycle's own record, kept on the spot by a keeper who came with the vessel. Under choice 4 (a) the institution is **the Keeping**: an office and not a house. Keepers are admitted by other keepers. A keeper goes where the work goes, enters each account under a name and at a grade, and keeps every correction beside what it corrects. No seat, founder or founding year is given, because the ruled succession has none. It cites the Survey Archive of 2826 as a later author cites an earlier one. No first-cycle page learns of it.
 
 The name comes from the ruled design's own sentence, where what is unbroken is *"the keeping, not the keeper"*. *The Keeping* was searched in `src/`, `story-bible/` and `lib/` on 23 December 2026 and is not in use. *Keeper* is an ordinary first-cycle word (the keeper of a vigil in Season 18, the keeper of the Ambrey in Season 20), which suits a line of succession.
 
@@ -106,7 +105,7 @@ No personal name is coined. How names sound after 1,449 years is language design
 
 | Who | What | Viewpoint |
 |---|---|---|
-| **The eldest** | Human, 270, born 4005. She does most of the party's work at the terrace. Her body is about 95, and she is capable and unhurried | E01, E04, E06, E07 |
+| **The eldest** | Human, 270, born 4005. She does most of the party's work at the terrace. Her body is about 95, and she is capable and unhurried | E01, E03, E04, E06, E07 |
 | **The physician** | Human, 160. She keeps the table and built the warm room. The season's mistake is hers | E03, E04, E05, E07 |
 | **The keeper** | Human, 34, born on the voyage. She has never seen the Community. She keeps the file | E01, E02, E05, E06, E07 |
 | **The master** | Krenyi, age not given, born after 2826 (choice 8). Master of the vessel, and on the ground by turn | E02 |
@@ -123,7 +122,7 @@ Seven episodes and no Episode 0. One chapter each, and the finale has two. Every
 | Ep. | The way in | What happens | What it touches | How it closes |
 |---|---|---|---|---|
 | **E01** *Stops* | **A watcher.** A carrier rests on the terrace and watches a visitor climb, stop, do nothing for a fixed time, and climb again | The carrier knows a working when they see one, and asks the keeper where it has failed. The keeper answers truthfully that in thirteen years it has not | The mirror. The reader sees the stops as a recipe before anyone says so | The carrier carries the answer down as *received*. The camp log is read in: thirteen years, no incident. *POVs:* the carrier, the keeper, the eldest |
-| **E02** *What Was Asked* | **A document.** The Council's reply, received by light | The reply is addressed to a party that had met two carriers once. It asks and commands nothing. The master and the keeper read it differently and neither is wrong | The Community, seen as a letter. Who at home can agree: nobody | The keeper enters it at its grade. The party's rule stands. *POVs:* the master, the keeper |
+| **E02** *The Reply* | **A document.** The Council's reply, received by light | The reply is addressed to a party that had met two carriers once. It asks and commands nothing. The master and the keeper read it differently and neither is wrong | The Community, seen as a letter. Who at home can agree: nobody | The keeper enters it at its grade. The party's rule stands. *POVs:* the master, the keeper |
 | **E03** *The Warm Room* | **A place.** A room at the terrace, built nine years ago for worn carriers: floor pressure, floor heat, wet air, and cleaned of every trace | No carrier has ever gone in. The second carrier tastes the door, finds no maker on it, and stays outside. The physician takes that for wariness | A thing *"with no taste of a maker on it"* (design, section 4). Twice the room failed and she mended it unseen | She rinses the door in rain, which she has learned is how one gives to a stranger. Nobody goes in. *POVs:* the physician, the eldest |
 | **E04** *Here, Then* | **At work.** The physician at her bench with the table, the morning after | The eldest woke with pain in a shoulder after a long stay at the terrace. A day under pressure mends it. The physician works out why and cannot finish: no table was ever made for a body of these years, because there has never been one | The long life as a working still being tried | The first carrier asks after her and is told in the second form: *it failed, for her, here, then.* By that grammar the speaker owes a tally. *POVs:* the physician, the eldest, the carrier |
 | **E05** *Pressed* | **A custom.** The dry season. The carrier presses a tally of a failure of their own, to show the marks | The carrier may not press hers for her, and away from home water will say nothing in the first form. The physician presses the table's failure. The first firing fails at this height, and she presses that as well. She adds the room's two failures | Honesty as a thing a stranger can test. The clay does not do it for her | The eldest is handed her half. A row of four stands in the open beside the warm room. *POVs:* the physician, the carrier, the keeper |
@@ -156,7 +155,7 @@ No character says any of this. The reader is given the three forms early and lef
 - **Quiet intensity and a clean close.** Nothing is planted for a second season.
 - **A hero drops the bag.** The physician trusted a table she had received, and mended in silence. She works out both on the page.
 - **Nothing preys or infects across biospheres.** No one treats anyone of the other people, and nothing is eaten across the line.
-- **No faster-than-light message.** News crosses the four light-years by light, in four years, and beyond the relay by hull (choice 3).
+- **No faster-than-light message.** News crosses the four light-years by light, in four years, and beyond the relay by hull (choice 2).
 - **The record asserts no magic, and prints no word of their speech.** The three forms are shown by a rendering convention, which is owed.
 - **The uniform.** The party is in uniform under its masks whenever it acts for the Corps.
 
@@ -180,36 +179,35 @@ No character says any of this. The reader is given the three forms early and lef
 - Treat the Barsuni as wise, simple, peaceful or backward, or as of one temperament. No robe, staff, pot lit from below or book of spells (design, section 12).
 - Make the bank a pillory. The short bank is what is distrusted, and the page must show that (design, 7.1).
 - Say how the treatment works, how a third became known to be dangerous, or how long a treated life lasts.
-- Let the Council command, or let its letter settle anything.
-- Kill the eldest, or frame her age as decline.
-- Name the theme, or let anyone explain the three forms.
+- Frame the eldest's age as decline.
+- Let anyone explain the three forms.
 - End on an invitation, a descent or a promise.
 
 ## Choices that are his
 
-Each has a recommendation, (a) unless said, with its basis and its cost. **Choices 1, 3 and 5 decide the rest.** Each is `origin: recommendation`.
+Each has a recommendation, (a) unless said, with its basis and its cost. **Choices 1, 2 and 3 decide the rest, and come first.** Each is `origin: recommendation`.
 
 1. **The premise, and the Barsuni's place in it.** *Decides the rest.*
-   (a) **Recommended.** *A Half Abroad*: the Barsuni are the subject, thirteen years after they were found. *Basis:* *Why A*, above. *Cost:* the Community is seen only as a letter, and the other three new peoples and the tessellate beings are not seen at all.
+   (a) **Recommended.** *A Half Abroad*: the Barsuni are the subject, thirteen years after they were found. *Basis:* *Why A*, above. *Costs:* the Community is seen only as a letter, and the other three new peoples and the tessellate beings are not seen at all. Two echoes. The party's habit of mending unseen is near Season 21's courtesy that kept a day back; what keeps it apart is that the party refuses no fact to anyone who asks, and what it kept out of sight was its own mending and nothing the other people were waiting on. A failure set in an open row, and someone coming to consult it, is near Season 20's correction in the Return Book; what keeps it apart is that nobody here misjudged anyone, and the row is a second people's instrument which the party has to learn.
    (b) Seven postings: the Barsuni are one episode in a tour of 4275. It shows the most and holds the least.
    (c) The boxes opened: New Cotswolds joins, and the Barsuni are held for a later season.
    (d) Another direction of his.
-2. **The record's institution.**
-   (a) **Recommended.** *The Keeping*, an office carried by keepers, with no seat, founder or year. *Basis:* the ruled succession *"with no break and no date"*. *Cost:* one new name, chosen and not ruled.
-   (b) A chartered house with a seat and a founding year. The timeline design deferred this to a first season *"if he wants it"*. It needs a founder and a reason.
-   (c) No name this season: *the record* and *a keeper* only. It is the cheapest, and it leaves the cycle's own institution without a face.
-3. **How the world is reached, and how news crosses.** *Decides the rest.*
+2. **How the world is reached, and how news crosses.** *Decides the rest.*
    (a) **Recommended.** By a sublight voyage from the last star a fold reaches, four light-years in ninety years on the drive figures the record already publishes. News crosses that gap by light, in four years. *Basis:* his words on what the long life is for; `src/lore/the-fusion-ceiling.md`. *Cost:* it needs the record's *"no faster than a hull"* read as a statement about the two faster-than-light channels, which nothing yet says (*Clashes found*).
    (b) The same voyage, with news by hull only. The party then arrived in about 4180 and sent a hull home that arrived in about 4270, so it has been on the ground some ninety-five years and has had no word from home. Episode 2 loses its letter, and the camp has grandchildren, which is a heavier presence on a people's world.
    (c) By a fold route found late. Then the Council is weeks away and can simply be asked, and the route would be *The Measure*'s road again.
-4. **Where in the contact the season stands.**
-   (a) **Recommended.** 4275 to 4276, thirteen years after arrival and nine after the first carrier. *Basis:* no first meeting to repeat Season 21, and enough years for some shared speech. *Cost:* the first meeting is never shown.
-   (b) The arrival and the first meeting, 4262 to 4266.
-   (c) Decades in, with the party's first members gone home.
-5. **Whether anyone may tell the Barsuni why a working works, and who can agree to it.** *Decides the rest.*
+3. **Whether anyone may tell the Barsuni why a working works, and who can agree to it.** *Decides the rest.*
    (a) **Recommended.** In this season nobody tells, and nobody rules. The Council hands the question back to those nearest. The party answers what it is asked, which is where its own practice has failed. No Barsuni asks for a reason, and the question ends open. *Basis:* an open question may end an arc if it is *"larger and better lit"*; the design's trap, that a visitor who explains has spent what the season is about. *Cost:* a reader may want the scene the season withholds.
    (b) A Barsuni's own asking is the agreement. One reason is given in Episode 7 and taken in the *received* form. It sets a precedent for every later contact.
    (c) Nobody ever may: a standing rule of the Community, which the season keeps. It is the nearest to the directive the record keeps out.
+4. **The record's institution.**
+   (a) **Recommended.** *The Keeping*, an office carried by keepers, with no seat, founder or year. *Basis:* the ruled succession *"with no break and no date"*. *Cost:* one new name, chosen and not ruled.
+   (b) A chartered house with a seat and a founding year. The timeline design deferred this to a first season *"if he wants it"*. It needs a founder and a reason.
+   (c) No name this season: *the record* and *a keeper* only. It is the cheapest, and it leaves the cycle's own institution without a face.
+5. **Where in the contact the season stands.**
+   (a) **Recommended.** 4275 to 4276, thirteen years after arrival and nine after the first carrier. *Basis:* no first meeting to repeat Season 21, and enough years for some shared speech. *Cost:* the first meeting is never shown.
+   (b) The arrival and the first meeting, 4262 to 4266.
+   (c) Decades in, with the party's first members gone home.
 6. **A Barsuni viewpoint.**
    (a) **Recommended.** One, the first carrier's. *Basis:* the mirror needs someone to watch the visitors, and a people seen only from outside becomes a people studied. *Cost:* it needs a name and a pronoun, both his by the design. Fable designs the form of a name before Episode 1 and puts it to him with that draft. *They* stands meanwhile (design, choice 11).
    (b) None. The Barsuni are seen from outside throughout.
@@ -222,10 +220,10 @@ Each has a recommendation, (a) unless said, with its basis and its cost. **Choic
    (a) **Recommended.** None appears. The master is a Krenyi born after 2826. *Basis:* the cycle's first season should stand without the first cycle, and a survivor is a card played once. *Cost:* the plainest link between the cycles goes unused.
    (b) Toval is the master: alive and placed. His page gives him centuries in which to become precise. It binds every first-cycle season still to be written.
    (c) Syra, at the edge of one episode. The larger cost of the two.
-9. **The tessellate beings' date.** Ruling 3 fixes it now.
-   (a) **Recommended.** They had not arrived by 4271, the year the last word the party holds left the relay. Their arrival is a later season's own story. *Basis:* one new people a season. *Cost:* it rules out a thread that opens on a Community which has already met them.
-   (b) They arrived before 4172, and the party left a Community that knew them.
-   (c) Still open. The season says nothing, which four light-years allow. This is the main alternative, and it keeps his *"Keep it open"* of 15 December whole.
+9. **The tessellate beings' date.** Ruling 3 says it is fixed when the first season is planned, so it is put to him now.
+   (a) **Recommended.** Still open. The season says nothing of them, which four light-years allow, and nothing in the plan needs a date. *Basis:* his *"Keep it open"* of 15 December 2026. *Cost:* the date is put off a second time.
+   (b) They had not arrived by 4271, the year the last word the party holds left the relay, and their arrival is a later season's own story. It rules out a thread that opens on a Community which has already met them.
+   (c) They arrived before 4172, and the party left a Community that knew them.
 10. **Loss.**
     (a) **Recommended.** No named loss. The eldest is alive and well at the close, and her age is pressure and not an event. No basin suffers the gas release that the design marks as his to add.
     (b) She dies after the close, noted in one line of the file.
@@ -253,7 +251,9 @@ Each is `origin: extension`.
 - **The eldest reads as healthy,** by the standing rule on age.
 - **The span is one basin year.** Timestamps give the UCSD year and the basin's season, and no local month.
 - **No Barsuni is called Adept by the narration.** It is a description others give (design, choice 7).
-- **The carriers' stops are never explained.**
+- **The carriers stop on the wall, at fixed terraces, for the length of fixed verses.** This is a new custom, added here for the mirror. The design leaves a carrier's rests undesigned, and says only that the crossing costs them. It is put as custom and never as need, so it adds nothing to the body. It is never explained.
+- **The camp's standing is a seam, and is left one.** The Rangers *"enter a world by invitation"*, and the camp has stood on the plains for thirteen years without one. The precedent is the Fliade survey, whose surface party stood five years on a world with *"no body"* that could invite it (`src/lore/pandoids.md`). The camp is a survey post on ground the people do not use, it is not a settlement, and it would go if a carrier asked. The season does not call that enough.
+- **The vessel is one crew, and not an ark.** Everyone who set out expected to arrive, which no ark's founders did. Those who left under about 120 can be home inside the lives his numbers allow: the physician would be 251 at the relay, with a body of about 90. The eldest chose a passage one way. A child born on the voyage is the one thing an ark also had, and it is flagged for him.
 - **No personal name is coined here.**
 - **No focus line is proposed.** It comes with Episode 1.
 
@@ -263,7 +263,7 @@ Each is `origin: extension`.
 
 1. The vessel: a one-crew sublight hull, its drive, its drum, and how it gets home (`starship-design.md`).
 2. The camp, the terrace, the warm room and the pressure shelter (`contact-design.md`, section 7).
-3. The Keeping, if 2 (a): how a keeper is admitted, and what a page of 4275 looks like.
+3. The Keeping, if 4 (a): how a keeper is admitted, and what a page of 4275 looks like.
 4. The party: its offices in 4275, and its people's names. How speech and names changed in 1,449 years is the seam the timeline design left (`language-design.md`).
 5. The two carriers and the one from the floor: the form of a name, how each is told apart, and how a carrier is wrapped for the cold, which the design leaves open.
 6. How the three forms of a statement are rendered in the house's English.
@@ -282,10 +282,10 @@ Each is `origin: extension`.
 ## Figures, with their working (unchecked)
 
 - **The drive.** `src/lore/the-fusion-ceiling.md` gives the generation arks an exhaust of about a thirtieth of light speed, a cruise of about a twentieth, ten years to reach it and ten to brake, *"some nineteen parts fuel to one part ship"*, and *"four light-years took about ninety years"*. Check: e^(0.1 ÷ 0.0333) = e³ = 20.1, which is nineteen parts to one. Distance under thrust: 2 × (½ × 0.05 × 10) = 0.5 light-years. Coast: 3.5 ÷ 0.05 = 70 years. Total 10 + 70 + 10 = 90 years.
-- **The dates.** Arrival 4262. Departure 4262 − 90 = 4172, which is after 4021, the earliest second stage. The first carrier, 4266. The report of that meeting reaches the relay in 4266 + 4 = 4270. The Council's reply leaves the relay in 4271 and arrives in 4271 + 4 = 4275. Years on the ground: 4275 − 4262 = 13. Years since the carriers: 4275 − 4266 = 9.
+- **The dates.** Arrival 4262. Departure 4262 − 90 = 4172, which is after 4021, the earliest second stage. The first carrier, 4266. The report of that meeting reaches the relay in 4266 + 4 = 4270. The Council's reply leaves the relay in 4271 and arrives in 4271 + 4 = 4275. That assumes the relay, the Council and the relay again inside a year: a corridor moves a vessel *"on the order of a light-year a day"* (`src/lore/civilisation-comparison.md`), and where the relay lies is not designed. Years on the ground: 4275 − 4262 = 13. Years since the carriers: 4275 − 4266 = 9.
 - **Known to the Community by 4275.** The first report left in 4262 and reached the relay in 4266.
 - **Ages**, by the rule that a treated body is 40 + (years lived − 50) ÷ 4. The eldest: born 4005, first stage 4035 (inside 4001 to about 4050), 270 in 4275, body 40 + 220 ÷ 4 = 95; 167 at departure, body 69; 257 at arrival, body 92. The physician: born 4115, 160 in 4275, body 40 + 110 ÷ 4 = 67.5; 57 at departure. The keeper: born aboard in 4241, 34 in 4275, 21 at arrival, first stage 4271, body 30 + 4 ÷ 2 = 32.
-- **The return.** Leaving in 4276, home at the relay in 4366. The eldest would be 361, with a body of about 118. She did not come expecting to go back. The record's own bearings stop at about 330 years lived.
+- **The return.** Leaving in 4276, home at the relay in 4366. The physician would be 4366 − 4115 = 251, body 40 + 201 ÷ 4 = 90. The eldest would be 361, with a body of about 118. She did not come expecting to go back. The record's own bearings stop at about 330 years lived.
 - **The vessel's clock.** At a twentieth of light speed a clock loses about v² ÷ 2c² = 0.00125 of the time. Over 70 years of coast that is 0.0875 years, about 32 days, and a few days more under thrust. The vessel's count and the relay's differ by about five weeks.
 - **The basin year.** 519.5 Earth days ÷ 365.25 = 1.42 years (design, 10.1). A season that opens early in 4275 closes in mid-4276.
 - **The climb.** Cloud belt 2.19 bar, upper wall 1.79, plains 1.46, shelter 1.00 (design, 1.2). The steps are 2.19 ÷ 1.79 = 1.22, 1.79 ÷ 1.46 = 1.23 and 1.46 ÷ 1.00 = 1.46. Straight from the cloud belt to one bar is 2.19, past the old halving rule the design cites. Nitrogen at the cloud belt: 0.775 × 2.19 = 1.70 bar.
@@ -294,7 +294,7 @@ Each is `origin: extension`.
 ## Clashes found in the record
 
 1. **The speed of a sublight voyage.** The longevity intake and the regions intake use a tenth of light speed as a bearing (*"This is arithmetic, not a ruling on speed"*). The published fusion-ceiling page gives an ark half that, at nineteen parts fuel to one. A tenth of light speed on the same exhaust needs e⁶, about four hundred to one. This treatment uses the published figures. At those figures a 150-year voyage out and back reaches about 3.25 light-years, not 7.5 (75 years one way: 0.5 light-years under thrust, and 55 years of coast at 0.05). The vessel sheet must settle it, and the dates above move with the answer.
-2. **Light against a hull.** The record says *"no channel carries information faster than a hull"* (`src/story-engine/what-the-record-refuses.md`), and the regions intake says *"news travels no faster than a ship"*. Both were written of space where a hull outruns light. Across a gap no fold reaches, a hull is slower than a lamp. The record refuses the ansible and is silent on this case. Choice 3 puts it to him.
+2. **Light against a hull.** The record says *"no channel carries information faster than a hull"* (`src/story-engine/what-the-record-refuses.md`), and the regions intake says *"news travels no faster than a ship"*. Both were written of space where a hull outruns light. Across a gap no fold reaches, a hull is slower than a lamp. The record refuses the ansible and is silent on this case. Choice 2 puts it to him.
 3. **The intake's fifth proposal assumes the Barsuni do not know other worlds exist.** The ruled design leaves that *not established*. Choice 7 puts it to him.
 4. ***Keeper*.** It is already an ordinary office word in Seasons 18 and 20. It is not a clash, and it is noted so that nobody reads those keepers as members of the Keeping.
 

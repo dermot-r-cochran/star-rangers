@@ -1075,17 +1075,17 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 His words, relayed by the coordinating session on 23 December 2026 (`origin: his`): offered a second New Cotswolds season, no new season, or this thread, he chose *"Fifth Millennium"*, then *"start the Fifth Millennium treatment now"*. The treatment weighs five premises and recommends one. A Star Rangers survey voyage has stood on the Barsuni's world for thirteen years and has known its carriers for nine, with no incident on its log. A carrier asks where the visitors' own practice has failed. The season is the year in which the party comes to have an answer on show: a row of fired tallies, begun when its own recipe fails on its eldest member. It takes up *the mirror* and *the quiet tension*, which the Barsuni design's choice 12 (a) held for it. It explains no working, and it leaves his question about science open. No chapter is drafted before he rules. No figure has been checked by Opus.
 
-**Open, his** (`origin: recommendation` on each; (a) is recommended; 1, 3 and 5 decide the rest):
+**Open, his** (`origin: recommendation` on each; (a) is recommended; 1, 2 and 3 decide the rest and come first):
 
 1. **The premise, and the Barsuni's place:** (a) *A Half Abroad*, the Barsuni as the subject, thirteen years after they were found; (b) seven postings across 4275, the Barsuni one episode; (c) New Cotswolds joins and the boxes are opened, the Barsuni held; (d) another direction.
-2. **The record's institution:** (a) *the Keeping*, an office carried by keepers, with no seat, founder or year; (b) a chartered house with a founding year; (c) unnamed this season.
-3. **The route, and how news crosses:** (a) a sublight voyage of four light-years in ninety years, with news by light in four; (b) the same voyage with news by hull only, so the party has been there about ninety-five years; (c) a fold route found late.
-4. **Where in the contact:** (a) 4275 to 4276, thirteen years after arrival; (b) the arrival and first meeting; (c) decades in.
-5. **Who may tell the Barsuni why a working works, and who can agree:** (a) in this season nobody tells and nobody rules, the Council hands the question back, and it ends open; (b) a Barsuni's own asking is the agreement, and one reason is given; (c) nobody ever may.
+2. **The route, and how news crosses:** (a) a sublight voyage of four light-years in ninety years, with news by light in four; (b) the same voyage with news by hull only, so the party has been there about ninety-five years; (c) a fold route found late.
+3. **Who may tell the Barsuni why a working works, and who can agree:** (a) in this season nobody tells and nobody rules, the Council hands the question back, and it ends open; (b) a Barsuni's own asking is the agreement, and one reason is given; (c) nobody ever may.
+4. **The record's institution:** (a) *the Keeping*, an office carried by keepers, with no seat, founder or year; (b) a chartered house with a founding year; (c) unnamed this season.
+5. **Where in the contact:** (a) 4275 to 4276, thirteen years after arrival; (b) the arrival and first meeting; (c) decades in.
 6. **A Barsuni viewpoint:** (a) one, the first carrier's, with the form of a name designed before Episode 1; (b) none; (c) two.
 7. **Whether the Barsuni know of other worlds:** (a) unsaid, with more than one view among the carriers; (b) they do not know; (c) they have long held it.
 8. **A named person of 2826:** (a) none, and the Krenyi master was born after 2826; (b) Toval, placed; (c) Syra, in one episode.
-9. **The tessellate beings' date** (ruling 3 of 14 December fixes it when the first season is planned): (a) not arrived by 4271, and their arrival a later season; (b) arrived before 4172; (c) still open.
+9. **The tessellate beings' date** (ruling 3 of 14 December fixes it when the first season is planned, so it is put now): (a) still open, since nothing in the plan needs a date; (b) not arrived by 4271, and their arrival a later season; (c) arrived before 4172.
 10. **Loss:** (a) no named loss, the eldest alive at the close; (b) she dies after it, in one line; (c) her death shown.
 11. **Made minds:** (a) the vessel has one, off the page, with nothing said of its law; (b) a character under the first cycle's Kernel; (c) none came.
 12. **The world's name:** (a) *Alvane*, chosen and not ruled; (b) none; (c) his.
