@@ -1,0 +1,3 @@
+### Added
+
+- **Pictures for two chapters of Season 23, *The Humans File*** (`src/images/chapters/s23e01c02.jpg`, `src/images/chapters/s23e01c03.jpg`, their chapters' alt text, `src/_data/provenance.json`, `story-bible/images.md` § 148, `story-bible/image-prompts.md`, three scripts in `scripts/blockouts/`; 2026-12-23, Opus; `origin: accepted`, Dermot's *"Yes, as recommended"*). *What It Has Survived* shows Signe Tamura turning her slate to Merovai, with the translating instrument redrawn so that it no longer looks like a present-day speaker. *What Would Unseat It* shows the eleven at the mess table. Both are generated, and tagged so. Merovai's portrait and the pictures for the other two chapters are being redone. No prose changes.
