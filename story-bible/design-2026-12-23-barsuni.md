@@ -1,6 +1,13 @@
 # Design: the Barsuni, from their world outward (23 December 2026)
 
-**Status. RULED by Dermot, 23 December 2026, all twelve choices as recommended**, verbatim *"All as recommended"* (`origin: accepted`): (a) in each, and Plan A for the body in choice 2. He was shown the first three choices with their options, and the twelve are listed in section 9. The options not taken stay in the file. Points marked *proposed* that no numbered choice puts are still proposals, his to amend. The image study of Plan A (Opus) is now owed, and he sees it before the body reaches any page. *As first written, before the ruling:*
+**Status. RULED by Dermot, 23 December 2026, all twelve choices as recommended**, verbatim *"All as recommended"* (`origin: accepted`): (a) in each, and Plan A for the body in choice 2. He was shown the first three choices with their options, and the twelve are listed in section 9. The options not taken stay in the file. Points marked *proposed* that no numbered choice puts are still proposals, his to amend. The image study of Plan A is done (Opus, the same day; below). *As first written, before the ruling, further down.*
+
+**Plan A image study, 23 December 2026 (Opus; two rounds, twelve takes, from a blockout, `scripts/blockouts/barsuni-a.py`).** Three views: standing, at work on a slab, and stopped at a hollow.
+
+- **The count held.** All twelve takes show four stands in a diamond and two working limbs, with no human and no ape.
+- **The elephant is the attractor.** Section 3.3 named it. Round 1 fell to it outright, and in round 2 it stayed in two of the three views. The view at the hollow is the strange one.
+- **His ruling.** Verbatim, *"Keep it, use A"* (`origin: accepted`): the body stands as designed, and the view at the hollow is its reference frame (`images.md` § 146, with its flaws and what the next prompt should do).
+- **The stairs in that frame are wrong.** They read as free-standing concrete. The people's stairs are cut into the basin walls (section 2, *What the people make*).
 
 **Status (as first written).** PROPOSED by Fable on 23 December 2026, on the *Owed (Fable)* line of the Barsuni entry in `open-questions.md` (*"body, world, ecology, mind and language"*), from `intake-2026-12-22-fifth-millennium-workings-people.md`. **Nothing here is ruled and nothing is canon.** A people's designed body is his alone (`CLAUDE.md`, *Never without Dermot*), so the body is three plans on paper, and every other point is a proposal with its choice named. There are twelve numbered choices, and the three that decide the rest come first. Story bible only: nothing under `src/` changes, no thread is registered, no page learns of this people, and no chapter prose, image prompt or image is made. **The image study is owed, by Opus, after his ruling on choice 2.** No body is fixed before it. The figures are worked in section 10 so that Opus can recheck them. Indexed in `open-questions.md`.
 
@@ -518,7 +525,7 @@ None of these is fixed here. Each is a cost he should see before ruling.
 - It does not say whether any working touches the Etheric layer.
 - It does not say whether they know of other worlds.
 - It does not place a named loss anywhere in their history.
-- It was not tested in a picture.
+- It was not tested in a picture when it was written. (Tested the same day: *Plan A image study*, at the head of the file.)
 
 ## Where this goes
 
