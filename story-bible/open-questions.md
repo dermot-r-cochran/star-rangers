@@ -1071,6 +1071,29 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*. **Closed 14 December 2026 (stale):** the hives and stand were edited and the image_alt changed in #2799 (13 December 2026).
 
+## The Fifth Millennium, its first season: *A Half Abroad* (proposed Season 22) — `fifth-millennium-season-treatment.md`, 23 December 2026 — TREATED by Fable at his *"start the Fifth Millennium treatment now"*; RULED 23 December 2026, all fourteen as recommended (*"All as recommended"*, `origin: accepted`); nothing drafted, nothing registered
+
+His words, relayed by the coordinating session on 23 December 2026 (`origin: his`): offered a second New Cotswolds season, no new season, or this thread, he chose *"Fifth Millennium"*, then *"start the Fifth Millennium treatment now"*. The treatment weighs five premises and recommends one. A Star Rangers survey voyage has stood on the Barsuni's world for thirteen years and has known its carriers for nine, with no incident on its log. A carrier asks where the visitors' own practice has failed. The season is the year in which the party comes to have an answer on show: a row of fired tallies, begun when its own recipe fails on its eldest member. It takes up *the mirror* and *the quiet tension*, which the Barsuni design's choice 12 (a) held for it. It explains no working, and it leaves his question about science open. No chapter is drafted before he rules. No figure has been checked by Opus.
+
+**RULED 23 December 2026,** verbatim *"All as recommended"* (`origin: accepted`): (a) on each of the fourteen. Choice 9 (a) leaves the tessellate beings' date open. Choice 6 (a) leaves a carrier's name and pronoun to come to him with Episode 1's draft. *As put:*
+
+1. **The premise, and the Barsuni's place:** (a) *A Half Abroad*, the Barsuni as the subject, thirteen years after they were found; (b) seven postings across 4275, the Barsuni one episode; (c) New Cotswolds joins and the boxes are opened, the Barsuni held; (d) another direction.
+2. **The route, and how news crosses:** (a) a sublight voyage of four light-years in ninety years, with news by light in four; (b) the same voyage with news by hull only, so the party has been there about ninety-five years; (c) a fold route found late.
+3. **Who may tell the Barsuni why a working works, and who can agree:** (a) in this season nobody tells and nobody rules, the Council hands the question back, and it ends open; (b) a Barsuni's own asking is the agreement, and one reason is given; (c) nobody ever may.
+4. **The record's institution:** (a) *the Keeping*, an office carried by keepers, with no seat, founder or year; (b) a chartered house with a founding year; (c) unnamed this season.
+5. **Where in the contact:** (a) 4275 to 4276, thirteen years after arrival; (b) the arrival and first meeting; (c) decades in.
+6. **A Barsuni viewpoint:** (a) one, the first carrier's, with the form of a name designed before Episode 1; (b) none; (c) two.
+7. **Whether the Barsuni know of other worlds:** (a) unsaid, with more than one view among the carriers; (b) they do not know; (c) they have long held it.
+8. **A named person of 2826:** (a) none, and the Krenyi master was born after 2826; (b) Toval, placed; (c) Syra, in one episode.
+9. **The tessellate beings' date** (ruling 3 of 14 December fixes it when the first season is planned, so it is put now): (a) still open, since nothing in the plan needs a date; (b) not arrived by 4271, and their arrival a later season; (c) arrived before 4172.
+10. **Loss:** (a) no named loss, the eldest alive at the close; (b) she dies after it, in one line; (c) her death shown.
+11. **Made minds:** (a) the vessel has one, off the page, with nothing said of its law; (b) a character under the first cycle's Kernel; (c) none came.
+12. **The world's name:** (a) *Alvane*, chosen and not ruled; (b) none; (c) his.
+13. **Number, title and length:** (a) Season 22, *A Half Abroad*, seven episodes, no Episode 0; (b) an Episode 0 set in the Community; (c) hold the number.
+14. **The camp's standing** (added by the Opus review): (a) as drafted, thirteen years without an invitation, said plainly in Episode 2; (b) the camp was set before anyone knew the world was lived in; (c) the party stayed in orbit until a carrier could be asked.
+
+**Clashes reported in the treatment:** the tenth-of-light-speed bearing against the published fusion-ceiling figures; and whether light may carry news across a gap no fold reaches. **Owed before Episode 1:** eight designs (Fable) and six checks (Opus), listed there.
+
 ## Tessellate energy beings arrive in the Fifth Millennium (first given as *metaphasic*) — `intake-2026-12-14-metaphasic-energy-beings.md`, 14 December 2026 — RULED 14 December 2026, all as recommended (*"All as recommended"*): (a) in each of the four; 4 SUPERSEDED the same day, the word is *tessellate* (his *"Tessellate"*); the body RULED 14 December 2026, all as recommended (*"All as recommended"*): the reading of *bodies are energy* and option A
 
 His words, verbatim: *"metaphasic energy beings arrive during the Fifth Millennium"*. Settled by precedent, not put to him: they are no power source (the energy ceiling); they read no minds (psionics refused); they are not built on the human frame; the meeting is peaceable; their body is his and their design is Fable's when a chapter needs it; story bible only.
