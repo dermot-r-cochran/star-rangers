@@ -28,7 +28,7 @@
 ## Who does not, and why
 
 - **The Ossiri.** His ruling of 22 December 2026: only what the contact party saw, measured or tentatively read is on record. How they raise their young and what they know of anyone else are not. They neither teach nor are mentioned. (`ossiri-pages-draft.md`)
-- **The Cerebraun.** Their published account of humans is hard (*"violent, warlike, vicious and savage"*). Softening it for children would be a change made silently, and repeating it would break the no-fear, no-ranking register. Open: see below. **Since ruled, 23 December 2026:** asked whether the Cerebraun should now join the page, he answered *"Yes"* (`origin: accepted`). An answer is drafted for him to read: see the addendum at the end of this file.
+- **The Cerebraun.** Their published account of humans is hard (*"violent, warlike, vicious and savage"*). Softening it for children would be a change made silently, and repeating it would break the no-fear, no-ranking register. Open: see below. **Since ruled, 23 December 2026:** asked whether the Cerebraun should now join the page, he answered *"Yes"* (`origin: accepted`). The answer, from Tavesh, was published the same day on his *"Publish as recommended"*: see the addendum at the end of this file.
 - **The Krenyi, the Veyr:** spoken of, not asked. The page says so. The Veyr were cut for length.
 - **The Prismeri, the Verdani:** left out for length. The First Wings Prismeri are adults and are not to be written as children.
 - **Solstavi, Doreth, the Convened, Meridian's people, Spiralites, and every people on paper only:** the record is silent on what they know of others, on their young, or on both.
@@ -77,7 +77,7 @@ His words: *"Publish it"* (23 December 2026), in answer to the report that quote
 
 1. **Publish it?** Recommended: yes.
 2. **Which sites carry it.** (a) Recommended, and as filed: the main site, *Young Star Rangers* (`young.fianilchruinne.com`), the Told children's site (`told.fianilchruinne.com`), and the general and contemplative sites above them. Two existing tags do it, `young-star-rangers` and `below-the-roof`, the way *The Legend of Saint Aoife* and *Where the Tellings Run Out* are placed. No tier or gate moves. (b) The pets site and `starquest.site` as well, by the `undercover-pets.com` tag. Not recommended: nothing on the page is about the pets.
-3. **The Cerebraun.** (a) Recommended: leave them out of this page. (b) Add an eighth answer in their three-part form, written with his direction on how hard it may be. **Since ruled, 23 December 2026:** asked whether the Cerebraun should now join the page, he answered *"Yes"* (`origin: accepted`). An answer is drafted for him to read: see the addendum at the end of this file.
+3. **The Cerebraun.** (a) Recommended: leave them out of this page. (b) Add an eighth answer in their three-part form, written with his direction on how hard it may be. **Since ruled, 23 December 2026:** asked whether the Cerebraun should now join the page, he answered *"Yes"* (`origin: accepted`). The answer, from Tavesh, was published the same day on his *"Publish as recommended"*: see the addendum at the end of this file.
 
 ## The claims table (Fable's, as drafted, before the review's repairs)
 
@@ -252,9 +252,9 @@ Each claim in the draft, with the published words that support it, or **EXTENSIO
 
 All are a teller's *I tell*, none a custom. Recorded: Ovruhn *"as we tell it to children"*; Ilveth young on one floor who ask; Chthonari young and the floor; young in an Ollune hold; a Pelagene holding a depth; Mnemari *"teaching the very young"*; Told small ones told the tellings. Added by the draft, all **EXTENSION**: that any of these young ask about other peoples; a young one at Tsittak; pupils of the Mnemari teller; that Vela's seam would be sent a letter; the reader's brother. No school, game, rite, song, family form or stage of life is invented.
 
-## Addendum, 23 December 2026: the Cerebraun answer, drafted for him to read
+## Addendum, 23 December 2026: the Cerebraun answer, RULED and published
 
-**Status.** DRAFTED by Fable, in a draft pull request, not merged. The decision that the Cerebraun join the page is made. The answer itself, its teller and its place are his to read and to change.
+**Status.** Drafted by Fable. **RULED 23 December 2026** (`origin: accepted`). Given the answer in full and asked whether to publish it with all three choices as recommended, he answered, verbatim: *"Publish as recommended"*. All three are (a), and it is published.
 
 ### The decision (`origin: accepted`)
 
