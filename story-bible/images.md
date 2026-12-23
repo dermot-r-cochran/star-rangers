@@ -17710,37 +17710,39 @@ The agent that made the four recommended N, on rungs 1 and 2, which the others f
   >
   > Real skin with pores and fine lines, cloth with a true weave and creases; healthy, well rested, energetic people, no make-up. It must look photographed, not rendered: a real lens at a person's eye height, deep focus, natural colour, normal exposure, fine film grain, small honest imperfections. No CGI, clay, plasticine, sculpture, leather upholstery, toy or miniature. No screens, no glowing lines, no visible lamps, no cables, no signs. No text, letters or numerals anywhere, no emblem.
 
-**Rounds and verdicts.** Letters run across all the sheets. The rounds before the lettered takes are not on the sheets; each is given with the reason it failed.
+**Rounds and verdicts.** O is the only take that passes the ladder cleanly enough to stand by. A, E, K and R are each the best of their set and near misses, not clean passes, and no more rounds were run: the portrait had five and C1, C2 and C4 had four. Letters run across all the sheets. The rounds before the lettered takes are not on the sheets; each is given with the reason it failed.
 
 *The rounds that are not on the sheets.* **Portrait:** round 1, a slim body with limbs at both ends read as a lizard, or as a person sprawled over the desk; round 2, the new body held, but the skin was bright green clay; round 3, real skin, but strokes on a sheet that should be blank and an eye on two limb tips, which made heads of them. **C1:** round 1 pasted the portrait's folds on as folded arms; round 2, the skin was real on one part of the body only. **C2:** round 1 read as an elephant, trunk, ear and leg; round 2, two parallel limbs read as a person's arms. **C3:** round 1, twelve people in two takes and two near-twins in rust in the third; round 2 lost the dish, or a person. **C4:** round 1, a headless body lying on its front; round 2, the skin was real in patches. The body was the cause in C1, C2 and C4, so all three now use the portrait's body (`heap()` in the blockout script), limbs rooted high and lying over the mass.
 
 | take | what it is | verdict |
 |---|---|---|
-| **A** | portrait, round 5 | passes; my pick |
-| **B** | portrait, round 5 | passes; the limb over the desk is smoother and more like rubber, and the beads are larger |
+| **A** | portrait, round 5 | near miss on rung 2: at a glance, someone slumped over a desk; the best of the set, my pick |
+| **B** | portrait, round 5 | near miss as A; the limb over the desk is smoother and more like rubber, and the beads are larger |
 | **C** | portrait, round 4, tinted | fails rung 2: ringed, lidded eyes, and a brow and mouth in the creases near one tip |
 | **D** | portrait, round 4 | fails rung 2 as C does; the skin has lost its green |
-| **E** | C1, round 3, a board and three eyes taken out by script | passes, narrowly; my pick |
+| **E** | C1, round 3, a board and three eyes taken out by script | near miss on rung 3: the corridor looks rendered and the two people sit flat in it; the best of the set, my pick |
 | **F** | C1, round 3 | fails rung 6a: almost no eyes left, so nothing shows that they are watching |
 | **G** | C1, round 3 | passes the first rungs, but the board is still on the wall and the eyes sit in pairs |
 | **H**, **I** | C1, round 4 | fail rung 1: the lifted limb is a seal's or a whale's head with two eyes; and the text has every limb drawn in |
 | **J** | C1, round 4 | fails rung 5: a fifth upper limb |
-| **K** | C2, round 4, the slate redrawn by script | passes; my pick |
+| **K** | C2, round 4, the slate redrawn by script | near miss on rung 1: with the body out of the frame, at thumbnail size the two limbs can read as elephants' trunks; the best of the set, my pick |
 | **L** | C2, round 3 | passes the first rungs, but Tamura stands on short legs where the text has a person sitting, and a bright patch stands at the left edge |
 | **M** | C2, round 3 | fails rung 2: ringed eyes; and the slate is round |
 | **N** | C2, round 3 | fails rung 5: the body has become a tall column with a hood |
 | **O** | C3, round 3 | passes; my pick |
 | **P** | C3, round 3 | passes; the pourer stands, and nobody's hand meets the dish |
 | **Q** | C3, round 3 | fails the count: twelve |
-| **R** | C4, round 4, one fleck taken out by script | passes, narrowly; my pick |
+| **R** | C4, round 4, one fleck taken out and the slate redrawn by script | near miss on rung 3: the lowest parts of the body look modelled; the best of the set, my pick |
 | **S** | C4, round 4 | the best limb and port, but fails the record: the slate is blank, and the limb rests on it |
 | **T** | C4, round 4 | fails the record: a second object on the desk |
 | **U** | C4, round 3 | fails rung 7: laced leather shoes of our own century |
 | **V** | C4, round 3 | what R was made from; darker, with the white fleck |
 
-**Flaws in the picks, passed and named.** **A:** the being lies long and low, so at a glance it can still read as someone slumped over a desk; the doorway has square corners; the strokes on the first sheet are blurred, and run across it. **B** shares the first two. **E:** the bent tip at the upper left can read as a thumb or a small head; the beads shine a little; the bend in the corridor has one hard edge, and the ceiling beyond it is dark. **K:** most of the body is out of the frame, so it is told by two limbs, one on the slate and one on the door; the near limb is smooth toward its end; the ceramic block looks like a present-day speaker; the badge's six bars are faint. **O:** a brown smear on the near plate; the man in cream barely takes the dish; the door jamb is one flat soft shape; the drum stools are alike; the whole is a little like a catalogue. **R:** the limb over the desk ends in a knob; the lowest parts of the body are smoother than the rest and look modelled; the port's rim has rings.
+**Flaws in the picks, passed and named.** **A:** the being lies long and low, so at a glance it can still read as someone slumped over a desk; the doorway has square corners; the strokes on the first sheet are blurred, and run across it; the desk and the platform have no texture, and the wall has a woven pattern. **B** shares the first two. **E:** the bent tip at the upper left can read as a thumb or a small head; the beads shine a little; the bend in the corridor has one hard edge, and the ceiling beyond it is dark. **K:** most of the body is out of the frame, so it is told by two limbs, one on the slate and one on the door; the near limb is smooth toward its end; the ceramic block looks like a present-day speaker; the badge's six bars are faint. Tamura's face is a little rounder and younger than in the filed portrait. **O:** the slight, short-haired person in grey, seen from behind, is adult in height and build but could be taken for someone young; a brown smear on the near plate; the man in cream barely takes the dish; the door jamb is one flat soft shape; the drum stools are alike; the whole is a little like a catalogue. **R:** the limb over the desk ends in a knob; the lowest parts of the body are smoother than the rest and look modelled; the port's rim has rings; the camera is at about a metre, not at floor level.
 
 **No twins, no mirror: what was checked.** In O, eleven people counted, each of a different age, build, hair and dress, no two faces that could be one person; the table runs off the axis and the seats are uneven. In E, two people unlike in age, build, dress and stride, both to one side. In A, E and R the limbs each do a different thing. All five picks were looked at as thumbnails, plain and flipped.
+
+**Set beside the filed pictures.** A is told apart from Sohrel, Tavesh and Hevoran's candidate A by tone, by the side the desk is on and by the bright doorway; Vaurel was not put beside it. R is plainly the room of S03E01C01 (wall, moulding, port, crescent) from further back and with another person. Tamura in R is a close match to the filed portrait.
 
 **The chapters depend on the portrait.** E, K and R take their body and skin from the portrait's. If another body or tone is picked for Merovai, those three are to be made again. O does not show Merovai and stands alone.
 
@@ -17749,7 +17751,7 @@ The agent that made the four recommended N, on rungs 1 and 2, which the others f
 **Alts proposed, not in use.**
 
 - **A:** *A being with no head and no front rests as a heavy, grey-green, deeply creased mass on a low dark platform, its limbs folded over it. One limb curls round a dark sheet covered in tiny pale strokes on the desk beside it; another has stopped above a blank sheet; a third lies along the far side of the desk toward a bright open doorway.*
-- **E:** *Seen from behind and a little above, a headless grey-green being has stopped in a pale, seamless corridor with its limbs wound close over its body. From the far end two people come walking: a tall man in olive and, a few steps behind, a silver-haired woman in dark grey who looks aside.*
+- **E:** *In the near right of a pale, seamless corridor, seen from a little above, a headless grey-green being has stopped with its limbs wound close over its body. From the far end two people come walking: a tall man in olive and, a few steps behind, a silver-haired woman in dark grey who looks aside.*
 - **K:** *At a pale wooden table in a sand-coloured vaulted room, Signe Tamura, in an olive jacket, turns a dark slate crowded with small pale strokes. Two grey-green limbs reach in from the right: one stops just short of the slate, the other lifts its tip toward the open door behind.*
 - **O:** *From a dark doorway, a warm, plain room: eleven people of many ages sit along one long wooden table, talking and laughing, while a dish of sliced meat is held out from one to the next. Beyond them a long window shows stars and the thin green crescent of a planet.*
 - **R:** *In a dim, dark-walled room, Signe Tamura sits at a desk with a small pearl-grey shell held to one ear, looking at nothing. Beside the desk a large grey-green being has let its folded body down on the floor and holds the tip of one limb above a slate of pale strokes. A round port shows a thin green crescent.*

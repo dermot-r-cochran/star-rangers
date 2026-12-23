@@ -8509,7 +8509,7 @@ O  plate 2, L30  off=30 px=1180 nx=2130 n=15 cool=.5
 
 Scenes, first-round prompts, verdicts and proposed alts: `images.md`, section 148. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Blockouts: `scripts/blockouts/s23-humans-file.py`. The takes are not in the repository; the candidates are in `F:\CLAUDE\_portrait-picks\2026-12-23-s23\`. Every input is itself a generator's or a blockout, so every take is tagged `generated`.
 
-Round 1 is in section 148 as written. It was run with 4 takes for the portrait and 3 for each chapter; C1, C2 and C4 used round 4 take 4 of the portrait, tinted, for the skin. The later rounds, as run, in the order of the attached pictures:
+Round 1 is in section 148, with one difference: for C1, C2 and C4 the skin's colour was given as *a grey with a little green in it, like old weathered copper or lichen on stone*, in place of *a pale grey-green like old weathered copper*. It was run with 4 takes for the portrait and 3 for each chapter; C1, C2 and C4 used round 4 take 4 of the portrait, tinted, for the skin. The later rounds, as run, in the order of the attached pictures:
 
 **Portrait, round 2, 4 takes.** Inputs: the second blockout `merovai` (a heaped body, the limbs rooted high and crossing it).
 

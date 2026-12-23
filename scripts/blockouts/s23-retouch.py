@@ -7,7 +7,7 @@ Python with numpy and Pillow.
 
 c01: the loose board off the left wall, one eye out of each close pair.
 c02: the generator's false script off the slate, plain tally strokes in its place.
-c04: one white fleck off the body.
+c04: one white fleck off the body; plain strokes on the slate in place of keys.
 jamb: a smooth door jamb for the mess, and a closer crop. tint: a little green back into
 the portrait's skin. crop-c01, crop-c02, crop-c04: the closer frames sent to round 4.
 The result is still a generated picture: tag it with
@@ -77,6 +77,18 @@ def c02(im):
 
 def c04(im):
     fill(im, region(im, poly=[(396, 1196), (452, 1200), (450, 1222), (432, 1236), (408, 1226)]), (-10, -70))
+    # the slate drew itself keys, like a keyboard: a plain sheet again, with fine strokes
+    TL, TR, BR, BL = (1468, 696), (1660, 700), (1634, 721), (1440, 717); S = 6
+    im.paste(Image.new('RGB', im.size, (43, 42, 52)), (0, 0), region(im, poly=[TL, TR, BR, BL]).filter(ImageFilter.GaussianBlur(1)))
+    L = Image.new('L', (300*S, 60*S), 0); d = ImageDraw.Draw(L); R = random.uniform
+    def P(u, v):
+        a, b = [TL[c] + (TR[c]-TL[c])*u for c in (0, 1)], [BL[c] + (BR[c]-BL[c])*u for c in (0, 1)]
+        return tuple((a[c] + (b[c]-a[c])*v - (1400, 680)[c])*S for c in (0, 1))
+    for r in range(6):
+        for k in range(72):
+            if k % 6 == 5 or (r == 5 and k > 30): continue
+            u = 0.05 + k*0.0125 + R(-.0015, .0015); d.line([P(u, 0.10 + r*0.14), P(u + R(-.002, .002), 0.18 + r*0.14)], fill=int(R(110, 180)), width=5)
+    L = L.resize((300, 60), Image.LANCZOS); im.paste((190, 186, 180), (1400, 680), L)
 
 
 def jamb(im):
