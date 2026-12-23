@@ -98,7 +98,7 @@ No war is shown, nothing is threatened, and nothing is left hanging. The Hegemon
 >
 > It had a front. The classifier had known this as a line in a description and had not known it as a thing in a room. Both of its eyes were on one side of it, and whatever they faced they were aimed at, and just now they were aimed at a slate. Two of the classifier's upper limbs kept their own eyes on the human without being asked. A third watched the door. The central brain noted the allocation and did not correct it.
 >
-> The instrument on the desk gave her words when she spoke. *Principal Tamura, Survey Corps. You asked for the queue's working notes.* Courteous, and non-committal. The skin of her face moved while the words came and moved differently after they stopped, and the classifier understood that there was a second one here and that it could not be read. Nobody had trained for it.
+> The instrument on the desk gave her words when she spoke. *Principal Tamura, Survey Corps. You asked for the queue's working notes.* Courteous, and non-committal. The skin of her face moved while the words came and moved differently after they stopped, and the classifier understood that there was a second channel here and that it could not be read. Nobody had trained for it.
 >
 > She turned the slate to face the nearest of the classifier's limbs. It was the wrong limb, and a courtesy all the same.
 >
