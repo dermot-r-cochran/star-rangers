@@ -8460,6 +8460,8 @@ No other people. No sun, moon, planet or star in frame, no dusk, sunset or dawn 
 
 ### The second chapter, with the line set in by script (L to O; NOT PICKED)
 
+Dermot decided on 23 December 2026 (*"Yes, all as recommended"*) that none of the four is used and that *This Is Sixty* stays without a picture for now. The two on the poles read as logs, and Nakagawa looks pasted in. A later attempt needs a different moment or framing, not another round from these prompts: at thirty metres the two cannot read as living people.
+
 Gemini `gemini-3.1-flash-image`, 2K, 16:9. Verdicts: `images.md`, section 147.
 
 The plates: two takes from each of two blockouts (`lentane-finale.py -- c02-ground out.png 1` and `2`), with `src/images/chapters/s21e01c01.jpg` second, for the rock. Both takes from blockout 1 were used; of blockout 2's, one came back broken in half and one has the figure too large.

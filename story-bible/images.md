@@ -17575,7 +17575,7 @@ Dermot, 22 December 2026, verbatim: *"Make the survey plate"*, to *"Shall I make
 
 **Proposed alt for that picture, if it is made:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Some way beyond, a thin pole stands with three cords to three stones, the last of a line that runs away toward a low dark band on the horizon. On it and on the pole behind it are two small dark shapes.*
 
-**The same moment with the line set in by script: L to O (23 December 2026; one round of four; N recommended, NOT PICKED).**
+**The same moment with the line set in by script: L to O (23 December 2026; one round of four; NOT PICKED; the chapter is left without a picture for now).**
 
 Made at Dermot's *"Yes, do both"* to picture A and up to four versions *"with the line drawn in by script"*. The generator made only the empty rock, the far band, the sky and Nakagawa. `scripts/blockouts/lentane-camp-line.py` renders the poles, cords, stones and the two of the stand's people; `scripts/lentane-camp-set.py` sets that and the figure into the plate. Prompts and commands: `image-prompts.md`, the same date.
 
@@ -17601,6 +17601,13 @@ The poles are 3 m apart and 0.10 m thick, *as thick as a forearm*, as in the app
 
 Flaws in all four: Nakagawa is one cut-out used four times, and at 200 per cent the edge of the sleeve and the knee is a little ragged; the ground is a fresh rendering of the ground in S21E01C01, crack for crack, which is right for the place but close to a filed picture (the light, the figure's place and the line are different); the far band was paled by script, for the distance and so that the bodies show against it.
 
-**N is recommended**, on rungs 1 and 2, which the others fail. This was the last attempt agreed.
+The agent that made the four recommended N, on rungs 1 and 2, which the others fail. **That narrow pass was overruled**, first on review and then by Dermot's decision, below.
 
-**Proposed alt for N:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Thirty metres beyond, a thin pole stands with three cords to three stones, the last of a long line that runs away toward a low, pale band on the horizon. On it and on the pole behind it are two small dark shapes, held out level toward the open ground.*
+**Decision: none of L to O is used, and *This Is Sixty* stays without a picture for now.** Dermot saw all four on 23 December 2026, with the review's view that none should be used, N included. Asked *"Shall I go ahead with all of this: publish the correction once reviewed, have the four chapters drafted as a short season, and leave *This Is Sixty* without a picture?"*, Dermot answered, verbatim: *"Yes, all as recommended"*. Why:
+
+- The two people on the poles read as logs.
+- Nakagawa looks pasted in: the edge is ragged, the feet are not firmly on the rock, and the light on the sleeve is on the wrong side.
+
+**What a later attempt must change.** At thirty metres the two bodies cannot read as living people, whatever the pose or the angle. A later attempt needs a different moment or a different framing, not another round of this one. The prompts and scripts are kept for the record and for their parts.
+
+**The alt that was proposed for N, not in use:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Thirty metres beyond, a thin pole stands with three cords to three stones, the last of a long line that runs away toward a low, pale band on the horizon. On it and on the pole behind it are two small dark shapes, held out level toward the open ground.*
