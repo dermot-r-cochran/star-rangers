@@ -1,3 +1,0 @@
-### Added
-
-- **A Codex page for young readers, in which seven tellers explain other peoples to their own young** (`src/codex/what-do-they-tell-their-children.md`, its title card, `story-bible/intake-2026-12-23-what-they-tell-their-children.md`; 2026-12-23, drafted by Fable, reviewed by Opus). Dermot asked for *"A children or young person codex explainer for the young of each people teaching them about other peoples"* (`origin: his`). The form, one page of short answers to a young reader's question, is Claude's reading (`origin: extension`). An Ovruhn, an Ilveth, a Chthonari, an Ollune, a Pelagene, a Mnemari and the reader answer; a telling of the Told follows. No published page changes.
