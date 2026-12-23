@@ -243,7 +243,25 @@ reading*.
 
 ---
 
-## The Cerebraun view of humans, dated; and a Cerebraun viewpoint storyline — `intake-2026-12-23-cerebraun-view-of-humans.md`, `cerebraun-viewpoint-treatment.md`, 23 December 2026 — DRAFTED by Fable at his two directions; OPEN, eight choices for him
+## Season 23, *The Humans File*: the regrading, drafted — `intake-2026-12-23-s23-the-humans-file.md`, 23 December 2026 — RULED 23 December 2026, *"Publish as recommended"*; published; one question reopened
+
+**RULED 23 December 2026** (`origin: accepted`). Given the four chapters in full and asked *"Once you've read them, shall I publish the four chapters with all five choices as recommended?"*, he answered, verbatim: *"Publish as recommended"*. All five below are (a). **Open again, and not answered:** whether the Cerebraun now join *What Do They Tell Their Children About Us?*, which he ruled would wait until this story was written. Still owed: four chapter pictures and Merovai's portrait.
+
+His words: *"Yes, all as recommended"* (23 December 2026, `origin: accepted`), on the treatment; and two directions of the same day (`origin: his`): *"The present day humans still eat meat but are less violent in general"* and *"So they almost view the humans as dangerous aliens at first"*. Four chapters, S23E01C01 to C04, a character page for the classifier, and a thread, as a draft pull request. Nothing is canon until he says so.
+
+Open (`origin: recommendation`, (a) in each; bases in the intake):
+
+1. **The classifier's name.** (a) Recommended: Merovai. (b) Oduvane. (c) Thuvain. (d) His own.
+2. **The thread.** (a) Recommended, as drafted: its own thread, `hegemony-side`, ungated, general rung. (b) A late season of `tissadelle-arc`.
+3. **The titles.** (a) Recommended, as drafted: *The Humans File*; *Waiting for Its Grade*, *What It Has Survived*, *What Would Unseat It*, *The Grade*. (b) His own.
+4. **Whether a human names the Coherence Wars on the page.** (a) Recommended, as drafted: no; Tamura gives the span and the dead, unnamed. (b) She names them once.
+5. **A sentence on meat for the published account.** (a) Recommended: none. (b) One sentence in `cerebraun.md`, drafted in the intake.
+
+Owed: four chapter pictures and Merovai's portrait; Known History lines on four character pages and the station's page; and, now the story is drafted, whether the Cerebraun join the children's page.
+
+## The Cerebraun view of humans, dated; and a Cerebraun viewpoint storyline — `intake-2026-12-23-cerebraun-view-of-humans.md`, `cerebraun-viewpoint-treatment.md`, 23 December 2026 — RULED 23 December 2026, *"Yes, all as recommended"*; nothing open here
+
+**RULED 23 December 2026** (`origin: accepted`). Asked *"Shall I go ahead with all of this: publish the correction once reviewed, have the four chapters drafted as a short season, and leave This Is Sixty without a picture?"*, he answered, verbatim: *"Yes, all as recommended"*. All eight are (a), with one change of place for Part B's choice 4: a short season of its own (Season 23), not S03E08. Part A landed with #3032. Part B is drafted: see the section above this one. The lists below are kept as the record of what was offered.
 
 His words: *"Cerebraun view humans as having violent ancestors 300 years ago rather than in the 29th century"* and *"A reverse viewpoint storyline in which Cerebraun view humans as a potential threat at first"* (23 December 2026, `origin: his`). The first is read as a ruling on the published account, and is drafted as three small edits to `src/lore/cerebraun.md` and `src/lore/humans.md`. The second is a treatment, and no chapter is drafted before he rules. The 13 October intake carries a RULED note.
 

@@ -18,6 +18,7 @@ Vaurel teaches classifiers. In the Cerebraun Hegemony's survey service the peopl
 - A [Cerebraun](/star-rangers/lore/cerebraun/) of the Hegemony's home cluster. The record does not name the world, and gives no age. How long a Cerebraun lives, the record has not established.
 - Teaches in the Hegemony's survey service, which classifies what Hegemony survey passes find. The record holds Vaurel's teaching filings through the standing data-exchange arrangement between the Hegemony and the Survey Corps, in translation.
 - Active in 2826 UCSD.
+- In 2829 UCSD a classifier taught from Vaurel's filings, [Merovai](/star-rangers/characters/merovai/), graded the Hegemony's standing reading on humans in the three parts those filings teach, and set Vaurel's sentence at the head of the grade. The two have never met ([Waiting for Its Grade](/star-rangers/seasons/s23/e01/s23e01c01/), [The Grade](/star-rangers/seasons/s23/e01/s23e01c04/)).
 
 ## Character Notes
 

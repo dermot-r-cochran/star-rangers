@@ -20,6 +20,7 @@ Tavesh keeps the translation channel between [Halyx Relay Station](/star-rangers
 - Posted to the Halyx System liaison office aboard the Halyx Relay Station, on the Administrator-Voice's staff, with the chemical-and-percussion translation channel as the standing duty. When the posting began, and what Tavesh did before it, the record has not established.
 - Keeps the channel through which, in 2828 UCSD, the Long Shelf reef-city's own council sent its petition to be consulted on [the Sentinel](/star-rangers/lore/planets/sentinel/) — the fifth request Sohrel received and the first from outside the Hegemony ([What Meridian Asked](/star-rangers/seasons/s03/e01/s03e01c03/)). The chapter names the channel and not its keeper; who was on duty when the petition came through, and what the keeper made of the clause the council insisted be carried in its exact shape, the record does not hold.
 - Has never held an Administrator-Voice's portfolio, or any office with a signature on it. Tavesh's work goes out under the office's seal and under nobody's name.
+- In the late summer of 2829 UCSD, met the classifier [Merovai](/star-rangers/characters/merovai/) on arrival at the liaison office, and told the newcomer that no precaution is kept with the station's human staff, that Tavesh had once asked the same question, and that humans read the instrument and do not read skin ([Waiting for Its Grade](/star-rangers/seasons/s23/e01/s23e01c01/)).
 
 ## Character Notes
 

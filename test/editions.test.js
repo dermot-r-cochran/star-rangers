@@ -406,6 +406,25 @@ test("dark-register is an ungated general-tier thread: the general and contempla
   }
 });
 
+test("hegemony-side is an ungated general-tier thread: the general and contemplative tiers carry it, the rungs below do not", () => {
+  // Dermot, 2026-12-23 ("Yes, all as recommended" on the Cerebraun viewpoint
+  // treatment): the regrading as a short season of its own, Season 23. The
+  // thread of its own by his "Publish as recommended" of the same day
+  // (story-bible/intake-2026-12-23-s23-the-humans-file.md, choice 2).
+  const { STORYLINE_THREADS } = require("../lib/storyline-threads");
+  const thread = STORYLINE_THREADS.find((t) => t.id === "hegemony-side");
+  assert.ok(thread, "the thread is registered");
+  assert.equal(thread.tier, undefined, "church-space stays the only gated thread");
+  assert.deepEqual(thread.seasons, [23]);
+  assert.ok(TIERS.general.threads.includes("hegemony-side"));
+  assert.ok(TIERS.contemplative.threads.includes("hegemony-side"), "the contemplative tier inherits it");
+  assert.ok(!TIERS["young-adult"].threads.includes("hegemony-side"));
+  assert.ok(!TIERS.children.threads.includes("hegemony-side"));
+  for (const id of ["starquest", "young-star-rangers", "pets", "the-told"]) {
+    assert.ok(!editionFor(id).threads.includes("hegemony-side"), `${id} keeps its own face`);
+  }
+});
+
 test("five-islands is seated young-adult and listed on the general tier, so no young-adult face gains it by accident", () => {
   // Dermot, 2026-09-19 ("young adult, listed on the general tier") and
   // 2026-10-10 ("Approved"): Season 13 sits on the young-adult rung of
