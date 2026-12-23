@@ -17329,7 +17329,7 @@ The six old plates are in `negative-examples/` as 480-pixel thumbnails dated 202
   - **Generated and filed 22 December 2026** as **46A**.
   - **Alt, as filed:** *An empty hearing chamber with plain white walls, three tiers of blue-cushioned benches beside a pale oval wooden table that holds a shut grey case and a glass of water, a faint round patch with four bolt holes on the end wall, and a long thick window onto red, stony Martian ground under a yellow sky*
 
-### 144. Pictures for two draft pages — *Lentane* (PICKED and filed 22 December 2026) and *The Ossiri* (NOT PICKED; a survey plate, J to M, awaits Dermot) (Opus, desktop)
+### 144. Pictures for two draft pages — *Lentane* (PICKED and filed 22 December 2026) and *The Ossiri* (a survey plate, M, PICKED and filed 23 December 2026) (Opus, desktop)
 
 **Why.** Both pages are drafts in PR 3009 with no picture. Dermot said *"All as recommended"* (22 December 2026) to making the pictures, with nothing published until they had been seen. Lentane A was then picked and is on its draft page; nothing of the Ossiri is filed, and that page has no `image:` line. The candidates and sheets are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-22-lentane-ossiri\`. Every round and prompt is in `image-prompts.md`, 22 December 2026.
 
@@ -17399,7 +17399,9 @@ Dermot's *"Yes, do both"*, quoted above, allowed one round of four and no more. 
 - **What it taught.** The first model's hanging limbs drew a monkey, and this one's reaching limb drew a man. Two jointless limbs with digits, on a body with a blank front, are finished as arms whichever way they lie. A stand drawn stem by stem at true height comes forward; the plain band of the first model stayed back.
 - **The next option** was an artist's impression (*When a photograph keeps failing*). Dermot asked for it the same day: *J to M*, below.
 
-##### J to M: an artist's impression, as a survey plate (22 December 2026; NOT PICKED, four candidates for Dermot)
+##### J to M: an artist's impression, as a survey plate (drawn 22 December 2026; M PICKED by Dermot, his *"Publish with plate M"*; J, K and L passed over)
+
+**Filed:** `src/images/lore/ossiri.jpg`, from M, 1600 px, finish 0, tagged as a composite with generated elements. The page says in a line under its opening that the picture is an artist's impression, since the lore layout shows no caption. **What the pick settles, shown by the picture and stated on no page:** a dark greyed brown, a little darker than the pole; the three digits closing two against one. **Flaws passed and named:** the outer digits of the lower clasp curl in a way that is hard to read; the pads are narrower than *a broad pad*; the front is not turned to the cord.
 
 Dermot, 22 December 2026, verbatim: *"Make the survey plate"*, to *"Shall I make the artist's impression of the Ossiri as a survey plate, up to four versions for you to choose from, with nothing published?"* Nothing is filed and the page has no `image:` line. The sheet is `ossiri-plate-sheet.jpg`, with the full-size files beside it (`ossiri-plate-J.jpg` to `-M.jpg`). Commands and prompts: `image-prompts.md`, 22 December 2026, *The Ossiri, a survey plate*.
 

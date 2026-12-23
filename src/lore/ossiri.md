@@ -9,9 +9,13 @@ plain: "The Ossiri are the people of Lentane, a light world of tall, bending ste
 known: specialist
 known_note: "Held by the Survey Corps from the contact party of 2842 UCSD, through its Xenolinguistics Branch and the Music Corps' Xenomusicology branch. The Ossiri know themselves."
 era: recent
+image: "ossiri.jpg"
+image_alt: "An artist's impression of one of the Ossiri, drawn in ink and brown wash on plain white paper. A deep, blunt-ended body with a short dark nap lies level beside a wooden pole, held to it by one full turn of the thick line of body behind. One long limb curves up over the back and grips the pole, and the other curves down and closes on a slanting stay cord. One eye shows, shut to an upright line under a low brow. Two small studies at the right show an open clasp, with three blunt digits, and the turn round the pole."
 ---
 
 *This page follows from [Season 21](/star-rangers/seasons/s21/). You may prefer to read that first.*
+
+*The picture is an artist's impression: an Ossiri at a pole of the line, drawing a stay cord through one clasp.*
 
 The first description of this people in the record calls them large animals of the crowns, long at rest. It stands in the Archive under its surveyor's name. Beside it stands what a contact party measured a year later: not moving, for five hours and ten minutes, with the fore end toward the camp.
 

@@ -7862,7 +7862,7 @@ Edit this photograph. Change only the ceiling and floor of the dark aisle: the c
 
 **What it taught.** *Mineral*, *composite* and *stone* for a wall draw blotchy plaster, and an edit does not clear it; *smooth painted white walls*, in a new generation with no reference picture, does. *One-piece curved shell seats* draws a famous chair of the 1960s; a long bench does not. A picture with stonework or grass takes one edit; a second turns the texture painterly, so go back to the filed frame and make a new photograph.
 
-## 22 December 2026 — Lentane and the Ossiri, for two draft pages (Opus) — Lentane A PICKED, the Ossiri NOT PICKED
+## 22 December 2026 — Lentane and the Ossiri, for two draft pages (Opus) — Lentane A PICKED, the Ossiri photographs NOT PICKED
 
 For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 144. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. Dermot then saw both sheets and picked Lentane A, verbatim *"Yes, do both"*, to *"Shall I put Lentane A on its draft page and run one more round of four for the Ossiri from a corrected 3D model, with nothing published?"* Lentane B and C were passed over.
 
@@ -8134,7 +8134,7 @@ Nobody and nothing else in frame, no other creature, no text, letters or numeral
 
 **What it taught.** *Long flat muscle just showing under it*, on a limb that reaches forward, draws a man's arm. *No elbow and no wrist* did not hold in the close framing. A small figure in a wide frame keeps the shape of the model and its surface too, and so stays a model.
 
-## 22 December 2026 — The Ossiri, a survey plate (Opus) — NOT PICKED
+## 22 December 2026 — The Ossiri, a survey plate (Opus) — M PICKED
 
 An artist's impression, at Dermot's *"Make the survey plate"*. Four candidates, J to M; the verdicts, flaws and proposed alt text are in `images.md`, section 144, *J to M*. Two rounds of four generated frames, none refused, each finishing a plate already drawn by script. Tool: Blender 5.2 and Python, then `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js --provenance edited-ai`.
 

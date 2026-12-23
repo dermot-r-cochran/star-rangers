@@ -243,7 +243,7 @@ reading*.
 
 ---
 
-## The Ossiri and Lentane: the first form of the two held pages — `intake-2026-12-22-ossiri-lentane-first-form.md`, `ossiri-pages-draft.md`, 22 December 2026 — DRAFTED by Fable at his *"Prepare the draft"*; RULED 22 December 2026, (a) on all (*"All as recommended"*); not published, a picture owed on each
+## The Ossiri and Lentane: the first form of the two held pages — `intake-2026-12-22-ossiri-lentane-first-form.md`, `ossiri-pages-draft.md`, 22 December 2026 — DRAFTED by Fable at his *"Prepare the draft"*; RULED 22 December 2026, (a) on all (*"All as recommended"*); published 23 December 2026 at his *"Publish with plate M"*
 
 The two lore pages held since 15 December, written in their first form now that Season 21 is finished: `src/lore/planets/lentane.md` and `src/lore/ossiri.md`, in a pull request opened as a draft and held for him to read. Merging it publishes both, and that is his decision. His words, verbatim, answering "Shall I prepare the two held pages as a draft for you to read?": *"Prepare the draft"* (`origin: his` for the direction). When they go live and what each gap becomes is `origin: accepted` (the treatment's choice 12 (a), his *"Yes to both, as recommended"*, 15 December 2026, with (b), (c) and (d) not taken), and so is the line at the top (his *"add the gentler line when those pages go live"*, 17 December 2026). The five choices below are `origin: recommendation`.
 

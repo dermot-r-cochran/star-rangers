@@ -2,7 +2,7 @@
 
 Planning note; not rendered on the site. First drafted 15 December 2026 on Fable. Restructured 22 December 2026 on Fable, when the two pages were written in their first form. The choices this raises are indexed in `open-questions.md`, under *The Ossiri and Lentane: the first form of the two held pages*, and recorded in `intake-2026-12-22-ossiri-lentane-first-form.md`.
 
-**Status, 22 December 2026: a first form of each page is DRAFTED, NOT RULED and not published.** The two files are `src/lore/planets/lentane.md` and `src/lore/ossiri.md`, on the branch `lore/ossiri-lentane-first-form`, in a pull request opened as a draft and held for Dermot to read. Merging it publishes both pages. That is his decision and has not been made. Until it merges, nothing of either page is on any site, and everything below that says *published in the first form* means *written into the drafted page*.
+**Status, 23 December 2026: the first form of each page is PUBLISHED,** `src/lore/planets/lentane.md` and `src/lore/ossiri.md`, ruled (a) on every point on 22 December (*"All as recommended"*) and published with their pictures at Dermot's *"Publish with plate M"*. What parts 2 and 4 hold stays held.
 
 His words for this step, 22 December 2026, verbatim: *"Prepare the draft"*, answering "Shall I prepare the two held pages as a draft for you to read?" (`origin: his` for the direction).
 
