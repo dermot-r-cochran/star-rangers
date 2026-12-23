@@ -2532,6 +2532,8 @@ what the site depicts and never a content rating.
   whom the chapters call the smallest and born after the two stones, is
   pictured grown or not at all.
 
+## A kind inner critic — `ideas.md`, last section, 23 December 2026 — Dermot's idea (*"a friendly, benevolent, positive and constructive inner critic"*, `origin: his`) — OPEN, waits on a chapter that wants it
+
 ## A smaller companion life form on Ilenne with the Mnemari study's disc head — Dermot's idea, 17 November 2026 — OPEN, waits on a page or chapter that needs it
 
 Kind, size, body, name and what *companion* means are all undecided; built by the people-body-design loop when needed. `story-bible/intake-2026-11-17.md`, last section.
