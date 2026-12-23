@@ -10,7 +10,7 @@ tags: [human, ollune, cirrane, freyari, far-word, translation, trade, cargo, bro
 description: "A cargo broker in the inhabited air of Cirrane who renders the far word of one band of the Ollune for human buyers, tells every buyer that he charges for everything and sends an account of one line, and who in 2825 UCSD declined to cry a buyer's signed answer to an alarm that had accused nobody."
 ---
 
-Teo Quaye is a cargo broker in Freyari, the inhabited air of [Cirrane](/star-rangers/lore/planets/cirrane/), and a translator between two parties who trade there: human buyers, and the shoals of one band of the [Ollune](/star-rangers/lore/ollune/). He first went down into the band in 2804 UCSD. For seven years somebody checked each line he rendered. Since 2811 a hull's log has taken renderings under his name alone.
+Teo Quaye is a cargo broker in Freyari, the inhabited air of [Cirrane](/star-rangers/lore/planets/cirrane/), and a translator between two parties who trade there: human buyers, and the shoals of one band of the [Ollune](/star-rangers/lore/ollune/). He first went down into the band in 2809 UCSD. For seven years somebody checked each line he rendered. Since 2816 a hull's log has taken renderings under his name alone.
 
 The trade is the one the people's page [sets out](/star-rangers/lore/ollune/#trade-and-the-problem-of-the-carrier). A shoal sells chemistry: catalysts, compounds and cultivated lineages that a people with fire makes expensively or cannot make at all. It takes nothing that has to be lifted, so what it is given in return is weightless: news, survey data, position corrections. He arranges the standing off, the buyer's sheet and the lading. A buyer new to Cirrane tends to arrive with a hold of goods to offer, and the first thing he brokers is where the goods are left.
 
@@ -26,11 +26,11 @@ He has the far word as one band cries it. The record does not say how far anothe
 
 The channel withholds three things, and he says so to each buyer before the hull goes down. It gives a bearing and never a speaker, so he cannot say who called a thing, and nobody in the band can either. It gives no way to tell an answer from a joke, a guess or a falsehood, since nobody is held to any of them. And nothing called in it is an agreement. Whatever a shoal binds itself to is in a mark. A mark is read by a reader, in a rendering, and that is another office.
 
-The same holds of him. In the twenty-two years to 2826 UCSD nothing he has cried into the band has carried his name, since the far word has no place for one. The record cannot show that anyone in Freyari knows it has been the same person.
+The same holds of him. In the seventeen years to 2826 UCSD nothing he has cried into the band has carried his name, since the far word has no place for one. The record cannot show that anyone in Freyari knows it has been the same person.
 
 ## The Sheet
 
-A human's side of an agreement is a signed sheet, and a shoal holds a signature binding, as it holds a mark. The Ollune are [relaxed about what humans say and literal about what humans sign](/star-rangers/lore/humans/#what-the-other-peoples-make-of-humans), and human buyers tend to mean the opposite by both.
+A human's side of an agreement is a signed sheet. The Ollune are [relaxed about what humans say and literal about what humans sign](/star-rangers/lore/humans/#what-the-other-peoples-make-of-humans), and human buyers tend to mean the opposite by both. One Ollune account, [Vellire's](/star-rangers/codex/the-thing-that-did-not-fall/), says that the Ollune hold a signing as near word, *because you say so and because it can be read back later*.
 
 The shoal never holds the sheet. A sheet is mass, and whatever is kept in Freyari is lifted, for as long as it is kept, by the body that keeps it. So the sheet stays aboard and its terms go out in the far word, cried by him. What a shoal knows of what a buyer has signed is what he cried. The people's page says of a courier that whoever carries what binds is in a position to decide what binds. A broker who cries the sheet stands in the same place.
 
@@ -48,7 +48,7 @@ In the first watch a call came along the shoal's bearing and was taken up along 
 
 The agent took it for a complaint. A complaint has an author and wants an answer. The agent asked him for two things: to ask the band who had raised it, and to cry a statement that the hull was sound. The agent wrote the statement on a sheet and signed it, so that it would stand.
 
-He put out neither. The first has no answer in a channel that carries no speaker. An alarm there costs nothing and accuses nobody, and the people's page opens on it: ask an Ollune why they cried out, and the question does not translate. The second was worse than the agent knew. A signed sheet is the one thing of a human's that a shoal holds to. A false mark is the gravest offence the Ollune recognise, and the record gives no reason to think a false signature ranks lower. Nobody aboard yet knew whether the hull was sound.
+He put out neither. The first has no answer in a channel that carries no speaker. An alarm there costs nothing and accuses nobody, and the people's page opens on it: ask an Ollune why they cried out, and the question does not translate. The second was worse than the agent knew. A signed sheet is the one thing of a human's that a shoal is literal about. A false mark is the gravest offence the Ollune recognise. The record does not say where they rank a false signature, and he has not wanted to find out. Nobody aboard yet knew whether the hull was sound.
 
 He asked the hull's engineer to look at that flank. Then he cried *heard, at the hull*, and after it a new line for his list: a charge on the hull, for the warning.
 
@@ -58,7 +58,7 @@ Calls came back inside the watch, along the shoal's bearing and along one furthe
 
 The engineer found a radiator on that flank running hotter than its setting. On a hull that is a small fault. An Ollune stays up by holding their envelope warmer than the air around it, and warm air off a hull is air that holds them less. The radiator was trimmed before the watch ended, and the alarm was not cried again.
 
-The agent read the watch's log through. It held an alarm, an answer and a run of charges that nobody would ever collect, each under the same two words. Then the agent took the statement back. It had been signed for under an hour, and it had been untrue for all of that hour.
+The agent read the watch's log through. It held an alarm, an answer and a run of charges that nobody would ever collect, each under the same two words. Then the agent took the statement back. It had been signed for less than an hour, and it had been untrue the whole time.
 
 On the second day he read the buyer's sheet to the agent as a shoal would hold it: every signed line binding, and nothing said beside it counting for anything. Two things changed.
 
@@ -66,13 +66,11 @@ The sheet had a clause that its terms be kept between the parties. He said that 
 
 The agent had also said twice, aloud, that the buyer would send a hull back for the lineage's next generation. Nothing on the sheet said so. He asked whether it was meant. It was, and so it went onto the sheet, with a term for what is to be done if no hull comes. Ollune agreements are drafted for parties who cannot confer, and he drafts a buyer's duty the same way.
 
-So the sheet lost a clause the buyer's office had wanted, and gained a duty the buyer had only spoken.
-
 He cried the sheet as it then stood. On the ninth day the mark was ready. The buyer's reader rendered it, the agent signed against that rendering, and the lineage came aboard. Across the nine days he had cried the hull's position corrections into the band, which were the shoal's price. His account to the buyer had one line.
 
 ## It Will
 
-His own mistake was in 2813, and it was not a mistranslation. A buyer at a stand-off that year wanted to know whether a second lot would be ready when the hull next came. He put the question out through the hull. An answer came along the shoal's bearing, and he rendered it correctly: *it will*. He gave the buyer those words as the shoal's answer. The buyer took hull time on them.
+His own mistake was in 2818, and it was not a mistranslation. A buyer at a stand-off that year wanted to know whether a second lot would be ready when the hull next came. He put the question out through the hull. An answer came along the shoal's bearing, and he rendered it correctly: *it will*. He gave the buyer those words as the shoal's answer. The buyer took hull time on them.
 
 The hull came back to nothing. Nobody had marked anything. Somebody in the band had said a thing, in the channel where things are said, and the shoal had gone on with its work.
 

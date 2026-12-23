@@ -61,7 +61,7 @@ What the record says:
 What the record says:
 
 - The far word is *"low-frequency sound"*, *"audible to everyone in the band"*; *"It also vanishes. Nothing recorded it, nothing carries the speaker's identity"*; *"The far word binds nothing."* The near word is chemical, slow, attributable, and *"binds everything"* (`ollune.md`).
-- Vellire's account was *"taken by the hull's pressure instruments and rendered by the Archive's translation desk"* (`vellire.md`). An Ollune name is *"spelled as the survey's instruments render a low-frequency pressure sound into something a human can say"* (`ilyare.md`).
+- Vellire's account was *"taken by the hull's pressure instruments and rendered by the Archive's translation desk"* (`vellire.md`). An Ollune name is *"spelled as the survey's instruments render a low-frequency pressure sound into something a human can say"* (`vellire.md`; `ilyare.md` says the same in another order).
 - *It Weighs Nothing* (Codex, valid for its author) gives a Corps carrier a line off four pressure heads, a bearing and no distance, a copy raised five octaves, and a crew member who *"reads the far word for the log"* and may put a question *"out through the hull"*, *"since asking there costs nobody anything"*. Asked who had answered, that reader said that *"it might be either, or a joke, or untrue"*.
 - A mark *"was read by a reader, in a rendering"* (S01E00C08).
 - *No universal translator*, the linguist owns the error, and no weekend fluency (`what-the-record-refuses.md`; `xenolinguistics.md`; `language-design.md`, *Traps*).
@@ -69,7 +69,7 @@ What the record says:
 **Settled:**
 
 - **The channel is the far word of one band, and only that.** He renders it from a hull's pressure instruments and answers through the hull. He has never learned to read a mark.
-- **What it costs him.** Seven years before a log took a line under his name alone. He does not hear what he renders. His name is on every rendering with how sure he is of it, and the error is his: in 2813 it cost him a buyer's lost hull time. And nothing he has cried in twenty-two years has carried his name, since the channel has no place for one.
+- **What it costs him.** Seven years before a log took a line under his name alone. He does not hear what he renders. His name is on every rendering with how sure he is of it, and the error is his: in 2818 it cost him a buyer's lost hull time. And nothing he has cried in seventeen years has carried his name, since the channel has no place for one.
 - **Where it fails.** It gives a bearing and never a speaker. It cannot tell an answer from a joke, a guess or a falsehood. Nothing called in it is an agreement. So a translator of the far word can render everything that does not bind, and what binds is on a sheet he did not sign for the buyer and in a mark he cannot read.
 
 He is kept to one language pair. The page does not say which human languages he works in.
@@ -82,17 +82,17 @@ Every item below is **origin: extension**, and the rule it extends is named with
 
 ### `src/characters/teo-quaye.md` (new)
 
-1. **A cargo broker in Freyari and a translator of one band's far word.** In the band from 2804 UCSD; seven years with each line checked by somebody the page does not name; renderings under his own name from 2811. Extends `ollune.md`, *Trade* (*"traders"*, *"a merchant"*, *"human commercial counterparties"*).
+1. **A cargo broker in Freyari and a translator of one band's far word.** In the band from 2809 UCSD; seven years with each line checked by somebody the page does not name; renderings under his own name from 2816. Extends `ollune.md`, *Trade* (*"traders"*, *"a merchant"*, *"human commercial counterparties"*).
 2. **The joke, as the seed gives it.** He tells every buyer that he charges for everything, by the rendering, by the hour of standing off, for weather and for any question. His account has one line. He also puts the list out through the hull at the start of a stand-off. The far word is where the people's page puts them: *"Argument, news, poetry, insult, boast and alarm all live there"*.
 3. **How a buyer's side reaches a shoal.** A signed sheet stays aboard, because a sheet is mass, and its terms go out in the far word, cried by him. Extends *Mass Is a Tax* and the page's line that the Ollune are *"unusually literal about what other species sign"*. It follows the frame in `contact-design.md`, section 1 (*A human's binding answer*), which is proposed there and not ruled. See *Open points*, 3.
 4. **What holds the conflict.** A broker who cries the sheet is in the courier's position, and the page says so in the people's page's own words. Three arrangements stand against it, and the page says that no rule asks them of him. He files each sheet with his rendering beside it and shows both to anyone. The mark is rendered by a reader the buyer brings, whom he does not suggest. His fee is one ledger entry, agreed beforehand and the same whether the hull comes up full or empty.
 5. **One meeting, 2825 UCSD: nine days standing off a shoal, with a buyer's agent new to Cirrane.**
    - An alarm is cried at the hull. The agent takes it for a complaint, asks him to find out who raised it, and signs a statement that the hull is sound. Both tensions are the people's page's own: an alarm that *"costs nothing, binds nothing"* and a question that *"does not translate"*, and a people literal about what is signed.
    - He puts out neither. He asks the engineer to look, cries *heard, at the hull*, and adds a line to his list: a charge on the hull, for the warning. Calls come back. He renders two, declines a third, and logs that the two might be jokes.
-   - The engineer finds a radiator running hot on that flank. It is trimmed, and the alarm is not cried again. The agent reads the log and takes the statement back. It had been signed for under an hour and had been untrue for all of it.
+   - The engineer finds a radiator running hot on that flank. It is trimmed, and the alarm is not cried again. The agent reads the log and takes the statement back. It had been signed for less than an hour and had been untrue the whole time.
    - **The page does not say how the band took the list.** It gives what was called back, on what bearings, and what the agent then did.
 6. **The fair trade, shown in the same meeting.** He reads the buyer's sheet to the agent as a shoal would hold it. A confidentiality clause comes out, since the Ollune *"treat the human commercial instinct toward non-disclosure as a straightforward description of an agreement that does not exist"*. A promise the agent had only spoken goes onto the sheet, with a term for what is to be done if no hull comes. Both changes fall on the party that pays him.
-7. **The fumble, by the rule of 12 December 2026** (*a hero drops the bag, and then works out why*). In 2813 he rendered a far-word answer correctly, *it will*, and gave it to a buyer as the shoal's answer. The buyer took hull time on it, and the hull came back to nothing. He found no error in his log until he read it as the buyer had: no line said what the words bound anyone to. He entered the lost hull time against his own account, and every line since begins *far word* and ends *no speaker*. It is the handbook's second failure, the correct transcript and the wrong meeting. It ends in understanding, and nobody is punished.
+7. **The fumble, by the rule of 12 December 2026** (*a hero drops the bag, and then works out why*). In 2818 he rendered a far-word answer correctly, *it will*, and gave it to a buyer as the shoal's answer. The buyer took hull time on it, and the hull came back to nothing. He found no error in his log until he read it as the buyer had: no line said what the words bound anyone to. He entered the lost hull time against his own account, and every line since begins *far word* and ends *no speaker*. It is the handbook's second failure, the correct transcript and the wrong meeting. It ends in understanding, and nobody is punished.
 8. **Six character notes**, each an act or a refusal. One says where the joke fails: a buyer took the list for his terms and went elsewhere.
 9. **Marked absent:** birth year, family, world of birth, where he lives; who checked his lines; which human languages he works in; the band and its shoals, which the Archive lists in a notation it does not reproduce; every buyer, agent, reader and hull; when the joke began; anything from the band that names him; what he looks like.
 
@@ -105,7 +105,7 @@ Every item below is **origin: extension**, and the rule it extends is named with
 - **Whether another band's far word differs.** The page says that the record does not say. Varga's reader had worked *"other stand-offs in other bands"*, so nothing here says that a reader cannot.
 - **A trade tongue.** *What two peoples speak across a table* is open in `language-design.md`. Nothing here answers it: he works in one band's far word and the buyer's own language, and there is no shared third.
 - **No word of the far word, and no conlang.** Every call is given in translation, with its bearing.
-- **What the Ollune think.** One character note has him decline to say it. The page states no Ollune view of him, of the list or of humans beyond what the people's page already holds.
+- **What the Ollune think.** One character note has him decline to say it. The page gives calls as they were called, with a bearing and no speaker, and draws no Ollune view from any of them. Two kinds of call touch him: one that says he cries badly, which he rendered for the log, and the charges that came back in 2825, which he logged as possibly jokes. Each is a far word, and the page holds nobody to it.
 - **A repeatable answer.** The joke is not a move that works on a people. The page records one stand-off, says the list does not always do its work, and claims nothing of its effect in the band.
 - **The tone rule.** The joke is at his own expense or the hull's. The agent's reading of the alarm is a reasonable one from a human frame, and is not laughed at.
 - **Season 21.** Nothing on Lentane, the Ossiri or Strozzi's party, and nothing on whether he is ever cast. The treatment's line that he is not cast stands.
@@ -142,7 +142,7 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 | Status | *Active* | Living and at work in 2826 UCSD |
 | Role line | *Cargo broker and translator of the far word, one band of Freyari, Cirrane* | The seed's two words, with the channel |
 | The peoples | Human buyers and the shoals of one Ollune band | See question 1 and *Open points*, 1 |
-| His dates | In the band from 2804; alone from 2811; the mistake in 2813; the meeting in 2825 | Chosen. His age is not given |
+| His dates | In the band from 2809; alone from 2816; the mistake in 2818; the meeting in 2825 | Chosen. His age is not given |
 | The years of learning | Seven, with each line checked | Chosen. *No weekend fluency* |
 | One band | He does not render a band he has not stood off in | Chosen, as his practice and not a fact about the language |
 | The list of charges | By the rendering, by the hour of standing off, for weather, for any question; in the band, for hearing, for answering, for waiting | Chosen. The seed gives only that he says he charges for everything |
@@ -152,6 +152,7 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 | The sheet | Stays aboard; cried by him | See *Open points*, 3 |
 | The three arrangements | Sheet and rendering filed together and shown to anyone; the buyer's own reader for the mark; the flat fee | Chosen, and stated as his own and not a rule |
 | He reads no marks | He has never learned to | Chosen |
+| A signature beside a mark | The page gives the lore's words, that the Ollune are *literal about what humans sign*; it quotes Vellire's Codex account for a signing kept *as near word*, as hers; and it says that the record does not rank a false signature | The equation is in the Codex only, so the page does not make it in the Archive's voice |
 | The meeting | Nine hull days in 2825; a catalyst lineage; an agent new to Cirrane | Chosen |
 | The alarm and its cause | *The air has gone wrong, at the hull*; a radiator on that flank running hot | Chosen. The words follow `language-design.md`, question 2 |
 | The calls that came back | A charge on the hull for being heavy; a charge for the charge; a third not rendered | Chosen. *Heavy* is the people's page's word, and is *"not flattering"* |
@@ -174,13 +175,14 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 
 ## Figures, for Opus to check
 
-1. **His years.** 2804 and seven years give 2811. From 2804 to 2826 is twenty-two years. From 2804 to 2813 is nine, which is the *nine years* of the mistake.
+1. **His years.** 2809 and seven years give 2816. From 2809 to 2826 is seventeen years. From 2809 to 2818 is nine, which is the *nine years* of the mistake.
 2. **The counts on the page.** The channel withholds *three things*, and three are listed. He has *three arrangements*, and three are listed. Calls came back and he *rendered two* and declined *a third*. The opening list has three charges, one is added, and two come back.
 3. **The same two words.** Each line of the watch's log is headed *far word*.
 4. **Lift and warm air.** `ollune.md`: an Ollune floats by *"holding its envelope above ambient temperature"*. For a body buoyant by warmth, lift goes with the difference between the gas inside and the air outside, so air warmed by a hull's radiator holds that body less. Whether a hull holding station in Cirrane's temperate shell sheds heat through something the record would call a radiator, and whether one running hot could be felt at a flank, are Opus's to check. The record uses *radiator* of hulls and stations elsewhere.
 5. **A human in a hull hears nothing of the air outside it.** `contact-design.md`, section 1, derives that the far word does not cross a hull on its own.
 6. **Nine days.** Varga's carrier stood off twelve while marks were composed, so nine is within what the record shows.
 7. **Whether a shoal's price can be cried.** Position corrections are weightless, and the Ollune's own position calls are far word (`cirrane.md`, *The Long Eye*).
+8. **2809 UCSD, unverified.** No page read dates human trade at Cirrane. The Federation page puts first contact with the Rangers *"decades after"* the charter of 2723 UCSD and has the Federation's seat on the Oversight Council first filled in 2791. 2809 is eighteen years after that seat. Whether human buyers were standing off shoals by then is not on a page, and the year is his to move.
 
 ## Open points, as options
 
