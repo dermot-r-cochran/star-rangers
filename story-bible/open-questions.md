@@ -1129,7 +1129,7 @@ The first chapter of Season 22, *A Half Abroad*, of the thread *The Fifth Millen
 7. **Whether the file's grades are named:** (a) *sole*, then *consistent* in the margin, the entry left as it stood; (b) *entered at its grade*.
 8. **The two focus lines** proposed in `focus.md`: (a) as written; (b) his wording; (c) held.
 
-**Owed, and not decisions:** a chapter image (none is filed, and no prompt is written; the prompt is Opus's); before Episode 2, the master's voice and the two letters.
+**Owed, and not decisions:** before Episode 2, the master's voice and the two letters.
 
 ## The Fifth Millennium, its first season: *A Half Abroad* (proposed Season 22) — `fifth-millennium-season-treatment.md`, 23 December 2026 — TREATED by Fable at his *"start the Fifth Millennium treatment now"*; RULED 23 December 2026, all fourteen as recommended (*"All as recommended"*, `origin: accepted`); nothing drafted, nothing registered
 
