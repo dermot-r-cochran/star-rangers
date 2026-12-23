@@ -243,9 +243,20 @@ reading*.
 
 ---
 
+## The Cerebraun answer for *What Do They Tell Their Children About Us?* — `intake-2026-12-23-what-they-tell-their-children.md`, addendum, 23 December 2026 — RULED, and published
+
+Asked *"whether the Cerebraun should now join the children's explainer, What Do They Tell Their Children About Us?"*, he answered, verbatim: *"Yes"* (`origin: accepted`; the other course offered was to leave them out, the recommendation twice before). Drafted (`origin: extension`): a late answer from Tavesh, set after the desk's closing note, in three parts on the first channel. The seven answers, both desk notes, the Told's telling and the title card are unchanged. New with it: the desk put the question to the Hegemony through the data exchange; the Prime Ganglion's office noted it and sent nothing more; Tavesh answered afterwards under Tavesh's own name; and no young one has asked Tavesh. Nothing is said of how the Cerebraun raise or teach their young, which stays not established. The sites that carry the page are the same as before.
+
+**RULED 23 December 2026** (`origin: accepted`). Given the answer in full and asked whether to publish it with all three choices as recommended, he answered, verbatim: *"Publish as recommended"*. All three are (a), and it is published. The choices as put to him:
+
+1. **The place and the count.** (a) Recommended, as drafted: a late answer, the seven and the card unchanged. (b) An eighth answer among the others, with *seven* turned to *eight* and the card re-set.
+2. **The teller.** (a) Recommended, as drafted: Tavesh. (b) Merovai. (c) Vaurel. (d) An unnamed Cerebraun. (e) A filing of the Prime Ganglion's office.
+3. **The office's *noted*.** (a) Recommended, as drafted: kept. (b) Cut.
+4. **Publish it.** His.
+
 ## Season 23, *The Humans File*: the regrading, drafted — `intake-2026-12-23-s23-the-humans-file.md`, 23 December 2026 — RULED 23 December 2026, *"Publish as recommended"*; published; one question reopened
 
-**RULED 23 December 2026** (`origin: accepted`). Given the four chapters in full and asked *"Once you've read them, shall I publish the four chapters with all five choices as recommended?"*, he answered, verbatim: *"Publish as recommended"*. All five below are (a). **Open again, and not answered:** whether the Cerebraun now join *What Do They Tell Their Children About Us?*, which he ruled would wait until this story was written. The four chapter pictures and Merovai's portrait, owed then, were filed the same day (`images.md`, sections 148 and 149).
+**RULED 23 December 2026** (`origin: accepted`). Given the four chapters in full and asked *"Once you've read them, shall I publish the four chapters with all five choices as recommended?"*, he answered, verbatim: *"Publish as recommended"*. All five below are (a). **Open again, and not answered:** whether the Cerebraun now join *What Do They Tell Their Children About Us?*, which he ruled would wait until this story was written. **Answered, 23 December 2026:** asked whether the Cerebraun should now join the page, he answered *"Yes"* (`origin: accepted`). The answer, from Tavesh, was published the same day on his *"Publish as recommended"*: see the addendum at the end of `intake-2026-12-23-what-they-tell-their-children.md`. The four chapter pictures and Merovai's portrait, owed then, were filed the same day (`images.md`, sections 148 and 149).
 
 His words: *"Yes, all as recommended"* (23 December 2026, `origin: accepted`), on the treatment; and two directions of the same day (`origin: his`): *"The present day humans still eat meat but are less violent in general"* and *"So they almost view the humans as dangerous aliens at first"*. Four chapters, S23E01C01 to C04, a character page for the classifier, and a thread, as a draft pull request. Nothing is canon until he says so.
 
@@ -257,7 +268,7 @@ Open (`origin: recommendation`, (a) in each; bases in the intake):
 4. **Whether a human names the Coherence Wars on the page.** (a) Recommended, as drafted: no; Tamura gives the span and the dead, unnamed. (b) She names them once.
 5. **A sentence on meat for the published account.** (a) Recommended: none. (b) One sentence in `cerebraun.md`, drafted in the intake.
 
-Filed since: the four chapter pictures and Merovai's portrait (`images.md`, sections 148 and 149). Owed: Known History lines on four character pages and the station's page; and, now the story is drafted, whether the Cerebraun join the children's page.
+Filed since: the four chapter pictures and Merovai's portrait (`images.md`, sections 148 and 149). Owed: Known History lines on four character pages and the station's page; and, now the story is drafted, whether the Cerebraun join the children's page. (Answered *"Yes"* the same day; the answer is published, see the section above.)
 
 ## The Cerebraun view of humans, dated; and a Cerebraun viewpoint storyline — `intake-2026-12-23-cerebraun-view-of-humans.md`, `cerebraun-viewpoint-treatment.md`, 23 December 2026 — RULED 23 December 2026, *"Yes, all as recommended"*; nothing open here
 
@@ -268,7 +279,7 @@ His words: *"Cerebraun view humans as having violent ancestors 300 years ago rat
 **Part A, the correction** (`origin: recommendation`, (a) in each):
 
 1. **How the older direction and the new one are carried.** (a) Recommended, as drafted: keep both, the predator descent and the gods as the account's deep layer and the three centuries as its near end. (b) Replace, with the older version moved to the Codex as one author's opinion (his rule of 13 December); this would reopen *The Cerebraun account of humans in a Cerebraun voice*, far below, settled (A) by Fable on 19 October. (c) As (a), with the wars named inside the account.
-2. **Whether the Cerebraun now join *What Do They Tell Their Children About Us?*** (a) Recommended: not yet, decide after the storyline lands. (b) An eighth answer now, as a filing of the office. This reopens choice 3 of the section below, which he ruled (a) the same day, before this ruling.
+2. **Whether the Cerebraun now join *What Do They Tell Their Children About Us?*** (a) Recommended: not yet, decide after the storyline lands. (b) An eighth answer now, as a filing of the office. This reopens choice 3 of the section below, which he ruled (a) the same day, before this ruling. **Since ruled, 23 December 2026:** asked whether the Cerebraun should now join the page, he answered *"Yes"* (`origin: accepted`). The answer, from Tavesh, was published the same day on his *"Publish as recommended"*: see the addendum at the end of `intake-2026-12-23-what-they-tell-their-children.md`.
 3. **Whether the Archive's own paragraph names the Coherence Wars.** (a) Recommended, as drafted: yes, as the Archive's count back, with what the Hegemony has not said beside it. (b) The span only.
 
 **Part B, the treatment** (`origin: recommendation`, (a) in each; all six are in the treatment with their bases):
@@ -288,7 +299,7 @@ One Codex page, `src/codex/what-do-they-tell-their-children.md`. His words: *"Pu
 
 1. **Publish it?** Recommended: yes.
 2. **Which sites carry it.** (a) Recommended, and as filed: the main site, *Young Star Rangers*, the Told children's site and those above them. (b) The pets site and `starquest.site` as well.
-3. **The Cerebraun.** (a) Recommended: left out of this page. (b) An eighth answer, on his direction about how hard it may be.
+3. **The Cerebraun.** (a) Recommended: left out of this page. (b) An eighth answer, on his direction about how hard it may be. **Since ruled, 23 December 2026:** asked whether the Cerebraun should now join the page, he answered *"Yes"* (`origin: accepted`). The answer, from Tavesh, was published the same day on his *"Publish as recommended"*: see the addendum at the end of `intake-2026-12-23-what-they-tell-their-children.md`.
 
 ---
 

@@ -28,7 +28,7 @@
 ## Who does not, and why
 
 - **The Ossiri.** His ruling of 22 December 2026: only what the contact party saw, measured or tentatively read is on record. How they raise their young and what they know of anyone else are not. They neither teach nor are mentioned. (`ossiri-pages-draft.md`)
-- **The Cerebraun.** Their published account of humans is hard (*"violent, warlike, vicious and savage"*). Softening it for children would be a change made silently, and repeating it would break the no-fear, no-ranking register. Open: see below.
+- **The Cerebraun.** Their published account of humans is hard (*"violent, warlike, vicious and savage"*). Softening it for children would be a change made silently, and repeating it would break the no-fear, no-ranking register. Open: see below. **Since ruled, 23 December 2026:** asked whether the Cerebraun should now join the page, he answered *"Yes"* (`origin: accepted`). The answer, from Tavesh, was published the same day on his *"Publish as recommended"*: see the addendum at the end of this file.
 - **The Krenyi, the Veyr:** spoken of, not asked. The page says so. The Veyr were cut for length.
 - **The Prismeri, the Verdani:** left out for length. The First Wings Prismeri are adults and are not to be written as children.
 - **Solstavi, Doreth, the Convened, Meridian's people, Spiralites, and every people on paper only:** the record is silent on what they know of others, on their young, or on both.
@@ -77,7 +77,7 @@ His words: *"Publish it"* (23 December 2026), in answer to the report that quote
 
 1. **Publish it?** Recommended: yes.
 2. **Which sites carry it.** (a) Recommended, and as filed: the main site, *Young Star Rangers* (`young.fianilchruinne.com`), the Told children's site (`told.fianilchruinne.com`), and the general and contemplative sites above them. Two existing tags do it, `young-star-rangers` and `below-the-roof`, the way *The Legend of Saint Aoife* and *Where the Tellings Run Out* are placed. No tier or gate moves. (b) The pets site and `starquest.site` as well, by the `undercover-pets.com` tag. Not recommended: nothing on the page is about the pets.
-3. **The Cerebraun.** (a) Recommended: leave them out of this page. (b) Add an eighth answer in their three-part form, written with his direction on how hard it may be.
+3. **The Cerebraun.** (a) Recommended: leave them out of this page. (b) Add an eighth answer in their three-part form, written with his direction on how hard it may be. **Since ruled, 23 December 2026:** asked whether the Cerebraun should now join the page, he answered *"Yes"* (`origin: accepted`). The answer, from Tavesh, was published the same day on his *"Publish as recommended"*: see the addendum at the end of this file.
 
 ## The claims table (Fable's, as drafted, before the review's repairs)
 
@@ -251,3 +251,80 @@ Each claim in the draft, with the published words that support it, or **EXTENSIO
 ### How a people treats its young (every instance)
 
 All are a teller's *I tell*, none a custom. Recorded: Ovruhn *"as we tell it to children"*; Ilveth young on one floor who ask; Chthonari young and the floor; young in an Ollune hold; a Pelagene holding a depth; Mnemari *"teaching the very young"*; Told small ones told the tellings. Added by the draft, all **EXTENSION**: that any of these young ask about other peoples; a young one at Tsittak; pupils of the Mnemari teller; that Vela's seam would be sent a letter; the reader's brother. No school, game, rite, song, family form or stage of life is invented.
+
+## Addendum, 23 December 2026: the Cerebraun answer, RULED and published
+
+**Status.** Drafted by Fable. **RULED 23 December 2026** (`origin: accepted`). Given the answer in full and asked whether to publish it with all three choices as recommended, he answered, verbatim: *"Publish as recommended"*. All three are (a), and it is published.
+
+### The decision (`origin: accepted`)
+
+After Season 23 was published he was told that one choice was left: *"whether the Cerebraun should now join the children's explainer, What Do They Tell Their Children About Us?"* His answer, verbatim: *"Yes"*. The other course offered was to leave them out, which was the recommendation on this page's choice 3 (a) and on Part A choice 2 (a) of `intake-2026-12-23-cerebraun-view-of-humans.md` (*not yet, decide after the storyline lands*). Both are superseded by this answer.
+
+What made the answer possible is his, from the same day (`origin: his`): *"Cerebraun view humans as having violent ancestors 300 years ago rather than in the 29th century"*; *"The present day humans still eat meat but are less violent in general"*; *"So they almost view the humans as dangerous aliens at first"*. The first dated the hard account. The other two became Season 23, *The Humans File*.
+
+### What was drafted (`origin: extension`, each his to strike)
+
+The rules it extends: the page's own form (one teller, one bracketed line from the desk, a short telling to that teller's young); *The Codex is not canon; each entry is canon for its author*; and the four tests for an unprompted extension (derived, adds without moving, closes no shadow, a reader would recognise it as already true).
+
+- **The teller is Tavesh**, the keeper of channels at the Halyx liaison office. Tavesh holds no office, works on a station where humans work, once asked whether a precaution was kept, met the classifier's posting, and knows the roll (`tavesh.md`; S23E01C01 and C03). Tavesh's three-part answers come *"in the order the centres finished thinking"* (`tavesh.md`), which the answer uses: the part that says who has asked comes last. The mark for the skin stands at the end of the first part, where Tavesh has just said that what is said on the skin lands on no one.
+- **The place is after the desk's closing note**, as an answer that came late. *"Seven answers came back"* stays true, the title card (*Seven answers to one question, and one telling*) stays true, and the seven answers, the two desk notes and the Told's telling are unchanged. The Told's telling is still the page's end.
+- **The form** is the Cerebraun's own: three parts, on the first channel, with one place marked `Second channel: marked as also given in display. Not carried.`, the mark *What the Limbs Already Were* uses.
+
+### New facts (`origin: extension`)
+
+1. **The desk put the question to the Hegemony through the data exchange, and the Prime Ganglion's office noted it and sent nothing more.** The route is derived: the desk says each question went by the route the teller's earlier account came in by, and the Cerebraun history came by the exchange. That the office noted and did not answer is new. It keeps the Hegemony as cool as the record has it.
+2. **Tavesh answered afterwards, through the same exchange, under Tavesh's own name and no office's seal.** New, and the largest invention here: a keeper with no office sends to a party the Hegemony does not command, on the Hegemony's own exchange. It is the point where the Hegemony may read looser than Season 23 shows it. *What the Limbs Already Were* allows for it: a history given by a single Cerebraun *"would be that Cerebraun's"*, and the office *"does not decline the Archive that reading"*. `tavesh.md` says Tavesh's work goes out under the office's seal and nobody's name. This is not the office's work, and the bracket says so.
+3. **What the Administrator-Voice's office made of the sending, the desk has not been told.** A marked absence, new only as an absence.
+4. **No young one has asked Tavesh.** The ones who ask are new to the station. That more than one newcomer has asked rests on Tavesh's *"I do not know who first asked"*.
+5. **Tavesh had read the file.** Derived from Tavesh's own line in S23E01C03, *"I have never set the roll beside the file"*.
+6. **The answer is later than the late summer of 2829 UCSD**, since Tavesh speaks of never having laid the roll beside the file. The page stays undated and the answer gives no year.
+
+### Kept out, on purpose
+
+- **How the Cerebraun raise or teach their young, and who tells them.** Nothing is asserted. There is no parent, household, school, rite or stage of life. Tavesh says *"No young one has asked me"*, and the telling is what Tavesh tells newcomers. This is Akkit's conditional (*"If a young one asks me"*) in a Cerebraun order. Life cycle is ruled not established (`species-design.md`, *Cerebraun*, point 6; `mind-design.md`), so it is on the never-without-him list.
+- **The four words.** The answer says *"hard words"*, *"for a people who hunted and fought"*, and does not print them.
+- **The source of the reading**, any Hegemony dating, a Cerebraun lifespan, and the wars. *"Three hundred years"* is the file's own span, and *"The Administrator-Voice here has kept one desk that long"* is `sohrel.md`'s. A line that made three hundred years short *"at our desks"* was cut in review, because it said something general about how long a Cerebraun lives.
+- **Any verdict on the file.** It is not called wrong, withdrawn or replaced, and humans are not called safe. *"The file is still kept. About the ones in the corridor it says nothing, and it never did."* The first sentence is the Prime Ganglion's office's two lines in S23E01C04. The second is the file as Merovai found it in S23E01C01.
+- **The wording of Merovai's grade.** The chapters do not show Tavesh reading it, so Tavesh does not quote it.
+
+### The claims table for the answer
+
+| Claim | Support |
+| --- | --- |
+| The question went to the Hegemony by the exchange | `what-the-limbs-already-were.md`: *"under the standing data-exchange arrangement"*. That this question went the same way: **EXTENSION** |
+| The Prime Ganglion's office noted the question and sent nothing more | **EXTENSION**. The office's manner: *"formally noted"* (`cerebraun-hegemony.md`) |
+| One person answered, under their own name and no seal | **EXTENSION**. Allowed for by *"would be that Cerebraun's"* (`what-the-limbs-already-were.md`) |
+| Three parts, in the order they came | `tavesh.md`: *"arrive in the order the centres finished thinking"* |
+| Words and skin at once; the exchange carries the words only | `cerebraun.md`, *Communication*; `what-the-limbs-already-were.md`: *"The exchange carries the first channel and no other"* |
+| A human has a front; both eyes on one side; the whole human aimed | S23E01C01: *"Each had a front. All the eyes a human had were on one side of it, in a pair, and whatever the pair faced, the whole of the human was aimed at."* |
+| Upper limbs draw in; one watches the door | S23E01C01: *"Every upper limb Merovai had drew in"*; *"One upper limb had turned its eyes to the door"*; Sohrel's limb on the door |
+| "Let them" | **EXTENSION**. Rests on Sohrel: *"did not think less of a classifier for it"* |
+| The turning aside; "It is a courtesy. I think." | S23E01C01, Tavesh: *"They do that. The turning. It is a courtesy. I think."* |
+| An old file with hard words, for a people who hunted and fought; the last of the fighting about three hundred years back | S23E01C01: *"the descendants of predators"*, the four words, *"the last of the violence about three centuries back"*. The paraphrase is Tavesh's |
+| The Administrator-Voice has kept one desk that long | `sohrel.md`; S23E01C02: *"Three centuries in one portfolio"*. Nothing general is said of how long a Cerebraun lives |
+| A roll of the office's humans, a span beside each name, none long | S23E01C03, Tavesh: *"It is on the roll. Each of them has a span against the name, and none is long."* |
+| Nobody the file is about is alive | S23E01C03: *"None"*; Tavesh: *"It is so."* |
+| The file is still kept | S23E01C04: *"The reading stood on the Hegemony's file as it had stood"* |
+| About the ones in the corridor it says nothing, and never did | S23E01C01: *"Of the humans since, it used none of the four words, and said nothing else either."* |
+| Never laid the roll beside the file; nobody asked | S23E01C03, Tavesh: *"I have never set the roll beside the file."* *"Nobody asked me to."* |
+| No young one has asked Tavesh | **EXTENSION** |
+| Newcomers ask whether a precaution is kept; none is kept; Tavesh once asked | S23E01C01: *"None is kept."* *"The question is reasonable. I asked it."* |
+| Humans do not read skin; say what you like on yours, and it lands on no one | S23E01C01, Tavesh: *"They read the instrument. They do not read skin. You may say what you like on it, in any room on this station, and it lands on no one."* |
+| They eat together at the middle of their day, at one long table, fronts turned toward each other; most days some of it is animal | S23E01C03: *"At the middle of their day"*; *"with their fronts turned inward toward each other"*; *"Most days there is some"* |
+| "Stand where the door is. Nobody will mind you." | S23E01C03, Tavesh: *"Nobody will mind you. Stand where the door is."* |
+| The desk's note: one person, nine centres; three parts; the account is the Hegemony's and not the Archive's; its hard words are for humans of about three centuries back and before | `cerebraun.md`, *What the Cerebraun Make of Humans* |
+
+### Which sites carry it
+
+Checked by running the edition filters on the page before and after the change. The set is the same: the main site, `sciencefiction.site`, `fellowshipoflight.org`, `church-space.site`, `young.fianilchruinne.com` and `told.fianilchruinne.com`. The pets site, `starquest.site` and `fellowshipoflight.site` do not carry it, as his ruling of 2 (a) has it. The new `cerebraun` tag moves nothing. Tavesh's page, `cerebraun.md`, *What the Limbs Already Were* and Season 23 are not carried by the young site or the Told site, so the answer explains the skin channel where it stands, and its links read as plain text on the children's edition.
+
+### Measured
+
+The answer is about 300 words with its bracket and the desk's mark, against 212 to 266 for the seven with their brackets, so it is the longest on the page by about 35 words. Flesch-Kincaid grade 2.8 by the same rough count that gives the seven 2.5 to 3.3. The count is a drafter's script and not `tier-read.py`, which has no tier for a Codex page. The two new desk notes are at about 5, where the desk's closing note already stands.
+
+### Open for him (`origin: recommendation`)
+
+1. **The place and the count.** (a) Recommended, as drafted: a late answer after the desk's closing note, the seven and the title card unchanged. (b) An eighth answer among the others, before the Mnemari's, with *seven* turned to *eight* in the desk's notes, the front matter and the card, which `scripts/make-codex-cover.ps1` re-sets. Basis for (a): everything already published stays word for word; the card is not made untrue; the Cerebraun's own account says the voice arrives after the limbs; and the answer then stands beside the Told's telling, a file nobody has checked beside *a stranger is somebody who has not yet been told*.
+2. **The teller.** (a) Recommended, as drafted: Tavesh. (b) Merovai, in the classifier's three parts: the reading, what it has survived, what would unseat it. (c) Vaurel, who teaches classifiers. (d) A Cerebraun the record does not name. (e) A filing of the Prime Ganglion's office, which was the earlier offer. Basis for (a): Tavesh holds no office, so the answer is one person's and not the Hegemony's; the chapters already show Tavesh explaining humans to a newcomer; and Tavesh's order of parts supplies the humour without a joke being made.
+3. **The office's *noted*.** (a) Recommended, as drafted: the desk says the Prime Ganglion's office noted the question and sent nothing more. (b) Cut the sentence, and the late answer comes with no account of the office. Basis for (a): without it, a keeper answering an outside archive reads as a warmer Hegemony than the record holds. The larger invention is new fact 2, the sending itself, and every teller but an office filing (choice 2 (e)) needs it.
+4. **Publish it.** His.
