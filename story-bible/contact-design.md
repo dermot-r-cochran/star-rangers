@@ -1157,6 +1157,47 @@ from this section that a chapter has not carried.
 
 ---
 
+## 7. The basin world: the floor, the stages and the cloud belt
+
+Added 23 December 2026 (Opus, carrying Fable's design). The source is
+`design-2026-12-23-barsuni.md`, section 8, which derives the rooms from the
+world Dermot ruled that day (choice 1 (a), *"All as recommended"*,
+`origin: accepted`). Nothing here is new. The world and its people, the
+Barsuni, have no page and belong to the second cycle, so they are left out of
+the table below. **No meeting is designed:** no finder, date, route or party.
+
+- **On the floor, a human needs a cooled suit and its own breathing gas,** as
+  a diver does (derived). The air is at 3 bar and 40 °C, close to saturated,
+  with 0.09 bar of carbon dioxide. A scrubbing mask is not enough.
+- **Coming up takes stages** (derived). Someone who has stayed on the floor
+  carries nitrogen at 2.3 bar, as after a long dive to about twenty metres.
+  The plains halve the pressure, and a ship at one bar cuts it to a third.
+- **On the plains and the high ground,** a mask that scrubs carbon dioxide is
+  enough, as on Ilenne.
+- **A Barsuni away from the floor** needs 3 bar, 40 °C and wet air: a room
+  somebody built. No such room is designed.
+- **The cloud belt is nobody's ground.** At 24 °C and 2.2 bar a human needs a
+  tight scrubbing mask and nothing more. A Barsuni is cold there and can bear
+  it, as the carriers do. Neither is at ease.
+
+**What carries between them.** Voice carries well in the floor's dense air.
+How a voice crosses a suit is not designed. A gloved visitor leaves no taste
+on anything, so nothing they hand over says who made it. A thing rinsed in
+rain is how the Barsuni give formally to a stranger (`language-design.md`,
+*The Barsuni*). How a visitor answers either is left to a treatment.
+
+**Held for the treatment** (choice 12 (a)). *The mirror:* a visitor stops at
+fixed heights for fixed times by a table they mostly could not work out,
+which is itself a recipe that survived. *The tension:* who can agree to be
+told why a working works. The first thing a Barsuni would ask a visitor is
+where their claim has failed.
+
+### What a page would need
+
+Nothing until a first season of *The Fifth Millennium* is planned.
+
+---
+
 ## Every people, one table
 
 How each people in `species-design.md` meets others physically, and by which

@@ -571,6 +571,7 @@
     {"path":"src/images/codex/weighing-the-neighbours.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/wender-funeral-address.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/what-came-in-the-water.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
+    {"path":"src/images/codex/what-do-they-tell-their-children.jpg","source":"card","tool":"scripts/make-codex-cover.ps1","note":"Designed codex title card, lettering set by script; no generator","tagged":true,"iptc":"digitalCreation","updated":"2026-12-23"},
     {"path":"src/images/codex/what-it-will-carry.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/what-prayer-is-for.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/what-still-does-work.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},

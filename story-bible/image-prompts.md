@@ -8205,6 +8205,13 @@ python scripts/ossiri-plate-mend.py K.png <round 2, K, take 2> M.jpg 923 1113 53
 
 J and K are tagged `card` (digitalCreation), L and M `composite-ai` (compositeWithTrainedAlgorithmicMedia).
 
+## 23 December 2026 — Codex title card, What Do They Tell Their Children About Us? (Opus, desktop)
+
+Drawn, not generated. The Survey Archive family (`images.md` § 110), since the Archive's receiving desk compiled the page: the pale blue accent and the `shelf` mark. The command of record:
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "WHAT DO THEY TELL","THEIR CHILDREN","ABOUT US?" -Category "CULTURAL RECORD" -Subtitle "Seven answers to one question, and one telling" -Institution "Young readers' shelf, Ceridwen Archive, Aethelrock" -Author "SURVEY ARCHIVE, RECEIVING DESK" -Motif rules -Accent "#8FA8D8" -Symbol shelf -Out src\images\codex\what-do-they-tell-their-children.jpg
+
 ## 23 December 2026 — Season 21, Episode 7, both chapters (Opus) — A PICKED for the first; the second NOT PICKED
 
 Dermot picked **A** on 23 December 2026, verbatim *"Yes, do both"*; it is filed as `src/images/chapters/s21e07c01.jpg`. B, E, F and G were passed over.
