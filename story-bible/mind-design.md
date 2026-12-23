@@ -1198,6 +1198,78 @@ changes the first half in practice, so it is his.
 - **(c) Leave it not established,** and let the first chapter that shows a
   workplace decide.
 
+## The Barsuni, answered as far as the design goes
+
+Added 23 December 2026 (Opus, carrying Fable's design). **The people have no
+page.** The source is `design-2026-12-23-barsuni.md`, sections 4, 6 and 7,
+whose choices 3 to 9 Dermot ruled on 23 December 2026 (*"All as
+recommended"*, `origin: accepted`). Nothing here is new. What that file marks
+*proposed* outside a numbered choice stays his to amend.
+
+1. **Certain of what a thing is made of, and who handled it.** Taste in the
+   working pads is the master sense. **The blind spot is the cause with no
+   taste:** heat, time, height, the air, anything too small to see, and any
+   harm that comes slowly. Their record of failures is the instrument they
+   built for exactly that.
+2. **Thought is a recipe:** an order of steps, with a place and a season. An
+   argument is a report: *it failed for me, here, then.*
+3. **The first move** is to ask where a thing has failed.
+4. **Never scarce: substances. Always scarce: a second place to try them.**
+5. **A machine is a working with no failures on file.** The first question
+   about an artificial mind is where its bank is.
+6. **What a posting would cost:** tasteless things. A clean room is a room in
+   the dark. Whether any ever serves is not established.
+7. **Youth is knowing the verse and having no failures.** Adulthood is the
+   first failure fired and given.
+
+**A working** is a recipe that survived, with five parts: its steps, its
+water, its height, its season and its failures. Some steps can be followed by
+taste. Some matter for a cause with no taste. Some are accidents nobody dares
+drop, because nobody can tell them from the second kind. *The reason is
+missing and the number is right.*
+
+**The tally.** A failure is pressed into clay as a few marks, broken in two
+and fired. One half stands in the practitioner's open **bank**. The other
+goes to whoever the failure fell on. A record is honest if every half abroad
+has its mate in the bank. Telling a failure is a duty where someone else was
+involved, and a choice otherwise.
+
+**Adept** is conferred by nobody. It describes a person whose bank others
+walk to before they try a thing, and it lapses if a half turns up with no
+mate. A neighbour distrusts the short bank and never the long one.
+
+**The few who do no workings** are the very young, and the carriers while
+they are away from their own water. A carrier is someone in a spell of a
+life, not a kind of person.
+
+**The eighth question, where they differ most from us.** The close bond is
+between two who hold halves of each other's failures. Kin are those raised on
+the same water. *Career* is absent, since nearly everyone is a practitioner
+by eating. *Status* is turned over: standing follows failures kept in the
+open. *Violence* is graver than ours, because a wound that stays wet kills.
+*War* is not supplied between basins, and inside one it is unanswered;
+nothing says they are peaceful. The full table is in the design.
+
+**What their word points at.** The part of a working that holds for no cause
+anyone can taste. It is an honest name for what works and is not understood,
+in their mouths and never in the record's.
+
+**The ninth question.** How they relate to the Cascade is **not established**.
+About their own workings they hold three opinions. Most say the tasteless
+part belongs to the place and the season. Some say it is given, by a giver. A
+few leave a step out on purpose, on themselves, and fire what happens.
+
+### What a Barsuni cannot do (from the design)
+
+Judge a substance from another basin by its name. Tell which of two steps did
+the work when both were always done together. Know a slow harm in one
+lifetime. Trust a thing with no taste of a maker on it.
+
+**Traps.** They are not the visitors' past, and science is not their destiny.
+Whether every people reaches science is his open question, *"Is science an
+archetype and will all people discover it when ready?"*, and the design fits
+either answer.
+
 ## How a people holds standing — social and functional order, people by people
 
 Dermot's question, 14 October 2026, verbatim: *"Social and functional
@@ -2466,8 +2538,9 @@ limit, *"unless it makes them seem like Tolkien Elves or mythical beings"*
 | Convened (`the-convened.md`) | Two clocks: a working lasts as long as its task, and a body outlasts it. The end of a working is not a death from age | How long a body lives, and how the Convened come to be |
 | Doreth (`planets/aspenar.md`) | Nothing | Everything |
 
-The Tessellate belong to the second cycle, whose record is unplanned, and are
-left out.
+The Tessellate and the Barsuni belong to the second cycle, whose record is
+unplanned, and are left out. (Barsuni youth is answered in their own section
+above, 7; added 23 December 2026.)
 
 ### What holds across the peoples
 
