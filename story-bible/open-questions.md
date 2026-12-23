@@ -1110,13 +1110,15 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*. **Closed 14 December 2026 (stale):** the hives and stand were edited and the image_alt changed in #2799 (13 December 2026).
 
-## S22E01, *Stops* — `intake-2026-12-23-s22e01.md`, 23 December 2026 — DRAFTED by Fable on his *"Start Episode 1"*; HELD for his reading; eight choices OPEN
+## S22E01, *Stops* — `intake-2026-12-23-s22e01.md`, 23 December 2026 — DRAFTED by Fable on his *"Start Episode 1"*; RULED 23 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`)
 
-The first chapter of Season 22, *A Half Abroad*, of the thread *The Fifth Millennium* and of the second cycle, drafted on his word of 23 December 2026, verbatim *"Start Episode 1"* (`origin: his`). The treatment's fourteen choices and the designs' seven and twelve are `origin: accepted`. Everything else in the chapter is `origin: extension`. The eight choices below are `origin: recommendation` and none is ruled. **The pull request is held and must not be merged until he has read the chapter.**
+The first chapter of Season 22, *A Half Abroad*, of the thread *The Fifth Millennium* and of the second cycle, drafted on his word of 23 December 2026, verbatim *"Start Episode 1"* (`origin: his`). The treatment's fourteen choices and the designs' seven and twelve are `origin: accepted`. Everything else in the chapter is `origin: extension`.
+
+**RULED 23 December 2026** (`origin: accepted`): (a) on every choice, verbatim *"All as recommended"*. He was shown the opening, the question and answer, the line on the way down and the ending, with a link to the whole chapter, and nine numbered choices with their alternatives. The ninth was the line *"Late Salt had asked where, and had been told how long"*: (a) keep it, taken; (b) cut it. He was told in the same message that, if he approved, the previous and next links would be made to stay within each cycle and the chapter would then be published. That is recorded as the tenth.
 
 **In brief.** One chapter, three viewpoints (Late Salt, Juna Varrow, Sabine Greenward), about 3,600 words. A carrier home from a crossing rinses in the rain at the terrace and watches a visitor stand the first halt on the stair and go on. The carrier has set a verse against the halt for the third time, calls it a working, and asks the keeper where it has failed. She answers that in thirteen years it has not. The carrier says *Given, from the visitors: their stops keep them* and takes it down the wall. Next morning the camp log is read in: thirteen years on the ground, no incident. The thread and Season 22 are registered. No lore, glossary or character page is written, the chapter links no Archive page, and no first-cycle page is changed.
 
-**Open, each with (a) recommended:**
+**The choices as put, (a) taken in each:**
 
 1. **The title:** (a) *Stops*; (b) *Given*; (c) *Where It Has Failed*. The `comment_id` follows the title until the merge.
 2. **The question's wording:** (a) *"The standing on the stair. Where has it failed?"*; (b) *"Your stops on the stair. Where have they failed?"*; (c) *"The standing on the stair. Where has it failed, and for whom?"*
@@ -1127,7 +1129,7 @@ The first chapter of Season 22, *A Half Abroad*, of the thread *The Fifth Millen
 7. **Whether the file's grades are named:** (a) *sole*, then *consistent* in the margin, the entry left as it stood; (b) *entered at its grade*.
 8. **The two focus lines** proposed in `focus.md`: (a) as written; (b) his wording; (c) held.
 
-**Owed, and not decisions:** a chapter image (none is filed, and no prompt is written; the prompt is Opus's); an Opus read of the chapter and its sums; before Episode 2, the master's voice and the two letters.
+**Owed, and not decisions:** a chapter image (none is filed, and no prompt is written; the prompt is Opus's); before Episode 2, the master's voice and the two letters.
 
 ## The Fifth Millennium, its first season: *A Half Abroad* (proposed Season 22) — `fifth-millennium-season-treatment.md`, 23 December 2026 — TREATED by Fable at his *"start the Fifth Millennium treatment now"*; RULED 23 December 2026, all fourteen as recommended (*"All as recommended"*, `origin: accepted`); nothing drafted, nothing registered
 

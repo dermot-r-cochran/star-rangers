@@ -12,7 +12,7 @@ const { loadCharacterPages } = require("./lib/character-pages");
 const { imageSize } = require("./lib/image-size");
 const { isPlaceholderImage } = require("./lib/placeholder-marker");
 const { seasonPortraits } = require("./lib/season-portraits");
-const { episodeNeighbours, seasonNeighbours } = require("./lib/episode-nav");
+const { chapterNeighbours, episodeNeighbours, seasonNeighbours } = require("./lib/episode-nav");
 const { readingMinutes, chapterPosition } = require("./lib/reading-time");
 const { shortSetting } = require("./lib/short-setting");
 const { followNeighbours } = require("./lib/follow-character");
@@ -721,14 +721,9 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addFilter("episodeNeighbours", (chapters, season, episode) => episodeNeighbours(chapters, season, episode));
   eleventyConfig.addFilter("seasonNeighbours", (chapters, season) => seasonNeighbours(chapters, season));
 
-  eleventyConfig.addFilter("previousChapterIn", (chapters, id) => {
-    const index = (chapters || []).findIndex((c) => c.data.id === id);
-    return index > 0 ? chapters[index - 1] : null;
-  });
-  eleventyConfig.addFilter("nextChapterIn", (chapters, id) => {
-    const index = (chapters || []).findIndex((c) => c.data.id === id);
-    return index >= 0 && index < chapters.length - 1 ? chapters[index + 1] : null;
-  });
+  // Inside the chapter's own cycle (lib/episode-nav.js).
+  eleventyConfig.addFilter("previousChapterIn", (chapters, id) => chapterNeighbours(chapters, id).previous);
+  eleventyConfig.addFilter("nextChapterIn", (chapters, id) => chapterNeighbours(chapters, id).next);
 
   // Same neighbor-lookup pattern as previousChapterIn/nextChapterIn, for
   // journal-entry.njk's own prev/next links - matched by url rather than a
