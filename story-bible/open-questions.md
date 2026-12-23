@@ -1133,14 +1133,14 @@ The second chapter of Season 22, *A Half Abroad*, drafted on his word of 23 Dece
 2. **How the private letter reaches the page:** (a) Sabine gives it to the keeper to read, and it is quoted in full; (b) Sabine reads two lines aloud; (c) named and entered, not shown.
 3. **The grade on the Council's reply:** (a) *sole*, named, on the keeper's stated ground; (b) *consistent*; (c) *carried*; (d) no grade named.
 4. **Whether the report of 4266 was Juna's own:** (a) yes, entered at twenty-five; (b) an older keeper's.
-5. **What the Council asks, and its closing paragraph:** (a) three questions, and *every seat assented* after seven sittings; (b) without the closing paragraph; (c) without the questions.
+5. **What the Council asks, and its closing paragraph:** (a) three questions, and *every seat assented* after seven sittings; (b) without the closing paragraph; (c) without the questions; (d) the third question made plainer, *whether you would still go if you were asked to*.
 6. **The master names his own failing as a keeper:** (a) kept, from the Krenyi page; (b) cut.
 7. **Two lines that come nearest to pointing** (*an entry sent out for a second name*; *somebody had been thirty in the spring of 4271*): (a) keep both; (b) cut the first; (c) cut the second.
 8. **Where the chapter ends:** (a) on the master's answer and the terrace's evening line; (b) on the keeper's entry.
 
 **Said in the intake and not a choice:** the dates alone do not force *"a party that had met two carriers once"*, so the Council is made to say that it wrote on the one report and did not wait.
 
-**Owed, and not decisions:** a chapter image and its prompt, and a check of the intake's sums, both Opus's.
+**Owed, and not decisions:** a chapter image and its prompt, a check of the intake's sums, and a Benevolent Critic read, all Opus's.
 
 ## S22E01, *Stops* — `intake-2026-12-23-s22e01.md`, 23 December 2026 — DRAFTED by Fable on his *"Start Episode 1"*; RULED 23 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`)
 
