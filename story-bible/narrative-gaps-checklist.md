@@ -269,6 +269,14 @@ against `src/seasons/` on 20 October 2026 and held.
   saying, what Vantry wrote, and the party's standing as Nakagawa entered it.
   With it the season has all seven episodes written and ruled.
 
+- [ ] **The Fifth Millennium, first season: *A Half Abroad*, working
+  title.** Treated 23 December 2026 (`fifth-millennium-season-treatment.md`)
+  at his *"start the Fifth Millennium treatment now"*: a proposed Season 22,
+  the second cycle's first, set in 4275 to 4276 UCSD on the Barsuni's world.
+  Thirteen choices wait for his ruling (`open-questions.md`). Nothing is
+  drafted, the thread `fifth-millennium` is not registered, and the season
+  is not counted in the tables above.
+
 ### Thread completion: the map of 27 November 2026
 
 Asked for by Dermot on 27 November 2026 (*"Yes Option 1 - completion of each

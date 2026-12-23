@@ -199,6 +199,10 @@ His words, later the same day, verbatim: *"no upper limit for non-human peoples 
 
 **Wording.** The phrasings in this section, apart from his quoted words, are chosen and not dictated. They stay his to amend.
 
+## Cross-reference: the first season, as a treatment (23 December 2026)
+
+His words, relayed by the coordinating session on 23 December 2026 (`origin: his`): *"Fifth Millennium"*, chosen over a second New Cotswolds season and over no new season, then *"start the Fifth Millennium treatment now"*. **TREATED by Fable the same day** in `fifth-millennium-season-treatment.md`: a proposed Season 22, *A Half Abroad*, with thirteen numbered choices, each `origin: recommendation`, none ruled. Two of them belong to this intake: the name and nature of the second cycle's institution (ruling 2), and whether Toval, Syra or any named person of 2826 appears (*Ruled, 15 December 2026*). The thread stays reserved and unregistered, and no chapter is drafted before he rules. Indexed in `open-questions.md`.
+
 ## Who wrote it
 
 Fable designed the 15 December choices on who survives; Opus recorded his ruling and his word on the Krenyi lifespan. Opus recorded the direction, measured it against the record and put the readings. No narrative prose and no design were written. Opus also recorded the 14 December addendum and checked it against the record; it designs nothing. Opus recorded the 15 December addendum on Tobble's universe the same way, and kept the withheld phrase out of this repository.
