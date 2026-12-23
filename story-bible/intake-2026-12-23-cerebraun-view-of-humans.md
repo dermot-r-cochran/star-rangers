@@ -10,6 +10,8 @@ Two messages in a row, 23 December 2026, verbatim:
 
 > A reverse viewpoint storyline in which Cerebraun view humans as a potential threat at first
 
+**RULED 23 December 2026** (`origin: accepted`). Asked *"Shall I go ahead with all of this: publish the correction once reviewed, have the four chapters drafted as a short season, and leave This Is Sixty without a picture?"*, he answered, verbatim: *"Yes, all as recommended"*. For Part A that rules choices 1 and 3 below as drafted, (a) on each: **both directions are kept**, the predator descent as the account's deep layer and the three centuries as its near end; and **the Coherence Wars are named only in the Archive's voice**, as its own count back, with what the Hegemony has not said beside it. Also offered and not taken: replacing the older direction, and giving the span only. Choice 2 is ruled (a): the Cerebraun stay out of the children's page until the storyline is written. Part B is ruled in the treatment, and drafted as Season 23 (`intake-2026-12-23-s23-the-humans-file.md`), where his two further directions of the day are recorded verbatim: *"The present day humans still eat meat but are less violent in general"* and *"So they almost view the humans as dangerous aliens at first"* (`origin: his`).
+
 ## The reading (Claude's, his to correct; `origin: extension`)
 
 - **The first is a ruling on the published account.** The Hegemony's account of humans (`src/lore/cerebraun.md`, *What the Cerebraun Make of Humans*) is about ancestors. The violence it describes belongs to humans of about three centuries ago. It is not a description of the humans the Cerebraun know in the record's present, the 29th century UCSD.

@@ -4,6 +4,8 @@ Unpublished planning note, written before any chapter is drafted. It answers Der
 
 Written by Fable as planning. The sample near the end is marked NOT CANON and is there to be heard, not kept.
 
+**RULED 23 December 2026** (`origin: accepted`). Asked *"Shall I go ahead with all of this: publish the correction once reviewed, have the four chapters drafted as a short season, and leave This Is Sixty without a picture?"*, he answered, verbatim: *"Yes, all as recommended"*. So ruled, (a) on each of the six choices below, with one change of place: **the premise is the regrading**; **it is a short season of its own, one episode of four chapters, and not S03E08**, because S03E07 is published as Season 3's last episode and would lose its ending (Season 23, Season 22 being *A Half Abroad*); **the viewpoints are the classifier and Sohrel, with no human viewpoint**; **when the peoples first met and how the Hegemony learned of the wars are left unsaid**; and **the Cerebraun stay out of *What Do They Tell Their Children About Us?* until this story is written**. Also offered and not taken: premises 2 and 3, a place inside Season 3, and a human viewpoint. Where *Form and place* below recommends S03E08, this ruling replaces it. Two further directions of the same day, on meat and on how strong the first fear is, are recorded with the draft: `intake-2026-12-23-s23-the-humans-file.md`. The four chapters are drafted there as Season 23, *The Humans File*, waiting for him.
+
 ## Where the record stands
 
 **The Hegemony's account of humans** is on `src/lore/cerebraun.md`, attributed and not adopted. With the ruling of 23 December it is an account of ancestors, the last violent ones about three centuries back, and not of the humans of the record's present.
