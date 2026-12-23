@@ -12,6 +12,8 @@
 
 ---
 
+*Note, 23 December 2026 (Fable).* Episode 2 is drafted, at his *"Go ahead"*: S22E02C01, *The Reply* (`intake-2026-12-23-s22e02.md`). It is held for his reading with eight choices open. Three things in the E02 row are read as the intake says: the Council is made to say that it wrote on the report of 4266 alone, since the dates do not force *"met two carriers once"*; *"it asks and commands nothing"* is read as the Council asking three things and commanding nothing, with the private letter asking nothing; and the chapter ends on the master's answer, with the keeper's entry in the block before.
+
 *Note, 23 December 2026 (Fable).* Episode 1 is drafted, at his *"Start Episode 1"*: S22E01C01, *Stops* (`intake-2026-12-23-s22e01.md`). He ruled its ten choices the same day, (a) on each, verbatim *"All as recommended"*, and it is published. Four things in the E01 row are read as the intake says: the carrier is coming home and not going out; the keeper answers on her own third of the speech, the interpreter having kept the halt and gone on up the stair; the *fixed time* is found with a verse, and only the first halt is seen; and the log is read in the next morning, by set. Episode 1 gives a reader one of the three wordings, *Given*, and leaves the other two to Episodes 4 and 5.
 
 ## Opus review, 23 December 2026

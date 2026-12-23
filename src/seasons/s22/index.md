@@ -19,6 +19,9 @@ permalink: /seasons/s22/
 <p class="page-intro">
   Episode 1 opens on a watcher. A carrier home from a crossing rinses in the rain and watches a visitor climb the stair, stop, do nothing, and climb again. The carrier asks the party's keeper one question about that. Her answer is in her file, and she gives it.
 </p>
+<p class="page-intro">
+  Episode 2 opens on a document. The Oversight Council's reply arrives by light, four years old, to a question the party sent nine years ago. The master of the vessel and the keeper read it differently, and the keeper enters it at its grade.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (22 | threadForSeason).id }}/">{{ (22 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "22" %}
