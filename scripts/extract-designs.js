@@ -188,7 +188,7 @@ const DESIGNS = [
     page: true,
     images: [
       { path: "lore/eden-space-habitat.jpg", check: "card", evidence: ["src/lore/eden-space-habitat.md", "Designed cover for Eden Space Habitat"], note: "A designed card." },
-      { path: "lore/eden-ring-rail.jpg", check: "interior", evidence: ["src/lore/eden-ring-rail.md", "A clean rail platform on the inner rim of a ring habitat"], note: "The Ring-Rail page: the inner rim." },
+      { path: "lore/eden-ring-rail.jpg", check: "interior", evidence: ["src/lore/eden-ring-rail.md", "beside a stone platform set in grass on the inner floor of a ring habitat"], note: "The Ring-Rail page: the inner rim." },
     ],
   },
   {

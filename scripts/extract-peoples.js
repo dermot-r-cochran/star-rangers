@@ -363,6 +363,17 @@ const PEOPLES = [
     pageBody: ["src/lore/solstavi.md", "A Solstavi is long, broad and low"],
     portraits: {},
   },
+  {
+    id: "ossiri", name: "Ossiri", page: "src/lore/ossiri.md", places: null, species: ["Ossiri"],
+    frame: null,
+    design: {
+      heading: "The Ossiri, of Lentane — a body from the stand", scope: "body sheet; ruled Plan B, two clasps and a line",
+      date: { text: "15 December 2026; all six choices ruled 15 December 2026", quote: "Status: all six choices RULED, 15 December 2026." },
+      body: "A deep, broad fore-body about 0.9 m long", colour: "A dusky russet-plum for both stems and nap",
+    },
+    pageBody: ["src/lore/ossiri.md", "An Ossiri has a deep, broad fore-body near a metre long, carried level"],
+    portraits: {},
+  },
   // Designed in species-design.md, no page yet (19 December 2026).
   {
     id: "caldra", name: "The people of Caldra", page: null, places: null, species: [],
@@ -398,17 +409,6 @@ const PEOPLES = [
     portraits: {},
   },
   {
-    id: "ossiri", name: "Ossiri", page: null, places: null, species: ["Ossiri"],
-    naming: { standing: "the people's own name, ruled 15 December 2026", quote: "Ossiri is the people's own name" },
-    frame: null,
-    design: {
-      heading: "The Ossiri, of Lentane — a body from the stand", scope: "body sheet; ruled Plan B, two clasps and a line",
-      date: { text: "15 December 2026; all six choices ruled 15 December 2026", quote: "Status: all six choices RULED, 15 December 2026." },
-      body: "A deep, broad fore-body about 0.9 m long", colour: "A dusky russet-plum for both stems and nap",
-    },
-    portraits: {},
-  },
-  {
     id: "comitari", name: "Comitari", page: null, places: null, species: ["Comitari"],
     naming: { standing: "working name", quote: "Comitari (working name)" },
     frame: null,
@@ -416,6 +416,17 @@ const PEOPLES = [
       heading: "Comitari (working name) — one root, seven worlds", scope: "body sheet; ruled Plan D2, image study owed",
       date: { text: "18 December 2026; ruled in full 19 December 2026", quote: "Status, 19 December 2026: RULED in full." },
       body: "Three limbs, alike in length and thickness, each about 1.3 m", colour: "On the Old Ground it is dark behind and pale ahead",
+    },
+    portraits: {},
+  },
+  {
+    id: "barsuni", name: "Barsuni", page: null, places: null, species: ["Barsuni"],
+    naming: { standing: "Dermot's name; their own word", quote: "Their own word for magical powerful ones" },
+    frame: null,
+    design: {
+      heading: "The Barsuni — a body from the basin world", scope: "body sheet; ruled Plan A, four stands in a diamond",
+      date: { text: "ruled 23 December 2026", quote: "RULED 23 December 2026" },
+      body: "A compact body whose back is a ridge", colour: "deep wine-brown under a pale, dusty, blue-grey bloom",
     },
     portraits: {},
   },
