@@ -1192,9 +1192,151 @@ which is itself a recipe that survived. *The tension:* who can agree to be
 told why a working works. The first thing a Barsuni would ask a visitor is
 where their claim has failed.
 
+### The rooms of *A Half Abroad* (added 23 December 2026, Fable)
+
+For Season 22 (`fifth-millennium-season-treatment.md`, *Owed before
+Episode 1*, point 2), at his *"Start now"*. Every point is
+`origin: extension` of the ruled world (`design-2026-12-23-barsuni.md`,
+sections 1 and 8) and of the treatment, except **the pressure the camp lives
+at, which is choice 7 of `design-2026-12-23-half-abroad.md` and not ruled**.
+Figures are marked *design* (the ruled world), *derived*, *assumed* or
+*chosen*. **Opus has checked none.** The floor is never entered and nothing
+is designed for it.
+
+**Three levels of one wall.**
+
+| Place | Above the floor | Pressure | Mean | What a human wears | Mark |
+|---|---|---|---|---|---|
+| The camp | 5.5 km, 2 km back from the rim | 1.46 bar | 4 °C | a scrubbing mask outdoors | design; the 2 km chosen |
+| The night stop | 4.0 km | 1.79 bar | 14 °C | a scrubbing mask | design |
+| The terrace | 2.5 km | 2.19 bar | 24 °C | a tight scrubbing mask | design |
+
+**The camp** (chosen). Twelve people, in soft shelters that hold the plains'
+own pressure. Their work is to scrub carbon dioxide, warm the air and wet
+it. A room kept at one bar there would have 0.46 bar pressing inward on
+every wall, for no gain: the plains' oxygen, 0.26 bar, is ample. So the
+camp lives at 1.46 bar, and a climb from the terrace ends there. The
+treatment's figures list *"shelter 1.00"*. That is read here as the low
+setting of the pressure shelter, taken only by someone going aboard
+(*choice 7*). The camp stands 1 km off the carriers' way. Nothing is cut,
+dug or fixed, and everything stands on feet.
+
+**The pressure shelter** (chosen). The camp's one rigid hull: a cylinder
+2.4 m across and 6 m long with a lock. It holds from 1.00 bar to 3.00 bar
+against the 1.46 outside, so its wall is pressed inward by up to 46 kPa
+and outward by up to 154 kPa. It has two uses. Someone going up to the
+vessel is brought from 1.46 to 1.20 bar, held twelve hours, and brought to
+1.00 (assumed). And it is where E04's *"day under pressure"* is spent: the
+eldest is taken back to 2.2 bar, the terrace's pressure, and let down to
+1.46 over about twenty hours (assumed, for Opus). No Barsuni enters it.
+
+**The wall** (derived from the design's *stairs … cut into the walls*; the
+rest chosen). The carriers' way climbs 3,000 m from the terrace to the rim.
+Low on the wall it is a cut stair, and higher a worn way with steps cut at
+the worst places. The steps are made for a fore foot that goes first: a
+low rise and a deep tread, which a human takes in two paces. The party
+walks it. It hangs no line and builds nothing on it.
+
+- *Bare walking time.* A steady 250 m of rise an hour in 1.11 g (assumed)
+  is 3,000 ÷ 250 = **12 hours**, too much for one push. So the climb is two
+  walks of six hours with a night between, in a carried shelter that is set
+  and struck each time.
+- *The reasoning used, and its confidence.* A body that has stayed at the
+  terrace holds nitrogen at 0.775 × 2.19 = **1.70 bar**. What matters is
+  that figure over the whole pressure outside, and not one pressure over
+  another. The limit taken is the slowest tissue of the Bühlmann ZH-L16
+  diving model: half-time 635 minutes, tolerated nitrogen 0.2327 + P ÷
+  0.9653 bar. The tissue follows the breathed nitrogen as p = p_in + (p₀ −
+  p_in) × 0.5^(t ÷ 635). **Confidence: low to moderate.** The coefficients
+  are from memory. The model was made for divers at rest in water, not for
+  a walker working hard in cold dry air. The mask's scrubbing and the
+  air's argon were not counted. **For Opus.**
+
+| What | Nitrogen in the slow tissue ÷ pressure outside | Mark |
+|---|---|---|
+| The limit at the plains | (0.2327 + 1.459 ÷ 0.9653) ÷ 1.459 = 1.20 | derived |
+| Lifted straight to the plains | 1.70 ÷ 1.459 = 1.17, which is 85% of the room between the outside pressure and the limit | derived |
+| Lifted straight to one bar | 1.70 ÷ 1.00 = 1.70, against a limit of 1.27 and the old halving rule's 0.79 × 2 = 1.58 | derived |
+| Walked in one push, no stops | 1.52 ÷ 1.459 = 1.04 | derived |
+| Walked by the table | 1.40 ÷ 1.459 = 0.96 | derived |
+
+**The table, as it came with the vessel** (chosen; the last column derived).
+It is for a stay of more than sixty-four hours, six half-times of the slow
+tissue, after which the table treats every stay alike. It has no column
+for age.
+
+| Step | Height | Pressure | Time | Slow tissue at the end, and over the outside |
+|---|---|---|---|---|
+| Leave the terrace | 2.5 km | 2.19 bar | | 1.70 bar, 0.78 |
+| Climb, then the first stop | 3.0 km | 2.05 | 2 h, then 20 min | 1.69, 0.83 |
+| Climb, then the second stop | 3.5 km | 1.92 | 2 h, then 20 min | 1.67, 0.87 |
+| Climb to the night stop | 4.0 km | 1.79 | 2 h | 1.64, 0.91 |
+| The night | 4.0 km | 1.79 | 14 h | 1.49, 0.83 |
+| Climb, then the third stop | 4.5 km | 1.68 | 2 h, then 20 min | 1.47, 0.88 |
+| Climb, then the fourth stop | 5.0 km | 1.56 | 2 h, then 40 min | 1.43, 0.92 |
+| Climb to the rim | 5.5 km | 1.46 | 2 h | 1.40, 0.96 |
+
+Before the first leg the table has **a halt of ten minutes at 2.6 km**
+(2.16 bar), 100 m up the stair and in sight of the terrace in most
+weather. By this reasoning it does nothing: the slow tissue moves by
+0.0003 bar. The table has it, and nobody has left it out.
+
+The whole takes 27 hours 50 minutes, a little over one day of that world.
+On this reasoning the walk itself does most of the work. The stops and the
+night add margin, and the reasoning cannot say which of them matters. That
+is what the treatment needs: a recipe nobody in the camp could derive, kept
+because it has not failed. In nine years of stays of about ten days it did
+not. The eldest's stay before E04 is more than forty days (chosen). The
+table treats the two alike. **No table exists for a body of her years, and
+this one is not corrected for age.** What the physician may honestly
+suspect, and cannot test, is for the drafts: that such a body has some part
+slower than the table's slowest. The record says nothing on it. E07's
+added stop is hers to place. A second night at 5.0 km is offered.
+
+**The terrace** (chosen). A natural ledge at the top of the gatherers'
+reach, where the carriers' way leaves the cloud, and where carriers rest
+before the cold. No basin works it. In the wet season it stands in cloud
+and rain, and of the climb only the first halt, 100 m up the stair, is
+seen from it in most weather. Three things of the party's stand on it, on feet:
+
+- **The dry room.** Where the party sleeps and eats on a stay: a soft
+  shelter at the terrace's own 2.19 bar, scrubbed and dried. The treatment
+  does not name it, and a stay of days needs it.
+- **The warm room** (E03). A rigid room 4 m by 3 m and 2 m high, with a
+  lock 2 m long. It takes the cloud belt's own air, which is the floor's
+  mix, and presses it to **3.0 bar**. It warms it to 40 °C and wets it
+  with rain it catches. The door is 1.2 m wide and 1.5 m high and opens
+  inward, so 0.81 bar across it holds it shut with (3.00 − 2.19) × 10⁵ ×
+  1.8 = 146 kN (derived). While the room holds its pressure nobody outside
+  can open it: *shut from inside* is the physics as well as the choice.
+  Whoever is in the lock sets how fast it fills and empties, by a bar a
+  forked limb can lift. Nothing is assumed about what a Barsuni body needs
+  in going in or out.
+- **The row,** from E05, in the open beside the warm room.
+
+**The warm room's two failures** (chosen, for E03 and E05). In the wet
+season of 4267 a film of the world's own rot took the door seals and the
+room lost its pressure overnight. In the dry season of 4270 the cloud
+thinned, the catch ran dry and the room's air dried for some days. Nobody
+was inside either time. The physician mended both and cleaned every
+surface by the camp's process, which is why the door carries no taste.
+
+**What carries from the look of 2826** (`twenty-ninth-century-look`
+gathers rulings for 2826). *Carries, as physics or as ruled:* no force
+field, hologram or projected display; a readout read by the room's light;
+nothing lit that need not be; kept and clean; the uniform under the mask.
+*Does not carry:* any object, corps or rank by its 2826 name. The season
+names a made thing by its work. *Assumed, not ruled:* that the taste for
+plain, receding technology held for fourteen centuries.
+
+**Traps.** A cable, lift or rail on the wall, which no rule of the party's
+allows. A warm room drawn as a cage, a kennel or a diving bell with a
+window. A carrier shown inside the camp, or a human below the terrace.
+
 ### What a page would need
 
-Nothing until a first season of *The Fifth Millennium* is planned.
+Nothing. The treatment settles that no page is written for anything in the
+season.
 
 ---
 

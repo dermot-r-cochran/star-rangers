@@ -1163,6 +1163,120 @@ vessel is *the vessel* until the drafts name it.
   and Lentane is given as a count of days and as nothing else
   (`intake-2026-12-16-measure-design.md`, *The certificate and the dates*).
 
+### K. A one-crew sublight survey vessel (*A Half Abroad*, the basin world, 4172 to 4275 UCSD)
+
+Added 23 December 2026 for Season 22 (`fifth-millennium-season-treatment.md`,
+*Owed before Episode 1*, point 1), on Dermot's word of that day, verbatim
+*"Start now"*. The design is Fable's and every point is `origin: extension`
+of the pulsed-drive figures on `src/lore/the-fusion-ceiling.md` and of
+principles 6, 7, 11, 13 and 14, except **how it gets home, which is choice 1
+of `design-2026-12-23-half-abroad.md` and not ruled**. Each figure is marked
+*canon*, *derived*, *assumed* or *chosen*. **Opus has not checked a sum.**
+Nothing is canon until a chapter carries it. The vessel is not named, stays
+in orbit and is never on the page. This sheet belongs to 4275, and no
+first-cycle page learns of it.
+
+- **Not an ark** (derived from the treatment's settled line). One crew of
+  about forty set out and the same crew arrived. It carries no generations,
+  no farms for thousands and no company to outlast. What it shares with
+  sheet A is the drive.
+- **The drive** (canon figures; the sums derived). Pellets fired in a
+  magnetic nozzle, exhaust at a thirtieth of light, a two-hundredth of a g
+  for ten years to a twentieth of light, a coast, and ten years to brake.
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | Speed gained in ten years | 0.005 × 9.807 m/s² × 3.156 × 10⁸ s | 15,480 km/s, 0.0516 of light | derived |
+  | Mass ratio, one leg | e^(0.05 ÷ 0.0333) = e^1.5 | 4.48 | derived |
+  | Mass ratio, out and stopped | e³ | 20.1: nineteen parts fuel to one | canon, checked |
+  | Arrival mass | wheel 9,000 t; spine, drive, tanks and radiators 4,000; landing craft, javelins and tenders 1,200; fuel works 1,500; spares 300 | **16,000 t** | chosen |
+  | Departure mass | 16,000 × 20.09 | 321,400 t | derived |
+  | Fuel, one way | 321,400 − 16,000 | **305,400 t** | derived |
+  | Burnt speeding up, and braking | 321,400 − 71,700; 71,700 − 16,000 | 249,700 t; 55,700 t | derived |
+  | Thrust at departure | 3.214 × 10⁸ kg × 0.049 m/s² | 1.58 × 10⁷ N | derived |
+  | Jet power at departure | ½ × 1.58 × 10⁷ × 9.99 × 10⁶ | 7.9 × 10¹³ W | derived |
+  | Tank volume | 305,400 t ÷ 0.092 t/m³ (frozen hydrogen, assumed) | 3.3 million m³: a stack 90 m across and 520 m long | derived |
+
+  The jet power is 245 kW for each kilogram of ship. Principle 14 caps a
+  *continuous* drive at 1 to 10 kW/kg because its heat leaves by radiator.
+  The published page gives the arks *"a different drive on the same
+  ceiling"*, whose energy goes *"straight into the exhaust"*, and this
+  sheet takes that as written. **Flagged for Opus,** as a figure the page
+  implies and does not state.
+- **A tenth of light is not available** (derived; it settles the treatment's
+  first clash). On this exhaust a tenth needs e⁶, about four hundred parts
+  to one. The longevity and regions intakes used a tenth as *"arithmetic,
+  not a ruling on speed"*. This vessel cruised at a twentieth.
+- **The wheel and its weight** (principle 6; the size chosen). The drum is
+  so short that it is a wheel: floors **110 m from the axis**, two decks,
+  12 m wide, 691 m round, about 16,600 m² of floor for forty people and
+  what feeds them. It spins about the line of travel (principle 7). It ran
+  at **2.85 rpm for 1.00 g** (110 × 2.85² ÷ 895) for most of the crossing
+  and was brought to **3.0 rpm for 1.11 g** (110 × 3.0² ÷ 895), the basin
+  world's weight, in the last years, so that the crew arrived walking in
+  it. Three rpm is the ark's own working figure (sheet A). Thrust weight
+  was a slight lean aft for twenty of the ninety years and nothing since.
+  The air aboard is at 1.00 bar.
+- **The layout** (derived, as sheet A). A spine that does not turn: the
+  tank stack forward, with the stores and water packed round the wheel's
+  decks as its shielding; the wheel; the radiators; the nozzle aft. It left
+  about 800 m long and mostly tank. Dull, unmarked and unlit, with no
+  window band. Its mind keeps it (treatment, choice 11 (a)), and nothing is
+  said here of that mind.
+- **Where it waits** (chosen). A high orbit of the basin world, clear of
+  its air. No height is given, because no page will show it.
+- **How it gets home** (*choice 1, not ruled; (a) is drawn here*). The
+  outward nineteen parts were all burnt in arriving, and the way home needs
+  the same again. Carrying both would have meant 403 parts to one at
+  departure. So the return fuel is made at the far end, from ice, by works
+  the vessel carried.
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | What a pellet is | one part deuterium, burnt; four parts ordinary hydrogen, thrown | 1 : 4 | assumed; the page does not say |
+  | Energy the exhaust needs | ½ × (9.99 × 10⁶ m/s)² | 5.0 × 10¹³ J/kg | derived |
+  | Energy in deuterium burnt through | | 3.45 × 10¹⁴ J/kg | assumed |
+  | Share that must reach the exhaust | 5.0 ÷ (3.45 × 10 ÷ 5) | 72% | derived |
+  | Deuterium for the return | 305,400 ÷ 5 | 61,100 t | derived |
+  | Deuterium in a tonne of water | 2 × 1.56 × 10⁻⁴ × 2.014 ÷ 18.015 | 34.9 g (Earth's ratio, assumed) | derived |
+  | Water passed | 61,100 t ÷ 34.9 g/t | 1.75 × 10⁹ t: 1.9 km³ of ice, a block 1.24 km on a side | derived |
+  | Rate, over eleven years | 1.75 × 10⁹ t ÷ (11 × 3.156 × 10⁷ s) | 5.0 t a second | derived |
+  | Ordinary hydrogen | 244,300 t ÷ 0.112 | from 2.2 million t of the same water | derived |
+  | If a pellet were all deuterium | 305,400 t ÷ 34.9 g/t | 8.8 km³ of water, 25 t a second | derived |
+
+  The ice is a small body beyond the star's snow line (assumed to exist; it
+  is not named, placed or described). The tank stack was left there in 4263
+  with the works, which are machines and are tended from the vessel. The
+  tanks were full in 4274 (chosen). **When the vessel leaves is not fixed
+  by the fuel and is not a date in the season,** which has no deadline. To
+  go, it leaves orbit, mates with the stack and burns for ten years.
+  **The weakest figure on this sheet** is the works: whether 1,500 t of
+  plant can pass five tonnes of meltwater a second and take the deuterium
+  from it was not worked. For Opus.
+- **Down and up** (canon, `src/lore/ascent-javelins.md`: never the same
+  vehicle). Down by a folding glider with braking engines, as sheet J. Up
+  by a field javelin that comes down on the glider's back with its
+  propellant aboard, so that nothing is made on the ground. The hydrogen
+  and oxygen are from the ice works.
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | Speed of a low orbit | √(10.93 × 6.881 × 10⁶) | 8.67 km/s, against Lentane's 4.95 | derived |
+  | Climb, with losses | 8.67 + about 1.3 | 10.0 km/s | assumed |
+  | Mass ratio, rocket alone | e^(10.0 ÷ 4.4) | 9.7 | derived |
+  | A javelin of 14 t with six aboard | 14 × 9.7 | 136 t at the throw | derived; an upper bound, since the air-breathing leg is not credited |
+
+  A climb is costly, so it is rare. **The twelve change by sixes every
+  third basin year** (chosen; 3 × 1.42 = 4.27 years): in about 4266, 4270
+  and late 4274, and next in about 4279. No craft flies in the season. A person
+  going up spends a day in the pressure shelter first
+  (`contact-design.md`, section 7). The landing ground is bare rock 3 km
+  from the camp, and a throw leaves steam and a heated rock.
+- **What is lit.** Nothing, but the plume of a throw.
+- **What this sheet keeps shut.** The vessel's name and mind, its builders,
+  the corps that sent it, the other bodies of the basin world's system, and
+  the relay star (`design-2026-12-23-half-abroad.md`, section 8).
+
 ---
 
 ## How a prompt uses this
@@ -1306,5 +1420,11 @@ vessel is *the vessel* until the drafts name it.
   his to amend: every mass, the 350 km orbit, the rotor's figures, the
   120-hour and 240-hour check intervals, and the field core's 1.5 t, which no
   page supports.
+- The one-crew sublight survey vessel (K), 23 December 2026. **One choice
+  is his and not ruled:** how it gets home (`design-2026-12-23-half-abroad.md`,
+  choice 1; (a) fuel made from ice at the far end is drawn on the sheet).
+  Chosen and his to amend: every mass, the wheel's 110 m, the pellet's one
+  part in five, the tanks full in 4274, and the change of the twelve every
+  third basin year. Opus has checked nothing on it.
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)
   once he has ruled on the open items; until then they are planning.
