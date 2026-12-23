@@ -6,7 +6,7 @@ category: "Technology"
 tags: [eden, ring-rail, orbital-habitats-compact, transit, infrastructure, eden-warden, technology, young-star-rangers]
 description: "Eden Space Habitat's circumferential commuter line — the ordinary, AI-scheduled way most residents actually move around the ring, and the one everyday system that quietly touches both of Eden's separate chains of authority."
 image: "eden-ring-rail.jpg"
-image_alt: "A clean rail platform on the inner rim of a ring habitat in morning light, a plain rounded grey train with its doors open and a few residents in plain coats boarding seen from behind, terraced gardens and low planted-roof houses beside the line, the land and the track rising away into haze under a long band of windows"
+image_alt: "A smooth pale car stands with its door open beside a stone platform set in grass on the inner floor of a ring habitat. A woman in a yellow jacket steps in, a man in a teal coat waits behind her holding a potted seedling, and two people in green and coral walk away along the platform. Beyond are blossoming trees, a stream, fields and low houses with planted roofs, the land and the single flat track rising into haze under a long band of light."
 plain: "The Ring-Rail is the train line that runs all the way around Eden Space Habitat's spinning ring, the way a subway runs through a city. Most residents ride it every day. It is scheduled by the Eden Warden, an AI, who often notices something is wrong on Eden just from the trains running oddly. One short stretch of track, near the fold-route monitoring stations, needs a special clearance that an ordinary ticket does not give."
 known: specialist
 known_note: "Common knowledge on Eden, where most residents ride it every day."
