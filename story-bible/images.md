@@ -17505,3 +17505,46 @@ Dermot, 22 December 2026, verbatim: *"Make the survey plate"*, to *"Shall I make
   - The bloom is patchy and a little like a giraffe's coat, where the design has a dusty film.
   - The eye is almost lost in shadow, and the shoulder under the folded limb has a small stray hollow.
 - **What failed on the way:** round 1 kept the count and read as an elephant: a grey, wrinkled hide, round tubes for limbs, and an eye just above the fore stand. Round 2 changed the hide, flared the stands into their plates and flattened the working limbs. The hollow then read as strange. The view at work and the plain standing view still lean to an elephant, because a single thick limb at the front with an eye near it draws a head and a trunk. The next prompt keeps the fore stand off the line toward the camera, and the eye clear of it.
+
+### 147. Chapter illustrations — Season 21, Episode 7, both chapters (written 23 December 2026, Opus, desktop; candidates made, NOT PICKED)
+
+**Why.** Dermot, 23 December 2026, verbatim: *"Make the pictures"*, to *"Shall I make pictures for the two finale chapters, for you to choose from before anything is published?"* Nothing is filed and neither chapter has an `image:` line. The sheets and full-size files are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-23-s21e07\`. Prompts as run: `image-prompts.md`, 23 December 2026.
+
+**What neither picture shows.** Nobody of the stand. At the first saying two of them are on the poles nearest the post, and nine are small on the line three lengths and more beyond; on the last morning one is at the last pole, two kilometres off. The camera of the first is placed so that the two nearest poles fall outside the right edge, and the nine are left out, as in section 131. **No alt text or caption may say that the line is empty.** Neither picture shows anything of what the chapters leave open: the answer in the dark, why one of the two went up the line, or the closed eyes. No face is shown. Maalouf's page says that the record holds no picture of her, and she is seen from behind in both.
+
+**The geometry is a blockout's,** `scripts/blockouts/lentane-finale.py`, at true size from `contact-design.md`, section 6, and sheet J of `starship-design.md`: poles 3 m apart, 3.3 m above the rock and 0.14 m thick, the mark six metres off the line, the stand's break 1,680 m from the post and 5,630 m from the cradle, the javelin 30 m long and 3.4 m across.
+
+- **`s21e07c01.jpg`** — *When the top of the stems could no longer be told from what was above it, and the nearest pole still had its edges, Maalouf lifted her mask.*
+  S21E07C01, *As the Light Goes*. The forward post on ground day fifty-five, at the first saying, before anything has come of it.
+  - **Why this moment.** The chapter is the one time the party says something of its own, and it turns on Maalouf, who has only listened, opening her mouth once. What the other three have to do is stand still (*"There was no band for that"*). It is also the one minute whose light the chapter gives exactly.
+  - **Canon the picture asserts:** four at the post; Maalouf on the mark, which is on a sheet; four seats, a screen open toward the line and the night's bottles; the post six metres off the line; poles three metres apart; the stems' top lost against the sky; no light shown.
+  - **Guessed:** the screen's size and colour, the seats, how a mask lifts, where each of the three stands, Maalouf's hair and build.
+  - **Triage:** crisp treetops or a bright band in the sky; a glow; a fence; poles too large; a readable face; a microphone for the mask; a fifth figure; a thumbnail too dark to read.
+  - **Proposed alt, before the takes:** *Four people in field clothes stand still on bare pale rock at dusk, seen from behind. One of them, on a flat pale sheet, holds a breathing mask a little away from her mouth. Beyond them a line of thin poles and cord runs away toward a far dark mass that melts into the sky.*
+
+- **`s21e07c02.jpg`** — *She took the covers off and listened.*
+  S21E07C02, *This Is Sixty*. The cradle on the last morning, after the count on the horn and before the lens.
+  - **Why this moment.** The party gives back the stand's own count and nothing of its own, and what comes of it is entered neither way. It is the chapter's restraint in one act, on rock with nothing left on it. The line of poles cannot be seen from here: it ends two kilometres off. The view from the old camp was refused, because on that morning someone is at the last pole and an empty one would be false.
+  - **Canon the picture asserts:** the javelin standing on its tail on its cradle; the horn on its own feet beside it, bell toward the end of the line; Vantry with the covers off and Maalouf beside her, *her head a little on one side*; Strozzi still out in front, where he stood his ten minutes; the plant, the carrier and the landing craft gone; full light.
+  - **Guessed:** the javelin's shape and surface, the cradle's frame, that Strozzi has not yet walked back; the light's direction. Nakagawa is out of frame, and so in the nearer view is the lens.
+  - **Triage:** a rocket, a Shuttle or a missile on a pad; a gantry; vapour; a near copy of `s21e02c01.jpg`; a readable face; dawn colours; anything else left on the rock.
+  - **Proposed alt, before the takes:** *On bare pale rock in clear morning light a tall grey winged craft stands on its tail on a low frame. Beside it two people stand with their backs to us, one on each side of a small horn that points at the far horizon, and a third stands alone, tiny, farther out.*
+
+**What came back.** Twelve generator runs, two rounds and the near-miss allowance for each chapter, all used. No single take passed for either chapter. A, E and F are set together from generated parts by `scripts/lentane-finale-set.py`, and every part is a generator's, so the tag is `generated`. Judged at full size and at 300 px by the `image-critic` ladder.
+
+- **First chapter, whole frames.** Round 1: one take kept the blockout's geometry but drew the stand as a spiky wood with a crisp top and the mask as a bowl; one dropped the geometry; one is **B**; the fourth request returned no picture. Round 2 (edits of the first): the fourth take has the stand melting into the sky, and is A's ground; the others kept a hard top edge or lost the seats. The near-miss rounds re-made only the figure on the mark, the other three heads and the bottles.
+- **Second chapter, whole frames.** The whole javelin in frame read as a small pointed rocket (rungs 1 and 4), so the view went in closer. There the people came out far too large, and a thirty-metre craft read as about ten (rung 4). The near-miss rounds re-made the rock and the craft with nobody there; the script then set the figures on it at the size their distance gives.
+
+| | verdict | flaws, or the first rung failed |
+|---|---|---|
+| **A** | passes; **recommended** | the dense line leans toward a fence; the ground's slabs look a little cut; one bottle stands apart behind a seat; the sheet is bluer than the rock; the dark at the horizon can be taken for weather |
+| **B** | fails rung 7, the chapter's own light | the stand is a crisp, near-black wood with a clear top edge; bottles stand on the seats; one person wears ear covers; Strozzi shows no mask band |
+| **E** | passes, with more against it than A; **recommended** | the winged craft leans toward a twentieth-century shuttle; light and shadow are low for full day; Strozzi shows neither pack nor mask band when enlarged; faint upright stems in the far band; Maalouf's tilted head hardly shows; the craft's top is out of frame |
+| **F** | passes, weaker than E | as E, and a dark smudge on the horn's bell, a paler craft, and less difference between rock and sky |
+| **G** | fails rung 4, scale | the people are too large, so the craft reads as about ten metres; Strozzi stands level with the cradle, not forty paces out; long shadows. Shown only because the figures read best in it |
+
+**Final proposed alt, if A:** *Four people in field clothes stand on bare pale rock at dusk, seen from behind. The one at the right, on a flat pale sheet, holds a breathing mask a little away from her face; the other three wear theirs. At the left are a low cloth screen, four small seats and a row of bottles. Beyond them a line of thin poles and cord runs away to the horizon, where the sky darkens and nothing has an edge.*
+
+**Final proposed alt, if E or F:** *A tall pale grey winged craft stands on its tail in a low tube frame on bare pale rock, its top out of the picture, under a clear blue sky. To the right, small beside it, two people in field clothes and masks stand with their backs to us on either side of a horn on a tripod, one with a pair of ear covers in her hand. A third person stands alone farther out, facing a thin dark band along the horizon.*
+
+**What a pick would settle that no page says.** A: the look of the screen, seats, bottles and mark sheet; that a mask lifts away on a loop; that Maalouf has short dark hair; where the other three stood. E or F: the field javelin's shape and pale grey skin, with two engine bells; the cradle's tube frame; Maalouf's hair, brown there and near black in A, to be settled if both are picked; that Strozzi was still out in front when the covers came off; the side the light came from.

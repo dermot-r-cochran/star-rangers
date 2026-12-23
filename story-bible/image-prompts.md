@@ -8204,3 +8204,203 @@ python scripts/ossiri-plate-mend.py K.png <round 2, K, take 2> M.jpg 923 1113 53
 ```
 
 J and K are tagged `card` (digitalCreation), L and M `composite-ai` (compositeWithTrainedAlgorithmicMedia).
+
+## 23 December 2026 — Season 21, Episode 7, both chapters (Opus) — NOT PICKED
+
+Scenes, verdicts and proposed alts: `images.md`, section 147. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9 (the crops too), through `scripts/image-edit.js`. Blockouts: `scripts/blockouts/lentane-finale.py`. The takes are not in the repository; the candidates are in `F:\CLAUDE\_portrait-picks\2026-12-23-s21e07\`.
+
+### The first chapter, round 1
+
+3 takes. Input: the blockout `c01`. Four asked for, three came back (the fourth reply carried no picture). Take 3 is candidate **B**.
+
+```
+Make the first attached picture, a plain grey blockout, into a real photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed. Keep its camera, its horizon, and every thing in it at exactly its place, size and proportion: the four standing people, the low screen with four small folding seats and bottles at the left, the flat sheet on the rock under one person's feet, and the line of thin poles running away at the right. Add nothing and take nothing away. The thin black lines on the ground of the blockout only stand for cracks in rock: do not copy them.
+
+The second and third attached pictures are photographs of the same place and the same people on other days. Take from them the pale grey rock in worn slabs with shallow cracks, the plain grey-green coveralls, the older man's grey hair and deep olive jacket and trousers, the slim flat pack between the shoulder blades, the soft matte grey half mask on one plain band round the back of the head, and the bare grey-brown poles with their thin cords. Take nothing else from them: no tent wall, no horn, no lens.
+
+What is happening: at the very end of the day four people are standing quite still at their post on open rock. One of them has just begun to say one sentence aloud, toward the far end of the line of poles. She is the one at the right, standing on the flat pale sheet: a woman with short dark hair in a grey-green coverall, upright and easy, turned away from us and to the right, so that only the back of her head and the edge of one cheek are seen and her face is not. Her right hand has lifted her soft grey mask a little away from her mouth and holds it there. The other three stand as they are in the blockout, all seen from behind, arms loose, masks on, not moving, all attention on the same far place: a dark-haired woman with her hair tied back, nearest to us; the grey-haired man in olive, a little beyond; and a person with short dark hair in grey-green, farther left. They are healthy, upright and calm.
+
+The light is the subject. The day has almost gone. The whole sky is one even, deep slate blue with no bright band anywhere and nothing in it. Far beyond the poles, the edge of a stand of enormously tall stems closes the horizon where the blockout has its dark band; it is now so nearly the same dark slate as the sky behind it that its top edge can no longer be made out: it simply melts upward into the sky, soft and dim, with no outline, no separate stems and no treetops. The pale rock still holds the last of the light and is the brightest thing in the picture, a cool pale grey-blue, so that the people, the sheet and the nearest poles stand out against the ground and the dusk with clear quiet edges. No shadows. Exposed so that the cloth, the hair and the hands can still be seen well, natural colour, the green and the olive still just readable as colours.
+
+The line of poles: plain, straight, bare natural stems, as thick as a forearm and about twice a person's height, upright, three metres apart, each held by three very thin taut cords to flat stones on the rock and joined to the next by one thin level cord at a little above head height. They grow smaller with distance until they are lost in the dusk. Keep them as thin and as far off as in the blockout.
+
+The screen is plain pale grey cloth drawn smooth on a slim folding frame, waist high. The seats are small, plain and clean. Everything is well made and well kept.
+
+Quiet, exact and very still. Everything sharp from front to back, a natural lens at standing eye height, fine grain, a real photograph.
+
+No creature of any kind on the poles or the rock, no other people. No sun, moon, planet or star in the sky, no sunset glow, no orange, no clouds. No lamp, torch, fire or glow. No plants, grass, trees, bushes, water or hills. No tent, building, vehicle, mast, antenna, microphone, megaphone, screen display, flag, weapon, helmet, space suit, hose, tank, wire fence, barbed wire, cross-arms or railings. No military look. No text, letters or numerals. Not a render, CGI, a model or a painting.
+```
+
+### The first chapter, round 2 (an edit of round 1, take 1)
+
+4 takes. Take 4 is the ground of candidate **A**.
+
+```
+Edit this photograph. Keep the camera, the framing, the four people with their clothes, hair, places and poses, the screen, the sheet on the rock, the rock with its cracks, and the line of thin poles with its cords exactly as they are, at the same size. Change four things only.
+
+First, the far dark band behind the people and the poles. It is not a wood of trees. It is a stand of growth nearly two kilometres off, seen through dusk, and it is now so close to the sky in tone that its top can no longer be told from the sky above it. Take away every trunk, twig, spike and treetop and the hard dark edge. In its place there is one soft, plain, even tone of deep slate blue, only a very little darker than the sky at the level of the ground, and it grows gradually lighter upward until it has become the sky, with no line, no edge and no outline anywhere. The pale rock meets it in a clean level horizon.
+
+Second, the sky. It is later: one even, deep slate blue, darker than now, darkest just where it meets the far band, with no bright area, no pink, no violet and no cloud. The rock stays the lightest thing in the picture, a cool pale grey, and the people, the sheet and the nearest poles stay as clear and as readable as they are now.
+
+Third, what the woman at the right, on the sheet, holds in front of her face. It is only her own soft breathing mask, the same as the ones the others wear: a small, soft, matte grey cloth half mask, held close in her fingers just in front of her chin, its thin band hanging loose. It is small enough to be almost hidden by her hand. It is not a bowl, a cup, a lens, a camera, a microphone or a megaphone. Her face is still turned away and is not seen.
+
+Fourth, the bottles: there are six slim plain grey bottles in one neat row on the rock against the foot of the screen, and none anywhere else.
+
+No creature of any kind, no other people, no moon, no stars, no lamp, no glow, no text. A real photograph, natural colour, fine grain, everything sharp.
+```
+
+### The first chapter, near miss: the figure on the mark
+
+4 takes. Input: a crop of round 2, take 4. Take 2 is in A.
+
+```
+Edit this photograph, a small part of a larger one taken at deep dusk. Keep the framing, the light, the rock, the poles and their cords and stones, the pale sheet, and the woman's place, size, build, coverall, slim flat pack, boots and raised right arm exactly as they are. Change only her head and what she holds.
+
+She is a grown woman with plain dark hair cut at the nape, softly framing the back of her neck. Her head is turned a little farther away from us, so that we see only the back of her head and her near ear: no profile, no cheek, no chin, no beard, no stubble, no mouth, no second mask on her face.
+
+In her raised right hand, close beside and in front of her jaw, she holds her own breathing mask, just lifted away: one small, soft, matte grey half mask the size of her palm, mostly hidden behind her fingers, with one plain narrow band hanging from it in a short loop. It is the only mask. Not a bowl, cup, sieve, lens, camera, microphone or megaphone, no hose, no chain, no strings to her face.
+
+Nothing else changes. The same dim slate-blue dusk, the same grain. A real photograph.
+```
+
+### The first chapter, near miss: the bottles (first crop)
+
+2 takes. The crop cut the bottles' bases, so none is used.
+
+```
+Edit this photograph, a small part of a larger one taken at deep dusk. Keep the framing, the light, the rock, the pale cloth screen and the four small folding seats exactly as they are. Change only the bottles. They look like wine bottles, and they are oxygen bottles: six plain, smooth, matte grey cylinders, all alike, each as thick as a forearm and about as tall as a person's knee, straight-sided, with a low rounded shoulder and one short, wide, plain cap, standing upright close together in one neat row on the rock against the foot of the screen at the left. No bottle stands anywhere else and none is behind or on a seat. No labels, valves, gauges, hoses or lettering. The same dim slate-blue dusk, the same grain. A real photograph.
+```
+
+### The first chapter, near miss: the bottles (a crop that holds them whole)
+
+2 takes. Take 2 is in A.
+
+Prompt: word for word as under *The first chapter, near miss: the bottles (first crop)*.
+
+### The first chapter, near miss: the other three heads
+
+3 takes. Input: a crop of round 2, take 4. Take 1 is in A.
+
+```
+Edit this photograph, a part of a larger one taken at deep dusk. Keep the framing, the light, the rock, the poles, and all three people's places, sizes, poses and clothes exactly as they are. Change only their heads.
+
+The man in olive has a full head of short, thick, neatly cut grey hair, all over the crown and the back of his head. He is not bald. All three wear the same thing on their faces: one small, soft, matte grey half mask over the nose and mouth, held by one plain narrow grey band round the back of the head. Their heads are turned a little farther away from us, toward the far end of the line of poles, so that we see the backs of their heads, the near ear and at most the grey edge of the mask: no profile, no features, no beard, nothing black on their faces. The person at the left has short dark hair; the woman at the right has dark hair tied back at the nape.
+
+Nothing else changes. The same dim slate-blue dusk, the same grain, no text. A real photograph.
+```
+
+### The second chapter, round 1, the whole javelin
+
+2 takes. Input: the blockout `c02`. Neither take used.
+
+```
+Make the first attached picture, a plain grey blockout, into a real photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed. Keep its camera, its horizon, and every thing in it at exactly its place, size and proportion: the whole of a tall standing craft on its low frame, left of the centre; two people, small, standing one on each side of a small horn on legs to its right; one person, tiny, farther out in front; and a small instrument on three legs at the far right. Add nothing and take nothing away. The thin black lines on the ground of the blockout only stand for cracks in rock: do not copy them.
+
+The second attached picture is a photograph of the same place and people on another day, at dusk. Take from it the pale grey rock in worn slabs with shallow cracks, the plain grey-green coverall, the older man's deep olive clothes and grey hair, the slim flat pack between the shoulder blades, the soft matte grey mask on one plain band round the back of the head, and the matte dark grey horn with its small pleated bellows. Take nothing else from it: not its blue dusk, not the tent wall, not the seat or the bottles.
+
+What is happening: it is the last morning, everything else has been packed away, and there is nothing left on the rock but the craft, the horn, one long lens on three thin legs and the people. The horn has just been sounded for the last time, toward a place too far off to see, and the two beside it are listening for an answer. The one on the left of the horn is a compact woman with black hair tied back at the nape; she has just taken a pair of soft round grey ear covers off and holds them in one hand at her side. The one on the right is a woman with short dark hair, her head a little on one side. Both are in grey-green coveralls, both seen from directly behind, upright, still and at ease, their faces not seen. The horn stands between them on its thin legs, its round bell pointing straight away from us at the horizon, so that we see its back. The tiny far figure is the grey-haired man in olive, standing alone with his back to us.
+
+The craft is an ascent javelin: one long winged body, thirty metres tall as it stands on its tail, nearly twenty times the height of a person. It is a smooth, thick, blunt-nosed, blended lifting body with two narrow swept wings flowing out of it, a dull pale warm-grey heat-worn thermal surface with fine honest panel seams, quite unmarked, clean and well kept. Two plain dark nozzles at the tail hang a little above the rock. It is held upright by its own cradle: a low, simple folding frame of smooth matte grey struts, with two rails up the flat of the body, two slanting braces and broad round feet that stand flat on the bare rock. Keep the frame as simple and as few-membered as in the blockout. Nothing on the craft or the frame is lit, nothing steams or smokes, nothing is connected to it.
+
+The ground: a wide, bare, level plain of open pale grey rock running away for kilometres, quite empty. Along the horizon lies one low, thin, even dark line, the edge of a stand of very tall stems more than five kilometres off, exactly as thin as the dark line in the blockout, with nothing to be made out in it.
+
+The light is a clear full morning, well after sunrise, in thin, dry, very transparent air: a high clean pale blue sky, deeper blue toward the top, warm clear daylight from the upper right, with crisp short soft-edged shadows falling to the left, the rock a warm pale grey. Natural full colour, normal exposure, fresh and open, not grey.
+
+Quiet, plain and very still: a place being left as it was found. Everything sharp from front to back, a natural lens at standing eye height, fine grain, a real photograph.
+
+No creature of any kind, no other people. No sun, moon, planet or star in frame, no sunset or dawn colours. No launch tower, gantry, scaffold, ladder, stairs, launch pad, concrete, hoses, cables, tanks, boosters, tail fins, rocket, Space Shuttle, missile, fighter jet, cockpit glass, flame, smoke, steam or vapour. No tent, building, vehicle, crate, mast, pole, fence, flag or weapon. No plants, grass, trees, bushes, water or hills. No military look, no brass, no text, letters, numerals, emblems or markings. Not a render, CGI, a model, a toy, a film set or a painting.
+```
+
+### The second chapter, round 1, nearer
+
+2 takes. Input: the blockout `c02-near`.
+
+```
+Make the first attached picture, a plain grey blockout, into a real photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed. Keep its camera, its horizon, and every thing in it at exactly its place, size and proportion: the lower part of a tall standing craft on its low frame at the left, cut by the top of the picture; two people standing one on each side of a small horn on legs at the right; one person, tiny, far out in front between them and the horizon. Add nothing and take nothing away. The thin black lines on the ground of the blockout only stand for cracks in rock: do not copy them.
+
+The second attached picture is a photograph of the same place and people on another day, at dusk. Take from it the pale grey rock in worn slabs with shallow cracks, the plain grey-green coverall, the older man's deep olive clothes and grey hair, the slim flat pack between the shoulder blades, the soft matte grey mask on one plain band round the back of the head, and the matte dark grey horn with its small pleated bellows. Take nothing else from it: not its blue dusk, not the tent wall, not the seat or the bottles.
+
+What is happening: it is the last morning, everything else has been packed away, and there is nothing left on the rock but the craft, the horn and the people. The horn has just been sounded for the last time, toward a place too far off to see, and the two beside it are listening for an answer. The one on the left of the horn is a compact woman with black hair tied back at the nape; she has just taken a pair of soft round grey ear covers off and holds them in one hand at her side. The one on the right is a woman with short dark hair, her head a little on one side. Both are in grey-green coveralls, both seen from directly behind, upright, still and at ease, their faces not seen. The horn stands between them on its thin legs, its round bell pointing straight away from us at the horizon, so that we see its back. The tiny far figure is the grey-haired man in olive, standing alone with his back to us.
+
+The craft at the left is an ascent javelin: one long winged body, thirty metres tall as it stands on its tail, of which we see only the lowest third. It is a smooth, thick, blended lifting body with two narrow swept wings flowing out of it, a dull pale warm-grey heat-worn thermal surface with fine honest panel seams, quite unmarked, clean and well kept. Two plain dark nozzles at the tail hang a little above the rock. It is held upright by its own cradle: a low, simple folding frame of smooth matte grey struts, with two rails up the flat of the body, two slanting braces and broad round feet that stand flat on the bare rock. Keep the frame as simple and as few-membered as in the blockout. Nothing on the craft or the frame is lit, nothing steams or smokes, nothing is connected to it.
+
+The ground: a wide, bare, level plain of open pale grey rock running away for kilometres, quite empty. Along the horizon lies one low, thin, even dark line, the edge of a stand of very tall stems more than five kilometres off, exactly as thin as the dark line in the blockout, with nothing to be made out in it.
+
+The light is a clear full morning, well after sunrise, in thin, dry, very transparent air: a high clean pale blue sky, deeper blue toward the top, warm clear daylight from the upper right, with crisp short soft-edged shadows falling to the left, the rock a warm pale grey. Natural full colour, normal exposure, fresh and open, not grey.
+
+Quiet, plain and very still: a place being left as it was found. Everything sharp from front to back, a natural lens at standing eye height, fine grain, a real photograph.
+
+No creature of any kind, no other people. No sun, moon, planet or star in frame, no sunset or dawn colours. No launch tower, gantry, scaffold, ladder, stairs, launch pad, concrete, hoses, cables, tanks, boosters, tail fins, rocket, Space Shuttle, missile, fighter jet, cockpit glass, flame, smoke, steam or vapour. No tent, building, vehicle, crate, mast, pole, fence, flag or weapon. No plants, grass, trees, bushes, water or hills. No military look, no brass, no text, letters, numerals, emblems or markings. Not a render, CGI, a model, a toy, a film set or a painting.
+```
+
+### The second chapter, round 2 (an edit of the nearer view, take 1)
+
+4 takes. Take 1 is candidate **G**; the figures of E and F come from it.
+
+```
+Edit this photograph. Keep the camera, the framing, the two women with their clothes, hair, poses and places, the horn on its legs between them, the ear covers in one hand, the standing craft and its low frame at the left in their shape, place and size, and the rock with its cracks exactly as they are. Change five things only.
+
+First, the far dark band on the horizon. It looks like reeds a short way off, and it must be a stand of very tall stems nearly six kilometres away. Make it a third as high as it is now: one very thin, low, perfectly even, soft grey-brown line lying along the horizon, hazed a little by distance, in which no reed, stem, trunk or treetop can be made out at all. Above it is only sky, and below it only bare rock running all the way to it.
+
+Second, the lone man in olive. He is much farther away: the same man, his back to us, about half as tall in the picture as he is now, standing on the rock at the right place for that distance, his head just above the far line. Fill the place where he stood with bare rock.
+
+Third, the skin of the craft. It is clean and well kept: one smooth, plain, matte, pale cool grey surface with a few fine straight seams, no rivets, no stains, no streaks, no rust, no scorching, no brown or yellow, no hatches.
+
+Fourth, the light. It is late in the morning and the light is high: clear, white, open daylight from high on the right, so that the shadows on the rock are short, soft-edged and close to what casts them. No long low shadows, no golden light. The sky is a clean clear blue, deeper toward the top and pale at the horizon, with no yellow in it.
+
+Fifth, the masks: both women wear the same soft grey half mask over nose and mouth on one plain band round the back of the head. Their faces are turned a little farther away from us, so that no features are seen.
+
+No creature of any kind, no other people, no sun in frame, no smoke, steam or vapour, no plants, no text or markings. A real photograph, natural full colour, fine grain, everything sharp from front to back.
+```
+
+### The second chapter, near miss: the same ground with nobody there
+
+4 takes. Take 2 is the plate of **E**, take 4 of **F**.
+
+```
+Make the first attached picture, a plain grey blockout, into a real photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape. Nobody is in it. Keep its camera, its level horizon at exactly the same height in the picture, and the standing craft on its low frame at the left at exactly its place, size, shape and proportion, cut by the top of the picture. The right two thirds of the picture are only bare rock and sky, and stay empty. Add nothing and take nothing away. The thin black lines on the ground of the blockout only stand for cracks in rock: do not copy them.
+
+The second attached picture is a photograph of the same craft and rock from a nearer place. Take from it only the look of things: the clean, smooth, matte, pale cool grey skin of the craft with its few fine straight seams, the plain matte grey round struts of the frame, the two dark nozzles, the pale rock in worn slabs with shallow cracks. Leave out all of its people, the horn and its long shadows, and do not take its camera: here the craft is farther off and very big, thirty metres tall, its frame alone wider than a house front, and the rock slabs and cracks near it are small.
+
+The ground is a wide, bare, dead level plain of open pale grey rock running away for kilometres, quite empty, with no hills, no ridges and no loose stones. Along the whole horizon, exactly where the blockout has its thin dark line and exactly as thin, lies one low, even, dark grey-brown line with a level top: the edge of a stand of very tall stems nearly six kilometres off, too far for anything to be made out in it. It is clearly darker than the rock and the sky.
+
+The light is a clear full morning, late, high and white, from the upper right, in thin, dry, very transparent air: short crisp shadows close under the craft and its frame, no long shadows on the rock, a clean clear blue sky, deeper toward the top. Natural full colour, normal exposure, fresh and open.
+
+Everything sharp from front to back, a natural lens at standing eye height, fine grain, a real photograph.
+
+No people, no creature of any kind, no horn, no lens, no equipment. No launch tower, gantry, scaffold, ladder, launch pad, concrete, hoses, cables, tanks, boosters, rivets, hatches, stains, rust, scorching, flame, smoke, steam or vapour. No buildings, vehicles, poles, fence, plants, grass, trees, reeds, water or hills. No sun, moon or star. No text, letters, numerals or markings. Not a render, CGI, a model, a toy or a film set.
+```
+
+### The second chapter, near miss: the figures blended (E)
+
+2 takes. Input: the crop written by `c02-place` on plate 2. Take 1 is in E.
+
+```
+Edit this photograph, a part of a larger one. The two people, the small horn on its three legs between them, and the tiny man far off were set into it roughly and must now belong to it. Keep the framing, the horizon, every crack and slab of the rock, and the three figures and the horn at exactly their present places, sizes and poses, seen from behind.
+
+Make them truly stand there: clean natural edges on hair, cloth and legs with no pale outline, no doubled or torn rock around or between them, their feet and the horn's feet firmly on the rock, and lit by the same high clear white daylight from the upper right as the rock, each with one short, soft-edged shadow on the ground just to the left of its own feet, no longer than a person's leg. Fill anything torn with the same pale cracked rock.
+
+What they are: on the left a compact woman with black hair tied in a knot at the nape, holding a pair of round grey ear covers in one hand at her side; on the right a woman with short dark hair, her head a little on one side, listening. Both wear plain, well-kept grey-green field coveralls, one slim flat pack between the shoulder blades and a soft matte grey half mask on one plain band round the back of the head, and both faces are turned away toward the horizon so that no features are seen. The horn is plain matte dark grey, its wide round bell pointing away from us, with a small pleated bellows and a round end plate toward us. The tiny far man has short grey hair and plain deep olive jacket and trousers, and stands alone with his back to us.
+
+The thin dark band on the horizon becomes softer and more even: one low, level, hazy dark grey-brown line, far too distant for any stem or tree to be made out in it.
+
+Nothing else changes: no one else, no creature of any kind, nothing else on the rock, no plants, no text. A real photograph, natural full colour, fine grain, everything sharp.
+```
+
+### The second chapter, near miss: the figures blended (F)
+
+2 takes. Input: the same on plate 4. Take 1 is in F.
+
+Prompt: word for word as under *The second chapter, near miss: the figures blended (E)*.
+
+### Set together by script (A, E and F)
+
+```
+python scripts/lentane-finale-set.py c01 c01-r2/v4.jpg c01-x1/v2.jpg c01-x2a/v1.jpg c01-x2b/v2.jpg A.jpg
+python scripts/lentane-finale-set.py c02-place c02-x1/v2.jpg c02-r2/v1.jpg c02-place2-crop.png c02-place2.jpg     # then the blend for E
+python scripts/lentane-finale-set.py c02-place c02-x1/v4.jpg c02-r2/v1.jpg c02-place4-crop.png c02-place4.jpg     # then the blend for F
+python scripts/lentane-finale-set.py c02-back c02-x1/v2.jpg c02-x2a/v1.jpg c02-r2/v1.jpg E.jpg 655,1088,687,1110,17
+python scripts/lentane-finale-set.py c02-back c02-x1/v4.jpg c02-x2b/v1.jpg c02-r2/v1.jpg F.jpg 655,1088,687,1110,17
+```
+
+Every part is generated, so all are tagged `generated` (trainedAlgorithmicMedia).
