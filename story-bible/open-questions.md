@@ -243,6 +243,16 @@ reading*.
 
 ---
 
+## What each people tells its young about the others — `intake-2026-12-23-what-they-tell-their-children.md`, 23 December 2026 — DRAFTED by Fable at his request; three choices open
+
+One Codex page, `src/codex/what-do-they-tell-their-children.md`, in a pull request held for him to read. His words: *"A children or young person codex explainer for the young of each people teaching them about other peoples"* (`origin: his`).
+
+1. **Publish it?** Recommended: yes.
+2. **Which sites carry it.** (a) Recommended, and as filed: the main site, *Young Star Rangers*, the Told children's site and those above them. (b) The pets site and `starquest.site` as well.
+3. **The Cerebraun.** (a) Recommended: left out of this page. (b) An eighth answer, on his direction about how hard it may be.
+
+---
+
 ## The Ossiri and Lentane: the first form of the two held pages — `intake-2026-12-22-ossiri-lentane-first-form.md`, `ossiri-pages-draft.md`, 22 December 2026 — DRAFTED by Fable at his *"Prepare the draft"*; RULED 22 December 2026, (a) on all (*"All as recommended"*); published 23 December 2026 at his *"Publish with plate M"*
 
 The two lore pages held since 15 December, written in their first form now that Season 21 is finished: `src/lore/planets/lentane.md` and `src/lore/ossiri.md`, in a pull request opened as a draft and held for him to read. Merging it publishes both, and that is his decision. His words, verbatim, answering "Shall I prepare the two held pages as a draft for you to read?": *"Prepare the draft"* (`origin: his` for the direction). When they go live and what each gap becomes is `origin: accepted` (the treatment's choice 12 (a), his *"Yes to both, as recommended"*, 15 December 2026, with (b), (c) and (d) not taken), and so is the line at the top (his *"add the gentler line when those pages go live"*, 17 December 2026). The five choices below are `origin: recommendation`.
