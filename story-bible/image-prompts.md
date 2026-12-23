@@ -7861,3 +7861,13 @@ Edit this photograph. Change only the ceiling and floor of the dark aisle: the c
 ```
 
 **What it taught.** *Mineral*, *composite* and *stone* for a wall draw blotchy plaster, and an edit does not clear it; *smooth painted white walls*, in a new generation with no reference picture, does. *One-piece curved shell seats* draws a famous chair of the 1960s; a long bench does not. A picture with stonework or grass takes one edit; a second turns the texture painterly, so go back to the filed frame and make a new photograph.
+
+## 2026-12-22 — Vaurel, third pass by the 3D pipeline (Opus, desktop)
+
+### vaurel-3.jpg — filed 23 December 2026, superseding vaurel-2.jpg
+
+- **Type:** a 3D blockout made photographic; portrait for `src/characters/vaurel.md`
+- **Tool:** Blender 5.2 (`scripts/blockouts/vaurel-3.py`, Cycles render, 1600×900), then gemini-3.1-flash-image at 2K as an image edit of the render, then one edit of the best take
+- **Source:** `story-bible/species-design.md`, *Cerebraun* (the body plan); `images.md` § 33, Vaurel (the scene)
+- **Run:** twelve takes in three rounds. A gnarled hand; then a navel and a bird's head; then both removed. Take A filed on Dermot's *"Yes"*.
+- **Prompt / recipe:** both instructions of record are in `images.md` § 33 under `vaurel-3.jpg`; not duplicated here.
