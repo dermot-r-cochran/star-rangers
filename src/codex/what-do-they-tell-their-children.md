@@ -10,7 +10,7 @@ tags: [young-star-rangers, survey-archive, threshold-station, aethelrock, celtic
 image: "what-do-they-tell-their-children.jpg"
 image_alt: "Designed codex title card in the house navy palette, with pale blue accents and a mark of three level lines: the category line Cultural Record, ruled lines, and the title What Do They Tell Their Children About Us? above the subtitle Seven answers to one question, and one telling, the line Young readers' shelf, Ceridwen Archive, Aethelrock, and the words Survey Archive, receiving desk."
 description: "A young reader on Aethelrock asked the Survey Archive what other peoples tell their children about humans. The desk passed the question on. Seven answers came back, from an Ovruhn keeper, an Ilveth sealer, a Chthonari, an Ollune, a Pelagene, a Mnemari and the reader, each told to that teller's own young and only partly about us; and after the desk's close, a late answer from a Cerebraun at Halyx Relay Station, and the record's rendering of how the Told tell a small one about the up-people."
-plain: "A young reader asked the Archive a question: what do other peoples tell their children about us? The Archive did not know, so it asked. Seven people answered, each in their own way. They talk about humans, and about each other too. One more answer came late. At the end there is one more telling, from a people nobody could ask."
+plain: "A young reader asked the Archive a question: what do other peoples tell their children about us? The Archive did not know, so it asked. Seven people answered, each in their own way. They talk about humans, and about each other too. Another answer came late. At the end there is one more telling, from a people nobody could ask."
 ---
 
 **Status:** Held as seven answers to one question, in the general collection; each valid for its author and for nobody else; with one answer received after the desk's note; the last piece is the record's own rendering and is held by nobody in the record (see the desk's notes)
@@ -165,17 +165,15 @@ See also: [Humans](/star-rangers/lore/humans/), [The Two Songs of the Loud Peopl
 
 ### [Tavesh](/star-rangers/characters/tavesh/), who keeps the channels, Halyx Relay Station
 
-*(A [Cerebraun](/star-rangers/lore/cerebraun/). Sent under Tavesh's own name and no office's seal, in three parts, kept in the order they came. A Cerebraun speaks in words and on the skin at once. The exchange carries the words only, and the desk has marked where the skin spoke too.)*
+*(A [Cerebraun](/star-rangers/lore/cerebraun/). Sent under Tavesh's own name and no office's seal, in three parts, in the order they came. A Cerebraun speaks in words and on the skin at once, and the exchange carries only the words.)*
 
-**First.** A human has a front. Both eyes are on the one side, and whatever they face, the whole human is aimed at. One day one will be aimed at you. Your upper limbs will draw in, and one will watch the door. Let them. A human aims like that at a wall, at food, at a friend. Going by, they turn the top of the body a little aside. It is a courtesy. I think.
-
-**Second.** There is an old file about them. It has hard words in it, for a people who hunted and fought, and it puts the last of the fighting about three hundred years back. At our desks that is not long. The Administrator-Voice here has kept one desk that long. This office keeps a roll of its humans. Each name has a span beside it, and none is long. Nobody the file is about is alive. The file is still kept. About the ones in the corridor it says nothing, and it never did. I had the roll, and I had read the file, and I never laid one beside the other. Nobody asked me to.
-
-**Third.** No young one has asked me. That part should have come first. It finished last. The ones who ask are new here, and they ask what I once asked: is any precaution kept. None is kept. Humans do not read skin. An instrument gives them our words and no more. Say what you like on yours, in any room here, and it lands on no one.
+**First.** A human has a front. Both eyes are on the one side, and whatever they face, the whole human is aimed at. When one is aimed at you, your upper limbs will draw in, and one will watch the door. Let them. Going by, they turn the top of the body a little aside. It is a courtesy. I think. They do not read skin. Say what you like on yours, and it lands on no one.
 
 [*Second channel: marked as also given in display. Not carried.*]
 
-At the middle of their day they eat at one long table, with their fronts turned toward each other. Most days some of it is animal. They pass the dish along. Stand where the door is. Nobody will mind you.
+**Second.** There is an old file about them. It has hard words in it, for a people who hunted and fought, and it puts the last of the fighting about three hundred years back. The Administrator-Voice here has kept one desk that long. This office keeps a roll of its humans. Each name has a span beside it, and none is long. Nobody the file is about is alive. The file is still kept. About the ones in the corridor it says nothing, and it never did. I had the roll and the file, and never laid one beside the other. Nobody asked me to.
+
+**Third.** No young one has asked me. That part should have come first. It finished last. The ones who ask are new here, and they ask what I once asked: is any precaution kept. None is kept. At the middle of their day the humans eat at one long table, with their fronts turned toward each other. Most days some of it is animal. Stand where the door is. Nobody will mind you.
 
 ---
 
