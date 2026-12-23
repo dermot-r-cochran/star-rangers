@@ -1138,3 +1138,23 @@ From #2794 (ruling 15 in `intake-2026-12-13-open-questions.md`). The pool is for
 - **Siraen Thol**: a doctor; calm, methodical.
 
 Before any name is used, check it against the language-design rules for the person's people (respelling is Fable's), give it no rank from the Sudowrite list, and treat no one as "supporting". Mark the result `origin: extension`.
+
+## A kind inner critic — Dermot's idea of 23 December 2026, nothing drafted
+
+Verbatim: *"a friendly, benevolent, positive and constructive inner critic"* (`origin: his`). Asked whether he meant a read of a draft, a seed for the story or a way of answering his own work, he said *"all of these"*, so this section holds the story half (`origin: accepted`).
+
+**The seed.** Somebody's inner critic is on their side. It tells them the truth, and it wants them to do well. A keyword search of the character, glossary, lore and Codex pages and the story bible's own files found no inner critic of any kind.
+
+**Two places it could live** (`origin: recommendation`, neither taken):
+
+- **A Barsuni.** Theirs is a people whose standing follows failures kept in the open (`design-2026-12-23-barsuni.md`, section 7). For someone raised that way, an inner voice that names a failure is a help, and the voice to distrust is the one that says there were none.
+- **A member of a plural system.** Then the critic is a real person who differs from the others and cares for them.
+
+**What binds it.**
+
+- Kind and honest together. A voice that only reassures is the comfort that blocks closure, which the record already counts among falsehood's forms (`CLAUDE.md`, *The core theme* and *The Unfounded are re-derived*).
+- In a plural system, disagreement is never disorder, every member is real and no member is a device.
+- It is somebody's experience, in a viewpoint block. The record never says the voice comes from outside them.
+- Shown, never stated. Nobody explains that kindness and truth go together.
+
+**Decisions for him:** none before a chapter wants it. Where it lives, and whether the critic has a name, are settled then.
