@@ -10,6 +10,7 @@ LOCAL AUTHORING TOOL - not part of the build, not run by `npm test`.
     blender -b -P scripts/blockouts/lentane-finale.py -- c02-near-plate out.png   (the same, with nobody and no horn)
     blender -b -P scripts/blockouts/lentane-finale.py -- c02-camp out.png   (the camp's ground, Nakagawa walking)
     blender -b -P scripts/blockouts/lentane-finale.py -- c02-camp-wide out.png   (the same, farther back, standing)
+    blender -b -P scripts/blockouts/lentane-finale.py -- c02-ground out.png [1|2]   (the ground alone, with Nakagawa and no line)
 
 Metres. +Y is toward the stand. Figures from contact-design.md, section 6, and
 sheet J of starship-design.md:
@@ -141,6 +142,12 @@ if which == 'c01':
     for i in range(6): tube((-12.75 + .13 * i, 3.2, 0), (-12.75 + .13 * i, 3.2, .3), .05, KIT)
     camera((-8.5, -14, 1.62), 22, -3, .06)
     sky((.36, .43, .55), .55)
+elif which == 'c02-ground':     # the plate that lentane-camp-line.py's line is set into: 3,240 px of focal length at 2,752 wide
+    stand(3650); two = sys.argv[-1] == '2'
+    if two: person(4.9, 18.4, -24, GREEN, HAIR, 1.7, stride=.2)
+    else: person(3.3, 14.6, -34, GREEN, HAIR, 1.7, stride=.22)
+    camera((0, 0, 1.62), 23.01, 0, .055)
+    sky((.72, .78, .86), .8, (2.2, (24, 0, 60)))
 elif which.startswith('c02-camp'):
     wide = which.endswith('wide')
     stand(3600)

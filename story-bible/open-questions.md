@@ -243,6 +243,45 @@ reading*.
 
 ---
 
+## Season 23, *The Humans File*: the regrading, drafted — `intake-2026-12-23-s23-the-humans-file.md`, 23 December 2026 — RULED 23 December 2026, *"Publish as recommended"*; published; one question reopened
+
+**RULED 23 December 2026** (`origin: accepted`). Given the four chapters in full and asked *"Once you've read them, shall I publish the four chapters with all five choices as recommended?"*, he answered, verbatim: *"Publish as recommended"*. All five below are (a). **Open again, and not answered:** whether the Cerebraun now join *What Do They Tell Their Children About Us?*, which he ruled would wait until this story was written. Still owed: four chapter pictures and Merovai's portrait.
+
+His words: *"Yes, all as recommended"* (23 December 2026, `origin: accepted`), on the treatment; and two directions of the same day (`origin: his`): *"The present day humans still eat meat but are less violent in general"* and *"So they almost view the humans as dangerous aliens at first"*. Four chapters, S23E01C01 to C04, a character page for the classifier, and a thread, as a draft pull request. Nothing is canon until he says so.
+
+Open (`origin: recommendation`, (a) in each; bases in the intake):
+
+1. **The classifier's name.** (a) Recommended: Merovai. (b) Oduvane. (c) Thuvain. (d) His own.
+2. **The thread.** (a) Recommended, as drafted: its own thread, `hegemony-side`, ungated, general rung. (b) A late season of `tissadelle-arc`.
+3. **The titles.** (a) Recommended, as drafted: *The Humans File*; *Waiting for Its Grade*, *What It Has Survived*, *What Would Unseat It*, *The Grade*. (b) His own.
+4. **Whether a human names the Coherence Wars on the page.** (a) Recommended, as drafted: no; Tamura gives the span and the dead, unnamed. (b) She names them once.
+5. **A sentence on meat for the published account.** (a) Recommended: none. (b) One sentence in `cerebraun.md`, drafted in the intake.
+
+Owed: four chapter pictures and Merovai's portrait; Known History lines on four character pages and the station's page; and, now the story is drafted, whether the Cerebraun join the children's page.
+
+## The Cerebraun view of humans, dated; and a Cerebraun viewpoint storyline — `intake-2026-12-23-cerebraun-view-of-humans.md`, `cerebraun-viewpoint-treatment.md`, 23 December 2026 — RULED 23 December 2026, *"Yes, all as recommended"*; nothing open here
+
+**RULED 23 December 2026** (`origin: accepted`). Asked *"Shall I go ahead with all of this: publish the correction once reviewed, have the four chapters drafted as a short season, and leave This Is Sixty without a picture?"*, he answered, verbatim: *"Yes, all as recommended"*. All eight are (a), with one change of place for Part B's choice 4: a short season of its own (Season 23), not S03E08. Part A landed with #3032. Part B is drafted: see the section above this one. The lists below are kept as the record of what was offered.
+
+His words: *"Cerebraun view humans as having violent ancestors 300 years ago rather than in the 29th century"* and *"A reverse viewpoint storyline in which Cerebraun view humans as a potential threat at first"* (23 December 2026, `origin: his`). The first is read as a ruling on the published account, and is drafted as three small edits to `src/lore/cerebraun.md` and `src/lore/humans.md`. The second is a treatment, and no chapter is drafted before he rules. The 13 October intake carries a RULED note.
+
+**Part A, the correction** (`origin: recommendation`, (a) in each):
+
+1. **How the older direction and the new one are carried.** (a) Recommended, as drafted: keep both, the predator descent and the gods as the account's deep layer and the three centuries as its near end. (b) Replace, with the older version moved to the Codex as one author's opinion (his rule of 13 December); this would reopen *The Cerebraun account of humans in a Cerebraun voice*, far below, settled (A) by Fable on 19 October. (c) As (a), with the wars named inside the account.
+2. **Whether the Cerebraun now join *What Do They Tell Their Children About Us?*** (a) Recommended: not yet, decide after the storyline lands. (b) An eighth answer now, as a filing of the office. This reopens choice 3 of the section below, which he ruled (a) the same day, before this ruling.
+3. **Whether the Archive's own paragraph names the Coherence Wars.** (a) Recommended, as drafted: yes, as the Archive's count back, with what the Hegemony has not said beside it. (b) The span only.
+
+**Part B, the treatment** (`origin: recommendation`, (a) in each; all six are in the treatment with their bases):
+
+1. **The premise.** (a) Recommended: the regrading, at Halyx in the summer of 2829 UCSD. (b) Meridian's near-miss from the Hegemony's side. (c) First contact itself. (d) Another direction of his.
+2. **How the Hegemony knows of the violent ancestors.** (a) Recommended: unsaid, the file's source reserved. (b) First-hand, a survey pass. (c) Second-hand, from the humans' own record.
+3. **The date of first contact between humans and the Hegemony.** (a) Recommended: it stays unestablished. (b) Bounded in words. (c) A year, his.
+4. **Form and place.** (a) Recommended: one episode of four chapters, S03E08, general tier, no gate. (b) A Codex telling. (c) A season. (d) Contemplative-tier blocks.
+5. **Who holds the viewpoint.** (a) Recommended: a new classifier, with Sohrel, and no human viewpoint. (b) Vaurel. (c) Essaran.
+6. **The children's page**, which is choice 2 of Part A.
+
+**Not a decision, and found on the way:** the record gives no date for first contact between humans and the Hegemony. It fixes only that no human hull reached another star by fold before about 2712 UCSD, and that contact had happened by the time of the human expedition to Meridian, whose year is not fixed. No chapter contradicts the ruling. S03E06 and S03E07 were not read, and that reading is owed before an eighth episode is drafted.
+
 ## What each people tells its young about the others — `intake-2026-12-23-what-they-tell-their-children.md`, 23 December 2026 — DRAFTED by Fable at his request; RULED and published 23 December 2026 at his *"Publish it"*, (a) on 2 and 3
 
 One Codex page, `src/codex/what-do-they-tell-their-children.md`. His words: *"Publish it"* (23 December 2026), in answer to the report that quoted the passages, the main new facts and the three choices, and said that a yes takes the recommended ones. So publishing is `origin: his`, and 2 (a) and 3 (a) are `origin: accepted`. His words: *"A children or young person codex explainer for the young of each people teaching them about other peoples"* (`origin: his`).
