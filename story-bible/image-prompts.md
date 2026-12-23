@@ -3215,7 +3215,7 @@ The prompts of record are in `story-bible/images.md` § 64, with the references 
 - **Source:** `images.md` § 64.
 - **Run:** `scripts/image-edit.js`, round 1 of 1, variation 1 filed.
 
-### chapters/s03e01c02.jpg — filed 16 November 2026
+### chapters/s03e01c02.jpg — filed 16 November 2026; replaced 23 December 2026 (see that date)
 - **Kind:** generation from text alone
 - **Source:** `images.md` § 64.
 - **Run:** `scripts/image-edit.js`, round 1 of 1, variation 1 filed.
@@ -8660,3 +8660,87 @@ Round 1 is in section 148, with one difference: for C1, C2 and C4 the skin's col
 **C4, round 4, 3 takes.** Inputs: round 3 take 3 after `crop-c04`; the skin crop.
 
 > Edit the first attached picture, a woman listening at a desk and a being from another world settled on the floor beside her. The being's lowest parts, at the left and along the bottom, now smooth and foam-like, get the same creased living skin as the rest; the small white fleck near the lower left is gone. The limb over the desk keeps one even thickness and ends in one plain blunt rounded tip bent down over the slate, with no knob and no narrow neck behind it. The port is one thick smooth rounded rim with no rings or facets. The desk's end at the right is softly rounded. A little more soft light, so that the room is dim but clear, and the woman's face and the being are easy to see. The second attached picture is a close photograph of a patch of this being's skin: match it everywhere on the being, with the same fine pores, dusty ridges and deep soft folds, and no part smooth, foam-like or rubbery. Copy no shape from it. The colour is a pale quiet grey with a little green in it, like lichen on stone. The small eyes are plain dark matte beads set flush, never two side by side. Everything else stays as it is, in the same place and at the same size. It must be unmistakably a real photograph: a real lens, natural colour, normal exposure, deep focus, fine film grain, true skin and cloth. Not a render, not clay, not rubber, not a sculpture. No head, face, mouth, trunk, hands or nails on the being. No text, letters or numerals anywhere, no lamps, no screens.
+
+## 23 December 2026 — S03E01C02, the review chamber without the twins (Opus) — P PICKED
+
+Dermot, 23 December 2026, verbatim, on the filed `chapters/s03e01c02.jpg`: *"Left and right symmetry or near identical characters is a tell for AI generated images"*. Four candidates, P to S, each an edit of the frame then filed.
+
+**P picked and filed**, 23 December 2026, Dermot, verbatim: *"Publish P"*. Q, R and S were passed over. The old frame is kept in the git history only. Filed with `import-image.ps1 -Finish 0 -Provenance generated`, since most of P is the earlier filed frame and a second finish would change it. Passed and named in P: the room is still centred, and the tab on the woman's collar has a tiny squiggle at full size.
+
+- **Run:** `scripts/image-edit.js --n 2 --provenance generated`, Gemini `gemini-3.1-flash-image`, 2K, 16:9. Round 1: prompts 1 and 2 on the filed frame, two takes each. Round 2, for near misses: prompt 3 on prompt 1's take 2, prompt 4 on prompt 2's take 1, two takes each.
+- **Round 1:** prompt 1 gave the new officer and the chairs both times, but the three stayed evenly spaced. Prompt 2's take 1 put the new officer at the table's end, very pale; take 2 kept both women and so had four officers (fails the chapter's count).
+- **Composite:** `scripts/review-chamber-comp.py` puts only the changed officers and chairs into the filed frame at 1600 x 893, colour-matched. Shepherd, her chair, the man speaking, the slate, the window and most of the walls are the filed pixels. In P and S the officer on the left is also moved 72 pixels further out, over the other take's empty seat.
+- **Candidates:** P, prompt 3 take 1 (moved). Q, prompt 3 take 2. R, prompt 4 take 1. S, prompt 4 take 2 (moved, then cropped to 1490 x 832 from 110,20 to take it off the centre line).
+- **Judged (`image-critic`):** P and S pass; Q and R fail rung 7, since one officer sits at the table's end and the chapter has three behind it. P is the recommendation: all three plainly different, gaps of about 310 and 235 pixels.
+- **Flaws, named:** in P the tab on the woman's collar has a tiny dark squiggle, only seen enlarged. In Q the woman seems to wear a small ear stud. In R and S the fair-haired officer is pale, and in S no collar tab shows. The empty seat between two officers is new in all four. The pale sheet beside the slate is the filed frame's and stays.
+
+Commands:
+
+```
+review-chamber-comp.py <filed> P.jpg p3-v1.jpg p3-v2.jpg 72 505,672 580 505
+review-chamber-comp.py <filed> Q.jpg p3-v2.jpg
+review-chamber-comp.py <filed> R.jpg p4-v1.jpg
+review-chamber-comp.py <filed> S.jpg p4-v2.jpg p4-v1.jpg 72 505,665 583 505
+```
+
+Prompt 1:
+
+```
+Edit this photograph. Keep everything exactly as it is except what is named below: the same framing, light, colour, focus and grain.
+
+Change the officer on the right. The woman with swept-back grey hair is gone, and in her place sits a different person: a broad, heavy-shouldered Black man of about forty with dark brown skin, a round face, a short full black beard and close-cropped black hair. He wears the same plain deep olive tunic with a stand collar and the same small tab at the collar. He sits noticeably closer to the grey-haired man than she did, turned a little toward him, leaning forward with both forearms resting on the table and his hands loosely clasped, his head lower than the others', looking at the red-haired woman with a slight frown of concentration. The space beyond him, at the right end of the table, is empty.
+
+The officer on the left stays as she is: the same woman, face, hair and posture.
+
+Change the empty chairs so that they no longer match. On the right side, take away the far right chair by the wall completely, leaving bare floor and wall there, and push the near right chair in close against the table, turned so that its back is seen squarely. On the left side, the far left chair stays, and the near left chair is swung round at an angle, facing away from the table toward the left.
+
+Keep exactly as they are, in the same place and at the same size: the red-haired woman in dark blue-grey seen from behind in the lower middle, her hair and knot, her shoulders and her chair; the grey-haired man speaking in the middle, his face, his hand flat on the table and the slate beside it; the table; the tall narrow window with its stars and small green planet; the walls, the vault, the steps and the floor. The same light with the same soft shadows, the same focus, colour and grain.
+
+The three officers must plainly be three different people, with different faces, ages, builds, hair and skin, and each sits in their own way. The spacing between them is uneven. The left and right halves of the picture must not mirror each other. Everyone is healthy, fit and alert. Real skin with pores and fine lines, cloth with a real weave and creases, a real photograph.
+
+No other person. No text, letters, numerals, badges, emblems or logos, no spectacles, jewellery, wristwatches, medals, papers, cups, screens or lamps. Nobody looks at the camera. Not a render.
+```
+
+Prompt 2:
+
+```
+Edit this photograph. Keep everything exactly as it is except what is named below: the same framing, light, colour, focus and grain.
+
+Change the officer on the left. The woman with swept-back dark grey hair is gone, and in her place sits a different person: a tall, slim, long-necked woman of about thirty-five, of Northern European descent, with a long, narrow, pale face, light eyebrows and straight fair hair cut short and level at the jaw, falling loose. She wears the same plain deep olive tunic with a stand collar and the same small tab at the collar. She sits farther out to the left than the other woman did, near the rounded left end of the table, leaning back in her seat with her body turned sideways, one elbow on the table and her chin resting on her loosely closed hand, looking down at the table in thought, listening rather than watching.
+
+The officer on the right stays as she is: the same woman, face, hair and posture.
+
+Change the empty chairs so that they no longer match. On the left side, take away the near left chair completely, leaving bare floor there, so that the table's leg is seen; the far left chair stays. On the right side, push the far right chair in under the end of the table so that only its back shows above the table's edge, and swing the near right chair round at an angle so that its seat faces the right-hand wall.
+
+Keep exactly as they are, in the same place and at the same size: the red-haired woman in dark blue-grey seen from behind in the lower middle, her hair and knot, her shoulders and her chair; the grey-haired man speaking in the middle, his face, his hand flat on the table and the slate beside it; the table; the tall narrow window with its stars and small green planet; the walls, the vault, the steps and the floor. The same light with the same soft shadows, the same focus, colour and grain.
+
+The three officers must plainly be three different people, with different faces, ages, builds, hair and skin, and each sits in their own way. The spacing between them is uneven. The left and right halves of the picture must not mirror each other. Everyone is healthy, fit and alert. Real skin with pores and fine lines, cloth with a real weave and creases, a real photograph.
+
+No other person. No text, letters, numerals, badges, emblems or logos, no spectacles, jewellery, wristwatches, medals, papers, cups, screens or lamps. Nobody looks at the camera. Not a render.
+```
+
+Prompt 3:
+
+```
+Edit this photograph. Change one thing only and keep everything else exactly as it is: the same framing, light, colour, focus and grain.
+
+Move the woman officer on the left. She now sits well out to the left, behind the far side of the table where its left end begins to curve, with a wide empty gap of bare table and bare wall between her and the grey-haired man in the middle, about twice the gap there is between him and the bearded man on his other side. Where she sat before there is nobody and no chair, only the pale step and the wall behind. She is the same person: the same face, the same grey hair drawn back, the same olive tunic with the same small plain tab, bare ears with no earrings. She sits back in her seat, upright and easy, her shoulders turned toward the middle of the table, her arms folded, looking across at the red-haired woman. Her legs are behind the table, in shadow, in the right place below her.
+
+Everyone else stays exactly the same and in the same place: the red-haired woman seen from behind, the grey-haired man speaking with his hand flat on the table, the broad bearded man leaning on his forearms. The empty chairs, the table, the slate, the window, the planet, the walls and the floor stay as they are.
+
+There are exactly three officers. Everyone is healthy, fit and alert. A real photograph with real skin and cloth. No other person, no text, letters, numerals or emblems, no jewellery, no spectacles.
+```
+
+Prompt 4:
+
+```
+Edit this photograph. Change only what is named here and keep everything else exactly as it is: the same framing, light, colour, focus and grain.
+
+Move the fair-haired woman officer on the left so that she sits behind the table, on its far side, where its left end begins to curve, on the same side as the other two officers. The table's edge crosses in front of her at the waist, and her legs are behind the table. She keeps the same olive tunic and gets the same small plain tab at the collar as the others. She is about thirty-five, strong, fit and rested, with a long face, straight fair hair cut level at the jaw, and a healthy, warm, lightly freckled and sunburnt skin with colour in the cheeks. She leans to one side with one elbow on the table and her chin on her loosely closed hand, looking at the red-haired woman, interested. Her ears are bare.
+
+The far left chair by the wall, where she sat, is now gone, and the floor and wall are bare there. The empty chair behind the table between her and the grey-haired man stays empty.
+
+Everyone else stays exactly the same and in the same place: the red-haired woman seen from behind, the grey-haired man speaking with his hand flat on the table, and the grey-haired woman on the right. The other chairs, the table, the slate, the window, the planet, the walls and the floor stay as they are.
+
+There are exactly three officers. A real photograph with real skin and cloth. No other person, no text, letters, numerals or emblems, no jewellery, no spectacles.
+```

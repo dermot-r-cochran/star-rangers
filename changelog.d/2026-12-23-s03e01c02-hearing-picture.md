@@ -1,0 +1,3 @@
+### Changed
+
+- **The picture on *Independent Verification* (S03E01C02) is replaced** (`src/images/chapters/s03e01c02.jpg`, its alt text, `src/_data/provenance.json`, `story-bible/images.md`, `story-bible/image-prompts.md`, `scripts/review-chamber-comp.py`; 2026-12-23, Opus). In the old one the two women on the review board looked like twins and the empty chairs mirrored each other. Dermot: *"Left and right symmetry or near identical characters is a tell for AI generated images"*. The three officers are now three plainly different people, unevenly spaced, and the chairs no longer match. It is an edit of the old picture, so Shepherd, the man speaking and the room are unchanged. Picked by Dermot from four: *"Publish P"*. No prose changes.
