@@ -14,7 +14,7 @@ permalink: /seasons/s22/
 
 <h1 class="page-title">Season 22</h1>
 <p class="page-intro">
-  The first season of The Fifth Millennium, <em>A Half Abroad</em>. It is set in 4275, more than fourteen centuries after the present of every other season here. A survey party keeps a camp on the cold plains of a dry world. Three kilometres down a stair that was cut for other feet, at a terrace in the cloud, it keeps two rooms, and there it meets the carriers: the few of the people below who climb out of their own air and cross the plains between one sea and the next.
+  The first season of The Fifth Millennium, <em>A Half Abroad</em>. It is set in 4275, more than fourteen centuries after the present of every other season here. A survey party keeps a camp on the cold plains of a dry world. Down a stair that was cut for other feet, at a terrace in the cloud, it keeps two rooms, and there it meets the carriers: the few of the people below who climb out of their own air and cross the plains between one sea and the next.
 </p>
 <p class="page-intro">
   Episode 1 opens on a watcher. A carrier home from a crossing rinses in the rain and watches a visitor climb the stair, stop, do nothing, and climb again. The carrier asks the party's keeper one question about that. Her answer is in her file, and she gives it.

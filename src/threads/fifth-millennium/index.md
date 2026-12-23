@@ -13,10 +13,10 @@ permalink: /threads/fifth-millennium/
 
 <h1 class="page-title">The Fifth Millennium</h1>
 <p class="page-intro">
-  This thread is set in another time: 4275 UCSD, more than fourteen centuries after the present of every other thread on this site. Nobody in it has appeared before. What the other threads call the present is its distant past, and nothing in them looks forward to it.
+  This thread is set in another time: 4275 UCSD, more than fourteen centuries after the present of every other thread on this site. Nobody in its first season has appeared before. What the other threads call the present is its distant past, and nothing in them looks forward to it.
 </p>
 <p class="page-intro">
-  Its first season, <em>A Half Abroad</em>, is set on a dry world whose seas lie on the floors of deep basins. A survey party keeps a camp on the cold plains above one of them, and at a ledge in the cloud it meets the carriers of the people who live below. It opens in the wet season, on a carrier who watches a visitor stop on the stair. Nobody is in danger and nobody is in the wrong. The thread stands alone, and a reader needs nothing from any other.
+  Its first season, <em>A Half Abroad</em>, is set on a dry world whose seas lie on the floors of deep basins. A survey party keeps a camp on the cold plains above one of them, and at a ledge in the cloud it meets the carriers of the people who live below. It opens in the wet season, on a carrier who watches a visitor stop on the stair. Nobody is in danger. The thread stands alone, and a reader needs nothing from any other.
 </p>
 
 {% set threadId = "fifth-millennium" %}
