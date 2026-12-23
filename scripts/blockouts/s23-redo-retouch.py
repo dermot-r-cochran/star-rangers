@@ -9,6 +9,8 @@ guides: painted limb shapes on the corridor and archive plates (round 2).
 join:   the portrait, round 2: lower half of take 15, sheet edge of take 13.
 crops:  painted limb shapes on the corridor plates, cropped (round 3).
 paste:  the answers set back into the plates and darkened to the near light.
+c04-crop, c04-paste: the same for C4, with one smaller limb (round 3).
+eyes:   K's plain eyes in place of the portrait's lidded ones; the third argument is K.
 heal:   eyes healed off the portrait and C1; plain strokes on C4's slate, six bars on its badge.
 The folder holds the generator's answers under the names used below. The
 result is still a generated picture: tag it with
@@ -80,7 +82,7 @@ def slate(src,out,quad,badge,rows=13):
     for r in range(rows):
         v=.06+(r+.5)*.88/rows; u=.03+random.uniform(0,.01); n=0; end=.97 if r<rows-1 else .42
         while u<end:
-            t=random.uniform(-.004,.004); l=random.uniform(.38,.5)*.88/rows*.85; vv=v+random.uniform(-.004,.004)
+            t=random.uniform(-.0009,.0009); l=random.uniform(.38,.5)*.88/rows*.85; vv=v+random.uniform(-.004,.004)
             d.line([P(u+t,vv-l),P(u-t,vv+l)],fill=random.randint(150,235),width=4); n+=1; u+=random.uniform(.0095,.0125)
             if n%5==0: u+=random.uniform(.008,.013)
     s=np.asarray(st.resize((w,hh),3).filter(ImageFilter.GaussianBlur(.6)),float)[...,None]/255*.9; a=a*(1-s)+np.array([188,186,176])*s
@@ -92,9 +94,22 @@ def slate(src,out,quad,badge,rows=13):
         B=B.resize((w,hh),3).filter(ImageFilter.GaussianBlur(.7)); mm=Image.new('L',(w,hh),0); ImageDraw.Draw(mm).rectangle((1,1,w-2,hh-2),fill=255); im.paste(B,(x0,y0),mm.filter(ImageFilter.GaussianBlur(.7)))
     im.save(out,quality=95)
 
+def beads(src,out,ref,spots):
+    """each lidded eye healed with the limb's own skin, then one of K's plain eyes set in its place"""
+    a=np.asarray(Image.open(src).convert('RGB'),float).copy(); k=np.asarray(Image.open(ref).convert('RGB'),float)
+    for (x,y),r,off,z in spots:
+        heal(a,(x,y),r,off); R=int(22*z); n=R+12; m=int(n/z); s=np.asarray(Image.fromarray(k[1472-m:1472+m,2164-m:2164+m].astype('uint8')).resize((2*n,2*n),3),float)
+        d=a[y-n:y+n,x-n:x+n].copy(); yy,xx=np.mgrid[-n:n,-n:n]; mk=np.hypot(xx,yy)<R; e=d-s; e[mk]=e[~mk].mean(0)
+        for _ in range(3000):
+            b=(np.roll(e,1,0)+np.roll(e,-1,0)+np.roll(e,1,1)+np.roll(e,-1,1))/4; e[mk]=b[mk]
+        d[mk]=(s+e)[mk]; q=np.clip((17*z-np.hypot(xx,yy*1.12))/3,0,1)[...,None]; a[y-n:y+n,x-n:x+n]=d*(1-.68*q)
+    Image.fromarray(np.clip(a,0,255).astype('uint8')).save(out,quality=95)
+
 
 A = [(2900, 985, 165), (2640, 955, 140), (2390, 1000, 105), (2235, 1125, 86), (2285, 1265, 80), (2450, 1340, 88), (2640, 1480, 100), (2780, 1660, 110)]
 B = [(2900, 1200, 130), (2660, 1175, 118), (2450, 1235, 92), (2290, 1390, 76), (2200, 1680, 84)]
+
+C=[(-160,1150,185),(150,1130,165),(480,1120,135),(800,1085,112),(1020,1120,100),(1120,1260,92),(1090,1440,95),(1010,1640,100)]
 
 
 def mask():
@@ -141,5 +156,27 @@ elif STEP == 'heal':
     quad, badge = [(1309, 755), (1722, 763), (1803, 896), (1207, 884)], (2063, 585, 2085, 621)
     slate(T+'c4-2b/v1.jpg', T+'c4-2b/h1.jpg', quad, badge); slate(T+'c4-2b/v2.jpg', T+'c4-2b/h2.jpg', quad, badge)
     slate(T+'c4-2a/v2.jpg', T+'c4-2a/h2.jpg', [(1458, 836), (1840, 841), (1860, 893), (1438, 887)], None, 11)
+elif STEP == 'eyes':
+    beads(T+'m-3/h1.jpg', T+'m-3/b1.jpg', sys.argv[3], [((889,785),44,(70,95),1),((183,1249),42,(100,10),1),((684,1118),42,(-75,75),1),((1306,1137),44,(115,38),1),((1541,1258),46,(110,22),1),((2174,1241),42,(-120,4),.95)])
+elif STEP == 'c04-crop':
+    im = limb(Image.open(T+'c4-plate/v3.jpg').convert('RGB').resize((2752, 1536)), C, [(.24, .1, -.62, 13), (.38, .25, -.55, 13), (.5, .45, -.35, 12)], light=(.55, -.6), col=(150, 146, 134), dark=.18)
+    im.crop((0, 685, 1512, 1536)).save(T+'g4-c4b.jpg', quality=95)
+elif STEP == 'c04-paste':
+    im=Image.open(T+'c4-plate/v3.jpg').convert('RGB').resize((2752,1536)); P0=np.asarray(im,float)
+    Y,X=np.mgrid[0:1536,0:2752]
+    def msk(f):
+        m=np.zeros((1536,2752))
+        for i,(x,y,r) in enumerate(cat(C)[::3]):
+            r=r*(1+.05*np.sin(i*.5))*f; m[(X-x)**2+(Y-y)**2<r*r]=1
+        return m
+    m=np.asarray(Image.fromarray((msk(.975)*255).astype('uint8')).filter(ImageFilter.GaussianBlur(2.5)),float)[...,None]/255
+    # shadow: the plate darkened under and to the left of the limb, none of the painted shape
+    s=Image.fromarray((msk(1)*255).astype('uint8')).transform((2752,1536),Image.AFFINE,(1,0,30,0,1,-42)); s1=np.asarray(s.filter(ImageFilter.GaussianBlur(42)),float)/255; s2=np.asarray(Image.fromarray((msk(1.03)*255).astype('uint8')).filter(ImageFilter.GaussianBlur(12)),float)/255
+    B=P0*(1-.5*s1-.35*s2*(s1>.2)*np.clip(s1*2,0,1))[...,None]
+    for v in (1,2):
+        c=np.asarray(Image.open(T+'c4-3b/v%d.jpg'%v).convert('RGB').resize((1512,851),3),float); L=np.zeros_like(P0); L[685:,:1512]=c
+        g=np.clip(.34+.50*X/1100-.10*(Y-1050)/480,.3,.84)[...,None]*np.array([1.0,.965,.90])
+        o=B*(1-m)+L*g*m; Image.fromarray(np.clip(o,0,255).astype('uint8')).save(T+'c4-3b/c%d.jpg'%v,quality=95)
+        slate(T+'c4-3b/c%d.jpg'%v,T+'c4-3b/h%d.jpg'%v,[(1309,755),(1722,763),(1803,896),(1207,884)],(2063,585,2085,621))
 else:
     sys.exit('unknown step ' + STEP)
