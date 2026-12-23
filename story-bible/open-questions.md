@@ -1098,7 +1098,7 @@ His words, verbatim: *"A newly discovered fifth millennium people with primitive
 8. **The few who do no workings:** (a) recommended, carriers away from their own water, and the very young; (b) the young only; (c) unsaid.
 9. **What their word points at:** (a) recommended, the part of a working that holds for no cause anyone can taste, his meaning kept whole; (b) nothing said; (c) a devotional sense.
 10. **The speech:** (a) recommended, voice, with the trial and the place marked in the grammar and no cheap universal; (b) ordinary speech; (c) marks made by taste.
-11. **Smaller points:** *a Barsuni* for one person; *they* until a named person needs a pronoun; no name for the world yet; lifespan unsaid.
+11. **Smaller points:** *a Barsuni* for one person; *they* until a named person needs a pronoun; no name for the world yet; lifespan unsaid; and, since separate basins mean separate speeches, whose word *Barsuni* is: (a) recommended, the carriers' word, common to every basin; (b) one basin's word, the first met; (c) unsaid. His ruling on the name is not reopened.
 12. **The mirror and the quiet tension** (the intake's fourth and fifth proposals): (a) recommended, held for a treatment; (b) rule now that nothing is explained; (c) rule now that it may be.
 
 **Not designed:** finder, date, route, any meeting, whether they join the Community, their own names, how they are born or how long they live, and his question about science, which stays open.

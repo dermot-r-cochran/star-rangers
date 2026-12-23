@@ -24,7 +24,7 @@
 
 ### Choice 1. The world
 
-- **(a) Recommended: a dry world whose water lies at the bottom of deep basins** (section 1). It has the basins of an ocean world and almost no ocean. The seas are small, closed and far apart on the basin floors, under thick, hot, wet air. Each sea has its own chemistry. The plains five or six kilometres above are cold and dry, under half the pressure. *Basis:* four things the intake asks for come out of that one fact, each as arithmetic that can be checked. A working has a place, because no two seas are the same water and because a pot boils more than twenty degrees cooler on the plains than on the floor. A working has a season, because each dry season the margins of a sea dry out and drop their salts in order. Some steps matter for a cause nobody can taste, and height is the plainest of them. And no level of the world fits an unmodified human (section 1.3). No world on file is built this way. *Costs:* three echoes, stated in section 11 (Ilenne's carbon dioxide and mask, the Told's warm refuge under a cold surface, and a people found unasked), and a climate that is asserted and not modelled.
+- **(a) Recommended: a dry world whose water lies at the bottom of deep basins** (section 1). It has the basins of an ocean world and almost no ocean. The seas are small, closed and far apart on the basin floors, under thick, hot, wet air. Each sea has its own chemistry. The plains five or six kilometres above are cold and dry, under half the pressure. *Basis:* four things the intake asks for come out of that one fact, each as arithmetic that can be checked. A working has a place, because no two seas are the same water and because a pot boils more than twenty degrees cooler on the plains than on the floor. A working has a season, because each dry season the margins of a sea dry out and drop their salts in order. Some steps matter for a cause nobody can taste, and height is the plainest of them. And no level of the world fits an unmodified human (section 1.3). No world on file is built this way. *Costs:* three echoes, stated in section 11 (Ilenne's carbon dioxide and mask, the Told's warm refuge under a cold surface, and a people found unasked); a climate that is asserted and not modelled; and separate basins, which mean separate speeches, so that whose word *Barsuni* is needs saying (choice 11).
 - (b) A world that keeps one face to a small red star. Everything there varies along one line from the light to the dark, so heat, light, wind and water rise and fall together and no cause can be told from another. A working would hold along the ring and fail across it. *Cost:* the record already holds that world. Quern is a locked world of a red dwarf with a people of its belt, a calendar kept by eye against *turning-stones*, and two journeys to see the sun and the stars (`src/lore/planets/quern.md`). A second one would read as Quern again.
 - (c) A world of one shared sea and many islands, where *place* means an island. It is the cheapest to write. *Cost:* a shared sea and one mixed air make substances alike everywhere, so *a working has a place* would rest on custom alone. It is also the nearest of the three to an Earth with the nouns changed (`species-design.md`, *The Earth smuggled in by a single word*).
 
@@ -50,7 +50,7 @@ The intake leaves open *"how the record is kept, since nothing yet says whether 
 - (b) Fired clay in one piece, kept by the practitioner alone. Simpler. Nobody else can check it, so *honest* becomes the practitioner's own word.
 - (c) No marks. Failures are kept in verse and memory, as the workings are. This is the Told's way, and the record already holds it: a record that *"cannot be seized"*, cannot *"be edited by a later hand"* and *"does not survive the loss of the people who carry it"* (`src/lore/pandoids.md`). A second people who keep everything by speaking it would stand in the Told's shadow.
 
-**What rests on it.** Who considers someone Adept (choice 7), and what *"open to anyone"* means in practice.
+**What rests on it.** Who considers someone Adept (choice 7), and what *open to anyone* would mean in practice. *Long* and *open to anyone* are Opus's wording of the idea, which he accepted at gist. His own words are *"an honest record of failures"*.
 
 ## 1. The world (proposed; the physics derived; figures in section 10)
 
@@ -62,7 +62,7 @@ The world has no page and no name here (choice 11). The handle in this file is *
 2. **The orbit** (derived from 1). At 1.31 astronomical units the world takes 0.88 of the light Earth takes. Its year is 519.5 Earth days.
 3. **The planet** (proposed). 1.30 Earth masses and 1.08 Earth radii, so things weigh 1.11 times what they weigh on Earth. The day is 27 hours (chosen), so the year is 462 of its own days.
 4. **The ground** (proposed). The planet has the two levels a world with moving plates has: high old platforms, and wide low basins between them, 5 to 6 km below. On Earth the low level is under an ocean. Here there is a little water and it has all run to the bottom. **The seas lie on the basin floors, and they are small, closed and far apart.** No river joins one basin to another, and no sea has an outlet.
-5. **The sky from the floor** (derived). Warm water under still air makes cloud. A deck of cloud stands against the basin walls for most of the year, 2 to 3 km above the floor, and the rain falls there and runs back down. A person on the floor lives under a white roof. The stars are seen from the plains, by the few who climb.
+5. **The sky from the floor** (derived). Warm water under still air makes cloud. A deck of cloud stands over the floor for most of the year. Its base is low, about 250 m up, because floor air is within two degrees of its dew point (section 10.3). It fills the basin to about 3 km and is thickest against the walls between 2 and 3 km, where most of the rain falls and runs back down. That band is called the cloud belt below. A person on the floor lives under a low white roof, and the lower terraces are inside it. The stars are seen from the plains, by the few who climb.
 
 ### 1.2 The air, level by level
 
@@ -77,12 +77,12 @@ The air is nitrogen with 18 parts in a hundred of oxygen, 3 of carbon dioxide an
 | The plains | 5.5 km | 4 °C | 1.46 bar | 0.26 bar | 0.044 bar | 110.5 °C |
 | The highest ground | 10 km | −25 °C | 0.75 bar | 0.14 bar | 0.023 bar | 91.8 °C |
 
-The Barsuni live on the floor and the lower wall, below the cloud. Floor air is nearly three times as dense as Earth's at sea level (3.39 against 1.225 kg/m³), hot, still and close to saturated. Fire burns well in it. A kiln or a hearth on the floor has two and a half times the oxygen pressing on it that one has on Earth.
+The Barsuni live on the floor and the lower wall, under the cloud and in its lowest part. Floor air is nearly three times as dense as Earth's at sea level (3.39 against 1.225 kg/m³), hot, still and close to saturated. Fire burns well in it. A kiln or a hearth on the floor has two and a half times the oxygen pressing on it that one has on Earth.
 
 ### 1.3 Why no level fits an unmodified human (derived)
 
 - **Carbon dioxide rules out every level.** The long-term limit for a human is about 0.005 bar, and 0.04 bar is classed as immediately dangerous. The highest ground has 0.023 bar, more than four times the first. From the plains down it is above the second. On the floor it is 0.09 bar, at which a human loses consciousness within minutes.
-- **The floor adds heat that cannot be shed.** Air at 40 °C and nine-tenths saturated has a wet-bulb temperature of about 38 °C. A human body cannot lose heat to air whose wet-bulb temperature is above about 35 °C, and dies of its own warmth in some hours, in shade, at rest, with water to hand.
+- **The floor adds heat that cannot be shed.** For most of the year its air is at 40 °C and nine-tenths saturated, which is a wet-bulb temperature of about 38 °C. The dry season's air is drier and was not worked. A human body cannot lose heat to air whose wet-bulb temperature is above about 35 °C, and dies of its own warmth in some hours, in shade, at rest, with water to hand.
 - **The highest ground adds thin oxygen and deep cold.** 0.14 bar of oxygen is what Earth has at about 3,500 m, at a mean of 25 degrees below freezing.
 - **The middle of the wall is the nearest miss.** At the cloud belt the temperature is 24 °C and the oxygen 0.39 bar, both bearable. The carbon dioxide is 0.066 bar, which is not.
 
@@ -127,7 +127,7 @@ The first decides where a body takes its breath and how it enters low ground. Th
 
 - **The energy source: starlight.** The air has free oxygen at 18 parts in a hundred, which on the method's own rule means light-fed producers for a very long time. A second, smaller source is chemistry, where water from the basin floor's hot ground meets the oxygen in the sea. Nothing in this design needs it.
 - **Producers, in two belts.**
-  - *The cloud belt.* Rain falls there, the air is cooler and the light under the cloud is even. Most of the world's standing growth is on the wet rock of the walls between about 2 and 3 km up. Working name: **wallhang**, for growth that hangs down a wet face. It is the people's fuel and much of their food, and it is carried down.
+  - *The cloud belt.* Rain falls there, the air is cooler and the light inside the cloud is even. Most of the world's standing growth is on the wet rock of the walls between about 2 and 3 km up. Working name: **wallhang**, for growth that hangs down a wet face. It is the people's fuel and much of their food, and it is carried down.
   - *The margin.* Films and mats on the mud and in the shallows, in bands that follow the water's strength from the stream mouths to the bitter pans. Working name: **bandmat**. Each band is a different company of small producers with its own colour, so the colour of a shore says what its water holds.
 - **Consumers.** Small grazers of the mats and filterers in the brine, browsers on the walls, and few hunters, since most of the energy is in two narrow belts. None is designed here. Any that reaches a page is named by what it does, never after an Earth animal.
 - **The recycler.** Rot, and fast. Films of small recyclers take anything dead on the floor within days. Working name: **greyfelt**, for the commonest, a grey film that covers what it is consuming and keeps rival films off it. That last habit is the one the people use (section 6).
@@ -174,7 +174,7 @@ The first decides where a body takes its breath and how it enters low ground. Th
 - **The mouth.** Under the fore point, not seen from in front.
 - **On the mud.** On four sole-plates it presses on the ground at about 2.3 kPa, and at 3.1 kPa with the fore foot lifted. A human there would press at about 19 kPa and sink where it walks.
 - **Sign of mind.** The fore foot steadying a small vessel on the ground, one working limb tilting a second vessel over it, the other pad held in the thread of liquid. Or: the body stopped at the lip of a hollow, standing tall, the fore limb reached down into it, and the weight still on the three behind.
-- **Wrong pictures, named before any prompt.** A tortoise, from a domed back on four legs: hence the ridge, the diamond, no shell and no head. A crab or a tick, from a wide body with legs to the sides: hence two side stands only. A table or a stool. A ray on legs, from the lozenge seen from above. A horse or a tapir, if the four are drawn as two pairs. An elephant, if the fore stand is drawn as a trunk: it is a leg with a foot. A three-legged machine. And an ape, which is the one to shut hardest: the Comitari study found that a slope, a brow and a planted fore limb draw one (`species-design.md`, choice 1 of the Comitari section). Plan A has a planted fore limb, so its fore slope carries no brow and its working limbs never touch the ground.
+- **Wrong pictures, named before any prompt.** A tortoise, from a domed back on four legs: hence the ridge, the diamond, no shell and no head. A crab or a tick, from a wide body with legs to the sides: hence two side stands only. A table or a stool. A ray on legs, from the lozenge seen from above. A horse or a tapir, if the four are drawn as two pairs. An elephant, if the fore stand is drawn as a trunk: it is a leg with a foot. A three-legged machine. A praying mantis or a centaur, from four standing limbs with two more carried folded at the fore end: hence a low ridge with no raised fore-body, and working limbs that lie against the slope. And an ape, which is the one to shut hardest: the Comitari study found that a slope, a brow and a planted fore limb draw one (`species-design.md`, choice 1 of the Comitari section). Plan A has a planted fore limb, so its fore slope carries no brow and its working limbs never touch the ground.
 - **Its nearest neighbours on file.** The Comitari, who have *"one fore limb that is the only hand"* under an upright trunk on three alike limbs. Plan A differs in the rest: four stands, a low ridge and not an upright trunk, two working limbs besides, a fore limb that is a foot first, and no lean on another person. The Clivari ring of five, where any three stand while any two work: Plan A is not a ring, has a front, and its limbs are of three kinds. The Mnemari stand on three: with the fore foot lifted, so does Plan A, and a picture of it at work must not become a tall tripod.
 - **Cost.** A median limb before and behind is not how any Earth animal with a backbone is built, which is in its favour as a design and against it as a drawing. A generator pairs limbs, and a blockout may be needed from the first round, as it was for an odd count before (`people-body-design`, *An odd limb count is where the blockout earns its keep*).
 
@@ -243,7 +243,7 @@ The answers below assume (a).
 | Personhood | Present | Nothing in the design forecloses it or extends it. |
 | Disagreement | Present, and constant | It is settled by trial where a thing can be tried, and stays open where it cannot. |
 | Violence | Shaped | Where a wound that stays wet is one of the two things that kill (1.8), a blow that breaks the skin is close to a killing. So a quarrel that comes to blows is a far graver thing than it is among humans, and rarer for that. No institution of it is proposed. |
-| War | Not supplied between basins | A people arrives at war only if its world supplied "a scarcity worth the cost, a side held as a stable *them*, and a reading of the other as an enemy" (`src/lore/civilisation-comparison.md`). Between basins the scarcity is missing, since each has its own substances, and so is the means: a body made for 3 bar and 40 °C cannot campaign across plains at 4 °C. Within one basin the question is unanswered. Nothing here says they are peaceful. |
+| War | Not supplied between basins | A people arrives at war only if its world supplied "a scarcity worth the cost, a side held as a stable *them*, and a reading of the other as an enemy" (`src/lore/civilisation-comparison.md`). Between basins the scarcity is missing, since each has its own substances, and so is the means. A few carriers cross the plains at a time, slowly, at a cost a small party can bear (choice 8). A host made for 3 bar and 40 °C could not be fed, warmed or kept wet across them. Within one basin the question is unanswered. Nothing here says they are peaceful. |
 
 **Choice 9. What the word points at.** His meaning stands: *Barsuni* is *"Their own word for magical powerful ones"*, and the claim is theirs. This choice is only about what the people point at when they say the part rendered *magical*.
 
@@ -251,7 +251,7 @@ The answers below assume (a).
 - (b) Nothing is said. The rendering stands with no account of what it covers.
 - (c) A devotional sense: the hold is a gift from a giver. It is kept below as one view among theirs, and not as what the word means.
 
-**The ninth question: how they stand to what holds, and never one view.** Three bodies of opinion are proposed, as the mind note requires of every people.
+**The ninth question, as far as the design reaches.** `mind-design.md` asks how a people understands and relates to the Cosmic Cascade, and how many views of it they hold. **That is not established here.** Nothing says what of the Cascade their senses register, or which strata have ever touched their world. What the design can give is narrower: three bodies of opinion about what holds in their own workings. It is never one view, as the mind note requires of every people.
 
 - *Most:* the tasteless part belongs to the place and the season. It is respected, kept, and not asked about.
 - *Some:* it is given, and there is a giver. This is a devotional reading. The record does not adjudicate it, and it preaches no fear (`CLAUDE.md`, *Devotional traditions are positive*).
@@ -262,6 +262,8 @@ The answers below assume (a).
 **What a Barsuni cannot do** (from the design). Judge a substance from another basin by its name. Tell which of two steps did the work when both were always done together. Know a slow harm in one lifetime. Trust a thing with no taste of a maker on it.
 
 ## 5. The speech (proposed; the seven questions of `language-design.md`; no word is coined)
+
+**Not one language.** The house trap is *No one language per people* (`language-design.md`, *Traps*), and choice 1 (a) makes it sharper: seas that no river joins, a cold climb apart, would each have a speech of their own, and more than one. So this section describes what the basins' speeches share and not a single tongue. What they share is proposed to be the part that travels with the carriers and the halves: the three forms of a statement, the marking of place and season, and the verse. Everything else is each basin's own and is not designed.
 
 **Choice 10. How the speech works.**
 
@@ -297,7 +299,7 @@ The answers below assume (a).
 **Choice 5. What a working is.** This takes the intake's first proposal (Opus's, not ruled) and gives it this world's terms.
 
 - **(a) Recommended: a recipe that survived, with five parts.** Its steps, in a verse. Its water, meaning which basin. Its height. Its season. And its failures, which are in clay and not in the verse. *Basis:* it is the intake's proposal with *place* made exact by sections 1.4 and 1.6 and *season* by 1.5, and with the list of failures given a home.
-- (b) A working is a craft secret, held by those who are taught it. This is the guild of the thirteenth century in `src/lore/civilisation-comparison.md`. It cannot stand with a record of failures *"open to anyone"*.
+- (b) A working is a craft secret, held by those who are taught it. This is the guild of the thirteenth century in `src/lore/civilisation-comparison.md`. It cannot stand with a record of failures that anyone may read, which is how Opus's wording of the accepted idea puts it.
 - (c) A working is an observance, done because it is done. It makes the people's practice devotional throughout, where his premise is *"empirical solutions"*.
 
 **Three kinds of step,** and the people know the first from the other two.
@@ -332,6 +334,7 @@ What each step does, which the people know in part:
 - **Honest** then has a meaning a stranger can test. A record is honest if every half that is abroad has its mate in the bank. Anyone may carry a half to a bank and look for the edge that fits it. Humans have kept debts this way, on split sticks and on documents cut in two along a wavy line.
 - **Long** is what can be counted from the path.
 - **Open to anyone** is the terrace.
+- *Honest* is his word. *Long* and *open to anyone* are Opus's, from the wording he accepted at gist, and the three bullets above are a reading of them.
 - **What it cannot stop.** A practitioner can decline to fire a failure. The one it fell on can fire their own piece and offer the half. A half refused is known to have been refused. So honesty stays a choice a person makes, with their neighbours able to see which way they made it. It is not something the clay does for them.
 - **It outlasts the practitioner.** Fired clay does not rot. The banks of the dead stay on the terraces.
 
@@ -355,7 +358,7 @@ What each step does, which the people know in part:
 
 **Choice 8. Who the few are that do no workings.** His words are that almost all are practitioners.
 
-- **(a) Recommended: the carriers, while they are away from their own water, and the very young.** A practitioner's judgement was trained on one basin's substances (section 4). In another basin the same names taste of other things, and a careful person does not trust their own pads there. So those who make the cold climb between basins carry substances, verses and halves, and do no workings until they are home. It is a spell of a life and not a kind of person. *Basis:* it comes from the same fact as everything else here, it gives the halves a way to travel, and it makes the few who do no workings the most widely trusted people in the design without making them a rank.
+- **(a) Recommended: the carriers, while they are away from their own water, and the very young.** A practitioner's judgement was trained on one basin's substances (section 4). In another basin the same names taste of other things, and a careful person does not trust their own pads there. So those who make the cold climb between basins carry substances, verses and halves, and do no workings until they are home. The crossing costs them. It is days on foot at about 4 °C, in dry air at half the floor's pressure, wrapped against cold and drying, and they come home worn. How they are wrapped and how long they rest is not designed. It is a spell of a life and not a kind of person. *Basis:* it comes from the same fact as everything else here, it gives the halves a way to travel, and it makes the few who do no workings the most widely trusted people in the design without making them a rank.
 - (b) Only the very young.
 - (c) Unsaid until a page needs it.
 
@@ -391,7 +394,7 @@ What each step does, which the people know in part:
 8. **The few who do no workings:** (a) carriers away from their own water, and the very young. Not taken: the young only; unsaid.
 9. **What their word points at:** (a) the part of a working that holds for no cause anyone can taste. Not taken: nothing said; a devotional sense.
 10. **The speech:** (a) voice, with the trial and the place marked and no cheap universal. Not taken: ordinary speech; marks made by taste.
-11. **Smaller points:** as below.
+11. **Smaller points:** as below, including whose word *Barsuni* is across separate basins.
 12. **The mirror and the tension:** (a) held for a treatment. Not taken: rule now that nothing is explained; rule now that it may be.
 
 **Choice 11. Smaller points,** each recommended as (a).
@@ -400,6 +403,7 @@ What each step does, which the people know in part:
 - *The pronoun.* (a) The record's translation default, *they*, until a named Barsuni needs one, since a pronoun system is made once per people (`CLAUDE.md`, 7 August 2026). (b) Decided now.
 - *The world's name.* (a) None yet; *the basin world* is this file's handle only. A name given by a visiting party describes the party, and the party is not designed. (b) A coinage now. Two were drafted and neither was searched outside the record: *Lacune*, from Latin *lacuna*, a pit or a pool, which also means a gap in a text; and *Alvane*, from *alveus*, a hollow, a trough, a basin. The second sense of the first would follow the people about wrongly, as *lentus* follows the Ossiri.
 - *Lifespan.* (a) Unsaid, under his rule of 15 December 2026. (b) Stated.
+- *Whose word* Barsuni *is, if the basins are separate.* His ruling is whole: it is their own word, and it covers the people. Choice 1 (a) raises one thing under it, since separate basins have separate speeches. (a) It is the carriers' word, common to every basin because the carriers took it everywhere with the verses and the halves. (b) It is one basin's word, the first met, and the record uses it for the whole people until told otherwise. (c) Unsaid. *Basis for (a):* it is the only one of the three in which the word is their own in every basin, which is what he said.
 
 ## 10. Figures, with their working (for Opus to recheck)
 
@@ -435,6 +439,7 @@ Inputs marked *chosen* are design choices. Inputs marked *assumed* are physical 
 - Partial pressures are the fraction times the pressure. Floor: O₂ 0.540, CO₂ 0.090, N₂ 2.33 bar. Cloud belt: O₂ 0.393, CO₂ 0.066, N₂ 1.69. Plains: O₂ 0.263, CO₂ 0.044, N₂ 1.13. Highest ground: O₂ 0.135, CO₂ 0.023.
 - Density on the floor: PM ÷ (RT) = 300,000 × 0.02939 ÷ (8.3145 × 313.15) = 3.39 kg/m³, 2.77 times Earth's 1.225.
 - Scale height on the floor: RT ÷ (Mg) = 8.11 km.
+- Cloud base. Dew point of air at 40 °C and 90% humidity, by the Magnus formula: 38.0 °C, so 2.0 °C below the air. Earth's rule of thumb is about 125 m of cloud base for each degree: 2.0 × 125 = 250 m. That rule is for Earth's gravity and pressure and was not redone for this world. **To check.** If the base is to stand higher, the floor must be drier, and then the wet-bulb figure in 1.3 falls with it.
 - Oxygen on the floor against Earth's sea level: 0.540 ÷ 0.2095 = 2.6.
 - **Asserted, not computed:** that 0.88 of Earth's light, this much carbon dioxide and this much air give a floor at 40 °C and plains at 4 °C. No climate model was run. The direction is sound and the amounts are chosen.
 
