@@ -7874,7 +7874,7 @@ Edit this photograph. Change only the ceiling and floor of the dark aisle: the c
 
 ## 22 December 2026 — Lentane and the Ossiri, for two draft pages (Opus) — Lentane A PICKED, the Ossiri photographs NOT PICKED
 
-For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 144. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. Dermot then saw both sheets and picked Lentane A, verbatim *"Yes, do both"*, to *"Shall I put Lentane A on its draft page and run one more round of four for the Ossiri from a corrected 3D model, with nothing published?"* Lentane B and C were passed over.
+For the two draft pages of PR 3009. The verdicts, flaws, proposed points and proposed alt text are in `images.md`, section 145. Tool: `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; thirty-one frames (fifteen of Lentane, sixteen of the Ossiri), none refused, all tagged `generated`. Two rounds each, then two extra rounds each for a near miss. Dermot then saw both sheets and picked Lentane A, verbatim *"Yes, do both"*, to *"Shall I put Lentane A on its draft page and run one more round of four for the Ossiri from a corrected 3D model, with nothing published?"* Lentane B and C were passed over.
 
 ### Lentane, round 1, prompt a
 
@@ -8100,7 +8100,7 @@ A real photograph through a long lens, natural full colour, normal exposure, fin
 
 ## 22 December 2026 — The Ossiri, one more round from a corrected model (Opus) — NOT PICKED
 
-Four frames, two prompts with two takes each, at Dermot's *"Yes, do both"*. Tool: Blender 5.2 (`scripts/blockouts/ossiri-line.py`), then `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; none refused, all tagged `generated`. All four fail; the verdicts are in `images.md`, section 144, *E to H*.
+Four frames, two prompts with two takes each, at Dermot's *"Yes, do both"*. Tool: Blender 5.2 (`scripts/blockouts/ossiri-line.py`), then `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js`; none refused, all tagged `generated`. All four fail; the verdicts are in `images.md`, section 145, *E to H*.
 
 ### The Ossiri, corrected model, prompt a (close)
 
@@ -8146,7 +8146,7 @@ Nobody and nothing else in frame, no other creature, no text, letters or numeral
 
 ## 22 December 2026 — The Ossiri, a survey plate (Opus) — M PICKED
 
-An artist's impression, at Dermot's *"Make the survey plate"*. Four candidates, J to M; the verdicts, flaws and proposed alt text are in `images.md`, section 144, *J to M*. Two rounds of four generated frames, none refused, each finishing a plate already drawn by script. Tool: Blender 5.2 and Python, then `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js --provenance edited-ai`.
+An artist's impression, at Dermot's *"Make the survey plate"*. Four candidates, J to M; the verdicts, flaws and proposed alt text are in `images.md`, section 145, *J to M*. Two rounds of four generated frames, none refused, each finishing a plate already drawn by script. Tool: Blender 5.2 and Python, then `gemini-3.1-flash-image` at 2K, 16:9, through `scripts/image-edit.js --provenance edited-ai`.
 
 ### The plates drawn by script (J and K; no generator)
 

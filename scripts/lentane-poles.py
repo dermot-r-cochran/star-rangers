@@ -2,7 +2,7 @@
 """Draws the line of poles and cord into the picture of a stand's edge on
 Lentane (src/images/lore/planets/lentane.jpg), at true scale. The generator drew
 the poles about twice too large in every round, so they were taken out of the
-take and are drawn here instead. story-bible/images.md, section 144.
+take and are drawn here instead. story-bible/images.md, section 145.
 
 LOCAL AUTHORING TOOL - not part of the build, not run by `npm test`, not
 touched by CI. Needs Pillow.

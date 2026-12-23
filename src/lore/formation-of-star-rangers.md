@@ -8,7 +8,7 @@ plain: "The Star Rangers were founded in 2723 UCSD because the Military Space Co
 known: learned
 era: historical
 image: "formation-of-star-rangers.jpg"
-image_alt: "A long pale table seen from one end in a coved ochre-grey chamber, set with cups, saucers, glasses and a carafe left where they stood, moulded chairs pushed back and one lying on the floor, under ceiling light slots; at the far end a long low window looks out on rust-red Martian ground under a pale sky"
+image_alt: "A long pale wooden table seen from one end in a plain white room, covered with small cups, half-full glasses, carafes and water rings, with blue-topped drum stools pushed back along both sides, one lying on the floor and a dark green jacket left on another. Beyond the far end, a wide window with rounded corners looks onto rust-red Martian ground with the sun low over a ridge."
 ---
 
 The hearing chamber was meant to defend the old order. Instead it gave the Solar System a sentence it could not forget and a record it could not excuse.

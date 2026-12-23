@@ -2,7 +2,7 @@
 """Puts one contour back into a generator's finish of the Ossiri survey plate:
 the line of the back where it passes in front of the far limb. The generator
 ran the two together, so that the limb seemed to grow from the top of the back.
-story-bible/images.md, section 144 (22 December 2026).
+story-bible/images.md, section 145 (22 December 2026).
 
 LOCAL AUTHORING TOOL - not part of the build, not run by `npm test`, not
 touched by CI. Needs numpy and Pillow.

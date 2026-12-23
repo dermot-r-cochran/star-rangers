@@ -2,7 +2,7 @@
 
 Open questions raised here are indexed in `open-questions.md`, under *The Ossiri and Lentane: the first form of the two held pages*, per the standing convention.
 
-**Status.** DRAFTED on Fable, 22 December 2026. **RULED the same day, (a) on every point (*Ruled*, below); PUBLISHED 23 December 2026 at his *"Publish with plate M"*, with Lentane A and the Ossiri plate M (`images.md`, section 144).**
+**Status.** DRAFTED on Fable, 22 December 2026. **RULED the same day, (a) on every point (*Ruled*, below); PUBLISHED 23 December 2026 at his *"Publish with plate M"*, with Lentane A and the Ossiri plate M (`images.md`, section 145).**
 
 ## His words
 

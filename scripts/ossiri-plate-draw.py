@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Draws a survey plate of one Ossiri in ink and wash from the numbers that
 scripts/blockouts/ossiri-plate.py writes (an artist's impression; 22 December
-2026; story-bible/images.md, section 144). Every contour comes from the model,
+2026; story-bible/images.md, section 145). Every contour comes from the model,
 so nothing can be added to the body: the image generators kept turning its
 limbs into arms.
 
