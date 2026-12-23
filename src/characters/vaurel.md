@@ -7,8 +7,8 @@ role: "Philosopher of evidence; teacher of classifiers, Cerebraun Hegemony surve
 status: Active
 tags: [cerebraun, cerebraun-hegemony, evidence, classification, survey, philosophy]
 description: "A Cerebraun philosopher of evidence who teaches the Hegemony's survey classifiers that a reading's standing is what it has survived, answers in three parts, each carrying its own grade, and grades claims without ever arguing that one is true."
-image: "vaurel-2.jpg"
-image_alt: "Vaurel, a Cerebraun, in a plain stone room with a wide low dark doorway behind: a wide, low, headless sand-grey body with deeply creased skin and no front, held on short broad lower limbs. Two longer upper limbs curve round from opposite flanks onto a low pale surface either side of a small dark sealed capsule, a third rises from the body through a broad creased root and bends above it, and a fourth trails along the floor behind. Small dark eyes are set along the limbs. One hard light from above casts the body's shadow across the surface."
+image: "vaurel-3.jpg"
+image_alt: "Vaurel, a Cerebraun, settled low on the floor beside a broad, low pale teaching surface in a plain pale stone room: a wide, headless, sand-grey body in deep folds, with small dark eyes set along its thick boneless limbs. One limb rises in a long smooth arch and curls its end in above a small dark sealed capsule. A second comes round the foot of the body and bends round the capsule from the near side. A third lies along the far part of the surface. Behind is a wide, low, dark doorway."
 ---
 
 Vaurel teaches classifiers. In the Cerebraun Hegemony's survey service the people who file a reading are trained in how to file it, and Vaurel's part of that training is a single question asked of every classification: what has this reading survived?

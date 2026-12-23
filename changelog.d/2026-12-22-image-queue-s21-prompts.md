@@ -1,3 +1,0 @@
-### Added
-
-- **Image prompts for the newest pages with no picture** (2026-12-22, Opus; `story-bible/images.md`, sections 134 and 135; `story-bible/image-prompts.md`). Dermot's *"desktop tasks and image queue then video clips as needed"* (`origin: his`). Prompts and two rounds of takes for `s21e05c01`, `s21e06c01`, Vesna Vantry, Calla Brede and Máire Aireach, and a borrowed picture proposed for Quillon. The ages, builds and heritages in the three portraits are readings (`origin: extension`, under *Diversity of people and places*), written to no page. No picture is filed and no published page changes: the takes wait for his pick. The other fifteen character pages with no picture are sorted by what each waits on.
