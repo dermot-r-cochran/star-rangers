@@ -3,17 +3,17 @@ layout: codex.njk
 title: "What Do They Tell Their Children About Us?"
 category: "Cultural Record"
 library: "Survey Archive, Threshold Station"
-author: "Compiled by the Survey Archive's receiving desk from seven answers to one question: Vhen, a keeper of the meeting-chorus of Thavren; Idrun Hesk, an Ilveth of Sardain; Akkit, a Chthonari of Tsittak; Vellire, an Ollune of Freyari; Vela of the Seam, a Pelagene Littoral of the Star Rangers; a Mnemari of Ilenne, Set Down, in a Held Role; and a young reader of the Aethelrock valleys; with the record's rendering of one telling of the Told, which nobody asked for and nobody took down"
+author: "Compiled by the Survey Archive's receiving desk from seven answers to one question: Vhen, a keeper of the meeting-chorus of Thavren; Idrun Hesk, an Ilveth of Sardain; Akkit, a Chthonari of Tsittak; Vellire, an Ollune of Freyari; Vela of the Seam, a Pelagene Littoral of the Star Rangers; a Mnemari of Ilenne, Set Down, in a Held Role; and a young reader of the Aethelrock valleys; with the record's rendering of one telling of the Told, which nobody asked for and nobody took down; and one answer received after the desk's note, from Tavesh, a Cerebraun who keeps the channels of the liaison office at Halyx Relay Station"
 institution: "Young readers' shelf, Ceridwen Archive, Aethelrock (the question); Survey Archive general collection (receiving)"
-location: "Survey Archive general collection, Threshold Station — seven answers, each as it came in: a rendering at one recital, a reader's rendering of click-speech, a translating set's rendering of strikes, a far word taken by a courier hull's instruments with the mark that came out beside it, two written by their authors, and one taken down by a reader of the Federation record; no originals are on file where none can be; nothing in it is dated"
+location: "Survey Archive general collection, Threshold Station — seven answers, each as it came in: a rendering at one recital, a reader's rendering of click-speech, a translating set's rendering of strikes, a far word taken by a courier hull's instruments with the mark that came out beside it, two written by their authors, and one taken down by a reader of the Federation record; and a late answer sent through the standing data-exchange arrangement with the Cerebraun Hegemony, its second channel not carried; no originals are on file where none can be; nothing in it is dated"
 tags: [young-star-rangers, survey-archive, threshold-station, aethelrock, celtic-union, humans, ovruhn, ilveth, chthonari, ollune, pelagene, mnemari, pandoids, below-the-roof, translation]
 image: "what-do-they-tell-their-children.jpg"
 image_alt: "Designed codex title card in the house navy palette, with pale blue accents and a mark of three level lines: the category line Cultural Record, ruled lines, and the title What Do They Tell Their Children About Us? above the subtitle Seven answers to one question, and one telling, the line Young readers' shelf, Ceridwen Archive, Aethelrock, and the words Survey Archive, receiving desk."
-description: "A young reader on Aethelrock asked the Survey Archive what other peoples tell their children about humans. The desk passed the question on. Seven answers came back, from an Ovruhn keeper, an Ilveth sealer, a Chthonari, an Ollune, a Pelagene, a Mnemari and the reader, each told to that teller's own young and only partly about us; and after the desk's close, the record's rendering of how the Told tell a small one about the up-people."
-plain: "A young reader asked the Archive a question: what do other peoples tell their children about us? The Archive did not know, so it asked. Seven people answered, each in their own way. They talk about humans, and about each other too. At the end there is one more telling, from a people nobody could ask."
+description: "A young reader on Aethelrock asked the Survey Archive what other peoples tell their children about humans. The desk passed the question on. Seven answers came back, from an Ovruhn keeper, an Ilveth sealer, a Chthonari, an Ollune, a Pelagene, a Mnemari and the reader, each told to that teller's own young and only partly about us; and after the desk's close, a late answer from a Cerebraun at Halyx Relay Station, and the record's rendering of how the Told tell a small one about the up-people."
+plain: "A young reader asked the Archive a question: what do other peoples tell their children about us? The Archive did not know, so it asked. Seven people answered, each in their own way. They talk about humans, and about each other too. One more answer came late. At the end there is one more telling, from a people nobody could ask."
 ---
 
-**Status:** Held as seven answers to one question, in the general collection; each valid for its author and for nobody else; the last piece is the record's own rendering and is held by nobody in the record (see the desk's notes)
+**Status:** Held as seven answers to one question, in the general collection; each valid for its author and for nobody else; with one answer received after the desk's note; the last piece is the record's own rendering and is held by nobody in the record (see the desk's notes)
 
 ---
 
@@ -154,6 +154,38 @@ Then he asked what they tell their small ones about us. I did not know. So I wro
 *The Krenyi and the Veyr are spoken of here and were not asked.*
 
 See also: [Humans](/star-rangers/lore/humans/), [The Two Songs of the Loud People](/star-rangers/codex/the-two-songs-of-the-loud-people/), [Shown to the Sky](/star-rangers/codex/shown-to-the-sky/), [Nothing Turned](/star-rangers/codex/nothing-turned/), [The Thing That Did Not Fall](/star-rangers/codex/the-thing-that-did-not-fall/), [Where It Was Put](/star-rangers/codex/where-it-was-put/), [By the Chair of That Day](/star-rangers/codex/by-the-chair-of-that-day/).
+
+---
+
+### Receiving desk's note, later
+
+*One more answer came after the note above was written. The desk had sent the question to the Cerebraun Hegemony with the others, through the exchange that its own history came by. The Prime Ganglion's office noted the question and sent nothing more. This came afterwards, through the same exchange, from one person. It is theirs, and not the office's. The desk has set it here and has changed nothing above.*
+
+---
+
+### [Tavesh](/star-rangers/characters/tavesh/), who keeps the channels, Halyx Relay Station
+
+*(A [Cerebraun](/star-rangers/lore/cerebraun/). Sent under Tavesh's own name and no office's seal. It came in three parts, some seconds apart, and they stand in the order they came. The exchange carries words. It does not carry skin, and the desk has marked the one place where the sending says the skin spoke too.)*
+
+**First.** A human has a front. Both eyes are on the one side, and whatever the eyes face, the whole human is aimed at. One day one of them will be aimed at you. Your upper limbs will draw in, and one will watch the door. Let them. A human aims like that at a wall, and at food, and at a friend. Going by, they turn the top of the body a little aside. It is a courtesy. I think.
+
+**Second.** There is an old file about them. You may meet it before you meet one. It has hard words in it, for a people who hunted and fought, and it puts the last of the fighting about three hundred years back. At our desks that is not long. The Administrator-Voice here has kept one desk that long. So a new one reads three hundred years and hears: lately. This office keeps a roll of its humans. Each name has a span beside it, and none is long. Nobody the file is about is alive. The file is still kept. About the ones in the corridor it says nothing, and it never did. I had the roll and the file for years, and never laid one beside the other. Nobody asked me to.
+
+**Third.** No young one has asked me. That part should have come first, and it finished last. The ones who ask are new to the station, and they ask what I once asked: is any precaution kept. None is kept. Humans read the instrument and do not read skin. So you may say what you like on yours, in any room here, and it lands on no one.
+
+[*Second channel: marked as also given in display. Not carried.*]
+
+At the middle of their day they eat at one long table, with their fronts turned in toward each other. Most days some of it is animal. They pass the dish along. Stand where the door is. Nobody will mind you.
+
+---
+
+### Receiving desk's note on the late answer
+
+*Filed with the seven, valid for its author and for nobody else. The Archive holds some of it in its own voice. A Cerebraun is one person with nine centres, and an answer may come in three parts, none against the others. A Cerebraun speaks in words and on the skin at once, and almost nobody else can read the skin. The old file is the Hegemony's own account of humans. It is on the Archive's shelf as the Hegemony's and not as the Archive's. Its hard words are for humans of about three centuries back, and for those before them.*
+
+*The rest is Tavesh's: the front, the roll, the door and the long table.*
+
+See also: [What the Limbs Already Were](/star-rangers/codex/what-the-limbs-already-were/), [Waiting for Its Grade (S23E01C01)](/star-rangers/seasons/s23/e01/s23e01c01/).
 
 ---
 
