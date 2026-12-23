@@ -8,6 +8,8 @@ LOCAL AUTHORING TOOL - not part of the build, not run by `npm test`.
     blender -b -P scripts/blockouts/lentane-finale.py -- c02 out.png        (the javelin whole)
     blender -b -P scripts/blockouts/lentane-finale.py -- c02-near out.png   (from beside its cradle)
     blender -b -P scripts/blockouts/lentane-finale.py -- c02-near-plate out.png   (the same, with nobody and no horn)
+    blender -b -P scripts/blockouts/lentane-finale.py -- c02-camp out.png   (the camp's ground, Nakagawa walking)
+    blender -b -P scripts/blockouts/lentane-finale.py -- c02-camp-wide out.png   (the same, farther back, standing)
 
 Metres. +Y is toward the stand. Figures from contact-design.md, section 6, and
 sheet J of starship-design.md:
@@ -17,6 +19,11 @@ sheet J of starship-design.md:
        that the poles nearest the post fall outside the right edge.
   c02  the cradle: the javelin 30 m long and 3.4 m across, on its tail; forty
        paces (30 m) out to whoever stands; the stand's break 5,630 m on.
+  c02-camp  the ground where the camp stood, thirty metres off the last pole
+       (at 0, 0); 1,201 poles to the stand's edge, 3,600 m. Two of the people
+       of the stand are on the last pole and the one behind it, fore ends
+       toward the camp (the chapter): a body near a metre long, carried level
+       at the height of the hold, one turn round the pole.
 """
 import bpy, math, random, sys
 from mathutils import Vector
@@ -61,13 +68,13 @@ def box(c, s, m, yaw=0):
     bpy.ops.mesh.primitive_cube_add(size=1, location=c, rotation=(0, 0, yaw)); o = put(m); o.scale = s; return o
 
 
-def person(x, y, yaw, cloth, hair, h=1.7, tail=False, hold=None, reach=None):
+def person(x, y, yaw, cloth, hair, h=1.7, tail=False, hold=None, reach=None, stride=0):
     """yaw: degrees clockwise from +Y (toward the stand). hold: right hand to the face."""
     k, t = h / 1.7, math.radians(-yaw)
     def P(a, b, c): return (x + k * (a * math.cos(t) - b * math.sin(t)), y + k * (a * math.sin(t) + b * math.cos(t)), k * c)
     for s in (-1, 1):
-        tube(P(.1 * s, 0, .05), P(.09 * s, 0, .86), .065 * k, cloth, .085 * k)
-        ball(P(.1 * s, .05, .04), (.05, .13, .045), DARK).rotation_euler = (0, 0, t)
+        tube(P(.1 * s, stride * s, .05), P(.09 * s, 0, .86), .065 * k, cloth, .085 * k)
+        ball(P(.1 * s, .05 + stride * s, .04), (.05, .13, .045), DARK).rotation_euler = (0, 0, t)
         elbow, hand = P(.27 * s, .02, 1.1), P(.25 * s, .07, .84)
         if s == 1 and hold: elbow, hand = P(.33, .12, 1.18), P(.17, .24, 1.42)
         if s == 1 and reach: elbow, hand = P(.3, .16, 1.1), reach
@@ -134,6 +141,25 @@ if which == 'c01':
     for i in range(6): tube((-12.75 + .13 * i, 3.2, 0), (-12.75 + .13 * i, 3.2, .3), .05, KIT)
     camera((-8.5, -14, 1.62), 22, -3, .06)
     sky((.36, .43, .55), .55)
+elif which.startswith('c02-camp'):
+    wide = which.endswith('wide')
+    stand(3600)
+    for i in [*range(250), *range(250, 1201, 5)]:       # past 750 m a pole is a few pixels high: one in five
+        y = 3 * i
+        tube((0, y, 0), (random.uniform(-.04, .04), y, 3.3), .07, POLE, .055)
+        if y < 30: tube((0, y, 2), (0, y + 3, 2), .007, CORD)       # farther off a cord is well under a pixel
+        if y < 9:
+            for a in (90, 210, 330):
+                a += 60 * (i % 2); f = (1.9 * math.cos(math.radians(a)), y + 1.9 * math.sin(math.radians(a)), .07)
+                tube((0, y, 2.9), f, .008, CORD); box(f, (.34, .24, .13), ROCK, a)
+    for y in (0, 3):        # the two on the last poles
+        d = Vector((4, -29 - y, 0)).normalized(); c = Vector((0, y, 2.05)) + d * .62
+        o = ball(c, (.21, .5, .23), STEM); o.rotation_euler = (0, 0, math.atan2(-d.x, d.y))
+        bpy.ops.mesh.primitive_torus_add(location=(0, y, 2.0), major_radius=.13, minor_radius=.075); put(STEM)
+        tube(c + Vector((0, 0, .1)), (.03, y, 2.75), .055, STEM)
+    if wide: person(19.5, -23, -40, GREEN, HAIR, 1.7); camera((17, -44, 1.62), 25, -6, .1)
+    else: person(7.6, -28.3, -30, GREEN, HAIR, 1.7, stride=.22); camera((6.5, -40, 1.62), 25, 1, .08)
+    sky((.72, .78, .86), .8, (2.2, (24, 0, 60)))
 else:
     stand(5630)
     # the javelin: one lofted, winged body, flat-bellied, on its tail; z up the body, +x its belly

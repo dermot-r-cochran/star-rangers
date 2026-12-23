@@ -8205,7 +8205,9 @@ python scripts/ossiri-plate-mend.py K.png <round 2, K, take 2> M.jpg 923 1113 53
 
 J and K are tagged `card` (digitalCreation), L and M `composite-ai` (compositeWithTrainedAlgorithmicMedia).
 
-## 23 December 2026 — Season 21, Episode 7, both chapters (Opus) — NOT PICKED
+## 23 December 2026 — Season 21, Episode 7, both chapters (Opus) — A PICKED for the first; the second NOT PICKED
+
+Dermot picked **A** on 23 December 2026, verbatim *"Yes, do both"*; it is filed as `src/images/chapters/s21e07c01.jpg`. B, E, F and G were passed over.
 
 Scenes, verdicts and proposed alts: `images.md`, section 147. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9 (the crops too), through `scripts/image-edit.js`. Blockouts: `scripts/blockouts/lentane-finale.py`. The takes are not in the repository; the candidates are in `F:\CLAUDE\_portrait-picks\2026-12-23-s21e07\`.
 
@@ -8404,3 +8406,47 @@ python scripts/lentane-finale-set.py c02-back c02-x1/v4.jpg c02-x2b/v1.jpg c02-r
 ```
 
 Every part is generated, so all are tagged `generated` (trainedAlgorithmicMedia).
+
+### The second chapter, a new moment: Nakagawa on the cleared ground (H to K; NOT PICKED)
+
+Made after the pick of A, at the same *"Yes, do both"*. Inputs, in order: the blockout, then the filed `src/images/chapters/s21e01c01.jpg` for the rock. Two takes from each prompt; no edits. Verdicts: `images.md`, section 147.
+
+H and I, from the blockout `c02-camp`:
+
+```
+Make the first attached picture, a plain grey blockout, into a real photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed. Keep its camera, its horizon, and every thing in it at exactly its place, size and proportion: one person walking on bare rock near the middle; a line of thin poles that begins at the left with its last pole and runs away from us toward the horizon; and the thin dark line along the horizon. Add nothing and take nothing away. The thin black lines on the ground of the blockout only stand for cracks in rock: do not copy them.
+
+The second attached picture is a real photograph of the same place on another day. Take from it only the surface of the rock and the quality of a real photograph: pale grey rock in broad worn slabs with shallow cracks, dry and clean, and its fine natural detail. Take nothing else from it: not its person, not its load or its sledge, not its composition.
+
+What is happening: a camp stood on this ground for weeks and was carried away this morning. The survey lead walks over the place alone, looking at the rock, and there is nothing to see: nothing was left. The person is in the middle of an easy, slow step, going away from us and a little to the left, seen from behind and a little from the side, so that no face is seen; the head is bent only slightly, toward the ground a few steps ahead. One person in middle age with short, straight, black, plainly cut hair, slim and healthy, in a well-kept, plain grey-green field coverall, with one slim flat matte grey pack between the shoulder blades, one soft matte grey half mask over nose and mouth held by one plain narrow grey band round the back of the head, and plain dark boots. Both hands are empty and bare. The bearing is upright, unhurried and attentive, a person finishing ordinary work with care: no bowed shoulders, no grief, no salute.
+
+The line: thin, straight, bare, weathered grey-brown wooden poles, each about twice a person's height, set by hand, running away from us into the distance, so that the rest of them fall away quickly behind the last one and are lost in distance. The last pole, the nearest, stands about thirty metres beyond the person: three thin fibre cords come down from near its top to three plain, natural, rough, flat stones lying on the rock. One thin cord goes from pole to pole at two thirds of their height. It is no fence: nothing is hung or woven between the poles.
+
+On each of the two nearest poles, at two thirds of the height, is one small, plain, dark brown rounded shape, close against the pole, exactly as small and as plain as in the blockout. They are far off, matte, and without any detail. Keep both, and do not turn them into anything: not a bird, an animal, a face, a person, a lamp, a sack, a flower or an insulator.
+
+The ground: a wide, bare, level plain of open pale grey rock, quite empty and unmarked. Along the horizon lies one low, thin, even, dark line, the edge of a stand of very tall stems more than three kilometres off, exactly as thin as in the blockout, softened by distance, with no tree, trunk or treetop to be made out in it.
+
+The light is the middle of the day in thin, dry air, with a high, very thin veil of cloud: bright, soft, slightly warm neutral daylight from high up, a pale, almost white sky faintly blue toward the top, small soft shadows close under the feet and the stones, the rock a light, slightly warm grey. Natural, restrained full colour, normal exposure. Photographed on a natural lens at standing eye height, everything reasonably sharp from front to back, fine film-like grain, small irregularities everywhere, nothing perfectly smooth: a real photograph.
+
+No other people. No sun, moon, planet or star in frame, no dusk, sunset or dawn colours, no deep blue sky. No tent, shelter, wall, mast, craft, rocket, frame, crate, bottle, seat, sheet, tool, instrument, vehicle or bag. No footprints, tracks, drag marks, tent marks, rings, stains, litter, holes or patches on the rock. No plants, grass, moss, trees, water or hills. No fence, wire, netting, rails, power line or flags. No military look, no text, letters, numerals, emblems or markings. Not a render, CGI, a model, a toy, a film set or a painting.
+```
+
+J and K, from the blockout `c02-camp-wide`:
+
+```
+Make the first attached picture, a plain grey blockout, into a real photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at work, never posed. Keep its camera, its horizon, and every thing in it at exactly its place, size and proportion: one person standing on bare rock at the right, rather small; a line of thin poles that begins at the left with its last pole and runs away from us toward the horizon; and the thin dark line along the horizon. Add nothing and take nothing away. The thin black lines on the ground of the blockout only stand for cracks in rock: do not copy them.
+
+The second attached picture is a real photograph of the same place on another day. Take from it only the surface of the rock and the quality of a real photograph: pale grey rock in broad worn slabs with shallow cracks, dry and clean, and its fine natural detail. Take nothing else from it: not its person, not its load or its sledge, not its composition.
+
+What is happening: a camp stood on this ground for weeks and was carried away this morning. The survey lead walks over the place alone, looking at the rock, and there is nothing to see: nothing was left. The person has stopped and stands at rest, weight on both feet, arms loose at the sides, seen from behind and a little from the side, so that no face is seen, looking across the empty ground toward the last pole, ahead and to the left. One person in middle age with short, straight, black, plainly cut hair, slim and healthy, in a well-kept, plain grey-green field coverall, with one slim flat matte grey pack between the shoulder blades, one soft matte grey half mask over nose and mouth held by one plain narrow grey band round the back of the head, and plain dark boots. Both hands are empty and bare. The bearing is upright, unhurried and attentive, a person finishing ordinary work with care: no bowed shoulders, no grief, no salute.
+
+The line: thin, straight, bare, weathered grey-brown wooden poles, each about twice a person's height, set by hand, running away from us into the distance, so that the rest of them fall away quickly behind the last one and are lost in distance. The last pole, the nearest, stands about thirty metres beyond the person: three thin fibre cords come down from near its top to three plain, natural, rough, flat stones lying on the rock. One thin cord goes from pole to pole at two thirds of their height. It is no fence: nothing is hung or woven between the poles.
+
+On each of the two nearest poles, at two thirds of the height, is one small, plain, dark brown rounded shape, close against the pole, exactly as small and as plain as in the blockout. They are far off, matte, and without any detail. Keep both, and do not turn them into anything: not a bird, an animal, a face, a person, a lamp, a sack, a flower or an insulator.
+
+The ground: a wide, bare, level plain of open pale grey rock, quite empty and unmarked. Along the horizon lies one low, thin, even, dark line, the edge of a stand of very tall stems more than three kilometres off, exactly as thin as in the blockout, softened by distance, with no tree, trunk or treetop to be made out in it.
+
+The light is the middle of the day in thin, dry air, with a high, very thin veil of cloud: bright, soft, slightly warm neutral daylight from high up, a pale, almost white sky faintly blue toward the top, small soft shadows close under the feet and the stones, the rock a light, slightly warm grey. Natural, restrained full colour, normal exposure. Photographed on a natural lens at standing eye height, everything reasonably sharp from front to back, fine film-like grain, small irregularities everywhere, nothing perfectly smooth: a real photograph.
+
+No other people. No sun, moon, planet or star in frame, no dusk, sunset or dawn colours, no deep blue sky. No tent, shelter, wall, mast, craft, rocket, frame, crate, bottle, seat, sheet, tool, instrument, vehicle or bag. No footprints, tracks, drag marks, tent marks, rings, stains, litter, holes or patches on the rock. No plants, grass, moss, trees, water or hills. No fence, wire, netting, rails, power line or flags. No military look, no text, letters, numerals, emblems or markings. Not a render, CGI, a model, a toy, a film set or a painting.
+```

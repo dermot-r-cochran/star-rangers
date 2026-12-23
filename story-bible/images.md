@@ -17506,9 +17506,9 @@ Dermot, 22 December 2026, verbatim: *"Make the survey plate"*, to *"Shall I make
   - The eye is almost lost in shadow, and the shoulder under the folded limb has a small stray hollow.
 - **What failed on the way:** round 1 kept the count and read as an elephant: a grey, wrinkled hide, round tubes for limbs, and an eye just above the fore stand. Round 2 changed the hide, flared the stands into their plates and flattened the working limbs. The hollow then read as strange. The view at work and the plain standing view still lean to an elephant, because a single thick limb at the front with an eye near it draws a head and a trunk. The next prompt keeps the fore stand off the line toward the camera, and the eye clear of it.
 
-### 147. Chapter illustrations — Season 21, Episode 7, both chapters (written 23 December 2026, Opus, desktop; candidates made, NOT PICKED)
+### 147. Chapter illustrations — Season 21, Episode 7, both chapters (written 23 December 2026, Opus, desktop; the first chapter's picture PICKED and filed the same day; the second chapter's NOT PICKED)
 
-**Why.** Dermot, 23 December 2026, verbatim: *"Make the pictures"*, to *"Shall I make pictures for the two finale chapters, for you to choose from before anything is published?"* Nothing is filed and neither chapter has an `image:` line. The sheets and full-size files are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-23-s21e07\`. Prompts as run: `image-prompts.md`, 23 December 2026.
+**Why.** Dermot, 23 December 2026, verbatim: *"Make the pictures"*, to *"Shall I make pictures for the two finale chapters, for you to choose from before anything is published?"* The sheets and full-size files are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-23-s21e07\`. Prompts as run: `image-prompts.md`, 23 December 2026.
 
 **What neither picture shows.** Nobody of the stand. At the first saying two of them are on the poles nearest the post, and nine are small on the line three lengths and more beyond; on the last morning one is at the last pole, two kilometres off. The camera of the first is placed so that the two nearest poles fall outside the right edge, and the nine are left out, as in section 131. **No alt text or caption may say that the line is empty.** Neither picture shows anything of what the chapters leave open: the answer in the dark, why one of the two went up the line, or the closed eyes. No face is shown. Maalouf's page says that the record holds no picture of her, and she is seen from behind in both.
 
@@ -17545,8 +17545,32 @@ Dermot, 22 December 2026, verbatim: *"Make the survey plate"*, to *"Shall I make
 
 **Beside the filed pictures** (the six of Season 21, *Lentane* and *The Ossiri*, on one sheet): none of A, E or F is a near copy. A shares the poles of `s21e04c01.jpg` and the dusk of `s21e02c01.jpg`, with another view, act and number of people.
 
-**Final proposed alt, if A:** *Four people in field clothes stand on bare pale rock at dusk, seen from behind. The one at the right, on a flat pale sheet, holds a breathing mask a little away from her face; the other three wear theirs. At the left are a low cloth screen, four small seats and a row of bottles. Beyond them a line of thin poles and cord runs away to the horizon, where the sky darkens and nothing has an edge.*
+**State: A PICKED by Dermot on 23 December 2026**, verbatim *"Yes, do both"*, to *"Shall I put A on *As the Light Goes* in a draft, and make up to four takes of Nakagawa on the cleared campsite for *This Is Sixty*, with nothing published until you've picked?"* Filed as `src/images/chapters/s21e07c01.jpg` (1600 px, finish strength 1, tagged `generated`, since every part of it is a generator's), in a draft pull request held for Dermot. The frame is as picked: nothing in it was altered. **B passed over. E, F and G passed over:** the craft reads first as a twentieth-century shuttle, and the frame under it as computer-made.
+
+**Flaws passed with A, named:** those of its row above. The mark sheet is bluer than the rock and was left so.
+
+**What the pick settles:** Maalouf has short, near-black hair, seen from behind; her page still holds no picture of her face. The post's low two-sided cloth screen, four folding seats, bottles in a row and pale mark sheet look as they do here. A mask is lifted off in one hand and hangs by its band. The other three stand to the left of the mark and a little behind it or beside it.
+
+**Alt as filed:** *Four people in field clothes stand on bare pale rock at dusk, seen from behind. The one at the right, on a flat pale sheet, holds a breathing mask a little away from her face; the other three wear theirs. At the left are a low cloth screen, four small seats and a few bottles. Beyond them a line of thin poles and cord runs away to the horizon, where the sky darkens and the dark has no edge.*
 
 **Final proposed alt, if E or F:** *A tall pale grey winged craft stands on its tail in a low tube frame on bare pale rock, its top out of the picture, under a clear blue sky. To the right, small beside it, two people in field clothes and masks stand with their backs to us on either side of a horn on a tripod, one with a pair of ear covers in her hand. A third person stands alone farther out, facing a thin dark band along the horizon.*
 
-**What a pick would settle that no page says.** A: the look of the screen, seats, bottles and mark sheet; that a mask lifts away on a loop; that Maalouf has short dark hair; where the other three stood. E or F: the field javelin's shape and pale grey skin, with two engine bells; the cradle's tube frame; Maalouf's hair, brown there and near black in A, to be settled if both are picked; that Strozzi was still out in front when the covers came off; the side the light came from.
+**What a pick of E or F would have settled:** the field javelin's shape and pale grey skin, with two engine bells; the cradle's tube frame; Maalouf's hair, brown there and near black in A, to be settled if both are picked; that Strozzi was still out in front when the covers came off; the side the light came from.
+
+**The second chapter, a new moment: H to K (23 December 2026; one round of four; none passes, NOT PICKED).**
+
+*When the carrier had gone with the shelter, Nakagawa walked the ground where the camp had stood. The heads had left nothing. The shelter had left nothing, since no stone had been moved to hold it. Thirty metres off, the last pole of the line stood as it had been set on the twentieth day, with its three cords to its stones.* Ground day fifty-nine, before the cradle is raised in the ninth hour, so near the middle of the day.
+
+- **Two of the people of the stand are in this scene.** The same paragraph has them *on it and on the pole behind, with their fore ends toward the place where a wall had been*. A picture that shows the last pole may not show it empty, and no alt may say or suggest that nobody is there. The blockouts (`c02-camp`, `c02-camp-wide`) have them at true size, a body near a metre long at the height of the hold, as two small dark shapes with nothing to be read in them.
+- **What failed, in all four, is rung 4, scale.** The generator kept the blockout's parts and not its distances. It brought the last pole up from thirty metres to a few, about level with Nakagawa. The two on the poles then came out as large, smooth brown knobs fixed to the wood: made things, and so untrue to the chapter. The rock, the light and the figure are the best of the day's takes, and they read as a photograph.
+
+| | first rung failed | other flaws |
+|---|---|---|
+| **H** | rung 4, scale: the last pole stands a few metres from Nakagawa | brown knobs for the two; the near poles read as a fence; the figure is good, upright and in mid-step, with the face turned partly to us; hard shadows |
+| **I** | rung 4, the same | the shape on the last pole is a flat disc; the head is bent low and can be read as grief; a warm, low, early light and not midday |
+| **J** | rung 4, the same, and the largest poles | the knobs are on the second and third poles and none on the last, against the chapter; a fourth stay; the pack is a thick box; the shadow is long |
+| **K** | rung 4, the same | the clearest fence; brown knobs; warm low light; the figure is large and near |
+
+**None is recommended.** The next attempt, if one is wanted, should not ask the generator for the line. It would take the rock and the figure from a take of this kind with no poles in it, and set the line and the two small shapes in at true size by script, from the blockout, as the line in *Lentane* was (section 145; that would make it `composite-ai`).
+
+**Proposed alt for that picture, if it is made:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Some way beyond, a thin pole stands with three cords to three stones, the last of a line that runs away toward a low dark band on the horizon. On it and on the pole behind it are two small dark shapes.*
