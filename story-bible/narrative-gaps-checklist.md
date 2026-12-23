@@ -273,9 +273,13 @@ against `src/seasons/` on 20 October 2026 and held.
   title.** Treated 23 December 2026 (`fifth-millennium-season-treatment.md`)
   at his *"start the Fifth Millennium treatment now"*: a proposed Season 22,
   the second cycle's first, set in 4275 to 4276 UCSD on the Barsuni's world.
-  Fourteen choices, all ruled (a) the same day, his *"All as recommended"*. Nothing is
-  drafted, the thread `fifth-millennium` is not registered, and the season
+  Fourteen choices, all ruled (a) the same day, his *"All as recommended"*. The season
   is not counted in the tables above.
+  Episode 1, S22E01C01 *Stops*, was drafted on 23 December 2026 at his
+  *"Start Episode 1"* (`intake-2026-12-23-s22e01.md`). It registers the
+  thread and Season 22. He ruled its choices the same day (*"All as
+  recommended"*), and it is published. The season joins the tables above when its last
+  chapter lands.
 
 ### Thread completion: the map of 27 November 2026
 

@@ -1,0 +1,58 @@
+---
+layout: base.njk
+title: "Season 22"
+eleventyComputed:
+  description: "Episodes and chapters in Season 22 of {{ site.name }}."
+permalink: /seasons/s22/
+---
+<nav class="chapter-breadcrumb" aria-label="Season location">
+  <ol class="breadcrumb" role="list">
+    <li><a href="/star-rangers/seasons/">Seasons</a></li>
+    <li aria-current="page">Season 22</li>
+  </ol>
+</nav>
+
+<h1 class="page-title">Season 22</h1>
+<p class="page-intro">
+  The first season of The Fifth Millennium, <em>A Half Abroad</em>. It is set in 4275, more than fourteen centuries after the present of every other season here. A survey party keeps a camp on the cold plains of a dry world. Down a stair that was cut for other feet, at a terrace in the cloud, it keeps two rooms, and there it meets the carriers: the few of the people below who climb out of their own air and cross the plains between one sea and the next.
+</p>
+<p class="page-intro">
+  Episode 1 opens on a watcher. A carrier home from a crossing rinses in the rain and watches a visitor climb the stair, stop, do nothing, and climb again. The carrier asks the party's keeper one question about that. Her answer is in her file, and she gives it.
+</p>
+<p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (22 | threadForSeason).id }}/">{{ (22 | threadForSeason).name }}</a></p>
+
+{% set seasonNumber = "22" %}
+{% include "season-portraits.njk" %}
+{% set hasSeasonChapters = false %}
+{% set currentEpisode = "" %}
+{% for chapter in collections.chapters %}
+  {%- if (chapter.data.season ~ "") == seasonNumber -%}
+    {%- if not hasSeasonChapters %}{% set hasSeasonChapters = true %}{% endif -%}
+    {%- set episodeValue = chapter.data.episode ~ "" -%}
+    {%- if episodeValue != currentEpisode -%}
+      {%- if currentEpisode %}</ul></div>{% endif -%}
+      {%- set currentEpisode = episodeValue -%}
+      <div class="season-block">
+        <h2 class="season-block__title">
+          <a href="/star-rangers/seasons/s22/e{{ chapter.data.episode | zeroPad }}/">Episode {{ chapter.data.episode }}</a>
+        </h2>
+        <ul class="chapter-list" role="list">
+    {%- endif -%}
+          <li class="chapter-list__item">
+            <a href="/star-rangers{{ chapter.url }}">
+              <span class="chapter-list__code">{{ chapter.data.id | upper }}</span>
+              <span class="chapter-list__title">{{ chapter.data.title }}</span>{%- set mins = chapter | readingMinutes -%}{% if mins %}<span class="chapter-list__time">about {{ mins }} min</span>{% endif %}
+              {%- if chapter.data.location -%}
+              <span class="chapter-list__loc">{{ chapter.data.location }}</span>
+              {%- endif -%}
+            </a>
+          </li>
+  {%- endif -%}
+{% endfor %}
+{% if hasSeasonChapters %}
+  </ul></div>
+{% else %}
+  {% set emptyKind = "season" %}{% include "season-empty.njk" %}
+{% endif %}
+
+{% include "season-nav.njk" %}

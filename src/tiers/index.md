@@ -35,10 +35,10 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
 <ul>
   <li>
     <strong>A thread is a storyline.</strong> It is a set of whole seasons that read as one
-    story, and every season belongs to exactly one thread. Thirteen are registered — the
+    story, and every season belongs to exactly one thread. Fourteen are registered — the
     Founding Era, Tissadelle Shepherd's Arc, Undercover Pets, Orbital Five-O, Young Star
     Rangers, Below the Roof, The Infinite Castle and the Timeless Library, The Quiet Houses, The Far Edge,
-    New Cotswolds, The Dark Register, The Hegemony's Side, and Church Space — and the <a href="/star-rangers/threads/">Threads</a> page
+    New Cotswolds, The Dark Register, The Fifth Millennium, The Hegemony's Side, and Church Space — and the <a href="/star-rangers/threads/">Threads</a> page
     lists the ones the address you are on can see.
   </li>
   <li>
@@ -176,6 +176,11 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
     And <a href="/star-rangers/threads/dark-register/">The Dark Register</a>, Season 21 — a Survey
     Corps contact party at the far end of one drift route, standing off on open rock from a stand
     of tall stems on a light world. One season.
+  </p>
+  <p class="thread-section__description">
+    And <a href="/star-rangers/threads/fifth-millennium/">The Fifth Millennium</a>, Season 22 —
+    another time, 4275, more than fourteen centuries on. A survey party on the cold plains of a
+    dry world, and the carriers it meets at a ledge in the cloud. One season, begun.
   </p>
   <p class="thread-section__description">
     And <a href="/star-rangers/threads/hegemony-side/">The Hegemony's Side</a>, Season 23 — a
