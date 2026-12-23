@@ -8,6 +8,7 @@ Python with numpy and Pillow.
 c01: the loose board off the left wall, one eye out of each close pair.
 c02: the generator's false script off the slate, plain tally strokes in its place.
 c04: one white fleck off the body; plain strokes on the slate in place of keys.
+plate: the brown smear off the near plate in the mess (save as .png, so no other pixel changes).
 jamb: a smooth door jamb for the mess, and a closer crop. tint: a little green back into
 the portrait's skin. crop-c01, crop-c02, crop-c04: the closer frames sent to round 4.
 The result is still a generated picture: tag it with
@@ -91,6 +92,17 @@ def c04(im):
     L = L.resize((300, 60), Image.LANCZOS); im.paste((190, 186, 180), (1400, 680), L)
 
 
+def plate(im):
+    q = [(1976, 1092), (1984, 1086), (2010, 1084), (2054, 1086), (2066, 1098), (2080, 1108), (2080, 1115), (2058, 1122), (2032, 1120), (2004, 1114), (1978, 1105)]
+    x0, y0, x1, y1 = box = (1960, 1072, 2100, 1134); soft = np.asarray(region(im, poly=q).filter(ImageFilter.GaussianBlur(1.6)).crop(box), float)[..., None]/255
+    a = np.asarray(im, float); left = a[1093:1100, 1969:1975].mean((0, 1)); right = a[1096:1112, 2084:2100].mean((0, 1))
+    t = np.clip((np.arange(x0, x1) - 1974)/112, 0, 1)[None, :, None]; new = np.repeat(left*(1 - t) + right*t, y1 - y0, 0)      # bare plate on the left to bare plate on the right
+    c = im.crop((2084, 1094, 2120, 1112)); g = np.asarray(c, float) - np.asarray(c.filter(ImageFilter.GaussianBlur(2)), float)
+    n = np.random.default_rng(23).normal(0, 1, (y1 - y0, x1 - x0)); n = n + np.roll(n, 1, 0) + np.roll(n, 1, 1) + np.roll(n, (1, 1), (0, 1))
+    new = new + (n/n.std()*g.mean(2).std())[..., None]      # grain as strong as the plate's own
+    b = a[y0:y1, x0:x1]; im.paste(Image.fromarray(np.clip(np.rint(b*(1 - soft) + new*soft), 0, 255).astype('uint8')), box[:2])
+
+
 def jamb(im):
     W,H=im.size
     def curve(x_bot,x_mid,x_top,ymid):  # smooth line from bottom up then bending right into the lintel
@@ -129,6 +141,6 @@ def crop(im, x, y, w):
     return im.crop(tuple(int(v*k) for v in (x, y, x + w, y + w*9/16))).resize((2752, 1536), Image.LANCZOS)
 
 
-STEPS = {'c01': c01, 'c02': c02, 'c04': c04, 'jamb': jamb, 'tint': tint,
+STEPS = {'c01': c01, 'c02': c02, 'c04': c04, 'plate': plate, 'jamb': jamb, 'tint': tint,
          'crop-c01': lambda im: crop(im, 430, 185, 1960), 'crop-c02': lambda im: crop(im, 500, 5, 1770), 'crop-c04': lambda im: crop(im, 60, 120, 2320)}
 im = Image.open(sys.argv[2]).convert('RGB'); (STEPS[sys.argv[1]](im) or im).save(sys.argv[3], quality=95)

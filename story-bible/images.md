@@ -17613,7 +17613,7 @@ The agent that made the four recommended N, on rungs 1 and 2, which the others f
 
 **The alt that was proposed for N, not in use:** *A person in a grey-green field coverall and a breathing mask walks slowly over wide, bare, pale rock in plain daylight, seen from behind. Nothing lies on the rock. Thirty metres beyond, a thin pole stands with three cords to three stones, the last of a long line that runs away toward a low, pale band on the horizon. On it and on the pole behind it are two small dark shapes, held out level toward the open ground.*
 
-### 148. Pictures for Season 23, *The Humans File*: Merovai's portrait and the four chapters (written 23 December 2026, Opus, desktop; NOT PICKED)
+### 148. Pictures for Season 23, *The Humans File*: Merovai's portrait and the four chapters (written 23 December 2026, Opus, desktop; the pictures for the second and third chapters, K and O, PICKED and filed the same day; the portrait and the pictures for the first and fourth NOT PICKED)
 
 **Why.** Dermot, 23 December 2026, verbatim: *"make the four chapter pictures and Merovai's portrait"*. Dermot picks before anything is filed. The sheets and full-size files are on the desktop, in `F:\CLAUDE\_portrait-picks\2026-12-23-s23\`.
 
@@ -17756,3 +17756,20 @@ The agent that made the four recommended N, on rungs 1 and 2, which the others f
 - **K:** *At a pale wooden table in a sand-coloured vaulted room, Signe Tamura, in an olive jacket, turns a dark slate crowded with small pale strokes. Two grey-green limbs reach in from the right: one stops just short of the slate, the other lifts its tip toward the open door behind.*
 - **O:** *From a dark doorway, a warm, plain room: eleven people of many ages sit along one long wooden table, talking and laughing, while a dish of sliced meat is held out from one to the next. Beyond them a long window shows stars and the thin green crescent of a planet.*
 - **R:** *In a dim, dark-walled room, Signe Tamura sits at a desk with a small pearl-grey shell held to one ear, looking at nothing. Beside the desk a large grey-green being has let its folded body down on the floor and holds the tip of one limb above a slate of pale strokes. A round port shows a thin green crescent.*
+
+**Picked, 23 December 2026: O and K.** Dermot saw every take on the sheets, A to V, and was asked: *"Shall I publish O, reshape the instrument in K and publish that too, and redo the other three showing only Merovai's limbs, for you to pick from?"* The answer, verbatim: *"Yes, as recommended"*.
+
+- **O** is filed as `s23e01c03.jpg`. The only change is that the brown smear on the near plate is painted out by script (`s23-retouch.py plate`; pixels (1973, 1081) to (2083, 1125) of the 2752-wide take, and no other). **Flaws passed:** the room is a little like a catalogue, with matching stools; and the others named above.
+- **K** is filed as `s23e01c02.jpg`, from `c02-K2.jpg`: K with one object reshaped. **Flaws passed:** when small, the two limbs can read as elephants' trunks; and the others named above, the speaker apart.
+- **K fixes Merovai's look:** pale grey-green creased skin, with small dark eyes set wide apart.
+- **Not picked:** the portrait (A to D), the first chapter (E to J) and the fourth (R to V). They are being redone, because they show the whole body; the new ones show only Merovai's limbs.
+- **Passed over:** L, M, N, P and Q.
+
+**The instrument in K2.** The dark block looked like a present-day smart speaker. The liaison office's instrument already has a form in `s03e01c03.jpg` and `s03e01c04.jpg`: dark matt ceramic, one seam, a well of clear liquid and a pale stone disc in the top. K's block had none of these but the material. It is now that instrument, a small one: an uneven block, higher at the well and lower at the stone. Two things are Claude's choice (`origin: extension`). The filed one has a small pale indicator and this one has no light. And those pictures explain the well and the stone by the reef-cities' two channels, the chemical and the percussive, while here the instrument is translating for a human; it is taken to be the same office's instrument, or one of its kind.
+
+*Tries.* Four, all edits of a crop of K with a crop of `s03e01c03.jpg` for the form. Try 1, a sloping block: used. Try 2, the filed block almost unchanged: from this height it is still a rounded box, so not used. Try 3, a flat pebble: far too wide. Try 4, a low teardrop: set into K and looked at, but at page size it reads as a phone handset or a key fob. Each came back wider than asked, so try 1 was cut out and set into K at 82 per cent of its size by script (`scripts/blockouts/s23-instrument.py`), over K's own wood, with a glint in the seam darkened because it could be taken for a lamp. Every pixel outside (29, 1210) to (293, 1400) of the 2752-wide take is K's own. At thumbnail size it is a small dark object with a pale spot, and does not say what it is.
+
+**Alts in use** (checked against the filed frames; they replace the two proposed above).
+
+- **K:** *At a pale wooden table in a sand-coloured room with a curved wall, Signe Tamura, in an olive jacket, turns a dark slate crowded with small pale strokes. Two creased grey-green limbs with small dark eyes reach in from the right: one stops just short of the slate, the other lifts its tip toward the open doorway behind. At the left of the table is a small dark rounded instrument with a pale disc in its top.*
+- **O:** *From the dark edge of a doorway, a warm, plain room: eleven people of many ages are gathered along one long wooden table set with food, talking and laughing, while a dish of sliced meat is held out from one to the next. Beyond them a long window shows faint stars and the thin pale green crescent of a planet.*

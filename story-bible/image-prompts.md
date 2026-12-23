@@ -8505,7 +8505,7 @@ N  plate 1, R25  off=25 px=1520 nx=500  n=14 flip=1 mirror=1
 O  plate 2, L30  off=30 px=1180 nx=2130 n=15 cool=.5
 ```
 
-## 23 December 2026 — Season 23, The Humans File: Merovai's portrait and four chapters (Opus) — NOT PICKED
+## 23 December 2026 — Season 23, The Humans File: Merovai's portrait and four chapters (Opus) — O and K PICKED; the portrait and chapters 1 and 4 NOT PICKED
 
 Scenes, first-round prompts, verdicts and proposed alts: `images.md`, section 148. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Blockouts: `scripts/blockouts/s23-humans-file.py`. The takes are not in the repository; the candidates are in `F:\CLAUDE\_portrait-picks\2026-12-23-s23\`. Every input is itself a generator's or a blockout, so every take is tagged `generated`.
 
@@ -8660,6 +8660,26 @@ Round 1 is in section 148, with one difference: for C1, C2 and C4 the skin's col
 **C4, round 4, 3 takes.** Inputs: round 3 take 3 after `crop-c04`; the skin crop.
 
 > Edit the first attached picture, a woman listening at a desk and a being from another world settled on the floor beside her. The being's lowest parts, at the left and along the bottom, now smooth and foam-like, get the same creased living skin as the rest; the small white fleck near the lower left is gone. The limb over the desk keeps one even thickness and ends in one plain blunt rounded tip bent down over the slate, with no knob and no narrow neck behind it. The port is one thick smooth rounded rim with no rings or facets. The desk's end at the right is softly rounded. A little more soft light, so that the room is dim but clear, and the woman's face and the being are easy to see. The second attached picture is a close photograph of a patch of this being's skin: match it everywhere on the being, with the same fine pores, dusty ridges and deep soft folds, and no part smooth, foam-like or rubbery. Copy no shape from it. The colour is a pale quiet grey with a little green in it, like lichen on stone. The small eyes are plain dark matte beads set flush, never two side by side. Everything else stays as it is, in the same place and at the same size. It must be unmistakably a real photograph: a real lens, natural colour, normal exposure, deep focus, fine film grain, true skin and cloth. Not a render, not clay, not rubber, not a sculpture. No head, face, mouth, trunk, hands or nails on the being. No text, letters or numerals anywhere, no lamps, no screens.
+
+**C2, the instrument in K, 4 takes in two runs of 2.** Inputs: K's pixels (0, 1086) to (800, 1536), enlarged to 1600 by 900; `s03e01c03.jpg`, cropped to the instrument. Take 1 of the first run is used, set into K by `scripts/blockouts/s23-instrument.py`. First run:
+
+> Edit the first attached photograph. Change ONE thing only: the dark rounded object standing on the wooden table at the left. Everything else - the table, its wood grain, the edge of the table, the wall, the sleeve, the dark slate, the light - stays exactly as it is, in the same place and at the same size.
+>
+> The object is a translating instrument from the 29th century. The second attached photograph shows the same kind of instrument close up. Redraw the object on the table as that instrument, standing in the same spot, on the same footprint and no wider, but a little lower: an uneven, softly rounded block of dark matt ceramic, clearly longer than it is deep, higher at one end and sloping down to the other, with one fine open seam running down its face about two thirds of the way along. Its top is plainly visible from this high viewpoint, and two different things are set into it side by side: at the left a wide shallow open well holding still clear liquid, and at the right a flat pale sand-coloured stone disc that stands a little proud. The well and the pale stone are easy to see even when the picture is small.
+>
+> It must not look like a loudspeaker, a smart speaker, a puck, a drum, a cushion, a mug, a jar with a lid, a phone or a camera. No grille, no holes, no mesh, no fabric, no buttons, no light, no indicator, no glow, no screen, no cable, no logo, no letters, no numerals. Completely unlit, matt, clean and well kept.
+>
+> The light is the soft light of the first photograph, from the upper left, so the instrument has the same soft small contact shadow on the wood to its right. A real photograph with fine grain, sharp like the rest of the table, not a render.
+
+Second run:
+
+> Edit the first attached photograph. Change ONE thing only: the dark rounded object standing on the wooden table at the left. Everything else - the table, its wood grain, the edge of the table, the wall, the sleeve, the dark slate, the light and the colour of the wood - stays exactly as it is, in the same place and at the same size.
+>
+> The object is a translating instrument from the 29th century, of the same family as the one in the second attached photograph: dark matt ceramic, one fine seam, a shallow round well of clear liquid and a flat pale stone disc set into its top. Here it is the small one that is carried from room to room. Redraw it in the same spot, exactly as wide as the dark object is now and never wider, and only half as tall: a low, flat, long pebble of dark matt ceramic with gently uneven outlines, thick at its left end and thinning to a low rounded right end. Because it is low and seen from above, its top is most of what is seen: the round well of still clear liquid fills the thick left end, and the flat pale sand-coloured stone disc lies in the lower right end, level with the surface. One fine dark seam crosses the body between them.
+>
+> It must not look like a loudspeaker, a puck, a drum, a cushion, a mug, a phone, a camera, a tape dispenser or a computer mouse. No grille, no holes, no mesh, no fabric, no buttons, no light, no indicator, no glow, no screen, no cable, no logo, no letters, no numerals. Completely unlit, matt, clean and well kept.
+>
+> The light is the soft light of the first photograph, from the upper left, so the instrument has a soft small contact shadow on the wood to its right. A real photograph with fine grain, sharp like the rest of the table, not a render.
 
 ## 23 December 2026 — S03E01C02, the review chamber without the twins (Opus) — P PICKED
 
