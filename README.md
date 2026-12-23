@@ -51,6 +51,7 @@ Grouped by storyline thread — see [Site sections](#site-sections) and [`lib/st
 | **The Far Edge** | 19 | 8 | The Knarr Line's far-edge run — out past the last of the Belt's worked claims to the body where the Tally are moored, and back — told from a hauler's common berth. |
 | **New Cotswolds** | 20 | 8 | A limestone farming country in another galaxy, past the end of the Archive's file on it, told from inside by the people who live there. |
 | **The Dark Register** | 21 | 8 | A Survey Corps contact party at the far end of one drift route — four people on open rock, standing off from a stand of tall stems on a light world, with a hull in orbit and a route home certified as of a date. |
+| **The Fifth Millennium** | 22 | 1 | Another time, 4275 UCSD, more than fourteen centuries after the present of every other thread — a survey party on the cold plains of a dry world whose seas lie on the floors of deep basins, and the carriers of the people who live below, met at a ledge in the cloud. |
 | **The Hegemony's Side** | 23 | 4 | The record's present as the Cerebraun Hegemony's own officers meet it, told from inside nine centres and two channels. |
 | **Church Space** | 8 | 9 | An overlay for the contemplative reading tier, served on its own editions: the same events read through an explicitly Christian lens. Commentary, not canon; absent from the general-tier site. |
 

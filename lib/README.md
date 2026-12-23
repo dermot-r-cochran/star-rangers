@@ -7,7 +7,7 @@ Plain Node modules required by `.eleventy.js`, by `src/_data/*.js` and by `scrip
 | `content-schema.js` | `CONTENT_TYPES`, the one registry of each content type's front-matter shape, read by both `scripts/validate-content.js` and `scripts/new-content.js` so they cannot drift |
 | `content-filter.js` | `CHARACTERS`/`TOPICS`/`THREADS` narrowing from `deploy.conf`, and the tier gate on threads: `isCharacterIncluded`, `isChapterIncluded`, `isTopicPageIncluded`, `isThreadIncluded`, `isCharacterPovIncluded`, `gatedThreadForPage` |
 | `classify-content.js` | `classifyContentPath` and the whole-page include-or-placeholder decision, by input path and never by `layout` |
-| `storyline-threads.js` | `STORYLINE_THREADS`, the registry of threads and their seasons; `threadForSeason` |
+| `storyline-threads.js` | `STORYLINE_THREADS`, the registry of threads, their seasons and their cycle; `threadForSeason`, `cycleForSeason` |
 | `editions.js` | The registry of per-domain editions keyed by domain, the tier ladder, `tierVisible`, `PRESENTATION_MODES`, `validateEditions`; an untracked `editions.local.json` overlays it for a fork |
 | `newest-lore.js` | `pickNewest`: which lore entry the homepage fronts as Newest, confined to an edition's `newestTopics` when it names any |
 | `markdown-containers.js` | The `::::: scene` and `::: pov` containers, shared by the chapter render and `scenePovPages.js` |
