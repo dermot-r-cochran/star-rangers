@@ -243,9 +243,9 @@ reading*.
 
 ---
 
-## What each people tells its young about the others — `intake-2026-12-23-what-they-tell-their-children.md`, 23 December 2026 — DRAFTED by Fable at his request; three choices open
+## What each people tells its young about the others — `intake-2026-12-23-what-they-tell-their-children.md`, 23 December 2026 — DRAFTED by Fable at his request; RULED and published 23 December 2026 at his *"Publish it"*, (a) on 2 and 3
 
-One Codex page, `src/codex/what-do-they-tell-their-children.md`, in a pull request held for him to read. His words: *"A children or young person codex explainer for the young of each people teaching them about other peoples"* (`origin: his`).
+One Codex page, `src/codex/what-do-they-tell-their-children.md`. His words: *"Publish it"* (23 December 2026), in answer to the report that quoted the passages, the main new facts and the three choices, and said that a yes takes the recommended ones. So publishing is `origin: his`, and 2 (a) and 3 (a) are `origin: accepted`. His words: *"A children or young person codex explainer for the young of each people teaching them about other peoples"* (`origin: his`).
 
 1. **Publish it?** Recommended: yes.
 2. **Which sites carry it.** (a) Recommended, and as filed: the main site, *Young Star Rangers*, the Told children's site and those above them. (b) The pets site and `starquest.site` as well.

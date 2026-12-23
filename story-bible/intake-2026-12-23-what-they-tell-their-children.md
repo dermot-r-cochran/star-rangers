@@ -1,6 +1,6 @@
 # Intake: what each people tells its young about the others (23 December 2026)
 
-**Status.** DRAFTED, not ruled. One Codex entry, `src/codex/what-do-they-tell-their-children.md`, with its title card. It waits on Dermot's clear yes before it merges. No `canon_facts`, and no lore, glossary, timeline or chapter changes. Drafted by Fable; reviewed by Opus against the published pages.
+**Status.** RULED and published, 23 December 2026, at his *"Publish it"*. One Codex entry, `src/codex/what-do-they-tell-their-children.md`, with its title card. The new facts below are approved with the page (`origin: accepted`). No `canon_facts`, and no lore, glossary, timeline or chapter changes. Drafted by Fable; reviewed by Opus against the published pages.
 
 ## His request (`origin: his`)
 
@@ -71,7 +71,9 @@ The reader says the Ilveth see what you are thinking (Idrun Hesk: *"I do not see
 - **The title.** Alternatives: *Hold On to the Yet*; *Only Partly About Us*.
 - **The card's family.** The Survey Archive's pale blue, since its desk compiled the page. The other fit is *Other peoples, in their own voice* (sage green).
 
-## Open for Dermot
+## The three choices, ruled 23 December 2026: (a) on 2 and 3
+
+His words: *"Publish it"* (23 December 2026), in answer to the report that quoted the passages, the main new facts and the three choices, and said that a yes takes the recommended ones. So publishing is `origin: his`, and 2 (a) and 3 (a) are `origin: accepted`.
 
 1. **Publish it?** Recommended: yes.
 2. **Which sites carry it.** (a) Recommended, and as filed: the main site, *Young Star Rangers* (`young.fianilchruinne.com`), the Told children's site (`told.fianilchruinne.com`), and the general and contemplative sites above them. Two existing tags do it, `young-star-rangers` and `below-the-roof`, the way *The Legend of Saint Aoife* and *Where the Tellings Run Out* are placed. No tier or gate moves. (b) The pets site and `starquest.site` as well, by the `undercover-pets.com` tag. Not recommended: nothing on the page is about the pets.
