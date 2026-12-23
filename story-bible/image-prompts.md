@@ -8513,7 +8513,8 @@ Dermot, 23 December 2026, verbatim, on the filed `chapters/s03e01c02.jpg`: *"Lef
 - **Round 1:** prompt 1 gave the new officer and the chairs both times, but the three stayed evenly spaced. Prompt 2's take 1 put the new officer at the table's end, very pale; take 2 kept both women and so had four officers (fails the chapter's count).
 - **Composite:** `scripts/review-chamber-comp.py` puts only the changed officers and chairs into the filed frame at 1600 x 893, colour-matched. Shepherd, her chair, the man speaking, the slate, the window and most of the walls are the filed pixels. In P and S the officer on the left is also moved 72 pixels further out, over the other take's empty seat.
 - **Candidates:** P, prompt 3 take 1 (moved). Q, prompt 3 take 2. R, prompt 4 take 1. S, prompt 4 take 2 (moved, then cropped to 1490 x 832 from 110,20 to take it off the centre line).
-- **Flaws, named:** in Q and R one officer sits at the table's end, not behind it. In R and S the fair-haired officer is pale, and in S no collar tab shows. The empty seat between two officers is new in all four. The pale sheet beside the slate is the filed frame's and stays.
+- **Judged (`image-critic`):** P and S pass; Q and R fail rung 7, since one officer sits at the table's end and the chapter has three behind it. P is the recommendation: all three plainly different, gaps of about 310 and 235 pixels.
+- **Flaws, named:** in P the tab on the woman's collar has a tiny dark squiggle, only seen enlarged. In Q the woman seems to wear a small ear stud. In R and S the fair-haired officer is pale, and in S no collar tab shows. The empty seat between two officers is new in all four. The pale sheet beside the slate is the filed frame's and stays.
 
 Commands:
 
