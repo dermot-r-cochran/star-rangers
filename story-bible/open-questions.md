@@ -1094,11 +1094,11 @@ His words, relayed by the coordinating session on 23 December 2026 (`origin: his
 
 **Clashes reported in the treatment:** the tenth-of-light-speed bearing against the published fusion-ceiling figures; and whether light may carry news across a gap no fold reaches. **Owed before Episode 1:** eight designs (Fable) and six checks (Opus), listed there.
 
-## *A Half Abroad*: the designs owed before Episode 1 — `design-2026-12-23-half-abroad.md`, 23 December 2026 — DESIGNED by Fable at his *"Start now"*; seven choices OPEN, his; no figure checked by Opus
+## *A Half Abroad*: the designs owed before Episode 1 — `design-2026-12-23-half-abroad.md`, 23 December 2026 — DESIGNED by Fable at his *"Start now"*; RULED 23 December 2026, all seven as recommended (*"All as recommended"*, `origin: accepted`); figures recomputed by Opus
 
 His words, relayed by the coordinating session on 23 December 2026: *"All as recommended"* on the season's fourteen choices (`origin: accepted`; the options not taken are in the treatment), then *"Start now"* for these designs (`origin: his`). The eight designs the treatment lists as Fable's are made, each `origin: extension`: the vessel is sheet K of `starship-design.md`; the camp, the pressure shelter, the wall's table, the terrace and the warm room are in `contact-design.md`, section 7; the Keeping, the party, the Barsuni in the season, the rendering of the three forms, the tally and the relay star are in the design file. Nothing is canon, nothing under `src/` changes, and no chapter is drafted before he rules on the first five.
 
-**Open, his** (each `origin: recommendation`, (a) recommended):
+**RULED 23 December 2026,** verbatim *"All as recommended"* (`origin: accepted`): (a) on each of the seven. *As put:*
 
 1. **How the vessel gets home:** (a) fuel made from 2.4 to 9.5 km³ of ice in the outer system by works it carried, the tanks full in 4274; (b) fuel carried from home and a slow return of 165 years; (c) it was never coming home.
 2. **The form of a Barsuni name, and the first carrier's:** (a) a taste, in translation, said with its water: *Late Salt, of the Soft Water*; (b) the first failure a person fired; (c) a name in their own sounds.

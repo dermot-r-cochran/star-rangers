@@ -1170,7 +1170,7 @@ Added 23 December 2026 for Season 22 (`fifth-millennium-season-treatment.md`,
 *"Start now"*. The design is Fable's and every point is `origin: extension`
 of the pulsed-drive figures on `src/lore/the-fusion-ceiling.md` and of
 principles 6, 7, 11, 13 and 14, except **how it gets home, which is choice 1
-of `design-2026-12-23-half-abroad.md` and not ruled**. Each figure is marked
+of `design-2026-12-23-half-abroad.md`, RULED (a) on 23 December 2026**. Each figure is marked
 *canon*, *derived*, *assumed* or *chosen*. **Opus has
 recomputed the sums, and they agree** (`design-2026-12-23-half-abroad.md`, *Opus review*).
 Nothing is canon until a chapter carries it. The vessel is not named, stays
@@ -1226,7 +1226,7 @@ first-cycle page learns of it.
   said here of that mind.
 - **Where it waits** (chosen). A high orbit of the basin world, clear of
   its air. No height is given, because no page will show it.
-- **How it gets home** (*choice 1, not ruled; (a) is drawn here*). The
+- **How it gets home** (*choice 1, RULED (a), 23 December 2026*). The
   outward nineteen parts were all burnt in arriving, and the way home needs
   the same again. Carrying both would have meant 403 parts to one at
   departure. So the return fuel is made at the far end, from ice, by works
@@ -1427,9 +1427,9 @@ first-cycle page learns of it.
   his to amend: every mass, the 350 km orbit, the rotor's figures, the
   120-hour and 240-hour check intervals, and the field core's 1.5 t, which no
   page supports.
-- The one-crew sublight survey vessel (K), 23 December 2026. **One choice
-  is his and not ruled:** how it gets home (`design-2026-12-23-half-abroad.md`,
-  choice 1; (a) fuel made from ice at the far end is drawn on the sheet).
+- The one-crew sublight survey vessel (K), 23 December 2026. How it gets home
+  is RULED (a) the same day: fuel made from ice at the far end
+  (`design-2026-12-23-half-abroad.md`, choice 1).
   Chosen and his to amend: every mass, the wheel's 110 m, the pellet's one
   part in four, the tanks full in 4274, and that the twelve change by need
   with no schedule. Opus has recomputed its sums. The works remain its weakest point.

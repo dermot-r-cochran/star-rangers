@@ -1165,7 +1165,7 @@ world Dermot ruled that day (choice 1 (a), *"All as recommended"*,
 `origin: accepted`). Nothing here is new. The world and its people, the
 Barsuni, have no page and belong to the second cycle, so they are left out of
 the table below. **No meeting is designed:** no finder, date, route or party.
-*(23 December 2026: Season 22's party and rooms are proposed below, in* The
+*(23 December 2026: Season 22's party and rooms are below, in* The
 rooms of A Half Abroad*.)*
 
 - **On the floor, a human needs a cooled suit and its own breathing gas,** as
@@ -1201,7 +1201,8 @@ For Season 22 (`fifth-millennium-season-treatment.md`, *Owed before
 Episode 1*, point 2), at his *"Start now"*. Every point is
 `origin: extension` of the ruled world (`design-2026-12-23-barsuni.md`,
 sections 1 and 8) and of the treatment, except **the pressure the camp lives
-at, which is choice 7 of `design-2026-12-23-half-abroad.md` and not ruled**.
+at, which is choice 7 of `design-2026-12-23-half-abroad.md`, RULED (a) on
+23 December 2026**.
 Figures are marked *design* (the ruled world), *derived*, *assumed* or
 *chosen*. Opus has recomputed the climb and the door, and they agree
 (`design-2026-12-23-half-abroad.md`, *Opus review*). The floor is never entered and nothing

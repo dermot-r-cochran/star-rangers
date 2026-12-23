@@ -1,6 +1,6 @@
 # Design: what *A Half Abroad* needs before Episode 1 (23 December 2026)
 
-**Status. PROPOSED by Fable, 23 December 2026. Seven numbered choices wait for Dermot, and nothing here is ruled.** Nothing is canon until a chapter shows it. Story bible only: no page under `src/` changes, no thread is registered, and no chapter prose or image prompt is written. **Opus has recomputed the figures** (*Opus review*, below). Indexed in `open-questions.md`.
+**Status. RULED by Dermot, 23 December 2026, all seven choices as recommended**, verbatim *"All as recommended"* (`origin: accepted`): (a) in each. He was shown every choice in one line with its alternatives, and the options not taken stay below. He was told that this answer would also take the review's suggestion about the ice in Episode 6, so it is in. What no numbered choice puts stays `origin: extension`, his to overrule. *As first written:* **PROPOSED by Fable, 23 December 2026. Seven numbered choices wait for Dermot, and nothing here is ruled.** Nothing is canon until a chapter shows it. Story bible only: no page under `src/` changes, no thread is registered, and no chapter prose or image prompt is written. **Opus has recomputed the figures** (*Opus review*, below). Indexed in `open-questions.md`.
 
 **His words** (relayed by the coordinating session, 23 December 2026). On the season's fourteen choices, verbatim *"All as recommended"* (`origin: accepted`; the options not taken are kept in `fifth-millennium-season-treatment.md`, *Choices that are his*). Then, of the designs that treatment lists as owed, verbatim *"Start now"* (`origin: his`). That is a direction to do the work. It approves none of it.
 
@@ -27,9 +27,9 @@ A Benevolent Critic read, with the figures.
 **Repairs and suggestions:**
 
 1. **The eldest's given name** (changed in choice 5 (a)). *Thessa* sits very close to *Tissadelle*, and a reader could take it for a hint. **Sabine** has no such echo.
-2. **The ice belongs in the file** (*suggested, and taken only if he agrees to choice 1 (a)*). The party's rule is to do nothing that cannot be undone, and it took cubic kilometres of ice. One line in Episode 6: the keeper finds the ice entered, plainly, as a thing taken. It is not a failure and does not go in the row. The reader sees that thirteen clean years had one more thing in them.
+2. **The ice belongs in the file** (**taken** with his *"All as recommended"*). The party's rule is to do nothing that cannot be undone, and it took cubic kilometres of ice. One line in Episode 6: the keeper finds the ice entered, plainly, as a thing taken. It is not a failure and does not go in the row. The reader sees that thirteen clean years had one more thing in them.
 
-## Choices that are his
+## Choices that are his — RULED, 23 December 2026, (a) on all seven (`origin: accepted`)
 
 Each is `origin: recommendation`, with its basis and its cost. The first four decide the most.
 
