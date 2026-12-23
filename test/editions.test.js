@@ -422,6 +422,9 @@ test("fifth-millennium is an ungated general-tier thread: the general and contem
   assert.ok(!TIERS.children.threads.includes("fifth-millennium"));
   for (const id of ["starquest", "young-star-rangers", "pets", "the-told"]) {
     assert.ok(!editionFor(id).threads.includes("fifth-millennium"), `${id} keeps its own face`);
+  }
+});
+
 test("hegemony-side is an ungated general-tier thread: the general and contemplative tiers carry it, the rungs below do not", () => {
   // Dermot, 2026-12-23 ("Yes, all as recommended" on the Cerebraun viewpoint
   // treatment): the regrading as a short season of its own, Season 23. The
