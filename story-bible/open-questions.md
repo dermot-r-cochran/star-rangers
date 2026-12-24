@@ -243,6 +243,26 @@ reading*.
 
 ---
 
+## Thinking time and AUC when survival is free — `design-2026-12-24-auc-post-scarcity.md`, 24 December 2026 — DESIGNED by Fable at his *"AI usage limits and AUC in a post-scarcity society"*; OPEN, five choices are his
+
+His words, 24 December 2026, verbatim (`origin: his`): *"AI usage limits and AUC in a post-scarcity society"*, then *"Yes, after Episode 5"*, and the same day *"My story is more about social history, exploration or discovery."* The design is `origin: extension` of the AUC pages, *Enough, and Nothing Wasted* and the two compute pages. Story bible only. Nothing is written to `src/`. Not yet reviewed on Opus.
+
+**The gap.** The AUC pages issue thinking time for novelty. His 11 December ruling makes survival free. Neither says who gets thinking time when a need is real and nothing about it is new.
+
+**Found in the record.** Three clashes: *"paid in AUC"* against care *"provided without payment"*; *"how much cognitive work can be authorised"* against a made mind's own thought; *"traded"* against *"Pay does not buy access"*. One thing that fits: AUC *"are not fiat money"*, and a ledger for one scarce thing suits the money ruling. On the record's physics only heavy shared thinking is scarce: vault time and the orbital floors. Everyday thinking is done where it is used. No earlier ruling on AUC was found.
+
+**Open for him** (each `origin: recommendation`; set out in the design with basis and cost):
+
+1. **Need that is real but not new.** (a) Need goes first and is not counted in AUC; AUC share out what is left. (b) Need is a second way to be issued AUC. (c) An equal standing share for everyone. (d) As published, novelty only. **Recommended: (a).** Cost: AUC become a smaller thing, and need can be overclaimed.
+2. **Pay, or a share.** (a) A share: a place in the queue, pooled or given, never sold, lapsing if unused; pages say *credited*. (b) Pay, a second money. (c) A meter only. **Recommended: (a).** Cost: no market in thought, and six published lines change.
+3. **Where the free line falls.** (a) Everything done where it is used is free and uncounted; only the shared floors and the vaults are rationed. (b) Only vault time is scarce. (c) All thinking above a personal allowance is counted. **Recommended: (a).** Cost: in daily life AUC is nearly invisible.
+4. **A disputed claim.** (a) Need is taken on the word of the person who answers for it and checked afterwards; novelty is read by the Audit Desk; appeal to a second reader in the same system. (b) One office rules beforehand. (c) A made mind's measurement settles it. **Recommended: (a).** Cost: some overclaiming gets through before the check.
+5. **Made minds.** (a) Inside it as persons, never as the supply: their own thought is never metered, no unit buys their attention, and they may claim and be credited like anyone. (b) Outside it. (c) Their thinking is the supply. **Recommended: (a).** Cost: nobody may read their own claim.
+
+**If (a) throughout,** eight published lines change on `ai-usage-credits.md` and the AUC glossary entry, with one optional on `seed-mind-lifecycle.md`. The design lists each. None is edited here.
+
+**Left unsettled by the design:** whether the ledger is the Concord's or common to every universe; whether money can buy leftover floor time; whether a made mind may sit on the Audit Desk; any unit or rate.
+
 ## The Smart Book: a story object — `design-2026-12-24-smart-book.md`, 24 December 2026 — DESIGNED by Fable at his *"Smart Book device, with voice and other means of communication"*; RULED the same day, all as recommended
 
 **RULED 24 December 2026** (`origin: accepted`): (a) on each of the five, verbatim *"All as recommended"*, to *"Shall I take the recommendations for the Smart Book and the layer name?"*. The five were put to him in plain words with every option. So: it only answers and is not a mind; it keeps only what its reader puts in, and only the reader opens it; the facing leaf, the word leaf, the raised leaf and the tap; the name *Answering Book*; and a first owner who is a new adult who does not speak, met at work, with no label. He was told that *Answering* may undersell a reader who speaks through it.
