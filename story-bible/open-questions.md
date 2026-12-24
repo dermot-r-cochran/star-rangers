@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## The Smart Book: a story object — `design-2026-12-24-smart-book.md`, 24 December 2026 — DESIGNED by Fable at his *"Smart Book device, with voice and other means of communication"*; five choices OPEN for him; not yet reviewed on Opus
+## The Smart Book: a story object — `design-2026-12-24-smart-book.md`, 24 December 2026 — DESIGNED by Fable at his *"Smart Book device, with voice and other means of communication"*; RULED the same day, all as recommended
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the five, verbatim *"All as recommended"*, to *"Shall I take the recommendations for the Smart Book and the layer name?"*. The five were put to him in plain words with every option. So: it only answers and is not a mind; it keeps only what its reader puts in, and only the reader opens it; the facing leaf, the word leaf, the raised leaf and the tap; the name *Answering Book*; and a first owner who is a new adult who does not speak, met at work, with no label. He was told that *Answering* may undersell a reader who speaks through it.
 
 His words, 24 December 2026, verbatim (`origin: his`): *"Smart Book device, with voice and other means of communication"*, then *"For the story"*, then *"Yes, after Episode 4"*. The design is `origin: extension` of *Displays and Light* and the record-leaf entry: the record's own display book, given a voice and other channels, for one reader. Story bible only. Nothing is written to `src/`, and no picture or prompt is made.
 
@@ -261,7 +263,9 @@ His words, 24 December 2026, verbatim (`origin: his`): *"Smart Book device, with
 
 **Three published lines a page would have to respect,** set out in the design: no human carries an AI subsystem *"on or in the body"*; the display book is *"silent"*; a made mind is a person and is not owned.
 
-## A plain name for the Etheric layer — `design-2026-12-24-layer-name.md`, 24 December 2026 — DESIGNED by Fable after his *"Yes (b) as recommended"*; the name is OPEN for him; not yet reviewed on Opus
+## A plain name for the Etheric layer — `design-2026-12-24-layer-name.md`, 24 December 2026 — DESIGNED by Fable after his *"Yes (b) as recommended"*; RULED the same day, all as recommended
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on both, verbatim *"All as recommended"*, to *"Shall I take the recommendations for the Smart Book and the layer name?"*. **The name is *Templatic*,** and the page does not name the old confusions. He was told that it is not a pretty word and can look like *temple* at a glance.
 
 He ruled on 24 December 2026, verbatim *"Yes (b) as recommended"* (`origin: accepted`; the other options he was offered are not in this repository): lore and glossary pages take a plain new name, and practitioners and chapters go on saying *Etheric*. His rule for the name (`origin: his`): *"All the other layers are adjectives"*. He has not chosen the name. No page is edited, and the cosmology does not change.
 

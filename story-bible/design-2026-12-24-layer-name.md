@@ -1,6 +1,6 @@
 # Design: a plain name for the Etheric layer, in the Archive's voice (24 December 2026)
 
-**Status. PROPOSED by Fable, 24 December 2026. One choice waits for Dermot, with a small second one, and nothing here is ruled.** Story bible only. No lore, glossary, character, season or codex page is edited. The cosmology is not changed: this is a name. Reviewed on Opus the same day, which had offered *Archetypal* and accepts the test against it. Indexed in `open-questions.md`.
+**Status. DESIGNED by Fable and RULED by Dermot, both on 24 December 2026: (a) on both choices. The name is *Templatic*.** Story bible only. No lore, glossary, character, season or codex page is edited. The cosmology is not changed: this is a name. Reviewed on Opus the same day, which had offered *Archetypal* and accepts the test against it. Indexed in `open-questions.md`.
 
 ## His words
 
@@ -14,9 +14,9 @@ Dermot, 24 December 2026, verbatim, as the working folder's `TODO.md` records th
 - Of *Formative*, which Claude suggested: *"Yes, Formative is closer"*, and then *"It also implies that Formwrights operate at that layer"* (`origin: his`).
 - On new words: *"invent new words and terms as needed"* (`origin: his`).
 
-He has not chosen the name. *Archetypal* was offered by Claude and he has not answered it.
+**RULED 24 December 2026** (`origin: accepted`): (a) on both, verbatim *"All as recommended"*, to *"Shall I take the recommendations for the Smart Book and the layer name?"*. **The name is *Templatic*,** and the page does not name the old confusions. He was told that it is not a pretty word and can look like *temple* at a glance.
 
-**Origin labels.** The two choices are `origin: recommendation`. The tests and every candidate not on his shortlist are `origin: extension` of his rule and his reason.
+**Origin labels.** The two choices were `origin: recommendation` until he ruled. The tests and every candidate not on his shortlist are `origin: extension` of his rule and his reason.
 
 ## What the name has to do
 
@@ -54,7 +54,7 @@ Counts are of `src/`, taken 24 December 2026. No name was searched outside the r
 
 **Tested and set aside.** *Formative* and *Formal* (the Formwrights). *Template* as a bare noun (his rule, and it gives *"Template templates"*). *Shaping* (a formtype *"settles what shape anything is allowed to have"*, so it points at the Formwrights too). *Admissive* (reads as letting in). *Normative* (reads as moral, and the Cascade has no moral cosmology). *Morphic* (his exclusion).
 
-## Choices that are his
+## Choices that were his, RULED (a) on both, 24 December 2026 (`origin: accepted`)
 
 1. **The name.** `origin: recommendation`.
    - (a) **Recommended: *Templatic*.** *Basis:* it is his own shortlist word made into an adjective, so it meets his rule. *Template* is what the pages already call the thing this layer holds, so it names the layer by its content and not by its source. No tier of the Cascade is named from it. Its one outside use is obscure and does not mislead. *Cost:* it does not end as the other four do. It can be misread as *temple* once. *"Etheric templates"* (14 places) cannot become *"Templatic templates"*, so the sweep writes *its templates* or *rule templates*. And since formtypes and archetypes are also called templates, the name alone does not separate the three. The definition sentence has to.

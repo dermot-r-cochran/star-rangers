@@ -1,6 +1,6 @@
 # Design: the Smart Book (24 December 2026)
 
-**Status. PROPOSED by Fable, 24 December 2026. Five numbered choices wait for Dermot, and nothing here is ruled.** Story bible only: no page under `src/` changes, and no chapter prose, image or image prompt is made. Nothing is canon until a page or a chapter shows it. Reviewed on Opus the same day: the quoted lines were not re-traced one by one; no clash was found with the 29th-century look (matte, unlit, no glow) or with the made-minds rules, and one heading was reworded. Indexed in `open-questions.md`.
+**Status. DESIGNED by Fable and RULED by Dermot, both on 24 December 2026: (a) on every choice.** Story bible only: no page under `src/` changes, and no chapter prose, image or image prompt is made. Nothing is canon until a page or a chapter shows it. Reviewed on Opus the same day: the quoted lines were not re-traced one by one; no clash was found with the 29th-century look (matte, unlit, no glow) or with the made-minds rules, and one heading was reworded. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
@@ -12,7 +12,9 @@ Dermot, 24 December 2026, verbatim, as relayed by the coordinating session:
 
 **A reading taken, his to correct.** Sentence 3 is read as timing: this design was to be written after Episode 4 of Season 22. It is not read as placing the book in that season.
 
-**Origin labels.** Each numbered choice is `origin: recommendation`. Everything else below is `origin: extension`, and each part names the published line it extends.
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the five, verbatim *"All as recommended"*, to *"Shall I take the recommendations for the Smart Book and the layer name?"*. The five were put to him in plain words with every option. So: it only answers and is not a mind; it keeps only what its reader puts in, and only the reader opens it; the facing leaf, the word leaf, the raised leaf and the tap; the name *Answering Book*; and a first owner who is a new adult who does not speak, met at work, with no label. He was told that *Answering* may undersell a reader who speaks through it.
+
+**Origin labels.** Each numbered choice was `origin: recommendation` until he ruled. Everything else below is `origin: extension`, and each part names the published line it extends.
 
 ## What the record already has
 
@@ -99,7 +101,7 @@ It extends the assistant rule and the Kernel's rule against uncertainty dressed 
 
 ## Choices that are his
 
-Each is `origin: recommendation`, with its basis and its cost. The first decides the most.
+All five are RULED (a), 24 December 2026 (`origin: accepted`). They are kept as they were put, with basis and cost. The first decides the most.
 
 1. **Does it have a mind, or does it only answer?**
    - (a) **Recommended. It only answers, and it is not a mind.** It reads, writes down, finds and says. Its answers are passages it holds, given with place and date. It composes nothing of its own. *Basis:* his own line of 11 December, *"Not all automation implies sentient or even semi-sentient AI"*. It stays clear of points 1, 3 and 4 above. It keeps the reader's words wholly the reader's. *Cost:* it cannot be a character, and a reader who expects a talking friend will not get one.
