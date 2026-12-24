@@ -17913,3 +17913,18 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **Flaws passed, named.** The room still reads a little as computer-made. It looks taller beside her than two metres. The steps are higher than the carriers' shallow ones. *Changed on filing, as he was told it could be:* the blue of the dusk was softened.
 
 **What failed.** *Clean Ash's pad on the door* (two takes, words only): a forked limb, close, on a door, came out as a scarred and maimed human arm, which is horror and breaks the tone rule. So § 150's advice for a next attempt (*a part of the body close, with both pads at work on one object*) is narrowed: **not one limb alone, cut off by the frame.** *The door with nobody there* (two takes, words only): lit as if by a flash and set into the ground, it read as a tomb. *The room, first drawn* (two takes): a tall narrow door for people, on a room nearly three metres high; three edits lowered it.
+
+### 153. Chapter illustration — Season 22, Episode 4, *Here, Then* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"Start the picture"*. Shown two candidates with a recommendation, and told that A would be used alone because the masks weaken B, he answered *"Yes, agreed"* (`origin: accepted`). Not taken: **B**, Katrin and Juna on the ledge at the telling. Prompts as run: `image-prompts.md`, 24 December 2026. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s22e04-here-then-picture\`.
+
+- **`s22e04c01.jpg`** — *She turned the arm over her head at each end of the walk, to ask it, since she had been told to report at once if anything came back.*
+  S22E04C01, *Here, Then*. Sabine Greenward in the pressure shelter, in the afternoon of her day there.
+  - **Why this moment.** It is the chapter's incident seen after it has stopped hurting: a body being asked a question. It is indoors, after three pictures outside.
+  - **Canon the picture asserts:** the shelter is a plain cylinder; one person in it; the second list in her hand; a cup and plate from the breakfast sent in through the lock.
+  - **It settles how Sabine looks:** brown skin, short white hair, slim and upright, looking about seventy, which the chapter gives (*"not much past seventy"*). A later picture of her keeps this face.
+  - **Guessed:** the bunk, the cream colour, bare feet, her clothes.
+  - **Alt, as filed:** *Inside a small, plain, cream-coloured cylinder of a room, a slim older woman with brown skin and short white hair stands barefoot in profile at the far end. She holds her right arm straight up, her open hand near the curved ceiling, and looks ahead, attentive and calm. A few blank pale sheets hang from her other hand. A low bunk along the left wall holds a rumpled blanket, a cup and a plate.*
+- **Flaws passed, named.** At a glance the raised hand can be a wave. The shelter looks a little wider than its 2.4 metres. No lock or panel is in view.
+
+**What failed.** *The telling* (two takes, then two edits): the masks cover most of both faces, and two people in white masks and rain shells read as our own recent years. The coats came first as present-day hiking jackets. A later attempt on this ledge needs a clear mask or a view that does not depend on faces.

@@ -1212,7 +1212,7 @@ The fourth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 Dece
 
 **Said in the intake and not a choice.** Seven things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: the design's own reasoning cannot produce the shoulder, so the physician is left needing *"a rate and a limit"* from one case; the long stay and the long life are confounded, since no stay before was longer than sixteen days; the shelter's twenty hours is shorter than the climb that failed, which the page meets with *"a richer air through a mask"* and which is **for Opus**; and *here* is said at the terrace, while the pain showed on the plains.
 
-**Owed, and not a decision:** a chapter image (Opus's prompt).
+**A chapter image** was filed the same day, his *"Yes, agreed"* (`images.md` § 153).
 
 **For Opus.** The shelter's twenty hours. The counts of climbs (611, 86 of them hers, a longest earlier stay of sixteen days), which are chosen. Where in the wet season Episode 1 falls. A chapter image and its prompt.
 
