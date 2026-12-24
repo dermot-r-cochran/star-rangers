@@ -25,6 +25,9 @@ permalink: /seasons/s22/
 <p class="page-intro">
   Episode 3 opens on a place. A room has stood on the terrace for nine years, built for carriers who come down off the plains, and no carrier has ever gone in. One comes as far as its door, and the physician who built it asks how a thing is given to a stranger here.
 </p>
+<p class="page-intro">
+  Episode 4 opens at work. The physician sits at her bench with the table by which the party climbs, the morning after its eldest came up by it and woke with a sore shoulder. She works out why, and cannot finish, and a carrier is told what happened in the carrier's own speech.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (22 | threadForSeason).id }}/">{{ (22 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "22" %}
