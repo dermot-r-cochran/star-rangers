@@ -1,6 +1,6 @@
 # Design: thinking time and AUC when survival is free (24 December 2026)
 
-**Status. DESIGNED by Fable on 24 December 2026. NOT RULED: five choices wait for him.** Story bible only: no page under `src/` changes, and no chapter prose, image or image prompt is made. Nothing here is canon until he rules and a page shows it. Not yet reviewed on Opus. Indexed in `open-questions.md`.
+**Status. DESIGNED by Fable on 24 December 2026. NOT RULED: five choices wait for him.** Story bible only: no page under `src/` changes, and no chapter prose, image or image prompt is made. Nothing here is canon until he rules and a page shows it. Reviewed on Opus the same day: the key quotations were checked against their pages, the physics of what is scarce agrees with the record, and no clash was found beyond the three it lists. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
