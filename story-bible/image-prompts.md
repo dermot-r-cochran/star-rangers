@@ -9194,3 +9194,19 @@ Then the room made heavy (take 1 of 3):
 > It takes up the same place in the picture but is wider and lower. Its shut door, plain, wide and low, about a metre and a half across, is in the long side facing us, a little right of the middle, with two shallow, solid steps below it. The two bundles stand beside the lower step.
 >
 > A real photograph with grain, in steady rain. No person, no moss, no window, no lamp, no lettering. Never a toy, a plastic tub, a caravan, a camper, an appliance or a render.
+
+## 24 December 2026 — Season 22, Episode 3, the warm room amended (Opus) — PICKED
+
+Dermot, 24 December 2026, verbatim *"Yes, swap it"*. It replaces `src/images/chapters/s22e03c01.jpg`. Record: `images.md`, section 152. Two edits of the filed picture, through `scripts/image-edit.js`.
+
+The feet (take 2 of 2):
+
+> Edit the first image, a photograph. Keep everything exactly as it is: the ledge, the cliffs, the rain, the light, the camera, the person in the dark blue rain shell, the panel leaning on the building, the steps, the door and the building's shape and size. Change only two things.
+> 1. The building's feet. It is a heavy pressure vessel of many tonnes, standing on eight short, very stout feet, each spreading at the bottom into a broad thick round pad like the foot of a crane, lying flat on top of the bare rock, exactly as in the second image. No bolts, no cables, no holes in the rock. The underside sits close to the rock.
+> 2. Remove every patch of green moss, leaving bare wet rock.
+> It stays a real photograph with grain.
+
+The slab taken out (one take):
+
+> Edit this photograph. Keep the ledge, the cliffs, the rain, the light, the camera, the building, its broad round feet, its door, its steps and the person in the dark blue rain shell exactly as they are. 
+> Change only one thing: remove the flat slab that leans against the building at its right-hand corner behind the person; there is nothing there now but the wall and the open air. It stays a real photograph with grain.
