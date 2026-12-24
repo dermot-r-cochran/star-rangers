@@ -1,6 +1,7 @@
 const path = require("path");
 const { platesFor, resolvePlates } = require("./lib/plates");
 const { loreImageRel } = require("./lib/lore-image");
+const { nestPlaces } = require("./lib/atlas");
 const { VIDEOS } = require("./lib/videos");
 const { mp4DurationSeconds, isoDuration } = require("./lib/mp4-info");
 const { imageObject, videoObject, jsonLd } = require("./lib/media-structured-data");
@@ -264,6 +265,7 @@ module.exports = function(eleventyConfig) {
   // `permalink: false` page still is (and base.njk cannot read a false url).
   if (!platesFor(getEdition().id).length) eleventyConfig.ignores.add("src/plates/**");
   eleventyConfig.addFilter("loreImageRel", loreImageRel);
+  eleventyConfig.addFilter("nestPlaces", nestPlaces);
   // The Next link's setting cue, first place and year (lib/short-setting.js).
   eleventyConfig.addFilter("shortSetting", shortSetting);
   // The watch-page id of the clip a host page carries (lib/videos.js), or "".

@@ -11,6 +11,7 @@ image: "greenward-habitat.jpg"
 image_alt: "Greenward, a plain grey habitat ring turning above the cloud-banded limb of a green and blue world, four thin spokes running in to a small central hub, with one flat radiator panel standing straight out from the hub along its axis; nothing docked, nothing lit, and nothing joining it to the ground"
 galaxy: "Milky Way"
 system: "Calyx System"
+within: "Verdance"
 locationType: "Habitat"
 ---
 
