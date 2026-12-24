@@ -55,6 +55,25 @@ eleventyComputed:
   the deployment path are in the repository's README and technical README.
 </p>
 
+{% if counter.enabled -%}
+<h2 id="what-this-site-counts">What this site counts</h2>
+<p>
+  This site counts how often each page is read, so that the author can see which chapters find
+  readers. The counting is done by <a href="https://www.goatcounter.com/">GoatCounter</a>, a small
+  independent service. It sets no cookies and does not store your IP address. It keeps totals for
+  each page, along with the country, language, browser, operating system and screen size of visits
+  and the site a reader came from. To avoid counting one visit twice it holds your address and
+  browser details in memory for up to eight hours, and does not write them to disk. Its own
+  <a href="https://www.goatcounter.com/help/privacy">privacy page</a> has the details.
+</p>
+<p>
+  If you would rather not be counted, <a href="{{ site.url }}#toggle-goatcounter">turn counting off
+  in this browser</a>. A message will confirm it, and opening the same link again turns counting back
+  on. The choice is remembered by a small setting kept in this browser only, so it has to be made
+  once in each browser you use, and once on each edition you read.
+</p>
+
+{% endif -%}
 <h2 id="how-this-site-is-written">How this site is written</h2>
 <p>
   All characters and story ideas are original to the author, who works as the story's
@@ -74,6 +93,11 @@ eleventyComputed:
   before anything is committed and helping keep the lore, Codex, glossary, and story bible consistent
   with each other. There's a fuller account of how that came to be in the
   <a href="/star-rangers/journal/two-copies-forty-seconds-apart/">Journal</a>.
+</p>
+<p>
+  In the author's own words: "Almost everything in the story feels like something I would write,
+  even the awkward grammar, over-explaining and minor contradictions, so it is authentic in that
+  sense. It is also true to my ideas and vision."
 </p>
 
 <h2 id="how-this-site-is-illustrated">How this site is illustrated</h2>
