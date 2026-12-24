@@ -289,8 +289,8 @@ against `src/seasons/` on 20 October 2026 and held.
   *"Start Episode 5"* (`intake-2026-12-24-s22e05.md`), ruled the same day
   (*"All as recommended"*) and published.
   Episode 6, S22E06C01 *On File*, was drafted on 24 December 2026 at his
-  *"Start Episode 6"* (`intake-2026-12-24-s22e06.md`). It is held for his
-  reading, with six choices open.
+  *"Start Episode 6"* (`intake-2026-12-24-s22e06.md`), ruled the same day
+  (*"All as recommended"*) and published.
   The season joins the tables above when its last chapter lands.
 
 ### Thread completion: the map of 27 November 2026
