@@ -17899,3 +17899,17 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **Changed by hand:** the generator drew Orion and a small bright cloud in the sky of a world round another star. Those stars were painted out before he saw it. **A night sky away from Sol is checked for Earth's constellations.**
 
 **What failed.** *Ondreva and Juna at the table* (four takes): to show no face for him, the frame cut him off at the collar, and a headless man standing over a seated woman reads as an interrogation. A later attempt puts both on one level, or shows only the sheet and hands. *The private letter* (four takes, then four edits): typed sheets, a ruled ledger, buttoned cuffs and a poled canvas tent, all of our own century. The edits took out all but the shirt cuffs, and left the pages blank, where the chapter's file is written in.
+
+### 152. Chapter illustration — Season 22, Episode 3, *The Warm Room* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"Episode 3 picture"*. Shown two candidates with a recommendation, he chose, verbatim, *"Use A"* (`origin: accepted`). Not taken: **B**, the same moment from further off, in lighter weather. Prompts as run: `image-prompts.md`, 24 December 2026. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s22e03-warm-room-picture\`.
+
+- **`s22e03c01.jpg`** — *She stood with her gloved hands at her sides until the whole face was wet, and both steps, and then for some while longer.*
+  S22E03C01, *The Warm Room*. Katrin Almeric beside the door, after the lip has come down, as the light goes.
+  - **Why this moment.** It is the chapter's one gesture, and nothing comes of it that the page says.
+  - **Canon the picture asserts:** a rigid room on feet, nothing cut into the rock; a low wide door with two steps; the lip taken down and stood behind the room; rain on the door; the rain shell, tight mask and gloves; nobody at the door.
+  - **Guessed:** the room's colour and rounded edges; that the lip shows at the corner; Katrin's build, seen from behind.
+  - **Alt, as filed:** *At dusk in heavy rain, a small plain grey room with rounded edges stands on low feet on a ledge of wet brown rock, with cloud behind it. Water runs down its low, wide, closed door and over the two steps below. A flat panel leans at the far corner. A person in a dark blue hooded shell, a breathing mask and gloves stands beside the door with their back to us, arms at their sides.*
+- **Flaws passed, named.** The room still reads a little as computer-made. It looks taller beside her than two metres. The steps are higher than the carriers' shallow ones. *Changed on filing, as he was told it could be:* the blue of the dusk was softened.
+
+**What failed.** *Clean Ash's pad on the door* (two takes, words only): a forked limb, close, on a door, came out as a scarred and maimed human arm, which is horror and breaks the tone rule. So § 150's advice for a next attempt (*a part of the body close, with both pads at work on one object*) is narrowed: **not one limb alone, cut off by the frame.** *The door with nobody there* (two takes, words only): lit as if by a flash and set into the ground, it read as a tomb. *The room, first drawn* (two takes): a tall narrow door for people, on a room nearly three metres high; three edits lowered it.

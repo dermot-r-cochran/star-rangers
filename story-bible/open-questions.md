@@ -1176,7 +1176,7 @@ The third chapter of Season 22, *A Half Abroad*, drafted on his word of 24 Decem
 
 **Said in the intake and not a choice.** Three things in the brief cannot be met as written. *"Finds no maker on it"* and *"does not even read as a courtesy"* are a Barsuni's knowledge, and the chapter has two human viewpoints, so they reach the page only as the pad and the question. The two failures are in the keeper's file as work done, as Episode 1 already says of the door seal, and are not *unrecorded*. And *rinses the door in rain* is the lip taken down. Nobody of the party can stand in the room at its figures, and the page says so.
 
-**Owed, and not a decision:** a chapter image (Opus's prompt).
+**A chapter image** was filed the same day, his *"Use A"* (`images.md` § 152).
 
 ## S22E02, *The Reply* — `intake-2026-12-23-s22e02.md`, 23 December 2026 — DRAFTED by Fable on his *"Go ahead"*; RULED 24 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`)
 
