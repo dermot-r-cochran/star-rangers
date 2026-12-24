@@ -9026,3 +9026,39 @@ Dermot agreed to **A** on 24 December 2026, verbatim *"Yes, agreed"*; it is file
 > 2. The small latch on the wall at the right is gone, and so is the square beam at the top of the picture: the ceiling is one smooth curve.
 > 3. Every small screw and rivet in the rings and along the floor edges is gone, and the two metal strips along the floor become a plain fine dark seam. The floor is one plain, pale grey, matte surface.
 > It stays a real photograph with grain.
+
+## 24 December 2026 — Season 22, Episode 3, *The Warm Room*, remade (Opus) — SWAPPED IN
+
+Replaces the picture filed earlier the same day, at Dermot's *"Yes, swap it"*. Scene, cause and alt: `images.md`, section 152. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Three steps.
+
+**1. The place, with a room in it,** words only (take 1 of 2):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, in heavy warm rain as the daylight goes, inside cloud. Unposed.
+>
+> A high ledge on an enormous cliff. The camera stands well back, about fourteen metres away, at a standing person's eye height, so that the place is seen before the thing in it. The rock is rough, natural and big: cracked brown-grey stone in broken shelves and loose slabs, puddles, gravel, runnels of brown water. Behind, the cliff goes up out of the picture in huge wet buttresses, half lost in moving cloud. At the right the ledge ends in torn edges and there is only cloud, with rain slanting through it.
+>
+> On the ledge stands one small field building, about two metres high, three metres wide and five metres long, brought here in pieces nine years ago by people with packs. It is built of thick flat insulated panels of pale grey matte composite with narrow dark joints between them, slightly out of true with each other, streaked and dulled by nine years of rain and mineral water. Its roof is one shallow slope that sheds water in a ragged sheet off the back edge. It stands clear of the uneven rock on six thin adjustable legs of different lengths, with broad flat pads, and there is dark wet space and dripping under it. In the end that faces us is one low, broad, closed door, a metre and a half high and almost as wide, set flush, plain, with no handle, and below it two very shallow, very deep steps on their own short legs. Rain runs down the door. A flat panel taken off the front leans against the far corner.
+>
+> Beside the door, small in the picture, stands one woman with her back to us, arms at her sides, in a plain dark blue hooded rain shell without zip or pockets, thin dark gloves, dark trousers and boots, with the edge of a small pale breathing mask just showing at her cheek. Her head is level with the top of the building. She is standing in the rain looking at the door, and has been for some while. Nobody else is there.
+>
+> What the picture is about: a room made with care for a stranger, very small on a very large wall, at the end of a day when nobody has come. Patient and hopeful, never abandoned or sinister.
+>
+> True muted colour, natural exposure for failing light, a neutral grey sky and not a blue one, long view with real depth: rain veils the far parts more than the near. Sensor grain, a drop or two on the lens. No lettering, no lamp, no glow, no plants, no animal. Not a storage box, not a crate, not a lid, not a tabletop, not a model, not a miniature, no shallow focus, not a shipping container, not a caravan, not a cabin, not a tomb. Never a render, a painting or an illustration.
+
+**2. The pressure room in place of the shed that came back,** on step 1:
+
+> Edit this photograph. Keep the cliff, the ledge, the rough rock, the puddles, the cloud, the rain, the light, the grain and the woman exactly as they are, in the same places. Replace only the building.
+>
+> The new building is a small pressure room, made to hold heavy air inside: one continuous thick shell with no roof, no eaves, no panels, no joints and no frame, its corners and edges all broadly rounded with a radius as long as a forearm, its long sides swelling very slightly outward. It is much lower than the shed it replaces: only two metres high, so its top is just above the level of the woman's hood, and it is four metres long and three wide. It is a pale warm grey, dense, matte, ceramic-like material, kept clean, wet all over, with fine rain streaming down it, faint water marks, and the brown of the wet rock reflected dully in its lower edge. It stands a hand's breadth clear of the uneven rock on a few short, thick, plain feet of different lengths, with dark wet space under it.
+>
+> In the end that faces us is one low, broad, closed door, a metre and a half high and a little over a metre wide, set slightly back in a deep rounded surround as thick as a fist, plain, with no handle, no window, no sign. In front of the door are two very shallow, very deep steps of the same material, each no higher than a hand. One thin flat panel leans against the far right corner of the building. Take away the panel leaning at the left. Take away all green plants and moss. The woman's coat is a plain seamless shell with no logo.
+>
+> It must belong to the place: the same light, the same rain in front of it, the same grain, wet contact shadows where the feet meet rock. A real photograph, never a render. Not a shed, not a cabin, not a caravan, not a storage box, not a lid, not a shipping container.
+
+**3. The green taken out and the mask brought into view** (take 2 of 2), on step 2:
+
+> Edit this photograph. Keep the cliff, the ledge, the rocks, the puddles, the cloud, the rain, the building, the steps, the leaning panel, the light, the grain and the framing exactly as they are. Change only these things:
+> 1. Every tuft of green grass and moss, at the left edge, between the rocks, in the lower left corner and on the ledge at the right, becomes bare wet brown-grey rock or gravel. No plants anywhere.
+> 2. The woman stands in the same place, the same size, with her back to us and her arms at her sides, but her head is turned a little to the left, toward the door, so that the edge of a small, neat, pale grey breathing mask shows clearly at her cheek beyond the edge of the hood. Her hood stays up. Her coat is one plain dark blue rain shell with no seams, no logo and no cuff tabs. Her gloves are thin and dark grey.
+> 3. The brown rust-like stains at the bottoms of the building's feet and step become only wet.
+> It stays a real photograph.

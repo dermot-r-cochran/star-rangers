@@ -17909,10 +17909,18 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
   - **Why this moment.** It is the chapter's one gesture, and nothing comes of it that the page says.
   - **Canon the picture asserts:** a rigid room on feet, nothing cut into the rock; a low wide door with two steps; the lip taken down and stood behind the room; rain on the door; the rain shell, tight mask and gloves; nobody at the door.
   - **Guessed:** the room's colour and rounded edges; that the lip shows at the corner; Katrin's build, seen from behind.
-  - **Alt, as filed:** *At dusk in heavy rain, a small plain grey room with rounded edges stands on low feet on a ledge of wet brown rock, with cloud behind it. Water runs down its low, wide, closed door and over the two steps below. A flat panel leans at the far corner. A person in a dark blue hooded shell, a breathing mask and gloves stands beside the door with their back to us, arms at their sides.*
+  - **Alt, as first filed:** *At dusk in heavy rain, a small plain grey room with rounded edges stands on low feet on a ledge of wet brown rock, with cloud behind it. Water runs down its low, wide, closed door and over the two steps below. A flat panel leans at the far corner. A person in a dark blue hooded shell, a breathing mask and gloves stands beside the door with their back to us, arms at their sides.*
 - **Flaws passed, named.** The room still reads a little as computer-made. It looks taller beside her than two metres. The steps are higher than the carriers' shallow ones. *Changed on filing, as he was told it could be:* the blue of the dusk was softened.
 
 **What failed.** *Clean Ash's pad on the door* (two takes, words only): a forked limb, close, on a door, came out as a scarred and maimed human arm, which is horror and breaks the tone rule. So § 150's advice for a next attempt (*a part of the body close, with both pads at work on one object*) is narrowed: **not one limb alone, cut off by the frame.** *The door with nobody there* (two takes, words only): lit as if by a flash and set into the ground, it read as a tomb. *The room, first drawn* (two takes): a tall narrow door for people, on a room nearly three metres high; three edits lowered it.
+
+**Remade and replaced, 24 December 2026.** Of the first picture Dermot wrote, verbatim: *"It almost looks like a large storage box on a kitchen counter"*. Shown a new one, and told its weaknesses, he answered *"Yes, swap it"* (`origin: accepted`). The new frame has the same name, `s22e03c01.jpg`, and the same moment.
+
+- **Cause of the first failure.** Smooth glossy rock with no detail, a lid-like edge round the roof, and nothing in view but the box. A person beside it was not enough to give it size.
+- **The repair.** The place was made again from words, with broken rock, cliffs and a drop, seen from further back. That gave a panelled shed, so the pressure room was then put in by an edit, and a last edit took out some green plants and brought the mask into view. The frame was then darkened a little by script, since the light is going.
+- **Alt, as filed:** *In rain on a high ledge of broken wet rock, a low rounded pale grey room stands on short thick feet, with two steps up to one low, wide, closed door and a flat panel leaning at the corner. A person in a dark blue hooded shell, gloves and a small pale breathing mask stands beside it with their back to us, head turned toward the door. Sheer cliffs rise behind, and the ground drops away into cloud.*
+- **Flaws passed, named.** The room is still a little like moulded plastic. The steps are higher than the carriers' shallow ones. The day looks earlier than dusk.
+- **For the next picture of a plain made object:** give it a place with real detail first, and put the object in second.
 
 ### 153. Chapter illustration — Season 22, Episode 4, *Here, Then* (written, PICKED and filed 24 December 2026, Opus, desktop)
 
