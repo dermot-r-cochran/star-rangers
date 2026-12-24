@@ -8960,3 +8960,45 @@ Dermot picked **A** on 24 December 2026, verbatim *"Use A"*; it is filed as `src
 > Above, a vast, clear, dark sky, with stars that are those of no known sky. High up, one steady point of light, a little brighter than the stars, has drawn one short fine line in the exposure as it crosses: a vessel in orbit. It is small and quiet, and it is what the picture turns on.
 >
 > Quiet, spacious, exact; a place where a letter four years old has just arrived and nobody has woken. Natural colour, true night exposure with detail in the ground, deep focus, real lens rendering, sensor grain. No people, no vehicles, no antenna dishes, no masts, no flags, no solar panels, no footpaths, no fire, no lanterns, no plants, no mountains, no moon, no Milky Way arch, no aurora, no planet in the sky, no second light, no lettering. Not a desert music festival, not yurts, not camping tents of our own century, not a Mars base. Never a render, a painting or an illustration.
+
+## 24 December 2026 — Season 22, Episode 3, *The Warm Room* (Opus) — A PICKED
+
+Dermot picked **A** on 24 December 2026, verbatim *"Use A"*; it is filed as `src/images/chapters/s22e03c01.jpg` (1600 px, finish strength 1, tagged `generated`). Scene, verdicts and alt: `images.md`, section 152. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Eleven takes in all; three steps made this one.
+
+**1. The scene,** with `src/images/chapters/s22e01c01.jpg` attached for the place (take 1 of 2):
+
+> Documentary photograph taken inside the world by a far-future camera, available light, 16:9, never posed to camera. Late light, going, on a broad natural ledge of wet brown rock high on an immense cliff, inside a cloud, in slow, heavy, warm rain. The attached photograph shows the same ledge and the same rock and cloud; use it for the place only, from another part of the ledge, with no stair and no wrapped loads in view.
+>
+> On the ledge stands one small plain room, about four metres long, three wide and two high: a single rigid, seamless, pale matte box with softly rounded edges, well kept, standing clear of the uneven stone on eight small round feet, so that dark air shows under it. Nothing is fixed to the rock. It has no window, no light, no sign, no handle, no rivets, no bolts, no hinges showing. In the end that faces us is one closed door, flush with the wall: low and wide, a metre and a half high and a little over a metre wide, wider in proportion than a door for people. Below it are two very shallow, very deep steps of the same pale material.
+>
+> The door and both steps are streaming wet. Rain runs down the whole face of the door from its top edge to the sill in fine uneven sheets, over the sill and down the two steps to the stone.
+>
+> Two paces from the door, to one side, stands one person, seen from behind and a little to the side, looking at the door: a tall, straight-backed, capable woman in a plain dark blue rain shell with the hood up, a close breathing mask just showing at the jaw, and dark gloves. Her arms hang at her sides. She is standing quite still and doing nothing, and she has been there for some time. Her face is not seen.
+>
+> What the picture is about: a door that has been wiped clean for nine years being left, on purpose, to the rain, as a way of offering it to a stranger. Patience, a little hope, and nobody coming. Quiet, exact, kind; not sad and not sinister.
+>
+> Natural full colour in failing daylight, normal exposure for dusk, deep focus, real lens rendering, slight grain, rain streaks. Exactly one person. No lettering, no numbers, no lamps, no glow from the room, no hose, no bucket, no roof or canopy over the door, no railing. Not a shipping container, not a caravan, not a portable toilet, not a bathroom, not a prison cell, not a cage, not a garden shed. Never a render, a painting or an illustration.
+
+**2. The room lowered and the door widened** (the second of three edits), on step 1:
+
+> Edit this photograph. Keep the camera, the cliff, the ledge, the cloud, the rain, the light and the standing person exactly as they are. Change only the pale room.
+>
+> The room is much lower and longer: its flat roof is only a hand's breadth higher than the top of the person's hood, and it is about twice as long as it is high. It still stands on small round feet clear of the wet rock, with dark air under it. The door is low and wide, made for a body that goes on four feet and carries a load on each side: its top comes only to the person's chest, and it is nearly as wide as it is high. The door is flush with the wall, plain and closed. Below it are two very shallow and very deep steps, as wide as the door, each no higher than the person's ankle.
+>
+> Rain runs in thin, uneven, transparent streams down the whole face of the door, over the sill and down both steps. The door is smooth under the water, never wood grain and never carved. The room is a real, well-kept, nine-year-old object made of pale matte composite: faint water marks, a few drops, soft reflections of the rock along its lower edge, one or two very fine straight seams. It must look photographed, never like a render, a plastic box or a model.
+>
+> Leaning on its long edge against the far end of the room, partly hidden, is one plain flat pale panel about two metres long.
+>
+> No handle, no window, no sign, no lamp, no lettering, no roof or canopy over the door. Nobody else in frame.
+
+**3. A closer view** (take 2 of 2), on a crop of step 2, 1651 × 928 pixels, enlarged:
+
+> Turn this enlarged detail into a sharp, real documentary photograph of the same scene from the same place, taken with a real camera and lens at dusk in heavy rain. Keep the composition, the room's shape and proportions, the low wide door, the two steps, the leaning panel, the person's place, size, clothes and stance, the rock and the cloud.
+>
+> Make the surfaces real. The room is a nine-year-old outdoor object of dense, pale grey-white matte composite, clean and well kept, with the finest weathering: faint vertical tide marks from years of rain, tiny scuffs near the steps, a hairline seam at the corner and along the roof, dull soft reflections of wet rock near its foot. Its edges are only slightly rounded. The door is a flat smooth panel set flush, with a thin dark seal round it. Real water runs down it in clear, thin, branching rivulets that catch the light, beads along the sill, and spills over both steps, which are shallow and deep. Rain bounces off the roof edge and the steps in fine spray. The wet rock is one natural uneven stone with shallow pools and drop rings, not blotched.
+>
+> The person is a tall, upright, capable woman seen from behind and a little to the side, hood up, dark gloves, arms at her sides, perfectly still, facing the door. Water runs off her shell.
+>
+> The light is failing: a little darker and cooler than now, with detail everywhere. Slight sensor grain, real depth, true colour. No lamp, no glow, no handle, no window, no lettering, no wood grain, nothing carved. Nobody else. Never a render, a plastic toy, a model or a painting.
+
+The red and blue were then moved 7% toward warm and the colour eased by about a quarter, with a short script.
