@@ -251,13 +251,13 @@ He asked which non-human peoples look *"unrealistically clumsy or awkward rather
 
 - **Balance: holds.** The body tips only when it leans about 26 degrees, and the neck at full reach uses less than half of the margin.
 - **The reach of the working limbs: holds, but is not stated.** At full height the limbs stop 0.15 to 0.5 m short of the ground, where the design puts their work. The legs' joints can lower the slung body to it, and no text says so.
-- **The walk: holds, but is not stated.** With one foot lifted, two feet make a line and not a triangle, and the design does not say what holds the body up. It can walk with its feet drawn in, the slung body carrying the weight over the two feet that stay down. A stride at the standing spread would lurch.
+- **The walk: holds, but is not stated.** With one foot lifted, two feet make a line and not a triangle, and the design does not say what holds the body up. It can walk in two ways: slowly, with the legs carrying the hub over the two feet that stay down, or at a walking pace, with the feet drawn in and the slung body swinging. A stride at the standing spread would lurch.
 - **One figure fails: the mass.** *"some 200 kg"* does not fit *"thick"* legs under a hub at 2.2 m. The filed frames draw roughly 600 to 1,000 kg. No published sentence gives a mass.
 
 **The choices** (set out in full in the section, with the figures):
 
 1. **How a Mnemari walks.**
-   - **(A) State it.** It stands with its feet let out and walks with them drawn in. The slung body carries the weight over the standing pair: step by step on bad ground and in a room, and as one slow small circle beneath the hub on open ground.
+   - **(A) State it.** It stands with its feet let out and walks with them drawn in. Before a foot lifts, the weight is carried over the two that stay down: step by step on bad ground and in a room, by the legs moving the hub across, and on open ground as one slow small circle of the slung body beneath the hub.
    - **(B) The careful walk only,** step by step, at under 1 km/h.
    - **(0) Keep it as it is.** The design stays silent.
 
@@ -268,11 +268,12 @@ He asked which non-human peoples look *"unrealistically clumsy or awkward rather
 
    **Recommended: (A).** Basis: it says what the jointed legs already allow, and the limbs stay *short*, as both alt texts say. Its cost: nothing published and no frame.
 3. **The mass.**
-   - **(A) The figure follows the frames.** Point 1's *"some 200 kg"* becomes roughly 600 to 1,000 kg.
+   - **(A) The figure follows the frames, as far as a doorway allows.** Point 1's *"some 200 kg"* becomes about 600 kg, the build of the terrace frame, which a doorway built for a human still admits.
    - **(B) The frames follow the figure.** 200 kg stands, and `ulessa.jpg`, `osune.jpg` and `chapters/s01e00c08.jpg` are re-made at a slighter build, with their alt texts on five pages.
+   - **(C) The figure follows the portraits.** About 1,000 kg, with a slung body a metre and more across, which does not pass such a doorway.
    - **(0) Keep both as they are.**
 
-   **Recommended: (A).** Basis: the frames are the ones he picked, and the number was never checked against them. Its cost: one proposed figure in the story bible. The prompts of record keep *"about the mass of a pony"*, since they are the text that made the filed frames. (B) re-makes three frames and moves the build toward the thin-legged trap.
+   **Recommended: (A).** Basis: it is the build of a frame he has already filed, the number was never checked against the frames, and it is the heaviest drawn build that meets the section's own derived line, a body *"of a size rooms and doors built for others admit"*. Its cost: one proposed figure in the story bible, and the two portraits' wider slung body standing as a named flaw of the pictures. The prompts of record keep *"about the mass of a pony"*, since they are the text that made the filed frames. (B) re-makes three frames and moves the build toward the thin-legged trap.
 
 **Not put as choices, and named in the section:** where only a picture is at fault (the neck drawn thicker than the legs; the frames disagreeing with each other on the size of the slung body and the length of the working limbs), and what was weighed and not offered (a fourth point of support, longer working limbs, a leg swung through the middle, two feet off the ground, a smaller animal, a narrower stance).
 
