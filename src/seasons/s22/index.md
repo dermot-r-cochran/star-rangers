@@ -28,6 +28,9 @@ permalink: /seasons/s22/
 <p class="page-intro">
   Episode 4 opens at work. The physician sits at her bench with the table by which the party climbs, the morning after its eldest came up by it and woke with a sore shoulder. She works out why, and cannot finish, and a carrier is told what happened in the carrier's own speech.
 </p>
+<p class="page-intro">
+  Episode 5 opens on a custom. In the dry season a carrier comes up the stair with clay from home and presses a piece of it on the ledge, where the party can watch. The physician presses what she owes, loses it in the fire, and presses that as well. The party's eldest comes down the wall to be handed her part.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (22 | threadForSeason).id }}/">{{ (22 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "22" %}

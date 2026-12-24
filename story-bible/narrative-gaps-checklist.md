@@ -285,6 +285,9 @@ against `src/seasons/` on 20 October 2026 and held.
   and ruled the same day (*"All as recommended"*) and published. Episode 4, S22E04C01
   *Here, Then*, was drafted on 24 December 2026 at his *"Start Episode 4"*
   (`intake-2026-12-24-s22e04.md`), ruled the same day (*"Approved"*) and published.
+  Episode 5, S22E05C01 *Pressed*, was drafted on 24 December 2026 at his
+  *"Start Episode 5"* (`intake-2026-12-24-s22e05.md`), ruled the same day
+  (*"All as recommended"*) and published.
   The season joins the tables above when its last chapter lands.
 
 ### Thread completion: the map of 27 November 2026
