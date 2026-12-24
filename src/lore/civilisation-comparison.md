@@ -202,6 +202,8 @@ Some of what the twenty-first century CE called *artificial intelligence* was of
 
 Nothing is owed for living, so someone who takes no trade owes nothing for it. A life goes to what the person chooses: a trade, study, a household, a custom kept, rest. None of them ranks below another. That has not made work a pastime nothing depends on. Skilled hands are among the things still finite and still budgeted, and a settlement short of a trade says so and is glad of whoever takes it up. The work is wanted, and nobody is made to do it.
 
+Nor do they rank one another by how they look. People in the present think well of health, friendship, creativity and fitness, and by *fitness* they mean being fit for the life a person wants to lead. A rigger's heavy shoulders are fit, and so is a dancer's lightness, a grandmother who walks her hill each morning, and somebody whose body was made or mended differently from most. Fitness is still earned by training and patience, and nobody is thought less of for caring about something else more. There is no one shape or face that everybody is supposed to have. Habitats and worlds are too far apart to agree on one, and few would see why they should try. People still notice a lovely face, and they enjoy dressing well. What they remember afterwards is whether someone was good company, and what they made.
+
 Money has no physical form in the present. There are no coins, no notes and nothing else of the kind, and nobody needs to carry a payment card or a bank account. What survival needs is provided without payment: food, water, shelter, warmth and care. Money exists only as entries in a ledger, kept for what is scarce or chosen beyond need, such as a supper out, a luxury, hull time or materials.
 
 ## Quieter Politics
