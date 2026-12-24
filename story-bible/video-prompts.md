@@ -5472,15 +5472,15 @@ Both carry a music bed (Music 0.86 and 0.71 on the tagger).
 
 The third run of the weekly task (Dermot, 8 December 2026, quoted under the first, above). Opus. It writes prompts and nothing more: nothing is generated, filed or embedded, and which clip runs, if any, is his pick, each in its own session.
 
-**What was read.** The chapters new since 17 December: Season 21, Episodes 2 to 4, 6 and 7 (Episode 5 has its clip, AG); Season 22, Episodes 1 to 3; and Season 23, Episode 1. Then the new pages *Lentane*, *Ossiri* and *The Navigation Standards Board*, and the clip notes added to `images.md`. The new glossary, Codex, Journal and character pages were skimmed by their openings only. Older pages were not read again.
+**What was read.** The chapters new since 17 December: Season 21, Episodes 2 to 4, 6 and 7 (Episode 5 has its clip, AG); Season 22, Episodes 1 to 3; and Season 23, Episode 1. Then the new pages *Lentane*, *Ossiri* and *The Navigation Standards Board*, and the clip notes added to `images.md`. The new glossary, Codex, Journal and character pages and the two thread pages were skimmed by their openings only. Older pages that changed this week, *Levrils* among them, were not read again.
 
 **No clip, and why.**
 
 - *The one who went up the line at dusk* (S21E07C01), a hundred and twenty metres in twenty-one seconds. It is the best motion of the week. No photograph of an Ossiri has passed (`images.md` § 145: eight takes, each finished as a monkey, a man or a foam model), and the people's page carries a drawn plate for that reason. A body that fails held still will fail moving.
 - *The eyes closed for twelve seconds* (S21E07C02). The same body, a wait longer than a take, and § 147 keeps it unpictured.
 - *The hand on the cord* (S21E04C01). A fall of half a second, already told by its still.
-- *The raising and the throw of the javelin* (S21E07). The chapter says that nobody saw what was done when it went, and a javelin rising is filed (*Winterbourne*, I).
-- *Late Salt's step* (S22E01C01): *There was one foot, and a wait, and then three.* A gait is a motion and this one is the people's own. But a Barsuni in travelling clothes failed thirty-one takes as a still (§ 150), as an elephant, a camel and a horse. It is worth asking again when a close still of one has passed.
+- *The raising and the throw of the javelin* (S21E07). A javelin rising is filed already (*Winterbourne*, I).
+- *The carriers' step* (S22E01C01 and S22E03C01): *There was one foot, and a wait, and then three.* A gait is a motion and this one is the people's own. But a Barsuni in travelling clothes failed thirty-one takes as a still (§ 150), as an elephant, a camel and a horse. It is worth asking again when a close still of one has passed.
 - *Stops* and *The Warm Room* otherwise. A visitor standing still for ten minutes, and rain on a door: a held stillness, and a thing a camera can film.
 - *The Reply* (S22E02C01). The vessel crossing is in its filed still.
 - Season 23, Episode 1. Grades, a table and a slate. The limb that watches the door is known by its not moving.
@@ -5501,7 +5501,7 @@ Devised 24 December 2026, weekly task; not run; awaits his pick.
 - **The people of the stand.** On that morning every one of them in sight took hold, four of them on the stems of the break. The frame is a part of the stand away from the break, and nobody is seen in it. **No caption or alt text may say that the stand is empty.**
 - **Their voices.** The sound of *take hold* is heard in the chapter. It is *not the party's to use*, and no clip makes one up.
 
-**The mount.** A reconstruction made at the story's present, which this file allows (*What a generator may make*), and the caption says so. The party had one long lens, at the shelter wall, and Nakagawa did not have it round to the stems in time.
+**The mount (guessed).** A camera with a long lens on the open rock, about as far off as the post was, 1,680 metres. No such camera is in the record, so the clip is a reconstruction made at the story's present, which this file allows (*What a generator may make*), and the caption says so. The party had one long lens, at the shelter wall, and Nakagawa did not have it round to the stems in time.
 
 **The motion.**
 
@@ -5511,7 +5511,7 @@ Devised 24 December 2026, weekly task; not run; awaits his pick.
 - **The swing.** A stem of this height takes about ten seconds to go over and come back (`species-design.md`, *Lentane*, points 5 and following, gives 10.5 to 13.5 with a person aboard). So a crown takes two or three seconds to lean, and only the first ones have time to come back. Nothing is speeded up, and a crown that whips to and fro is wrong.
 - **The control** is in the same frame: the crowns that the front has not yet reached stand still.
 
-**The start frame does not exist yet.** It is a crop of the filed picture's full-size take, the upper left five eighths of its width: crowns, stems and sky, with no ground, no poles and nothing of the break. A trial crop was looked at on 24 December. **At that size the crowns read as a row of brooms**, more than they do on the page, where that flaw was passed and named. A row of brooms waving would be comic. So the crop is edited first, at his pick, with `scripts/image-edit.js`:
+**The start frame does not exist yet.** It is a crop of the filed picture's full-size take (`work\lentane-r4\v3.jpg` in the picks folder of `images.md` § 145), the upper left five eighths of its width: crowns, stems and sky, with no ground, no poles and nothing of the break. A trial crop was looked at on 24 December. **At that size the crowns read as a row of brooms**, more than they do on the page, where that flaw was passed and named. A row of brooms waving would be comic. So the crop is edited first, at his pick, with `scripts/image-edit.js`:
 
 > Edit this photograph. Keep the camera, the framing, the sky, the light, the colours, every bare stem and the place, height and size of every crown exactly as they are. Change only the surface of the crowns. At present they look like brooms or brushes, made things, all alike. Make them living growth on very tall plants. Each crown keeps its outline, narrow where it leaves the stem and widening steadily upward to an open top, but it is built of many stiff, flat, narrow blades of unequal length and width, some split, some missing, overlapping in several layers, with depth and shadow between them, so that every rim is ragged and uneven and no two crowns are alike. The stem flares and divides into the blades gradually, with no knot, collar, ring or binding. The blades stand up stiffly and do not droop, curl or hang. Dark bronze-brown with a dull wine tint, a few of the older ones greyer. A real photograph through a long lens, all of it sharp, thin clear air, fine grain. No creature, no person, no bird, no lettering. No brooms, brushes, baskets, shuttlecocks, palms, pines, papyrus, bamboo or grass.
 
@@ -5525,7 +5525,7 @@ Devised 24 December 2026, weekly task; not run; awaits his pick.
 
 The shared negative follows whole.
 
-**Heard.** A low, steady, open wind that rises a little as the front passes, and a dry stiff rustle, far off. No voice of any kind. Grok's tracks often carry a music bed, so expect to replace this one with made air, kept low: Dermot heard the first track of AG as *"rushing wind"* and had it softened.
+**Heard.** The camera's own low, steady, open wind, level from the first frame to the last, and nothing from the stand. Its sound would take about five seconds to cross the rock (S21E06C01), and the squall itself has not reached the camera. No voice of any kind. Grok's tracks often carry a music bed, so expect to replace this one with made air, kept low: Dermot heard the first track of AG as *"rushing wind"* and had it softened.
 
 **Judging a take.** Four frames cannot judge an order. Read every frame from 1.5 s to 9 s, and mark for five crowns across the picture the frame in which each first moves. The five must come in order from left to right, spread over about four to seven seconds. It fails if:
 
@@ -5536,7 +5536,7 @@ The shared negative follows whole.
 - it reads as brooms or brushes being waved, or as wheat, reeds or palms in a breeze;
 - anything on a stem can be taken for a body, or a bird, dust, rain or cloud appears;
 - the light changes, the camera moves or any lettering appears;
-- by ear, there is a voice, a cry or music.
+- by ear, there is a voice, a cry or music, or the wind swells in step with the front.
 
 Two takes at most. If the order is right and only the blades flutter, that is a fault to put before him and not a reason for a third.
 
