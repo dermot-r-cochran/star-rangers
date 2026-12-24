@@ -9126,3 +9126,71 @@ Then the lapels taken off:
 > What the picture is about: an old rule with nothing written beside it until tonight; and a small broken thing that asked the question. Quiet, awake, patient, warm.
 >
 > True muted colour, natural exposure for one lamp, real clay, real grain. No person, no hand, no legible word anywhere, no letters or numbers in focus, no screen, no glow from the leaf, no book, no candle, no flame, no desk lamp with an arm, no cup, no computer. Not an antique, not a museum, not a study of our own time. Never a render or a painting.
+
+## 24 December 2026 — Season 22, Episode 7, the finale (Opus) — BOTH PICKED
+
+Dermot, 24 December 2026, verbatim *"Yes, all three"*. Filed as `src/images/chapters/s22e07c01.jpg` and `s22e07c02.jpg` (1600 px, finish strength 1, tagged `generated`). Scenes, verdicts and alts: `images.md`, section 157. Generator: Gemini, 2K, 16:9, through `scripts/image-edit.js`, with a drawn relief of the two halves cut along one edge.
+
+**1. The part picked up** (take 1 of 2, then edits):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, in the clear, soft, low light of a dry morning on a high mountain ledge. Close work, unposed.
+>
+> On bare, rough, dry, brown-grey rock a small flat piece of pale fired clay stands upright on its long edge, about thirteen centimetres long, nine high and two thick, its marked face toward us, its right-hand end a raw broken edge. From the right, one gloved hand is lifting its other half, of the same size and the same clay, whose left-hand end is the matching broken edge, so that the two rough edges face one another across a gap of a few centimetres, and anyone can see that they were once one piece. The first attached image shows the two halves exactly: the standing piece is the left one, the piece in the hand is the right one; copy the marks on each exactly in shape, number and place, as shallow dents in real clay, and add no other mark.
+>
+> The hand wears a thin, close, dark grey glove; we see only the hand and a forearm in the plain, thin, dark blue sleeve of a rain shell, with no zip, tab or button. The hand is an old, sure, gentle hand by the way it holds the thing: by its edges, with the fingertips.
+>
+> Behind, out of focus, three more pieces of the same clay stand in a spaced row along the rock, and beyond them is the lower corner of a small rounded pale grey room on short feet, as in the second image, and then bright thin cloud and a far cliff in sun. The stone is dry. There is no rain.
+>
+> What the picture is about: two edges that fit, and somebody deciding what to do with a thing that a stranger has just held. Quiet, exact, tender.
+>
+> True muted colour, natural exposure, focus on the two broken edges, real clay, real grain. No face, no other person, no animal, no plant, no legible writing, no string, no jewellery. Never a render or a painting.
+
+Then the held half given its true marks and edge (take 2 of 3):
+
+> Edit the first image, a photograph. Keep the hand, the sleeve, the rock, the light, the room, the cliff and the standing piece of clay at the front left exactly as they are. Change only these things:
+> 1. The piece of clay held in the hand becomes the matching other half of the standing piece. The second image shows the two halves side by side exactly as they are: left, the standing one; right, the one in the hand. The held half has the same clay and size; its left end is a rough broken edge that mirrors the standing piece's broken right end; and its marks are, exactly, in the upper line: an open ring, a little stair of four short rising strokes, a gap, a closed ring with one short stroke at each side, and an upright stroke crossed by two bars; in the lower line: a round pit, then five upright strokes and four upright strokes. The hand holds it only by its top and right edges with the fingertips, so that every mark can be seen. Hold it a few centimetres further from the standing piece, just clear of the rock.
+> 2. The three pieces standing out of focus behind are turned so far and are so blurred that no marks can be made out on them.
+> 3. The glove is whole, covering every finger.
+> It stays a real photograph with grain.
+
+Then the moss taken off (take 2 of 2):
+
+> Edit this photograph. Keep everything exactly as it is, including both front pieces of clay, every mark on them and their rough broken facing edges, the hand and the light. Change only two things: remove the small patch of green moss at the right-hand foot of the steps, leaving bare rock; and on the three out-of-focus pieces of clay behind, leave plain blurred clay with no marks visible. It stays a real photograph with grain.
+
+Then the room made heavy (one take):
+
+> Edit the first image, a photograph. Keep the pieces of clay, every mark on them, their broken edges, the gloved hand, the sleeve, the rock, the cliff and the light exactly as they are. Change only the out-of-focus grey room behind, of which we see the lower part.
+>
+> The room is a heavy pressure vessel of many tonnes: long and low, twice as long as it is high, four metres long and two metres high, with thick walls, a massive deep door frame and tight rounded corners. It stands very close to the ground on eight short, very stout feet, four along the side we see, each spreading at the bottom into a broad thick round pad like the foot of a crane, lying flat on top of the bare rock; between the pads the underside clears the rock by only a hand. The pads rest on the rock: no bolts, no cables, no holes. It has the weight of a boulder or a bank vault; no wind could shift it. One pale grey matte material, worn smooth, streaked by years of rain.
+>
+> It stays out of focus and in the same place, with its two solid steps. A real photograph with grain. No moss, no lettering.
+
+**2. The room in the rains** (take 2 of 2, then edits):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, in steady warm rain by day inside cloud. Nobody is in the picture.
+>
+> The same small rounded pale grey pressure room as in the first image, on the same high ledge, seen from about eight metres away at a standing person's eye height, a little more from the front, so that its low, wide, plain door with two shallow steps is in the middle of the picture. The door is shut. Rain runs down it and over the steps. No panel leans on the building now.
+>
+> On the wet stone beside the lower step, side by side, stand two loads that were not there before: two squarish bundles about the size of a large rucksack, each on a light frame, covered in heavy grey-green waxed cloth and tied with plain cord, as in the second image, set down neatly by somebody who has carried them a very long way. Water runs off their covers. Nothing else shows that anybody has come.
+>
+> To the left of the steps, along the way that people walk, four small flat pieces of pale clay, each about the size of a hand, stand on edge in a spaced row on the bare rock, wet, with rain running down their faces; they are small in the picture and their marks cannot be made out.
+>
+> Beyond the ledge there is only moving cloud and rain. The rock is dark and streaming.
+>
+> What the picture is about: somebody tired has gone in out of the weather and shut the door, and nobody is making anything of it. Ordinary, sheltered, kind.
+>
+> True muted colour, natural exposure for a wet grey day, deep focus from the clay to the door, real rain, real grain, a drop or two on the lens. No person, no animal, no footprints, no plant, no lamp, no window, no glow, no lettering. Not a rucksack with straps and zips, not a suitcase, not a crate. Never a render or a painting.
+
+Then the moss taken off (take 1 of 2):
+
+> Edit this photograph. Keep everything exactly as it is, including the two tied green cloth bundles, the room, the door, the steps, the rain and the four pieces of clay. Change only one thing: remove every patch of green moss, at the far left and the far right, leaving bare wet brown rock. It stays a real photograph with grain.
+
+Then the room made heavy (take 1 of 3):
+
+> Edit the first image, a photograph. Keep the ledge, the cliffs, the rain, the cloud, the light, the camera, the four small pieces of clay standing in a row at the left, and the two tied green cloth bundles exactly as they are. Replace only the grey room and its steps.
+>
+> The room is a heavy pressure vessel of many tonnes: long and low, twice as long as it is high, four metres long and two metres high, with thick walls, a massive deep door frame and tight rounded corners. It stands very close to the ground on eight short, very stout feet, four along the side we see, each spreading at the bottom into a broad thick round pad like the foot of a crane, lying flat on top of the bare rock; between the pads the underside clears the rock by only a hand. The pads rest on the rock: no bolts, no cables, no holes. It has the weight of a boulder or a bank vault; no wind could shift it. One pale grey matte material, worn smooth, streaked by years of rain.
+>
+> It takes up the same place in the picture but is wider and lower. Its shut door, plain, wide and low, about a metre and a half across, is in the long side facing us, a little right of the middle, with two shallow, solid steps below it. The two bundles stand beside the lower step.
+>
+> A real photograph with grain, in steady rain. No person, no moss, no window, no lamp, no lettering. Never a toy, a plastic tub, a caravan, a camper, an appliance or a render.

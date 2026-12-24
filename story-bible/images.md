@@ -18003,3 +18003,19 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **Changed before he saw them:** a sleeveless coat's lapels, which present-day dress does not have, were taken off by an edit; the writing in the second was softened by script so that it cannot be read.
 
 **What went wrong, and the lesson.** The prompt called the page a *leaf*, as the chapter does, and one take drew a leaf from a tree. Say *sheet* or *page* in a prompt.
+
+### 157. Two chapter illustrations — Season 22, Episode 7, the finale (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"Start the pictures"*. Shown the first pair, he answered *"Use both"*, and then, of the room in the rain: *"That box still looks like it might blow away"*. The room was redrawn in both. Asked whether to publish both, and to give Episode 3's room the same feet, he answered *"Yes, all three"* (`origin: accepted`). Prompts as run: `image-prompts.md`, 24 December 2026.
+
+- **`s22e07c01.jpg`**, at the head of *Counted from the Path* — *Sabine picked it up in her glove. She looked at it for a little longer than its six marks needed.*
+  - **It is the end of the chapter, after the visitor has gone.** It is not the trying of the edges: that was done in the visitor's fork, and no glove held a half to its piece.
+  - **Canon the picture asserts:** the marks on both halves, from the ruled table, and that the broken ends match, drawn from one edge.
+  - **Alt, as filed:** *A hand in a thin grey glove and a dark blue sleeve lifts a small flat piece of pale clay beside another of the same size, which stands on edge on bare brown rock. Their rough broken ends face each other across a small gap. Both bear the same marks: an open ring, a stair of short strokes, a closed ring, an upright stroke crossed by two bars, a round pit and nine strokes. Behind them, out of focus, three more pieces stand in a row in front of a grey building on broad round feet, with cloud and a sunlit cliff beyond.*
+- **`s22e07c02.jpg`**, at the head of *The Rains* — *Two frames, on the stone by the lower step. Not ours.*
+  - **Alt, as filed:** *In steady rain, a long, low, heavy grey building with rounded corners stands on broad round feet on a wet rock ledge under dark cliffs. Its wide door is shut, with two steps below it. Two loads in tied green cloth have been set down beside the lower step. To the left, four small flat pieces of pale clay stand on edge in a row, with water around them. Beyond the ledge there is only cloud. Nobody is in sight.*
+- **The warm room, corrected for every later picture.** Four metres by three by two, on eight feet (Episode 1). Long, low and heavy, on stout feet that spread into broad round pads lying **on** the rock. Never bolted, tied or let in: *"The party let nothing into this world's rock"* (S22E03C01). The pads themselves are `origin: extension`, accepted with the picture.
+- **Guessed:** the pads; the covers' colour and cord.
+- **Flaws passed, named.** The frames are hidden under their covers, so the loads read as bundles. The door is in a longer side here than in Episode 3's picture (§ 151 to 153). The three pieces behind the first show no marks, being out of focus.
+
+**What went wrong, and the lesson.** The room was first drawn from an earlier picture and not from its dimensions, and it came out too short and tall, on thin legs. **Give a built thing the record's own measurements, and ask what holds it down.** Loads drawn on visible frames came back as stretchers on timber poles.
