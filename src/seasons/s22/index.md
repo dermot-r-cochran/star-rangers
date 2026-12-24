@@ -22,6 +22,9 @@ permalink: /seasons/s22/
 <p class="page-intro">
   Episode 2 opens on a document. The Oversight Council's reply arrives by light, four years old, to a question the party sent nine years ago. The master of the vessel and the keeper read it differently, and the keeper enters it at its grade.
 </p>
+<p class="page-intro">
+  Episode 3 opens on a place. A room has stood on the terrace for nine years, built for carriers who come down off the plains, and no carrier has ever gone in. One comes as far as its door, and the physician who built it asks how a thing is given to a stranger here.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (22 | threadForSeason).id }}/">{{ (22 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "22" %}
