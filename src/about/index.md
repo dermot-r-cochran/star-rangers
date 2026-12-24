@@ -55,6 +55,19 @@ eleventyComputed:
   the deployment path are in the repository's README and technical README.
 </p>
 
+{% if counter.enabled -%}
+<h2 id="what-this-site-counts">What this site counts</h2>
+<p>
+  This site counts how often each page is read, so that the author can see which chapters find
+  readers. The counting is done by <a href="https://www.goatcounter.com/">GoatCounter</a>, a small
+  independent service. It sets no cookies and does not store your IP address. It keeps totals for
+  each page, along with the country, language, browser, operating system and screen size of visits
+  and the site a reader came from. To avoid counting one visit twice it holds your address and
+  browser details in memory for up to eight hours, and does not write them to disk. Its own
+  <a href="https://www.goatcounter.com/help/privacy">privacy page</a> has the details.
+</p>
+
+{% endif -%}
 <h2 id="how-this-site-is-written">How this site is written</h2>
 <p>
   All characters and story ideas are original to the author, who works as the story's

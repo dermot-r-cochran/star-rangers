@@ -1,0 +1,6 @@
+{#- The optional page counter: src/_data/counter.js says when it is on. The
+    About page's "What this site counts" shows under the same condition, so
+    the site never counts without saying so. -#}
+{%- if counter.enabled %}
+  <script data-goatcounter="{{ counter.endpoint }}" async src="{{ counter.script }}" crossorigin="anonymous" integrity="{{ counter.integrity }}"></script>
+{%- endif %}

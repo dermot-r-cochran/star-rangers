@@ -68,6 +68,9 @@ jobs:
         env:
           SITE_PATH_PREFIX: ${{ vars.SITE_PATH_PREFIX || '/' }}
           SITE_DOMAIN: ${{ vars.SITE_DOMAIN || 'fianilchruinne.com' }}
+          # The page counter's account name; unset means no counter
+          # (src/_data/counter.js).
+          GOATCOUNTER_CODE: ${{ vars.GOATCOUNTER_CODE }}
 
       # IndexNow, step one of two (scripts/indexnow.js): compare this build's
       # sitemap pages with the manifest the live site is serving from the last
