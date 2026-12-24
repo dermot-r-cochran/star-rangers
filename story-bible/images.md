@@ -17878,3 +17878,18 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 | 4 | working limbs folded over the bands | a horse's collar, or an ear |
 
 **What the next attempt must change.** A single smooth limb held away from the body reads as a trunk or a neck, whatever its end. So show a part of the body close, with both pads at work on one object, as section 3.3's *sign of mind* gives, and never the whole body from the side. The ruled body is not in question: the frame of § 146 stands.
+
+### 151. Chapter illustration — Season 22, Episode 2, *The Reply* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"Start the picture"*, to *"Start the picture for The Reply?"* Shown two candidates with a recommendation, he chose, verbatim, *"Use A"* (`origin: accepted`). Not taken: **B**, two pairs of hands and the private letter being lent. Prompts as run: `image-prompts.md`, 24 December 2026. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s22e02-reply-picture\`.
+
+- **`s22e02c01.jpg`** — *The vessel had taken it in during the night, off the relay's lamp, and sent it down before he woke.*
+  S22E02C01, *The Reply*. The camp on the plains in the hour the letter came in.
+  - **Why this moment.** The letter arrives with nobody awake to meet it, which is the chapter's distance in one frame. It is also the reader's first sight of the plains.
+  - **Canon the picture asserts:** the camp on bare ground above a basin filled with cloud; soft shelters and one rigid cylinder, all on feet, nothing dug or fixed; the vessel in orbit; nobody outside.
+  - **Guessed:** the shelters' rounded shape and their number, the ground, the vessel's brightness.
+  - **Alt, as filed:** *Before dawn on a bare stony plain, six low rounded shelters of pale cloth and one plain cylinder stand on small feet, clear of the ground. One shelter is faintly bright from inside. Beyond them a cliff edge curves round a vast basin filled to the horizon with cloud. In the dark sky one bright point has drawn a short thin line among the stars.*
+- **Flaws passed, named.** The rim looks nearer than two kilometres. The chapter calls the shelter they live in *long*, and all six here are round. A later picture of the camp shows one long one.
+- **Changed by hand:** the generator drew Orion and a small bright cloud in the sky of a world round another star. Those stars were painted out before he saw it. **A night sky away from Sol is checked for Earth's constellations.**
+
+**What failed.** *Ondreva and Juna at the table* (four takes): to show no face for him, the frame cut him off at the collar, and a headless man standing over a seated woman reads as an interrogation. A later attempt puts both on one level, or shows only the sheet and hands. *The private letter* (four takes, then four edits): typed sheets, a ruled ledger, buttoned cuffs and a poled canvas tent, all of our own century. The edits took out all but the shirt cuffs, and left the pages blank, where the chapter's file is written in.

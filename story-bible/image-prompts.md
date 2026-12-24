@@ -8948,3 +8948,15 @@ Dermot picked **A** on 23 December 2026, verbatim *"Use A"*; it is filed as `src
 **3. The visitor's hands and mask** (take 1 of 2), on a crop of 480 × 270 pixels enlarged four times; only the figure was set back in:
 
 > Edit this enlarged detail of a photograph. Change only two things on the small standing person. One: both hands are covered by close dark-blue gloves, the same blue as the rain shell; no bare skin. Two: a close-fitting pale grey breathing mask covers the nose and mouth from the cheekbones to under the jaw, plainly visible inside the hood. Everything else stays exactly as it is: the person's place, size, stance, clothes and pack, the stair, the rock, the falling water, the rain, the cloud, the softness and grain of the enlargement, the framing. Add nothing.
+
+## 24 December 2026 — Season 22, Episode 2, *The Reply* (Opus) — A PICKED
+
+Dermot picked **A** on 24 December 2026, verbatim *"Use A"*; it is filed as `src/images/chapters/s22e02c01.jpg` (1600 px, finish strength 1, tagged `generated`). Scene, verdicts and alt: `images.md`, section 151. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, from words alone, through `scripts/image-edit.js` (four takes; run 1, take 2). The stars of Orion and one bright cloud were then painted out with a short script.
+
+> Documentary photograph taken inside the world by a far-future camera on the ground, available light, a long exposure, 16:9. The hour before dawn on a high, cold, dry, wide-open plain on another world. A small survey camp of six low, rounded, soft shelters of pale woven cloth, well kept and plain, stands on bare stony ground. Each shelter stands clear of the ground on small round feet, so that a hand's breadth of dark air shows under every one: nothing is pegged, roped, dug in or fixed. One of them alone is very faintly bright from inside, evenly, through its cloth. Beside them lies one plain rigid cylinder about as long as three people lying down, on the same small feet. Nobody is outside.
+>
+> Beyond the camp, two kilometres off, the plain ends at a long clean rim. Past the rim a floor of cloud fills an immense basin to the horizon, dim and level, far below. Along the horizon there is a thin band of clear cold yellow-white light.
+>
+> Above, a vast, clear, dark sky, with stars that are those of no known sky. High up, one steady point of light, a little brighter than the stars, has drawn one short fine line in the exposure as it crosses: a vessel in orbit. It is small and quiet, and it is what the picture turns on.
+>
+> Quiet, spacious, exact; a place where a letter four years old has just arrived and nobody has woken. Natural colour, true night exposure with detail in the ground, deep focus, real lens rendering, sensor grain. No people, no vehicles, no antenna dishes, no masts, no flags, no solar panels, no footpaths, no fire, no lanterns, no plants, no mountains, no moon, no Milky Way arch, no aurora, no planet in the sky, no second light, no lettering. Not a desert music festival, not yurts, not camping tents of our own century, not a Mars base. Never a render, a painting or an illustration.
