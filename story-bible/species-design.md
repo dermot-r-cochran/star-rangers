@@ -1631,7 +1631,7 @@ render, CGI, cartoon, toy, concept art.*
 - **One figure fails: the mass.** *"some 200 kg"* does not fit *"thick"* legs under a hub at 2.2 m. The filed frames draw three to five times that. No published sentence gives a mass.
 - **Three choices** follow, at the end. *Keep it as it is* is one answer to each. The recommended answers add sentences to the story bible only: no published sentence, no portrait and no shared frame changes.
 
-Every figure is marked the record's or assumed, in the table below. The formulas are gathered at the end for an Opus check.
+Every figure is marked the record's or assumed, in the table below. The formulas are gathered at the end.
 
 #### What is the record's, and what is assumed
 
@@ -1751,7 +1751,7 @@ Each is his. In each, (0) keeps things as they are.
 - **The same animal smaller, to fit 200 kg.** The hub would stand at about 1.3 to 1.5 m, below *"above a standing human's head"*.
 - **A narrower stance when standing.** The chapter has the three *"stood wide"*.
 
-#### Figures (worked on Fable, 24 December 2026; an Opus check is owed)
+#### Figures (worked on Fable, checked on Opus, 24 December 2026: all hold, none changed)
 
 Lengths are in metres. In each pair of loads, the first is for Ilenne and the second for a station.
 

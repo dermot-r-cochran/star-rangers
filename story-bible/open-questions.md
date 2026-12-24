@@ -278,7 +278,7 @@ He ruled on 24 December 2026, verbatim *"Yes (b) as recommended"* (`origin: acce
 
 **Owed after he picks, and Opus's:** the canonical glossary row, the list of uses by voice, the sweep, and a fluent check of the Irish form.
 
-## The Mnemari body, checked for clumsiness: three small choices — `species-design.md` (*Mnemari — a body from Ilenne*, *Clumsy, or only strange: three checks of the body*), 24 December 2026 — REVIEWED by Fable at his *"Yes, add the Mnemari review"* (23 December 2026); OPEN, his; an Opus check of the figures is owed
+## The Mnemari body, checked for clumsiness: three small choices — `species-design.md` (*Mnemari — a body from Ilenne*, *Clumsy, or only strange: three checks of the body*), 24 December 2026 — REVIEWED by Fable at his *"Yes, add the Mnemari review"* (23 December 2026); OPEN, his; the figures were checked on Opus the same day and hold
 
 He asked which non-human peoples look *"unrealistically clumsy or awkward rather than simply odd, weird or different"* (`origin: his`), and on 23 December 2026 said *"Yes, add the Mnemari review"* (`origin: accepted`), both as the working folder's `TODO.md` records them; what else he was offered that day is not in this repository and is not restated. The three questions are Opus's reading and not his ruling. The answers are worked inside his settled choices (`origin: extension`): the tripod (*"A"*), the head on a long neck (*"H2"*), the slung body (*"Merge the two kinds please"*), the jointed neck carried folded (*"Head pick A"*), and the hub and slung body in every frame. Story bible only. Nothing is written to `src/`, no prompt is written, and no picture or model is made. A people's designed body is his (`CLAUDE.md`, *Never without Dermot*), so nothing here is settled by recommendation.
 
@@ -314,7 +314,7 @@ He asked which non-human peoples look *"unrealistically clumsy or awkward rather
 
 **Noted, not a decision.** `civilian-dress.md`, *Mnemari, for contrast*, still describes the superseded body of 19 October 2026, *a level-backed six-limbed walker*. It is a stale story-bible line, and correcting it is mechanical work for a separate change.
 
-**Owed, and not decisions.** An Opus check of the section's *Figures*. On his answers, the sentences written into points 1 and 5 in place, with a note quoting him, and the figure in point 1 changed. Nothing is re-made on the recommended answers.
+**Owed, and not decisions.** On his answers, the sentences written into points 1 and 5 in place, with a note quoting him, and the figure in point 1 changed. Nothing is re-made on the recommended answers.
 
 ## The Ilveth body: which outline — `species-design.md` (*Ilveth — the outline of the body, as options*), 24 December 2026 — DESIGNED by Fable at his *"Yes - option 1 as recommended"* (23 December 2026); RULED 24 December 2026, *"All as recommended"*: A, the arch; one clause in `ilveth.md` left open
 
