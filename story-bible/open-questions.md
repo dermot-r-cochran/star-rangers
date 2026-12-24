@@ -243,13 +243,15 @@ reading*.
 
 ---
 
-## S22E07, *Counted from the Path* — `intake-2026-12-24-s22e07.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 7"*; HELD for his reading; seven choices open
+## S22E07, *Counted from the Path* — `intake-2026-12-24-s22e07.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 7"*; RULED the same day, all as recommended (`origin: accepted`)
 
 The season finale of Season 22, *A Half Abroad*, in two chapters, drafted on his word of 24 December 2026, verbatim *"Start Episode 7"* (`origin: his`). The treatment's fourteen choices, the designs' choices and the choices of Episodes 1 to 6 are `origin: accepted`. Everything else in the two chapters is `origin: extension`. Each choice below is `origin: recommendation`, and none is ruled. The pull request is held, because a merge publishes and closes the season.
 
 **In brief.** S22E07C01, *Counted from the Path*: three viewpoints (Juna Varrow, Late Salt, Katrin Almeric), about 4,570 words. Late in the dry season of 4276 Late Salt brings a neighbour up the stair, who is no carrier, is cold, and counts every tread. The neighbour counts the party's four pieces aloud from the path, calls the row short, asks for the part that is abroad and fits it, tries the three parts from the shelf and says that they would fit, says one sentence of their own in the first wording, asks where else the fire and the stair have failed, and asks nothing more. The physician is left holding a reason nobody asked for. S22E07C02, *The Rains*: two viewpoints (Sabine Greenward, Juna Varrow), about 2,690 words. The log now ends *"Fourteen years on the ground. Four incidents."* Sabine climbs by the table with one line in its margin, four hours a hundred metres under the rim, with no cause entered. Late Salt asks where and how long, and starts for home. Clean Ash comes down slowly, is told what a worn carrier has always been told, and goes into the warm room. The keeper enters it.
 
-**The choices as put, (a) recommended in each:**
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the seven, verbatim *"All as recommended"*, to *"Publish the finale with all seven recommendations?"* He was shown the visitor on the stair, the count, Katrin in the middle of an answer and the season's last lines, with links to both chapters, and the seven choices in short with their alternatives. He was told that the three ages had been corrected.
+
+**The choices as put, (a) taken in each:**
 
 1. **Who comes up from the floor, and why:** (a) Late Salt's neighbour, whose row faces Late Salt's, unnamed, short-tempered and unimpressed, who means to fire above the lower terraces and wants the one piece with dots; (b) a stranger to Late Salt, with no reason given; (c) a gatherer whom the stair's failure touches.
 2. **The first form, and in whose mouth:** (a) the neighbour says one, of the shore, and the party says none; (b) Sabine also says that the second firing held; (c) no first form in the season.
@@ -261,7 +263,7 @@ The season finale of Season 22, *A Half Abroad*, in two chapters, drafted on his
 
 **Said in the intake and not a choice.** Nine things in the row or the designs cannot be met as written, and the nearest reading is given for each. The chief ones: the design's *"nothing but a half"* was written before the half went into Sabine's jacket, so the neighbour comes up with no load and asks for it; Late Salt's first sight of the row is given with its day in Late Salt's own block, since the way in is a stranger on the path; and a second night at the fourth stop is no clean number by the star. Ten things the season leaves open are listed, and none is planted for a second season. What is owed after a season ends is listed and not done.
 
-**For Opus.** The year against the held ages and the log's *fourteen years* (the intake, *Clashes*, point 1, with a cheap repair); every row of *Sums*; where the two stairs meet the ledge; the tables in `narrative-gaps-checklist.md`, after he rules. **No image or prompt** is made.
+**For Opus: read the same day** (the intake, *Opus review*); the three ages were corrected for 4276. **Owed, and not decisions:** two chapter images, the season's row in the tables of `narrative-gaps-checklist.md`, and a read of the whole season as one story.
 
 ## S22E06, *On File* — `intake-2026-12-24-s22e06.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 6"*; RULED the same day, all as recommended (`origin: accepted`)
 

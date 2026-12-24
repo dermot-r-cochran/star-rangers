@@ -293,9 +293,9 @@ against `src/seasons/` on 20 October 2026 and held.
   (*"All as recommended"*) and published.
   Episode 7, the finale, S22E07C01 *Counted from the Path* and S22E07C02
   *The Rains*, was drafted on 24 December 2026 at his *"Start Episode 7"*
-  (`intake-2026-12-24-s22e07.md`) and is held for his reading, with seven
-  choices open. The tables are left for Opus to complete after he rules.
-  The season joins the tables above when its last chapter lands.
+  (`intake-2026-12-24-s22e07.md`) ruled the same day (*"All as
+  recommended"*) and published. **The season is complete.** Its rows in the
+  tables above are owed (Opus).
 
 ### Thread completion: the map of 27 November 2026
 
