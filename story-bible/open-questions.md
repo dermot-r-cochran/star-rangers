@@ -243,6 +243,25 @@ reading*.
 
 ---
 
+## S22E06, *On File* — `intake-2026-12-24-s22e06.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 6"*; HELD for his reading, six choices open
+
+The sixth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 6"* (`origin: his`). The treatment's fourteen choices, the designs' choices and the choices of Episodes 1 to 5 are `origin: accepted`. Everything else in the chapter is `origin: extension`. Each choice below is `origin: recommendation`, and none is ruled. The pull request is held, because a merge publishes.
+
+**In brief.** One chapter, two viewpoints (Juna Varrow, Sabine Greenward), about 4,770 words of prose, one night and its morning in the camp's long shelter. Sabine's part of the table's piece lies on the keeper's table. The keeper has been through the party's file, which gave the row its four and no more, and now reads the record that came with the vessel: the table's earlier sheets, then cold sleep, six arks carried as lost, a signal held as noise and two classes of beings withdrawn, each still standing beside its correction. Tried against the half, and then said aloud in the Soft Water's speech, each can begin only with *Given*. She finds the ice entered as taken and draws no line to the party's rule. She finds the rule of two treatments with nothing beside it, its history held at home. At first light Sabine wakes with nothing to report, will not say that the long life has kept her, and says that it is tried, not failed and not finished. The keeper enters that beside the rule. No lore, glossary or character page is written, and no image or prompt is made.
+
+**The choices as put, (a) recommended in each:**
+
+1. **Whose day the camp keeps** (his body clocks idea, which he placed in this episode): (a) both: the work goes by the star and sleep by the sleeper, every body keeps a day near twenty-four hours, and nobody has tried the longer day because the carried record says light moves a body's day an hour or so and no further; (b) the shelters keep the wheel's day by lamp and the camp sleeps as one; (c) the party lives by the twenty-seven-hour day with help, which wants a design note; (d) left out again.
+2. **Which corrections are on the page:** (a) four that the published record already holds, with no person named, and the later centuries as single words; (b) cold sleep and the arks only; (c) one more from the long middle, designed with him.
+3. **The ice, and the party's first rule:** (a) the keeper reads the entry, finds it is no failure, remembers the rule and draws no line between them; (b) the entry alone, with the rule not mentioned; (c) she draws the line, or tells Sabine.
+4. **How the eldest says it, and where it is entered:** (a) in the party's own speech, for herself alone, entered in the margin beside the rule and graded *sole*, with nothing said to a carrier; (b) built in the Soft Water's speech for the ledge; (c) said for everyone treated.
+5. **Whether Late Salt sees the row in this episode:** (a) no: due the next day or the day after, with Katrin and a pilot at the ledge and nobody with the speech; (b) reported on the set at first light; (c) Sabine stays down to meet Late Salt.
+6. **The ending, and seven lines that come nearest to pointing:** (a) keep the ending (a lamp put out, the leaf left open, a walk to the rim) and all the lines; (b) end on the margin; (c) cut *"how much was left below"*; (d) cut *"about two words in two speeches"*.
+
+**Said in the intake and not a choice.** Eight things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: the ruled timeline dates nothing between 2838 and 4000, so every correction quoted is from 2832 or earlier; a row is its keeper's own, so the physician asks and the keeper only reports; no first form has been said at the terrace, so the eldest refuses it in her own speech; and the ninety years of the crossing are not gone into. The three parts stay on the shelf for Episode 7, and the log's last line has not been heard since Episode 4.
+
+**For Opus:** the body's day and *an hour or so*; the hours from the rim; the thirty-two days; *more than a cubic kilometre*; and Juna's stays at the ledge in Episode 5, which come to twenty-two days or more if she never climbed between.
+
 ## Thinking time and AUC when survival is free — `design-2026-12-24-auc-post-scarcity.md`, 24 December 2026 — DESIGNED by Fable at his *"AI usage limits and AUC in a post-scarcity society"*; RULED the same day, all as recommended
 
 His words, 24 December 2026, verbatim (`origin: his`): *"AI usage limits and AUC in a post-scarcity society"*, then *"Yes, after Episode 5"*, and the same day *"My story is more about social history, exploration or discovery."* The design is `origin: extension` of the AUC pages, *Enough, and Nothing Wasted* and the two compute pages. Story bible only. Nothing is written to `src/`. Not yet reviewed on Opus.
