@@ -2,7 +2,7 @@
 
 Open questions raised here are indexed in `open-questions.md`, in the section *Seven character seeds*.
 
-**What this is.** One more of the character seeds recorded on 8 December 2026 gets a character page. She is the sixth of that set of seven with one, after Edda Fernhaugh, Calla Brede, Vesna Vantry, Teo Quaye and Noor Ashby; Gully is the one left. One page under `src/`, no lore page, no chapter, no image, no `canon_facts`, and no edit to any existing page under `src/`. Drafted by Fable. The figures and the physics are for Opus to check (`CLAUDE.md`, *Which model does which work*), and that check has not been made.
+**What this is.** One more of the character seeds recorded on 8 December 2026 gets a character page. She is the sixth of that set of seven with one, after Edda Fernhaugh, Calla Brede, Vesna Vantry, Teo Quaye and Noor Ashby; Gully is the one left. One page under `src/`, no lore page, no chapter, no image, no `canon_facts`, and no edit to any existing page under `src/`. Drafted by Fable. The figures and the physics are for Opus to check (`CLAUDE.md`, *Which model does which work*), and that check was made on 24 December 2026: every figure below holds and none was changed.
 
 ## His direction
 
@@ -184,7 +184,7 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 
 **No name of any kind is coined.** *Brígh* is an Irish given name with its fada, as the seed gives it. No Union Irish form, glossary entry, craft, crew member or office is named, so no ruling in `language-design.md` is engaged. The page does not say that she is of the Celtic Union.
 
-## Figures, for Opus to check
+## Figures, checked on Opus 24 December 2026
 
 1. **Her years.** 2826 − 2797 = 29. A sketch that fits the ladder, of which only the first and last lines are on the page: born 2797; a Novice at eighteen in 2815; Cadet standing in 2816; her first outing in 2817, at nineteen or twenty; a Deputy in 2818; a Field Officer by 2821, at twenty-four; a Field Officer in 2826, at twenty-nine. The record fixes no length for any rung.
 2. **The voyages.** Four of about a year each between 2818 and 2826 fit, for example leaving in 2819, 2821, the winter of 2822 to 2823, and the autumn of 2825. The third would then be in the trailing swarm through the spring and summer of 2823, which is where the page puts the setting. The record does not place her between voyages.
@@ -215,7 +215,6 @@ None of these is a dilemma. Each stands as drafted unless he says otherwise.
 
 - **A portrait.** No image was generated and no prompt was written, since image prompts are Opus's. Until one is filed the page is pending under the rule that every page carries an image. She is twenty-nine in 2826, so the rule that a child is pictured grown does not arise.
 - **A sheet in `starship-design.md`** for a Callisto survey craft, before any picture of one: a turning crew deck, a still spine, buoy cradles and an arm are all the page gives.
-- **Opus's check** of the figures and the physics above.
 - **A chapter**, when one wants her. Nothing here proposes a season, a thread or an edition.
 
 ## Where it lands
