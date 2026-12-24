@@ -12,6 +12,7 @@ image: "the-guest-ring.jpg"
 image_alt: "A long low curved observation gallery aboard a non-human habitat, its glazing running the full length at knee height, pale seamless matte surfaces with no fittings, and beyond the glazing a snowbound cold world under a single bright moon with fine white streaks crossing the dark sky"
 galaxy: "Milky Way"
 system: "Bríd System"
+within: "Drithane"
 locationType: "Habitat"
 ---
 

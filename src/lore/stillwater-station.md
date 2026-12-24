@@ -10,6 +10,7 @@ known_note: "Titan's own crews know it well: each new crew is walked through the
 era: historical
 galaxy: "Milky Way"
 system: "Sol System"
+within: "Titan"
 locationType: "Station"
 image: "stillwater-station.jpg"
 image_alt: "Stillwater Station in Titan's winter dark: a cluster of low rounded sealed modules with a few warm round ports on an icy shore, their lights doubled in the mirror-flat black sea, and two hooded figures in suits bending over a low sealed housing at the water's edge."

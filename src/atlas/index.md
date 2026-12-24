@@ -10,6 +10,16 @@ eleventyComputed:
   Not every place mentioned in the record has been surveyed closely enough to map. This atlas shows the galaxies, star systems, and worlds that have — grouped by where they actually sit, not by when they were written down.
 </p>
 
+{% macro atlasCard(entry, level) %}
+<a class="codex-card" href="/star-rangers{{ entry.url }}">
+{% if entry.data.image %}
+<img class="codex-card__thumb" src="/star-rangers/images/{{ entry.data.image | loreImageRel }}" alt="{{ entry.data.image_alt | default(entry.data.title) }}" />
+{% endif %}
+<p class="codex-card__category">{{ entry.data.locationType | default("Location") }}</p>
+<h{{ level }} class="codex-card__title">{{ entry.data.title }}</h{{ level }}>
+</a>
+{% endmacro %}
+
 {% set locationEntries = collections.lore %}
 {% set galaxies = [] %}
 {% for entry in locationEntries %}
@@ -37,19 +47,28 @@ eleventyComputed:
 {% for system in systems %}
 <div class="atlas-system">
 <h3>{{ system }}</h3>
-<div class="codex-grid">
+{% set inSystem = [] %}
 {% for entry in locationEntries %}
 {% if entry.data.category == "Locations" and entry.data.galaxy == galaxy and entry.data.system == system %}
-<a class="codex-card" href="/star-rangers{{ entry.url }}">
-{% if entry.data.image %}
-<img class="codex-card__thumb" src="/star-rangers/images/{{ entry.data.image | loreImageRel }}" alt="{{ entry.data.image_alt | default(entry.data.title) }}" />
-{% endif %}
-<p class="codex-card__category">{{ entry.data.locationType | default("Location") }}</p>
-<h3 class="codex-card__title">{{ entry.data.title }}</h3>
-</a>
+{% set inSystem = inSystem.concat([entry]) %}
 {% endif %}
 {% endfor %}
+{% set places = inSystem | nestPlaces %}
+<div class="codex-grid">
+{% for row in places %}
+{{ atlasCard(row.place, 3) }}
+{% endfor %}
 </div>
+{% for row in places %}
+{% if row.inside.length %}
+<h4 class="atlas-within">On and around {{ row.place.data.title }}</h4>
+<div class="codex-grid">
+{% for entry in row.inside %}
+{{ atlasCard(entry, 5) }}
+{% endfor %}
+</div>
+{% endif %}
+{% endfor %}
 {% if system == "Sol System" %}
 <p class="page-intro">Also in this system, referenced but not yet individually documented: Earth, the Belt, and the Marsh Causeway.</p>
 {% endif %}
