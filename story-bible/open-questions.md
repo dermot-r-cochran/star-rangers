@@ -1121,13 +1121,15 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*. **Closed 14 December 2026 (stale):** the hives and stand were edited and the image_alt changed in #2799 (13 December 2026).
 
-## S22E02, *The Reply* — `intake-2026-12-23-s22e02.md`, 23 December 2026 — DRAFTED by Fable on his *"Go ahead"*; HELD for his reading, eight choices open
+## S22E02, *The Reply* — `intake-2026-12-23-s22e02.md`, 23 December 2026 — DRAFTED by Fable on his *"Go ahead"*; RULED 24 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`)
 
-The second chapter of Season 22, *A Half Abroad*, drafted on his word of 23 December 2026, verbatim *"Go ahead"* (`origin: his`), given when he was told to say *"Start Episode 2"* whenever he would like it. The treatment's fourteen choices, the design's seven and Episode 1's ten are `origin: accepted`. Everything else in the chapter is `origin: extension`, and each choice below is `origin: recommendation`.
+The second chapter of Season 22, *A Half Abroad*, drafted on his word of 23 December 2026, verbatim *"Go ahead"* (`origin: his`), given when he was told to say *"Start Episode 2"* whenever he would like it. The treatment's fourteen choices, the design's seven and Episode 1's ten are `origin: accepted`. Everything else in the chapter is `origin: extension`.
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on every choice, verbatim *"All as recommended"*. He was shown passages of the Council's letter, the private letter, the place where the two readings part and the ending, with a link to the whole chapter, and nine numbered choices with their alternatives. The ninth was the Opus read's: (a) cut *"The decision was where it had been"* and the sentence after it from Ondreva's thoughts, since the letter and the dialogue both say it, taken; (b) leave it. He was told in the same message that, if he approved, the cut would be made and the chapter published.
 
 **In brief.** One chapter, two viewpoints (Ondreva, the Krenyi master, on his first page; Juna Varrow), about 2,900 words. The Oversight Council's reply arrives by light at the camp on the plains, sent from the relay in 4271 to a question of 4266. It is given in full. It says that nobody in its room can agree for this people, that what was reported is not an invitation, that the camp stands on the party's own judgement, and that the decision is where it was. It asks three things. The master reads it for what it asks and answers the same day. The keeper reads it for what it stands on, which is her own report of 4266, and grades it *sole*. A private letter to Sabine Greenward, from her brother, came with it and is given in full. No lore, glossary or character page is written, and no image or prompt is made.
 
-**The choices as put, (a) recommended in each, none ruled:**
+**The choices as put, (a) taken in each:**
 
 1. **Who the private letter is from:** (a) her younger brother, Piers Greenward, 261 when he wrote; (b) a daughter; (c) a descendant she has never met.
 2. **How the private letter reaches the page:** (a) Sabine gives it to the keeper to read, and it is quoted in full; (b) Sabine reads two lines aloud; (c) named and entered, not shown.
@@ -1140,7 +1142,7 @@ The second chapter of Season 22, *A Half Abroad*, drafted on his word of 23 Dece
 
 **Said in the intake and not a choice:** the dates alone do not force *"a party that had met two carriers once"*, so the Council is made to say that it wrote on the one report and did not wait.
 
-**Owed, and not decisions:** a chapter image and its prompt, a check of the intake's sums, and a Benevolent Critic read, all Opus's.
+**Owed, and not a decision:** a chapter image and its prompt, Opus's.
 
 ## S22E01, *Stops* — `intake-2026-12-23-s22e01.md`, 23 December 2026 — DRAFTED by Fable on his *"Start Episode 1"*; RULED 23 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`)
 
