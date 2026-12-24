@@ -1,6 +1,6 @@
 # Design: the Smart Book (24 December 2026)
 
-**Status. PROPOSED by Fable, 24 December 2026. Five numbered choices wait for Dermot, and nothing here is ruled.** Story bible only: no page under `src/` changes, and no chapter prose, image or image prompt is made. Nothing is canon until a page or a chapter shows it. Not yet reviewed on Opus. Indexed in `open-questions.md`.
+**Status. PROPOSED by Fable, 24 December 2026. Five numbered choices wait for Dermot, and nothing here is ruled.** Story bible only: no page under `src/` changes, and no chapter prose, image or image prompt is made. Nothing is canon until a page or a chapter shows it. Reviewed on Opus the same day: the quoted lines were not re-traced one by one; no clash was found with the 29th-century look (matte, unlit, no glow) or with the made-minds rules, and one heading was reworded. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
@@ -9,8 +9,6 @@ Dermot, 24 December 2026, verbatim, as relayed by the coordinating session:
 1. *"Smart Book device, with voice and other means of communication"*
 2. *"For the story"*
 3. *"Yes, after Episode 4"*
-
-He also holds that alternative communication is valid for non-verbal autistic people (relayed in the brief, not verbatim).
 
 **A reading taken, his to correct.** Sentence 3 is read as timing: this design was to be written after Episode 4 of Season 22. It is not read as placing the book in that season.
 
@@ -63,7 +61,7 @@ It extends the assistant rule and the Kernel's rule against uncertainty dressed 
 - **It speaks when addressed, and otherwise says nothing.** It does not greet, suggest or remind.
 - **It keeps two things apart.** When it reads, it reads what is written, as written. When it speaks for its reader, it says the reader's words and adds none. It does not finish a sentence, soften one or guess one.
 - **It says where a thing comes from.** A passage is given with its place and its date. What it does not hold it says it does not hold.
-- **It hears badly on purpose.** Where it is unsure of a word it heard, it marks the word as unsure on the leaf.
+- **It says when it did not hear well.** Where it is unsure of a word it heard, it marks the word as unsure on the leaf.
 
 ## How it communicates without a voice
 
@@ -110,7 +108,7 @@ Each is `origin: recommendation`, with its basis and its cost. The first decides
 2. **What does it remember of its reader, and who can read that?**
    - (a) **Recommended. Only what its reader put in it on purpose, all of it on a leaf the reader can open.** That is the word leaf, the marked places and the chosen voice. What is said through it is not kept unless the reader enters it. Nobody reads it without the reader's hand on it. When it is handed on, it is released to blank by a named act, as a working leaf is. *Basis:* the record-leaf rule of release, and a book that tells *"nobody across the room"*. *Cost:* it learns its reader slowly, a lost book loses years of the word leaf unless a copy was made, and no inquiry can be solved by reading one.
    - (b) It remembers everything said to it and through it, and only its reader can read that. *Cost:* it holds a standing record of everyone who spoke near it.
-   - (c) As (b), and a lawful authority may read it on a finding. *Cost:* a person who speaks by book could have their speech seized, and a person who speaks by mouth could not. That is unequal, and it is against what he holds.
+   - (c) As (b), and a lawful authority may read it on a finding. *Cost:* a person who speaks by book could have their speech seized, and a person who speaks by mouth could not. That is unequal.
 3. **How does it speak without a voice?**
    - (a) **Recommended. The facing leaf first, with the word leaf, the raised leaf and the tap.** *Basis:* each is a still, unlit surface or a touch, so the look holds. *Cost:* the facing leaf needs the other person to be near and to read.
    - (b) Picture-signs first: a leaf of drawn signs, not words. *Cost:* it needs a sign set designed, which is language design and his.
@@ -121,7 +119,7 @@ Each is `origin: recommendation`, with its basis and its cost. The first decides
    - (c) *Speaking Book*. *Cost:* it leaves out the silent channels, which are the point.
    - (d) No name. It is *a book*, as the display already is, and the page says what this one does. *Cost:* no glossary entry to point at.
 5. **Its first owner.**
-   - (a) **Recommended. A new adult who does not speak, met at work, with no label put on them.** The book is seen in use before it is explained. *Basis:* what he holds about alternative communication; his direction of 15 December to add new characters; and his ruling of 13 August that Andrew Falkorian *"refuses to be defined by a label, a diagnosis or a stereotype"*. The record has no such person. *Cost:* a new character and page, and the risk that the person becomes a case for the device.
+   - (a) **Recommended. A new adult who does not speak, met at work, with no label put on them.** The book is seen in use before it is explained. *Basis:* the record would treat speech by book as speech, and show it; his direction of 15 December to add new characters; and his ruling of 13 August that Andrew Falkorian *"refuses to be defined by a label, a diagnosis or a stereotype"*. The record has no such person. *Cost:* a new character and page, and the risk that the person becomes a case for the device.
    - (b) Noor Ashby. *Basis:* she keeps a post alone, and under 1 (a) the book fits *"Nothing aboard was commissioned as a mind"*. *Cost:* she speaks and hears, so the book becomes a lone person's company, which is what it is not. Her page shows no such object and gives her no reading, and she has written *no* to a second keeper three times.
    - (c) Someone already in the record, in passing: a book open on a table in one scene. *Cost:* the least said, and the least seen.
    - (d) A person of his choosing.

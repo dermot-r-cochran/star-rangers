@@ -1,6 +1,6 @@
 # Design: a plain name for the Etheric layer, in the Archive's voice (24 December 2026)
 
-**Status. PROPOSED by Fable, 24 December 2026. One choice waits for Dermot, with a small second one, and nothing here is ruled.** Story bible only. No lore, glossary, character, season or codex page is edited. The cosmology is not changed: this is a name. Not yet reviewed on Opus. Indexed in `open-questions.md`.
+**Status. PROPOSED by Fable, 24 December 2026. One choice waits for Dermot, with a small second one, and nothing here is ruled.** Story bible only. No lore, glossary, character, season or codex page is edited. The cosmology is not changed: this is a name. Reviewed on Opus the same day, which had offered *Archetypal* and accepts the test against it. Indexed in `open-questions.md`.
 
 ## His words
 
