@@ -9086,3 +9086,43 @@ Dermot picked **A** on 24 December 2026, verbatim *"Use A"*; it is filed as `src
 > Edit this photograph. Keep everything exactly as it is, above all the marks pressed into the four clay pieces, their shapes, their broken ends, their places, the light and the background. Change only this: take away the dark brown scorching at the corners and edges of the four pieces. They were fired evenly in a clean closed box, so each is one plain, even, matte pale buff all over, a very little darker toward one side. Also take away the few tufts of green plant on the rocks. It stays a real photograph with grain.
 
 A green plant left at the far left was then covered with the gravel beside it, by script.
+
+## 24 December 2026 — Season 22, Episode 6, *On File* (Opus) — BOTH PICKED
+
+Dermot, 24 December 2026, verbatim *"Use both"*. Filed as `src/images/chapters/s22e06c01.jpg` and `s22e06c01-half.jpg` (1600 px, finish strength 1, tagged `generated`). Scenes, verdicts and alts: `images.md`, section 156. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`, with a drawn relief of the half's marks attached to both.
+
+**1. Juna reading** (take 2 of 2):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, 16:9, deep in the night, by the light of one lamp. Unposed; she does not know the camera is there.
+>
+> A woman of thirty-four sits at a plain, thin, pale table near one end of a long, low shelter, reading. She has brown skin, dark brown eyes, a clear, thoughtful, strong-boned face, and thick dark hair cut to the jaw and pushed behind one ear. She is wide awake and quite absorbed: elbows on the table, chin on one hand, her lips just parted, as if she had read a line and was trying it against something else. She looks at a large, thin, rigid, matte, off-white leaf lying flat before her, like a stiff sheet of unlit paper, whose writing is turned away from us and cannot be read. Beside it, at the edge of the lamplight nearest us, lies a small flat piece of pale fired clay, the size of a hand, with one rough broken end and simple marks pressed into it, as in the attached image; copy those marks exactly.
+>
+> She wears a fine, thin, dense ribbed knit in soft grey-green with a high soft neck, close without being tight, and over it, hanging open, a long sleeveless coat of dark cloth as light as a leaf; no buttons, no zip, no lettering, no badge.
+>
+> The lamp is a small, plain, low, matte cylinder with a warm, shaded, gentle light. Beyond her the shelter goes away into the dark: curved pale cloth walls on thin ribs, a row of low beds, and in the furthest of them somebody asleep under a blanket, only a shape. It is warm and dry and quiet; everyone else is asleep.
+>
+> What the picture is about: the only person awake, finding out that what she took for tidying was the whole point.
+>
+> True muted colour, natural exposure for one lamp with deep soft shadow, real skin, grain. Nobody's face is lit by the leaf; the leaf is not lit. No screen, no glow, no hologram, no legible word, no book, no candle, no flame, no arm lamp, no cup, no present-day tent, no camping gear, no military cot. Never a render or a painting.
+
+Then the page put right (take 1 of 2):
+
+> Edit this photograph. Keep the woman, her face, her pose, her clothes, the lamp, the light, the table, the shelter, the beds and the sleeping person exactly as they are. Change only this: the big plant leaf on the table is gone. In its place lies one large, flat, rectangular, thin, rigid, matte, off-white sheet, like a stiff page of unlit paper about forty centimetres by thirty, turned toward her, so that we see it at a low slant from its far side. In the middle of it is one small block of fine dark writing, far too small, slanted and soft to be read, with very wide empty margins all round. The small piece of clay stays exactly where it is with exactly the same marks. It stays a real photograph with grain.
+
+Then the lapels taken off:
+
+> Edit this photograph. Keep everything exactly as it is. Change only the front edges of the woman's dark sleeveless coat: there is no lapel, no notch and no collar. Each front edge is one plain, clean, continuous edge falling straight from the back of the neck to the hem, lying open. It stays a real photograph with grain.
+
+**2. The half by the lamp** (take 2 of 2):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, 16:9, at night, by the light of one lamp. Nobody is in the picture.
+>
+> A keeper's table, seen close from the chair of the person who has just got up from it. The table top is one plain, thin, pale, matte sheet, clean and a little worn by thirteen years of use. In the middle of the picture, near us and sharp, lies a small flat piece of pale fired clay, thirteen centimetres long, nine wide and two thick, lying on its back with its marked face up. Its left end is a raw, rough, broken edge, turned toward the lamp; its other three edges are square and a little uneven. The attached image shows exactly the marks pressed into it: copy those marks exactly in shape, number and place, as shallow dents in real clay whose shadows are thrown by the low light from the left. Do not add any other mark.
+>
+> Behind the clay, going a little out of focus, lies one large, thin, rigid, matte, off-white leaf, like a stiff sheet of unlit paper, resting on the table. In the middle of the leaf is one short block of small dark writing, too soft and too slanted to be read. All round it are very wide, completely empty margins. Only at the very top of the right-hand margin are three short, small, handwritten lines, also too far and too soft to read; below them the margin is bare all the way down. A plain capped pen lies beside the leaf.
+>
+> At the left edge of the picture is the lamp: a small, plain, low, matte cylinder with a warm, soft, shaded light, only partly in the frame, and no bulb to be seen. Behind the table is the dark inside of a long, low, soft-walled shelter, its curved cloth walls only just visible; far off, the first grey-blue light of morning shows round the edges of a door flap.
+>
+> What the picture is about: an old rule with nothing written beside it until tonight; and a small broken thing that asked the question. Quiet, awake, patient, warm.
+>
+> True muted colour, natural exposure for one lamp, real clay, real grain. No person, no hand, no legible word anywhere, no letters or numbers in focus, no screen, no glow from the leaf, no book, no candle, no flame, no desk lamp with an arm, no cup, no computer. Not an antique, not a museum, not a study of our own time. Never a render or a painting.
