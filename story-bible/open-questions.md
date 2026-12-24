@@ -243,6 +243,37 @@ reading*.
 
 ---
 
+## The Smart Book: a story object — `design-2026-12-24-smart-book.md`, 24 December 2026 — DESIGNED by Fable at his *"Smart Book device, with voice and other means of communication"*; five choices OPEN for him; not yet reviewed on Opus
+
+His words, 24 December 2026, verbatim (`origin: his`): *"Smart Book device, with voice and other means of communication"*, then *"For the story"*, then *"Yes, after Episode 4"*. The design is `origin: extension` of *Displays and Light* and the record-leaf entry: the record's own display book, given a voice and other channels, for one reader. Story bible only. Nothing is written to `src/`, and no picture or prompt is made.
+
+**Found in the record.** The book exists without a voice (*"a book that is not a book"*), and chapters have *a slate*. No object speaks, and the record has no human who does not speak or does not hear.
+
+**The choices** (each `origin: recommendation`; set out in the design with basis and cost):
+
+1. **A mind, or only answers.** (a) It only answers and is not a mind. (b) It carries a certified subsystem, as a Smart Pet's collar does. (c) A made mind lives in it. **Recommended: (a).** Basis: his *"Not all automation implies sentient or even semi-sentient AI"* (11 December); it stays clear of the ban on a carried subsystem and of *"Nothing aboard was commissioned as a mind"* on Noor Ashby's page. Cost: it cannot be a character.
+2. **What it remembers, and who reads that.** (a) Only what its reader put in on purpose, all of it readable by the reader, released to blank when handed on. (b) Everything, readable by its reader alone. (c) Everything, and a lawful authority may read it. **Recommended: (a).** Cost: no inquiry can be solved by reading one.
+3. **How it speaks without a voice.** (a) The facing leaf, with a word leaf, a raised leaf and a tap in the hand. (b) Picture-signs first. (c) Tones. **Recommended: (a).**
+4. **Its name.** (a) *Answering Book*. (b) *Smart Book*, his working name. (c) *Speaking Book*. (d) No name. **Recommended: (a) if 1 (a).** Basis: on the Smart Pet page *Smart* means a certified AI subsystem, so *Smart Book* fits 1 (b) and misleads under 1 (a). The Irish for either needs a fluent check.
+5. **Its first owner.** (a) A new adult who does not speak, met at work, with no label. (b) Noor Ashby. (c) Someone already in the record, in passing. (d) His choice. **Recommended: (a).** Cost: a new character and page.
+
+**A reading taken, his to correct.** *"Yes, after Episode 4"* is read as the timing of this design, not as placing the book in Season 22.
+
+**Three published lines a page would have to respect,** set out in the design: no human carries an AI subsystem *"on or in the body"*; the display book is *"silent"*; a made mind is a person and is not owned.
+
+## A plain name for the Etheric layer — `design-2026-12-24-layer-name.md`, 24 December 2026 — DESIGNED by Fable after his *"Yes (b) as recommended"*; the name is OPEN for him; not yet reviewed on Opus
+
+He ruled on 24 December 2026, verbatim *"Yes (b) as recommended"* (`origin: accepted`; the other options he was offered are not in this repository): lore and glossary pages take a plain new name, and practitioners and chapters go on saying *Etheric*. His rule for the name (`origin: his`): *"All the other layers are adjectives"*. He has not chosen the name. No page is edited, and the cosmology does not change.
+
+**The choices** (each `origin: recommendation`):
+
+1. **The name.** (a) *Templatic*. (b) *Schemal*, a coined word. (c) *Structural*. (d) *Archetypal*. (e) *Intermediate*. (f) A name of his. **Recommended: (a).** Basis: it is his shortlist word *Template* made into an adjective, it names the layer by what it holds, and no tier of the Cascade is named from it. Cost: it does not end in *-al* as the other four do, it can be misread as *temple*, and formtypes and archetypes are also called templates, so the definition sentence must separate them.
+2. **Whether the page names the old confusions** (the physics ether, the etheric body). (a) No. (b) One clause. **Recommended: (a).**
+
+***Archetypal* was tested and is not recommended.** Archetypes are the Archewrights' work, so it has the fault he found in *Formative*, one tier down. Outside the record the word means shapes that recur across cultures, which is the observable of Layer 2.
+
+**Owed after he picks, and Opus's:** the canonical glossary row, the list of uses by voice, the sweep, and a fluent check of the Irish form.
+
 ## The Ilveth body: which outline — `species-design.md` (*Ilveth — the outline of the body, as options*), 24 December 2026 — DESIGNED by Fable at his *"Yes - option 1 as recommended"* (23 December 2026); RULED 24 December 2026, *"All as recommended"*: A, the arch; one clause in `ilveth.md` left open
 
 **RULED 24 December 2026: A, the arch** (`origin: accepted`). Shown the four choices in brief, (a) the arch, recommended, (b) the lean-to, (c) the open bowls and (0) leave it as it is, and told that no picture had tested any of them and that the figures still needed the Opus check, he answered, verbatim: *"All as recommended"*. Choice 1 is (A). Choice 2, whether `ilveth.md` gains a clause, was not put to him: the page stays as it is, and the question comes back when a frame is filed. Choice 3 falls with (B). The figures were checked on Opus on 24 December 2026 and hold. The choices are kept below as they were written.
