@@ -31,6 +31,9 @@ permalink: /seasons/s22/
 <p class="page-intro">
   Episode 5 opens on a custom. In the dry season a carrier comes up the stair with clay from home and presses a piece of it on the ledge, where the party can watch. The physician presses what she owes, loses it in the fire, and presses that as well. The party's eldest comes down the wall to be handed her part.
 </p>
+<p class="page-intro">
+  Episode 6 opens on an object. Half of a piece of fired clay lies on the keeper's table in the camp, and through one night she reads the record that came with the vessel beside it, looking for anything else the party ought to stand in its row. In the morning the party's eldest says what she can of her own long life.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (22 | threadForSeason).id }}/">{{ (22 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "22" %}
