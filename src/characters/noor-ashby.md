@@ -12,15 +12,17 @@ description: "The Survey Corps officer who has kept a relay post alone since 281
 
 Noor Ashby keeps a relay post. It stands at the outward end of a corridor route, thirty-one light-years from Sol by the corridors that reach it, in a system with no settled world. A scheduled hull turns there about every forty days, and beyond it nothing runs to a schedule. She is a Senior Officer of the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), born on Earth in 2779 UCSD. She came out on the autumn stores hull of 2819, and but for two leaves she has kept the post alone since.
 
-## What a Relay Is
+## What the Relay Is For
 
 [No message outruns a hull](/star-rangers/lore/ftl-mechanics/). Between stars a letter is cargo, and it arrives when the hull that carries it arrives. A link takes it across the last few light-seconds, from a hull to the post and from the post to a hull. Everything else is carried.
+
+Worlds without a corridor to use have kept in touch by relay beacons, at the speed of light, as the [Celtic Union's](/star-rangers/lore/celtic-union-of-planets/) did for nearly two centuries. On a corridor a hull is quicker than light, and a relay is a place for hulls.
 
 So the post transmits almost nothing. It is where a message leaves one hull and waits for the next. Mail comes up the route for a survey vessel, a far post or a hauler working past the route's end, and lies at the post until a hull going that way calls. Some lies a day, and some most of a year. What those hulls bring in from beyond lies there until the scheduled hull turns for home.
 
 The nearest port is the next one down the route, about nine light-years off. That is nine days for a hull at the best, and about nine years for a signal. The post has never sent one.
 
-A letter from Earth is five weeks to twelve in reaching her, by how long it waited for a hull and how the corridor's windows fell. The quickest in her log took thirty-eight days. A question asked at home has its answer in about four months.
+A letter from Earth has reached her in thirty-eight days, which is the quickest in her log, and in as many as twelve weeks, by how long it waited for a hull and how the corridor's windows fell. A question asked at home has its answer in about four months.
 
 ## The Post
 
@@ -28,7 +30,7 @@ The post is an arm that turns. The habitat rides one end, two hundred and twenty
 
 It is established for two keepers, and has four berths more for a hull's people. The stores hull comes in spring and in autumn and brings half a year each time, so that one missed hull changes nothing. The post carries a ship's sick bay. What that cannot treat waits for a hull, as it would aboard any small hull between ports, and the sheet a keeper signs says so above the signature.
 
-Nothing aboard is a made mind. The post is run by [Kernel-compliant](/star-rangers/glossary/kernel-compliant/) systems of the kind that [are the building](/star-rangers/lore/environmental-technology-design/). They take in the sealed traffic, hold it and pass it on. They keep the air and the trim. What they will not settle they bring to her, with their working, and stop.
+Nothing aboard was commissioned as a mind. The post's systems went through [the gate](/star-rangers/lore/commissioned-standing/) as the systems of a post, and a commissioned pump is still a pump. They take in the sealed traffic, hold it and pass it on. They keep the air and the trim. What falls outside their rules they bring to her, with their working, and stop.
 
 ## What Needs a Keeper
 
@@ -44,7 +46,7 @@ The queue is in order of arrival. No carrier's item passes another's.
 
 ## The Term
 
-The post is given to nobody who has not asked for it. It may be taken by a pair or by one, as whoever takes it chooses. A term is three [seasons](/star-rangers/glossary/duty-season/), which are years. Each renewal wants her own request and a finding of the Medical Corps, [which no rank can override](/star-rangers/lore/star-rangers-command-hierarchy/#leaving-and-coming-back). It carries a passage home and back, with a relief keeper at the post meanwhile. She renewed in 2822 and in 2825, and took the passage both times. Each was about five months, most of it in hulls.
+The post is given to nobody who has not asked for it. It may be taken by a pair or by one, as whoever takes it chooses. A term is three [seasons](/star-rangers/glossary/duty-season/), which are years. Each renewal wants her own request and a finding of the Medical Corps, [which no rank can override](/star-rangers/lore/star-rangers-command-hierarchy/#leaving-and-coming-back). It carries a passage home and back, with a relief keeper at the post meanwhile. She renewed in 2822 and in 2825, and took the passage both times. Each was about five months, much of it in hulls.
 
 The renewal sheet asks whether a second keeper is wanted. She has written *no* three times. The sheet has no line for a reason.
 
@@ -54,11 +56,11 @@ She may also leave. Any hull that calls will take her off on her word, and the p
 
 She keeps a watch of eight hours by the post's clock, six days in seven. On watch she is in uniform, with five bars on a pale grey-green tab. [The rule that keeps every Ranger in uniform on duty](/star-rangers/lore/rank-insignia-and-uniform/#why-a-uniform-at-all) bends for one posting, and hers is not it. The shell reports her state to the post, as any Ranger's does to the nearest system that can act.
 
-The watch opens with the night's dockets. Then the ladder. The arm has a lift, and once each day she goes up by the ladder way beside it. Weight falls off evenly on the climb. At the half-way mark she weighs half, and the turning leans her against one side of the ladder way going up and the other coming down. At the axis she reads the standard's comparison against [the Survey's pulsars](/star-rangers/lore/timekeeping-and-the-common-record/#no-galactic-calendar) and initials it.
+The watch opens with the night's dockets. Then the ladder. The arm has a lift, and once each day she goes up by the ladder way beside it. Weight falls off evenly on the climb. At the half-way mark she weighs half, and the turning leans her against one side of the ladder way going up and the other coming down. At the axis she reads the standard's comparison against [the Survey's pulsars](/star-rangers/lore/timekeeping-and-the-common-record/#no-galactic-calendar).
 
 The held shelf is at the axis too, where a sealed thing weighs nothing and nothing presses on it. On the same day each week she takes down every item on it, checks the seal against the docket, and puts it back. An item held past forty days gets a line to its sender by the next scheduled hull: held at the post, for which hull, since which day. Neither habit is on any sheet.
 
-She writes home by every scheduled hull, to her mother and to two people she served with. She has stopped asking them questions that would be four months old when the answers came. She asks ones that keep.
+She writes by every scheduled hull: home to her mother, and to the keeper who relieved her in 2822. She has stopped asking her mother questions that would be four months old when the answers came. She asks ones that keep.
 
 The seventh day is her own. She is out of uniform on it, and the dockets wait unless a hull is in.
 
