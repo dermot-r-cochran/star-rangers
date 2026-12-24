@@ -10,13 +10,13 @@ plain: "Naiads are entities whose existence is tied to one particular flow, such
 related:
   - "Krenyi"
   - "Boundary Zone"
-  - "Etheric"
+  - "Templatic"
 tags: [naiad, flow-anchored, entities, species]
 image: "glossary/naiad.jpg"
 image_alt: "Designed emblem card on a dark violet-black ground: the category Entities in spaced capitals at the top, three concentric rings in a soft glow at the centre, and below a short rule the title Naiad in pale serif capitals, with the line “Flow-anchored entities”"
 ---
 
-**Naiad** refers to flow-anchored entities: beings whose existence is tied to the persistence of a specific physical or [Etheric](/star-rangers/glossary/etheric/) flow condition, such as a watercourse, a current, or a boundary gradient.
+**Naiad** refers to flow-anchored entities: beings whose existence is tied to the persistence of a specific physical or [Templatic](/star-rangers/glossary/etheric/) flow condition, such as a watercourse, a current, or a boundary gradient.
 
 Naiads are **not** persons in the same sense as [Krenyi](/star-rangers/glossary/krenyi/). The formal species name **Krenyi** was adopted to prevent exactly this confusion. The Krenyi state-marker *Nai* (meaning "still relevant here") is unrelated to Naiad classification.
 

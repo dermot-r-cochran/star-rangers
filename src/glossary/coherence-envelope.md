@@ -5,8 +5,8 @@ irish: "Imchlúdach Comhleanúnachais"
 irish_gloss: "an envelope of coherence"
 id: coherence-envelope
 category: "Cosmology"
-short: "The range of conditions within which a Concordant Zone's rule-set holds together, so that its physical and Etheric rules stay internally consistent. It belongs to the zone, not to the membrane."
-plain: "A coherence envelope is the range of conditions inside which a Concordant Zone's rules hold together, so that its physics and its Etheric rules stay consistent with each other. It is what makes a zone a place where the rules hold. Each zone has its own, so two zones in one universe can differ in it while sharing the same physical constants. It is a range of conditions, not a size, and the record has not yet found one unit to measure every zone's envelope in."
+short: "The range of conditions within which a Concordant Zone's rule-set holds together, so that its physical and Templatic rules stay internally consistent. It belongs to the zone, not to the membrane."
+plain: "A coherence envelope is the range of conditions inside which a Concordant Zone's rules hold together, so that its physics and its Templatic rules stay consistent with each other. It is what makes a zone a place where the rules hold. Each zone has its own, so two zones in one universe can differ in it while sharing the same physical constants. It is a range of conditions, not a size, and the record has not yet found one unit to measure every zone's envelope in."
 related:
   - "Concordant"
   - "Scope of Physical Law"
@@ -17,13 +17,13 @@ image: "lore/the-scope-of-physical-law.jpg"
 image_alt: "Six boxes of graduated size standing apart in a row along a long pale table in a bare, pale room, four of plain wood and two of pale composite, none matching"
 ---
 
-A **coherence envelope** is the range of conditions within which a [Concordant Zone's](/star-rangers/glossary/concordant/) rule-set holds together, so that the zone's physical and [Etheric](/star-rangers/glossary/etheric/) rules stay internally consistent. It is the content of the phrase *a zone where the rules hold*.
+A **coherence envelope** is the range of conditions within which a [Concordant Zone's](/star-rangers/glossary/concordant/) rule-set holds together, so that the zone's physical and [Templatic](/star-rangers/glossary/etheric/) rules stay internally consistent. It is the content of the phrase *a zone where the rules hold*.
 
 ## Where It Sits
 
-**It is zone-scoped physics.** [The Scope of Physical Law](/star-rangers/lore/the-scope-of-physical-law/) files it at the Concordant level, beside the zone's stability and fertility conditions and the local values its Etheric extension terms take. The physical constants and the admissible particle and force spectrum sit one level up, at the membrane. So two zones of one universe can have different coherence envelopes while their constants are the same.
+**It is zone-scoped physics.** [The Scope of Physical Law](/star-rangers/lore/the-scope-of-physical-law/) files it at the Concordant level, beside the zone's stability and fertility conditions and the local values its Templatic extension terms take. The physical constants and the admissible particle and force spectrum sit one level up, at the membrane. So two zones of one universe can have different coherence envelopes while their constants are the same.
 
-**It is the zone's, by design.** A zone's rule-set is the [Worldwright's](/star-rangers/glossary/worldwright/) design, and the envelope is the range within which that rule-set holds. Where two zones meet, what differs across the edge is zone-scoped: each zone's coherence envelope and the local values of its Etheric terms (see [Concordant](/star-rangers/glossary/concordant/)).
+**It is the zone's, by design.** A zone's rule-set is the [Worldwright's](/star-rangers/glossary/worldwright/) design, and the envelope is the range within which that rule-set holds. Where two zones meet, what differs across the edge is zone-scoped: each zone's coherence envelope and the local values of its Templatic terms (see [Concordant](/star-rangers/glossary/concordant/)).
 
 ## What It Is Not
 

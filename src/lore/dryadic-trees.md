@@ -1,11 +1,11 @@
 ---
 layout: lore-entry.njk
-title: "Dryadic Trees: Etheric-Rooted Organisms and Boundary Anchor Points"
+title: "Dryadic Trees: Templatic-Rooted Organisms and Boundary Anchor Points"
 revealed_by: s01e02c02
 category: "Flora"
 tags: [dryadic-trees, flora, etheric, boundary, anchor-points]
-description: "Dryadic trees are organisms whose root systems extend into the Etheric layer, making them permanent anchor points on which a fold of a nearby boundary can catch and be held still."
-plain: "Dryadic trees grow where Etheric fault lines meet the ground near boundary sites, and their roots reach into the Etheric layer as well as the soil. They are long-lived, with pale bark and leaves that move a fraction of a second behind the wind. Because they are permanent anchors, a fold of a nearby boundary can catch on their joined roots and be held still while the rest of the boundary moves. What is held there cannot be released by stabilising the boundary alone: the root coupling itself must be worked on. The 'Dryad' figures sometimes seen at these groves are neither the trees nor beings with bodies but projections, found only where the Harmonic Membrane runs close."
+description: "Dryadic trees are organisms whose root systems extend into the Templatic layer, making them permanent anchor points on which a fold of a nearby boundary can catch and be held still."
+plain: "Dryadic trees grow where Templatic fault lines meet the ground near boundary sites, and their roots reach into the Templatic layer as well as the soil. They are long-lived, with pale bark and leaves that move a fraction of a second behind the wind. Because they are permanent anchors, a fold of a nearby boundary can catch on their joined roots and be held still while the rest of the boundary moves. What is held there cannot be released by stabilising the boundary alone: the root coupling itself must be worked on. The 'Dryad' figures sometimes seen at these groves are neither the trees nor beings with bodies but projections, found only where the Harmonic Membrane runs close."
 known: specialist
 image: "dryadic-grove-by-day.jpg"
 image_alt: "Seven old trees with bone-white bark standing close together on a low mound at the edge of a reed marsh under a grey sky, a few yellow leaves left on their twigs, their roots spread over the ground, a still pool in front reflecting the trunks and a low ring of old mossy stonework curving round them."
@@ -20,7 +20,7 @@ At Marsh Causeway, the wind moves first and the leaves answer a heartbeat later.
 
 *Ten seconds from a fixed survey camera at the edge of the marsh: one breath of wind crosses the grove, through the reeds first and then, a moment behind it, through the leaves.*
 
-Dryadic trees are long-lived plant organisms found where Etheric fault lines intersect physical ground near boundary-proximate sites. Their anomalies are lawful. Over centuries, their roots adapt not only through soil but downward into the Etheric layer.
+Dryadic trees are long-lived plant organisms found where Templatic fault lines intersect physical ground near boundary-proximate sites. Their anomalies are lawful. Over centuries, their roots adapt not only through soil but downward into the Templatic layer.
 
 They were named after old tree-spirit folklore. The name stayed. The explanation changed. What people took for haunting is better understood as a piece of boundary held still at the roots, not an innate spirit inside the tree.
 
@@ -40,20 +40,20 @@ Everything below concerns the tree.
 
 Dryadic trees are identifiable by several consistent features:
 
-- **Bark coloration:** Typically pale — white, silver-grey, or bleached ochre — due to Etheric-layer mineral uptake interfering with the standard chromophore chemistry of the outer bark.
-- **Growth geometry:** Root systems and canopy structure follow the geometry of local Etheric fault lines rather than standard nutrient gradients. From above, a grove of dryadic trees traces the fault pattern precisely.
-- **Leaf phase-lag:** Leaves move slightly out of phase with local air currents. The lag is small, typically 0.1 to 0.4 seconds, but consistent and measurable. Wind affects the physical layer first. The Etheric coupling of the foliage produces a delayed resonance. This is a reliable field indicator.
-- **Longevity:** Specimens confirmed at over eight hundred years. Ring structure in felled samples shows Etheric-layer coupling strengthens with age, not weakening, which is the inverse of what standard nutrient-limitation models predict.
+- **Bark coloration:** Typically pale — white, silver-grey, or bleached ochre — due to Templatic-layer mineral uptake interfering with the standard chromophore chemistry of the outer bark.
+- **Growth geometry:** Root systems and canopy structure follow the geometry of local Templatic fault lines rather than standard nutrient gradients. From above, a grove of dryadic trees traces the fault pattern precisely.
+- **Leaf phase-lag:** Leaves move slightly out of phase with local air currents. The lag is small, typically 0.1 to 0.4 seconds, but consistent and measurable. Wind affects the physical layer first. The Templatic coupling of the foliage produces a delayed resonance. This is a reliable field indicator.
+- **Longevity:** Specimens confirmed at over eight hundred years. Ring structure in felled samples shows Templatic-layer coupling strengthens with age, not weakening, which is the inverse of what standard nutrient-limitation models predict.
 
-## The Etheric Root Extension
+## The Templatic Root Extension
 
-Ordinary roots answer gravity, moisture, and soil chemistry. Dryadic roots do that as well, but trees growing directly over Etheric fault lines develop a second extension that does not track physical gradients.
+Ordinary roots answer gravity, moisture, and soil chemistry. Dryadic roots do that as well, but trees growing directly over Templatic fault lines develop a second extension that does not track physical gradients.
 
-Survey Corps instruments read this extension as a coherence structure in the Etheric layer, an organized continuation of the tree's growth pattern below the physical band.
+Survey Corps instruments read this extension as a coherence structure in the Templatic layer, an organized continuation of the tree's growth pattern below the physical band.
 
-The mechanism is not fully solved. Current models treat it as the same lawful growth process expressed into Etheric substrate. The tree is not choosing mystically. It is following the gradients available to it.
+The mechanism is not fully solved. Current models treat it as the same lawful growth process expressed into Templatic substrate. The tree is not choosing mystically. It is following the gradients available to it.
 
-The practical consequence is clear: a mature dryadic tree is a stable, Material-anchored structure that also reaches into the Etheric layer. That makes it unlike transient boundary openings, overlap windows, or fold-proximate instabilities.
+The practical consequence is clear: a mature dryadic tree is a stable, Material-anchored structure that also reaches into the Templatic layer. That makes it unlike transient boundary openings, overlap windows, or fold-proximate instabilities.
 
 Dryadic trees are **permanent fixtures**.
 
@@ -61,14 +61,14 @@ Dryadic trees are **permanent fixtures**.
 
 A boundary zone oscillates. Its drift moves with the interface, and an instrument near it reads a disagreement that changes over time.
 
-A mature grove can change that locally. Where several dryadic trees grow close, their Etheric root extensions overlap beneath the ground and become a single continuous structure. A fold of a nearby boundary can catch on that structure and be held there. The held part stops oscillating while the rest of the boundary goes on moving, so the site carries a **static component** under its ordinary drift.
+A mature grove can change that locally. Where several dryadic trees grow close, their Templatic root extensions overlap beneath the ground and become a single continuous structure. A fold of a nearby boundary can catch on that structure and be held there. The held part stops oscillating while the rest of the boundary goes on moving, so the site carries a **static component** under its ordinary drift.
 
 This changes the operational profile considerably:
 
 - An ordinary boundary disturbance can be addressed by stabilising the boundary event.
 - A static component held at a grove cannot be released by boundary stabilisation alone. The anchor point must be found and the root coupling worked on, which requires constraint-literate intervention at the root-extension level, not simply boundary management.
 
-The arrangement does no harm to the tree. Groves holding a static component show accelerated growth, denser foliage and deeper root systems, as though the held fold supplied a steady Etheric pressure to the trees' lower-layer extension. The trees have no agency in the arrangement.
+The arrangement does no harm to the tree. Groves holding a static component show accelerated growth, denser foliage and deeper root systems, as though the held fold supplied a steady Templatic pressure to the trees' lower-layer extension. The trees have no agency in the arrangement.
 
 Older filings read a held fold as something using the grove, an entity anchored to it. The Survey Archive has withdrawn that classification. What was measured stands; what it was attributed to does not.
 
@@ -76,7 +76,7 @@ Older filings read a held fold as something using the grove, an entity anchored 
 
 A grove holding a static component produces measurable indicators beyond the standard physical characteristics:
 
-- **Etheric-band disturbance:** coherence asymmetry in the Conceptual↔Etheric band, detectable by constraint-literate practitioners. It is localised to the root zone rather than distributed across a boundary gradient.
+- **Templatic-band disturbance:** coherence asymmetry in the Conceptual↔Templatic band, detectable by constraint-literate practitioners. It is localised to the root zone rather than distributed across a boundary gradient.
 - **Instrument asymmetry:** Rook-7 class sensor arrays read a static perturbation near a held anchor that differs from a standard boundary reading. The signal is cleaner and does not drift with the boundary's oscillation.
 - **Residue from failed workings:** constraint-literate work aimed at the boundary near such a site fails against a structure it was not built for, and each failed working leaves residue in that structure.
 
@@ -92,7 +92,7 @@ The Marsh Causeway is the reference example for both halves of the guidance abov
 
 ## Known Locations
 
-Several boundary-proximate sites in the survey record contain dryadic trees. The most significant concentration within present Star Rangers range is the **Marsh Causeway grove**: seven mature specimens, older than the causeway itself by an estimated three centuries, rooted at the Etheric fault-line intersection beneath the anomaly.
+Several boundary-proximate sites in the survey record contain dryadic trees. The most significant concentration within present Star Rangers range is the **Marsh Causeway grove**: seven mature specimens, older than the causeway itself by an estimated three centuries, rooted at the Templatic fault-line intersection beneath the anomaly.
 
 That grove held a static component of the causeway's boundary drift until its release in [The Root and the Rest of It (S01E03C02)](/star-rangers/seasons/s01/e03/s01e03c02/).
 

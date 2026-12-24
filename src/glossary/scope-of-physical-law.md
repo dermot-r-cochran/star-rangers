@@ -21,7 +21,7 @@ image_alt: "Six boxes of graduated size standing apart in a row along a long pal
 Every physical fact in the record has a **scope**: the widest structure it is a fact *about*. Six levels cover the whole of physics, narrowest subject first:
 
 1. **Mediarch realm** — one force-domain under one [Mediarch](/star-rangers/glossary/mediarch/), inside one universe: a force's lawful operation and particular reach.
-2. **[Concordant](/star-rangers/glossary/concordant/)** — a zone's coherence envelope and the local values of the [Etheric](/star-rangers/glossary/etheric/) extension terms.
+2. **[Concordant](/star-rangers/glossary/concordant/)** — a zone's coherence envelope and the local values of the [Templatic](/star-rangers/glossary/etheric/) extension terms.
 3. **Membrane** — one universe: constants, the compact-dimension split, the admissible particle and force spectrum.
 4. **[Archecluster](/star-rangers/glossary/archecluster/)** — the quantum kernel (quantum information identical to the real universe's, within the local cluster) and harmonic admissibility.
 5. **[Formcluster](/star-rangers/glossary/formcluster/)** — [Common Manifold](/star-rangers/glossary/common-manifold/) seating, fold geometry, the [Interval](/star-rangers/glossary/interval/), and commensurability itself.

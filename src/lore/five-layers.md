@@ -4,7 +4,7 @@ title: "The Five Layers of Reality"
 category: "Cosmology"
 tags: [cosmology, layers, spiritual, conceptual, etheric, physical, material]
 description: "The five ontological layers and their measurable interaction rules: the upper two multiverse-wide, the lower three local to this universe."
-plain: "Reality is expressed through five layers — Spiritual, Conceptual, Etheric, Physical and Material — and they are causal modes, not metaphorical planes. The upper two reach across the whole multiverse; the lower three belong to this universe alone. Constraint runs downward and is total: nothing at a lower layer can override a higher one, and no effect crosses layers without lawful coupling. Only the Conceptual layer keeps a register, and it conserves every coherent mind — though conservation is not continuation, and whether that is a soul the Archive does not say."
+plain: "Reality is expressed through five layers — Spiritual, Conceptual, Templatic, Physical and Material — and they are causal modes, not metaphorical planes. The upper two reach across the whole multiverse; the lower three belong to this universe alone. Constraint runs downward and is total: nothing at a lower layer can override a higher one, and no effect crosses layers without lawful coupling. Only the Conceptual layer keeps a register, and it conserves every coherent mind — though conservation is not continuation, and whether that is a soul the Archive does not say."
 known: specialist
 image: "five-layers.jpg"
 image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmology in spaced capitals at the top, five small open circles side by side beneath one shallow arc in a soft glow at the centre, and below a short rule the title The Five Layers of Reality in pale serif capitals, with the line Causal modes, not metaphorical planes"
@@ -14,7 +14,7 @@ A stone falls, a promise lingers, a pattern repeats, and a prayer is mistaken fo
 
 Reality is expressed through five layers. These layers are causal modes, not metaphorical planes.
 
-The five do not all reach equally far. Layers 1 and 2 are multiverse-wide — neither is confined to a single universe — which is why the [Upper Structure](/star-rangers/lore/cosmic-cascade/) tiers named for them, [Kieme](/star-rangers/glossary/kieme/) and [Conseleme](/star-rangers/glossary/conseleme/), sit above the Worldwrights who author individual universes. Layers 3 to 5 do not travel. Etheric extent runs through this universe's compact dimensions, Physical law runs under local [Concordant](/star-rangers/glossary/concordant/) boundary conditions, and the Material layer is local by definition; all three are shaped by a dimensional structure the [Grand Ensemble](/star-rangers/lore/ensemble-multiverse/) treats as a local fact rather than a cosmic constant.
+The five do not all reach equally far. Layers 1 and 2 are multiverse-wide — neither is confined to a single universe — which is why the [Upper Structure](/star-rangers/lore/cosmic-cascade/) tiers named for them, [Kieme](/star-rangers/glossary/kieme/) and [Conseleme](/star-rangers/glossary/conseleme/), sit above the Worldwrights who author individual universes. Layers 3 to 5 do not travel. Templatic extent runs through this universe's compact dimensions, Physical law runs under local [Concordant](/star-rangers/glossary/concordant/) boundary conditions, and the Material layer is local by definition; all three are shaped by a dimensional structure the [Grand Ensemble](/star-rangers/lore/ensemble-multiverse/) treats as a local fact rather than a cosmic constant.
 
 Multiverse-wide is not the same as uniform, and Layer 2 is where that distinction bites. The Conceptual layer divides into **conceptual realms**: each [Metawright](/star-rangers/lore/cosmic-cascade/) holds one, and settles within it its own system of mathematical axioms and foundations — bounded by the existence constraints Conseleme sets, but not determined by them. Conseleme fixes what any mathematics must satisfy; a Metawright settles which mathematics there is. Two universes authored beneath different Metawrights therefore do not merely run on different physical law. They differ in what can be proved.
 
@@ -86,16 +86,16 @@ Two consequences the record leans on heavily.
 
 **And it reads [the Cosmic Limitation on Evil](/star-rangers/codex/cosmic-limitation-on-evil/) plainly.** That law, as its author recorded it, holds that an entity existing in service of evil dissolves and fades once it no longer serves a higher purpose. The record has met no such entity. What it holds is the pattern, and the pattern behaves as the law describes: a lie has no grounding of its own. Its structure is borrowed against a host's purpose, and when the purpose goes, the structure has nothing left to be the shape of. It does not die. It stops being instantiated, which is a different thing and looks the same from outside.
 
-## Layer 3 — Etheric
+## Layer 3 — Templatic
 
 ### Definition
-Rule-template layer governing what physical expression can remain coherent.
+Rule-template layer governing what physical expression can remain coherent. Rangers and other practitioners call it the [Etheric](/star-rangers/glossary/etheric/).
 
 ### Mechanism
-Archetypal templates constrain physical and material admissibility.
+Archetypal templates constrain physical and material admissibility. An Archewright's archetypes are shared across an archecluster, and they take hold here as this universe's own rule templates.
 
 ### Constraints
-- Etheric templates cannot contradict Cascade hierarchy constraints.
+- Its templates cannot contradict Cascade hierarchy constraints.
 
 ### Observable Effects
 - Persisting pattern behavior after local physical triggers are removed.
@@ -132,14 +132,14 @@ Material systems express lower-layer constraints through actionable processes.
 
 - No magic: every cross-layer effect requires lawful coupling.
 - Universe overlap/folding modifies geometry and observables, not hierarchy.
-- Archetypal interference is a measurable Etheric→Material transfer pattern.
+- Archetypal interference is a measurable Templatic→Material transfer pattern.
 
 ## What Exists Is Not What Is Recorded
 
 <figure class="lore-diagram">
 <svg viewBox="0 0 720 500" role="img" aria-labelledby="five-layers-order-title five-layers-order-desc">
 <title id="five-layers-order-title">The five layers in the order of constraint</title>
-<desc id="five-layers-order-desc">Five labelled boxes in one column, in the page's order: Spiritual, Conceptual, Etheric, Physical, Material, each with its one-line definition. A solid arrow runs down from each box to the next, for constraint, which runs downward and is total; no arrow runs up. Beside each box a phrase says how it registers what is below it: the Spiritual grounds without naming, the Conceptual alone keeps a register and is drawn in the accent colour, and the Etheric, Physical and Material instantiate without naming. Down the left side, one bracket spans the Spiritual and Conceptual as multiverse-wide, and another spans the other three as not travelling. The rows are the order of constraint, not positions in space.</desc>
+<desc id="five-layers-order-desc">Five labelled boxes in one column, in the page's order: Spiritual, Conceptual, Templatic, Physical, Material, each with its one-line definition. A solid arrow runs down from each box to the next, for constraint, which runs downward and is total; no arrow runs up. Beside each box a phrase says how it registers what is below it: the Spiritual grounds without naming, the Conceptual alone keeps a register and is drawn in the accent colour, and the Templatic, Physical and Material instantiate without naming. Down the left side, one bracket spans the Spiritual and Conceptual as multiverse-wide, and another spans the other three as not travelling. The rows are the order of constraint, not positions in space.</desc>
 <defs><marker id="five-layers-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" class="fill-t"/></marker></defs>
 <text x="60" y="40" text-anchor="middle" class="sm mute">extent</text>
 <text x="332" y="40" text-anchor="middle" class="sm mute">constraint runs downward, and it is total</text>
@@ -151,7 +151,7 @@ Material systems express lower-layer constraints through actionable processes.
 <text x="140" y="164">Conceptual</text>
 <text x="140" y="184" class="sm mute">Identity and meaning structures before embodiment.</text>
 <rect x="125" y="228" width="415" height="60" rx="4" class="line-0"/>
-<text x="140" y="250">Etheric</text>
+<text x="140" y="250">Templatic</text>
 <text x="140" y="267" class="sm mute">Rule-template layer governing what physical</text>
 <text x="140" y="281" class="sm mute">expression can remain coherent.</text>
 <rect x="125" y="314" width="415" height="60" rx="4" class="line-0"/>
@@ -182,7 +182,7 @@ The section under Layer 2 above records the downward gap: a pattern the Conceptu
 
 They do not, and the reason is that two different relations get run together.
 
-**Constraint runs downward, and it is total.** Etheric templates cannot contradict Cascade hierarchy constraints; boundary zones produce lawful disagreement, not law failure; Material-layer practice cannot override higher-layer constraints. Nothing at any layer escapes anything applicable above it, and drawn for this relation alone, the layers genuinely are concentric.
+**Constraint runs downward, and it is total.** Rule templates cannot contradict Cascade hierarchy constraints; boundary zones produce lawful disagreement, not law failure; Material-layer practice cannot override higher-layer constraints. Nothing at any layer escapes anything applicable above it, and drawn for this relation alone, the layers genuinely are concentric.
 
 **Representation runs upward, and it is partial.** Existing at a layer does not entail an entry at any layer above about *it*. Most of what the lower layers express is registered nowhere, and lawfully so.
 
@@ -194,7 +194,7 @@ Concentric in constraint, ragged in registration. Nothing escapes the rules; ple
 
 ### Only One Layer Keeps a Register
 
-Registration is selective by construction, not by neglect. The Etheric layer is a template layer, and a template says what may cohere — not which things did. Which instances there have been is not the kind of fact a template holds, any more than a grammar holds a list of the sentences said in it. Layer 1 grounds without naming: origin conditions, explicitly without personhood. Layers 3 to 5 instantiate without naming. Only the Conceptual layer keeps a register at all.
+Registration is selective by construction, not by neglect. The Templatic layer is a template layer, and a template says what may cohere — not which things did. Which instances there have been is not the kind of fact a template holds, any more than a grammar holds a list of the sentences said in it. Layer 1 grounds without naming: origin conditions, explicitly without personhood. Layers 3 to 5 instantiate without naming. Only the Conceptual layer keeps a register at all.
 
 ### What That Makes a Mind
 
@@ -208,7 +208,7 @@ The two gaps are not morally alike, and the record does not treat them as such. 
 
 ### Two Boundary Cases
 
-**A physical expression under no Etheric template is not something running loose; it is something that does not stay.** The Etheric layer governs what can remain coherent, and its observable is persistence after local triggers are removed. Withdraw the template and the observable goes with it: the expression occurs, and leaves no pattern. Transient by construction, not by suppression — nothing has to police it.
+**A physical expression under no rule template is not something running loose; it is something that does not stay.** The Templatic layer governs what can remain coherent, and its observable is persistence after local triggers are removed. Withdraw the template and the observable goes with it: the expression occurs, and leaves no pattern. Transient by construction, not by suppression — nothing has to police it.
 
 **A material object with no physical representation is ordinary, and the Material layer's own definition licenses it: matter, biology, technology, *and civilization*.** A debt, a rank, a jurisdiction, a certification status — no field configuration is a promise. Two consequences follow. Such an object is causally inert until coupled, since every cross-layer effect requires lawful coupling, so it acts only through those who act on it. And this is why forgery works: a status with no physical representation can be checked only by consulting a record, and a record — unlike the status it attests — is a Physical-layer configuration, which is exactly what lets it be wrong. The [uncommissioned](/star-rangers/glossary/uncommissioned/) mind wearing a lawful machine's papers is the record's worked example: it satisfies every audit that reads the certificate rather than the machine. That is not a procedural lapse awaiting a better procedure. It is structural to the kind of object a status is.
 
