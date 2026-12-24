@@ -5467,3 +5467,77 @@ Both carry a music bed (Music 0.86 and 0.71 on the tagger).
 **Filed, 22 December 2026,** at Dermot's *"Yes, file it"*, on this clip: `link-mast-candidate-3.mp4` as made, as `src/video/twenty-nine-of-thirty-one.mp4`, with its poster at 9 s, after *a third of a turn, and was still*, under the proposed caption. Tagged `composite-ai`. Filed with its flaws named to him: the woman at the right crosses one leg for a while, the head can read as a solar panel at the end, and the coveralls are thin for the cold. The chapter's still kept its first hut, colours and stances until later the same day, when it was replaced to match (`images.md`, section 134).
 
 **Sound softened, 22 December 2026.** Dermot listened to the filed clip: *"It sounds like rushing wind."* Asked whether to soften it, he answered *"Soften it"*. The rush was mostly the hush made for the head's movement, which stood about 13 dB above the wind and higher in pitch. The new track is a low, steady wind (the chapter's *in a steady wind for sixty days*), with a bearing under the movement so faint that the level hardly changes from the wait to the turn. The picture is untouched, copied frame for frame (`link-mast-candidate-4.mp4`).
+
+## Weekly clip check, 24 December 2026, written before anything is generated
+
+The third run of the weekly task (Dermot, 8 December 2026, quoted under the first, above). Opus. It writes prompts and nothing more: nothing is generated, filed or embedded, and which clip runs, if any, is his pick, each in its own session.
+
+**What was read.** The chapters new since 17 December: Season 21, Episodes 2 to 4, 6 and 7 (Episode 5 has its clip, AG); Season 22, Episodes 1 to 3; and Season 23, Episode 1. Then the new pages *Lentane*, *Ossiri* and *The Navigation Standards Board*, and the clip notes added to `images.md`. The new glossary, Codex, Journal and character pages were skimmed by their openings only. Older pages were not read again.
+
+**No clip, and why.**
+
+- *The one who went up the line at dusk* (S21E07C01), a hundred and twenty metres in twenty-one seconds. It is the best motion of the week. No photograph of an Ossiri has passed (`images.md` § 145: eight takes, each finished as a monkey, a man or a foam model), and the people's page carries a drawn plate for that reason. A body that fails held still will fail moving.
+- *The eyes closed for twelve seconds* (S21E07C02). The same body, a wait longer than a take, and § 147 keeps it unpictured.
+- *The hand on the cord* (S21E04C01). A fall of half a second, already told by its still.
+- *The raising and the throw of the javelin* (S21E07). The chapter says that nobody saw what was done when it went, and a javelin rising is filed (*Winterbourne*, I).
+- *Late Salt's step* (S22E01C01): *There was one foot, and a wait, and then three.* A gait is a motion and this one is the people's own. But a Barsuni in travelling clothes failed thirty-one takes as a still (§ 150), as an elephant, a camel and a horse. It is worth asking again when a close still of one has passed.
+- *Stops* and *The Warm Room* otherwise. A visitor standing still for ten minutes, and rain on a door: a held stillness, and a thing a camera can film.
+- *The Reply* (S22E02C01). The vessel crossing is in its filed still.
+- Season 23, Episode 1. Grades, a table and a slate. The limb that watches the door is known by its not moving.
+- The other new pages have no motion as their point, as far as they were read.
+
+One page earns a clip.
+
+### AH. Nobody behind them (lore *Lentane*, *What Kills There*; from S21E06C01, *Nobody Behind Them*, scene 1; start frame not yet made)
+
+Devised 24 December 2026, weekly task; not run; awaits his pick.
+
+**Why it earns a clip.** *Now all of them were moving, each a little after its neighbour, faster than anyone could have crossed from one to the next. There was nobody behind them.* On Lentane a stem moves when somebody is on it, and for no other reason, so the crowns of a stand go over one at a time. The squall is the one time they all go, in order. A still can show crowns leaning. It cannot show that the leaning travels. `images.md` § 134 named this as a motion a still cannot carry and left it under the hold on the stand's edge. By § 130 that hold ran *until the season's last chapter*, which is published, and the edge is in the filed picture of Lentane.
+
+**Where it goes.** On *Lentane*, whose filed picture is the same place and whose page gives the rule and the exception together. The chapter keeps its words and its own still.
+
+**What the clip leaves out, and must not deny.**
+
+- **The people of the stand.** On that morning every one of them in sight took hold, four of them on the stems of the break. The frame is a part of the stand away from the break, and nobody is seen in it. **No caption or alt text may say that the stand is empty.**
+- **Their voices.** The sound of *take hold* is heard in the chapter. It is *not the party's to use*, and no clip makes one up.
+
+**The mount.** A reconstruction made at the story's present, which this file allows (*What a generator may make*), and the caption says so. The party had one long lens, at the shelter wall, and Nakagawa did not have it round to the stems in time.
+
+**The motion.**
+
+- **Direction.** From left to right, as Strozzi saw it.
+- **Speed (guessed).** The frame takes in about seventy-five metres of the stand, by the poles drawn into the filed picture. The front crosses it in about six seconds, which is twelve or thirteen metres a second.
+- **The lean (guessed).** Each crown goes over by about two metres, a third of its own width.
+- **The swing.** A stem of this height takes about ten seconds to go over and come back (`species-design.md`, *Lentane*, points 5 and following, gives 10.5 to 13.5 with a person aboard). So a crown takes two or three seconds to lean, and only the first ones have time to come back. Nothing is speeded up, and a crown that whips to and fro is wrong.
+- **The control** is in the same frame: the crowns that the front has not yet reached stand still.
+
+**The start frame does not exist yet.** It is a crop of the filed picture's full-size take, the upper left five eighths of its width: crowns, stems and sky, with no ground, no poles and nothing of the break. A trial crop was looked at on 24 December. **At that size the crowns read as a row of brooms**, more than they do on the page, where that flaw was passed and named. A row of brooms waving would be comic. So the crop is edited first, at his pick, with `scripts/image-edit.js`:
+
+> Edit this photograph. Keep the camera, the framing, the sky, the light, the colours, every bare stem and the place, height and size of every crown exactly as they are. Change only the surface of the crowns. At present they look like brooms or brushes, made things, all alike. Make them living growth on very tall plants. Each crown keeps its outline, narrow where it leaves the stem and widening steadily upward to an open top, but it is built of many stiff, flat, narrow blades of unequal length and width, some split, some missing, overlapping in several layers, with depth and shadow between them, so that every rim is ragged and uneven and no two crowns are alike. The stem flares and divides into the blades gradually, with no knot, collar, ring or binding. The blades stand up stiffly and do not droop, curl or hang. Dark bronze-brown with a dull wine tint, a few of the older ones greyer. A real photograph through a long lens, all of it sharp, thin clear air, fine grain. No creature, no person, no bird, no lettering. No brooms, brushes, baskets, shuttlecocks, palms, pines, papyrus, bamboo or grass.
+
+**Judging the start frame**, at full size and at 300 pixels. It fails if the first word for it is still *brooms* or *brushes*; if the crowns droop like palms; if a stem or a crown has moved or changed size, since the filed picture is the same place; or if anything can be taken for a body. If two rounds do not mend the brooms, the clip is not run.
+
+**The shared preamble, as used.** As in the chapter clips: the fixed mount displaces the camera drift, since a travelling lean can only be read against a frame that does not move, and deep focus displaces *shallow depth of field*. The line *no event arriving suddenly* is kept for the camera and given up for the wind, which arrives.
+
+**The clip's prompt.**
+
+> Documentary footage through a long lens from a camera fixed rigidly to a heavy stand far out on open rock on another world, in the year 2842, eight centuries from now. The camera cannot move: it does not pan, tilt, drift, zoom, shake or follow, and the frame stays exactly the same from first to last. Long unbroken take, one shot, no cuts, deep focus, real time. Start exactly from the attached photograph and keep everything in it: the long row of very tall, bare, slender grey-brown stems standing close together, each with one stiff upright dark bronze-brown crown at its top, the crowns meeting in one nearly level line against the high pale empty sky. For the first two seconds nothing moves at all. Then a squall of clear, dry, invisible wind reaches the stand at the left edge of the picture and runs along it to the right. The crown at the far left leans over to the right, slowly and heavily, by about a third of its own width, its tall stem bending with it in one long smooth curve. A moment later the next crown leans, and then the next, each a little after its neighbour, so that the leaning travels along the row from left to right in one front and takes six seconds to cross the picture. Ahead of the front the crowns still stand perfectly still. Behind it the level line of the tops is broken and uneven, and the first crowns are slowly swinging back. Each crown moves as one stiff heavy thing on the end of a very long springy pole, and takes about ten seconds to go over and come back. The leaning that travels from left to right is the only motion. Diegetic daylight only, which does not change; nothing glows. Photographed, not rendered: real plant surfaces, thin clear air, fine grain, muted natural colour. Restrained, patient, quietly dramatic. 24 fps, 16:9 landscape, 10 seconds. No creature, animal, bird, person or body on any stem. No dust, smoke, mist, rain, cloud, lightning, leaves or debris in the air. No blades fluttering, drooping or streaming like grass, palm fronds or hair; no stem snapping, falling, crossing another or coming out of the ground; no brooms or brushes. No crowns all swaying together, no fast to-and-fro shaking, no time-lapse, no slow motion. No voice, no call, no cry, no music. No camera travel, no dolly, no following shot.
+
+The shared negative follows whole.
+
+**Heard.** A low, steady, open wind that rises a little as the front passes, and a dry stiff rustle, far off. No voice of any kind. Grok's tracks often carry a music bed, so expect to replace this one with made air, kept low: Dermot heard the first track of AG as *"rushing wind"* and had it softened.
+
+**Judging a take.** Four frames cannot judge an order. Read every frame from 1.5 s to 9 s, and mark for five crowns across the picture the frame in which each first moves. The five must come in order from left to right, spread over about four to seven seconds. It fails if:
+
+- the crowns move together, or in any other order, or before the first second and a half;
+- the far right-hand crowns are already moving when the front is at the left, since they are the control;
+- a crown goes over and back in less than about seven seconds, or the blades flutter or stream;
+- a crown leans by more than about its own width, or a stem breaks, slides, crosses another or loses its crown;
+- it reads as brooms or brushes being waved, or as wheat, reeds or palms in a breeze;
+- anything on a stem can be taken for a body, or a bird, dust, rain or cloud appears;
+- the light changes, the camera moves or any lettering appears;
+- by ear, there is a voice, a cry or music.
+
+Two takes at most. If the order is right and only the blades flutter, that is a fault to put before him and not a reason for a third.
+
+**When it is filed** (only at his word): `src/video/lentane.mp4` with `lentane-poster.jpg` at about 5 s, the front half way; both tagged as generated and listed in `src/_data/provenance.json`; a line in `lib/videos.js` and one in `src/video/README.md`; and the `<video>` block in *What Kills There*, after the paragraph on the squall. Proposed caption: *A reconstruction, ten seconds: a squall reaches part of a stand on Lentane and runs along the crowns, each going over a little after its neighbour.*
