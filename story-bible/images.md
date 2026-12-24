@@ -17953,3 +17953,36 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **What made the marks right.** They were drawn first by script as a shaded relief (`marks.py`, kept beside the candidates) and sent as a second reference picture, one tablet for each piece, with the filed § 152 picture as the first. Both takes copied all four exactly. **Use this whenever a picture must carry exact marks.**
 
 **What failed.** *The pressing* (two takes, words only): the frame showed part of a bare face, where everyone wears a mask, with a coat's zip and a kitchen knife of our own century.
+
+### 155. Lore illustration — *Stand One* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** The page had no picture, which showed once the Atlas set it under Mars. Dermot, 24 December 2026, verbatim: *"Yes, make a picture for Stand One"*. Shown two candidates with a recommendation, he chose, verbatim, *"Use A"* (`origin: accepted`). Not taken: **B**, the roofed reach seen from the open ground above. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\stand-one-picture\`.
+
+- **`stand-one.jpg`** — *The oaks have grown taller and more slender than the stock they came from, and the wood is dim at noon.*
+  - **Canon the picture asserts:** tall slender oaks under a roof on a rift floor; alder's place along the water; still air, still water and leaves that lie where they fell; dim even light; crowns dying back at one end. It agrees with Edda Fernhaugh's portrait (the red wall, the pale pink roof, the ferns).
+  - **Guessed:** how wide the rift is, the roof's look, the stream, the walker. The page still says that the rift's length is not held.
+  - **Alt, as filed:** *Very tall, slender oaks rise from ferns and undisturbed fallen leaves on the floor of a narrow rift, between walls of layered red rock. High above, a pale pink translucent roof spans the rift like an even sky. A still stream reflects it. In the distance one person in a brown jacket walks away along the bank, small beneath the trees, and a few of the furthest crowns are bare.*
+- **Flaws passed, named.** Fine curved seams still show in the roof. The trees by the stream stand almost in rows, where the trial stand might well have been planted so.
+- **Changed after his pick, as he was told it would be:** the walker's flat cap, which was of our own time, was taken off on an enlarged crop, and only the head was set back in.
+
+**What failed.** *From above* (two takes, words only): the roof read as plastic sheeting over a hole, open at both ends so that it could hold no air, with dust like paint. A next attempt needs a blockout with the ends of the reach walled.
+
+**Prompts as run** (Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`).
+
+1. The wood, words only (take 2 of 2):
+
+> Documentary photograph taken inside the world by a 29th-century camera with a real lens, available light, 16:9, at midday. Nobody poses.
+>
+> Inside an old oak wood that grows on Mars, on the floor of a long, narrow, sealed rift. The camera stands at a person's eye height and looks along the length of the rift. English oaks, a hundred and seventy years old, stand well apart in unplanned order: real Quercus robur bark, deeply ridged and grey-brown, with real lobed oak leaves, but far taller and more slender than any oak on Earth, because the weight here is a little over a third of Earth's. The trunks go up very straight and very high, thirty-five metres and more, before the first thin, long, level branches, which reach out further than such thin branches ever could at home. The crowns are light and open. At the foot of the trees are ferns, moss and a deep litter of brown oak leaves that has never been stirred by wind and lies exactly where each leaf fell.
+>
+> On both sides, between the trunks, sheer walls of layered rust-red Martian rock rise above the treetops. From rim to rim, very high above the crowns, a single pale, thin, translucent roof spans the rift, gently curved, almost without visible structure. Through it comes weak, even, butterscotch-pink daylight, less than half the strength of a day on Earth, so that the wood is dim and soft at noon and there are only faint shadows. A little fine red dust lies along the roof's edges outside.
+>
+> Down the middle of the rift a narrow, slow, clear stream lies without a ripple, with alders along it, and holds a perfect reflection. Far along the rift a few of the oaks are bare at the crown and dying back. A long way off, very small between the trunks, one person in a plain brown jacket walks away from us along the stream, and shows how tall the trees are.
+>
+> What the picture is about: absolute stillness; an oak wood that is truly a wood, and is truly not on Earth. Quiet, old, kept, a little strange. Not a fairy tale, not eerie.
+>
+> True muted natural colour, natural exposure for a dim place, deep focus, real leaf and bark texture, sensor grain. No lamp, no glow, no beams of light, no mist, no birds, no path with edges, no fence, no sign, no lettering, no greenhouse of small panes, no steel trusses. Never a render, a painting or an illustration.
+
+2. The ribs taken out of the roof (take 1 of 2), on step 1:
+
+> Edit this photograph. Keep every tree, leaf, fern, the stream, the reflection, the leaf litter, the red rock walls, the walking person, the light, the colour and the framing exactly as they are. Change only the roof: the thick curved ribs and the grid of lines are gone. The roof is one single, continuous, very thin, pale pink translucent membrane, gently curved from rim to rim, high above the crowns, with at most two or three hair-thin seams that can hardly be seen, and a little rust-red dust lying along its edges where it meets the rock. It should read as a pale even sky until one looks twice. The reflection of the roof in the stream matches. It stays a real photograph with grain.

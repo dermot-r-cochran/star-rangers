@@ -11,6 +11,8 @@ era: historical
 galaxy: "Milky Way"
 system: "Sol System"
 within: "Mars"
+image: "stand-one.jpg"
+image_alt: "Very tall, slender oaks rise from ferns and undisturbed fallen leaves on the floor of a narrow rift, between walls of layered red rock. High above, a pale pink translucent roof spans the rift like an even sky. A still stream reflects it. In the distance one person in a brown jacket walks away along the bank, small beneath the trees, and a few of the furthest crowns are bare."
 locationType: "Wood"
 ---
 
@@ -42,6 +44,6 @@ Stand One is kept under Mars's own civic government. The Star Rangers have no st
 
 ## What the Record Does Not Hold
 
-Which rift, and its latitude. The length of the roofed reach and the number of its trees. The names of the proposal's sponsors, and the year of the council's vote. Who planted the oaks. No picture of the wood is filed yet.
+Which rift, and its latitude. The length of the roofed reach and the number of its trees. The names of the proposal's sponsors, and the year of the council's vote. Who planted the oaks.
 
 See also: [Edda Fernhaugh](/star-rangers/characters/edda-fernhaugh/), [Mars](/star-rangers/lore/planets/mars/), [The Forest Is Waiting](/star-rangers/lore/the-forest-is-waiting/), [Climate Repair and the Origin of Terraforming](/star-rangers/lore/climate-repair-and-terraforming/), [Frontier Transformation Protocols](/star-rangers/lore/frontier-transformation-protocols/).
