@@ -71,7 +71,7 @@ The mind begins generating trajectories not directly derivable from inherited te
 
 ### Relation to CEI and AUC
 This phase is a major CEI amplifier.
-AUC rewards increase sharply when divergence yields usable new structure.
+AUC credit increases sharply when divergence yields usable new structure.
 
 ## Phase 4 — Recursive Interiorization
 
