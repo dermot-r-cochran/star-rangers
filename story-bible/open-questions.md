@@ -1191,13 +1191,15 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*. **Closed 14 December 2026 (stale):** the hives and stand were edited and the image_alt changed in #2799 (13 December 2026).
 
-## S22E05, *Pressed* — `intake-2026-12-24-s22e05.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 5"*; HELD for his reading, six choices open
+## S22E05, *Pressed* — `intake-2026-12-24-s22e05.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 5"*; RULED the same day, all as recommended (`origin: accepted`)
 
-The fifth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 5"* (`origin: his`). The treatment's fourteen choices, the designs' seven and twelve, and the choices of Episodes 1 to 4 are `origin: accepted`. Everything else in the chapter is `origin: extension`. **Nothing below is ruled.** Each choice is `origin: recommendation`, with (a) recommended.
+The fifth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 5"* (`origin: his`). The treatment's fourteen choices, the designs' seven and twelve, and the choices of Episodes 1 to 4 are `origin: accepted`. Everything else in the chapter is `origin: extension`.
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the six, verbatim *"All as recommended"*, to *"Publish Episode 5 with all six recommendations?"* He was shown the opening, Late Salt's *"I do not press yours"*, the first firing, the handing of the half and the ending, with a link to the whole chapter, and the six choices in short with their alternatives.
 
 **In brief.** One chapter, three viewpoints (Late Salt, Katrin Almeric, Juna Varrow), about 4,600 words of prose. In the dry season Late Salt comes up with clay from home, finds the ledge bare, and presses a piece of their own there where the party can watch. Late Salt will not press the physician's, and says the one thing about a working as *Given*, *"and I do not say it of the cloud"*. Katrin Almeric presses the table's failure. Her first firing bursts, and she has it entered as a failure and presses that, and then the warm room's door and catch. Sabine Greenward comes down on her own terms and is handed her part at the foot of the stair. Four parts stand beside the warm room. No lore, glossary or character page is written, and no image or prompt is made.
 
-**The choices as put:**
+**The choices as put, (a) taken in each:**
 
 1. **On what terms Sabine goes down:** (a) her own, nine days and up on the tenth, by the table as it stands, with nothing written on it; (b) the half is carried up to her at the rim; (c) she comes down and no term is said.
 2. **Late Salt's looks in the wet, and why the dry:** (a) two looks that found nothing, which the wet excused, because clay pressed in the wet does not dry, so that pieces are pressed in the dry; (b) Late Salt stayed at home until the dry; (c) the looks, with no excuse given.
@@ -1208,7 +1210,7 @@ The fifth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 Decem
 
 **Said in the intake and not a choice.** Eight things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: a carrier does no workings away from home, so Late Salt presses at the ledge and fires at home; Episode 4 closes on *"The saying comes first"*, and the physician cannot say three more sentences, so a piece for a failure that fell on nobody is read as its own report; and a row of four is eight parts, three of which have nobody to go to.
 
-**For Opus.** A read of the chapter before he sees it. The dry-season counts on the door's piece (three) and the catch's (six). Whether the first weeks of the dry fall in 4275. Whether a damp piece bursts in a box kiln at 2.19 bar and dries in seven days in dried air. A chapter image and its prompt.
+**For Opus: done the same day** (the intake, *Opus review*): the counts, the year, the drying and the firing all agree. **Owed, and not a decision:** a chapter image (Opus's prompt).
 
 ## S22E04, *Here, Then* — `intake-2026-12-24-s22e04.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; RULED the same day, all as recommended (*"Approved"*, `origin: accepted`)
 
