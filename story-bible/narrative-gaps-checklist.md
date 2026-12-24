@@ -278,7 +278,9 @@ against `src/seasons/` on 20 October 2026 and held.
   Episode 1, S22E01C01 *Stops*, was drafted on 23 December 2026 at his
   *"Start Episode 1"* (`intake-2026-12-23-s22e01.md`). It registers the
   thread and Season 22. He ruled its choices the same day (*"All as
-  recommended"*), and it is published. The season joins the tables above when its last
+  recommended"*), and it is published. Episode 2, S22E02C01 *The Reply*, was drafted the
+  same day at his *"Go ahead"* (`intake-2026-12-23-s22e02.md`) ruled on 24 December
+  (*"All as recommended"*) and published. The season joins the tables above when its last
   chapter lands.
 
 ### Thread completion: the map of 27 November 2026
