@@ -1,0 +1,3 @@
+### Added
+
+- **Brígh Tennant** (`src/characters/brigh-tennant.md`, `story-bible/intake-2026-12-24-brigh-tennant.md`, 2026-12-24, Fable). One more seed of 8 December (`origin: accepted`) gets a page, under his direction of 15 December to add new characters. She is a Survey Corps rigger aboard one of Callisto Station's survey craft, who writes out every outing move by move before she sleeps; with one crewmate, whom the page does not name, some entries were written the next morning. New (`origin: extension`, every choice his to amend): the survey craft carry a crew, and her rank, dates and work. No chapter and no image; a portrait, a design sheet and Opus's check of the figures are owed.
