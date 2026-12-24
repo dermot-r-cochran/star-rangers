@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## The Ilveth body: which outline — `species-design.md` (*Ilveth — the outline of the body, as options*), 24 December 2026 — DESIGNED by Fable at his *"Yes - option 1 as recommended"* (23 December 2026); OPEN, his: three outlines and the null choice, none chosen; the pull request is held for him
+## The Ilveth body: which outline — `species-design.md` (*Ilveth — the outline of the body, as options*), 24 December 2026 — DESIGNED by Fable at his *"Yes - option 1 as recommended"* (23 December 2026); RULED 24 December 2026, *"All as recommended"*: A, the arch; one clause in `ilveth.md` left open
+
+**RULED 24 December 2026: A, the arch** (`origin: accepted`). Shown the four choices in brief, (a) the arch, recommended, (b) the lean-to, (c) the open bowls and (0) leave it as it is, and told that no picture had tested any of them and that the figures still needed the Opus check, he answered, verbatim: *"All as recommended"*. Choice 1 is (A). Choice 2, whether `ilveth.md` gains a clause, was not put to him: the page stays as it is, and the question comes back when a frame is filed. Choice 3 falls with (B). The figures were checked on Opus on 24 December 2026 and hold. The choices are kept below as they were written.
 
 On 23 December 2026 he approved a redesign of the outline of the Ilveth body, verbatim *"Yes - option 1 as recommended"* (`origin: accepted`, as the working folder's `TODO.md` records it; what else he was offered that day is not in this repository and is not restated). The options are a design inside what `src/lore/ilveth.md` already says (`origin: extension`), in the story bible only. Nothing is written to `src/`. No prompt is written, and no picture or model is made. The filed picture stays up until he chooses (his *"Keep the filed image for now"*, 12 October 2026). A people's designed body is his (`CLAUDE.md`, *Never without Dermot*), so nothing here is settled by recommendation.
 
@@ -251,7 +253,7 @@ On 23 December 2026 he approved a redesign of the outline of the Ilveth body, ve
 
 **The choices** (set out in full in the section, with the figures):
 
-1. **Which outline. OPEN.**
+1. **Which outline.** Ruled: (A).
    - **(A) The arch.** The forward third of the body stands up from the ground as a closed arch with the sky showing through it. The crown is the top of the arch. The body comes down again in front of it to a blunt fore end, and the working limbs are there, under the small eyes.
    - **(B) The lean-to.** The vanes hang past the flanks to the ground, so that no limb and no gap shows. The roof line climbs to a brim, and the mirror hollows look out from under it. This is Opus's suggestion, that the vanes should lead the outline, in its strongest form.
    - **(C) The open bowls.** The body as the page gives it, drawn to the page's proportions with five pairs of limbs, and the hollows as open bowls standing on the crown and not holes sunk in it.
@@ -263,7 +265,7 @@ On 23 December 2026 he approved a redesign of the outline of the Ilveth body, ve
 
 **A reading taken, his to correct.** The Suvra Kel brief says knee height (his *"size is fine"*, 23 August 2026) and the `ilveth.jpg` prompt says waist height. The section reads them together: the back at the knee, and the crown at the waist or lower.
 
-**Owed, and not decisions.** An Opus check of the section's figures, whichever he picks. After his choice: a study of the chosen outline in daylight and in the thermal band (Opus; from a blockout for (A)); then the body written into the section in place, the prompts of record, the re-made frames and their alt texts, the body line in `civilian-dress.md`, and the Ilveth row of the Peoples and Bodies extractor, which will warn until then that the new section is no row's design.
+**Owed, and not decisions.** A study of the arch in daylight and in the thermal band (Opus; from a blockout); then the body written into the section in place, the prompts of record, the re-made frames and their alt texts, the body line in `civilian-dress.md`, and the Ilveth row of the Peoples and Bodies extractor, which will warn until then that the new section is no row's design.
 
 ## The Cerebraun answer for *What Do They Tell Their Children About Us?* — `intake-2026-12-23-what-they-tell-their-children.md`, addendum, 23 December 2026 — RULED, and published
 

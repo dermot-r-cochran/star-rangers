@@ -3611,7 +3611,7 @@ the animals.
 
 **Portraits, ruled 24 October 2026** (Dermot's *"Option 1"* and *"Infra red would be ok if it made sense"*): the Ilveth are not recordable in visible light in any way that says who they are, so an Ilveth portrait is a thermal-band frame, the record's own imager's view (`images.md`, *When a being cannot be photographed*, and § 31, Idrun Hesk). The filed visible-light frames (`suvra-kel.jpg`, the held `ilveth.jpg`) are not changed by this.
 
-**The outline of the body is open, 24 December 2026.** Three outlines and the null choice are put to him in *Ilveth — the outline of the body, as options*, at the end of this file. The portrait ruling above stands under every one of them, and nothing in this entry changes until he chooses.
+**The outline of the body, ruled 24 December 2026: the arch** (*"All as recommended"*). It is option A in *Ilveth — the outline of the body, as options*, at the end of this file. The portrait ruling above stands with it. No picture of it exists yet.
 
 - **Derived.** Sardain's life crowds into *"geothermal provinces where the
   biosphere itself has always crowded"*. Heat is the only wealth, and
@@ -8303,9 +8303,11 @@ he asks for them.
 
 ---
 
-## Ilveth — the outline of the body, as options (24 December 2026, Fable, at Dermot's *"Yes - option 1 as recommended"*) — OPEN: three outlines and the null choice, none chosen
+## Ilveth — the outline of the body, as options (24 December 2026, Fable, at Dermot's *"Yes - option 1 as recommended"*) — RULED 24 December 2026, *"All as recommended"*: A, the arch
 
-**Status: three options, one recommended, none chosen.** On 23 December 2026 he approved a redesign of the Ilveth outline, verbatim *"Yes - option 1 as recommended"*, as the working folder's `TODO.md` records it. What else he was offered that day is not in this repository and is not restated here. A people's designed body is his to decide (`CLAUDE.md`, *Never without Dermot*), so this section settles nothing. It writes no image prompt and makes no picture and no model. Nothing under `src/` changes, and the filed picture stays up until he chooses (his *"Keep the filed image for now"*, 12 October 2026). The question is indexed in `open-questions.md`.
+**RULED 24 December 2026: A, the arch** (`origin: accepted`). Shown the four choices in brief, (a) the arch, recommended, (b) the lean-to, (c) the open bowls and (0) leave it as it is, and told that no picture had tested any of them and that the figures still needed the Opus check, he answered, verbatim: *"All as recommended"*. So A, below, is the Ilveth outline, to be studied from a blockout before any prompt. B, C and 0 are kept as what he was offered and did not take. The change to a published line that A raises was not put to him and stays open: `ilveth.md` is unchanged for now. The figures were checked on Opus the same day and hold.
+
+**Status as first put to him: three options, one recommended, none chosen.** On 23 December 2026 he approved a redesign of the Ilveth outline, verbatim *"Yes - option 1 as recommended"*, as the working folder's `TODO.md` records it. What else he was offered that day is not in this repository and is not restated here. A people's designed body is his to decide (`CLAUDE.md`, *Never without Dermot*), so this section settles nothing. It writes no image prompt and makes no picture and no model. Nothing under `src/` changes, and the filed picture stays up until he chooses (his *"Keep the filed image for now"*, 12 October 2026). The question is indexed in `open-questions.md`.
 
 **In brief.** Three outlines, and the choice to change nothing:
 
@@ -8501,7 +8503,7 @@ Of his 19 December line, *"If a non-human people look like strange beings from a
 - **One great open hood.** It was drawn twice in October, as a hooded robe and as a monk's cowl.
 - **The forward third reared upright.** A cobra, a rearing caterpillar or a centaur. It is also held up, not propped (S3).
 
-### Figures (worked on Fable, 24 December 2026; not yet checked: for Opus)
+### Figures (worked on Fable, 24 December 2026; checked on Opus the same day, no correction)
 
 Sardain's temperature, gravity, air pressure and radius are on no page. So are the body's density and heat capacity. Every such input below is a working assumption and is labelled as one. None of it is canon, and none of it is proposed for a page.
 
