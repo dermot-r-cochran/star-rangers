@@ -219,6 +219,8 @@ Everything in this table is Fable's choice. None of it is his ruling, and all of
 
 ## Open points, as options
 
+**RULED 24 December 2026** (`origin: accepted`). Asked whether, at her one-person post, a wait of up to about forty days for a ship for anything the sick bay cannot treat fits his rule that healthcare is always met, with (a) yes, as drafted, recommended, and (b) no, change it, he answered, verbatim: *"All as recommended"*. Point 7 is (a), and the page is published as drafted. Points 1 to 6 were not put to him one by one: each stands as drafted, his to amend.
+
 None of these is a dilemma. Each stands as drafted unless he says otherwise.
 
 1. **Where the post is.** (a) The unnamed outward end of one route, as drafted. (b) The same, with a name of his for the post or its star. (c) Verlan Relay, taking the Codex account's installation as the place, with her as the keeper who came after its monitor. **Recommended: (a).** Basis: it asserts the least; a name is his to give; and (c) would rest a canon page on a Codex author's account and set her beside the one story the page is written to be unlike.
@@ -233,7 +235,7 @@ None of these is a dilemma. Each stands as drafted unless he says otherwise.
 
 - **A portrait or an illustration.** No image was generated and no prompt was written, since image prompts are Opus's. Until one is filed the page is pending under the rule that every page carries an image.
 - **A sheet in `starship-design.md`** for the post, before any picture of it: the figures above are the start of one. It is not added here, since that file gained a sheet for Season 22 on 23 December and this change keeps clear of it.
-- **The figures and the physics**, which are Opus's to check.
+- The figures and the physics were checked on Opus on 24 December 2026, with no correction.
 - **A chapter**, when one wants her. Nothing here proposes a season, a thread or an edition.
 
 ## Where it lands
