@@ -1160,7 +1160,7 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 The fourth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 4"* (`origin: his`). The treatment's fourteen choices, the designs' seven and twelve, and the choices of Episodes 1 to 3 are `origin: accepted`. Everything else in the chapter is `origin: extension`. Each choice below is `origin: recommendation` until he rules.
 
-**In brief.** One chapter, three viewpoints (Katrin Almeric, Sabine Greenward, Late Salt), about 3,800 words. Sabine Greenward comes up the stair by the table after forty-three days at the terrace, with every halt kept, and wakes with a sore shoulder. A day in the pressure shelter mends it. The physician works out why and cannot finish: the long stay and the long life were on the stair for the first time on the same climb. Days later, at the terrace, Late Salt asks after her, and the physician says, in a sentence learned by ear, *"The standing on the stair did not keep her: it failed, for her, here, then."* No lore, glossary or character page is written, and no image or prompt is made.
+**In brief.** One chapter, three viewpoints (Katrin Almeric, Sabine Greenward, Late Salt), 4528 words of prose. Sabine Greenward comes up the stair by the table after forty-three days at the terrace, with every halt kept, and wakes with a sore shoulder. A day in the pressure shelter mends it. The physician works out why and cannot finish: the long stay and the long life were on the stair for the first time on the same climb. Days later, at the terrace, Late Salt asks after her, and the physician says, in a sentence learned by ear, *"The standing on the stair did not keep her: it failed, for her, here, then."* No lore, glossary or character page is written, and no image or prompt is made.
 
 **The choices as put, (a) recommended in each:**
 
@@ -1169,11 +1169,13 @@ The fourth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 Dece
 3. **The log:** (a) the master reads *"One incident. The physician has it"*, and she gives it; (b) she reads the log herself; (c) the log is not on the page.
 4. **How much of the debt is on the page:** (a) the interpreter's warning, two sentences of custom in the carrier's block, and the carrier's *"I will look for where it stands"*; (b) no clay named; (c) the interpreter tells the physician all of it beforehand.
 5. **Where the chapter ends:** (a) on Late Salt, *"The saying comes first, and the clay after"*; (b) on the physician and the only sheet there is.
-6. **Five lines that come nearest to pointing or explaining:** (a) keep all; (b) cut the interpreter's paragraph on the two ways to build it; (c) cut *"handed on what it said"*; (d) cut the verse had by ear.
+6. **Seven lines that come nearest to pointing or explaining:** (a) keep all; (b) cut the interpreter's paragraph on the two ways to build it; (c) cut *"handed on what it said"*; (d) cut the verse had by ear; (e) cut the physician's look back at what the camp told a carrier earlier in the wet; (f) cut the carrier's *same first word* sentences.
 7. **The table and the eldest:** (a) nothing is written on the sheet, and she stays on the plains *"for a while"*; (b) a limit of ten days is set now, which would spend Episode 7's added stop.
 8. **Body clocks** (his idea: Alvane's day is 27 hours): (a) left out of this episode, with Episode 6 named as a better home; (b) two sentences in scene 1, given in the intake; (c) a design note first.
 
 **Said in the intake and not a choice.** Seven things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: the design's own reasoning cannot produce the shoulder, so the physician is left needing *"a rate and a limit"* from one case; the long stay and the long life are confounded, since no stay before was longer than sixteen days; the shelter's twenty hours is shorter than the climb that failed, which the page meets with *"a richer air through a mask"* and which is **for Opus**; and *here* is said at the terrace, while the pain showed on the plains.
+
+**Owed.** The `benevolent-critic` and `style-critic` passes and an Opus read: none was run on the draft.
 
 **For Opus.** The shelter's twenty hours. The counts of climbs (611, 86 of them hers, a longest earlier stay of sixteen days), which are chosen. Where in the wet season Episode 1 falls. A chapter image and its prompt.
 
