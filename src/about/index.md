@@ -66,6 +66,12 @@ eleventyComputed:
   browser details in memory for up to eight hours, and does not write them to disk. Its own
   <a href="https://www.goatcounter.com/help/privacy">privacy page</a> has the details.
 </p>
+<p>
+  If you would rather not be counted, <a href="{{ site.url }}#toggle-goatcounter">turn counting off
+  in this browser</a>. A message will confirm it, and opening the same link again turns counting back
+  on. The choice is remembered by a small setting kept in this browser only, so it has to be made
+  once in each browser you use.
+</p>
 
 {% endif -%}
 <h2 id="how-this-site-is-written">How this site is written</h2>
