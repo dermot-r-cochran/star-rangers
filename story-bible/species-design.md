@@ -611,6 +611,8 @@ being the only wealth. The remaining open ends (Sardain's location, the
 star's name, a named individual, a pronoun paradigm) are in
 `open-questions.md` under "Decisions awaiting Dermot".
 
+*(24 December 2026: this file had no body section for the Ilveth until the one at its end, *Ilveth — the outline of the body, as options*. The lore page gives the body in two sentences, and the pictures made from them are why that section exists.)*
+
 **And a seventh is on the page** — the Ovruhn of Thavren
 (`src/lore/ovruhn.md`, drafted 29 August 2026 from the hybrid-species
 direction after Dermot ruled the convergent-alien reading, and live canon
@@ -3608,6 +3610,8 @@ the animals.
 ### Ilveth — Sardain
 
 **Portraits, ruled 24 October 2026** (Dermot's *"Option 1"* and *"Infra red would be ok if it made sense"*): the Ilveth are not recordable in visible light in any way that says who they are, so an Ilveth portrait is a thermal-band frame, the record's own imager's view (`images.md`, *When a being cannot be photographed*, and § 31, Idrun Hesk). The filed visible-light frames (`suvra-kel.jpg`, the held `ilveth.jpg`) are not changed by this.
+
+**The outline of the body, ruled 24 December 2026: the arch** (*"All as recommended"*). It is option A in *Ilveth — the outline of the body, as options*, at the end of this file. The portrait ruling above stands with it. No picture of it exists yet.
 
 - **Derived.** Sardain's life crowds into *"geothermal provinces where the
   biosphere itself has always crowded"*. Heat is the only wealth, and
@@ -8296,3 +8300,233 @@ he asks for them.
 **Pictures.** Studied on 23 December 2026 from a blockout (`scripts/blockouts/barsuni-a.py`), twelve takes. The count held in all of them. The attractor is an **elephant**: a single thick limb in front with an eye near it draws a head and a trunk. He said, verbatim, *"Keep it, use A"*, and the view at a hollow is the reference frame. Its flaws, and what the next prompt should do, are in `images.md` § 146.
 
 **Not established.** Birth and rearing, sex, lifespan, how one person is told from another by sight, their frame on the taxonomy, marks of belonging, and any uniform equivalent.
+
+---
+
+## Ilveth — the outline of the body, as options (24 December 2026, Fable, at Dermot's *"Yes - option 1 as recommended"*) — RULED 24 December 2026, *"All as recommended"*: A, the arch
+
+**RULED 24 December 2026: A, the arch** (`origin: accepted`). Shown the four choices in brief, (a) the arch, recommended, (b) the lean-to, (c) the open bowls and (0) leave it as it is, and told that no picture had tested any of them and that the figures still needed the Opus check, he answered, verbatim: *"All as recommended"*. So A, below, is the Ilveth outline, to be studied from a blockout before any prompt. B, C and 0 are kept as what he was offered and did not take. The change to a published line that A raises was not put to him and stays open: `ilveth.md` is unchanged for now. The figures were checked on Opus the same day and hold.
+
+**Status as first put to him: three options, one recommended, none chosen.** On 23 December 2026 he approved a redesign of the Ilveth outline, verbatim *"Yes - option 1 as recommended"*, as the working folder's `TODO.md` records it. What else he was offered that day is not in this repository and is not restated here. A people's designed body is his to decide (`CLAUDE.md`, *Never without Dermot*), so this section settles nothing. It writes no image prompt and makes no picture and no model. Nothing under `src/` changes, and the filed picture stays up until he chooses (his *"Keep the filed image for now"*, 12 October 2026). The question is indexed in `open-questions.md`.
+
+**In brief.** Three outlines, and the choice to change nothing:
+
+- **A, the arch (recommended).** The forward third of the body stands up as an arch with the sky showing through it. The crown is the top of the arch, and the working limbs are on the ground beneath it.
+- **B, the lean-to.** The vanes hang to the ground all round, so that no limb shows, and the mirror hollows look out from under a brim.
+- **C, the open bowls.** The body as the page gives it, drawn to the page's proportions, with the hollows as open bowls standing on the crown.
+- **0, the body as it is.** Nothing changes.
+
+Every point is marked **derived** (it follows from a page, or from physics applied to a page), **practice** (it is in a prompt or a filed frame and on no page) or **proposed** (a choice that fits, his to overrule). The figures are gathered at the end, with their formulas, for an Opus check.
+
+**Why now.** The Ilveth have no body section in this file. The body went straight onto the lore page on 23 August 2026 (*Where this goes*, above), and every picture made from it since has come back as something from Earth (`images.md`, `ilveth.jpg` and § 31):
+
+- **12 October 2026.** Four takes of the people's picture read as a sculpted creature, and the second round turned the crown into a monk's cowl.
+- **24 October 2026.** Four takes for Idrun Hesk drew the whole body side-on with *"a face-like shield of three eye-pits"*. He ruled the same evening that an Ilveth portrait is a thermal-band frame (*"Option 1"*, *"Infra red would be ok if it made sense"*).
+- **27 October 2026.** The thermal frame read as a slug (his *"Idrun Hesk looks too much like a slug"*). With the limbs shown it was a caterpillar. With the vanes raised it was a sail-back. Vanes laid along the flank were lit signboards on a train. Eleven more frames gave a leaf, a sail, a tent, a bat's wing, neon and an animal drawn in light. He ruled *"Hesk has no visualization on record"*.
+- **23 December 2026.** Three rough 3D models read as a beetle, a woodlouse and a mushroom-capped turtle. Four edits of the filed frame's crown gave a big head on a small dog-like body, with the small eyes like a bead necklace.
+
+The record's own finding on 27 October was that *"every framing of this body lands beside an Earth animal"*, and that this *"is a body-design question, not a rendering one"*. This section takes that question up.
+
+### What the page fixes (derived)
+
+`src/lore/ilveth.md` gives the body in two sentences: *"An Ilveth is long and low: several paired limbs under a segmented body that keeps its mass near the ground and its surface small against the cold, with no fixed face to read. The forward third rises into a hooded sensory crown, and broad vascular vanes lie folded along the flank and crown like furled sails."* The rest of the page adds:
+
+- **Cold.** The body runs at the temperature of the ground it stands on.
+- **Not humanoid**, and not to be mistaken for a person *"at any distance in any light"*.
+- **Mirror-pits on the crown:** dry, polished, concave hollows that focus by reflection onto a cold sensing floor. They are wide, *"and have to be"*.
+- **A ring of small photic eyes below the crown,** near-sighted. Fine work belongs to them.
+- **Vanes** that an Ilveth floods and starves on purpose to write in warmth, and that leak when she is tired, ill or afraid.
+- **A cold chemistry.** It is deliberate, its recovery from exertion is long, and it does not tire on a watch.
+
+The character pages and the one chapter add three things a body must allow. Suvra Kel writes notes. She finds people inside collapsed structure. She speaks through a click-box on a table and reads a room with *"her crown"* (`suvra-kel.md`; S06E00C02).
+
+Every option below keeps every one of these. Where an option strains the page's wording, it says so and puts the choice to him.
+
+### What is practice, and not on the page
+
+- **Five pairs of limbs** (the `ilveth.jpg` prompt; § 31 calls the figure settled).
+- **About two people lying end to end,** some 3.5 m (both prompts).
+- **Height.** The Suvra Kel brief says *"never higher than a standing person's knee"*, and he confirmed that brief (*"size is fine"*, 23 August 2026). The `ilveth.jpg` prompt says *"no higher than a person's waist"*. The two disagree. This section reads them together: the back at the knee, about 0.5 m, and the crown at the waist or lower. That reading is his to correct.
+- **Short sturdy limbs,** the grey-blue hide, frost in the creases, bead-like small eyes and the number of pits.
+- **The filed frames are not the page's body.** `ilveth.jpg` shows about three pairs of limbs where its prompt asked for five. Its body is short and deep, where practice makes it some seven times as long as its back is high. Its crown is a head-sized bulb on a short rise, not a third of the length, and the hood is empty. `suvra-kel.jpg` has three pits side by side above a row of beads, and one ribbed vane that lies like a wing. So the body as written has never been drawn. The null choice, below, is defined with that in mind.
+
+### What Sardain does to a body (derived unless marked)
+
+- **S1. What kills is the sky.** To an Ilveth *"a body in the open is a body being spent"*. A bare back of this size loses up to about 80 W to a clear night sky (Figures 2). That is as much as the whole resting budget of an Earth cold-blooded animal of the same mass, or more, and an Ilveth's chemistry runs colder still. So the faces that look up are the ones to cover. A furled vane does that: an unflooded sheet lying over the back is a radiation shield, and each thickness cuts the loss again (Figures 2). The use is proposed. The physics is derived.
+- **S2. The body is low.** The page keeps its mass near the ground, and Sardain's warmth is in the ground (`planets/sardain.md`). That the first follows from the second is this section's reading.
+- **S3. Nothing is held up by effort for long.** Recovery from exertion is long, and a watch of three days is kept as well as in its first hour. So whatever keeps the crown raised for three days is propped or locked. It is not held by muscle.
+- **S4. The crown looks along the ground, not up.** Height buys little. Lifting the crown from knee to waist lets it see something at ground level about 34 per cent farther off, and a standing visitor only about 12 per cent farther (Figures 4). So the crown has to clear the body's own back. It does not have to tower.
+- **S5. The mirrors must stay dry.** What faces a clear night sky cools furthest, so whatever settles out of Sardain's dry air settles there first. A mirror with frost on it is blind. The page calls the pits dry and the crown hooded. So the hood is the mirrors' shield (the use proposed).
+- **S6. Fine work is done under the ring of small eyes.** They are near-sighted and they sit below the crown. So the working limbs work directly beneath the crown, within a forearm's length of it.
+- **S7. A word is cheapest on an upright face.** A face turned up shows the sky all of its heat. An upright face shows the sky half and the ground half (Figures 3). So the written face of a vane hangs or stands. It does not lie open to the sky (proposed).
+- **S8. In the thermal band a body at ground temperature has no outline against the ground.** This is his ruled medium, and `idrun-hesk.md` already says such a body *"records as almost nothing beside the warm-write"*. Only two things record. One is whatever is lit. The other is whatever stands higher than the lens, because that is seen against the cold sky. So the body's outline in a thermal frame is its skyline, taken from a lens set low. Limbs, the gap under the body, segments and folds are all at ground temperature and do not record.
+
+### Why it keeps coming back as an animal: five links
+
+A picture reads as an Earth animal when these hold together. The record shows what happens when only one is broken.
+
+- **L1. A raised mass at one end.** It is read as a head. On 23 December the crown was made broader, lower, a shield and a cap. Each was still a head, because it was still a raised front on short legs.
+- **L2. Limbs seen under the body, with a gap.** It is read as a walker: a dog, a turtle, a caterpillar. With the limbs out of view and nothing else changed, the 24 October frame was a slug.
+- **L3. Round pits sunk in a rounded mass, and beads in a row.** They are read as eye sockets and a necklace, or as a row of eyes.
+- **L4. One smooth trunk in rings.** It is read as a caterpillar or a slug.
+- **L5. A vane as one broad ribbed sheet.** It is read as a wing, a leaf, a sail or a fin.
+
+So an option is judged by how many links it breaks at once, and in which band of light.
+
+### What settles the outline: sky inside it (proposed)
+
+An Earth animal's outline has almost no sky inside it. An animal is a closed lump with parts standing out from it, and nearly the only daylight it encloses is between its legs.
+
+The Ilveth are the one people on file who carry mirrors, and a mirror shows whatever it is turned to. On Sardain, where the page's own heading is *The Sky Is the Coldest Thing There Is*, the outline that is theirs and nobody else's is one that holds the sky. It can hold it in an opening through the body. It can hold it in open bowls that show it. Both read in both bands. In daylight there is sky where an animal would be solid. In a thermal frame there is black where an animal would be grey.
+
+**Opus's suggestion, that the vanes should dominate the outline and not the crown, is not taken as the rule.** It is kept as option B, in its strongest form, so that he can still choose it. The reasons:
+
+1. **It has been tried.** Vanes laid over the whole back gave the woodlouse of 23 December. Vanes raised gave the sail-back. A lit vane gave the leaf, the sail, the tent and the bat's wing. Vanes along the flank gave the signboards.
+2. **Vanes are not the Ilveth's alone.** The Verdani's outline is its vanes, and the Solstavi's is a fan along each flank. The Ollune have filter-vanes and the Convened have hide that closes in folds. Nobody else has a mirror.
+3. **A vane shows only while she is speaking.** Folded and starved it is at ground temperature. In the thermal band a silent Ilveth would have no outline at all (S8).
+4. **The page's resting state is furled.** An outline made of spread vanes is not the body at rest.
+
+### Common to every option (proposed unless marked)
+
+- **Size** (practice). About 3.5 m long. The back at about 0.5 m. About 0.5 m wide. Roughly 0.4 cubic metres, so 360 to 400 kg if the body is about as dense as water (Figures 1). The record gives no gravity and no chemistry, and nothing below depends on the mass.
+- **Exactly five pairs of limbs** (practice). They are short and thick, and each ends in a broad pad. The foremost pair are the working limbs. They are slighter than the others, and each ends in a pad that folds along its middle to pinch, with no separate digits. How an Ilveth grips is on no page, and no option says more than this.
+- **The walk.** One pair lifts at a time, from the back forward. Eight of the ten pads are down at every moment. The back stays level and nothing sways. Her fast is another people's unhurried, as the page says.
+- **Six vanes, three to a side.** There is one crown vane and two flank vanes on each side. The flank vanes are rooted along the upper flank of the trunk, and the crown vanes along the sides of the crown. Each is rooted along a line, not at a point. Furled, it is a pleated roll along that line, as thick as a forearm. Let down, it is a sheet: about 0.4 m deep on the flank and about 0.5 m on the crown. The pleats run straight down from the root, like a blind. They do not fan out from a point, since a fan is a wing or a leaf. This is the answer to L5 in every option. The lower edge is uneven. One face of all six comes to about 2.6 square metres (Figures 3).
+- **The writing.** It is on the outer face of a vane that is let down, so it faces sideways (S7). It never fills a sheet from edge to edge, because a lit rectangle was a signboard on 27 October.
+- **The pits.** Five, of unequal size, from a hand-span to a forearm across. No two sit level side by side. That width is what a long wavelength asks for (Figures 5).
+- **Feeding is on no page, and no option settles it.** If there is an intake, it is underneath, by the working limbs, and out of every outline. Nothing on the crown opens.
+- **The hide and its colour** stay as practice has them.
+
+He asked on 23 December which peoples look *"unrealistically clumsy or awkward rather than simply odd, weird or different"*, as the working folder's `TODO.md` records it. So each option answers three checks: does the weight balance, can the working limbs reach the work, and does the body walk without lurching.
+
+### The options
+
+**A. The arch (recommended).**
+
+- **The outline in one sentence.** A long low body whose forward third stands up from the ground as a closed arch with the sky showing through it; the crown is the top of the arch, and the body comes down again in front of it to a blunt fore end that rests on the ground.
+- **From Sardain.** An Earth animal keeps its far senses and its mouth or hands on one end, so for the most part it has to choose: head up to look, or head down to work. Every change is exertion, and an Ilveth's recovery from exertion is long (S3). The arch is a body that never has to choose. The crown stays up, propped at both ends. The working limbs stay down, on the fore end, directly under the ring of small eyes (S6). She watches the horizon while she works. Of her two kinds of eye the page says *"The division of labour is total"*, and here that division is the shape of the body. The opening under the crown is a roofed place to work. What is held there is shown to the ground and to the body, not to the sky (S1). With the crown vanes let down on both sides the opening is closed, and that is the hood: a shroud over warm work, on a world where *"A working forge announces itself across a day's travel."* The arch is proposed. The reasons are derived.
+- **The shape** (proposed; Figures 6). The forward third, about 1.2 m of the body's length, is the arch. Its two feet are about 0.8 m apart and its crest is about 0.8 m off the ground. The opening is about half a metre wide and half a metre high. The arch is a strap, wider than it is thick. It is as wide as the trunk at its crest, and a little narrower at the fore end. Four pairs of limbs are under the trunk. The fifth pair is under the fore end. No limb is under the arch.
+- **Stands and moves.** The arch stands on both of its feet, with the joints between its segments held without effort, as a horse's leg is held while it sleeps standing. The page files no frame for the Ilveth, and A names none. It walks with the arch standing, and the fore pair steps last. To rest, to pass a low place or to go into collapsed structure, it lays the arch down. Then it is the page's body exactly, long and low and nowhere above the knee.
+- **Works.** At work the fore end rests on the ground on its own underside and the fore pair is free. The pair works in the opening or just in front of it, within a forearm's length of the small eyes. That is the reach.
+- **Sees and signals.** The pits are on the outer face of the crest, on its top and both sides, each turned to a different quarter. She watches all round, behind her included, without turning. The small eyes ring the underside of the crest and run a little way down its inner face. They are in shade and look at the work, and are never a row of beads on a collar (L3). The crown vanes are rooted along the two edges of the arch, and the flank vanes are on the trunk. A crown vane that is written on is let down, and it then hangs across the opening on its own side. So a frame shows either the sky through the arch or writing on the crown, not both from one side. A portrait that is to carry the outline has the crown vanes furled and the writing on the flank vanes.
+- **Why the weight balances** (Figures 6). Nothing overhangs: the arch is held at both ends. If its joints were loose, each foot would have to resist a sideways push of about half the load on it. With the joints held there is no push at all. The centre of mass is about 0.37 m up. The body would have to lean about 39 degrees to the side before it tipped. Gravity is in none of these figures.
+- **Sign of a mind.** The fore pair at work on something under the arch, while two or three pits stand uncovered and turned together toward something far off. Looking far and working near at the same moment, with different organs, is the page's division of labour made visible.
+- **Most likely mistaken for.** A looper caterpillar in mid-stride. A long-necked animal with its head down to drink. As a thing, a handle.
+- **What in the outline stops that.** A looper's loop is the middle of its body, with legs at the two ends only. Here the arch is at one end, and a long low trunk on four pairs of limbs runs on behind it. A neck tapers to a head. This is as wide as the body all the way over, and what touches the ground in front is a blunt end with one pair of limbs and no skull, jaw or eye. Neither stop has been tested in a picture. Words alone will very likely draw the neck and the head, so A wants a blockout first, as Comitari Plan D2 did.
+- **As a thermal frame** (S8). From a recorder set down on the ice, the arch stands above the lens against the sky. It is a pale grey arch on black, with black sky through the opening. A's is the only skyline here that is not a low rise to a raised end, and a low rise to a raised end is what the 24 October frame showed and what he called a slug. With the crown vanes furled the opening is clear, and the writing in such a frame is on the flank vanes, bright on grey. A written crown vane hangs across the opening and hides it from that side. One trap: a pit turned toward a warm recorder would show a bright point and read as an eye, so the pits are turned away from the lens.
+- **Links broken.** L1: nothing is raised at an end, since the crest is a middle. L3: the pits are on a strap and not in a skull, and the eyes are in shade. L2 in part: no limb is under the forward third, though four pairs still show under the trunk. Not L4.
+- **Nearest neighbours on file.** The walking Spiralite is the nearest, and this is a real cost. Its whole body is a low arch on two feet, with its working limbs hung from under the crest and its light-sense along the top. A puts the same idea, senses on top of an arch and work beneath it, on the front of a long body. What differs: A's arch is one third of an opaque, segmented body with a trunk and five pairs of limbs behind it. It carries mirrors, not spots. Its hands are at the ground end, not hung from the crest. Even so, two peoples would carry a crowned arch. The Comitari make an arch only as two people leaning. The Meridian sapients keep their hood at the fore end.
+- **Keeps and changes in `ilveth.md`.** No word of the page is contradicted. Two lines are strained, and each is a choice of his.
+  - *"The forward third rises into a hooded sensory crown"*. A reader takes the crown for the front end. Under A the body comes down again in front of it. He may (i) leave the page as it is and let the picture say it, at the cost that page and picture differ in a reader's mind; or (ii) add a clause of clarification, at the cost of an edit to a published page. The page is not locked, and the wording would be his.
+  - *"keeps its mass near the ground and its surface small against the cold"*. The arch lifts a third of the body. The centre of mass rises from about 0.31 m to about 0.37 m. Laid down at rest, the body is as the page says.
+- **Cost in portraits.** The highest. `ilveth.jpg` is re-made, and its alt text changes on the people's page and on Idrun Hesk's, which borrows the picture. `suvra-kel.jpg` is re-made with its alt text. It cannot stand as a picture of her at rest with the arch laid down, because its crown is a head with three sockets. A blockout script is owed. `civilian-dress.md`'s body line and the Peoples and Bodies row follow.
+
+**B. The lean-to.**
+
+- **The outline in one sentence.** A long low ridge roofed and walled by its own vanes, which hang past the flanks to the ground so that no limb and no gap shows; the roof line climbs over the forward third to a brim, and the mirror hollows look out from under the brim.
+- **From Sardain.** This is Opus's suggestion in its strongest form. The vanes are the wall the body carries (S1). Let down at rest and on watch, they close the space under the body, so that the belly and the flanks face only the ground. The crown vanes, furled, are the brim, and the brim is the mirrors' shield (S5). The use of the vanes is proposed.
+- **Stands and moves.** At rest the belly is on the ground, the limbs are folded and the hems lie on the ground. To walk, it gathers the flank vanes up by a hand's breadth and goes on its five pairs.
+- **Works.** The front hem lifts and the fore pair reaches out under the brim. The small eyes are in a band under the pits, just above the hem.
+- **Sees and signals.** The pits are under the brim, round the front and both sides. None looks behind, so she must turn to see there, and turning is exertion. She writes on the outer face of a flank vane as it hangs (S7).
+- **Why the weight balances.** Nothing is raised but the line of the ridge. It has the lowest centre of mass of the three: about 0.34 m standing, and about 0.22 m lying belly down. Nothing here is hard.
+- **Sign of a mind.** The front hem lifted over a piece of work, with the hollows under the brim uncovered toward it.
+- **Most likely mistaken for.** A woodlouse, a pangolin or an armadillo: a long back under overlapping covers. A slug, where the covers come back smooth. As a thing, a ridge tent or an upturned boat.
+- **What in the outline stops that.** No limb and no gap. On the Verdani, once the supports and the gap were out of view, six takes of six drew no Earth animal; but that body is round, and this one is long. The vanes are few, long and soft, three to a side, pleated straight down with loose hems. They are not rows of hard arched plates. The brim is a roof line and not a head.
+- **As a thermal frame** (S8). Almost nothing changes from the frames already tried. Pleats, hems and the hidden limbs are at ground temperature and do not record. The skyline is a long low rise to a higher front, which is the 24 October frame. The writing is on sheets along the flank, which is the layout that gave the signboards. A lifted, lit vane gave the tent. So in the band his ruling names, most of B's picture has already been made, and failed.
+- **Links broken.** In daylight, L2 and L4, and L3 in part. In the thermal band, none. Not L1 in either: the prow is still a raised end.
+- **Nearest neighbours on file.** The Solstavi are long and low with a fan along each flank. The Verdani rest on a hem and are known by their vanes. The Convened rest on their own rim under hide that closes in folds. B would be a third people whose outline is its vanes or fans, and a third that rests on its own edge.
+- **Keeps and changes in `ilveth.md`.** No word is contradicted. Two lines are strained, and each is a choice of his.
+  - *"vanes lie folded along the flank and crown like furled sails"*. B is pictured with the vanes let down. With them furled, the limbs show and it is the woodlouse again. He may (i) add a clause that the vanes are let down at rest and on watch, or (ii) leave the page and picture only those moments.
+  - *"several paired limbs under a segmented body"*. The limbs would never be seen. The filed frame's fault was a wrong count. B hides the count and does not answer it.
+- **Cost in portraits.** Both filed frames are re-made, with the three alt texts. Suvra Kel's frame, at rest at night, is the easiest B picture there is. No blockout is needed for the daylight view.
+
+**C. The open bowls.**
+
+- **The outline in one sentence.** The body the page gives, drawn at last to the page's own proportions, with five pairs of limbs that can be counted and a crown that is a thick rise a third of the whole length and not a head; and the hollows are open, thin-rimmed bowls that stand on the crown, not holes sunk in it.
+- **From Sardain.** A mirror is collecting area and nothing else, so it needs no mass behind it. Separate bowls can each be turned a little without turning the body (S3). The crown vanes close over them as the hood (S5). All of this is proposed.
+- **The shape** (proposed). The forward third rises in one line with the back, as wide as the trunk all the way, from about 0.5 m to about 0.9 m at the front. The front face drops sheer to the fore pair. There is no neck and no narrowing. The five bowls stand on its top and sides, each on a short thick root.
+- **Stands and moves.** On five pairs, two of them under the rise. The rise is carried from beneath, and nothing overhangs.
+- **Works.** The fore pair works under the front face, below the small eyes.
+- **Sees and signals.** The bowls look out to the front and both sides, and the higher ones look back over the body's own back. The small eyes ring the rise below the bowls. The crown vanes are the bowls' covers, and she writes on the flank vanes as they hang (S7).
+- **Why the weight balances.** The centre of mass is about 0.37 m up and well inside the limbs.
+- **Sign of a mind.** Several bowls turned together toward one thing while the fore pair works.
+- **Most likely mistaken for.** The same animals as now: a toad, a short-legged lizard, a water bear. The bowls would be read as ears where two stand side by side, or as a flower head, or as cup fungus on a log.
+- **What in the outline stops that.** Little. The proportion, the unequal bowls, and nothing below them that could be a mouth. The raised front on short legs is still there. On 23 December a change to the crown alone left a head on a dog-like body, and C is again a change to the crown, with the proportions put right.
+- **As a thermal frame** (S8). The skyline is a long rise with a notched top, where the rims and the hollows cut into the sky. A bowl turned to the sky is black. A bowl turned to a warm recorder is a bright point, and an eye.
+- **Links broken.** L3. L1 only weakly. Not L2 or L4.
+- **Nearest neighbours on file.** The Meridian sapients: long, low and segmented, with a hood at the fore end, a row of pits along its rim and many paired limbs. The filed Ilveth is already the nearest body on file to theirs, and C stays there. It differs by the bowls, the vanes and the dry land.
+- **Keeps and changes in `ilveth.md`.** It changes nothing and strains nothing.
+- **Cost in portraits.** The least. `ilveth.jpg` might take one more edit, but its three pairs of limbs and its short body are wrong under C too, so a re-made frame is likelier. `suvra-kel.jpg` could stand for a time.
+
+**0. The body as it is (the null choice).**
+
+Nothing changes. `ilveth.jpg` stays as the people's picture, and `suvra-kel.jpg` as hers. An Ilveth character added later does as Idrun Hesk's page does: it borrows the people's picture, or he names it as having no visualization on record. A thermal frame shows the writing and not the body.
+
+The cost is what the record already shows. The people's picture goes on being read as an Earth animal, with three pairs of limbs and a head in a hood. The Ilveth page and its pictures go on disagreeing. He could go further and name the whole people under *When no visualization is on record* (`images.md`). That rule holds only where the record has no picture, so it would mean withdrawing Suvra Kel's. It is his alone and is not proposed here.
+
+### Side by side
+
+| | A. The arch | B. The lean-to | C. The open bowls | 0. As it is |
+| --- | --- | --- | --- | --- |
+| A raised end that could be a head | No: the crest is a middle | Yes, as a prow under a brim | Yes, a third of the body | Yes, a bulb |
+| Limbs in view | Four pairs under the trunk | None | Five pairs | About three pairs, as filed |
+| Skyline in a thermal frame | An arch with sky through it | A low rise to a higher front | A low rise with a notched top | A low rise to a hood |
+| Links broken | L1, L3, part of L2 | L2 and L4, in daylight only | L3 | None |
+| Lines of the page strained | Two | Two | None | None |
+| Nearest neighbour on file | Walking Spiralite | Solstavi, Verdani | Meridian sapients | Meridian sapients |
+| Filed frames re-made | Both | Both | One, perhaps both | None |
+| Tried in a picture | No | In part (p2, and the frames of 27 October) | No | Yes; it fails |
+
+### Recommendation: A, the arch; his to overrule
+
+The basis is reasoning from the record. No picture has tested any of the three.
+
+1. **It removes the cause.** The cause named on 23 December was a raised front on short legs. B and C reshape the raised front. A has none: its highest point is a middle, with the body on the ground on both sides of it.
+2. **It is the only option that changes the skyline.** S8 shows that the skyline is all the thermal band keeps of a body at ground temperature, and that band is his ruled medium for an Ilveth portrait.
+3. **It follows from the page and contradicts none of its words.** It rests on three things the page says: a watch that does not tire, near-sighted eyes that do the fine work, and a sky that drinks what it is shown.
+4. **An arch has held before in this file.** Both study frames of the walking Spiralite drew the arch from words, with no head (31 October 2026). Their nearest reading was *"a soft worm or slug bent into a loop"*, which is A's first risk as well.
+
+What it costs. The walking Spiralite already has a crowned arch. A looper is the animal to beat. A blockout is needed before any prompt. One line of the page is read differently. Both filed frames are re-made.
+
+Of his 19 December line, *"If a non-human people look like strange beings from another world then that is a success"*: A is the strangest of the three, and it is not pulled back toward anything familiar.
+
+**If the first blockout study of A fails twice,** the next step is C, which is the cheapest to try. B is not recommended in the thermal band, for the reason given under it.
+
+**He may merge.** A can carry C's open bowls on its crest. A at rest, with the arch laid down and its vanes let down, is close to B's picture, so B's outline can be had as A's resting posture without being the body.
+
+### Weighed and not offered
+
+- **The crown in the middle of the body.** It needs *"the forward third"* changed on the page. It reads as a hat or a submarine.
+- **Both ends raised.** A scorpion or an earwig. It adds a raised tail the page does not have.
+- **The body coiled at rest.** A millipede, a snake or an ammonite.
+- **Long thin limbs.** A spider or a harvestman, as the `people-body-design` skill records.
+- **One great open hood.** It was drawn twice in October, as a hooded robe and as a monk's cowl.
+- **The forward third reared upright.** A cobra, a rearing caterpillar or a centaur. It is also held up, not propped (S3).
+
+### Figures (worked on Fable, 24 December 2026; checked on Opus the same day, no correction)
+
+Sardain's temperature, gravity, air pressure and radius are on no page. So are the body's density and heat capacity. Every such input below is a working assumption and is labelled as one. None of it is canon, and none of it is proposed for a page.
+
+1. **Size and mass.** Length 3.5 m (practice). The section is taken as an ellipse 0.50 m wide and 0.38 m deep: area π × 0.25 × 0.19 = 0.149 m². The rear two thirds is filled to 0.70 of a cylinder, since the tail tapers: 2.33 × 0.149 × 0.70 = 0.244 m³. The forward third is filled to 0.90: 1.17 × 0.149 × 0.90 = 0.157 m³. Total 0.40 m³. At an assumed 900 to 1,000 kg per cubic metre, that is 360 to 400 kg. Plan area seen from above: 3.5 × 0.50 × 0.8 = 1.4 m².
+2. **Heat lost to the sky.** P = ε σ T⁴ A, with ε = 0.95, σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴, A = 1.4 m², and nothing taken back from the sky, so this is an upper bound. The ground and body temperature T is assumed. The page says only that water is a mineral there.
+
+   | T assumed | σT⁴ | Bare back | Under one unflooded layer | Under three |
+   | --- | --- | --- | --- | --- |
+   | 150 K | 28.7 W/m² | 38 W | 19 W | 10 W |
+   | 180 K | 59.5 W/m² | 79 W | 40 W | 20 W |
+   | 200 K | 90.7 W/m² | 121 W | 60 W | 30 W |
+
+   A layer is a radiation shield. N thin shields of like surface cut the exchange to 1/(N + 1). For scale only: a large Earth reptile at rest spends on the order of 0.1 W per kilogram, so a few tens of watts at this mass. If the body holds 3,000 J per kilogram per kelvin (assumed, about that of wet tissue), 380 kg bare at 180 K cools one kelvin in about 4 hours, and in about 16 hours under three layers.
+3. **What a written vane costs.** The extra power over the same face unlit is P/A = ε σ (T_w⁴ − T⁴). At T = 180 K, a face 10 K warmer costs 13.7 W/m², and one 20 K warmer costs 29.6 W/m². At 150 K the figures are 8.0 and 17.7. At 200 K they are 18.6 and 40.0. Vane area, one face: four flank vanes at 1.1 m × 0.4 m = 1.76 m², and two crown vanes at 0.8 m × 0.5 m = 0.80 m²; about 2.6 m² in all. So half a square metre written 20 K warm at 180 K costs about 15 W, or 53 kJ in an hour. Every vane written at once costs about 76 W. This is the same order as the whole resting budget in Figures 2, which fits the page (*"Radiating a statement into a Sardain night costs real metabolic coin"*) and Idrun Hesk resting for a day after a night's telling. On an open plain an upright face sees the sky over half of its view, and a face turned up sees it over all of it.
+4. **What height buys.** The distance to the horizon goes as the square root of the eye's height, so in a ratio the planet's radius cancels. For a target of height H, the ratio of sighting distances from heights h₁ and h₀ is (√h₁ + √H) / (√h₀ + √H). From 0.9 m against 0.5 m: 1.34 for a target on the ground, 1.19 for one 0.3 m high, and 1.12 for a visitor 1.8 m tall. A's crest at 0.8 m gives 1.26 and 1.09. For scale only, on a world of Earth's radius the horizon from 0.5 m is 2.5 km off, and from 0.9 m it is 3.4 km.
+5. **How wide a pit must be.** By Wien's law a body at 310 K is brightest near 9.4 µm, and one at 180 to 200 K near 14.5 to 16 µm. The diffraction limit is θ = 1.22 λ / D. To tell two warm things half a metre apart at 3 km, θ = 1.67 × 10⁻⁴, so D = 7 cm at 9.3 µm and 12 cm at 16 µm. A pit 20 cm across resolves about 0.2 to 0.3 m at 3 km. It does at 10 µm what an 11 mm pupil does in visible light. So *"wide, and have to be"* holds, and a hand-span to a forearm is the right order.
+6. **The arch and the balance.** The arch is taken as a parabola of span s = 0.8 m and rise h = 0.4 m. Its length is ½√(s² + 16h²) + (s²/8h) ln((4h + √(s² + 16h²))/s) = 1.18 m, close to a third of 3.5 m (1.17 m). For a two-hinged arch under an even load, the sideways thrust is ws²/8h and each foot carries ws/2, so the ratio is s/4h = 0.5, whatever the weight and whatever the gravity. The arch's section tapers from the trunk's 0.50 × 0.38 m to 0.45 × 0.22 m. Its mean area is 0.113 m², its volume 0.132 m³, and its mass about 126 kg at 950 kg per cubic metre, against about 232 kg for the trunk. Heights of the centres: trunk 0.31 m (0.12 m of clearance and half of 0.38 m); arch about 0.25 + 0.6 × 0.4 = 0.49 m. Together (232 × 0.31 + 126 × 0.49) / 358 = 0.37 m. With the pads 0.30 m either side of the midline, the body tips at arctan(0.30 / 0.37) = 39 degrees. For C, with the forward third's centre at about 0.45 m, the centre of mass is at 0.37 m. For B, with the forward third's centre at about 0.385 m, it is at 0.34 m standing, and 0.12 m lower lying belly down.
+7. **Where the lens must be.** Over flat ground, a part of the body is seen against the sky only if it is higher than the lens. A lens at standing height, 1.5 m, sees none of the body against the sky under any option. A lens at 0.3 m sees whatever is above 0.3 m. On the ice it sees the whole of A's opening as sky.
+
+### What a pick starts (none of it done here)
+
+On his choice, the body is written into this section in place, with a note quoting him. A study follows, which is Opus's work: from a blockout for A and from words for B or C, in daylight and in the thermal band, on a sheet for him. Then come the prompts of record in `images.md`, the re-made frames and their alt texts, the body line in `civilian-dress.md` and the Peoples and Bodies row. Whether `ilveth.md` gains a clause is a separate question of published canon, and it is his.
+
+### What this section does not say
+
+It gives no prompt, no picture and no model. It does not give Sardain's temperature, gravity or size, which stay unheld. It does not say how an Ilveth feeds, how it is born, its frame in the taxonomy, how one person is told from another, or what it wears at home. It changes no line of any page.

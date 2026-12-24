@@ -1,0 +1,3 @@
+### Added
+
+- **The Ilveth body: three outlines put to him, and the arch chosen** (`story-bible/species-design.md`, `story-bible/images.md`, `story-bible/open-questions.md`, 2026-12-24, Fable). At his *"Yes - option 1 as recommended"* of 23 December (`origin: accepted`), the story bible gains a section of options for the outline of the Ilveth body, designed inside what `src/lore/ilveth.md` already says (`origin: extension`): the arch (recommended), the lean-to, the open bowls, or the body as it is. He chose the arch on 24 December, *"All as recommended"* (`origin: accepted`). The 23 December crown edits and blockouts are recorded under `ilveth.jpg`. Nothing under `src/` changes, no prompt or picture is made, and the filed picture stays.
