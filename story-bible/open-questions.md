@@ -1121,13 +1121,15 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*. **Closed 14 December 2026 (stale):** the hives and stand were edited and the image_alt changed in #2799 (13 December 2026).
 
-## S22E03, *The Warm Room* — `intake-2026-12-24-s22e03.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 3"*; HELD for his reading, seven choices open
+## S22E03, *The Warm Room* — `intake-2026-12-24-s22e03.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 3"*; RULED the same day, all as recommended (*"All as recommended"*, `origin: accepted`)
 
-The third chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 3"* (`origin: his`). The treatment's fourteen choices, the designs' seven and twelve, and the choices of Episodes 1 and 2 are `origin: accepted`. Everything else in the chapter is `origin: extension`. **Nothing here is ruled, and the pull request is not merged: a merge publishes the chapter.**
+The third chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 3"* (`origin: his`). The treatment's fourteen choices, the designs' seven and twelve, and the choices of Episodes 1 and 2 are `origin: accepted`. Everything else in the chapter is `origin: extension`.
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the seven, verbatim *"All as recommended"*, to *"Rule all three Star Rangers pieces as recommended?"* He was shown the opening, Clean Ash's question at the door, Katrin's reading of it and the ending, with a link to the whole chapter, and the seven choices in short with their alternatives. He was told that the answer would publish the chapter.
 
 **In brief.** One chapter, two viewpoints (Katrin Almeric, the physician, on her first page; Sabine Greenward), about 3,150 words. The warm room is nine years old and no carrier has gone in. Clean Ash, of the Bitter Water, comes down off the plains, lays a pad to the door, asks who made it, and rests outside in the rain. The physician takes that for wariness. She has the lip taken down so that rain falls on the door, and nobody goes in. No lore, glossary or character page is written, and no image or prompt is made.
 
-**The choices as put, each `origin: recommendation`, (a) recommended in each:**
+**The choices as put, (a) taken in each:**
 
 1. **What Clean Ash says:** (a) one question, *"Who made this?"*, answered with the physician's name; (b) nothing; (c) the answer taken aloud in the third wording.
 2. **How the door is rinsed:** (a) the lip is taken down and rain falls on the door, with nothing wiped; (b) rain caught as it falls and poured by hand, the lip kept; (c) water from the catch.
@@ -1139,7 +1141,7 @@ The third chapter of Season 22, *A Half Abroad*, drafted on his word of 24 Decem
 
 **Said in the intake and not a choice.** Three things in the brief cannot be met as written. *"Finds no maker on it"* and *"does not even read as a courtesy"* are a Barsuni's knowledge, and the chapter has two human viewpoints, so they reach the page only as the pad and the question. The two failures are in the keeper's file as work done, as Episode 1 already says of the door seal, and are not *unrecorded*. And *rinses the door in rain* is the lip taken down. Nobody of the party can stand in the room at its figures, and the page says so.
 
-**Owed:** his ruling; an Opus read; a chapter image (Opus's prompt).
+**Owed, and not a decision:** a chapter image (Opus's prompt).
 
 ## S22E02, *The Reply* — `intake-2026-12-23-s22e02.md`, 23 December 2026 — DRAFTED by Fable on his *"Go ahead"*; RULED 24 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`)
 
