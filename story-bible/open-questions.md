@@ -263,7 +263,7 @@ The season finale of Season 22, *A Half Abroad*, in two chapters, drafted on his
 
 **Said in the intake and not a choice.** Nine things in the row or the designs cannot be met as written, and the nearest reading is given for each. The chief ones: the design's *"nothing but a half"* was written before the half went into Sabine's jacket, so the neighbour comes up with no load and asks for it; Late Salt's first sight of the row is given with its day in Late Salt's own block, since the way in is a stranger on the path; and a second night at the fourth stop is no clean number by the star. Ten things the season leaves open are listed, and none is planted for a second season. What is owed after a season ends is listed and not done.
 
-**For Opus: read the same day** (the intake, *Opus review*); the three ages were corrected for 4276. **Owed, and not decisions:** two chapter images, the season's row in the tables of `narrative-gaps-checklist.md`, and a read of the whole season as one story.
+**For Opus: read the same day** (the intake, *Opus review*); the three ages were corrected for 4276. **Two chapter images** were filed the same day (`images.md` § 157). **Owed, and not decisions:** the season's row in the tables of `narrative-gaps-checklist.md`, and a read of the whole season as one story.
 
 ## S22E06, *On File* — `intake-2026-12-24-s22e06.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 6"*; RULED the same day, all as recommended (`origin: accepted`)
 
