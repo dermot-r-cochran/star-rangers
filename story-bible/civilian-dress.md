@@ -177,7 +177,9 @@ and the record now holds no character who dresses old. See* Ashcombe, ruled
     needs to be more*). What the three share is the standard: **cloth as thin as
     a shirt and as warm as a winter coat, matte and woven or knitted, that falls
     and moves well; rain that runs off it; no padding, no quilting, no bulk;
-    and no fastening to be seen.** How it closes is not stated. The three:
+    and no fastening to be seen.** How it closes: by a standing charge
+    along the edge (*What Cloth Can Do*, `src/lore/environmental-technology-design.md`,
+    the same day). The three:
     - **The light coat.** Long and unlined, moving like heavy silk, closing on
       one long diagonal edge, with a soft high collar that folds over once.
     - **The wrap.** A crossed tunic coat held at one side by its own folded
@@ -194,6 +196,22 @@ and the record now holds no character who dresses old. See* Ashcombe, ruled
     shells and the isolates' own dress (ruling 5) are not touched, and filed
     portraits stand. The sample pictures are on the desktop, in
     `F:\CLAUDE\Star Rangers Photo Fixes\29th-century-clothes\`.
+
+17. **In 4275, cloth braces just before the blow.** RULED 24 December 2026
+    (`origin: accepted`). Dermot's idea (`origin: his`), verbatim: *"Fifth
+    millennium clothes would even harden as needed to prevent injuries or
+    sudden trauma"*. The cloth of 2826 stiffens when it is struck (*What Cloth
+    Can Do*, `src/lore/environmental-technology-design.md`). Offered three ways
+    for 4275 to go further, he answered *"Yes, just before"*: **the cloth feels
+    its wearer begin to fall, or to be thrown, and stiffens in time.** Not
+    taken: cloth that also treats the injury, and cloth that only does the old
+    thing better. *Limits* (`origin: extension`): it answers the wearer's own
+    movement, as a stumbling body does, and does not see what is coming; so it
+    is quick about a fall and late for a thing that strikes from outside, when
+    it does what the older cloth did. It has no mind and reports nothing, as in
+    2826. It lessens a harm and does not cancel it, and it is not armour.
+    *Where it stands:* story bible only, and nothing published says it. In
+    *A Half Abroad* nobody has fallen, so no page is out of step.
 
 ## What follows, by setting
 

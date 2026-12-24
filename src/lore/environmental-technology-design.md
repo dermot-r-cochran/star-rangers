@@ -53,6 +53,20 @@ Three consequences worth keeping straight.
 
 **A room full of hardware is not shorthand for competence.** The Corps' analysts are good at their work for the same reasons anyone is, and surrounding one with equipment says nothing about her that her face does not say better. The characteristic image of expertise here is a person at an ordinary table under an ordinary lamp with one still object in front of her — which looks, deliberately, almost exactly like a scholar in any previous century.
 
+## What Cloth Can Do
+
+Ordinary clothes in 2826 UCSD look like clothes. They are thinner than an earlier century would think wise for the weather, they carry no visible fastening, and there the difference ends for anyone who is only looking. What the cloth does, it does when it is needed, and then it goes back to being cloth.
+
+**It keeps warmth without bulk.** The fibres open and close with the need, holding still air when the wearer is cold and letting it go when she is not. So a coat no thicker than a shirt will do for a winter quay, and nobody is padded.
+
+**It holds itself shut.** Two edges laid together grip by their own standing charge, the way a dry leaf clings to a sleeve, though a good deal harder. The grip needs no power and makes no sound. It holds against wind and work, and lets go to a pull along the edge, which a small child can learn and a cold hand can manage. Magnets are kept for small hard things that must seat exactly, such as a [Ranger's rank tab](/star-rangers/lore/rank-insignia-and-uniform/).
+
+**It can be seen at night, if the wearer wants to be.** Drawn once between finger and thumb, the weave of a coat's hem or cuff turns to send light straight back the way it came. It gives out no light of its own. To someone carrying a lamp the wearer is suddenly bright. To everybody else on the same road the coat is as dark as it was before. In the morning it is put back with the same small movement. The Rangers' field shell does not do this, because [the shell shows nothing](/star-rangers/lore/rank-insignia-and-uniform/#what-the-shell-does-and-where-it-stops).
+
+**It stiffens under a blow.** Bent slowly, the cloth over a knee or an elbow is as soft as the rest. Struck, it goes hard for an instant, spreads the force over a hand's breadth or more, and is soft again before the wearer has finished falling. This is an old property, much improved. It turns a break into a bruise, and a bruise into nothing much. It does not take the blow away: a fall from a height is still a fall. Nor is it armour, and nobody sells it as such.
+
+None of this thinks. A garment has no system in it, answers to nobody, and reports nothing about the person inside. Cut off from everything, it is still warm, still shut and still a coat.
+
 ## Why So Much of This Record Looks Old
 
 That last resemblance is not confined to a desk. It is the reason whole worlds in this record look the way they do, and it is the single most useful thing to understand about the record's surfaces.
