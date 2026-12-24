@@ -59,6 +59,17 @@ Until step 5 is done, the comment widgets render but won't load (giscus rejects 
 - **GitHub Pages** (`.github/workflows/deploy.yml`) leaves it on. Until 2026-10-06 the Pages build served under `/star-rangers/` and set it `false`, because those pathnames matched none of the discussions giscus maps by pathname. Since then the Pages build is fianilchruinne.com served at the root, with the same pathnames the cPanel build of that domain used, so the discussions are shared rather than duplicated.
 - Any cPanel clone can opt out the same way with the `COMMENTS_ENABLED` (or `ALT_<id>_COMMENTS_ENABLED`) `deploy.conf` key above — useful for a staging/preview domain that shouldn't collect public comments at all.
 
+## Page counter (GoatCounter)
+
+fianilchruinne.com can count page views with [GoatCounter](https://www.goatcounter.com/), which sets no cookies and stores no IP addresses. It is **off by default**: with no account named, no page loads anything from GoatCounter.
+
+- **Turn it on:** set the repository variable `GOATCOUNTER_CODE` (Settings → Secrets and variables → Actions → Variables) to the account name, the first part of `https://<name>.goatcounter.com`, then run the *Deploy to GitHub Pages* workflow. The About page's *What this site counts* appears with it.
+- **Turn it off:** delete the variable and run the workflow again.
+- **Leave out your own reading:** open `https://fianilchruinne.com/#toggle-goatcounter` once in each browser you use. The same address turns it back on.
+- **Which domains:** the GitHub Pages build only. The cPanel editions are never passed the variable, and a fork does not inherit it.
+
+`src/_data/counter.js` holds the pinned script and its integrity hash, and `test/counter.test.js` checks both states.
+
 ## Cutting a release
 
 The "Current version" line in `README.md` went stale twice by hand (it read `1.5.0` through both the 1.6.0 and 1.7.0 releases) and then again through 1.11.0, 1.12.0 and 1.13.0, despite this list previously calling it out as "the step that gets missed". **It is no longer a step** — `scripts/sync-version.js` writes it from `package.json`, and `npm test` fails if the two disagree. What remains:
