@@ -291,6 +291,10 @@ against `src/seasons/` on 20 October 2026 and held.
   Episode 6, S22E06C01 *On File*, was drafted on 24 December 2026 at his
   *"Start Episode 6"* (`intake-2026-12-24-s22e06.md`), ruled the same day
   (*"All as recommended"*) and published.
+  Episode 7, the finale, S22E07C01 *Counted from the Path* and S22E07C02
+  *The Rains*, was drafted on 24 December 2026 at his *"Start Episode 7"*
+  (`intake-2026-12-24-s22e07.md`) and is held for his reading, with seven
+  choices open. The tables are left for Opus to complete after he rules.
   The season joins the tables above when its last chapter lands.
 
 ### Thread completion: the map of 27 November 2026

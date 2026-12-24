@@ -34,6 +34,9 @@ permalink: /seasons/s22/
 <p class="page-intro">
   Episode 6 opens on an object. Half of a piece of fired clay lies on the keeper's table in the camp, and through one night she reads the record that came with the vessel beside it, looking for anything else the party ought to stand in its row. In the morning the party's eldest says what she can of her own long life.
 </p>
+<p class="page-intro">
+  Episode 7 opens on a stranger on the path, and closes the season in two chapters. Late in the dry season someone who is not a carrier comes up the stair, cold, to count the party's row of clay and ask where else its workings have failed. Then the rains come back, and the party's eldest and a carrier leave the ledge at the same midday, one up the wall and one down.
+</p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (22 | threadForSeason).id }}/">{{ (22 | threadForSeason).name }}</a></p>
 
 {% set seasonNumber = "22" %}
