@@ -29,7 +29,7 @@ const env = new nunjucks.Environment(null, { autoescape: true });
 const tagFor = (counter) => env.renderString(read("src/_includes/counter.njk"), { counter }).trim();
 const aboutFor = (counter, edition = {}) =>
   env.renderString(read("src/about/index.md").replace(/^---[\s\S]*?\n---\r?\n/, ""), {
-    counter, edition, site: { name: "Test" }
+    counter, edition, site: { name: "Test", url: "https://example.com/" }
   });
 
 test("the counter is off, and adds nothing, when no account is named", () => {
@@ -51,6 +51,13 @@ test("a named account loads the pinned script with its integrity hash", () => {
 
 test("when it counts, the About page says so", () => {
   assert.match(aboutFor(counterFor("example")), /id="what-this-site-counts"/);
+});
+
+test("when it counts, the About page lets a reader opt out", () => {
+  // The script reads this fragment as a page loads, so the link must lead to
+  // another page: a same-page "#..." link would change the address and do nothing.
+  assert.match(aboutFor(counterFor("example")), /href="https:\/\/example\.com\/#toggle-goatcounter"/);
+  assert.doesNotMatch(aboutFor(counterFor("")), /toggle-goatcounter/);
 });
 
 test("an account name that is not one fails the build", () => {
