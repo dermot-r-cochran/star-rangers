@@ -1,6 +1,6 @@
 # Design: thinking time and AUC when survival is free (24 December 2026)
 
-**Status. DESIGNED by Fable on 24 December 2026. NOT RULED: five choices wait for him.** Story bible only: no page under `src/` changes, and no chapter prose, image or image prompt is made. Nothing here is canon until he rules and a page shows it. Reviewed on Opus the same day: the key quotations were checked against their pages, the physics of what is scarce agrees with the record, and no clash was found beyond the three it lists. Indexed in `open-questions.md`.
+**Status. DESIGNED by Fable and RULED by Dermot, both on 24 December 2026: (a) on every choice.** Story bible only: no chapter prose, image or image prompt is made. The pages were changed after he ruled (*Carried out*, below). Reviewed on Opus the same day: the key quotations were checked against their pages, the physics of what is scarce agrees with the record, and no clash was found beyond the three it lists. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
@@ -12,7 +12,9 @@ Dermot, 24 December 2026, verbatim, as relayed by the coordinating session:
 
 **Two readings taken, his to correct.** Sentence 2 is read as timing: this design was to be queued after Episode 5 of the season in hand. Sentence 3 was said the same day about the story as a whole. It is read here as a brief: show how the limit is lived, and give no unit, rate or formula.
 
-**Origin labels.** Each numbered choice is `origin: recommendation`. Everything else below is `origin: extension`, and each part names the published line it extends.
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the five, verbatim *"All as recommended"*, to a message that put the five choices with (a) recommended on each. He had been shown the three worked days, the choices in short with their alternatives, and the two weaknesses the design names.
+
+**Origin labels.** Each numbered choice was `origin: recommendation` until he ruled. Everything else below is `origin: extension`, and each part names the published line it extends.
 
 ## The gap
 
@@ -125,7 +127,7 @@ So a limit on thinking is real only for the heavy, shared kind. That is the desi
 
 ## Choices that are his
 
-Each is `origin: recommendation`. (a) is recommended in each.
+All five are RULED (a), 24 December 2026 (`origin: accepted`). They are kept as they were put.
 
 **1. Who gets thinking time when the need is real but not new?**
 
@@ -180,6 +182,10 @@ Listed, not edited. No page is locked.
 **`src/lore/civilisation-comparison.md`**: no sentence changes. One could be added, naming heavy thinking time beside hull time in *"Materials, energy, hull time and skilled hands are still finite."* That paragraph is his ruling, so it is his call.
 
 **Unchanged.** The Exploration Budget doctrine, the two dialogues and Senna Okoye's page are in-world voices, and *"Does it earn"* is desk talk. The Creative Entropy Framework, the Noögenic Seeding System and Threnos-Ω stand as they are.
+
+## Carried out, 24 December 2026 (Opus)
+
+The AUC lore page and its glossary entry say it, with a new section, *What Is Never Counted*, and two short paragraphs on claims and on the arrangement's known faults. *Rewards* became *credit* on the seed-mind page. **One seam, settled by scope:** the lore page says that late universes lean on *reserve AUC*, and choice 2 has an unused unit lapse. The lapse is stated of the Concord only, so the reserves of an older universe stand. `civilisation-comparison.md` is not touched, since that paragraph is his ruling.
 
 ## What this design does not settle
 
