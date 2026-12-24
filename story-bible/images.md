@@ -11112,6 +11112,7 @@ written to a page):
 | Everyone Holds a Piece | `journal/everyone-holds-a-piece.jpg` | *Gulls on the Rocks*, Dublin, 2026 | four birds, each looking its own way |
 | Fiction Is a Column | `journal/fiction-is-a-column.jpg` | *High-Water Marks*, Bohernabreena, 2026 | the second column beside the first essay's |
 | Gentle on People, Hard on the Universe | `journal/gentle-on-people-hard-on-the-universe.jpg` | *Gannet and Chick*, Wexford, 2026 | care on a bare ledge above a hard sea |
+| Hard Physics, Softer People | `journal/hard-physics-softer-people.jpg` | *Pigeons in the Tower Window*, Dublin, 2026 | soft lives in hard stone (added with the entry, 24 December 2026) |
 | Kieme Means Gill | `journal/kieme-means-gill.jpg` | *Fish Eagle with a Catch*, Lake Naivasha, 2025 | the fish the word means, carried off |
 | Mythic in Register, Hard in Mechanism | `journal/mythic-in-register-hard-in-mechanism.jpg` | *Gull on the Standing Stone*, Dublin, 2026 | an old shape put to ordinary use (added with the entry, 17 December 2026; cropped to a 700 × 875 portrait from the portfolio's 1600 px file, which drops the people at the park gate, a bin and a shop sign) |
 | No One Is Minor | `journal/no-one-is-minor.jpg` | *Godwits Roosting*, Wexford, 2026 | a flock in which no bird is singled out |
