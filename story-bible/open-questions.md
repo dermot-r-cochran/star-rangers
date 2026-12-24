@@ -262,7 +262,7 @@ The sixth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 Decem
 
 **Said in the intake and not a choice.** Eight things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: the ruled timeline dates nothing between 2838 and 4000, so every correction quoted is from 2832 or earlier; a row is its keeper's own, so the physician asks and the keeper only reports; no first form has been said at the terrace, so the eldest refuses it in her own speech; and the ninety years of the crossing are not gone into. The three parts stay on the shelf for Episode 7, and the log's last line has not been heard since Episode 4.
 
-**For Opus: done the same day** (the intake, *Opus review*); every figure agrees. **Owed, and not a decision:** a chapter image (Opus's prompt).
+**For Opus: done the same day** (the intake, *Opus review*); every figure agrees. **Two chapter images** were filed the same day, his *"Use both"* (`images.md` § 156).
 
 ## Thinking time and AUC when survival is free — `design-2026-12-24-auc-post-scarcity.md`, 24 December 2026 — DESIGNED by Fable at his *"AI usage limits and AUC in a post-scarcity society"*; RULED the same day, all as recommended
 

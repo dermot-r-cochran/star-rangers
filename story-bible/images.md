@@ -17986,3 +17986,20 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 2. The ribs taken out of the roof (take 1 of 2), on step 1:
 
 > Edit this photograph. Keep every tree, leaf, fern, the stream, the reflection, the leaf litter, the red rock walls, the walking person, the light, the colour and the framing exactly as they are. Change only the roof: the thick curved ribs and the grid of lines are gone. The roof is one single, continuous, very thin, pale pink translucent membrane, gently curved from rim to rim, high above the crowns, with at most two or three hair-thin seams that can hardly be seen, and a little rust-red dust lying along its edges where it meets the rock. It should read as a pale even sky until one looks twice. The reflection of the roof in the stream matches. It stays a real photograph with grain.
+
+### 156. Two chapter illustrations — Season 22, Episode 6, *On File* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"Start the picture"*. Earlier the same day he had ruled: *"If two pictures are equally good and each adds something then use both."* Shown two, with both recommended, he answered *"Use both"* (`origin: accepted`). Prompts as run: `image-prompts.md`, 24 December 2026. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s22e06-on-file-picture\`.
+
+- **`s22e06c01.jpg`**, at the head of the chapter — *The half lay on the shelter table with its broken edge toward the lamp, and Juna Varrow had been reading beside it for most of the night.*
+  - **It settles how Juna Varrow looks:** brown skin, dark hair to the jaw, thirty-four. A later picture of her keeps this face.
+  - **Her clothes** are the knit and the long light waistcoat of `civilian-dress.md`, principle 16, ruled the same day: the first filed picture to use the standard.
+  - **Alt, as filed:** *A woman of about thirty-four with brown skin and dark hair cut to the jaw sits at a pale table at night, chin on her hand, reading a large plain page by one small lamp. She wears a fine grey-green ribbed knit under a long dark sleeveless coat. A small marked piece of clay, broken at one end, lies near the page. Behind her a curved cloth shelter goes away into the dark, with someone asleep in a low bed.*
+- **`s22e06c01-half.jpg`**, in the text of scene 2, after *how much was left below* — the table as Juna leaves it.
+  - **Canon the picture asserts:** the marks on Sabine's half, from the ruled table (`design-2026-12-23-half-abroad.md`, section 7), broken at the left end where the row's half in § 154 is broken at the right; a leaf with the rule in the middle, wide margins and three lines at the head of one.
+  - **Alt, as filed:** *On a bare table by a lamp lies a small flat piece of pale clay, one end broken rough. Pressed into it are an open ring, a stair of four short strokes, a closed ring, an upright stroke crossed by two bars, a round pit and nine strokes. Behind it is a large pale page with one small blurred block of writing in the middle, three tiny lines at the top of the right margin, and nothing below them. First light shows at a door flap.*
+- **Guessed in both:** the lamp, the table, the shelter's ribs and beds.
+- **Flaws passed, named.** The two lamps are not quite alike. The beds in the first look a little like camp beds of our own time. In the first, the broken end of the half is turned away from the lamp.
+- **Changed before he saw them:** a sleeveless coat's lapels, which present-day dress does not have, were taken off by an edit; the writing in the second was softened by script so that it cannot be read.
+
+**What went wrong, and the lesson.** The prompt called the page a *leaf*, as the chapter does, and one take drew a leaf from a tree. Say *sheet* or *page* in a prompt.
