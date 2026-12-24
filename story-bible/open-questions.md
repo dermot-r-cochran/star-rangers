@@ -1156,13 +1156,15 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*. **Closed 14 December 2026 (stale):** the hives and stand were edited and the image_alt changed in #2799 (13 December 2026).
 
-## S22E04, *Here, Then* — `intake-2026-12-24-s22e04.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; HELD for his reading, eight choices open
+## S22E04, *Here, Then* — `intake-2026-12-24-s22e04.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; RULED the same day, all as recommended (*"Approved"*, `origin: accepted`)
 
-The fourth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 4"* (`origin: his`). The treatment's fourteen choices, the designs' seven and twelve, and the choices of Episodes 1 to 3 are `origin: accepted`. Everything else in the chapter is `origin: extension`. Each choice below is `origin: recommendation` until he rules.
+The fourth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 4"* (`origin: his`). The treatment's fourteen choices, the designs' seven and twelve, and the choices of Episodes 1 to 3 are `origin: accepted`. Everything else in the chapter is `origin: extension`.
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the eight, verbatim *"Approved"*, to *"Publish Episode 4 with all eight recommendations?"* He was shown the changed log, Katrin and Sabine over the set, the telling as Late Salt hears it and the ending, with a link to the whole chapter, and the eight choices in short with their alternatives. Body clocks (choice 8) stay out of this episode and go to Episode 6.
 
 **In brief.** One chapter, three viewpoints (Katrin Almeric, Sabine Greenward, Late Salt), 4528 words of prose. Sabine Greenward comes up the stair by the table after forty-three days at the terrace, with every halt kept, and wakes with a sore shoulder. A day in the pressure shelter mends it. The physician works out why and cannot finish: the long stay and the long life were on the stair for the first time on the same climb. Days later, at the terrace, Late Salt asks after her, and the physician says, in a sentence learned by ear, *"The standing on the stair did not keep her: it failed, for her, here, then."* No lore, glossary or character page is written, and no image or prompt is made.
 
-**The choices as put, (a) recommended in each:**
+**The choices as put, (a) taken in each:**
 
 1. **Who says the second form, where, and in whose hearing:** (a) the physician herself, in one sentence learned by ear from the interpreter, at the terrace, with the keeper hearing; (b) the keeper, in the third wording, so that no tally is owed; (c) the physician at the rim, with the interpreter beside her; (d) the interpreter, of herself.
 2. **What *here* is, and so the height Episode 5 marks:** (a) the foot of the stair, at the cloud; (b) as drafted, with Episode 5 free to mark the plain; (c) cut the line that fixes it.
@@ -1175,7 +1177,7 @@ The fourth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 Dece
 
 **Said in the intake and not a choice.** Seven things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: the design's own reasoning cannot produce the shoulder, so the physician is left needing *"a rate and a limit"* from one case; the long stay and the long life are confounded, since no stay before was longer than sixteen days; the shelter's twenty hours is shorter than the climb that failed, which the page meets with *"a richer air through a mask"* and which is **for Opus**; and *here* is said at the terrace, while the pain showed on the plains.
 
-**Owed.** The `benevolent-critic` and `style-critic` passes and an Opus read: none was run on the draft.
+**Owed, and not a decision:** a chapter image (Opus's prompt).
 
 **For Opus.** The shelter's twenty hours. The counts of climbs (611, 86 of them hers, a longest earlier stay of sixteen days), which are chosen. Where in the wet season Episode 1 falls. A chapter image and its prompt.
 
