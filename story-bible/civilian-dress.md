@@ -177,7 +177,9 @@ and the record now holds no character who dresses old. See* Ashcombe, ruled
     needs to be more*). What the three share is the standard: **cloth as thin as
     a shirt and as warm as a winter coat, matte and woven or knitted, that falls
     and moves well; rain that runs off it; no padding, no quilting, no bulk;
-    and no fastening to be seen.** How it closes is not stated. The three:
+    and no fastening to be seen.** How it closes: by a standing charge
+    along the edge (*What Cloth Can Do*, `src/lore/environmental-technology-design.md`,
+    the same day). The three:
     - **The light coat.** Long and unlined, moving like heavy silk, closing on
       one long diagonal edge, with a soft high collar that folds over once.
     - **The wrap.** A crossed tunic coat held at one side by its own folded
