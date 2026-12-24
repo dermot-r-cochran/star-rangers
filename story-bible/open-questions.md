@@ -436,6 +436,17 @@ His choice of 18 December 2026 (`origin: accepted`; the alternatives he was offe
 
 **Owed:** his ruling on the body (the image study of Plan A, asked for on 18 December 2026, is done); and on choices 9 and 10; then the study of the body he picks (for D2, from a blockout) and an Opus check of the figures entered on 19 December; and notes in `ecology-design.md`, `mind-design.md` and `language-design.md`. (19 December 2026: the three notes are drafted, with seven choices open; see *The Comitari: ecology, mind and language notes*, above.) **Done since, 19 December 2026:** the ruling on the body, (D2), and on choices 9 and 10, (a) each, his *"Yes, as recommended"* (#2936), so all ten choices are ruled; the D2 blockout study (`species-design.md`, *Plan D2 blockout study*); the Opus check of the figures entered on 19 December (`species-design.md`, the Comitari *Figures*, all agree); and the three notes, whose choices 11 to 17 were ruled (a) the same day (*The Comitari: ecology, mind and language notes*, above). Nothing in this paragraph is owed any longer.
 
+## The weekly unit review of *Orbital Five-O*, Seasons 4 and 10 — #3052, 24 December 2026 — RULED the same day, his *"All as recommended"*; applied
+
+Six findings of the review were his. Each was put to him with options (a) to (c), leaving it among them, and he took (a) on all six: *"All as recommended"* (`origin: accepted`). Season 17 is read in the next run.
+
+1. **Smith's reason, S10E06C01.** She had read the notices the night before the Deputy struck *reading normal*. The two words now *"make me write it down"*; they no longer *"send me to read the small type"*. Not taken: *"and I did not read it until last night"*.
+2. **Where the task force's offices are.** New canon, on the Compact's page: *"The Compact's own offices, the task force's among them, stand on none of the five."* It agrees with S04E05 and S04E07 (*"in a drawer on no habitat"*). Barsik's *"They work out of Eden"* (S02E01C01) stands as his view. Larsen's *"already in the lift"* (S02E01C02) was left as written. Where the offices do stand is not said. Not taken: offices on Eden, with four Season 4 lines rewritten.
+3. **What crossed between Season 10's two strands.** Kattik no longer knows the office's *n/a*, or that the crew's line was struck out and restored (S10E05C01). The watch's side no longer knows the hearer was a young Chthonari (S10E01C06). Not taken: the *n/a* alone.
+4. **Larsen's tests, S04E02C01 and S04E06C01.** The exchange of reference masses came after the crossing. Sound *before* it is now each office's own record. Not taken: S04E06C01 alone.
+5. **Larsen's *eleven years*, S04E02C01.** They are his years at a boundary, before he resigned, and not the time since. Not taken: a gap marked on his page.
+6. **Four character pages.** Tekka, Tikket, Kattik and Alala are carried on to what Seasons 4 and 10 have already shown. Not taken: Tekka alone.
+
 ## The weekly unit review of young.fianilchruinne.com — #2910, 17 December 2026 — RULED the same day, his *"Sounds good"*; the new Seasons introduction MERGED 17 December 2026 at his *"Yes please"* (#2925)
 
 Six findings of the review were his. Each was put to him with its options and a recommendation, and he took the recommendations: *"Sounds good"* (`origin: accepted`).

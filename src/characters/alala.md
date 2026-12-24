@@ -20,7 +20,7 @@ Her cognitive subsystem is certified to the same standard as any Smart Pet's, fi
 
 ## Character Notes
 
-Because Five-O's authority runs across all five [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/) member habitats and not one metre further, Alala's welfare oversight rotates through five separate habitat-level authorities — she is the only Smart Pet on record whose file is maintained, in five house styles, by five offices each of which believes it knows her best. The certification body further up the chain has declined to rule on which of them is right.
+Because Five-O's authority runs across all five [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/) member habitats and not one metre further, Alala's welfare oversight rotates through five separate habitat-level authorities — she is the only Smart Pet on record whose file is maintained, in five house styles, by five offices each of which believes it knows her best. The certification body further up the chain has declined to rule on which of them is right. Since the summer of 2828 UCSD she has kept a sixth file herself, in no habitat's house style, which counts her days on every deck and her days in crossing ([Landing Short (S04E05C01)](/star-rangers/seasons/s04/e05/s04e05c01/)).
 
 The name is for the ʻalalā, the island crow of old Earth. Larsen has never confirmed choosing it, which the task force has correctly filed as confirmation.
 
