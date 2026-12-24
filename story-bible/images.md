@@ -17937,3 +17937,19 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **Flaws passed, named.** At a glance the raised hand can be a wave. The shelter looks a little wider than its 2.4 metres. No lock or panel is in view.
 
 **What failed.** *The telling* (two takes, then two edits): the masks cover most of both faces, and two people in white masks and rain shells read as our own recent years. The coats came first as present-day hiking jackets. A later attempt on this ledge needs a clear mask or a view that does not depend on faces.
+
+### 154. Chapter illustration — Season 22, Episode 5, *Pressed* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"All as recommended"*, to a message that offered to start the picture. Shown two candidates with a recommendation, he chose, verbatim, *"Use A"* (`origin: accepted`). Not taken: **B**, Katrin's hands pressing the stair. Prompts as run: `image-prompts.md`, 24 December 2026. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s22e05-pressed-picture\`.
+
+- **`s22e05c01.jpg`** — *The stair. The square. The room, and the room again.*
+  S22E05C01, *Pressed*. The row, on its first morning, from the way a carrier takes along the terrace.
+  - **Why this moment.** It is what the season has been walking toward, and a reader can count it as a carrier would.
+  - **Canon the picture asserts: the look of a tally's marks,** from the ruled table (`design-2026-12-23-half-abroad.md`, section 7). Left to right: the table (open loop, stair, no dots, closed loop, two bars, pit, nine strokes); the first firing (open loop, square, two dots, closed loop, two bars, ring, ten); the door (open loop, ring within a ring, closed loop, two bars, pit, three); the catch (the same, with a ring and six).
+  - **It settles** the Soft Water's notches as one short stroke at each side of the loop, strokes grouped in fives, and the marks laid out in two lines. A later picture of a tally keeps these.
+  - **Guessed:** the pieces' colour and size (about 13 by 9 cm), and which end is the broken one.
+  - **Alt, as filed:** *On bare brown rock in clear morning light, four small pale clay tablets stand on edge in a row, each broken off roughly at one end. Simple marks are pressed into them: open and closed rings, a little stair of four strokes, a square, a ring within a ring, and groups of upright strokes. Behind them are the feet and two steps of a rounded grey room, and beyond the ledge a cliff rises out of white cloud.*
+- **Flaws passed, named.** The marks are very neat for a first try. The row stands on a separate slab a little in front of the room and not close beside its steps.
+- **What made the marks right.** They were drawn first by script as a shaded relief (`marks.py`, kept beside the candidates) and sent as a second reference picture, one tablet for each piece, with the filed § 152 picture as the first. Both takes copied all four exactly. **Use this whenever a picture must carry exact marks.**
+
+**What failed.** *The pressing* (two takes, words only): the frame showed part of a bare face, where everyone wears a mask, with a coat's zip and a kitchen knife of our own century.

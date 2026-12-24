@@ -9062,3 +9062,27 @@ Replaces the picture filed earlier the same day, at Dermot's *"Yes, swap it"*. S
 > 2. The woman stands in the same place, the same size, with her back to us and her arms at her sides, but her head is turned a little to the left, toward the door, so that the edge of a small, neat, pale grey breathing mask shows clearly at her cheek beyond the edge of the hood. Her hood stays up. Her coat is one plain dark blue rain shell with no seams, no logo and no cuff tabs. Her gloves are thin and dark grey.
 > 3. The brown rust-like stains at the bottoms of the building's feet and step become only wet.
 > It stays a real photograph.
+
+## 24 December 2026 — Season 22, Episode 5, *Pressed* (Opus) — A PICKED
+
+Dermot picked **A** on 24 December 2026, verbatim *"Use A"*; it is filed as `src/images/chapters/s22e05c01.jpg` (1600 px, finish strength 1, tagged `generated`). Scene, verdicts and alt: `images.md`, section 154. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Two steps, then a script.
+
+**1. The scene** (take 2 of 2), with `src/images/chapters/s22e03c01.jpg` and the drawn marks attached:
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, in the clear, soft light of a dry morning. Nobody is in the picture.
+>
+> Low and close, from knee height, along a high ledge of bare, rough, dry, brown-grey natural rock on a great cliff. In the middle of the picture, near us, four small flat pieces of pale fired clay stand upright on their long edges in one spaced row, directly on the bare stone, with nothing under them and nothing fixing them. Each is about the size of an open hand: thirteen centimetres long, nine high and two thick. They were made by somebody who had never worked clay before: plain, a little uneven, pale buff, matte and dry, slightly darker at the corners from the fire. One short end of each is a raw broken edge, rough and irregular, where it was snapped from its other half. Each casts a small soft shadow.
+>
+> The broad face of every piece is turned toward us and carries simple marks pressed into the clay before firing. The second image shows exactly which marks, one tablet for each piece, in order from left to right: the upper left tablet is the first piece, the upper right the second, the lower left the third, the lower right the fourth. Copy those marks exactly in shape, number and place, as shallow dents pressed by hand into real clay. Do not add any other mark, letter or number.
+>
+> Behind the row, out of focus but clear, is the lower corner of a small, rounded, pale grey room standing on short thick feet, with two shallow steps, as in the first image, and past it the ledge ends and the enormous wall of the cliff falls away in bright, thin, broken cloud, with far rock in sunlight beyond. The first image shows the place in heavy rain; now it is the dry season: the stone is dry, there are no puddles and no rain.
+>
+> What the picture is about: four plain, honest, slightly clumsy things set out where anyone passing can read them. Quiet, exposed, unashamed. Not a grave, not a shrine, not a museum, not a game.
+>
+> True muted colour, natural exposure, the four pieces sharp from the first to the last, the background soft, real grain. No person, no animal, no plant, no label, no string, no flame, no glow. Not tombstones, not dominoes, not tiles in a wall, not biscuits, not phones. Never a render or a painting.
+
+**2. The scorching taken off,** on step 1:
+
+> Edit this photograph. Keep everything exactly as it is, above all the marks pressed into the four clay pieces, their shapes, their broken ends, their places, the light and the background. Change only this: take away the dark brown scorching at the corners and edges of the four pieces. They were fired evenly in a clean closed box, so each is one plain, even, matte pale buff all over, a very little darker toward one side. Also take away the few tufts of green plant on the rocks. It stays a real photograph with grain.
+
+A green plant left at the far left was then covered with the gravel beside it, by script.

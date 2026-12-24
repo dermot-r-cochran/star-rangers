@@ -1232,7 +1232,7 @@ The fifth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 Decem
 
 **Said in the intake and not a choice.** Eight things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: a carrier does no workings away from home, so Late Salt presses at the ledge and fires at home; Episode 4 closes on *"The saying comes first"*, and the physician cannot say three more sentences, so a piece for a failure that fell on nobody is read as its own report; and a row of four is eight parts, three of which have nobody to go to.
 
-**For Opus: done the same day** (the intake, *Opus review*): the counts, the year, the drying and the firing all agree. **Owed, and not a decision:** a chapter image (Opus's prompt).
+**For Opus: done the same day** (the intake, *Opus review*): the counts, the year, the drying and the firing all agree. **A chapter image** was filed the same day, his *"Use A"* (`images.md` § 154).
 
 ## S22E04, *Here, Then* — `intake-2026-12-24-s22e04.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; RULED the same day, all as recommended (*"Approved"*, `origin: accepted`)
 
