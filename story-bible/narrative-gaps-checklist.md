@@ -282,8 +282,10 @@ against `src/seasons/` on 20 October 2026 and held.
   same day at his *"Go ahead"* (`intake-2026-12-23-s22e02.md`) ruled on 24 December
   (*"All as recommended"*) and published. Episode 3, S22E03C01 *The Warm Room*, was
   drafted on 24 December 2026 at his *"Start Episode 3"* (`intake-2026-12-24-s22e03.md`)
-  and ruled the same day (*"All as recommended"*) and published. The season joins the tables above
-  when its last chapter lands.
+  and ruled the same day (*"All as recommended"*) and published. Episode 4, S22E04C01
+  *Here, Then*, was drafted on 24 December 2026 at his *"Start Episode 4"*
+  (`intake-2026-12-24-s22e04.md`) and is held for his reading, with eight choices open.
+  The season joins the tables above when its last chapter lands.
 
 ### Thread completion: the map of 27 November 2026
 
