@@ -96,7 +96,7 @@ ErrorDocument 404 /404.html
   # fails and search silently returns nothing (search.js swallows the error).
   # No 'unsafe-inline' for scripts: test/no-inline-scripts.test.js keeps the
   # layouts free of inline script, which this policy would block.
-  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://giscus.app; script-src 'self' 'wasm-unsafe-eval' https://giscus.app; font-src 'self' data:; connect-src 'self'; media-src 'self'; frame-src https://giscus.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
+  Header always set Content-Security-Policy "default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://giscus.app; script-src 'self' 'wasm-unsafe-eval' https://giscus.app https://gc.zgo.at; font-src 'self' data:; connect-src 'self' https://fianilchruinne.goatcounter.com; media-src 'self'; frame-src https://giscus.app; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests"
 </IfModule>
 
 # Block access to hidden files except .well-known

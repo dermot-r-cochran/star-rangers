@@ -2,5 +2,5 @@
     About page's "What this site counts" shows under the same condition, so
     the site never counts without saying so. -#}
 {%- if counter.enabled %}
-  <script data-goatcounter="{{ counter.endpoint }}" async src="{{ counter.script }}" crossorigin="anonymous" integrity="{{ counter.integrity }}"></script>
+  <script data-goatcounter="{{ counter.endpoint }}"{% if counter.pathPrefix %} data-goatcounter-settings="{{ { path: counter.pathPrefix + page.url } | dump }}"{% endif %} async src="{{ counter.script }}" crossorigin="anonymous" integrity="{{ counter.integrity }}"></script>
 {%- endif %}

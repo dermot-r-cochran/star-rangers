@@ -70,7 +70,7 @@ eleventyComputed:
   If you would rather not be counted, <a href="{{ site.url }}#toggle-goatcounter">turn counting off
   in this browser</a>. A message will confirm it, and opening the same link again turns counting back
   on. The choice is remembered by a small setting kept in this browser only, so it has to be made
-  once in each browser you use.
+  once in each browser you use, and once on each edition you read.
 </p>
 
 {% endif -%}

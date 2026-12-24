@@ -1,0 +1,3 @@
+### Changed
+
+- **The page counter covers the editions** (`src/_data/counter.js`, `src/_includes/counter.njk`, `src/static/.htaccess`, `src/about/index.md`, `TECHNICAL-README.md`, `test/counter.test.js`, 2026-12-24, Opus). The general, young-adult and contemplative editions now count page views as fianilchruinne.com does, under their own domain names, with the same notice and opt-out on their About pages. Their Content-Security-Policy allows the counter's two hosts. The children's editions do not count, because their About page is their own and does not carry the notice. Dermot's *"yes I want it for the editions but not for the other repos"*.
