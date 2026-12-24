@@ -75,6 +75,11 @@ eleventyComputed:
   with each other. There's a fuller account of how that came to be in the
   <a href="/star-rangers/journal/two-copies-forty-seconds-apart/">Journal</a>.
 </p>
+<p>
+  In the author's own words: "Almost everything in the story feels like something I would write,
+  even the awkward grammar, over-explaining and minor contradictions, so it is authentic in that
+  sense. It is also true to my ideas and vision."
+</p>
 
 <h2 id="how-this-site-is-illustrated">How this site is illustrated</h2>
 <p>
