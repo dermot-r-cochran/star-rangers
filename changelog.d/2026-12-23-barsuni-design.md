@@ -1,3 +1,0 @@
-### Added
-
-- **A design for the Barsuni, ruled by Dermot, all twelve choices as recommended** (`story-bible/design-2026-12-23-barsuni.md`, indexed in `open-questions.md`, with a pointer in `intake-2026-12-22-fifth-millennium-workings-people.md`; 2026-12-23, Fable; `origin: accepted`, his *"All as recommended"*). It proposes their world, its ecology, three body plans on paper, their mind and speech, and how the record of failures is kept and judged, in twelve numbered choices with the figures worked for Opus to recheck. His words and the accepted points of 22 December are untouched. Story bible only: no page under `src/` changes, and the image study of the chosen body is owed.
