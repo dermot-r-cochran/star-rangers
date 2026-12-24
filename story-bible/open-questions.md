@@ -1142,7 +1142,7 @@ The second chapter of Season 22, *A Half Abroad*, drafted on his word of 23 Dece
 
 **Said in the intake and not a choice:** the dates alone do not force *"a party that had met two carriers once"*, so the Council is made to say that it wrote on the one report and did not wait.
 
-**Owed, and not a decision:** a chapter image and its prompt, Opus's.
+**A chapter image** was filed on 24 December 2026, his *"Use A"* (`images.md` § 151).
 
 ## S22E01, *Stops* — `intake-2026-12-23-s22e01.md`, 23 December 2026 — DRAFTED by Fable on his *"Start Episode 1"*; RULED 23 December 2026, all as recommended (*"All as recommended"*, `origin: accepted`)
 
