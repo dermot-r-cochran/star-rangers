@@ -22,7 +22,7 @@ In the [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/), Levrils sit below C
 
 Levrils exist simultaneously across multiple higher spatial dimensions. That extension is the physical basis for abilities Material observers often misclassify as magic:
 
-- They perceive Etheric structures directly, because those structures are expressed in dimensional bands they inhabit.
+- They perceive Templatic structures directly, because those structures are expressed in dimensional bands they inhabit.
 - They can influence probability fields through dimensional pressure from outside the four accessible spacetime dimensions.
 - They can perceive Concordant boundary conditions from angles unavailable to three-dimensional instruments.
 - Their apparent materialisation and dematerialisation in Material-layer space is translation across dimensional bands, not creation or destruction.
@@ -138,7 +138,7 @@ It is not restated here.
 
 ## Common Misinterpretations
 
-- "Dragons can override physics." (False: they operate *inside* physics+Etheric constraints, from a higher-dimensional vantage.)
+- "Dragons can override physics." (False: they operate *inside* physics+Templatic constraints, from a higher-dimensional vantage.)
 - "Levrils are moral judges." (False: enforcement tiers are structural, not moral.)
 - "Anything seen at a boundary is a Levril." (False: a founded neighbour can present as meta-dimensional, and a [Membrane Shadow](/star-rangers/lore/membrane-shadows/) is no being at all.)
 - "A Levril appearing in Material space is a miracle." (False: it is dimensional translation with measurable field effects.)

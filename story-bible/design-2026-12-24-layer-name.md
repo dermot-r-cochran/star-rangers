@@ -85,6 +85,10 @@ For Opus to place and check. Nothing is written to a page now.
 
 **What does not change.** The layer's definition, mechanism, constraints and observables. That it is a causal mode. The Union's *Éitreach*, which stays the Irish for the practitioners' word. Every chapter, character voice and Codex source.
 
-## What this design does not settle
+## Carried out, 24 December 2026 (Opus)
+
+The lore and glossary pages and the canonical table say *Templatic*. The entry keeps its address and id (`etheric`), so no link breaks. *The Mathematics of the Templatic Layer* is retitled and keeps its address. *Etheric* stays in chapters, character pages, Codex, Journal and Timeline; in quoted old terms; in the Fellowship and Overfold accounts of who coined what; and in the Corps's *Etheric-layer* certification, which is a working title. Six chapters' *related* lists follow the entry's new title; no prose in a chapter changed. *Teimpléadach* still needs a fluent check.
+
+## What this design did not settle
 
 Whether the glossary entry keeps its address and id (`etheric`) under a new title. The title of *The Mathematics of the Etheric Layer*. The canonical glossary row and the sweep. These are Opus's, after he picks.

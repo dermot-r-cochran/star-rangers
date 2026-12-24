@@ -30,7 +30,7 @@ The discovery followed the house pattern to the letter. The survey's first month
 - **Quantum computation certified here is uncertified there.** The [cavern machines'](/star-rangers/lore/quantum-computing-and-the-cavern-constraint/) entire power is interference arithmetic, and the arithmetic of combination is exactly what differs. A machine that is fast in this cluster is merely expensive in that one. What a machine built to *their* arithmetic could do is a question the record leaves to whoever builds one.
 - **The no-go theorems hold on both sides.** The surveyed kernel, like ours, permits no signalling faster than transit, no retrocausal influence, and no oracle: a different composition rule, not a looser one. The record notes this with something adjacent to relief.
 
-Nothing Etheric has been characterised. Whether Counterpane's [extension structure](/star-rangers/lore/generalised-quantum-mechanics/) differs with its kernel (different meaning-field texture, different admissible maintenance) is beyond what one surveyed membrane supports, and the file says so.
+Nothing Templatic has been characterised. Whether Counterpane's [extension structure](/star-rangers/lore/generalised-quantum-mechanics/) differs with its kernel (different meaning-field texture, different admissible maintenance) is beyond what one surveyed membrane supports, and the file says so.
 
 ## The Third Revocation
 

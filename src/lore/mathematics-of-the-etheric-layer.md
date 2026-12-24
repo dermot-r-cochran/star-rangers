@@ -1,18 +1,18 @@
 ---
 layout: lore-entry.njk
-title: "The Mathematics of the Etheric Layer"
+title: "The Mathematics of the Templatic Layer"
 category: "Physics"
 tags: [etheric, mathematics, five-layers, physics, constraint, templates, generalised-quantum-mechanics, scope, cosmology]
-description: "What kind of mathematics describes Layer 3: constraint, not force. An Etheric template is a test a configuration passes or fails, its one observable is persistence once the trigger is gone, and it reaches the physics as extension terms with local coefficients that are zero in quiet places. The record holds the form of every term and the value of none."
-plain: "The Etheric layer is not a hidden place or a secret force. It is a set of rules about which patterns are allowed to last. The mathematics for that is the mathematics of rules: a pattern is checked against a rule and passes or fails, and a rule can only ever rule things out, never add new ones. Ordinary physics stays exactly as it is. The small extra effects the Etheric adds in some places can never break one of its rules, and in quiet places there are no extra effects at all. Nobody has yet measured how strong those extra effects are, and the record says so."
+description: "What kind of mathematics describes Layer 3: constraint, not force. A rule template is a test a configuration passes or fails, its one observable is persistence once the trigger is gone, and it reaches the physics as extension terms with local coefficients that are zero in quiet places. The record holds the form of every term and the value of none."
+plain: "The Templatic layer is not a hidden place or a secret force. It is a set of rules about which patterns are allowed to last. The mathematics for that is the mathematics of rules: a pattern is checked against a rule and passes or fails, and a rule can only ever rule things out, never add new ones. Ordinary physics stays exactly as it is. The small extra effects the Templatic layer adds in some places can never break one of its rules, and in quiet places there are no extra effects at all. Nobody has yet measured how strong those extra effects are, and the record says so."
 known: specialist
 ---
 
-A force tells a thing where to go. A rule tells it whether it may stay. The Etheric layer is written in the second kind of mathematics, and most of the confusion about it comes from reaching for the first.
+A force tells a thing where to go. A rule tells it whether it may stay. The Templatic layer is written in the second kind of mathematics, and most of the confusion about it comes from reaching for the first.
 
 ## Constraint, Not Force
 
-The [Five Layers](/star-rangers/lore/five-layers/) file Layer 3 as the rule-template layer: archetypal templates constrain what physical and material expression can remain coherent. Every word of that is a word from the mathematics of constraint. The Physical layer supplies the dynamics, the account of how a configuration changes from one moment to the next. The Etheric layer supplies no dynamics of its own. Where it touches the equations at all, it does so through coupling terms, taken up below. What it supplies is admissibility: of all the configurations the dynamics could pass through, which ones are the kind that hold.
+The [Five Layers](/star-rangers/lore/five-layers/) file Layer 3 as the rule-template layer: archetypal templates constrain what physical and material expression can remain coherent. Every word of that is a word from the mathematics of constraint. The Physical layer supplies the dynamics, the account of how a configuration changes from one moment to the next. The Templatic layer supplies no dynamics of its own. Where it touches the equations at all, it does so through coupling terms, taken up below. What it supplies is admissibility: of all the configurations the dynamics could pass through, which ones are the kind that hold.
 
 The difference matters because the two kinds of mathematics behave differently. A force added to a system gives it somewhere new to go. A constraint added to a system can only take places away. Lay a constraint over any set of possibilities and the set gets smaller or stays the same. It never grows. That is the first of two properties this page rests on, and it belongs to the template. The second belongs to the couplings by which a template reaches the physics, and it is what [the generalisation of quantum mechanics](/star-rangers/lore/generalised-quantum-mechanics/) means by *couplings, never permissions*. A coupling is an ordinary dynamical term, it may make an outcome likelier or less likely, and every prohibition the kernel proves it inherits whole. One property says what may stay. The other says that nothing added lets anything through. They are not the same property, and the page keeps them apart.
 
@@ -22,7 +22,7 @@ The Five Layers put it in one line: a template says what may cohere, not which t
 
 So a template holds no record, and the Archive's finding that [only the Conceptual layer keeps a register](/star-rangers/lore/five-layers/) is not a limitation of Layer 3 but its shape. Asking a template which instances there have been is asking a test what it has been applied to, and a test does not remember.
 
-The record uses the word *admissibility window* for the same thing seen from the Cascade's side: an [Archewright's](/star-rangers/lore/archewright/) archetypes enter the Etheric as rule templates and become physical admissibility windows. A window is a region of configurations the test admits. Nothing inside the window is compelled to occur; nothing outside it can last.
+The record uses the word *admissibility window* for the same thing seen from the Cascade's side: an [Archewright's](/star-rangers/lore/archewright/) archetypes enter the Templatic layer as rule templates and become physical admissibility windows. A window is a region of configurations the test admits. Nothing inside the window is compelled to occur; nothing outside it can last.
 
 ## What Persistence Means
 
@@ -52,7 +52,7 @@ The one observable the Five Layers give Layer 3 is **persistence after the local
 <figcaption>The one observable the Five Layers give Layer 3: how long a pattern outlasts the removal of its cause, set against how long the kernel alone would give it. The curves show the comparison and no measurement.</figcaption>
 </figure>
 
-The template does not do that by itself. A test changes no rate. It only answers. What reaches the rate is the extension's coupling terms, described below, which are the only place the Etheric enters the equations at all. Persistence is the footprint those terms leave on a decay, and the template is read from the footprint.
+The template does not do that by itself. A test changes no rate. It only answers. What reaches the rate is the extension's coupling terms, described below, which are the only place the Templatic layer enters the equations at all. Persistence is the footprint those terms leave on a decay, and the template is read from the footprint.
 
 That is a statement about time, and it is measured as one: how long a pattern outlasts the removal of its cause, set against how long the kernel alone would give it. The [dryadic trees](/star-rangers/lore/dryadic-trees/) give the record its plainest case. Their leaves answer the wind a fraction of a second late, between a tenth and four tenths of a second, consistently enough to serve as a field indicator. The lag is read as the foliage answering a coupled constraint after it has answered the air. That number is a response of one organism in one grove. It is not a coefficient of the theory, and the record is careful not to promote it to one.
 
@@ -84,25 +84,25 @@ The mathematics of constraint itself, what a test is, what it means for a set to
 
 Which templates exist, the vocabulary of tests a universe can carry, is the Archewright's and so is **archecluster**-scoped. Whether Counterpane's extension differs with its kernel is a question the one surveyed membrane cannot answer, and its file says so.
 
-Which of those templates a given universe carries, and through which compact dimensions they have extent, is **membrane**-scoped: the physics-plus-Etheric envelope a Worldwright selects.
+Which of those templates a given universe carries, and through which compact dimensions they have extent, is **membrane**-scoped: the physics-plus-Templatic envelope a Worldwright selects.
 
-And the value of each ε, loud here, zero there, is **Concordant**-scoped, since a Concordant is by definition a region where one physical and Etheric rule-set holds. A template's local values are the most local thing about it, and the only part of it an instrument has ever read.
+And the value of each ε, loud here, zero there, is **Concordant**-scoped, since a Concordant is by definition a region where one physical and Templatic rule-set holds. A template's local values are the most local thing about it, and the only part of it an instrument has ever read.
 
-One consequence is worth drawing out, because it is where the spatial grammar misleads. A template has geometric extent through its universe's [compact dimensions](/star-rangers/glossary/compact-dimensions/), which is where a Layer 3 effect becomes measurable. The mathematics does not make the Etheric a place. A test is defined over configurations, and a configuration has a position. The test does not. What is spread through the compact dimensions is where the test is applied with non-zero weight, not the test. The Etheric remains a causal mode, and [its glossary entry](/star-rangers/glossary/etheric/) holds the line this page's mathematics only confirms.
+One consequence is worth drawing out, because it is where the spatial grammar misleads. A template has geometric extent through its universe's [compact dimensions](/star-rangers/glossary/compact-dimensions/), which is where a Layer 3 effect becomes measurable. The mathematics does not make the Templatic layer a place. A test is defined over configurations, and a configuration has a position. The test does not. What is spread through the compact dimensions is where the test is applied with non-zero weight, not the test. The Templatic layer remains a causal mode, and [its glossary entry](/star-rangers/glossary/etheric/) holds the line this page's mathematics only confirms.
 
 ## The Hand Without the Theorem
 
-The record files mathematics as [the theorem and the hand](/star-rangers/lore/mathematics-and-its-notations/), and the Etheric is the place where the two are furthest apart. Every working practitioner of [constraint literacy](/star-rangers/glossary/constraint-literacy/) is applying the test. None of them holds the test's statement.
+The record files mathematics as [the theorem and the hand](/star-rangers/lore/mathematics-and-its-notations/), and the Templatic layer is the place where the two are furthest apart. Every working practitioner of [constraint literacy](/star-rangers/glossary/constraint-literacy/) is applying the test. None of them holds the test's statement.
 
 Elvira's chalk and thread are a procedure for finding, by trial, where the window's edge runs: lay a line, see whether what it marks holds, move it. That is a hand. It is a good hand, and it has held at the Marsh Causeway. A Levril-trained practitioner can tell before the attempt which actions the local structure will reject, which is a better hand. Neither is a theorem. Nobody in the record can write down a template and prove from the writing what it admits, and nobody has shown that such a writing exists in any notation the Material layer can hold.
 
-This is not the usual gap between discovery and proof, which time closes. [The Levrils](/star-rangers/lore/levrils/) perceive Etheric structures directly, because those structures are expressed in bands they inhabit. A Material-layer instrument reads the extension only through its correlates, because an instrument is a kernel device. The practitioners who have the best hand are the ones with the least reason to want a theorem, and the archivists who want the theorem have no hand at all.
+This is not the usual gap between discovery and proof, which time closes. [The Levrils](/star-rangers/lore/levrils/) perceive Templatic structures directly, because those structures are expressed in bands they inhabit. A Material-layer instrument reads the extension only through its correlates, because an instrument is a kernel device. The practitioners who have the best hand are the ones with the least reason to want a theorem, and the archivists who want the theorem have no hand at all.
 
 ## What the Record Does Not Hold
 
-The record states the form of the Etheric mathematics with some confidence and almost nothing else, and it keeps the two apart.
+The record states the form of the Templatic mathematics with some confidence and almost nothing else, and it keeps the two apart.
 
-**No constant has been measured.** Not one ε has a value in units. The leaf lag, the second decoherence rate in a given cavern before sealing, the persistence drift of a fold, are each a number on its own page, each the behaviour of one system. None has been reduced to a coefficient that would predict another system's response. The Engineering Corps working paper [*Coherence Debt as Quantum Interest*](/star-rangers/codex/coherence-debt-as-quantum-interest/) is the record's own model of how such a bench model is honestly written: it has no constants, and it excludes every Etheric term and says so.
+**No constant has been measured.** Not one ε has a value in units. The leaf lag, the second decoherence rate in a given cavern before sealing, the persistence drift of a fold, are each a number on its own page, each the behaviour of one system. None has been reduced to a coefficient that would predict another system's response. The Engineering Corps working paper [*Coherence Debt as Quantum Interest*](/star-rangers/codex/coherence-debt-as-quantum-interest/) is the record's own model of how such a bench model is honestly written: it has no constants, and it excludes every Templatic term and says so.
 
 **How a template is represented is not known.** The record knows what a template does, admits or refuses, and where it acts. It does not know what mathematical object a template is: whether a region, a function, a structure through the compact dimensions, or something a Material-layer notation cannot write. Every candidate the record has tried is a description of the test's effects, not of the test.
 
@@ -112,7 +112,7 @@ The record states the form of the Etheric mathematics with some confidence and a
 
 **Whether the vocabulary is one throughout the cluster** is unmeasured. Which templates a membrane carries differs from membrane to membrane, and the record has read a neighbour's templates as [bleed](/star-rangers/lore/concordant-membranes/) across a narrowed Interval, and holds one working explanation of a body built to them. Whether every membrane in the cluster draws its templates from one vocabulary is what *archecluster-scoped* asserts, and no survey has been made that could test it.
 
-The last thing the page can say is the one the Five Layers said first. The Etheric does not keep a register, so the mathematics of the Etheric is a mathematics without a history: it can say what may last, and it holds nothing about what did. The Archive, which is a register, has to read the layer the only way a register can read a rule, by watching what stays.
+The last thing the page can say is the one the Five Layers said first. The Templatic layer does not keep a register, so the mathematics of the Templatic layer is a mathematics without a history: it can say what may last, and it holds nothing about what did. The Archive, which is a register, has to read the layer the only way a register can read a rule, by watching what stays.
 
 ## See Also
 
@@ -120,5 +120,5 @@ The last thing the page can say is the one the Five Layers said first. The Ether
 - [A Generalisation of Quantum Mechanics](/star-rangers/lore/generalised-quantum-mechanics/) — the kernel and the extension terms this page gives the constraint reading of
 - [The Scope of Physical Law](/star-rangers/lore/the-scope-of-physical-law/) — the six levels each statement above is filed at
 - [Mathematics and Its Notations](/star-rangers/lore/mathematics-and-its-notations/) — the theorem and the hand
-- [Etheric](/star-rangers/glossary/etheric/) — a causal mode, not a place
+- [Templatic](/star-rangers/glossary/etheric/) — a causal mode, not a place
 - [Constraint Literacy](/star-rangers/glossary/constraint-literacy/) — the hand

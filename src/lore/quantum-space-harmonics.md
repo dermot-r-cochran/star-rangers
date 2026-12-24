@@ -36,7 +36,7 @@ The corridor is not a permanent road. It is a bounded propagation event that exi
 
 ## The Wave Physics Underneath
 
-None of the vocabulary above is exotic. Within this cluster the quantum kernel a corridor rides is the ordinary quantum law (see *Cluster Scope* below), and quantum law is a law of waves. What belongs to the corridor alone is which paths the cluster admits, the harmonic admissibility structure filed in [The Mathematics of the Etheric Layer](/star-rangers/lore/mathematics-of-the-etheric-layer/). Once a path is admitted, it behaves as any wave held in a bounded space behaves, and each rule on this page has a counterpart that can be watched on a laboratory bench.
+None of the vocabulary above is exotic. Within this cluster the quantum kernel a corridor rides is the ordinary quantum law (see *Cluster Scope* below), and quantum law is a law of waves. What belongs to the corridor alone is which paths the cluster admits, the harmonic admissibility structure filed in [The Mathematics of the Templatic Layer](/star-rangers/lore/mathematics-of-the-etheric-layer/). Once a path is admitted, it behaves as any wave held in a bounded space behaves, and each rule on this page has a counterpart that can be watched on a laboratory bench.
 
 <figure class="lore-diagram">
 <svg viewBox="0 0 640 440" role="img" aria-labelledby="qsh-diagram-title qsh-diagram-desc">
@@ -157,4 +157,4 @@ The coupling ratio was 3:7. It was band coupling, not numerology, the causeway r
 - [Harmonic Debrief (S01E02C03)](/star-rangers/seasons/s01/e02/s01e02c03/) — the coupling explained in operational terms
 - [Teleportation Constraints](/star-rangers/lore/teleportation-limitations/) — the same coherence law at intra-station range
 - [Boundary Zones and Concordant Edges](/star-rangers/lore/boundary-zones/) — why lock quality degrades where it does
-- [Dryadic Trees](/star-rangers/lore/dryadic-trees/) — the Etheric side of the Threshold coupling
+- [Dryadic Trees](/star-rangers/lore/dryadic-trees/) — the Templatic side of the Threshold coupling

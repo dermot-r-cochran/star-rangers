@@ -6,9 +6,9 @@ irish_gloss: "close-packed dimensions"
 id: compact-dimensions
 category: "Cosmology"
 short: "The spatial dimensions of a universe that are too tightly wound to be traversed or observed at Material scale. Our home universe has seven, alongside three extended dimensions and one of time."
-plain: "Compact dimensions are directions of space that a universe has at every point, wound too tightly for any body to travel along or any instrument to look into. The home universe has seven, alongside three extended dimensions and one of time. They are ordinary space, not a realm, and nothing lives in one. They matter because the rule-templates of the Etheric layer reach through them, which is why Etheric effects can be located, mapped and read at all."
+plain: "Compact dimensions are directions of space that a universe has at every point, wound too tightly for any body to travel along or any instrument to look into. The home universe has seven, alongside three extended dimensions and one of time. They are ordinary space, not a realm, and nothing lives in one. They matter because the rule-templates of the Templatic layer reach through them, which is why Templatic effects can be located, mapped and read at all."
 related:
-  - "Etheric"
+  - "Templatic"
   - "The Common Manifold"
   - "Concordant"
   - "The Interval"
@@ -53,7 +53,7 @@ They are ordinary space. A compact dimension is not a layer, not a plane of exis
 
 One of the seven is the [local bulk](/star-rangers/glossary/local-bulk/)'s own: the direction the membranes of one bulk are spaced along. A membrane has extent in the other ten, and nothing confined to a membrane moves along the eleventh. The count of eleven is the bulk's, and every membrane in the bulk shares it.
 
-**Their significance is what runs through them.** [Etheric](/star-rangers/glossary/etheric/) rule-templates have geometric extent through a [Concordant](/star-rangers/glossary/concordant/)'s compact dimensions, which is why Layer 3 effects can be localised, mapped, and read at all by a constraint-literate practitioner. That is a statement about *where an Etheric effect becomes measurable*, never about what the Etheric layer is — the Etheric remains a causal mode, and a mode is not a place.
+**Their significance is what runs through them.** [Rule templates](/star-rangers/glossary/etheric/) have geometric extent through a [Concordant](/star-rangers/glossary/concordant/)'s compact dimensions, which is why Layer 3 effects can be localised, mapped, and read at all by a constraint-literate practitioner. That is a statement about *where a Templatic effect becomes measurable*, never about what the Templatic layer is — the Templatic layer remains a causal mode, and a mode is not a place.
 
 **Seven is a local fact.** Nothing in [Worldwright](/star-rangers/glossary/worldwright/) design requires 3+7+1; another primary universe in the [Grand Ensemble](/star-rangers/lore/ensemble-multiverse/) can be built on a different split entirely, and how many compact dimensions it has helps determine which fundamental particles and forces can exist there coherently at all.
 
@@ -61,4 +61,4 @@ One of the seven is the [local bulk](/star-rangers/glossary/local-bulk/)'s own: 
 
 **Example:** Elvira's chalk and thread work is done entirely in three extended dimensions, on ground she can stand on. The structure she is reading has extent through seven she cannot — which is why the work is procedural mapping rather than direct observation, and why she must test a boundary rather than simply look at one.
 
-See also: [Etheric](/star-rangers/glossary/etheric/), [The Common Manifold](/star-rangers/lore/post-eleven-dimensional-manifold/), [The Grand Ensemble Multiverse](/star-rangers/lore/ensemble-multiverse/), [The Five Layers of Reality](/star-rangers/lore/five-layers/).
+See also: [Templatic](/star-rangers/glossary/etheric/), [The Common Manifold](/star-rangers/lore/post-eleven-dimensional-manifold/), [The Grand Ensemble Multiverse](/star-rangers/lore/ensemble-multiverse/), [The Five Layers of Reality](/star-rangers/lore/five-layers/).
