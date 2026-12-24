@@ -9002,3 +9002,27 @@ Dermot picked **A** on 24 December 2026, verbatim *"Use A"*; it is filed as `src
 > The light is failing: a little darker and cooler than now, with detail everywhere. Slight sensor grain, real depth, true colour. No lamp, no glow, no handle, no window, no lettering, no wood grain, nothing carved. Nobody else. Never a render, a plastic toy, a model or a painting.
 
 The red and blue were then moved 7% toward warm and the colour eased by about a quarter, with a short script.
+
+## 24 December 2026 — Season 22, Episode 4, *Here, Then* (Opus) — A PICKED
+
+Dermot agreed to **A** on 24 December 2026, verbatim *"Yes, agreed"*; it is filed as `src/images/chapters/s22e04c01.jpg` (1600 px, finish strength 1, tagged `generated`). Scene, verdicts and alt: `images.md`, section 153. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Two steps made this one.
+
+**1. The scene,** words only (take 1 of 2):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, a quiet afternoon indoors. Unposed.
+>
+> The inside of a small, plain pressure shelter: a cylinder lying on its side, only a little wider than a tall person's height and about six metres long, with a flat floor laid along the bottom. We stand just inside one end and look down its whole length to the smooth, domed far wall. The wall is one continuous, pale, warm-white matte composite with a few honest fine seams, clean and well kept, curving up both sides and close over the head. Soft, even light simply fills the room; no lamp or fitting is to be seen. Along the left side is a low, narrow built-in bunk with a rumpled soft blanket of undyed wool, a plain cup and an empty plate on it. There is no window.
+>
+> At the far end, at the turn of her walk, a woman stands in three-quarter view. She is old and in full health: straight-backed, slim, strong and easy on her feet, looking about seventy, with a brown weathered face, short white hair and very clear dark eyes. She is barefoot, in loose plain dark blue trousers and a soft grey long-sleeved top. She has raised her right arm straight up above her head, the open hand nearly touching the curved ceiling, and she holds it there a moment with her head a little tilted, attending to her own shoulder, as you would listen for a sound in another room. Nothing hurts. Her expression is curious, patient and slightly amused. In her left hand, down at her side, she carries three or four thin, rigid, pale matte sheets, their faces turned away from us.
+>
+> What the picture is about: a person alone in a small room for a day, asking her own body a question and getting no answer. Calm and kindly; a little funny; never frightening, never a sickroom, never a cell.
+>
+> True natural colour, normal exposure, real skin and cloth texture, sensor grain, deep focus. No lettering, no numbers, no screen, no dial, no gauge, no pipe, no valve, no rivet, no hospital bed, no medical equipment, no other person, nothing glowing. Not a submarine, not an aircraft cabin, not a spaceship corridor, not a hyperbaric chamber of our own century, not yoga, not exercise, not a wave. Never a render, a painting or an advertisement.
+
+**2. The lit slot, the latch, the beam and the screws taken out** (take 1 of 2), on step 1:
+
+> Edit this photograph. Keep the woman, her pose, her face, her clothes, the sheets, the bunk, the blanket, the cup, the plate, the colour, the grain and the framing exactly as they are. Change only these things:
+> 1. The long bright curved slot in the wall at the right is gone. The wall there is the same smooth cream shell as the rest, softly brighter as if light simply reached it, with no opening, no lamp and no edge. The light on the woman stays as it is.
+> 2. The small latch on the wall at the right is gone, and so is the square beam at the top of the picture: the ceiling is one smooth curve.
+> 3. Every small screw and rivet in the rings and along the floor edges is gone, and the two metal strips along the floor become a plain fine dark seam. The floor is one plain, pale grey, matte surface.
+> It stays a real photograph with grain.
