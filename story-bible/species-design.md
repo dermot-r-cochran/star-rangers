@@ -1471,6 +1471,8 @@ are as they were.
 
 **Dress and marks: open, his, and not needed for a portrait** (unchanged).
 
+**Checked for clumsiness, 24 December 2026.** At his *"Yes, add the Mnemari review"* (23 December 2026) the body above was checked for balance, for the reach of the working limbs and for how it walks. Nothing in this design is changed by the check. The working, one figure that fails (the mass in point 1) and three small choices that are his are under *Clumsy, or only strange: three checks of the body*, at the end of this section.
+
 ### Traps closed
 
 - **A human silhouette**: no torso, no upright part, no face a human reads.
@@ -1613,6 +1615,178 @@ render, CGI, cartoon, toy, concept art.*
   re-made body, after nine rounds; the entry records what failed on the way.
 - **Ilenne's illustration** is owed (`images.md` § 5m), a world's prompt being
   Opus's under the 16 October rule; not written here.
+
+### Clumsy, or only strange: three checks of the body (24 December 2026, Fable, at Dermot's *"Yes, add the Mnemari review"*) — OPEN: three small choices, his
+
+**Status: a review. Three small choices are put to him and none is taken.** He asked which non-human peoples look *"unrealistically clumsy or awkward rather than simply odd, weird or different"* (`origin: his`), and on 23 December 2026 he said *"Yes, add the Mnemari review"* (`origin: accepted`). Both are as the working folder's `TODO.md` records them. What else he was offered that day is not in this repository and is not restated. The three questions below are Opus's reading of where this body could be clumsy. They are not his ruling. The answers are worked inside his settled choices (`origin: extension`). A people's designed body is his to decide (`CLAUDE.md`, *Never without Dermot*), so this block changes no word of the design above. It writes no prompt and makes no picture and no model. Nothing under `src/` changes. The choices are indexed in `open-questions.md`.
+
+**Settled, and not reopened here:** the tripod (*"A"*), the head on a long neck (*"H2"*) and the slung body (*"Merge the two kinds please"*), all 20 October 2026; the jointed neck carried folded (*"Head pick A"*, 17 November 2026); and the rule that every frame shows the hub and the slung body (17 November 2026). **Rejected or failed, and not offered again:** the six-limbed walker, the headless eye collar, a short neck, a plain long neck, and a limb laid on a table.
+
+**In brief.**
+
+- **The body is strange, and it is not clumsy.** No settled choice fails a check, and nothing here asks for a different body. Of his 19 December line, *"If a non-human people look like strange beings from another world then that is a success"*: the checks leave the strangeness where it is.
+- **1. Does the weight balance?** *Holds.* The body tips only when it leans about 26 degrees, and the neck at full reach uses less than half of the margin.
+- **2. Can the working limbs reach their work?** *Holds, but is not stated.* Standing tall, the limbs stop short of the ground. The legs' joints can lower the slung body to it, and no text says that they do.
+- **3. How does it walk on three legs?** *Holds, but is not stated.* With one foot lifted the body is not held up by a triangle, and the design does not say what holds it. Two answers are open to this body without changing it. Both need the feet drawn in to walk, and both use the slung body to carry the weight.
+- **One figure fails: the mass.** *"some 200 kg"* does not fit *"thick"* legs under a hub at 2.2 m. The filed frames draw three to five times that. No published sentence gives a mass.
+- **Three choices** follow, at the end. *Keep it as it is* is one answer to each. The recommended answers add sentences to the story bible only: no published sentence, no portrait and no shared frame changes.
+
+Every figure is marked the record's or assumed, in the table below. The formulas are gathered at the end for an Opus check.
+
+#### What is the record's, and what is assumed
+
+| Figure | Value used | Whose |
+| --- | --- | --- |
+| Ilenne's gravity | *"a little under nine-tenths of standard"*; taken as 0.88, so 8.63 m/s² | The page's (`planets/ilenne.md`); 0.88 is assumed |
+| Gravity in a shared facility | Standard, 9.81 m/s² | Derived above (*near-standard gravity*) |
+| Mass | *"some 200 kg"* | The design's, proposed; see *One figure fails* |
+| Height of the hub | *"about 2.2 m"* | The design's, proposed |
+| Legs | Three, *"tall, thick, jointed"*, the feet *"set wide apart"*; *"one at a time, two always down"* | The design's; the last is also in S01E00C08 |
+| Neck | Two straight lengths and one knuckle; as thick as the legs; the head at table height | The design's, ruled 17 November 2026 |
+| Working limbs | Three, *"short and slender"*, beneath the slung body | The design's, proposed |
+| Feet from the axis, standing | 1.2 m | Assumed, from the frames: about 1.2 m in `osune.jpg`, about 1.5 m in `ulessa.jpg` |
+| Feet from the axis, gathered | 0.5 to 0.8 m | Assumed |
+| Width of a foot's pad | 0.25 m | Assumed |
+| Height of the centre of mass | 1.25 m (1.17 to 1.33 m) | Computed from assumed parts (Figures 4) |
+| Neck in detail | Root 0.45 m ahead of the axis and 1.25 m up; lengths of 1.0 m and 1.05 m; a head of 0.35 m | Assumed, from the frames |
+| Underside of the slung body | 0.6 to 0.9 m above the ground | Assumed, from the frames |
+| Working limbs as they hang curled | 0.4 to 0.6 m long | Assumed, from the frames |
+| A table | 0.75 m high | Assumed |
+| Density | 1,000 kg per cubic metre | Assumed |
+| One leg's swing, and a stride | 0.7 to 1.0 s; 1.5 to 2.0 m | Assumed |
+| The slung part | About two thirds of the mass, its centre about 0.9 m below the hub | Computed from assumed parts (Figures 3) |
+
+The axis is the plumb line through the hub. Lengths taken from the frames are read from 1,200-pixel pictures through a low, close camera, so they are good to about a fifth. None of these figures is canon, and none is proposed for a page.
+
+#### Check 1. Does the weight balance? Verdict: holds
+
+- **Standing.** The feet are at the corners of a triangle, and the centre of mass has to stay over it. The distance that matters is from the middle of the triangle to its nearest side. That is half the feet's distance from the axis: 0.60 m at the standing spread (Figures 2). The centre of mass is about 1.25 m up. So the body has to lean about 26 degrees toward a side, or 44 degrees toward a foot, before it tips (Figures 5). These are ratios of lengths. They are the same on Ilenne and at a station.
+- **What the sling is worth.** If the same mass sat on top of the hub, its centre would be about 2.1 m up and it would tip at about 16 degrees. Slinging the body beneath takes the centre down by most of a metre and buys about ten degrees. Point 2's *"cannot topple"* is a figure of speech for that margin. It is true of the body standing. Check 3 shows where it is not true.
+- **The neck out.** Reaching to a table, the head hangs about 2.2 m in front of the axis, some 1.6 m beyond the line of the two feet it reaches between. The neck and head are between a tenth and a fifth of the mass, and their own centre is 1.4 to 1.5 m out. So the centre of the whole body moves forward by 0.15 to 0.26 m, against a margin of 0.60 m (Figures 6). At least 0.34 m is left. The figures take the neck as leaving between two feet, which is the worse case; over a foot the margin is twice as large. They also take the column as stiff, which is the worse case again: a sling that is free to swing hangs back and cancels part of the shift.
+- **The neck folded.** With the second length hanging plumb from the knuckle, the shift is 0.09 to 0.17 m, and the knuckle carries no turning load at all (Figures 6). That is the mechanical sense of *carried folded*. It is the one posture that costs nothing at the joint.
+- **The one thin place.** With the feet gathered to 0.5 m from the axis, as for a doorway, the margin is 0.25 m. The folded neck is inside it. The neck at full reach uses 0.15 to 0.26 m of it, which is at the edge for the neck the portraits draw. So the neck goes out only when the feet are out. S01E00C08 already moves Ulessa in that order: the legs are gathered and then let out, *"and the body slung under it hung still"*, and only then *"The long neck came forward"*.
+- **Two things the design does not say, neither of them a fault.**
+  - *The neck held out for hours.* At full reach the root of the neck carries a turning load of about 380 N m on Ilenne and 430 N m at a station, for a body of 440 kg (Figures 6). Ulessa holds her head at a table for two days. A joint that locks, or a ligament along the top of the first length, holds that without effort, as a horse's leg is held while it sleeps standing. Without one the posture would tire.
+  - *What stops the feet sliding apart.* Legs that lean out push their feet outward. For straight legs and a loose hub, each foot needs a grip of the feet's distance from the axis divided by the hub's height: 0.55 at the standing spread, 0.36 with the feet at 0.8 m (Figures 7). Broad soft pads with splayed toes have 0.55 on dry stone or a matte floor (assumed). On a wet smooth floor they do not. There the body stands narrower, or holds the hub stiff, which costs about 1,500 N m at each leg for 440 kg.
+
+#### Check 2. Can the short working limbs reach what they work on? Verdict: holds, but is not stated
+
+- **The work is at the ground.** Point 5 gives it as *"picking, digging at roots, scooping at a seep"*, and Ilenne's producers are *"low"* (`planets/ilenne.md`).
+- **The gap.** The three filed frames (`ulessa.jpg`, `osune.jpg` and the terrace frame of S01E00C08, `chapters/s01e00c08.jpg`) draw the underside of the slung body 0.6 to 0.9 m above the ground, and the limbs 0.4 to 0.6 m long as they hang curled. In every frame the tips stop 0.15 to 0.3 m short of the ground. Adding up the design's own parts (a hub at 2.2 m, a column, a deep body) puts the underside nearer 0.95 m and the gap nearer 0.5 m. A curled limb gains some length when it uncurls, by an amount no page gives. So at its full height the body touches the ground with the tips of its digits at best. It cannot dig.
+- **What closes it.** The legs are jointed. Folding them until the hub is 0.3 to 0.6 m lower brings the limbs to the ground with reach to spare. The feet stay where they are, and the distance from foot to hub shortens by 10 to 20 per cent (Figures 8). Letting the feet out lowers the hub too, but not far enough: by the time it has dropped 0.36 m the feet need a grip of 0.92 (Figures 8). So the way down is the joints. The chapter has Ulessa *"with her feet let out and her head down"*. No text says that the joints fold and the sling comes down.
+- **The neck is the long reach.** The neck reaches 2.4 m from its root. The head reaches the ground anywhere from beneath the body to about 2.5 m in front of the axis, without a foot moving. It also reaches back to the working limbs, which are about 0.9 m from the root (Figures 6). The feeding opening is on the underside of the head, so the body feeds from the ground with nothing lowered. The limbs are for what a mouth cannot do: dig, scoop and hold. The head can come back beneath the body to see the work or to take what the limbs hold. Point 4's *"Close work is felt"* stands; the eye is there when it is wanted.
+- **At a table.** The slung body clears a table of ordinary height by little or nothing: the two portraits draw its underside below 0.75 m, and the terrace frame draws it a little above. It works at a table's edge with the nearest limb, or over a low table, and the chapter's table is *"long and low"*. The witness's work needs no limb, and no page has her use one. This is a statement about reach and not about a picture. The picture rule stands: the limbs hang curled and touch nothing.
+- **Is that clumsy?** No more than a giraffe that spreads its forelegs to drink. The lowering is occasional, because the neck does the feeding. A tripod with its joints folded is also steadier than one standing tall.
+
+#### Check 3. How does a body on three legs walk without lurching? Verdict: holds, but is not stated
+
+What is not stated is the whole answer.
+
+- **What the design says.** *"The legs walk one at a time, two always down"* (point 1), and S01E00C08 repeats it. Point 1 also says the triangle is stable *"whatever the ground"*, and point 2 that the animal *"cannot topple"*.
+- **What happens when a foot lifts.** Two feet do not make a triangle. They make a line, or, with broad pads, a strip about as wide as a pad. At the standing spread the centre of mass is 0.60 m from that line and 0.48 m from the edge of the strip. Nothing holds it up there. It falls away from the two standing feet, toward the lifted one, slowly at first and then quickly: the distance doubles in about half a second (Figures 9). If a foot is lifted from the standing spread with the weight left in the middle, then half a second later the centre has moved 0.48 m and is travelling at 2 m/s. That is a fall.
+- **This is the real cost of the tripod.** A walker on four legs can always keep three feet down. A walker on three cannot. The design is silent on it.
+- **The careful walk.** Before a foot lifts, the weight is carried over the strip between the other two. Then nothing falls, and the body can stop at any instant. The slung part is about two thirds of the mass and hangs from one point, so it is the natural thing to lean. With the feet gathered to 0.5 m, the centre has to move 0.13 m: the sling leans about 0.19 m, which is some 12 degrees off plumb, or the hub leans 0.13 m, or some of each. At the standing spread it has to move 0.48 m, which the sling cannot do alone (Figures 10). This walk is slow, about a quarter of a metre a second, or under 1 km/h. It is the walk for bad ground, for a doorway and for a room.
+- **The rolling walk.** On good ground the body does what every two-legged walker does, and every trotting four-legged one: it lets itself fall a little and catches the fall with the foot that comes down. The standing pair changes three times in a stride, and the direction it lies in goes once round. So the weight goes once round too. It moves in a circle, once to each three steps. The size of the circle depends on how far out the feet are (Figures 10):
+
+  | Feet from the axis | Weight moved, careful walk | Radius of the circle, rolling walk | The sling's circle if the hub runs straight |
+  | --- | --- | --- | --- |
+  | 0.5 m, gathered | 0.13 m | 5 to 8 cm | 8 to 11 cm |
+  | 0.8 m | 0.28 m | 12 to 17 cm | 18 to 25 cm |
+  | 1.2 m, the standing spread | 0.48 m | 21 to 29 cm | 31 to 43 cm |
+
+  With the feet gathered under the rim of the sling, the circle is a few centimetres, which is about what a walking person's body does from side to side (for scale only). At the standing spread it is four times that, and so are the pushes on the body. That is a lurch.
+- **So the body stands with its feet out and walks with them in.** The arch of the legs is what allows it: the legs bow out round the slung body, so the feet can come in beneath it.
+- **The slung body is what makes a tripod able to walk.** It is most of the mass and it hangs from one point. A hang of about 0.9 m swings with a period of about 2 s on Ilenne (Figures 11), which is close to a stride of 2 to 3 s, so the circling needs little driving. Seen from outside, the hub travels straight and the slung body turns a slow small circle beneath it, once to each three steps. He chose the slung body for the picture. It turns out to be the part that answers the tripod's cost.
+- **Speed.** With a stride of 1.5 to 2.0 m and a leg's swing of 0.7 to 1.0 s, the rolling walk makes 0.5 to 0.95 m/s, or 1.8 to 3.4 km/h: 18 to 34 km in a day of ten hours (Figures 11). That is slow beside a human walker. It fits a people that live by walking between water, and it fits *"nothing she did was quick"*.
+- **What three legs do buy.** Three feet always find the ground together, with no fourth to rock on, so the body can stop and stand on any ground. That is point 1's *"stable triangle whatever the ground"*. It is true of the body standing, and at every instant it chooses to stop.
+- **What the published text already has.** In S01E00C08 Ulessa gathers her legs to pass a doorway and lets them out to stand (*"until the three stood wide and the hub stood high"*). That is this answer, half said. No page has her walk any distance, and no picture or clip shows a Mnemari walking: in `the-vanes-going-out.mp4` she stands still.
+- **The doorway in S01E00C08.** *Holds.* It is the one place where a published sentence moves her. The legs fold to bring the hub under a lintel (Check 2), and the feet go through one at a time with the weight carried over the standing pair (the careful walk). The neck stays folded (Check 1). The record gives the doorway no size. A doorway built for a human, 0.9 m wide (assumed), passes a slung body up to about 0.8 m across. It does not pass the body the two portraits draw, at 1.0 to 1.15 m. The room is one *"built for other bodies"*, and the chapter says she came in *"not through the door so much as past it"*, so no sentence is strained.
+
+#### One figure fails: the mass
+
+Point 1 gives *"about the mass of a pony, some 200 kg"*, with *"three tall, thick, jointed legs"*, a *"deep, rounded body"* and a hub at 2.2 m. These do not fit together (Figures 3).
+
+- **At 200 kg** the legs can be about 0.10 m thick and the body about 0.6 m across. That is a slight build, and it is near the thin-legged spider that the `people-body-design` skill warns of.
+- **The filed frames** draw legs about 0.2 m thick. Three such legs alone come to about 245 kg, which is more than the whole mass as written. With the body and neck as drawn, the terrace frame shows an animal of roughly 600 kg, and the two portraits one of roughly 1,000 kg.
+- **Nothing in the three checks turns on it.** Each check is a ratio of lengths or was run across all the builds.
+- **No published sentence gives a mass.** The alt texts say *"large"*.
+
+It is an error of arithmetic in a proposed figure. Which way it is mended is his, because one way follows the frames he picked and the other follows the number (choice 3).
+
+#### Where only a picture is at fault
+
+None of these is a fault of the design, and none asks for a new frame.
+
+- **The neck is drawn thicker than the legs** in both portraits, by about half, where *Traps closed* has it as thick as the legs. That makes the neck nearer a fifth of the mass than a tenth. Check 1 holds either way.
+- **`ulessa.jpg` stands her feet wider than `osune.jpg`:** about 1.5 m from the axis against about 1.2 m, read roughly through a low camera. At 1.5 m the feet need a grip of about 0.7 (Figures 7).
+- **The frames disagree with each other.** The slung body is about 0.76 m across on the terrace and 1.0 to 1.15 m in the portraits. The working limbs are about 0.4 m long in `osune.jpg` and nearly 0.6 m on the terrace. The *one people, one look* practice of 17 November covered the head, the neck and the limb tips, and it did not cover size.
+- **No frame shows a Mnemari walking, with the feet gathered, or with the sling lowered.** So no frame is wrong about any of them.
+
+#### The choices
+
+Each is his. In each, (0) keeps things as they are.
+
+1. **How a Mnemari walks (Check 3).**
+   - **(A) State it (recommended).** Point 1 gains, in his wording or this: *It stands with its feet let out and walks with them drawn in beneath the rim of the slung body. Before a foot lifts, the weight is carried over the two that stay down, and it is the slung body that carries it. On bad ground and in a room this is done step by step. On open ground it runs together, and the slung body turns a slow small circle beneath the hub, once to each three steps.* Point 2's *"cannot topple"* is then read as true of the body standing. **Cost:** no published sentence, since S01E00C08 agrees with it. No portrait and no shared frame, since all three stand still. It binds later prose, prompts and clips.
+   - **(B) The careful walk only.** The body never lets itself fall. It walks at under 1 km/h, about 9 km in a day of ten hours. **Cost:** nothing published is contradicted, but `planets/ilenne.md` has the large animals of the uplands *"live by walking between such places"*, and this is slow for that.
+   - **(0) Keep it as it is.** The design stays silent. **Cost:** the first walking picture, clip or scene has nothing to follow. The natural drawing, a stride at the standing spread, is the lurch.
+2. **How the working limbs reach the ground (Check 2).**
+   - **(A) State it (recommended).** Point 5 gains, in his wording or this: *To work at the ground it folds the legs' joints until the slung body hangs a forearm above it. The head can come back beneath the body to see the work, or to take what the limbs hold.* **Cost:** no published sentence and no frame. The limbs stay *short*, as the alt texts of both portraits say.
+   - **(0) Keep it as it is.** **Cost:** none today. The gap stays for the first scene on Ilenne that has a Mnemari dig.
+3. **The mass.**
+   - **(A) The figure follows the frames (recommended).** Point 1's *"about the mass of a pony, some 200 kg"* becomes a figure the drawn build supports, roughly 600 to 1,000 kg. **Cost:** one proposed figure in this file. No published sentence. No frame. The prompts of record keep *"about the mass of a pony"*, because they are the text that made the filed frames. A body up to a metre across wants a wide doorway, which S01E00C08 already allows.
+   - **(B) The frames follow the figure.** 200 kg stands, with legs about 0.10 m thick and a body about 0.6 m across. **Cost:** `ulessa.jpg`, `osune.jpg` and `chapters/s01e00c08.jpg` are re-made at a slighter build, with their alt texts on five pages (the two character pages, the chapter, and the timeline entries for 2626 and 2826), and the clip that starts from the terrace frame no longer matches. The build moves toward the thin-legged trap.
+   - **(0) Keep both as they are.** **Cost:** nothing published is wrong. This file goes on carrying a figure that its own pictures contradict.
+
+**Recommended: (A) in all three.** The basis is the arithmetic above and nothing else: no picture has tested a walking Mnemari. 1 (A) is the only answer that keeps *"one at a time, two always down"* and lets the body cover ground, and the published chapter already half says it. 2 (A) says what the jointed legs already allow. 3 (A) follows the frames he picked, over a number that nobody checked against them. None of the three changes a published sentence, a portrait or a shared frame.
+
+**Weighed and not offered.**
+
+- **A fourth point of support:** the knuckle, the head or a working limb set down while a leg lifts. It is the fourth leg that *Traps closed* names, and it is the six-limbed walker by another road.
+- **Longer working limbs,** to reach the ground from full height. Said long or straight, they drew as extra legs on 13 and 17 November, and his *"Osune has hind legs but Ulessa does not"* named that fault.
+- **A leg that swings through the middle, under the hub.** It is the quickest way for a tripod to step, and the slung body hangs exactly there.
+- **Two feet off the ground at once.** It breaks *"two always down"*, which is published.
+- **The same animal smaller, to fit 200 kg.** The hub would stand at about 1.3 to 1.5 m, below *"above a standing human's head"*.
+- **A narrower stance when standing.** The chapter has the three *"stood wide"*.
+
+#### Figures (worked on Fable, 24 December 2026; an Opus check is owed)
+
+Lengths are in metres. In each pair of loads, the first is for Ilenne and the second for a station.
+
+1. **Gravity.** Ilenne: 0.88 × 9.81 = 8.63 m/s². A station: 9.81 m/s². Tipping angles, margins and grip are ratios of lengths, so gravity is in none of them. It enters the turning loads (14 per cent more at a station), the time of a fall and the periods of a swing.
+2. **The stance.** The feet stand on an equilateral triangle, at a distance R from the axis. The side is √3 R. The distance from the middle to a side is R/2. The hub is at H = 2.2. At R = 1.2: side 2.08, R/2 = 0.60, the straight line from foot to hub √(1.2² + 2.2²) = 2.51, and the legs lean arctan(1.2/2.2) = 28.6 degrees. At R = 0.8: R/2 = 0.40. At R = 0.5: R/2 = 0.25.
+3. **Mass.** The legs and neck are taken as cylinders and the body as an ellipsoid (4/3 π abc), all at 1,000 kg per cubic metre. Each leg is 2.6 long, and the neck is 2.05 long.
+
+   | Build | Legs, thick | Body, across × across × deep | Neck, thick | Legs | Body | Neck and head | Hub and column | Total |
+   | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+   | What 200 kg allows | 0.10 | 0.60 × 0.60 × 0.52 | 0.10 | 61 kg | 98 kg | 24 kg | 13 kg | 196 kg |
+   | Between | 0.14 | 0.80 × 0.80 × 0.75 | 0.14 | 120 kg | 251 kg | 44 kg | 24 kg | 439 kg |
+   | The terrace frame | 0.20 | 0.76 × 0.76 × 0.76 | 0.25 | 245 kg | 230 kg | 121 kg | 40 kg | 636 kg |
+   | The portraits | 0.20 | 1.10 × 1.00 × 0.90 | 0.30 | 245 kg | 518 kg | 185 kg | 62 kg | 1,010 kg |
+
+   Three legs 0.20 thick: 3 × π × 0.10² × 2.6 = 0.245 cubic metres, so 245 kg. The neck and head are 10 to 19 per cent of the total. The slung part (body, column, neck and head) is 58 to 73 per cent, taken as two thirds, 0.67.
+4. **Height of the centre of mass.** The parts are taken at these heights: legs 1.15, hub 2.2, column 1.95, neck and head 1.4, and the body's centre between 1.05 (the frames) and 1.30 (the design's parts added up). Weighted by the masses in Figures 3, the centre is at 1.17 to 1.33 across all four builds. 1.25 is used throughout. With the feet gathered and the legs straight the hub rides up to 0.26 higher (Figures 8 gives the lengths), and the figures below change by a tenth or less.
+5. **Tipping.** The angle is arctan(margin / 1.25). At R = 1.2: toward a side arctan(0.60 / 1.25) = 25.6 degrees, and toward a foot arctan(1.2 / 1.25) = 43.8 degrees. At R = 0.8: 17.7 and 32.6. At R = 0.5: 11.3 and 21.8. With the slung part on top of the hub instead (legs 0.30 at 1.15, hub 0.07 at 2.2, the rest 0.63 at 2.6) the centre is at 2.1, and arctan(0.60 / 2.1) = 15.9 degrees.
+6. **The neck.** The root is 0.45 ahead of the axis and 1.25 up. The first length is 1.0, the second 1.05, and the head 0.35.
+   - *Reaching to a table.* The first length is 35 degrees above level, so the knuckle is at (1.27, 1.82). The head's tip is at 0.75, so the second length is 40 degrees off plumb and the tip is 2.17 ahead of the axis. The line of the two forefeet is at 0.60, so the tip is 1.57 beyond it. The centre of the neck and head is 1.38 to 1.51 ahead of the axis. The shift of the whole body's centre is that distance times the neck's share of the mass: 0.19 (what 200 kg allows), 0.15 (between), 0.26 (the terrace frame), 0.26 (the portraits).
+   - *Folded, with the second length plumb.* The first length is 55 degrees above level. The neck's centre is 0.91 to 0.93 out, and the shift is 0.11, 0.09, 0.17 and 0.17. Nothing turns about the knuckle, because the second length and the head hang directly below it.
+   - *Turning load at the root, at full reach* (mass × gravity × distance ahead of the root): 221 and 251 N m; 382 and 434; 965 and 1,097; 1,545 and 1,756. At the knuckle: 78 and 89; 128 and 146; 286 and 325; 487 and 554.
+   - *Reach.* The most is 1.0 + 1.05 + 0.35 = 2.4 from the root, and the least is 0.4. On the ground, the head reaches to 0.45 + √(2.4² − 1.25²) = 2.5 ahead of the axis. From the root to the tips of the working limbs, taken at (0, 0.45), is √(0.45² + 0.80²) = 0.92.
+7. **Grip.** For straight legs and a loose hub, the outward push at each foot, as a share of the load on it, is R / H: 0.55 at R = 1.2, 0.36 at 0.8, 0.23 at 0.5 and 0.68 at 1.5. With no grip at all, the hub has to hold (M g / 3) × R at each leg. At R = 1.2 that is 691 and 785 N m for 200 kg, 1,519 and 1,727 for 440 kg, and 3,488 and 3,963 for 1,010 kg.
+8. **Lowering.** *Folding:* with the feet kept at R = 1.2, a hub at 1.9 needs the foot-to-hub distance to be √(1.2² + 1.9²) = 2.25, which is 0.90 of 2.51. A hub at 1.8 needs 2.16 (0.86), and a hub at 1.6 needs 2.00 (0.80). *Letting the feet out* on legs kept 2.51 long: at R = 1.5 the hub is at 2.01, a drop of 0.19, and the grip needed is 1.5 / 2.01 = 0.75. At R = 1.7: 1.84, a drop of 0.36, and 0.92. At R = 1.9: 1.63, a drop of 0.57, and 1.16. *Gathering* on legs kept 2.51 long and straight: at R = 0.8 the hub is at √(2.51² − 0.8²) = 2.37, and at R = 0.5 it is at 2.46.
+9. **The time of a fall.** A body balanced on a line falls away from it as d × cosh(t / τ), where d is its first distance from the line and τ = √(h / g). With h = 1.25, τ is 0.38 s on Ilenne and 0.36 s at a station. The distance doubles when cosh(t / τ) = 2, at t = 1.32 τ: 0.50 s and 0.47 s. From d = 0.475 on Ilenne, after 0.5 s the distance is 0.95 and the speed is (d / τ) sinh(t / τ) = 2.15 m/s.
+10. **Walking.** The pad is 0.25 across, so the strip between two standing feet reaches 0.125 toward the axis.
+    - *The careful walk.* The centre has to move r = R/2 − 0.125: 0.125 at R = 0.5, 0.275 at 0.8, and 0.475 at 1.2. If only the slung part moves, it moves r / 0.67: 0.19, 0.41 and 0.71. On a hang of 0.9 those are 12 degrees and 27 degrees off plumb, and the third is out of reach.
+    - *The rolling walk.* For a body whose centre stays at height h, the point on the ground that carries it lies at p = x − (h / g) x″, where x is the centre's position. If the centre goes round a circle of radius c once in a stride of T seconds, that point goes round a circle of radius c (1 + ω² h / g), with ω = 2π / T. Setting that radius to r gives c = r / (1 + ω² h / g). On Ilenne the divisor is 2.30 for T = 2.1 s and 1.64 for T = 3.0 s. At a station it is 2.14 and 1.56. So on Ilenne c is 0.054 to 0.076 at R = 0.5, 0.120 to 0.168 at 0.8, and 0.207 to 0.290 at 1.2. The slung part's circle, if the hub runs straight, is c / 0.67. The smooth circle is an estimate, since the point has to stay on the strip. A step-by-step run with the feet moving (T = 2.1 s, Ilenne) gave the centre a path 0.10 to 0.11 across at R = 0.5, 0.21 to 0.22 at 0.8 and 0.35 to 0.36 at 1.2, against 0.11, 0.24 and 0.41 from the formula.
+11. **Speeds and periods.** With exactly two feet down at every moment, each foot is down for two thirds of a stride, so a stride takes three swings: 2.1 s for a swing of 0.7 s, and 3.0 s for a swing of 1.0 s. Speed is stride length over stride time: 1.5 / 3.0 = 0.50 m/s (1.8 km/h); 1.5 / 2.1 = 0.71 m/s (2.6 km/h); 2.0 / 2.1 = 0.95 m/s (3.4 km/h). The careful walk is taken at 2 s a step: 1.5 / 6 = 0.25 m/s (0.9 km/h). A straight leg 2.4 long swings as a rod, with a half period of π √(2 × 2.4 / (3 g)): 1.35 s on Ilenne and 1.27 s at a station. So a swing of 0.7 to 1.0 s is a driven one, with the joint folded. A mass hanging 0.9 below the hub swings with a period of 2π √(0.9 / g): 2.03 s on Ilenne and 1.90 s at a station.
+
+#### What a pick starts (none of it done here)
+
+On (A) for choices 1 and 2, the sentences go into points 1 and 5 above, in place, with a revision note quoting him. On (A) for choice 3, the figure in point 1 changes. Nothing is re-made. The words for a walking frame or clip are Opus's to write when one is wanted, and the first of them is studied on a sheet before anything is filed.
+
+#### What this block does not say
+
+It gives no prompt, no picture and no model. It does not say what a Mnemari's bones or muscles are, or what walking costs it. It does not say which leg is the front one: the legs are alike, and the chapter's *"near foreleg"* fits any of them. It gives no doorway a size. It puts no number on a page.
 
 ---
 

@@ -1,0 +1,3 @@
+### Added
+
+- **The Mnemari body, checked for clumsiness** (`story-bible/species-design.md`, `story-bible/open-questions.md`, 2026-12-24, Fable). At his *"Yes, add the Mnemari review"* of 23 December (`origin: accepted`), the story bible gains three worked checks of the body, inside his settled choices (`origin: extension`). Balance holds. The reach of the working limbs and the walk on three legs hold but are not stated. One proposed figure, the mass, fails. Three small choices are put to him and none is taken. The design is unchanged, nothing under `src/` changes, and no prompt or picture is made.
