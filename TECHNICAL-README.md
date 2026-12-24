@@ -61,12 +61,13 @@ Until step 5 is done, the comment widgets render but won't load (giscus rejects 
 
 ## Page counter (GoatCounter)
 
-fianilchruinne.com can count page views with [GoatCounter](https://www.goatcounter.com/), which sets no cookies and stores no IP addresses. It is **off by default**: with no account named, no page loads anything from GoatCounter.
+fianilchruinne.com and the general, young-adult and contemplative editions can count page views with [GoatCounter](https://www.goatcounter.com/), which sets no cookies and stores no IP addresses. It is **off by default**: a build that names no account and is not one of those editions loads nothing from GoatCounter.
 
-- **Turn it on:** set the repository variable `GOATCOUNTER_CODE` (Settings → Secrets and variables → Actions → Variables) to the account name, the first part of `https://<name>.goatcounter.com`, then run the *Deploy to GitHub Pages* workflow. The About page's *What this site counts* appears with it.
-- **Turn it off:** delete the variable and run the workflow again.
-- **Leave out your own reading:** open `https://fianilchruinne.com/#toggle-goatcounter` once in each browser you use. The same address turns it back on.
-- **Which domains:** the GitHub Pages build only. The cPanel editions are never passed the variable, and a fork does not inherit it.
+- **Turn it on for fianilchruinne.com:** set the repository variable `GOATCOUNTER_CODE` (Settings → Secrets and variables → Actions → Variables) to the account name, the first part of `https://<name>.goatcounter.com`, then run the *Deploy to GitHub Pages* workflow. The About page's *What this site counts* appears with it.
+- **Turn it off there:** delete the variable and run the workflow again.
+- **The editions** count into the same account by their domain in `lib/editions.js`, with the domain at the front of each path (`/sciencefiction.site/start/`). To stop them all, empty `EDITIONS_CODE` in `src/_data/counter.js`; they follow at their next deploy.
+- **Leave out your own reading:** open `https://fianilchruinne.com/#toggle-goatcounter` once in each browser you use. The same address turns it back on. Each edition needs its own visit, at its own domain.
+- **Never counted:** the children's editions, whose own About page does not carry the notice; staging and archive builds; and any fork.
 
 `src/_data/counter.js` holds the pinned script and its integrity hash, and `test/counter.test.js` checks both states.
 
