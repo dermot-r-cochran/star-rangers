@@ -6,7 +6,7 @@ Lore states what is flatly true in the world: cosmology, institutions, physics, 
 
 ## Subdirectories
 
-- `planets/` — worlds (`locationType`, `galaxy` in front matter feed the Atlas).
+- `planets/` — worlds (`locationType`, `galaxy`, `system` in front matter feed the Atlas, and `within: "Mars"` puts a place on or around another one).
 - `universes/` — the other universes of the setting.
 - `worldwrights/` — the makers of universes.
 - The canonical glossary and migration guide moved to `src/story-engine/canonical-glossary-and-migration-guide.md` on 2026-12-10, as the editor's reference rather than an Archive page. It is **not** a glossary entry: the canonical terms list and the legacy→canonical migration map. *Terminology is law, and this is where it lives.* Renaming a term means updating its list and its map, then sweeping the corpus.

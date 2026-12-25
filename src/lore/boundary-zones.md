@@ -5,7 +5,7 @@ revealed_by: s01e00c07
 category: "Cosmology"
 tags: [boundary, concordant, concordance, threshold, instrument-drift, physical-law]
 description: "How boundary zones produce measurable physical effects and why they are operationally constrained environments — and why the kind Rangers actually work in is a narrowing between universes, not an edge between Concordant Zones."
-plain: "A boundary zone is a place where two sets of physical and Etheric conditions meet and neither fully rules, so instruments that are each correct disagree with one another. The kind Rangers actually work in is a narrowing between two universes, where a bend in one membrane brings it close to a neighbour; the edge between two Concordant Zones of one universe is real but out of anyone's reach. Such a zone has a position in the sky but no distance to what it borders. Threshold Station and the Marsh Causeway sit on one, and its drift cannot be calibrated away."
+plain: "A boundary zone is a place where two sets of physical and Templatic conditions meet and neither fully rules, so instruments that are each correct disagree with one another. The kind Rangers actually work in is a narrowing between two universes, where a bend in one membrane brings it close to a neighbour; the edge between two Concordant Zones of one universe is real but out of anyone's reach. Such a zone has a position in the sky but no distance to what it borders. Threshold Station and the Marsh Causeway sit on one, and its drift cannot be calibrated away."
 known: specialist
 known_note: "Held by the Survey Corps, which monitors them; most people meet the words only when a boundary event is in the news."
 image: "boundary-zones-dock-seven.jpg"
@@ -14,7 +14,7 @@ image_alt: "A plain cream dock wall with two shut doors, a large pressure seal o
 
 At a boundary station, two clocks can disagree by seconds and both still be telling the truth. That is the first lesson of a boundary zone.
 
-A boundary zone is a region where two sets of physical and Etheric conditions meet and neither wholly governs. At the edge, each remains locally valid while global agreement begins to fray.
+A boundary zone is a region where two sets of physical and Templatic conditions meet and neither wholly governs. At the edge, each remains locally valid while global agreement begins to fray.
 
 **Two different edges wear this name, they are not the same phenomenon, and only one of them is somewhere anybody has ever stood.**
 
@@ -30,7 +30,7 @@ That does not make the zone unlocated, and the distinction matters. Membranes ha
 
 ## Definition
 
-Boundary zones are transition domains with coupled but non-identical physics+Etheric constraints.
+Boundary zones are transition domains with coupled but non-identical physics+Templatic constraints.
 
 ## Mechanism
 
@@ -79,6 +79,6 @@ Teleportation executed at or through an active interface carries its own documen
 
 - [Arrival at the Threshold Station (S01E01C01)](/star-rangers/seasons/s01/e01/s01e01c01/) — the interface as a place people live and work
 - [The Forty-Second Discrepancy (S01E01C02)](/star-rangers/seasons/s01/e01/s01e01c02/) — eleven years of drift read as a boundary reading rather than a fault
-- [The Grove at the Fault Line (S01E02C02)](/star-rangers/seasons/s01/e02/s01e02c02/) — the Etheric side of the same edge
+- [The Grove at the Fault Line (S01E02C02)](/star-rangers/seasons/s01/e02/s01e02c02/) — the Templatic side of the same edge
 - [Concordant Membranes](/star-rangers/lore/concordant-membranes/) — the geometry behind the Interval
 - [Membrane Shadows](/star-rangers/lore/membrane-shadows/) — what an inter-membrane narrowing can carry across

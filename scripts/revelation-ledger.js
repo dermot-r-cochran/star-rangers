@@ -96,6 +96,7 @@ const ACCEPTED = {
 // chapter was read and judged to establish the subject all the same.
 const NOT_NAMED_ACCEPTED = {
   "lore/counterpane-archecluster.md": "S03E02C03 (Honest Clocks) is set on the surveyed membrane of Counterpane and names it only in its front matter; the 5 Oct 2026 ruling (story-bible/intake-2026-10-05.md, point 5) keeps revealed_by on that chapter.",
+  "glossary/hearting.md": "S20E01C01 uses the word twice in lower case, as the common noun it is, which the check for a capitalised or linked name does not see.",
 };
 
 const ROOT = path.join(__dirname, "..");

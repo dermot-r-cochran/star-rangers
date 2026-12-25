@@ -3,7 +3,7 @@ layout: lore-entry.njk
 title: "A Generalisation of Quantum Mechanics"
 category: "Physics"
 tags: [quantum, physics, etheric, probability, information-theory, cascade, archecluster, coherence]
-description: "The cosmos's probability, coherence and information physics is one lawful generalisation of quantum mechanics: the laboratory theory survives exactly as its kernel, and everything Etheric enters as extension terms that add couplings without amending a single kernel rule."
+description: "The cosmos's probability, coherence and information physics is one lawful generalisation of quantum mechanics: the laboratory theory survives exactly as its kernel, and everything Templatic enters as extension terms that add couplings without amending a single kernel rule."
 image: "generalised-quantum-mechanics.jpg"
 image_alt: "A long low bench of pale composite on two plinths in a seamless pale laboratory, five small round optical holders standing in a sunken channel along its top and a small sealed detector housing at the far end, with no cable anywhere, beside a tall rounded window onto the habitat's cultivated terraces curving up and over."
 plain: "The strange physics in this universe does not break ordinary quantum physics — it is extra structure added on top of it. In quiet places the extra parts do nothing at all, so ordinary physics is exactly right there, down to the last decimal. Near 'thin places', and wherever minds and meaning are involved, the extra parts show up as small, lawful effects. The extra structure never grants new permissions: no message can beat a ship, no one can edit the past, and no machine can read the future."
@@ -18,9 +18,9 @@ Standard quantum mechanics is preserved **exactly** throughout the local [archec
 
 ## The Extension
 
-The larger theory adds lawful coupling terms between the kernel and the [Etheric layer](/star-rangers/lore/five-layers/). This is extension structure, laid over the kernel without reaching into it. The known extension structure is exactly the set of effects the record already carries, filed page by page:
+The larger theory adds lawful coupling terms between the kernel and the [Templatic layer](/star-rangers/lore/five-layers/). This is extension structure, laid over the kernel without reaching into it. The known extension structure is exactly the set of effects the record already carries, filed page by page:
 
-- the **faint Etheric texture** on quantum randomness — real, sculptable within strict bounds, and never an edit to an outcome;
+- the **faint Templatic texture** on quantum randomness — real, sculptable within strict bounds, and never an edit to an outcome;
 - the **meaning-field overlays** on macro-probability, and the **conceptual information channel** that runs beside the quantum and thermodynamic two;
 - the **second decoherence channel**, loud near boundary zones and thin places — the one the [cavern constraint](/star-rangers/lore/quantum-computing-and-the-cavern-constraint/) exists to engineer away;
 - the **harmonic admissibility structure** — which corridor phase-locks and [relocation locks](/star-rangers/lore/teleportation-limitations/) are lawful at all, the vocabulary the [quantum space harmonic wave](/star-rangers/lore/quantum-space-harmonics/) transits on.
@@ -39,7 +39,7 @@ Is this kernel uniquely necessary, or merely the local template? The record file
 
 ## What One Theory Buys
 
-Chiefly, the end of a false choice. *Identical at base* and *textured at the margin* were never in tension. They are the kernel and the extension of one theory. Some pages seemed to lean two ways: laboratory exactness beside boundary-zone anomaly, a corridor that is lawful physics beside a chart that is local vocabulary, a mind's faint coupling beside an instrument's silence. Each is leaning on the same frame from two sides. Instruments read the extension only through its correlates, because instruments are kernel devices. Constraint-literate observers approximate the third channel, because minds carry lawful Etheric coupling and instruments do not. One theory, two kinds of reader.
+Chiefly, the end of a false choice. *Identical at base* and *textured at the margin* were never in tension. They are the kernel and the extension of one theory. Some pages seemed to lean two ways: laboratory exactness beside boundary-zone anomaly, a corridor that is lawful physics beside a chart that is local vocabulary, a mind's faint coupling beside an instrument's silence. Each is leaning on the same frame from two sides. Instruments read the extension only through its correlates, because instruments are kernel devices. Constraint-literate observers approximate the third channel, because minds carry lawful Templatic coupling and instruments do not. One theory, two kinds of reader.
 
 ## What It Does Not Permit
 
@@ -50,7 +50,7 @@ Chiefly, the end of a false choice. *Identical at base* and *textured at the mar
 
 ## See Also
 
-- [The Mathematics of the Etheric Layer](/star-rangers/lore/mathematics-of-the-etheric-layer/) — the extension read as constraint: what kind of mathematics the terms are, and why they add nothing
+- [The Mathematics of the Templatic Layer](/star-rangers/lore/mathematics-of-the-etheric-layer/) — the extension read as constraint: what kind of mathematics the terms are, and why they add nothing
 - [Physics Comparison: Old Earth's Science and the Record](/star-rangers/lore/physics-comparison/) — the layer-by-layer record this entry states the single frame for
 - [Quantum Computing and the Cavern Constraint](/star-rangers/lore/quantum-computing-and-the-cavern-constraint/) — engineering the extension to zero
 - [Quantum Space Harmonics](/star-rangers/lore/quantum-space-harmonics/) — the extension's transit-scale vocabulary, and its archecluster scope

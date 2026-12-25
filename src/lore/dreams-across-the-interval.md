@@ -3,7 +3,7 @@ layout: lore-entry.njk
 title: "Dreams Across the Interval"
 category: "Physics"
 tags: [etheric, interval, membranes, dreams, visions, telearch, archecluster, boundary-zones, intermembrane-bleed]
-description: "Adjacent membranes interact in subtle ways through the Etheric layer — including through dreams and visions, when a dreaming mind near a narrowed Interval registers a neighbour's bled templates — and the channel runs strongest where one Telearch holds continuity across both membranes within a single archecluster."
+description: "Adjacent membranes interact in subtle ways through the Templatic layer — including through dreams and visions, when a dreaming mind near a narrowed Interval registers a neighbour's bled templates — and the channel runs strongest where one Telearch holds continuity across both membranes within a single archecluster."
 image: "dreams-across-the-interval.jpg"
 image_alt: "A drawing made on waking: in a clean, rounded habitat cabin in morning light, a slept-in bunk with its cover turned back, and on the fold-down desk under the window a matte sheet with a stylus beside it, carrying a freehand pencil drawing of a run of tall, narrow doorways in careful perspective; through the window the habitat ground curves upward with fields and low buildings"
 plain: "Universes that sit close together can faintly affect each other — not with matter or messages, but through the layer that carries patterns and meaning. A sleeping mind near a 'thin place' can pick up traces of the universe next door, felt as unusual dreams or visions. The effect is strongest when the two universes share the same deep pattern-vocabulary and are looked after by the same continuity office. It is weather, not a message: no one can send a dream on purpose, and a dream is never evidence about who sent it."
@@ -14,9 +14,9 @@ Not everything that crosses the Interval registers on an instrument. Some of it 
 
 ## The Channel
 
-Adjacent membranes interact in subtle ways through the Etheric layer, and the carrier is already on the record: the [trans-concordant constraint field](/star-rangers/lore/concordant-membranes/), the manifold band that carries each membrane's archetypal templates, lets a neighbour's templates become locally detectable wherever the [Interval](/star-rangers/glossary/interval/) narrows. Instruments read that as Membrane Resonance and Intermembrane Bleed. What this entry adds is the second kind of detector.
+Adjacent membranes interact in subtle ways through the Templatic layer, and the carrier is already on the record: the [trans-concordant constraint field](/star-rangers/lore/concordant-membranes/), the manifold band that carries each membrane's archetypal templates, lets a neighbour's templates become locally detectable wherever the [Interval](/star-rangers/glossary/interval/) narrows. Instruments read that as Membrane Resonance and Intermembrane Bleed. What this entry adds is the second kind of detector.
 
-A mind is a Material-layer process with [lawful Etheric coupling](/star-rangers/lore/physics-comparison/), and dreaming is the state in which that coupling runs least supervised: the same state meaning-field pressure already registers in. So near a narrowed Interval, a dreaming or deeply unfocused mind can register bled template structure from the membrane next door, experienced as dreams and visions whose architecture is not local: geometries with the wrong grammar, weather obeying another season's logic, a sense of rooms built to proportions no one here sits inside. The sleeper is not travelling and nothing is visiting. The neighbourhood is simply audible from a bed close enough to the fence.
+A mind is a Material-layer process with [lawful Templatic coupling](/star-rangers/lore/physics-comparison/), and dreaming is the state in which that coupling runs least supervised: the same state meaning-field pressure already registers in. So near a narrowed Interval, a dreaming or deeply unfocused mind can register bled template structure from the membrane next door, experienced as dreams and visions whose architecture is not local: geometries with the wrong grammar, weather obeying another season's logic, a sense of rooms built to proportions no one here sits inside. The sleeper is not travelling and nothing is visiting. The neighbourhood is simply audible from a bed close enough to the fence.
 
 ## Legibility: The Archecluster Condition
 
@@ -41,6 +41,6 @@ Filed per [The Scope of Physical Law](/star-rangers/lore/the-scope-of-physical-l
 ## See Also
 
 - [Concordant Membranes and Intermembrane Bleed](/star-rangers/lore/concordant-membranes/) — the carrier band, and what instruments read of it
-- [Physics Comparison: Old Earth's Science and the Record](/star-rangers/lore/physics-comparison/) — lawful Etheric coupling of minds, and meaning-field pressure on dreaming states
+- [Physics Comparison: Old Earth's Science and the Record](/star-rangers/lore/physics-comparison/) — lawful Templatic coupling of minds, and meaning-field pressure on dreaming states
 - [Meta-Dimensional Beings: Classification](/star-rangers/lore/meta-dimensional-beings/) — for anything in a dream that engages
 - [Saint Aoife](/star-rangers/lore/saint-aoife/) — the record's discipline about visions it cannot classify

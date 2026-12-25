@@ -10,7 +10,7 @@ plain: "Metafold is a popular misnomer, not a term used by any tradition that st
 related:
   - "Overfold"
   - "Higher-Dimensional Folding"
-  - "Etheric"
+  - "Templatic"
 tags: [overfold, higher-dimensional-folding, misconception, popular-science]
 image: "glossary/metafold.jpg"
 image_alt: "Designed emblem card on a dark blue-black ground: the category Misconception in spaced capitals at the top, two small rings joined by one curved line in a soft glow at the centre, and below a short rule the title Metafold in pale serif capitals, with the line “A popular misnomer”"

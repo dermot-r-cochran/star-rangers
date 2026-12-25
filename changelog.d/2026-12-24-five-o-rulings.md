@@ -1,3 +1,0 @@
-### Changed
-
-- **Six rulings from the weekly review of *Orbital Five-O*, Seasons 4 and 10** (`src/seasons/s04/e02/s04e02c01.md`, `src/seasons/s04/e06/s04e06c01.md`, `src/seasons/s10/e01/s10e01c06.md`, `src/seasons/s10/e05/s10e05c01.md`, `src/seasons/s10/e06/s10e06c01.md`, `src/lore/orbital-habitats-compact.md`, `src/characters/alala.md`, `kattik.md`, `tekka.md`, `tikket.md`, `story-bible/open-questions.md`; 2026-12-24, Opus). Dermot's *"All as recommended"* (**origin: accepted**). Five chapters lose a line that disagreed with the record. The Compact's page now says that its own offices, the task force's among them, stand on none of the five habitats. Four character pages catch up with their chapters.

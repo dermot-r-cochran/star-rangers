@@ -195,7 +195,7 @@ They set nonlocal constraints that downstream tiers must satisfy.
 Design tiers that define possible forms, instantiate lawful templates, and maintain archetypal integrity.
 
 ### Mechanism
-Archetypal patterns enter the Etheric as rule templates, then become physical admissibility windows.
+Archetypal patterns enter the Templatic layer as rule templates, then become physical admissibility windows.
 
 ### Constraints
 - Cannot violate upper-structure constraints.
@@ -211,7 +211,7 @@ Archetypal patterns enter the Etheric as rule templates, then become physical ad
 Worldwrights create primary universes. Within each universe, the coherence zones are called Concordant Zones (one is a Concordant), and the authority over all of them is the universe's Universal Concordance, its Universal Authority. The universe is the unit of creation, the zone the unit of consistency. See [Who Governs a Universe](/star-rangers/lore/who-governs-a-universe/) for this distinction and for how zone-level, universe-level, and cross-universe authority differ.
 
 ### Mechanism
-A Concordant enforces a bounded physics+Etheric rule set with measurable edge behavior.
+A Concordant enforces a bounded physics+Templatic rule set with measurable edge behavior.
 
 ### Constraints
 - Worldwright authority exists only in primary universes.

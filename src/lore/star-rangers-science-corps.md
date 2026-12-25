@@ -4,7 +4,7 @@ title: "The Star Rangers Science Corps"
 category: "Institutions"
 tags: [star-rangers, science-corps, chief-science-officer, survey-corps, boundary, research, institutions]
 description: "The Star Rangers Science Corps: the guild-independent research body that interprets what the Survey Corps collects, and the Chief Science Officer duty title that leads it post by post."
-plain: "The Star Rangers Science Corps is the research guild that explains what the Survey Corps collects, interpreting and publishing on the physical, etheric and boundary phenomena the Rangers meet. It grew out of the Military Space Command's research division, where findings sat in committee for a year or more, and was refounded so that nobody on the command ladder decides when a finding is published. A Chief Science Officer runs the science department at a post, tells a Starwarden what the data supports, and does not command. Its reputation is for being slow because it checks, not because it buries."
+plain: "The Star Rangers Science Corps is the research guild that explains what the Survey Corps collects, interpreting and publishing on the physical, templatic and boundary phenomena the Rangers meet. It grew out of the Military Space Command's research division, where findings sat in committee for a year or more, and was refounded so that nobody on the command ladder decides when a finding is published. A Chief Science Officer runs the science department at a post, tells a Starwarden what the data supports, and does not command. Its reputation is for being slow because it checks, not because it buries."
 known: specialist
 era: historical
 image: "star-rangers-science-corps.jpg"
@@ -13,7 +13,7 @@ image_alt: "A plain pale room aboard an installation with a long window onto bla
 
 The MSC's preliminary report on Eden's fold-adjacent position took fourteen months to reach a conclusion nobody upstream wanted to act on. The Science Corps was built, in part, so that a finding could stop taking that long to matter.
 
-The Star Rangers Science Corps is the specialist guild responsible for interpreting, modelling, and publishing on the physical, etheric, and Concordant-edge phenomena the Corps encounters. It is the research half of a division of labour whose field half belongs to the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/). Like every specialist corps, it answers to nobody on the command ladder for what its findings say. See [Rank and the Chain of Command](/star-rangers/lore/star-rangers-command-hierarchy/) for how that independence is structured Corps-wide.
+The Star Rangers Science Corps is the specialist guild responsible for interpreting, modelling, and publishing on the physical, templatic, and Concordant-edge phenomena the Corps encounters. It is the research half of a division of labour whose field half belongs to the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/). Like every specialist corps, it answers to nobody on the command ladder for what its findings say. See [Rank and the Chain of Command](/star-rangers/lore/star-rangers-command-hierarchy/) for how that independence is structured Corps-wide.
 
 ## Origins
 

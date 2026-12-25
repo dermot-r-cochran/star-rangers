@@ -9002,3 +9002,211 @@ Dermot picked **A** on 24 December 2026, verbatim *"Use A"*; it is filed as `src
 > The light is failing: a little darker and cooler than now, with detail everywhere. Slight sensor grain, real depth, true colour. No lamp, no glow, no handle, no window, no lettering, no wood grain, nothing carved. Nobody else. Never a render, a plastic toy, a model or a painting.
 
 The red and blue were then moved 7% toward warm and the colour eased by about a quarter, with a short script.
+
+## 24 December 2026 — Season 22, Episode 4, *Here, Then* (Opus) — A PICKED
+
+Dermot agreed to **A** on 24 December 2026, verbatim *"Yes, agreed"*; it is filed as `src/images/chapters/s22e04c01.jpg` (1600 px, finish strength 1, tagged `generated`). Scene, verdicts and alt: `images.md`, section 153. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Two steps made this one.
+
+**1. The scene,** words only (take 1 of 2):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, a quiet afternoon indoors. Unposed.
+>
+> The inside of a small, plain pressure shelter: a cylinder lying on its side, only a little wider than a tall person's height and about six metres long, with a flat floor laid along the bottom. We stand just inside one end and look down its whole length to the smooth, domed far wall. The wall is one continuous, pale, warm-white matte composite with a few honest fine seams, clean and well kept, curving up both sides and close over the head. Soft, even light simply fills the room; no lamp or fitting is to be seen. Along the left side is a low, narrow built-in bunk with a rumpled soft blanket of undyed wool, a plain cup and an empty plate on it. There is no window.
+>
+> At the far end, at the turn of her walk, a woman stands in three-quarter view. She is old and in full health: straight-backed, slim, strong and easy on her feet, looking about seventy, with a brown weathered face, short white hair and very clear dark eyes. She is barefoot, in loose plain dark blue trousers and a soft grey long-sleeved top. She has raised her right arm straight up above her head, the open hand nearly touching the curved ceiling, and she holds it there a moment with her head a little tilted, attending to her own shoulder, as you would listen for a sound in another room. Nothing hurts. Her expression is curious, patient and slightly amused. In her left hand, down at her side, she carries three or four thin, rigid, pale matte sheets, their faces turned away from us.
+>
+> What the picture is about: a person alone in a small room for a day, asking her own body a question and getting no answer. Calm and kindly; a little funny; never frightening, never a sickroom, never a cell.
+>
+> True natural colour, normal exposure, real skin and cloth texture, sensor grain, deep focus. No lettering, no numbers, no screen, no dial, no gauge, no pipe, no valve, no rivet, no hospital bed, no medical equipment, no other person, nothing glowing. Not a submarine, not an aircraft cabin, not a spaceship corridor, not a hyperbaric chamber of our own century, not yoga, not exercise, not a wave. Never a render, a painting or an advertisement.
+
+**2. The lit slot, the latch, the beam and the screws taken out** (take 1 of 2), on step 1:
+
+> Edit this photograph. Keep the woman, her pose, her face, her clothes, the sheets, the bunk, the blanket, the cup, the plate, the colour, the grain and the framing exactly as they are. Change only these things:
+> 1. The long bright curved slot in the wall at the right is gone. The wall there is the same smooth cream shell as the rest, softly brighter as if light simply reached it, with no opening, no lamp and no edge. The light on the woman stays as it is.
+> 2. The small latch on the wall at the right is gone, and so is the square beam at the top of the picture: the ceiling is one smooth curve.
+> 3. Every small screw and rivet in the rings and along the floor edges is gone, and the two metal strips along the floor become a plain fine dark seam. The floor is one plain, pale grey, matte surface.
+> It stays a real photograph with grain.
+
+## 24 December 2026 — Season 22, Episode 3, *The Warm Room*, remade (Opus) — SWAPPED IN
+
+Replaces the picture filed earlier the same day, at Dermot's *"Yes, swap it"*. Scene, cause and alt: `images.md`, section 152. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Three steps.
+
+**1. The place, with a room in it,** words only (take 1 of 2):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, in heavy warm rain as the daylight goes, inside cloud. Unposed.
+>
+> A high ledge on an enormous cliff. The camera stands well back, about fourteen metres away, at a standing person's eye height, so that the place is seen before the thing in it. The rock is rough, natural and big: cracked brown-grey stone in broken shelves and loose slabs, puddles, gravel, runnels of brown water. Behind, the cliff goes up out of the picture in huge wet buttresses, half lost in moving cloud. At the right the ledge ends in torn edges and there is only cloud, with rain slanting through it.
+>
+> On the ledge stands one small field building, about two metres high, three metres wide and five metres long, brought here in pieces nine years ago by people with packs. It is built of thick flat insulated panels of pale grey matte composite with narrow dark joints between them, slightly out of true with each other, streaked and dulled by nine years of rain and mineral water. Its roof is one shallow slope that sheds water in a ragged sheet off the back edge. It stands clear of the uneven rock on six thin adjustable legs of different lengths, with broad flat pads, and there is dark wet space and dripping under it. In the end that faces us is one low, broad, closed door, a metre and a half high and almost as wide, set flush, plain, with no handle, and below it two very shallow, very deep steps on their own short legs. Rain runs down the door. A flat panel taken off the front leans against the far corner.
+>
+> Beside the door, small in the picture, stands one woman with her back to us, arms at her sides, in a plain dark blue hooded rain shell without zip or pockets, thin dark gloves, dark trousers and boots, with the edge of a small pale breathing mask just showing at her cheek. Her head is level with the top of the building. She is standing in the rain looking at the door, and has been for some while. Nobody else is there.
+>
+> What the picture is about: a room made with care for a stranger, very small on a very large wall, at the end of a day when nobody has come. Patient and hopeful, never abandoned or sinister.
+>
+> True muted colour, natural exposure for failing light, a neutral grey sky and not a blue one, long view with real depth: rain veils the far parts more than the near. Sensor grain, a drop or two on the lens. No lettering, no lamp, no glow, no plants, no animal. Not a storage box, not a crate, not a lid, not a tabletop, not a model, not a miniature, no shallow focus, not a shipping container, not a caravan, not a cabin, not a tomb. Never a render, a painting or an illustration.
+
+**2. The pressure room in place of the shed that came back,** on step 1:
+
+> Edit this photograph. Keep the cliff, the ledge, the rough rock, the puddles, the cloud, the rain, the light, the grain and the woman exactly as they are, in the same places. Replace only the building.
+>
+> The new building is a small pressure room, made to hold heavy air inside: one continuous thick shell with no roof, no eaves, no panels, no joints and no frame, its corners and edges all broadly rounded with a radius as long as a forearm, its long sides swelling very slightly outward. It is much lower than the shed it replaces: only two metres high, so its top is just above the level of the woman's hood, and it is four metres long and three wide. It is a pale warm grey, dense, matte, ceramic-like material, kept clean, wet all over, with fine rain streaming down it, faint water marks, and the brown of the wet rock reflected dully in its lower edge. It stands a hand's breadth clear of the uneven rock on a few short, thick, plain feet of different lengths, with dark wet space under it.
+>
+> In the end that faces us is one low, broad, closed door, a metre and a half high and a little over a metre wide, set slightly back in a deep rounded surround as thick as a fist, plain, with no handle, no window, no sign. In front of the door are two very shallow, very deep steps of the same material, each no higher than a hand. One thin flat panel leans against the far right corner of the building. Take away the panel leaning at the left. Take away all green plants and moss. The woman's coat is a plain seamless shell with no logo.
+>
+> It must belong to the place: the same light, the same rain in front of it, the same grain, wet contact shadows where the feet meet rock. A real photograph, never a render. Not a shed, not a cabin, not a caravan, not a storage box, not a lid, not a shipping container.
+
+**3. The green taken out and the mask brought into view** (take 2 of 2), on step 2:
+
+> Edit this photograph. Keep the cliff, the ledge, the rocks, the puddles, the cloud, the rain, the building, the steps, the leaning panel, the light, the grain and the framing exactly as they are. Change only these things:
+> 1. Every tuft of green grass and moss, at the left edge, between the rocks, in the lower left corner and on the ledge at the right, becomes bare wet brown-grey rock or gravel. No plants anywhere.
+> 2. The woman stands in the same place, the same size, with her back to us and her arms at her sides, but her head is turned a little to the left, toward the door, so that the edge of a small, neat, pale grey breathing mask shows clearly at her cheek beyond the edge of the hood. Her hood stays up. Her coat is one plain dark blue rain shell with no seams, no logo and no cuff tabs. Her gloves are thin and dark grey.
+> 3. The brown rust-like stains at the bottoms of the building's feet and step become only wet.
+> It stays a real photograph.
+
+## 24 December 2026 — Season 22, Episode 5, *Pressed* (Opus) — A PICKED
+
+Dermot picked **A** on 24 December 2026, verbatim *"Use A"*; it is filed as `src/images/chapters/s22e05c01.jpg` (1600 px, finish strength 1, tagged `generated`). Scene, verdicts and alt: `images.md`, section 154. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Two steps, then a script.
+
+**1. The scene** (take 2 of 2), with `src/images/chapters/s22e03c01.jpg` and the drawn marks attached:
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, in the clear, soft light of a dry morning. Nobody is in the picture.
+>
+> Low and close, from knee height, along a high ledge of bare, rough, dry, brown-grey natural rock on a great cliff. In the middle of the picture, near us, four small flat pieces of pale fired clay stand upright on their long edges in one spaced row, directly on the bare stone, with nothing under them and nothing fixing them. Each is about the size of an open hand: thirteen centimetres long, nine high and two thick. They were made by somebody who had never worked clay before: plain, a little uneven, pale buff, matte and dry, slightly darker at the corners from the fire. One short end of each is a raw broken edge, rough and irregular, where it was snapped from its other half. Each casts a small soft shadow.
+>
+> The broad face of every piece is turned toward us and carries simple marks pressed into the clay before firing. The second image shows exactly which marks, one tablet for each piece, in order from left to right: the upper left tablet is the first piece, the upper right the second, the lower left the third, the lower right the fourth. Copy those marks exactly in shape, number and place, as shallow dents pressed by hand into real clay. Do not add any other mark, letter or number.
+>
+> Behind the row, out of focus but clear, is the lower corner of a small, rounded, pale grey room standing on short thick feet, with two shallow steps, as in the first image, and past it the ledge ends and the enormous wall of the cliff falls away in bright, thin, broken cloud, with far rock in sunlight beyond. The first image shows the place in heavy rain; now it is the dry season: the stone is dry, there are no puddles and no rain.
+>
+> What the picture is about: four plain, honest, slightly clumsy things set out where anyone passing can read them. Quiet, exposed, unashamed. Not a grave, not a shrine, not a museum, not a game.
+>
+> True muted colour, natural exposure, the four pieces sharp from the first to the last, the background soft, real grain. No person, no animal, no plant, no label, no string, no flame, no glow. Not tombstones, not dominoes, not tiles in a wall, not biscuits, not phones. Never a render or a painting.
+
+**2. The scorching taken off,** on step 1:
+
+> Edit this photograph. Keep everything exactly as it is, above all the marks pressed into the four clay pieces, their shapes, their broken ends, their places, the light and the background. Change only this: take away the dark brown scorching at the corners and edges of the four pieces. They were fired evenly in a clean closed box, so each is one plain, even, matte pale buff all over, a very little darker toward one side. Also take away the few tufts of green plant on the rocks. It stays a real photograph with grain.
+
+A green plant left at the far left was then covered with the gravel beside it, by script.
+
+## 24 December 2026 — Season 22, Episode 6, *On File* (Opus) — BOTH PICKED
+
+Dermot, 24 December 2026, verbatim *"Use both"*. Filed as `src/images/chapters/s22e06c01.jpg` and `s22e06c01-half.jpg` (1600 px, finish strength 1, tagged `generated`). Scenes, verdicts and alts: `images.md`, section 156. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`, with a drawn relief of the half's marks attached to both.
+
+**1. Juna reading** (take 2 of 2):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, 16:9, deep in the night, by the light of one lamp. Unposed; she does not know the camera is there.
+>
+> A woman of thirty-four sits at a plain, thin, pale table near one end of a long, low shelter, reading. She has brown skin, dark brown eyes, a clear, thoughtful, strong-boned face, and thick dark hair cut to the jaw and pushed behind one ear. She is wide awake and quite absorbed: elbows on the table, chin on one hand, her lips just parted, as if she had read a line and was trying it against something else. She looks at a large, thin, rigid, matte, off-white leaf lying flat before her, like a stiff sheet of unlit paper, whose writing is turned away from us and cannot be read. Beside it, at the edge of the lamplight nearest us, lies a small flat piece of pale fired clay, the size of a hand, with one rough broken end and simple marks pressed into it, as in the attached image; copy those marks exactly.
+>
+> She wears a fine, thin, dense ribbed knit in soft grey-green with a high soft neck, close without being tight, and over it, hanging open, a long sleeveless coat of dark cloth as light as a leaf; no buttons, no zip, no lettering, no badge.
+>
+> The lamp is a small, plain, low, matte cylinder with a warm, shaded, gentle light. Beyond her the shelter goes away into the dark: curved pale cloth walls on thin ribs, a row of low beds, and in the furthest of them somebody asleep under a blanket, only a shape. It is warm and dry and quiet; everyone else is asleep.
+>
+> What the picture is about: the only person awake, finding out that what she took for tidying was the whole point.
+>
+> True muted colour, natural exposure for one lamp with deep soft shadow, real skin, grain. Nobody's face is lit by the leaf; the leaf is not lit. No screen, no glow, no hologram, no legible word, no book, no candle, no flame, no arm lamp, no cup, no present-day tent, no camping gear, no military cot. Never a render or a painting.
+
+Then the page put right (take 1 of 2):
+
+> Edit this photograph. Keep the woman, her face, her pose, her clothes, the lamp, the light, the table, the shelter, the beds and the sleeping person exactly as they are. Change only this: the big plant leaf on the table is gone. In its place lies one large, flat, rectangular, thin, rigid, matte, off-white sheet, like a stiff page of unlit paper about forty centimetres by thirty, turned toward her, so that we see it at a low slant from its far side. In the middle of it is one small block of fine dark writing, far too small, slanted and soft to be read, with very wide empty margins all round. The small piece of clay stays exactly where it is with exactly the same marks. It stays a real photograph with grain.
+
+Then the lapels taken off:
+
+> Edit this photograph. Keep everything exactly as it is. Change only the front edges of the woman's dark sleeveless coat: there is no lapel, no notch and no collar. Each front edge is one plain, clean, continuous edge falling straight from the back of the neck to the hem, lying open. It stays a real photograph with grain.
+
+**2. The half by the lamp** (take 2 of 2):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, 16:9, at night, by the light of one lamp. Nobody is in the picture.
+>
+> A keeper's table, seen close from the chair of the person who has just got up from it. The table top is one plain, thin, pale, matte sheet, clean and a little worn by thirteen years of use. In the middle of the picture, near us and sharp, lies a small flat piece of pale fired clay, thirteen centimetres long, nine wide and two thick, lying on its back with its marked face up. Its left end is a raw, rough, broken edge, turned toward the lamp; its other three edges are square and a little uneven. The attached image shows exactly the marks pressed into it: copy those marks exactly in shape, number and place, as shallow dents in real clay whose shadows are thrown by the low light from the left. Do not add any other mark.
+>
+> Behind the clay, going a little out of focus, lies one large, thin, rigid, matte, off-white leaf, like a stiff sheet of unlit paper, resting on the table. In the middle of the leaf is one short block of small dark writing, too soft and too slanted to be read. All round it are very wide, completely empty margins. Only at the very top of the right-hand margin are three short, small, handwritten lines, also too far and too soft to read; below them the margin is bare all the way down. A plain capped pen lies beside the leaf.
+>
+> At the left edge of the picture is the lamp: a small, plain, low, matte cylinder with a warm, soft, shaded light, only partly in the frame, and no bulb to be seen. Behind the table is the dark inside of a long, low, soft-walled shelter, its curved cloth walls only just visible; far off, the first grey-blue light of morning shows round the edges of a door flap.
+>
+> What the picture is about: an old rule with nothing written beside it until tonight; and a small broken thing that asked the question. Quiet, awake, patient, warm.
+>
+> True muted colour, natural exposure for one lamp, real clay, real grain. No person, no hand, no legible word anywhere, no letters or numbers in focus, no screen, no glow from the leaf, no book, no candle, no flame, no desk lamp with an arm, no cup, no computer. Not an antique, not a museum, not a study of our own time. Never a render or a painting.
+
+## 24 December 2026 — Season 22, Episode 7, the finale (Opus) — BOTH PICKED
+
+Dermot, 24 December 2026, verbatim *"Yes, all three"*. Filed as `src/images/chapters/s22e07c01.jpg` and `s22e07c02.jpg` (1600 px, finish strength 1, tagged `generated`). Scenes, verdicts and alts: `images.md`, section 157. Generator: Gemini, 2K, 16:9, through `scripts/image-edit.js`, with a drawn relief of the two halves cut along one edge.
+
+**1. The part picked up** (take 1 of 2, then edits):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, in the clear, soft, low light of a dry morning on a high mountain ledge. Close work, unposed.
+>
+> On bare, rough, dry, brown-grey rock a small flat piece of pale fired clay stands upright on its long edge, about thirteen centimetres long, nine high and two thick, its marked face toward us, its right-hand end a raw broken edge. From the right, one gloved hand is lifting its other half, of the same size and the same clay, whose left-hand end is the matching broken edge, so that the two rough edges face one another across a gap of a few centimetres, and anyone can see that they were once one piece. The first attached image shows the two halves exactly: the standing piece is the left one, the piece in the hand is the right one; copy the marks on each exactly in shape, number and place, as shallow dents in real clay, and add no other mark.
+>
+> The hand wears a thin, close, dark grey glove; we see only the hand and a forearm in the plain, thin, dark blue sleeve of a rain shell, with no zip, tab or button. The hand is an old, sure, gentle hand by the way it holds the thing: by its edges, with the fingertips.
+>
+> Behind, out of focus, three more pieces of the same clay stand in a spaced row along the rock, and beyond them is the lower corner of a small rounded pale grey room on short feet, as in the second image, and then bright thin cloud and a far cliff in sun. The stone is dry. There is no rain.
+>
+> What the picture is about: two edges that fit, and somebody deciding what to do with a thing that a stranger has just held. Quiet, exact, tender.
+>
+> True muted colour, natural exposure, focus on the two broken edges, real clay, real grain. No face, no other person, no animal, no plant, no legible writing, no string, no jewellery. Never a render or a painting.
+
+Then the held half given its true marks and edge (take 2 of 3):
+
+> Edit the first image, a photograph. Keep the hand, the sleeve, the rock, the light, the room, the cliff and the standing piece of clay at the front left exactly as they are. Change only these things:
+> 1. The piece of clay held in the hand becomes the matching other half of the standing piece. The second image shows the two halves side by side exactly as they are: left, the standing one; right, the one in the hand. The held half has the same clay and size; its left end is a rough broken edge that mirrors the standing piece's broken right end; and its marks are, exactly, in the upper line: an open ring, a little stair of four short rising strokes, a gap, a closed ring with one short stroke at each side, and an upright stroke crossed by two bars; in the lower line: a round pit, then five upright strokes and four upright strokes. The hand holds it only by its top and right edges with the fingertips, so that every mark can be seen. Hold it a few centimetres further from the standing piece, just clear of the rock.
+> 2. The three pieces standing out of focus behind are turned so far and are so blurred that no marks can be made out on them.
+> 3. The glove is whole, covering every finger.
+> It stays a real photograph with grain.
+
+Then the moss taken off (take 2 of 2):
+
+> Edit this photograph. Keep everything exactly as it is, including both front pieces of clay, every mark on them and their rough broken facing edges, the hand and the light. Change only two things: remove the small patch of green moss at the right-hand foot of the steps, leaving bare rock; and on the three out-of-focus pieces of clay behind, leave plain blurred clay with no marks visible. It stays a real photograph with grain.
+
+Then the room made heavy (one take):
+
+> Edit the first image, a photograph. Keep the pieces of clay, every mark on them, their broken edges, the gloved hand, the sleeve, the rock, the cliff and the light exactly as they are. Change only the out-of-focus grey room behind, of which we see the lower part.
+>
+> The room is a heavy pressure vessel of many tonnes: long and low, twice as long as it is high, four metres long and two metres high, with thick walls, a massive deep door frame and tight rounded corners. It stands very close to the ground on eight short, very stout feet, four along the side we see, each spreading at the bottom into a broad thick round pad like the foot of a crane, lying flat on top of the bare rock; between the pads the underside clears the rock by only a hand. The pads rest on the rock: no bolts, no cables, no holes. It has the weight of a boulder or a bank vault; no wind could shift it. One pale grey matte material, worn smooth, streaked by years of rain.
+>
+> It stays out of focus and in the same place, with its two solid steps. A real photograph with grain. No moss, no lettering.
+
+**2. The room in the rains** (take 2 of 2, then edits):
+
+> Documentary photograph taken inside the world by a far-future camera with a real lens, available light, 16:9, handheld, in steady warm rain by day inside cloud. Nobody is in the picture.
+>
+> The same small rounded pale grey pressure room as in the first image, on the same high ledge, seen from about eight metres away at a standing person's eye height, a little more from the front, so that its low, wide, plain door with two shallow steps is in the middle of the picture. The door is shut. Rain runs down it and over the steps. No panel leans on the building now.
+>
+> On the wet stone beside the lower step, side by side, stand two loads that were not there before: two squarish bundles about the size of a large rucksack, each on a light frame, covered in heavy grey-green waxed cloth and tied with plain cord, as in the second image, set down neatly by somebody who has carried them a very long way. Water runs off their covers. Nothing else shows that anybody has come.
+>
+> To the left of the steps, along the way that people walk, four small flat pieces of pale clay, each about the size of a hand, stand on edge in a spaced row on the bare rock, wet, with rain running down their faces; they are small in the picture and their marks cannot be made out.
+>
+> Beyond the ledge there is only moving cloud and rain. The rock is dark and streaming.
+>
+> What the picture is about: somebody tired has gone in out of the weather and shut the door, and nobody is making anything of it. Ordinary, sheltered, kind.
+>
+> True muted colour, natural exposure for a wet grey day, deep focus from the clay to the door, real rain, real grain, a drop or two on the lens. No person, no animal, no footprints, no plant, no lamp, no window, no glow, no lettering. Not a rucksack with straps and zips, not a suitcase, not a crate. Never a render or a painting.
+
+Then the moss taken off (take 1 of 2):
+
+> Edit this photograph. Keep everything exactly as it is, including the two tied green cloth bundles, the room, the door, the steps, the rain and the four pieces of clay. Change only one thing: remove every patch of green moss, at the far left and the far right, leaving bare wet brown rock. It stays a real photograph with grain.
+
+Then the room made heavy (take 1 of 3):
+
+> Edit the first image, a photograph. Keep the ledge, the cliffs, the rain, the cloud, the light, the camera, the four small pieces of clay standing in a row at the left, and the two tied green cloth bundles exactly as they are. Replace only the grey room and its steps.
+>
+> The room is a heavy pressure vessel of many tonnes: long and low, twice as long as it is high, four metres long and two metres high, with thick walls, a massive deep door frame and tight rounded corners. It stands very close to the ground on eight short, very stout feet, four along the side we see, each spreading at the bottom into a broad thick round pad like the foot of a crane, lying flat on top of the bare rock; between the pads the underside clears the rock by only a hand. The pads rest on the rock: no bolts, no cables, no holes. It has the weight of a boulder or a bank vault; no wind could shift it. One pale grey matte material, worn smooth, streaked by years of rain.
+>
+> It takes up the same place in the picture but is wider and lower. Its shut door, plain, wide and low, about a metre and a half across, is in the long side facing us, a little right of the middle, with two shallow, solid steps below it. The two bundles stand beside the lower step.
+>
+> A real photograph with grain, in steady rain. No person, no moss, no window, no lamp, no lettering. Never a toy, a plastic tub, a caravan, a camper, an appliance or a render.
+
+## 24 December 2026 — Season 22, Episode 3, the warm room amended (Opus) — PICKED
+
+Dermot, 24 December 2026, verbatim *"Yes, swap it"*. It replaces `src/images/chapters/s22e03c01.jpg`. Record: `images.md`, section 152. Two edits of the filed picture, through `scripts/image-edit.js`.
+
+The feet (take 2 of 2):
+
+> Edit the first image, a photograph. Keep everything exactly as it is: the ledge, the cliffs, the rain, the light, the camera, the person in the dark blue rain shell, the panel leaning on the building, the steps, the door and the building's shape and size. Change only two things.
+> 1. The building's feet. It is a heavy pressure vessel of many tonnes, standing on eight short, very stout feet, each spreading at the bottom into a broad thick round pad like the foot of a crane, lying flat on top of the bare rock, exactly as in the second image. No bolts, no cables, no holes in the rock. The underside sits close to the rock.
+> 2. Remove every patch of green moss, leaving bare wet rock.
+> It stays a real photograph with grain.
+
+The slab taken out (one take):
+
+> Edit this photograph. Keep the ledge, the cliffs, the rain, the light, the camera, the building, its broad round feet, its door, its steps and the person in the dark blue rain shell exactly as they are. 
+> Change only one thing: remove the flat slab that leans against the building at its right-hand corner behind the person; there is nothing there now but the wall and the open air. It stays a real photograph with grain.

@@ -11112,6 +11112,7 @@ written to a page):
 | Everyone Holds a Piece | `journal/everyone-holds-a-piece.jpg` | *Gulls on the Rocks*, Dublin, 2026 | four birds, each looking its own way |
 | Fiction Is a Column | `journal/fiction-is-a-column.jpg` | *High-Water Marks*, Bohernabreena, 2026 | the second column beside the first essay's |
 | Gentle on People, Hard on the Universe | `journal/gentle-on-people-hard-on-the-universe.jpg` | *Gannet and Chick*, Wexford, 2026 | care on a bare ledge above a hard sea |
+| Hard Physics, Softer People | `journal/hard-physics-softer-people.jpg` | *Pigeons in the Tower Window*, Dublin, 2026 | soft lives in hard stone (added with the entry, 24 December 2026) |
 | Kieme Means Gill | `journal/kieme-means-gill.jpg` | *Fish Eagle with a Catch*, Lake Naivasha, 2025 | the fish the word means, carried off |
 | Mythic in Register, Hard in Mechanism | `journal/mythic-in-register-hard-in-mechanism.jpg` | *Gull on the Standing Stone*, Dublin, 2026 | an old shape put to ordinary use (added with the entry, 17 December 2026; cropped to a 700 × 875 portrait from the portfolio's 1600 px file, which drops the people at the park gate, a bin and a shop sign) |
 | No One Is Minor | `journal/no-one-is-minor.jpg` | *Godwits Roosting*, Wexford, 2026 | a flock in which no bird is singled out |
@@ -17909,7 +17910,116 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
   - **Why this moment.** It is the chapter's one gesture, and nothing comes of it that the page says.
   - **Canon the picture asserts:** a rigid room on feet, nothing cut into the rock; a low wide door with two steps; the lip taken down and stood behind the room; rain on the door; the rain shell, tight mask and gloves; nobody at the door.
   - **Guessed:** the room's colour and rounded edges; that the lip shows at the corner; Katrin's build, seen from behind.
-  - **Alt, as filed:** *At dusk in heavy rain, a small plain grey room with rounded edges stands on low feet on a ledge of wet brown rock, with cloud behind it. Water runs down its low, wide, closed door and over the two steps below. A flat panel leans at the far corner. A person in a dark blue hooded shell, a breathing mask and gloves stands beside the door with their back to us, arms at their sides.*
+  - **Alt, as first filed:** *At dusk in heavy rain, a small plain grey room with rounded edges stands on low feet on a ledge of wet brown rock, with cloud behind it. Water runs down its low, wide, closed door and over the two steps below. A flat panel leans at the far corner. A person in a dark blue hooded shell, a breathing mask and gloves stands beside the door with their back to us, arms at their sides.*
 - **Flaws passed, named.** The room still reads a little as computer-made. It looks taller beside her than two metres. The steps are higher than the carriers' shallow ones. *Changed on filing, as he was told it could be:* the blue of the dusk was softened.
 
 **What failed.** *Clean Ash's pad on the door* (two takes, words only): a forked limb, close, on a door, came out as a scarred and maimed human arm, which is horror and breaks the tone rule. So § 150's advice for a next attempt (*a part of the body close, with both pads at work on one object*) is narrowed: **not one limb alone, cut off by the frame.** *The door with nobody there* (two takes, words only): lit as if by a flash and set into the ground, it read as a tomb. *The room, first drawn* (two takes): a tall narrow door for people, on a room nearly three metres high; three edits lowered it.
+
+**Remade and replaced, 24 December 2026.** Of the first picture Dermot wrote, verbatim: *"It almost looks like a large storage box on a kitchen counter"*. Shown a new one, and told its weaknesses, he answered *"Yes, swap it"* (`origin: accepted`). The new frame has the same name, `s22e03c01.jpg`, and the same moment.
+
+- **Cause of the first failure.** Smooth glossy rock with no detail, a lid-like edge round the roof, and nothing in view but the box. A person beside it was not enough to give it size.
+- **The repair.** The place was made again from words, with broken rock, cliffs and a drop, seen from further back. That gave a panelled shed, so the pressure room was then put in by an edit, and a last edit took out some green plants and brought the mask into view. The frame was then darkened a little by script, since the light is going.
+- **Alt, as filed:** *In rain on a high ledge of broken wet rock, a low rounded pale grey room stands on short thick feet, with two steps up to one low, wide, closed door and a flat panel leaning at the corner. A person in a dark blue hooded shell, gloves and a small pale breathing mask stands beside it with their back to us, head turned toward the door. Sheer cliffs rise behind, and the ground drops away into cloud.*
+- **Flaws passed, named.** The room is still a little like moulded plastic. The steps are higher than the carriers' shallow ones. The day looks earlier than dusk.
+- **For the next picture of a plain made object:** give it a place with real detail first, and put the object in second.
+
+**Amended, 24 December 2026.** After the finale's pictures (§ 157) gave the room broad feet, Dermot asked of this one: *"The legs look fine but what is the slab on the right hand side?"* It was the rain lip, which Katrin and Sabine stand *"on its edge against the back wall of the room"*. The back wall is out of sight from the door, so the slab was taken out. Shown the result, he answered *"Yes, swap it"* (`origin: accepted`). The room stands on eight feet spreading into broad round pads, as in § 157, and some moss was removed.
+- **Alt, as now filed:** *In rain on a high ledge of broken wet rock, a low rounded pale grey room stands on broad round feet, with two steps up to one low, wide, closed door. Water runs down the walls and the door. A person in a dark blue hooded shell, gloves and a small pale breathing mask stands beside it with their back to us, head turned toward the door. Sheer cliffs rise behind, and the ground drops away into cloud.*
+- **Tried and passed over:** the lip drawn over the door. It is true of the morning and not of this moment, when the lip is down and the rain is let fall on the door.
+
+### 153. Chapter illustration — Season 22, Episode 4, *Here, Then* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"Start the picture"*. Shown two candidates with a recommendation, and told that A would be used alone because the masks weaken B, he answered *"Yes, agreed"* (`origin: accepted`). Not taken: **B**, Katrin and Juna on the ledge at the telling. Prompts as run: `image-prompts.md`, 24 December 2026. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s22e04-here-then-picture\`.
+
+- **`s22e04c01.jpg`** — *She turned the arm over her head at each end of the walk, to ask it, since she had been told to report at once if anything came back.*
+  S22E04C01, *Here, Then*. Sabine Greenward in the pressure shelter, in the afternoon of her day there.
+  - **Why this moment.** It is the chapter's incident seen after it has stopped hurting: a body being asked a question. It is indoors, after three pictures outside.
+  - **Canon the picture asserts:** the shelter is a plain cylinder; one person in it; the second list in her hand; a cup and plate from the breakfast sent in through the lock.
+  - **It settles how Sabine looks:** brown skin, short white hair, slim and upright, looking about seventy, which the chapter gives (*"not much past seventy"*). A later picture of her keeps this face.
+  - **Guessed:** the bunk, the cream colour, bare feet, her clothes.
+  - **Alt, as filed:** *Inside a small, plain, cream-coloured cylinder of a room, a slim older woman with brown skin and short white hair stands barefoot in profile at the far end. She holds her right arm straight up, her open hand near the curved ceiling, and looks ahead, attentive and calm. A few blank pale sheets hang from her other hand. A low bunk along the left wall holds a rumpled blanket, a cup and a plate.*
+- **Flaws passed, named.** At a glance the raised hand can be a wave. The shelter looks a little wider than its 2.4 metres. No lock or panel is in view.
+
+**What failed.** *The telling* (two takes, then two edits): the masks cover most of both faces, and two people in white masks and rain shells read as our own recent years. The coats came first as present-day hiking jackets. A later attempt on this ledge needs a clear mask or a view that does not depend on faces.
+
+### 154. Chapter illustration — Season 22, Episode 5, *Pressed* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"All as recommended"*, to a message that offered to start the picture. Shown two candidates with a recommendation, he chose, verbatim, *"Use A"* (`origin: accepted`). Not taken: **B**, Katrin's hands pressing the stair. Prompts as run: `image-prompts.md`, 24 December 2026. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s22e05-pressed-picture\`.
+
+- **`s22e05c01.jpg`** — *The stair. The square. The room, and the room again.*
+  S22E05C01, *Pressed*. The row, on its first morning, from the way a carrier takes along the terrace.
+  - **Why this moment.** It is what the season has been walking toward, and a reader can count it as a carrier would.
+  - **Canon the picture asserts: the look of a tally's marks,** from the ruled table (`design-2026-12-23-half-abroad.md`, section 7). Left to right: the table (open loop, stair, no dots, closed loop, two bars, pit, nine strokes); the first firing (open loop, square, two dots, closed loop, two bars, ring, ten); the door (open loop, ring within a ring, closed loop, two bars, pit, three); the catch (the same, with a ring and six).
+  - **It settles** the Soft Water's notches as one short stroke at each side of the loop, strokes grouped in fives, and the marks laid out in two lines. A later picture of a tally keeps these.
+  - **Guessed:** the pieces' colour and size (about 13 by 9 cm), and which end is the broken one.
+  - **Alt, as filed:** *On bare brown rock in clear morning light, four small pale clay tablets stand on edge in a row, each broken off roughly at one end. Simple marks are pressed into them: open and closed rings, a little stair of four strokes, a square, a ring within a ring, and groups of upright strokes. Behind them are the feet and two steps of a rounded grey room, and beyond the ledge a cliff rises out of white cloud.*
+- **Flaws passed, named.** The marks are very neat for a first try. The row stands on a separate slab a little in front of the room and not close beside its steps.
+- **What made the marks right.** They were drawn first by script as a shaded relief (`marks.py`, kept beside the candidates) and sent as a second reference picture, one tablet for each piece, with the filed § 152 picture as the first. Both takes copied all four exactly. **Use this whenever a picture must carry exact marks.**
+
+**What failed.** *The pressing* (two takes, words only): the frame showed part of a bare face, where everyone wears a mask, with a coat's zip and a kitchen knife of our own century.
+
+### 155. Lore illustration — *Stand One* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** The page had no picture, which showed once the Atlas set it under Mars. Dermot, 24 December 2026, verbatim: *"Yes, make a picture for Stand One"*. Shown two candidates with a recommendation, he chose, verbatim, *"Use A"* (`origin: accepted`). Not taken: **B**, the roofed reach seen from the open ground above. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\stand-one-picture\`.
+
+- **`stand-one.jpg`** — *The oaks have grown taller and more slender than the stock they came from, and the wood is dim at noon.*
+  - **Canon the picture asserts:** tall slender oaks under a roof on a rift floor; alder's place along the water; still air, still water and leaves that lie where they fell; dim even light; crowns dying back at one end. It agrees with Edda Fernhaugh's portrait (the red wall, the pale pink roof, the ferns).
+  - **Guessed:** how wide the rift is, the roof's look, the stream, the walker. The page still says that the rift's length is not held.
+  - **Alt, as filed:** *Very tall, slender oaks rise from ferns and undisturbed fallen leaves on the floor of a narrow rift, between walls of layered red rock. High above, a pale pink translucent roof spans the rift like an even sky. A still stream reflects it. In the distance one person in a brown jacket walks away along the bank, small beneath the trees, and a few of the furthest crowns are bare.*
+- **Flaws passed, named.** Fine curved seams still show in the roof. The trees by the stream stand almost in rows, where the trial stand might well have been planted so.
+- **Changed after his pick, as he was told it would be:** the walker's flat cap, which was of our own time, was taken off on an enlarged crop, and only the head was set back in.
+
+**What failed.** *From above* (two takes, words only): the roof read as plastic sheeting over a hole, open at both ends so that it could hold no air, with dust like paint. A next attempt needs a blockout with the ends of the reach walled.
+
+**Prompts as run** (Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`).
+
+1. The wood, words only (take 2 of 2):
+
+> Documentary photograph taken inside the world by a 29th-century camera with a real lens, available light, 16:9, at midday. Nobody poses.
+>
+> Inside an old oak wood that grows on Mars, on the floor of a long, narrow, sealed rift. The camera stands at a person's eye height and looks along the length of the rift. English oaks, a hundred and seventy years old, stand well apart in unplanned order: real Quercus robur bark, deeply ridged and grey-brown, with real lobed oak leaves, but far taller and more slender than any oak on Earth, because the weight here is a little over a third of Earth's. The trunks go up very straight and very high, thirty-five metres and more, before the first thin, long, level branches, which reach out further than such thin branches ever could at home. The crowns are light and open. At the foot of the trees are ferns, moss and a deep litter of brown oak leaves that has never been stirred by wind and lies exactly where each leaf fell.
+>
+> On both sides, between the trunks, sheer walls of layered rust-red Martian rock rise above the treetops. From rim to rim, very high above the crowns, a single pale, thin, translucent roof spans the rift, gently curved, almost without visible structure. Through it comes weak, even, butterscotch-pink daylight, less than half the strength of a day on Earth, so that the wood is dim and soft at noon and there are only faint shadows. A little fine red dust lies along the roof's edges outside.
+>
+> Down the middle of the rift a narrow, slow, clear stream lies without a ripple, with alders along it, and holds a perfect reflection. Far along the rift a few of the oaks are bare at the crown and dying back. A long way off, very small between the trunks, one person in a plain brown jacket walks away from us along the stream, and shows how tall the trees are.
+>
+> What the picture is about: absolute stillness; an oak wood that is truly a wood, and is truly not on Earth. Quiet, old, kept, a little strange. Not a fairy tale, not eerie.
+>
+> True muted natural colour, natural exposure for a dim place, deep focus, real leaf and bark texture, sensor grain. No lamp, no glow, no beams of light, no mist, no birds, no path with edges, no fence, no sign, no lettering, no greenhouse of small panes, no steel trusses. Never a render, a painting or an illustration.
+
+2. The ribs taken out of the roof (take 1 of 2), on step 1:
+
+> Edit this photograph. Keep every tree, leaf, fern, the stream, the reflection, the leaf litter, the red rock walls, the walking person, the light, the colour and the framing exactly as they are. Change only the roof: the thick curved ribs and the grid of lines are gone. The roof is one single, continuous, very thin, pale pink translucent membrane, gently curved from rim to rim, high above the crowns, with at most two or three hair-thin seams that can hardly be seen, and a little rust-red dust lying along its edges where it meets the rock. It should read as a pale even sky until one looks twice. The reflection of the roof in the stream matches. It stays a real photograph with grain.
+
+### 156. Two chapter illustrations — Season 22, Episode 6, *On File* (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"Start the picture"*. Earlier the same day he had ruled: *"If two pictures are equally good and each adds something then use both."* Shown two, with both recommended, he answered *"Use both"* (`origin: accepted`). Prompts as run: `image-prompts.md`, 24 December 2026. The candidates are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s22e06-on-file-picture\`.
+
+- **`s22e06c01.jpg`**, at the head of the chapter — *The half lay on the shelter table with its broken edge toward the lamp, and Juna Varrow had been reading beside it for most of the night.*
+  - **It settles how Juna Varrow looks:** brown skin, dark hair to the jaw, thirty-four. A later picture of her keeps this face.
+  - **Her clothes** are the knit and the long light waistcoat of `civilian-dress.md`, principle 16, ruled the same day: the first filed picture to use the standard.
+  - **Alt, as filed:** *A woman of about thirty-four with brown skin and dark hair cut to the jaw sits at a pale table at night, chin on her hand, reading a large plain page by one small lamp. She wears a fine grey-green ribbed knit under a long dark sleeveless coat. A small marked piece of clay, broken at one end, lies near the page. Behind her a curved cloth shelter goes away into the dark, with someone asleep in a low bed.*
+- **`s22e06c01-half.jpg`**, in the text of scene 2, after *how much was left below* — the table as Juna leaves it.
+  - **Canon the picture asserts:** the marks on Sabine's half, from the ruled table (`design-2026-12-23-half-abroad.md`, section 7), broken at the left end where the row's half in § 154 is broken at the right; a leaf with the rule in the middle, wide margins and three lines at the head of one.
+  - **Alt, as filed:** *On a bare table by a lamp lies a small flat piece of pale clay, one end broken rough. Pressed into it are an open ring, a stair of four short strokes, a closed ring, an upright stroke crossed by two bars, a round pit and nine strokes. Behind it is a large pale page with one small blurred block of writing in the middle, three tiny lines at the top of the right margin, and nothing below them. First light shows at a door flap.*
+- **Guessed in both:** the lamp, the table, the shelter's ribs and beds.
+- **Flaws passed, named.** The two lamps are not quite alike. The beds in the first look a little like camp beds of our own time. In the first, the broken end of the half is turned away from the lamp.
+- **Changed before he saw them:** a sleeveless coat's lapels, which present-day dress does not have, were taken off by an edit; the writing in the second was softened by script so that it cannot be read.
+
+**What went wrong, and the lesson.** The prompt called the page a *leaf*, as the chapter does, and one take drew a leaf from a tree. Say *sheet* or *page* in a prompt.
+
+### 157. Two chapter illustrations — Season 22, Episode 7, the finale (written, PICKED and filed 24 December 2026, Opus, desktop)
+
+**Why.** Dermot, 24 December 2026, verbatim: *"Start the pictures"*. Shown the first pair, he answered *"Use both"*, and then, of the room in the rain: *"That box still looks like it might blow away"*. The room was redrawn in both. Asked whether to publish both, and to give Episode 3's room the same feet, he answered *"Yes, all three"* (`origin: accepted`). Prompts as run: `image-prompts.md`, 24 December 2026.
+
+- **`s22e07c01.jpg`**, at the head of *Counted from the Path* — *Sabine picked it up in her glove. She looked at it for a little longer than its six marks needed.*
+  - **It is the end of the chapter, after the visitor has gone.** It is not the trying of the edges: that was done in the visitor's fork, and no glove held a half to its piece.
+  - **Canon the picture asserts:** the marks on both halves, from the ruled table, and that the broken ends match, drawn from one edge.
+  - **Alt, as filed:** *A hand in a thin grey glove and a dark blue sleeve lifts a small flat piece of pale clay beside another of the same size, which stands on edge on bare brown rock. Their rough broken ends face each other across a small gap. Both bear the same marks: an open ring, a stair of short strokes, a closed ring, an upright stroke crossed by two bars, a round pit and nine strokes. Behind them, out of focus, three more pieces stand in a row in front of a grey building on broad round feet, with cloud and a sunlit cliff beyond.*
+- **`s22e07c02.jpg`**, at the head of *The Rains* — *Two frames, on the stone by the lower step. Not ours.*
+  - **Alt, as filed:** *In steady rain, a long, low, heavy grey building with rounded corners stands on broad round feet on a wet rock ledge under dark cliffs. Its wide door is shut, with two steps below it. Two loads in tied green cloth have been set down beside the lower step. To the left, four small flat pieces of pale clay stand on edge in a row, with water around them. Beyond the ledge there is only cloud. Nobody is in sight.*
+- **The warm room, corrected for every later picture.** Four metres by three by two, on eight feet (Episode 1). Long, low and heavy, on stout feet that spread into broad round pads lying **on** the rock. Never bolted, tied or let in: *"The party let nothing into this world's rock"* (S22E03C01). The pads themselves are `origin: extension`, accepted with the picture.
+- **Guessed:** the pads; the covers' colour and cord.
+- **Flaws passed, named.** The frames are hidden under their covers, so the loads read as bundles. The door is in a longer side here than in Episode 3's picture (§ 152). The three pieces behind the first show no marks, being out of focus.
+
+**What went wrong, and the lesson.** The room was first drawn from an earlier picture and not from its dimensions, and it came out too short and tall, on thin legs. **Give a built thing the record's own measurements, and ask what holds it down.** Loads drawn on visible frames came back as stretchers on timber poles.

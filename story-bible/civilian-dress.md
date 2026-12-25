@@ -168,6 +168,51 @@ and the record now holds no character who dresses old. See* Ashcombe, ruled
     record), and colour that changes belongs only to a people whose page
     gives it a channel (the Cerebraun).
 
+16. **Warm cloth is thin.** RULED 24 December 2026 (`origin: accepted`). Dermot's
+    idea (`origin: his`), verbatim: *"29th century clothes can less bulky with
+    more high tech fibres but still not look like the pyjama uniforms of Star
+    Trek"*. Shown four outfits for a cold wet day, with three recommended
+    together as a range, he answered *"All as recommended"*. It extends
+    principle 3 (*smart-weave clothing that reads as ordinary fabric until it
+    needs to be more*). What the three share is the standard: **cloth as thin as
+    a shirt and as warm as a winter coat, matte and woven or knitted, that falls
+    and moves well; rain that runs off it; no padding, no quilting, no bulk;
+    and no fastening to be seen.** How it closes: by a standing charge
+    along the edge (*What Cloth Can Do*, `src/lore/environmental-technology-design.md`,
+    the same day). The three:
+    - **The light coat.** Long and unlined, moving like heavy silk, closing on
+      one long diagonal edge, with a soft high collar that folds over once.
+    - **The wrap.** A crossed tunic coat held at one side by its own folded
+      cloth, with wide sleeves that stay pushed up; for outdoor and hand work.
+    - **The knit and the long waistcoat.** A fine dense ribbed knit, its ribs
+      opening and closing with the need for warmth, under a long sleeveless
+      coat as light as a leaf.
+
+    They are a range and never a uniform (principle 11): each person's cut,
+    colour and layers are their own. **Not taken:** a crisp side-closing
+    jacket over a shirt, which read as institutional dress. **Two failures to
+    avoid:** present-day outdoor gear, and the science-fiction uniform, a
+    one-piece suit or a matching top and trousers. Pressure suits, the Corps's
+    shells and the isolates' own dress (ruling 5) are not touched, and filed
+    portraits stand. The sample pictures are on the desktop, in
+    `F:\CLAUDE\Star Rangers Photo Fixes\29th-century-clothes\`.
+
+17. **In 4275, cloth braces just before the blow.** RULED 24 December 2026
+    (`origin: accepted`). Dermot's idea (`origin: his`), verbatim: *"Fifth
+    millennium clothes would even harden as needed to prevent injuries or
+    sudden trauma"*. The cloth of 2826 stiffens when it is struck (*What Cloth
+    Can Do*, `src/lore/environmental-technology-design.md`). Offered three ways
+    for 4275 to go further, he answered *"Yes, just before"*: **the cloth feels
+    its wearer begin to fall, or to be thrown, and stiffens in time.** Not
+    taken: cloth that also treats the injury, and cloth that only does the old
+    thing better. *Limits* (`origin: extension`): it answers the wearer's own
+    movement, as a stumbling body does, and does not see what is coming; so it
+    is quick about a fall and late for a thing that strikes from outside, when
+    it does what the older cloth did. It has no mind and reports nothing, as in
+    2826. It lessens a harm and does not cancel it, and it is not armour.
+    *Where it stands:* story bible only, and nothing published says it. In
+    *A Half Abroad* nobody has fallen, so no page is out of step.
+
 ## What follows, by setting
 
 - **Habitat professional** (Eden, Threshold, the Compact). DERIVED: a plain
@@ -488,6 +533,13 @@ a jacket), the colour (the wearer's own, quiet or strong), the collar, the fit,
 and any one heritage element. Name the place's reason (*layered for a cool
 habitat*, *weatherproof for an upland*), and name the work.
 
+**In the cold or the wet** (principle 16), add: *cloth as thin as a good shirt
+and as warm as a heavy winter coat, so there is no bulk at all; matte, with a
+fine visible weave, falling and folding naturally; rain beads and runs off it;
+it closes along one clean edge with no fastening to be seen.* Let the wind or a
+movement show how light it is. Say *one single photograph*, or the generator
+returns a catalogue page of two or three panels.
+
 **The hint, in cloth.** One detail of cut or closure no past century had: a
 closure with no visible fastening, a seam that is a line and not stitching,
 a cloth that drapes like wool and is not quite wool. Never a light. Use it on
@@ -500,7 +552,11 @@ cape, no glowing trim or light strips, no visible electronics or screens on
 clothing, no shoulder pads, epaulettes, braid or armour; no twentieth-century
 business suit, necktie, lapelled sports jacket, tweed or herringbone, trench
 coat or hat-brim detective look; no name tape, logo, badge or lettering on any
-garment.* The period items are dropped from the negative only where the page
+garment.* For outdoor dress add:
+*no zip, button, toggle, drawcord, hook tape or flapped pocket; not a padded or
+quilted jacket, hiking jacket, parka, tracksuit, jeans or trainers; not a flat
+cap; not a one-piece jumpsuit, not a matching pyjama-like top and trousers, no
+coloured yoke or piping.* The period items are dropped from the negative only where the page
 says the character dresses old (no page does, since 12 October) or the frame
 is History.
 

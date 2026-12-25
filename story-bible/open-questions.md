@@ -243,6 +243,71 @@ reading*.
 
 ---
 
+## S22E07, *Counted from the Path* — `intake-2026-12-24-s22e07.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 7"*; RULED the same day, all as recommended (`origin: accepted`)
+
+The season finale of Season 22, *A Half Abroad*, in two chapters, drafted on his word of 24 December 2026, verbatim *"Start Episode 7"* (`origin: his`). The treatment's fourteen choices, the designs' choices and the choices of Episodes 1 to 6 are `origin: accepted`. Everything else in the two chapters is `origin: extension`. Each choice below is `origin: recommendation`, and none is ruled. The pull request is held, because a merge publishes and closes the season.
+
+**In brief.** S22E07C01, *Counted from the Path*: three viewpoints (Juna Varrow, Late Salt, Katrin Almeric), about 4,570 words. Late in the dry season of 4276 Late Salt brings a neighbour up the stair, who is no carrier, is cold, and counts every tread. The neighbour counts the party's four pieces aloud from the path, calls the row short, asks for the part that is abroad and fits it, tries the three parts from the shelf and says that they would fit, says one sentence of their own in the first wording, asks where else the fire and the stair have failed, and asks nothing more. The physician is left holding a reason nobody asked for. S22E07C02, *The Rains*: two viewpoints (Sabine Greenward, Juna Varrow), about 2,690 words. The log now ends *"Fourteen years on the ground. Four incidents."* Sabine climbs by the table with one line in its margin, four hours a hundred metres under the rim, with no cause entered. Late Salt asks where and how long, and starts for home. Clean Ash comes down slowly, is told what a worn carrier has always been told, and goes into the warm room. The keeper enters it.
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the seven, verbatim *"All as recommended"*, to *"Publish the finale with all seven recommendations?"* He was shown the visitor on the stair, the count, Katrin in the middle of an answer and the season's last lines, with links to both chapters, and the seven choices in short with their alternatives. He was told that the three ages had been corrected.
+
+**The choices as put, (a) taken in each:**
+
+1. **Who comes up from the floor, and why:** (a) Late Salt's neighbour, whose row faces Late Salt's, unnamed, short-tempered and unimpressed, who means to fire above the lower terraces and wants the one piece with dots; (b) a stranger to Late Salt, with no reason given; (c) a gatherer whom the stair's failure touches.
+2. **The first form, and in whose mouth:** (a) the neighbour says one, of the shore, and the party says none; (b) Sabine also says that the second firing held; (c) no first form in the season.
+3. **The three parts, and the party's neighbour:** (a) left open, with the reason shown: nobody's row faces the party's, and the three are tried, *"would"* fit, and go back to the shelf; (b) Late Salt takes them as a witness; (c) not raised.
+4. ***Tried, not failed, not finished:*** (a) not said to a carrier, since nobody at the ledge asks how long she has lived; (b) Late Salt asks in C02 and she says it.
+5. **The added stop:** (a) four hours at the wide tread a hundred metres under the rim, in the table's margin, for Sabine by name, no cause entered, her stay still nine days; (b) the design's second night at the fourth stop, which runs to about twenty-one hours; (c) a longer stay with the stop, which is a trial on a person.
+6. **The carrier in the warm room:** (a) Clean Ash, with the keeper saying the sentence, the frames left on the stone and Katrin on the plains and not called; (b) a carrier the party has no name for; (c) Late Salt.
+7. **The two endings, the log and eight lines that come nearest to pointing:** (a) keep all: C01 ends *"It had not been rinsed."*, the season ends *"The room was at its figures, and it was shut from inside."*, and the log says fourteen years and four incidents; (b) cut the unrinsed half; (c) the log unheard or unchanged; (d) cut *"the other thing"*; (e) cut *"fourteen years on the ground behind them"*.
+
+**Said in the intake and not a choice.** Nine things in the row or the designs cannot be met as written, and the nearest reading is given for each. The chief ones: the design's *"nothing but a half"* was written before the half went into Sabine's jacket, so the neighbour comes up with no load and asks for it; Late Salt's first sight of the row is given with its day in Late Salt's own block, since the way in is a stranger on the path; and a second night at the fourth stop is no clean number by the star. Ten things the season leaves open are listed, and none is planted for a second season. What is owed after a season ends is listed and not done.
+
+**For Opus: read the same day** (the intake, *Opus review*); the three ages were corrected for 4276. **Two chapter images** were filed the same day (`images.md` § 157). **Owed, and not decisions:** the season's row in the tables of `narrative-gaps-checklist.md`, and a read of the whole season as one story.
+
+## S22E06, *On File* — `intake-2026-12-24-s22e06.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 6"*; RULED the same day, all as recommended (`origin: accepted`)
+
+The sixth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 6"* (`origin: his`). The treatment's fourteen choices, the designs' choices and the choices of Episodes 1 to 5 are `origin: accepted`. Everything else in the chapter is `origin: extension`. Each choice below is `origin: recommendation`, and none is ruled. The pull request is held, because a merge publishes.
+
+**In brief.** One chapter, two viewpoints (Juna Varrow, Sabine Greenward), about 4,770 words of prose, one night and its morning in the camp's long shelter. Sabine's part of the table's piece lies on the keeper's table. The keeper has been through the party's file, which gave the row its four and no more, and now reads the record that came with the vessel: the table's earlier sheets, then cold sleep, six arks carried as lost, a signal held as noise and two classes of beings withdrawn, each still standing beside its correction. Tried against the half, and then said aloud in the Soft Water's speech, each can begin only with *Given*. She finds the ice entered as taken and draws no line to the party's rule. She finds the rule of two treatments with nothing beside it, its history held at home. At first light Sabine wakes with nothing to report, will not say that the long life has kept her, and says that it is tried, not failed and not finished. The keeper enters that beside the rule. No lore, glossary or character page is written, and no image or prompt is made.
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the six, verbatim *"All as recommended"*, to *"Publish Episode 6 with all six recommendations?"* He was shown four passages (the night by the star and by Juna, the margins, *"Has it kept you?"* and its answer), a link to the whole chapter, and the six choices in short with their alternatives.
+
+**The choices as put, (a) taken in each:**
+
+1. **Whose day the camp keeps** (his body clocks idea, which he placed in this episode): (a) both: the work goes by the star and sleep by the sleeper, every body keeps a day near twenty-four hours, and nobody has tried the longer day because the carried record says light moves a body's day an hour or so and no further; (b) the shelters keep the wheel's day by lamp and the camp sleeps as one; (c) the party lives by the twenty-seven-hour day with help, which wants a design note; (d) left out again.
+2. **Which corrections are on the page:** (a) four that the published record already holds, with no person named, and the later centuries as single words; (b) cold sleep and the arks only; (c) one more from the long middle, designed with him.
+3. **The ice, and the party's first rule:** (a) the keeper reads the entry, finds it is no failure, remembers the rule and draws no line between them; (b) the entry alone, with the rule not mentioned; (c) she draws the line, or tells Sabine.
+4. **How the eldest says it, and where it is entered:** (a) in the party's own speech, for herself alone, entered in the margin beside the rule and graded *sole*, with nothing said to a carrier; (b) built in the Soft Water's speech for the ledge; (c) said for everyone treated.
+5. **Whether Late Salt sees the row in this episode:** (a) no: due the next day or the day after, with Katrin and a pilot at the ledge and nobody with the speech; (b) reported on the set at first light; (c) Sabine stays down to meet Late Salt.
+6. **The ending, and seven lines that come nearest to pointing:** (a) keep the ending (a lamp put out, the leaf left open, a walk to the rim) and all the lines; (b) end on the margin; (c) cut *"how much was left below"*; (d) cut *"about two words in two speeches"*.
+
+**Said in the intake and not a choice.** Eight things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: the ruled timeline dates nothing between 2838 and 4000, so every correction quoted is from 2832 or earlier; a row is its keeper's own, so the physician asks and the keeper only reports; no first form has been said at the terrace, so the eldest refuses it in her own speech; and the ninety years of the crossing are not gone into. The three parts stay on the shelf for Episode 7, and the log's last line has not been heard since Episode 4.
+
+**For Opus: done the same day** (the intake, *Opus review*); every figure agrees. **Two chapter images** were filed the same day, his *"Use both"* (`images.md` § 156).
+
+## Thinking time and AUC when survival is free — `design-2026-12-24-auc-post-scarcity.md`, 24 December 2026 — DESIGNED by Fable at his *"AI usage limits and AUC in a post-scarcity society"*; RULED the same day, all as recommended
+
+His words, 24 December 2026, verbatim (`origin: his`): *"AI usage limits and AUC in a post-scarcity society"*, then *"Yes, after Episode 5"*, and the same day *"My story is more about social history, exploration or discovery."* The design is `origin: extension` of the AUC pages, *Enough, and Nothing Wasted* and the two compute pages. Story bible only. Nothing is written to `src/`. Not yet reviewed on Opus.
+
+**The gap.** The AUC pages issue thinking time for novelty. His 11 December ruling makes survival free. Neither says who gets thinking time when a need is real and nothing about it is new.
+
+**Found in the record.** Three clashes: *"paid in AUC"* against care *"provided without payment"*; *"how much cognitive work can be authorised"* against a made mind's own thought; *"traded"* against *"Pay does not buy access"*. One thing that fits: AUC *"are not fiat money"*, and a ledger for one scarce thing suits the money ruling. On the record's physics only heavy shared thinking is scarce: vault time and the orbital floors. Everyday thinking is done where it is used. No earlier ruling on AUC was found.
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the five, verbatim *"All as recommended"*, to a message that put the five choices with (a) recommended on each. He had been shown the three worked days, the choices in short with their alternatives, and the two weaknesses the design names.
+
+**The choices as put, (a) taken in each:**
+
+1. **Need that is real but not new.** (a) Need goes first and is not counted in AUC; AUC share out what is left. (b) Need is a second way to be issued AUC. (c) An equal standing share for everyone. (d) As published, novelty only. **Recommended: (a).** Cost: AUC become a smaller thing, and need can be overclaimed.
+2. **Pay, or a share.** (a) A share: a place in the queue, pooled or given, never sold, lapsing if unused; pages say *credited*. (b) Pay, a second money. (c) A meter only. **Recommended: (a).** Cost: no market in thought, and six published lines change.
+3. **Where the free line falls.** (a) Everything done where it is used is free and uncounted; only the shared floors and the vaults are rationed. (b) Only vault time is scarce. (c) All thinking above a personal allowance is counted. **Recommended: (a).** Cost: in daily life AUC is nearly invisible.
+4. **A disputed claim.** (a) Need is taken on the word of the person who answers for it and checked afterwards; novelty is read by the Audit Desk; appeal to a second reader in the same system. (b) One office rules beforehand. (c) A made mind's measurement settles it. **Recommended: (a).** Cost: some overclaiming gets through before the check.
+5. **Made minds.** (a) Inside it as persons, never as the supply: their own thought is never metered, no unit buys their attention, and they may claim and be credited like anyone. (b) Outside it. (c) Their thinking is the supply. **Recommended: (a).** Cost: nobody may read their own claim.
+
+**If (a) throughout,** eight published lines change on `ai-usage-credits.md` and the AUC glossary entry, with one optional on `seed-mind-lifecycle.md`. The design lists each. They were changed the same day.
+
+**Left unsettled by the design:** whether the ledger is the Concord's or common to every universe; whether money can buy leftover floor time; whether a made mind may sit on the Audit Desk; any unit or rate.
+
 ## The Smart Book: a story object — `design-2026-12-24-smart-book.md`, 24 December 2026 — DESIGNED by Fable at his *"Smart Book device, with voice and other means of communication"*; RULED the same day, all as recommended
 
 **RULED 24 December 2026** (`origin: accepted`): (a) on each of the five, verbatim *"All as recommended"*, to *"Shall I take the recommendations for the Smart Book and the layer name?"*. The five were put to him in plain words with every option. So: it only answers and is not a mind; it keeps only what its reader puts in, and only the reader opens it; the facing leaf, the word leaf, the raised leaf and the tap; the name *Answering Book*; and a first owner who is a new adult who does not speak, met at work, with no label. He was told that *Answering* may undersell a reader who speaks through it.
@@ -1231,6 +1296,27 @@ Three Opus readers read every chapter of S05 to S10 on 13 December 2026. Opus ch
 
 **Owed image work, already ruled:** `chapters/s08e08c01.jpg` shows timber hives on a timber stand. That goes against the 17 November ruling of one look for the Cnoc na mBeach hives (`images.md:2061`, `:6448`) and against the other S08 frames. Owed: an edit of the hives and stand only, then its image_alt *"an open timber hive"* → *"an open pale hive"*. **Closed 14 December 2026 (stale):** the hives and stand were edited and the image_alt changed in #2799 (13 December 2026).
 
+## S22E05, *Pressed* — `intake-2026-12-24-s22e05.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 5"*; RULED the same day, all as recommended (`origin: accepted`)
+
+The fifth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 5"* (`origin: his`). The treatment's fourteen choices, the designs' seven and twelve, and the choices of Episodes 1 to 4 are `origin: accepted`. Everything else in the chapter is `origin: extension`.
+
+**RULED 24 December 2026** (`origin: accepted`): (a) on each of the six, verbatim *"All as recommended"*, to *"Publish Episode 5 with all six recommendations?"* He was shown the opening, Late Salt's *"I do not press yours"*, the first firing, the handing of the half and the ending, with a link to the whole chapter, and the six choices in short with their alternatives.
+
+**In brief.** One chapter, three viewpoints (Late Salt, Katrin Almeric, Juna Varrow), about 4,600 words of prose. In the dry season Late Salt comes up with clay from home, finds the ledge bare, and presses a piece of their own there where the party can watch. Late Salt will not press the physician's, and says the one thing about a working as *Given*, *"and I do not say it of the cloud"*. Katrin Almeric presses the table's failure. Her first firing bursts, and she has it entered as a failure and presses that, and then the warm room's door and catch. Sabine Greenward comes down on her own terms and is handed her part at the foot of the stair. Four parts stand beside the warm room. No lore, glossary or character page is written, and no image or prompt is made.
+
+**The choices as put, (a) taken in each:**
+
+1. **On what terms Sabine goes down:** (a) her own, nine days and up on the tenth, by the table as it stands, with nothing written on it; (b) the half is carried up to her at the rim; (c) she comes down and no term is said.
+2. **Late Salt's looks in the wet, and why the dry:** (a) two looks that found nothing, which the wet excused, because clay pressed in the wet does not dry, so that pieces are pressed in the dry; (b) Late Salt stayed at home until the dry; (c) the looks, with no excuse given.
+3. **Whose clay, and whose fire:** (a) the party's own, made in the camp from the vessel's stores and fired in a box the camp built; (b) clay of the Soft Water, handed over rinsed; (c) the party's clay, fired on the plains and carried down.
+4. **The three other parts,** of the pieces that fell on nobody: (a) wrapped, on a shelf in the dry room, with the party's neighbour not yet said; (b) held by the keeper as witness; (c) offered to Late Salt.
+5. **Where the chapter ends, and whether Late Salt sees the row in it:** (a) Late Salt is still away, and it ends on the physician at the first halt, seen from the terrace; (b) Late Salt comes down and is told what the four are; (c) it ends on the keeper's new line in the file.
+6. **Lines that come nearest to pointing or explaining:** (a) keep all; (b) cut the two sentences on what Late Salt would have said at the shore; (c) cut the physician's sentences on the damp; (d) shorten the paragraph on the row she owed.
+
+**Said in the intake and not a choice.** Eight things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: a carrier does no workings away from home, so Late Salt presses at the ledge and fires at home; Episode 4 closes on *"The saying comes first"*, and the physician cannot say three more sentences, so a piece for a failure that fell on nobody is read as its own report; and a row of four is eight parts, three of which have nobody to go to.
+
+**For Opus: done the same day** (the intake, *Opus review*): the counts, the year, the drying and the firing all agree. **A chapter image** was filed the same day, his *"Use A"* (`images.md` § 154).
+
 ## S22E04, *Here, Then* — `intake-2026-12-24-s22e04.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; RULED the same day, all as recommended (*"Approved"*, `origin: accepted`)
 
 The fourth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 December 2026, verbatim *"Start Episode 4"* (`origin: his`). The treatment's fourteen choices, the designs' seven and twelve, and the choices of Episodes 1 to 3 are `origin: accepted`. Everything else in the chapter is `origin: extension`.
@@ -1252,7 +1338,7 @@ The fourth chapter of Season 22, *A Half Abroad*, drafted on his word of 24 Dece
 
 **Said in the intake and not a choice.** Seven things in the brief cannot be met as written, and the nearest reading is given for each. The chief ones: the design's own reasoning cannot produce the shoulder, so the physician is left needing *"a rate and a limit"* from one case; the long stay and the long life are confounded, since no stay before was longer than sixteen days; the shelter's twenty hours is shorter than the climb that failed, which the page meets with *"a richer air through a mask"* and which is **for Opus**; and *here* is said at the terrace, while the pain showed on the plains.
 
-**Owed, and not a decision:** a chapter image (Opus's prompt).
+**A chapter image** was filed the same day, his *"Yes, agreed"* (`images.md` § 153).
 
 **For Opus.** The shelter's twenty hours. The counts of climbs (611, 86 of them hers, a longest earlier stay of sixteen days), which are chosen. Where in the wet season Episode 1 falls. A chapter image and its prompt.
 

@@ -6,12 +6,12 @@ irish_gloss: "a belt of the boundary"
 revealed_by: s01e01c01
 id: boundary-zone
 category: "Cosmology"
-short: "The meeting of two regions of differing physical and Etheric conditions, producing measurable instrument drift; in operational use, almost always a local narrowing of the Interval between two universes."
+short: "The meeting of two regions of differing physical and Templatic conditions, producing measurable instrument drift; in operational use, almost always a local narrowing of the Interval between two universes."
 plain: "A boundary zone is a place where two parts of space with different rules meet, and neither one wins. Instruments put on either side of it give different answers, and none of them is broken: each one is measuring the place it is in, and the places don't agree. People can live and work in one, but anything that needs fine measuring gets less reliable the longer they stay. The Star Rangers keep watch posts at boundary zones. The Marsh Causeway, where Aldera the cat is stationed, sits right on one, and she feels it in the air and the reeds before any instrument does."
 related:
   - "Concordant"
   - "Instrument Drift"
-  - "Etheric"
+  - "Templatic"
   - "The Interval"
   - "Intermembrane Bleed"
   - "Membrane Shadow"
@@ -20,7 +20,7 @@ image: "lore/boundary-zones-dock-seven.jpg"
 image_alt: "A plain cream dock wall with two shut doors, a large pressure seal on the left and a smaller hatch on the right, and the edge of a desk with one closed book along the bottom of the frame. Above each door, on a small bracket, an identical atomic clock: a clear glass cylinder, nothing glowing in it, over a wide dark readout. The left one reads 03:10:01 and the right one 03:10:41."
 ---
 
-A **boundary zone** is a region where two sets of physical and [Etheric](/star-rangers/glossary/etheric/) conditions meet and neither wholly governs. Where that happens, the difference between them becomes measurable.
+A **boundary zone** is a region where two sets of physical and [Templatic](/star-rangers/glossary/etheric/) conditions meet and neither wholly governs. Where that happens, the difference between them becomes measurable.
 
 **The term covers two mechanisms, and only one of them is somewhere anybody has ever stood.**
 
@@ -30,7 +30,7 @@ An **intra-universe** boundary zone is an internal edge between two [Concordant 
 
 The practical result, at the kind that can be visited: instruments placed on either side of a boundary disagree. Time, distance, and local physical constants may differ across the zone. The instruments are not broken — they are each accurately measuring their immediate environment. The environment itself is inconsistent.
 
-Boundary zones are not acutely hazardous to life, but extended exposure has documented effects: fine instrument calibration degrades, Etheric-based practices such as ritual work become unreliable, and high-activity events can affect direct sensory perception.
+Boundary zones are not acutely hazardous to life, but extended exposure has documented effects: fine instrument calibration degrades, Templatic-based practices such as ritual work become unreliable, and high-activity events can affect direct sensory perception.
 
 The Survey Corps, an operational branch of the Star Rangers, maintains monitoring posts at boundary zones. Threshold Station is one such post.
 
