@@ -278,7 +278,9 @@ He ruled on 24 December 2026, verbatim *"Yes (b) as recommended"* (`origin: acce
 
 **Owed after he picks, and Opus's:** the canonical glossary row, the list of uses by voice, the sweep, and a fluent check of the Irish form.
 
-## The Mnemari body, checked for clumsiness: three small choices — `species-design.md` (*Mnemari — a body from Ilenne*, *Clumsy, or only strange: three checks of the body*), 24 December 2026 — REVIEWED by Fable at his *"Yes, add the Mnemari review"* (23 December 2026); OPEN, his; the figures were checked on Opus the same day and hold
+## The Mnemari body, checked for clumsiness: three small choices — `species-design.md` (*Mnemari — a body from Ilenne*, *Clumsy, or only strange: three checks of the body*), 24 December 2026 — REVIEWED by Fable at his *"Yes, add the Mnemari review"* (23 December 2026); the figures were checked on Opus the same day and hold; RULED 25 December 2026 (*"All as recommended"*): (A) on all three
+
+**RULED 25 December 2026, *"All as recommended"*** (`origin: accepted`; the alternatives he was offered are the ones listed below). (1) It stands with its feet let out and walks with them drawn in. (2) To work at the ground it folds its legs until the slung body hangs a forearm above it. (3) About 600 kg, with the two portraits' wider slung body standing as a named flaw. All three are written into points 1 and 5 of the design. No published page, portrait or prompt changes, and nothing is left open here. What follows is the entry as it stood when the choices were put.
 
 He asked which non-human peoples look *"unrealistically clumsy or awkward rather than simply odd, weird or different"* (`origin: his`), and on 23 December 2026 said *"Yes, add the Mnemari review"* (`origin: accepted`), both as the working folder's `TODO.md` records them; what else he was offered that day is not in this repository and is not restated. The three questions are Opus's reading and not his ruling. The answers are worked inside his settled choices (`origin: extension`): the tripod (*"A"*), the head on a long neck (*"H2"*), the slung body (*"Merge the two kinds please"*), the jointed neck carried folded (*"Head pick A"*), and the hub and slung body in every frame. Story bible only. Nothing is written to `src/`, no prompt is written, and no picture or model is made. A people's designed body is his (`CLAUDE.md`, *Never without Dermot*), so nothing here is settled by recommendation.
 
@@ -312,9 +314,9 @@ He asked which non-human peoples look *"unrealistically clumsy or awkward rather
 
 **Not put as choices, and named in the section:** where only a picture is at fault (the neck drawn thicker than the legs; the frames disagreeing with each other on the size of the slung body and the length of the working limbs), and what was weighed and not offered (a fourth point of support, longer working limbs, a leg swung through the middle, two feet off the ground, a smaller animal, a narrower stance).
 
-**Noted, not a decision.** `civilian-dress.md`, *Mnemari, for contrast*, still describes the superseded body of 19 October 2026, *a level-backed six-limbed walker*. It is a stale story-bible line, and correcting it is mechanical work for a separate change.
+**Noted, not a decision.** `civilian-dress.md`, *Mnemari, for contrast*, still describes the superseded body of 19 October 2026, *a level-backed six-limbed walker*. It is a stale story-bible line, and correcting it is mechanical work. **Corrected 25 December 2026,** in the same change as the ruling.
 
-**Owed, and not decisions.** On his answers, the sentences written into points 1 and 5 in place, with a note quoting him, and the figure in point 1 changed. Nothing is re-made on the recommended answers.
+**Owed, and not decisions (done 25 December 2026).** On his answers, the sentences written into points 1 and 5 in place, with a note quoting him, and the figure in point 1 changed. Nothing is re-made on the recommended answers.
 
 ## The Ilveth body: which outline — `species-design.md` (*Ilveth — the outline of the body, as options*), 24 December 2026 — DESIGNED by Fable at his *"Yes - option 1 as recommended"* (23 December 2026); RULED 24 December 2026, *"All as recommended"*: A, the arch; one clause in `ilveth.md` left open
 
@@ -6520,7 +6522,7 @@ night on Opus, in one PR:
   one answer to that world and gives no mechanism for either.
 - `species-design.md`, *Mnemari — a body from Ilenne*, re-made 20 October
   2026 at Dermot's direction (*"reconsider the whole body design"*, then
-  *"A"*, *"H2"* and *"Merge the two kinds please"*): Endoskelia, about 200 kg;
+  *"A"*, *"H2"* and *"Merge the two kinds please"*): Endoskelia, about 200 kg (about 600 kg since his ruling of 25 December 2026);
   three tall arched legs meeting at a hub above head height, the body slung
   beneath on a column, a long neck carrying a small-eyed head forward to
   table height; three working limbs curled beneath; hearing membranes on the

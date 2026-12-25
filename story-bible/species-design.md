@@ -1417,14 +1417,21 @@ below. Ilenne's page needed no change: everything it states still holds.
    stable triangle whatever the ground: three tall, thick, jointed legs rise
    from broad soft padded feet with short splayed blunt toes, set wide apart,
    arch up and meet at a **hub** above a standing human's head (proposed). The
-   legs walk one at a time, two always down. **Frame: Endoskelia** (derived,
+   legs walk one at a time, two always down. It stands with its feet let out
+   and walks with them drawn in beneath the rim of the slung body. Before a
+   foot lifts, the weight is carried over the two that stay down. On bad ground
+   and in a room the legs do this step by step, moving the hub across with the
+   slung body hanging beneath it. On open ground it runs together: the hub
+   keeps its line and the slung body turns a slow small circle beneath it, once
+   to each three steps (ruled 25 December 2026). **Frame: Endoskelia** (derived,
    as before: one body kept in repair for centuries wants a skeleton repaired
-   in place). **Scale:** about the mass of a pony, some 200 kg; the hub at
-   about 2.2 m; the feet wide enough apart that it fits a room only by drawing
+   in place). **Scale:** about 600 kg (ruled 25 December 2026; it was *about the
+   mass of a pony, some 200 kg*); the hub at about 2.2 m; the feet wide enough apart that it fits a room only by drawing
    them in (proposed).
 2. **The body slung.** The deep, rounded body hangs beneath the hub on a
    **thick column** of the same hide, so that the weight rides low between the
-   legs like a load in a sling and the animal cannot topple (proposed). It is
+   legs like a load in a sling and the animal cannot topple (proposed; true of
+   the body standing, as the note of 25 December 2026 below says). It is
    one animal from foot to hub to head.
 3. **Head and neck.** From the front of the slung body a **long, jointed neck,
    carried folded**, reaches out and forward beneath the arch of the legs, so
@@ -1448,7 +1455,10 @@ below. Ilenne's page needed no change: everything it states still holds.
    work: picking, digging at roots, scooping at a seep. Each ends in a round
    soft pad ringed by five short blunt many-jointed digits that close over it
    like a bud at rest; one holds while another works (proposed). So a
-   Mnemari has six limbs, three to walk on and three to work with.
+   Mnemari has six limbs, three to walk on and three to work with. To work at
+   the ground it folds the legs' joints until the slung body hangs a forearm
+   above it. The head can come back beneath the body to see the work, or to
+   take what the limbs hold (ruled 25 December 2026).
 6. **Symmetry.** Threefold in the legs, the working limbs and the hearing;
    the neck and head give the body one front (proposed).
 7. **Life cycle, costs and the job** stand as written on 19 October:
@@ -1471,7 +1481,9 @@ are as they were.
 
 **Dress and marks: open, his, and not needed for a portrait** (unchanged).
 
-**Checked for clumsiness, 24 December 2026.** At his *"Yes, add the Mnemari review"* (23 December 2026) the body above was checked for balance, for the reach of the working limbs and for how it walks. Nothing in this design is changed by the check. The working, one figure that fails (the mass in point 1) and three small choices that are his are under *Clumsy, or only strange: three checks of the body*, at the end of this section.
+**Checked for clumsiness, 24 December 2026.** At his *"Yes, add the Mnemari review"* (23 December 2026) the body above was checked for balance, for the reach of the working limbs and for how it walks. The body is strange and not clumsy. The working is under *Clumsy, or only strange: three checks of the body*, at the end of this section.
+
+**Walk, reach and mass ruled, 25 December 2026.** Dermot, to the three choices the check put to him, (A) recommended on each, verbatim: *"All as recommended"* (`origin: accepted`). (A) on all three. Point 1 now says how it walks, and gives about 600 kg where it gave some 200 kg. Point 5 now says how the limbs reach the ground. Point 2's *cannot topple* is read as true of the body standing. The outline, the neck, the head and every filed frame are as they were. The two portraits draw the slung body a third to a half wider than 600 kg allows, and that stands as a named flaw of the pictures. The prompts of record keep *about the mass of a pony*, because they are the text that made the filed frames.
 
 ### Traps closed
 
@@ -1616,9 +1628,11 @@ render, CGI, cartoon, toy, concept art.*
 - **Ilenne's illustration** is owed (`images.md` § 5m), a world's prompt being
   Opus's under the 16 October rule; not written here.
 
-### Clumsy, or only strange: three checks of the body (24 December 2026, Fable, at Dermot's *"Yes, add the Mnemari review"*) — OPEN: three small choices, his
+### Clumsy, or only strange: three checks of the body (24 December 2026, Fable, at Dermot's *"Yes, add the Mnemari review"*) — RULED 25 December 2026: (A) on all three
 
-**Status: a review. Three small choices are put to him and none is taken.** He asked which non-human peoples look *"unrealistically clumsy or awkward rather than simply odd, weird or different"* (`origin: his`), and on 23 December 2026 he said *"Yes, add the Mnemari review"* (`origin: accepted`). Both are as the working folder's `TODO.md` records them. What else he was offered that day is not in this repository and is not restated. The three questions below are Opus's reading of where this body could be clumsy. They are not his ruling. The answers are worked inside his settled choices (`origin: extension`). A people's designed body is his to decide (`CLAUDE.md`, *Never without Dermot*), so this block changes no word of the design above. It writes no prompt and makes no picture and no model. Nothing under `src/` changes. The choices are indexed in `open-questions.md`.
+**RULED 25 December 2026, *"All as recommended"*** (`origin: accepted`): 1 (A), 2 (A) and 3 (A), written into points 1 and 5 above. The alternatives he was offered are under *The choices* below. The rest of this block is kept as it was written on 24 December, before he ruled, so where it says that the design is silent, or gives 200 kg, it describes the text he then changed.
+
+**Status when written: a review. Three small choices are put to him and none is taken.** He asked which non-human peoples look *"unrealistically clumsy or awkward rather than simply odd, weird or different"* (`origin: his`), and on 23 December 2026 he said *"Yes, add the Mnemari review"* (`origin: accepted`). Both are as the working folder's `TODO.md` records them. What else he was offered that day is not in this repository and is not restated. The three questions below are Opus's reading of where this body could be clumsy. They are not his ruling. The answers are worked inside his settled choices (`origin: extension`). A people's designed body is his to decide (`CLAUDE.md`, *Never without Dermot*), so this block changes no word of the design above. It writes no prompt and makes no picture and no model. Nothing under `src/` changes. The choices are indexed in `open-questions.md`.
 
 **Settled, and not reopened here:** the tripod (*"A"*), the head on a long neck (*"H2"*) and the slung body (*"Merge the two kinds please"*), all 20 October 2026; the jointed neck carried folded (*"Head pick A"*, 17 November 2026); and the rule that every frame shows the hub and the slung body (17 November 2026). **Rejected or failed, and not offered again:** the six-limbed walker, the headless eye collar, a short neck, a plain long neck, and a limb laid on a table.
 
@@ -1782,7 +1796,7 @@ Lengths are in metres. In each pair of loads, the first is for Ilenne and the se
     - *The rolling walk.* For a body whose centre stays at height h, the point on the ground that carries it lies at p = x − (h / g) x″, where x is the centre's position. If the centre goes round a circle of radius c once in a stride of T seconds, that point goes round a circle of radius c (1 + ω² h / g), with ω = 2π / T. Setting that radius to r gives c = r / (1 + ω² h / g). On Ilenne the divisor is 2.30 for T = 2.1 s and 1.64 for T = 3.0 s. At a station it is 2.14 and 1.56. So on Ilenne c is 0.054 to 0.076 at R = 0.5, 0.120 to 0.168 at 0.8, and 0.207 to 0.290 at 1.2. The slung part's circle, if the hub runs straight, is c / 0.67. The smooth circle is an estimate, since the point has to stay on the strip. A step-by-step run with the feet moving (T = 2.1 s, Ilenne) gave the centre a path 0.10 to 0.11 across at R = 0.5, 0.21 to 0.22 at 0.8 and 0.35 to 0.36 at 1.2, against 0.11, 0.24 and 0.41 from the formula.
 11. **Speeds and periods.** With exactly two feet down at every moment, each foot is down for two thirds of a stride, so a stride takes three swings: 2.1 s for a swing of 0.7 s, and 3.0 s for a swing of 1.0 s. Speed is stride length over stride time: 1.5 / 3.0 = 0.50 m/s (1.8 km/h); 1.5 / 2.1 = 0.71 m/s (2.6 km/h); 2.0 / 2.1 = 0.95 m/s (3.4 km/h). The careful walk is taken at 2 s a step: 1.5 / 6 = 0.25 m/s (0.9 km/h). A straight leg 2.4 long swings as a rod, with a half period of π √(2 × 2.4 / (3 g)): 1.35 s on Ilenne and 1.27 s at a station. So a swing of 0.7 to 1.0 s is a driven one, with the joint folded. A mass hanging 0.9 below the hub swings with a period of 2π √(0.9 / g): 2.03 s on Ilenne and 1.90 s at a station.
 
-#### What a pick starts (none of it done here)
+#### What a pick starts (done 25 December 2026, on his ruling)
 
 On (A) for choices 1 and 2, the sentences go into points 1 and 5 above, in place, with a revision note quoting him. On (A) for choice 3, the figure in point 1 changes. Nothing is re-made. The words for a walking frame or clip are Opus's to write when one is wanted, and the first of them is studied on a sheet before anything is filed.
 

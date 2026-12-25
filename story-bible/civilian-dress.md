@@ -461,9 +461,9 @@ Three refusals hold for every block, from the trope default and the standing ima
 - **Prompt vocabulary:** *a fitted cover of thick undyed felted fibre laid over the folded fans and the back, following the hide in panels and stopping short of the legs, head and limbs.* Negate saddle, blanket, harness, strap, buckle, rider, pack and load by name, since anything on a broad back draws one of them. In summer: *nothing worn, fans flushed and standing*.
 
 ### Mnemari, for contrast
-- **Conditions and body:** Not a humanoid people: the species page's early *humanoid* was clarified on 19 October 2026 as the facilities standard's word, and the body, a level-backed six-limbed walker of Ilenne's cool dry uplands, is derived in `species-design.md`, *Mnemari — a body from Ilenne*. Cloth over a level back is possible and not proposed. *Derived* (the frame), *proposed* (the body).
+- **Conditions and body:** Not a humanoid people: the species page's early *humanoid* was clarified on 19 October 2026 as the facilities standard's word, and the body is designed in `species-design.md`, *Mnemari — a body from Ilenne*: three tall legs that meet at a hub, a rounded body slung beneath it, and a long jointed neck carried folded. (Corrected 25 December 2026: this line still described the level-backed six-limbed walker that Dermot rejected on 20 October 2026.) No cloth is proposed. *Derived* (the frame), *proposed* (the body, apart from the points he has ruled).
 - **Dress and ornament:** Not stated. Principle 14 is the Krenyi's and does not transfer. The Setting-Down and the Held Roles are a civic change, not a dress one, and no garment or mark is proposed for them. Principles 1 to 7 apply as for anyone. *Proposed.*
-- **Surface colour:** Not stated, and the image is a card.
+- **Surface colour:** Not stated on a page. The hide of the filed portraits is in the same section of `species-design.md`, *Covering* (*proposed*): deep ochre and russet, with darker umber bands and a paler underside. The species page's image is a card.
 
 ### His choices — ruled 14 October 2026
 
