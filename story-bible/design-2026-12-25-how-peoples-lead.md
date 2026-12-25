@@ -1,6 +1,6 @@
 # Design: how each people leads (25 December 2026)
 
-**Status. PROPOSED by Fable, 25 December 2026. Nothing here is ruled.** Story bible only: no page under `src/` changes, and no scene, image, image prompt, name or new word is made. Nothing is canon until a page or a chapter shows it. Not yet reviewed on Opus. Indexed in `open-questions.md`.
+**Status. PROPOSED by Fable, 25 December 2026. Nothing here is ruled.** Story bible only: no page under `src/` changes, and no scene, image, image prompt, name or new word is made. Nothing is canon until a page or a chapter shows it. Reviewed on Opus the same day: the ladder page, the Verdani line and the Cerebraun page were read against their rows, with one point added under choice 3. Chapters are still unread. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
@@ -83,7 +83,7 @@ Dermot, 24 December 2026, verbatim, as relayed by the coordinating session: *"Th
    - (a) Story bible only, until a chapter shows a person of that people being followed.
    - (b) **Recommended. One short passage on `civilisation-comparison.md`, after the paragraph, giving only the five weights the ladder page already shows** (Krenyi, Ilveth, Ovruhn, Chthonari, Ollune) and linking it. Every other line stays under (a). *Basis:* the published sentence invites the question, and the ladder page already answers it for those five, so the passage asserts nothing new and passes the four extension tests. *Cost:* one edit to a published page, Opus's to draft.
    - (c) A line on each people's page. *Cost:* thirteen pages change, and the least sure lines become canon.
-3. **The Cerebraun.** The published sentence says the weights vary *"a little"*. The Prime Ganglion's authority *"does not require subordinate ratification"*. This is a tension, not a contradiction, and it is not resolved here.
+3. **The Cerebraun.** The published sentence says the weights vary *"a little"*. The Prime Ganglion's authority *"does not require subordinate ratification"*. This is a tension, not a contradiction, and it is not resolved here. *Added on the Opus review:* `lore/cerebraun.md` also says that every subordinate part *"is expected to execute that voice's decisions rather than bargain over them as an equal"*. So *"has heard its limbs"* rests on the body and on the office's test of balance, and not on the doctrine, which asks the limbs to carry the decision out.
    - (a) **Recommended. Keep the line as written:** the same qualities, with deciding and answering weighted above leave to stop. The Hegemony's order stays on its own page. *Basis:* the body negotiates, the price is paid by the official, and the body-to-polity reading is the Cerebraun's own doctrine (ruled 14 October 2026). *Cost:* a reader may find *"a little"* understated beside the Hegemony.
    - (b) Name the Cerebraun as the stated exception, where the variation is not slight.
    - (c) No Cerebraun line until a chapter shows them leading among themselves.
