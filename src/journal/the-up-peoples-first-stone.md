@@ -47,6 +47,8 @@ I asked, after hearing it, whether the narrator was meant to be a Pandoid or a t
 
 ## One act, two records
 
+*Note, 25 December 2026: since 19 November the record may be extended to meet a film where that is easy. See [The Long White Trail](/star-rangers/journal/the-long-white-trail/).*
+
 The film stays in the Journal for the reason the last one did. The screen never becomes the record, and the record never adjusts to the screen. It is not linked from the chapter it comes from.
 
 What it can do is hold two sides of one moment in one place, which the chapters cannot. The words are the deep side's: the telling of the one who stood on the line. The pictures are the survey's: everything is seen from where the person with the lamp could have stood, knowing less than the scene. The chapters keep those two accounts apart, in two strands that meet at this act. For six minutes the film lays one over the other, and neither of them learns what the other knows. The person with the lamp still cannot follow the telling, and the one who waited still does not know what was said.

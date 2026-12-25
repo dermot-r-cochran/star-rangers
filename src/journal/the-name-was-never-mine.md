@@ -9,6 +9,8 @@ image_alt: "A feral pigeon standing on a black serving tray on a round wooden ta
 image_caption: "Table for One, Malmö, Sweden, 2026"
 ---
 
+*Note, 25 December 2026: Drithane was retired as the title on 4 August 2026, because search engines kept correcting it to the name of a fungicide. The work is now titled Fian Ilchruinne.*
+
 I found out that this site had the wrong name because two copies of a page disagreed with each other and I opened the older one.
 
 That is not a metaphor I have arranged after the fact. I had *star-rangers.org* in a browser, served out of a cache old enough to be showing me something that was no longer there, and the version in front of me did not match the version I knew. So I looked into why. Somewhere in the looking, it stopped being about a cached page and started being about a 1953 novel by Andre Norton called *Star Rangers*, which has been in print more or less continuously for seventy years, and which I had never heard of.

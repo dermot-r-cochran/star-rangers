@@ -100,3 +100,5 @@ fact about the world. It's a felt sense of why the phrase was right when I
 chose it: I wrote a physics envelope of my own, watched the thing I'd
 specified do something I had not derived, and understood *creative rather
 than imperative* from the inside for the first time.
+
+*Added 25 December 2026: [The Column a Sentence Goes In](/star-rangers/journal/the-column-a-sentence-goes-in/) describes an engineering habit that did become a character's.*
