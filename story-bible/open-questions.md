@@ -243,6 +243,19 @@ reading*.
 
 ---
 
+## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; HELD for him to read
+
+His go-ahead, 25 December 2026 (`origin: accepted`), verbatim *"Yes, start it"*, to a design job and then this scene, as relayed by the coordinating session. Story bible only. Nothing is written to `src/`, nothing is canon, and the scene is not placed in any season or thread. It is not for Season 22. Everything in it beyond the six rulings of the design below is `origin: extension`, his to change.
+
+**What it holds.** One scene in two viewpoint blocks, hers first and her working partner's second, on an ordinary working day in 2826 UCSD: a stair door mended three times, a fault she decides on before the householder has finished the sentence, the wrong fault mended well, and the whole sentence let be said. The Book is used once, at a table, and is not explained. Then notes listing every reading and invention.
+
+**Open, and his:**
+
+1. **Whether the scene stands as drafted.** He reads it before anything is published.
+2. **The partner's name, Nives Ghezzo, and that the partner is a woman.** Both are the draft's choices. No clash in the repo, and a web search found no page about a real person of that name.
+3. **The householder's name, Orsola,** and the smaller inventions listed in the draft's notes (the historic lean, the terrazzo floor, the closed fist for *take the weight*, the seed card, a bench).
+4. **Still unsettled, and left untouched by the scene:** which thread or season carries it; a trade ticket; what Venice speaks; where she lives; how she came by the Book; the boat, which is not in the scene; and whether a viewpoint block needs a character page first, which must be checked against `scripts/validate-content.js` before placing.
+
 ## The first owner of the Answering Book — `design-2026-12-25-answering-book-owner.md`, 25 December 2026 — DESIGNED by Fable on his *"All as recommended"* to *"Design only, now"*; RULED the same day, all six as recommended (*"All as recommended"*)
 
 **RULED 25 December 2026** (`origin: accepted`), verbatim *"All as recommended"*, to *"Shall I record all six Answering Book choices as recommended and merge the design?"*: 1 (a), Venice; 2 (a), domestic repair, strongest in doors, shutters, stairs and frames; 3 (a), Flavia Zennaro; 4 (a), her slate, her hands and face, and the trade's working hand signals, which are not a language; 5 (a), she hears, shown and never stated; 6 (a), her eyes first and her working partner's second. He was shown the six choices with their options, and in summary her age, her years in the trade, her temperament, her want of an apprentice, her haste, the Book shut in her bag, and that no reason is given for her not speaking. The other particulars stay `origin: extension`, his to amend.
