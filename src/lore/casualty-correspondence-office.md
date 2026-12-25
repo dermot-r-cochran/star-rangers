@@ -36,7 +36,7 @@ Six families wrote. In 2723 UCSD Voss said of them: *"The Command had one senten
 
 ## The Desk
 
-In 2715 UCSD, one year after the ship left, Adaeze Okafor took the transit to Mars to have the sentence said to her face. She was the fourth family member to reach the office's desk in eleven months, and the only one who had come in person. The officer assigned to her was Voss, fresh from training, who had asked for the posting.
+In 2715 UCSD, one year after the ship left, Adaeze Okafor took the transit to Mars to be told to her face what the letters had told her. She was the fourth family member to reach the office's desk in eleven months, and the only one who had come in person. The officer assigned to her was Voss, fresh from training, who had asked for the posting.
 
 Her question was what had happened to her sister. The office had not been given the authority to answer it, and Voss did not know whether anyone had. Nothing of the ship's fate was known to anyone then. He told her that she was not the only one asking, which nobody in the office had yet said to a family member in writing. She told him to keep the record ([Unauthorised, Therefore (S00E02C01)](/star-rangers/seasons/s00/e02/s00e02c01/)).
 
@@ -60,7 +60,7 @@ By the Command's regulation an officer of flag rank could supply an unclassified
 
 The book went to Eden, where the Corps had opened its working file on the *Patience First* questions. At the end of 2723 UCSD the Corps wrote to the six families at the addresses the log held, some of them nine years old. The letter said who now held the question, what the file contained, that nothing at or past the terminus was known, and where a reply could be sent. It promised no recovery and foreclosed none. Dr. [Ysolde Maren Pitch](/star-rangers/characters/ysolde-pitch/), Eden's Chief Scientist, wrote and signed its paragraph on what her model does and does not claim.
 
-By then the stroke through *Read* on the receipt had been crossed through and initialled. Pitch left *Answered* struck, and wrote *Replied to* in the margin beside it, with the date ([Whichever Tense Turned Out to Be True (S00E07C02)](/star-rangers/seasons/s00/e07/s00e07c02/)).
+By then the stroke through *Read* on the Corps' half of the receipt had been crossed through and initialled. Pitch left *Answered* struck, and wrote *Replied to* in the margin beside it, with the date ([Whichever Tense Turned Out to Be True (S00E07C02)](/star-rangers/seasons/s00/e07/s00e07c02/)).
 
 Whether the letters reached the families is not recorded. The record does not place the book after the last week of 2723 UCSD.
 
