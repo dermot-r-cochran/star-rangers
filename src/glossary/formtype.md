@@ -58,7 +58,7 @@ The rule that follows is short: **life and mind are specified; their implementat
 
 ## How the Record Knows
 
-**Nothing at Material scale has ever observed a formtype, and nothing ever will.** An instrument is built inside the grammar and cannot be turned on it. What the record holds is an inference. Archetype sets recur across universes with no contact and no common Archewright, in ways that a shared vocabulary does not explain and a shared grammar does.
+**Nothing at Material scale has ever observed a formtype, and nothing ever will.** An instrument is built inside the grammar and cannot be turned on it. What the record holds is an inference. The same kinds of thing, life and mind among them, recur across universes with no contact and no common Archewright. A shared vocabulary does not explain that, and a shared grammar does. What recurs is the kind of thing permitted, not the archetypes themselves.
 
 So the Archive uses the word sparingly. Survey Corps files the inference under structure rather than under observation. Its own manual notes that a term one can neither measure nor do without is exactly the term to keep an eye on.
 
