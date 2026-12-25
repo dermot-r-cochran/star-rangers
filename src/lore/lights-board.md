@@ -15,7 +15,7 @@ The Lights Board keeps lights, and the record knows it by one of them.
 
 The **Lights Board** is the body that keeps the Sceir Light, the navigational light at the end of the shingle spit below [Threshold Station](/star-rangers/lore/threshold-station/), on Earth. The lamp there is the Board's. So are the glass, the stair, the tide gauge on the landward steps, the clock that times the light's character, and the register in which the clock's corrections are written. They were the Board's long before the first hull of the station was laid up the shore. The register was two hundred and seventeen years old when the Survey Corps read it in 2826 UCSD, and it has never lapsed.
 
-The Board keeps other lights. Its inspectors are told in their first year which lights take a boat and which take a walk. The record follows it to none of the others, and everything on this page is the Board as one light shows it.
+The Board keeps other lights. Its inspectors are told which lights take a boat and which take a walk. The record follows it to none of the others, and everything on this page is the Board as one light shows it.
 
 ## What the Board Asks of an Attendant
 
@@ -33,7 +33,7 @@ The Board's word for the person who keeps a light is *attendant*. At the Sceir L
 
 The column has asked those five things since the register opened. The hands changed, and the instruments, and the ink. The first two hundred pages are in copperplate. Poor pencil follows, then ballpoint, then printed slips pasted in and annotated by hand, then ballpoint again when the slips stopped coming. The column did not change. Fourteen attendants have kept it, and one of them kept it for forty-one years.
 
-At the light, a term of keeping is called a hand. The column does not announce a change of hand. The initials change, and the next line follows the last.
+At the light an attendant is also called a hand, after the column: *the hand before hers*. The column does not announce a change of hand. The initials change, and the next line follows the last.
 
 The column does not ask for a sum. Nuala Beirne adds a season's corrections at its end, with a finger down the page. That is her own practice, and it is not one of the five.
 
@@ -41,11 +41,13 @@ The column does not ask for a sum. Nuala Beirne adds a season's corrections at i
 
 The Board inspects a light on its ordinary schedule. Its sheet for a light is one page: lamp, glass, structure, stores, gauge and clock, with a line for remarks.
 
-The record follows one inspector to the Sceir Light, twice, and does not name him. He times the character before he reaches the tower, from the shingle, against a watch set at the Board that morning. He takes five groups and writes the figure down. Before he leaves he times it again from the gallery rail. The falling tide gives him about two hours on the spit, and the sheet takes one.
+The record follows one inspector at the Sceir Light and does not name him. It has two inspections of his, in the summer of 2826 UCSD and the spring of 2827 UCSD. He times the character before he reaches the tower, from the shingle, against a watch set at the Board that morning. He takes five groups and writes the figure down. Before he leaves he times it again from the gallery rail. The falling tide gives him about two hours on the spit, and the sheet takes one.
 
 The gauge is read against the plate, and the plate against the Board's datum. The sheet gives the clock two boxes, *corrected against signal* and *correction logged*. At both inspections both were true, and he ticked both. Neither box asks how large a correction was.
 
-The line for remarks holds what the boxes cannot. In the summer of 2826 UCSD he wrote there, under *Clock*: *Corrected against signal and logged. Rate as previously noted.* The previous note was the attendant's requisition for a movement, which lies in the Board's file under this light's number. In the spring of 2827 UCSD he wrote the same words and went on: *Movement new, fitted nineteen days. Correction two seconds.* It was the first figure he had put on a sheet for this light that was not the character. He said of it: *"I've put a number on it. I don't know who reads numbers at the Board. Somebody may."*
+Under *Clock*, in the space the two boxes leave, he wrote in 2826 UCSD: *Corrected against signal and logged. Rate as previously noted.* The previous note was the attendant's requisition for a movement, which lies in the Board's file under this light's number. In 2827 UCSD he wrote the same words and went on: *Movement new, fitted nineteen days. Correction two seconds.* It was the first figure he had put on a sheet for this light that was not the character. He said of it: *"I've put a number on it. I don't know who reads numbers at the Board. Somebody may."*
+
+The line for remarks is for what the boxes cannot hold. In 2826 UCSD the inspector offered to put the rate to the Board there, as a remark. The attendant answered that it was in the book, and he wrote his line under *Clock*. What the remarks line held on either sheet is not recorded.
 
 The sheet goes up the spit with the inspector. Who reads it at the Board is not recorded.
 
@@ -59,23 +61,23 @@ So the register holds every correction made to the clock since it opened, and no
 
 The margin holds one note on the corrections. An inspector wrote it decades ago: *Corrections continue. The tower has its own habit and always has. No action.* At the Board its middle sentence is handed to new inspectors as the ordinary account of the Sceir Light, whether or not they have ever seen it written. The present inspector did not write in the margin, and the present attendant has written nothing beside the note.
 
-In the early autumn of 2826 UCSD the first and second volumes went up to Threshold Station, on loan to the Survey Corps, under a receipt that named them *the property of the Lights Board*. The third volume was still being written in. It did not leave the tower, and the column was not interrupted. The two volumes came back in mid-winter. The attendant checked them against the receipt, discharged it, and put it with the Board's forms. What went on to the regional survey office was a transcription. Station Manager Delveyne wrote to the Board to say that the transcription had been made and forwarded, that the register had been returned entire, and that nothing was asked of the Board.
+In the early autumn of 2826 UCSD the first and second volumes went up to Threshold Station, on loan to the Survey Corps, under a receipt that named them *the property of the Lights Board*. The third volume was still being written in. It did not leave the tower, and the column was not interrupted. The two volumes came back in the mid-winter of 2826 UCSD. The attendant checked them against the receipt, discharged it, and put it with the Board's forms. What went on to the regional survey office was a transcription. Station Manager Delveyne wrote to the Board to say that the transcription had been made and forwarded, that the register had been returned entire, and that nothing was asked of the Board.
 
 On the day the volumes came back, the attendant was told that the register is now being read. She said she would keep the same five columns.
 
 ## Movements
 
-The register holds five complete replacements of the clock's movement, the oldest entered in copperplate. The Board bears the cost.
+The register holds five complete replacements of the clock's movement, the oldest entered in copperplate.
 
-The record holds one request for a movement. The attendant wrote to the Board, in the plain terms the Board prefers, that the corrections had been growing for some years and were larger than a movement in good order ought to need. The Board considered the letter for most of a winter and then sent a movement. She fitted it in the winter of 2824 to 2825 UCSD.
+The record holds one request for a movement. The attendant wrote to the Board, in the plain terms the Board prefers, that the corrections had been growing for some years and were larger than a movement in good order ought to need. The Board considered the letter for most of a winter and then sent a movement, at the Board's cost. She fitted it in the winter of 2824 to 2825 UCSD.
 
 A fitting is entered in the register by the attendant of the day. Nuala Beirne's entry for that winter reads: *Movement replaced. Lamp out one day. Set to signal.* The light is dark for a day.
 
-The Board sent the next movement in the spring of 2827 UCSD. Its inspector chose it himself from the three in the Board's store. He had seen it started on a bench at the Board against the Board's own standard, and had watched it run there for a week without a fault. He brought it down the spit on a handcart on one tide, and took the old one up on the next.
+The Board sent the next movement in the spring of 2827 UCSD. Its inspector chose it himself from the three in the Board's store. He had seen it started on a bench at the Board against the Board's own standard, and had watched it run there for a week without a fault. He brought it down the spit on a handcart on one day's falling tide, and took the old one up on the next day's.
 
 No new movement has changed the way the corrections run. After each of the five fittings, the first correction went the way of every other in the book.
 
-A withdrawn movement is the Board's stores, and an inspector's docket has to show where the Board's stores went. The docket has a line for disposal. A sound movement goes down on it as *returned to store*, and the store strips it for parts.
+A withdrawn movement is the Board's stores, and an inspector's docket has to show where the Board's stores went. The docket has a line for disposal. The inspector said that a sound movement two years old would go down on it as *returned to store*, and that the store would have it stripped for parts by midsummer.
 
 The Board allows one clock in a light. The inspector's words for the rule were: *"That's as old a rule as the Board has, and it came down to me without its reason."*
 

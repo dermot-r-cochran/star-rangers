@@ -42,14 +42,15 @@ In page order. *Record* means a chapter states it. The two statements that are c
 | The signal at its hour on a signal day; read, compared, corrected, written | S01E00C10 and S01E04C02 |
 | The column | S01E01C03, S01E00C10 and S01E04C02, quoted exactly |
 | Copperplate, pencil, ballpoint, slips, ballpoint; fourteen attendants; forty-one years | S01E01C03, Syra's block |
-| A term of keeping is a *hand*; a change of hand is not announced in the column | **Chosen.** From S01E00C10 (*"the hand before hers"*, *"before her hand was in the book"*) and Syra counting fourteen attendants from the column itself |
+| An attendant is also called a *hand*; a change of hand is not announced in the column | **Chosen.** From S01E00C10 (*"the hand before hers"*, *"before her hand was in the book"*) and Syra counting fourteen attendants from the column itself |
 | The season's sum is Beirne's and not one of the five | S01E00C10: *"the thing that was not in the column"*; S01E06C01 |
 | An ordinary schedule; a one-page sheet; its six heads and a line for remarks | S01E00C10, second `canon_facts` line and the inspector's block |
 | The inspector times five groups from the shingle against a watch set at the Board that morning, and again from the rail | S01E00C10 and S01E06C01, both visits |
 | About two hours on the spit; the sheet takes one | S01E00C10: *"the falling tide gave him two hours on the spit and the sheet took one"* |
 | Two boxes, both true, both ticked at both inspections | S01E00C10 and S01E06C01, quoted exactly |
 | Neither box asks how large a correction was | The boxes' own words |
-| The two lines under *Clock*; the previous note was the requisition | S01E00C10 and S01E06C01, quoted exactly; S01E06C01, third `canon_facts` line |
+| The two lines under *Clock*, in the space the boxes leave; the previous note was the requisition | S01E00C10 and S01E06C01, quoted exactly; S01E06C01, third `canon_facts` line |
+| The remarks line; the offer to put the rate there; her answer; what the line held is not recorded | S01E00C10: *"I can put it to the Board ... As a remark. The rate."*, *"It's in the book."*, then *"He wrote under Clock, in the space the two boxes left"*. The rate did not go up as a remark |
 | The first figure on a sheet for this light that was not the character | S01E06C01, the inspector's block |
 | *"I've put a number on it..."* | S01E06C01, spoken |
 | Who reads the sheet is not recorded | The same line; S01E00C10, second `canon_facts` line |
@@ -65,12 +66,11 @@ In page order. *Record* means a chapter states it. The two statements that are c
 | The loan, the receipt, the third volume, the return, the transcription, the letter | S01E04C02, first three `canon_facts` lines; the letter's contents from Thorne's block |
 | Told the register is read; the same five columns | S01E04C02, fifth `canon_facts` line |
 | Five complete replacements, the oldest in copperplate | S01E01C03 (four); S01E06C01, first `canon_facts` line (the fifth) and the inspector's block |
-| The Board bears the cost | S01E00C10, first `canon_facts` line, for the movement of 2824 to 2825. The page states it of the five, which is a generalisation from one; see *Chosen* |
-| The one request, its terms, most of a winter, the winter of 2824 to 2825 | S01E00C10; S01E06C01, first `canon_facts` line |
+| The one request, its terms, most of a winter, the Board's cost, the winter of 2824 to 2825 | S01E00C10, prose and first `canon_facts` line; S01E06C01, first `canon_facts` line. The cost is stated of that movement only |
 | The fitting entry; entered by the attendant of the day; dark for a day | S01E06C01, the inspector's block and Rook-7's log |
-| The movement of 2827: chosen from three, a week on the bench against the Board's own standard, down on one tide and the old one up on the next | S01E06C01, both of the inspector's scenes |
+| The movement of 2827: chosen from three, a week on the bench against the Board's own standard, down on one day's tide and the old one up on the next day's | S01E06C01, both of the inspector's scenes |
 | No new movement has changed the way the corrections run | S01E01C03: *"through four complete replacements of the movement"*; S01E06C01, third `canon_facts` line |
-| Stores, the docket, the disposal line, *returned to store*, stripped for parts | S01E06C01, spoken |
+| Stores, the docket, the disposal line, *returned to store*, stripped for parts by midsummer | S01E06C01, spoken, and given on the page as what the inspector said |
 | One clock in a light; the rule's age; no reason came with it | S01E06C01, spoken, quoted exactly. His gloss about the stair at four in the morning is left in the chapter |
 | The request for the withdrawn movement; six days; no reply; no instruction; *Held. Correspondence pending.*; stopped at dusk, the hour written | S01E06C01, second `canon_facts` line and scene 1 |
 | *Being considered*; *not anything yet*; whether and how the Board answered is not established | S01E06C01, scene 2; second `canon_facts` line, in its own words |
@@ -82,7 +82,7 @@ In page order. *Record* means a chapter states it. The two statements that are c
 
 ## Kept clear of
 
-- **Any cause.** The page gives no reason for the corrections, their one direction or their growth, ranks none and hints at none. It says once that no cause is on record and once that the relation to the forty seconds is not established, in the chapters' own words. The boundary is not named on the page.
+- **Any cause.** The page gives no reason for the corrections, their one direction or their growth, ranks none and hints at none. It says once that no cause is on record and once that the relation to the forty seconds is not established, in the chapters' own words. The body of the page does not mention the boundary. The `boundary-zone` tag and the *See also* link to Boundary Zones follow Nuala Beirne's page, which carries both.
 - **The direction.** Which way the corrections run is not stated and is marked absent, as S01E01C03 and Beirne's page leave it. No word on the page (*gains*, *loses*, *fast*, *slow*, *behind*, *ahead*) gives it.
 - **The coast.** The page says *on Earth* and *the shore below Threshold Station* and no more. *Sceir* is not glossed, and no seat or distance for the Board is drawn from the watch set there that morning. Nothing from `earth-2826.md` is published: the three plates stand as the chapter has them, with no figure and no word for what they show.
 - **A remedy, or a fault.** The page states the Board's position in the inspector's own terms and proposes no channel by which a correction might reach the Board. It does not call the absence of one a gap, an oversight or a failing, and it does not defend the Board either. Syra's reading of the margin note (*"That is not a finding"*) and the inspector's (*"He did not think that was a fault in the Board"*) stay in their blocks.
@@ -103,13 +103,12 @@ Not stated and not marked: whether the Board's leave was asked for the loan of 2
 
 ## Chosen, not ruled
 
-Each is **origin: extension**, of the direction above. The first two say something about the world. The rest are form. All are his to amend.
+Each is **origin: extension**, of the direction above. The first two say something about the world. The rest are form. A third world statement in the first draft, that the Board bears the cost of every replacement, was narrowed before landing to the one movement the record gives it for. All are his to amend.
 
 | Choice | What was chosen | Note |
 |---|---|---|
 | The Board's word | *Attendant* is the Board's word for the person who keeps a light | Derived from the chapters' unbroken usage, the Corps' receipt included. The alternative was to use the word and attribute it to nobody. It makes other pages' *lighthouse keeper* the shore's word, not the Board's (seam 9) |
-| A hand | At the light a term of keeping is called *a hand*, and the column does not announce a change of hand: the initials change and the next line follows | Derived from Beirne's own idiom and from Syra counting fourteen attendants out of the column. It creates no channel to the Board and fills none of the absences on Beirne's page: how she came to the light stays unstated. The alternative was to mark the whole matter absent, and the appointment itself is so marked |
-| The cost of a movement | *The Board bears the cost*, said of the five replacements | The record gives it for one, the movement of 2824 to 2825. If he prefers, the sentence narrows to that one |
+| A hand | At the light an attendant is also called *a hand*, and the column does not announce a change of hand: the initials change and the next line follows | Derived from Beirne's own idiom, where the hand is the keeper (*"the hand before hers"*), and from Syra counting fourteen attendants out of the column. It creates no channel to the Board and fills none of the absences on Beirne's page: how she came to the light stays unstated. The alternative was to mark the whole matter absent, and the appointment itself is so marked |
 | One light | Every practice is stated as the Sceir Light shows it, with one sentence saying so | No rule is asserted of the Board's other lights |
 | Title | *The Lights Board*, with the article | As *The Navigation Standards Board*. `lib/first-naming.js` reads it with and without *The* |
 | Category | *Institutions* | |
