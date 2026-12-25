@@ -174,6 +174,12 @@ cameras existed (a Currach-era ark, a 1216 AD event) is still shot as if by a
 29th-century device, as a reconstruction or archive record made at the story's
 present (his choice the same day), never in a period film look.
 
+**One stated exception: paint, for a dream and for Tobble** (Dermot, 25 December
+2026, *"Yes, all three"*; `intake-2026-12-25-the-last-leg.md`). No recording
+device is present at a dream, and Tobble has no body for a camera to take, so a
+clip of either may be a moving painting, and the page that shows it says so. The
+modesty bar, the tone rule and the ban on generated lettering still apply.
+
 ### A layer is never filmed
 
 Design settled by Fable, 7 December 2026, his to overrule; the rule is in `images.md` (*Conventions*, *A layer is never the subject of a frame*) and its reasons in § 122 there. No clip shows the Conceptual or the Etheric layer as a place, a light or a presence. A being the record says gives its own light is a being and not the layer, and is judged under its people's rules. The Etheric's one observable is a statement about time, so it is the one layer a clip can serve, and only as a difference with its control in the same held frame: the reeds answer the wind and the leaves answer a moment later (clip AB below, filed). A take without the control is a tree in the wind. The Conceptual layer takes no clip at all. Its page says of a conserved mind *"It is retained. It does not continue"*, and a moving picture continues.
@@ -671,6 +677,19 @@ better than cutting to a picture.
 - **Prompt:** brief D6, above, with the notes given in its version readings
 - **Negative:** as the brief
 - **Notes:** v6, 6:31, 854×480, 24 fps, 35 MB; not upscaled. No captions, and the audio is not heard here, so the narration is Director's claim. Poster frame `the-up-peoples-first-stone-poster.jpg` at 6:20. Versions and readings under D6.
+
+### `the-last-leg.mp4`
+- **Type:** four clips, image to video, cut and repaired locally
+- **Tool:** Grok Imagine; edit in ffmpeg, OpenCV and numpy
+- **Date:** filed 2026-12-25
+- **Used by:** `src/journal/the-last-leg.md`
+- **Prompt:** *a summary of each brief, not the wording sent.* The exact text is on the generator's own pages and is owed here.
+  1. **The watch** (first frame: `src/images/chapters/s01e01c04.jpg`). A fixed camera. She draws a sea route on the blank leaf of the log, and it stops short. She goes over it, lays the stylus down, rests her chin on her hand and closes her eyes. One warm light appears far off on the sea. No lettering, no music. Second of two takes; the first drew a ship's cabin with an oil lantern.
+  2. **The crossing** (a still first, with `tobble.jpg` and `tissadelle/season-1-first-posting.jpg` as references). A moving oil painting, side on: a small boat on still water, the cat in his mantle in the bow, the light going ahead. She looks at the leaf; an island with white cliffs shows. One line was asked for and later cut. Second of two takes.
+  3. **The waking** (first frame: the watch, near its end). The light goes out and it is dawn. She looks for it, finds an empty horizon and the line no longer than it was, marks the leaf and says *"Last leg unresolved. Carried forward."*
+  4. **The hillside** (a painted still first, with `tobble.jpg` and the crossing's last frame as references). Sunrise. Tobble on a dry-stone wall beside the open log, its line complete to a small island outline; the light fixed on a stone post on the headland; an empty boat on the beach. He looks at the page, then at the light.
+- **Negative:** within the briefs: no lettering, no music, nobody looks at the camera
+- **Notes:** 0:52, 1280×720, 24 fps, H.264 + AAC, 21 MB. Cuts: the watch at 14.4 s, the crossing at 10.9 s, the waking from 3.2 s, the hillside at 12.3 s, each to lose a look at the camera. The crossing's line measured near 105 Hz, against 185 to 200 Hz for her line in the waking, so it was removed. Grok scored the crossing and the hillside against the brief; their sound is now synthesised water and wind. On the hillside the drawn line was restored and a lifting page removed. Dissolves of 1.2 s, a dip to black before the hillside, and a composited closing card, *Got twice.* The audio was measured and not heard here. Poster frame `the-last-leg-poster.jpg` at 0:17.
 
 The first file in `src/video/`, `baby-universe.mp4`, predates this file and has no
 recorded prompt (its tool is MyTunes, Android phone app: Dermot, 21 November 2026); do not reconstruct one and file it as though it were the

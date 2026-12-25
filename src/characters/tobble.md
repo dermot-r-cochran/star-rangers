@@ -75,6 +75,12 @@ After the third, the members of the system who had crossed with the house went o
 
 On a later night an instrument in the stores took a time, the first since 0551, and it agreed with the hour he had from above. He greeted the stores as *Ship*, the crew's word for the hull's mind, and not by the hull's name. Then he entered a Council as seated, with himself at the head, neither asked for nor declined, and entered that ground past it had not yet held. At the head of the next leaf he wrote what the thing he was sitting in was, with the first half of the word left off. He could not support that the parent side would log it so ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)).
 
+## The chart
+
+There is a chart in his universe that began as Shepherd's. In 2826 UCSD, a cadet on the night watch at Threshold, she drew a sea route and left it unresolved, short of its last leg. In his universe, at a time the record does not number, the route stands complete.
+
+The record does not say whether the leaf is her own or a copy of it, who drew the last leg, or where the line ends. The idea came into the record from a film, [The Last Leg](/star-rangers/journal/the-last-leg/), which is shown as an impression and is not evidence for anything else in it.
+
 ## What the record does not hold
 
 The record does not say what any of the things at the break is, or what stood at the edge, or whether it ever leaves. It was still there on the morning the first place held.
