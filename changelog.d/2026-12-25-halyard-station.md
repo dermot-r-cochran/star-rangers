@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for Halyard Station** (`src/lore/halyard-station.md`, 2026-12-25, Fable). The outer station that sent Petra Solano to the 2719 hearing and Jorun Madaki to the Oversight Council gets a location page: its route book, the hundred and twenty-two days, the council's sheet, the count of eight in fourteen and the four conditions. Place, size and population are marked absent. `origin: his` for the direction of 15 December 2026 to add locations and lore when Fable has spare capacity; `origin: extension` for seven small statements and the choices of form, listed with the figures and eleven unmended seams in `story-bible/intake-2026-12-25-halyard-station.md`. Solano's page loses its line that Halyard has no lore page, and both delegates' pages link it.

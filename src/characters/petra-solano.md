@@ -15,7 +15,7 @@ description: "Halyard Station's delegate, who recorded nine seconds of General K
 
 Petra Solano is remembered for nine seconds and owed credit for four years, and she never once asked for it.
 
-Halyard Station's own consultative council sent her to the Outer Stations Consolidation Hearing with one instruction: *come back with something the station can use*. She had spent four years learning to recognise, in that council, exactly the kind of arrangement the hearing spent eleven weeks describing.
+[Halyard Station](/star-rangers/lore/halyard-station/)'s own consultative council sent her to the Outer Stations Consolidation Hearing with one instruction: *come back with something the station can use*. She had spent four years learning to recognise, in that council, exactly the kind of arrangement the hearing spent eleven weeks describing.
 
 ## Known History
 
@@ -27,7 +27,7 @@ Halyard Station's own consultative council sent her to the Outer Stations Consol
 
 The outer-station delegations demanded the charter's constitutional limits as the price of their support, and without their votes the Accords and the charter would have failed. Solano is the record's named instance of that demand, and the jurisdiction limits that still bind every Ranger are, by the prose's own account, in her words.
 
-Halyard Station appears in no lore page. Governor [Petra Voss](/star-rangers/characters/petra-voss/) of Eden, a century later, shares her given name; whether it honours the Delegate, no record settles, and this page claims nothing either way. Solano is placed nowhere after 2723 UCSD.
+What the record holds of Halyard Station is gathered on its own page. Governor [Petra Voss](/star-rangers/characters/petra-voss/) of Eden, a century later, shares her given name; whether it honours the Delegate, no record settles, and this page claims nothing either way. Solano is placed nowhere after 2723 UCSD.
 
 ## See also
 
