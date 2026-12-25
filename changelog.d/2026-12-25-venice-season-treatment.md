@@ -1,0 +1,3 @@
+### Added
+
+- **A treatment for the next season, held for Dermot's ruling** (`story-bible/venice-season-treatment.md`, `story-bible/open-questions.md`, 2026-12-25, Fable). It proposes Season 24, *The Second Showing*: Venice, 2826 to 2827, with Flavia Zennaro's approved first scene as its first chapter, unchanged, and the year of the apprentice she means to take. It weighs three other premises, among them Maeve's watch of 2841 and a second season of *The Fifth Millennium*. Thirteen numbered choices are his, and none is ruled. Story bible only: nothing under `src/` changes, no chapter is drafted, and no figure is yet checked by Opus. `origin: his` for the direction of 15 December 2026 to add new seasons; every choice is `origin: recommendation`.
