@@ -18,7 +18,7 @@ In full: `CLAUDE.md`; the `narrative-prose` and `starship-design` skills; S00E02
 
 By passage, found by search: every line under `src/` and `lib/` that names Halyard or Madaki (the four chapters, the two indexes, the three character pages, `lib/image-credits.js` line 163, `src/_data/provenance.json`); every Halyard note in `story-bible/`: `images.md` for `s00e03c01.jpg`, `s00e04c01.jpg` (*Guessed: the whole room*) and `jorun-madaki.jpg`; `intake-2026-11-19.md`, the section on S00E02C03; `intake-2026-12-14-revealed-by-and-withheld-seams.md`, item 3; `critic-read-2026-11-20-whole-story.md`, *Found clean*; the lines of `formation-of-star-rangers.md` on the outer-station delegations, self-funding and the jurisdiction limits; the naming note on `src/characters/petra-voss.md`; `prose-style.md` sections 1, 7, 8 and 9; `lib/known-in-story.js`.
 
-Searched and found empty: an intake for S00E04C01 that names Halyard (the chapter landed in #2078 with image notes only); a sheet for Halyard in `starship-design.md`; any statement of what Halyard was built for, or the words *supply station* in any chapter; any body, orbit, distance, size, spin or population for it; any year of founding; any name for the convenor, the clerk, the dock lead, the medic or Madaki's second; any chapter after S00E04C01 that names Halyard, Solano or Madaki.
+Searched and found empty: an intake for S00E04C01 that names Halyard (`images.md` gives #2078 as the pull request the chapter landed in); a sheet for Halyard in `starship-design.md`; any statement of what Halyard was built for, or the words *supply station* in any chapter; any body, orbit, distance, size, spin or population for it; any year of founding; any name for the convenor, the clerk, the dock lead, the medic or Madaki's second; any chapter after S00E04C01 that names Halyard, Solano or Madaki.
 
 ## What each statement on the page rests on
 
@@ -35,7 +35,7 @@ In page order. *Record* means a chapter states it. *Chosen* means Fable's choice
 | A ring is turned for weight; there was weight at the locks | **Chosen**, as a derivation. S00E04C01: the hull *"had put down forty-one pallets at the second lock"*; she *"walked the row a third time"*; a loader *"had set it down"* behind a stanchion |
 | At least two locks | Record. *"the second lock"* |
 | Air plant, water plant, supply office with a desk and a shelf, a station feed with a desk, a council room | Record. S00E04C01 (*"run the air plant for twenty years"*, *"Filters for the water plant"*, *"at the supply office desk"*, *"took down a new book from the shelf"*); S00E02C02 (*"Halyard's own station feed"*); S00E02C03 (*"Halyard's feed desk"*) |
-| Shift-leads and plant hands, a dock lead, loaders, a medic | Record. S00E04C01 |
+| Shift-leads and plant hands, a dock lead, a medic | Record. S00E04C01. The chapter's *"a loader"* is left out of the list, since the word does not say a person |
 | Work by shifts and shifts by signals; an evening signal; a second signal at which people went on | Record for the two signals (*"a little before the evening signal"*; *"These people are on at second signal"*). The general sentence is **chosen** |
 | A station keeps its air and water in plant of its own, and plant wears; what Halyard could not make came by hull, on pallets, through the locks | **Chosen**, from the two plants, the pallets and the filters |
 | The one pallet whose contents the record gives held filters for the water plant | Record |
@@ -48,11 +48,10 @@ In page order. *Record* means a chapter states it. *Chosen* means Fable's choice
 | *a count nobody kept was a count somebody would later round* | Record, quoted exactly |
 | One hundred and twenty-two days from request to authorised order, in the Directorate's tables | Record. S00E02C03, third `canon_facts` line |
 | What had gone wrong, what the order allowed and what the station went short of are not on record | Record, as an absence |
-| Half the council on double shifts on that supply chain in the eleventh week | Record. S00E02C02, Solano: *"Half of them were working double shifts on a supply chain the MSC's last review had taken four months to approve fixing."* |
+| In the eleventh week, with the order given, half the council on double shifts on that supply chain | Record. S00E02C02, Solano: *"Half of them were working double shifts on a supply chain the MSC's last review had taken four months to approve fixing."* |
 | The Command did not dispute the figure; Krast had read the file and found it accurate; the structure slow, and built slow deliberately | Record. S00E02C02, Krast's block and her spoken answer |
 | The tables measure request to authorised order; the Directorate's own part never ran past three working days in Drey's tenure; counsel's proposal; the slip marked *none* | Record. S00E02C03, second `canon_facts` line |
 | *Nor were the hundred and twenty-two days one office's* | **Chosen**, as a framing of the line above. No remainder is computed and no office is named for it |
-| On the reckoning that a station which had waited a hundred and twenty-two days had waited once | Record, from Drey's block: *"It had waited once."* It is her reasoning, and the page gives it as hers |
 | Solano gave the figure twice: in round terms, as four months, then as the row had it | Record. S00E02C03: *"which she'd given the chamber in round terms two days ago and gave now as the row had it"*; *four months* is S00E02C02's figure for the delegate's recital. Joining the two is **chosen** |
 | Most delegations had rounded | Record. S00E02C03, Drey: *"Most of them had rounded. The delegate from Halyard gave the days."* |
 | Madaki sent for that page only, and did not speak of it for four years; Solano's answer | Record. S00E04C01, scenes 1 and 4 |
@@ -89,7 +88,7 @@ In page order. *Record* means a chapter states it. *Chosen* means Fable's choice
 - **The request itself.** Krast's block calls the case *"a supply emergency"*; that is her reading of a file the record does not open, and the page does not take the word.
 - **The other request.** The deep-range station of S00E02C03's last scene is unnamed, and nothing joins it to Halyard.
 - **The general's sentence** is not quoted. The page says *nine seconds of General Krast's answer*.
-- **Interior.** Solano's unease about the release, her discomfort on the bench and Madaki's reading of *voluntary* stay in their blocks. The page takes documents, spoken lines and what people did.
+- **Interior.** Solano's unease about the release, her discomfort on the bench, Madaki's reading of *voluntary* and the Director's reason for her *none* (*"It had waited once."*) stay in their blocks. The page takes documents, spoken lines and what people did. Two things it takes from inside a block: *that was true*, of the courtesy, and that Madaki was glad of the six, which her own page already carries.
 - **`images.md`'s guesses.** The pale composite room with no window, the colours of the overalls and Madaki's office are the prompts' guesses, and none is on the page.
 - No new named person, institution, date or figure. No new physics, mechanism or remedy. Nothing against the peaceable present. Nothing of the *Patience First*. Nothing on the *Never without Dermot* list.
 
@@ -101,7 +100,7 @@ Not stated and not marked: whether Solano still held a place on the council in 2
 
 ## Chosen, not ruled
 
-Everything here is Fable's choice. None of it is his ruling, and all of it is his to amend. Each is **origin: extension**, of the direction above. The first six say something about the world, and each is small. The rest are form.
+Everything here is Fable's choice. None of it is his ruling, and all of it is his to amend. Each is **origin: extension**, of the direction above. The first six say something about the world, and so does the `known_note` further down; each is small. The rest are form.
 
 | Choice | What was chosen | Note |
 |---|---|---|
@@ -112,10 +111,11 @@ Everything here is Fable's choice. None of it is his ruling, and all of it is hi
 | The book's practice | An arrival is entered after the count, by pallet, lock and hour; a new route gets a plain new book | Each is one act of Madaki's, stated as the office's habit |
 | *Lived by* a supply route | The page's only word on what the station is for | The alternative was the brief's *outer supply station*, which no chapter says |
 | The two tellings of the figure | *In round terms, as four months*, then the row | Joins S00E02C02's *four months* to S00E02C03's *in round terms* |
-| *Not one office's* | The Directorate's three working days set beside the hundred and twenty-two, with no remainder computed | The alternative was to leave Drey's slip out of a page about Halyard. It is the Command's side of the wait, and the brief asks for no verdict |
+| *Not one office's* | The Directorate's three working days set beside the hundred and twenty-two, with no remainder computed, and the slip marked *none* with no reason given | The alternative was to leave Drey's slip out of a page about Halyard. It is the Command's side of the wait, and the brief asks for no verdict |
 | Past tense | The station of 2719 to 2723, with one sentence saying why | The alternative, the present tense of a location page, would say that Halyard stands in 2826 |
 | Title | *Halyard Station* | As the chapters have it |
-| Front matter | `category: Locations`, `locationType: Station`, `system: Sol System`, `known: specialist` with a note, `era: historical`, `revealed_by: s00e02c02`, no `revised_by`, no `image` | S00E02C02 is the first chapter in story order whose prose names it. The tags are the two delegates' with `consolidation-hearing`, `oversight-council`, `star-rangers-charter`, `sol-system` and `locations` |
+| Front matter | `category: Locations`, `locationType: Station`, `system: Sol System`, `known: specialist`, `era: historical`, `revealed_by: s00e02c02`, no `revised_by`, no `image` | S00E02C02 is the first chapter in story order whose prose names it. `historical` on a bound: the route book was nineteen years old in 2723. The tags are the two delegates' with `consolidation-hearing`, `oversight-council`, `star-rangers-charter`, `sol-system` and `locations` |
+| `known_note` | *Held by the station's own people and by those who read the record of the founding.* | The one line here that no chapter states. `known-in-story.md` asks a specialist page to name who holds the fact. The nine seconds are widely known; they were captioned with the general's name and not the station's |
 | The order of the page | The station, the book, the days, the council and the sheet, the count, the conditions, the delegates, what is not held | |
 | The last line | The record leaves Halyard with the hull twelve days from going inward | It states the chapter's own interval and decides nothing |
 | Solano's page | *Halyard Station appears in no lore page.* becomes *What the record holds of Halyard Station is gathered on its own page.* | The brief's one sentence. The rest of the paragraph is unchanged |
@@ -140,10 +140,10 @@ No figure is new and no span is computed on the page. Each is copied.
 ## Seams found and not mended
 
 1. **Consultative, and a government.** S00E02C02 calls Halyard's council *"consultative"* in 2719. In 2723 the same council appoints the station's delegate, and the Council page says a seat is filled by *"a delegate that settlement's own government appoints"*. No page says whom the council advised, what stood over it in 2719, or whether the Accords changed its standing. The page quotes the word and marks the rest absent.
-2. **A seat, and the threshold.** The Council page gives one voting seat to *"each settlement above the habitat threshold"*. Halyard has a seat. `habitat-threshold.md` lists four concentrations above the line (near-Earth space, the Belt, the Undersong Belt, Titan) and places Halyard in none, and no page gives Halyard a population. The Council page also says the Accords seat the Council *"from the Solar System's self-governing habitats and outer stations"*, which may be a wider door than the threshold sentence. The page says that Halyard had a seat and says nothing of the threshold.
+2. **A seat, and the threshold.** The Council page gives one voting seat to *"each settlement above the habitat threshold"*. Halyard has a seat. `habitat-threshold.md` lists four concentrations above the line (near-Earth space, the Belt, the Undersong Belt, Titan) and places Halyard in none, and no page gives Halyard a population. The Council page also says the Accords seat the Council *"from the Solar System's self-governing habitats and outer stations"*, which may be a wider door than the threshold sentence. The page says that the Accords gave the outer stations seats, in the words of the Council page and the Episode 4 index, and says nothing of the threshold.
 3. **Charter or Accords.** The Episode 4 index says *"The charter has given the outer stations a seat"*. Solano says *"The Accords give the station the appointing"*, and the Council page says the charter does not prescribe how seats are filled and the Accords do. The page follows the Accords.
 4. **Three words for one case.** Krast's block has *"a supply emergency the MSC's committee structure had taken four months to authorise action on"*; Solano's, *"a supply chain the MSC's last review had taken four months to approve fixing"*; the tables, *"primary supply route, request to authorised order"*. They agree on the interval and not on what the thing was. The page uses the tables' words.
-5. **When the waiting was.** The request is undated. In the eleventh week the order has been given and half the council are on double shifts. Whether the shifts are the wait or the mending after it is not said, and the page says only that they were on that supply chain.
+5. **When the waiting was.** The request is undated. In the eleventh week the fixing has been approved (*"had taken four months to approve fixing"*) and half the council are on double shifts. The page puts the shifts after the order, in that week, and does not say what the station did during the hundred and twenty-two days.
 6. **Served three years.** A comment at `lib/image-credits.js` line 163 says Madaki *"served three years"*. The record holds the term the station set and not that she served it; her own page says she *"is placed nowhere after the night of her appointment"*. The comment is not canon and is left.
 7. **Solano's place on the council.** She *"had spent four years on a council"* by 2719. In 2723 the fourteen at the table do not include her, and she sits on the bench. Whether she gave up a place, and who took it, is not said.
 8. **Nineteen years of what.** The nineteen years are the route book's. Madaki's time on the council is *"as long as she had been one of them"*, with a *"first year"* and *"in nineteen years"* near it. Her page says she kept the book nineteen years and sat on the council. The page here says *in nineteen years* and does not say they were all at the table.
