@@ -1,3 +1,0 @@
-### Added
-
-- **A lore page for the Casualty Correspondence Office** (`src/lore/casualty-correspondence-office.md`, 2026-12-25, Fable). The Military Space Command office that wrote to the six *Patience First* families gets a page: what it could answer, the letter it sent, the log it kept, and where the log went in 2723 UCSD. It is gathered from four Season 0 chapters and adds no fact. `origin: his` for the direction of 15 December 2026 to add lore when Fable has spare capacity; `origin: extension` for the choices of form, listed with the figures and seven unmended seams in `story-bible/intake-2026-12-25-casualty-correspondence-office.md`. The office is linked on Rutger Voss's and Adaeze Okafor's pages.
