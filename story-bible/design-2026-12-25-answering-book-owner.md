@@ -5,16 +5,16 @@
 ## His words, and what is already ruled
 
 - **Ruled 24 December 2026** (`origin: accepted`, `design-2026-12-24-smart-book.md`, choice 5 (a)): the first owner is *"A new adult who does not speak, met at work, with no label put on them."* and *"The book is seen in use before it is explained."* The Book only answers and has no mind (choice 1 (a)). It is not first seen in Season 22.
-- **The go-ahead, 25 December 2026** (`origin: his`): verbatim *"All as recommended"*, to *"Design only, now"*, as relayed by the coordinating session. So this is the design, with choices. The scene and the glossary entry come after he rules.
+- **The go-ahead, 25 December 2026** (`origin: accepted`): verbatim *"All as recommended"*, where the recommended option was *"Design only, now"*, as relayed by the coordinating session. The options that stood beside it were not relayed to this session. So this is the design, with choices. The scene and the glossary entry come after he rules.
 
-**Origin labels.** Each numbered choice in section 8 is `origin: recommendation` until he rules. Everything else is `origin: extension` of the ruled brief and of the lines quoted in section 9. **Every particular below is proposed, not ruled:** her name, her city, her trade, her age, her partner, her boat, her mistake and her want. They are written in the present tense only so that they can be read quickly.
+**Origin labels.** Each numbered choice in section 8 is `origin: recommendation` until he rules. Everything else is `origin: extension` of the ruled brief and of the lines quoted in section 7. **Every particular below is proposed, not ruled:** her name, her city, her trade, her age, her partner, her boat, her mistake and her want. They are written in the present tense only so that they can be read quickly.
 
 **Two readings taken, his to correct.**
 
 1. ***First owner* means the first person the record shows with one.** It does not mean the first person who ever had one. How old the form is stays unsettled (`design-2026-12-24-smart-book.md`, *What this design does not settle*).
 2. ***Does not speak* is the whole of the fact.** Nothing is added to it. She hears (choice 5). The design holds no cause, no history of it and no name for it, on purpose: there is nothing on file that a later page could let slip.
 
-## 1. Who she is
+## 1. Who she is (proposed, `origin: extension`)
 
 **A house repairer in Venice, thirty-nine years old, twenty years in the trade.** The proposed name is **Flavia Zennaro** (choice 3). Born 2787 UCSD (2826 − 39 = 2787). She took up the trade at nineteen, in 2806 UCSD (2787 + 19 = 2806), so twenty years ago (2826 − 2806 = 20).
 
@@ -36,7 +36,7 @@ Her family is left unsaid, not denied.
 
 **Her mistake** (the rule of 12 December 2026, *a hero drops the bag, and then works out why*; never a pratfall). She decides what is wrong with a door before its householder has finished the sentence. She is right nine times. The tenth time she mends the wrong fault, and mends it well. She works it out by going back and letting the whole sentence be said. The mistake is one of attention and haste. It is never a failure of communication: every time, the Book said exactly what she composed. The Book never guesses a sentence. She does.
 
-## 2. How she already talks, without the Book
+## 2. How she already talks, without the Book (proposed, `origin: extension`)
 
 The Book is the last of these to be reached for, and on most working days it is shut.
 
@@ -47,7 +47,7 @@ The Book is the last of these to be reached for, and on most working days it is 
 - **Sound.** She knocks on what she wants looked at. Whether she laughs aloud, or makes any sound of her own, is left unsaid and not denied.
 - **Machines.** Her robots take hand signals and a marked slate, as they do from any repairer. A room's own system *"answers when addressed"* (`src/lore/performers-and-generated-work.md`), and it hears a sentence from her Book as it hears anyone's.
 
-## 3. How colleagues treat her
+## 3. How colleagues treat her (proposed, `origin: extension`)
 
 - She is the one whose job it is. They disagree with her, and they lose about half the time.
 - They wait for a written sentence as they would for a spoken one. Looking away while she writes is rude, in the way that talking over someone is rude.
@@ -56,7 +56,7 @@ The Book is the last of these to be reached for, and on most working days it is 
 - Nobody praises her for managing. Nobody calls her brave. Nobody is careful around her.
 - A household that has not met her takes about one sentence to adjust, and then talks about the door.
 
-## 4. What the Book does for her
+## 4. What the Book does for her (proposed, `origin: extension`)
 
 It is one tool among the tools in her bag, and it travels in the bag with the rules and the levels. It is never worn (`design-2026-12-24-smart-book.md`, *What it is not*).
 
@@ -68,7 +68,7 @@ It is one tool among the tools in her bag, and it travels in the bag with the ru
 
 In talk it is *her book*. Nobody in the city says *Answering Book*; that name is the glossary's.
 
-## 5. What the Book does not do for her
+## 5. What the Book does not do for her (proposed, `origin: extension`)
 
 - **It does not work at the work.** It attends only with her hand on the leaf, and at a door both her hands are full. It stays shut in the bag for most of the day. This is the plainest evidence that it is one tool.
 - **It does not carry across a canal, up a ladder or in the boat.**
@@ -78,7 +78,7 @@ In talk it is *her book*. Nobody in the city says *Answering Book*; that name is
 - **It does not know her.** It keeps only what she put in. It offers nothing, reminds her of nothing and does not answer back. It is not company.
 - **It did not make her a repairer.** She was good at doors before she opened it on any given day, and she would be on a day she left it at home.
 
-## 6. What must not happen in the later scene
+## 6. What must not happen in the later scene (proposed, `origin: extension`)
 
 1. **No cause and no name for it.** Nobody asks why she does not speak, and the narration does not say. None of *mute*, *voiceless*, *silent*, *non-verbal* or *disabled* is used of her, by anyone.
 2. **No cure and no offer of one.** Nobody suggests she could be mended. The ruled brief says *"Not a cure. Its reader is not being mended."*
@@ -100,9 +100,9 @@ Searched on 25 December 2026, on `origin/main`.
 
 - **The ruled brief.** `story-bible/design-2026-12-24-smart-book.md`: the book works only open and under the reader's hand; the voice is *"sized for a table"*; it *"cannot speak privately into an ear"*; it keeps only what its reader put in. Sections 4 and 5 follow these and add nothing to the object.
 - **No human who does not speak is on record,** and no signed language (the same file, *What the record already has*; `src/` searched again for *does not speak*, *mute*, *sign language* and *signed language*, with no human found). She is the first.
-- **The trade.** `src/lore/civilisation-comparison.md`, *Enough, and Nothing Wasted*, names domestic repair. `CLAUDE.md`: *"Name no other trade in prose until he does."* The design names none. Her strength in wooden parts is read as a part of domestic repair, not as a second trade. If *joiner* reads to him as a second trade, the word is dropped.
+- **The trade.** `src/lore/civilisation-comparison.md`, *Enough, and Nothing Wasted*, names domestic repair. `CLAUDE.md`: *"Name no other trade in prose until he does."* The design names none. Her strength in the wooden parts of a house is read as a part of domestic repair, not as a second trade, and the design never calls her a joiner or a carpenter.
 - **Trades already held, and avoided.** Binder: Ailbhe and Tomás at Teach na Faire (`src/characters/ailbhe.md`). A binder would also have made her a case for the device. Glazier: `maire-aireach.md`. Sign-painter: `nkem-fairlie.md`. A licensed repair bench for machines: `sarita-menon.md`, which is bench repair of dock machines on Antariksha and not house repair. Plant maintenance: `dorrit-hale.md`. Hull fitter: `greta-almgren.md`. Riggers: `dail-coppen.md`, `brigh-tennant.md`. Baker: `roisin.md`.
-- **The place.** `src/lore/venice.md`: *"rebuilt to their historic tolerances"*; a visitor *"sees stone, brick, and thirteen centuries of accumulated repair"*; governance is *"a civic matter rather than a Concord one"*; the canals carry *"ordinary boat traffic"*. No character page is set in Venice, and no chapter. `lib/locked-pages.json` holds no page. The design adds nothing to the lore page.
+- **The place.** `src/lore/venice.md`: *"rebuilt to their historic tolerances"*; a visitor *"sees stone, brick, and thirteen centuries of accumulated repair"*; governance is *"a civic matter rather than a Concord one"*; the canals carry *"ordinary boat traffic"*. No character page is set in Venice, and no chapter. The story bible was searched for *Venice* and *Venetian* as well: `earth-2826.md`, `civilian-dress.md` and three intakes mention the city, and none places a person, a trade or a plan there. `lib/locked-pages.json` holds no page. The design adds nothing to the lore page.
 - **The robots.** `story-bible/intake-2026-11-15.md`, *No microscopic nanobots; small repair robots*: small and visible. `design-2026-12-11-machines-and-sentience-grades.md`: an ordinary machine is *"below the scale by design"*. Her robots are machines.
 - **No label.** His ruling of 13 August 2026 on Andrew Falkorian (`story-bible/intake-2026-07-28.md`): he *"refuses to be defined by a label, a diagnosis or a stereotype"*. `story-bible/mind-design.md`: *"difference written only as difficulty reads as disability"*.
 - **The present's health.** `CLAUDE.md`: chronic pain is solved and care is met everywhere. A reader may ask why she was not mended. The record does not answer, and nobody in it asks.
@@ -134,14 +134,14 @@ Each is `origin: recommendation`. None is ruled.
    - (a) **Recommended. Yes. The scene shows her answering what is said to her, and never states it.** *Basis:* the ruling says *does not speak* and nothing more. *Cost:* none found.
    - (b) No. *Cost:* a second fact he did not rule. It needs a signed language under choice 4, and the Book's other half, writing down what the room says, with its ribbon laid out.
    - (c) Left unshown. *Cost:* a scene at work cannot avoid showing it.
-6. **Whose eyes the first scene is seen through.**
-   - (a) **Recommended. Hers alone.** *Basis:* inside her own head she is all words, so the reader meets a person before a silence, and the Book is only something she reaches for. She would not explain it, so it is seen in use first. *Cost:* the reader never sees how she looks to someone else.
-   - (b) A householder's or her partner's. *Basis:* she is *met*. *Cost:* she is looked at before she is known, which is how a person becomes a case.
-   - (c) Two blocks on one scene, hers and a householder's. *Basis:* it is the house's own device. *Cost:* the second block has to carry a stranger's adjustment without making a point of it.
+6. **Whose eyes the first scene is seen through.** A chapter needs at least two viewpoints (`scripts/validate-content.js`), so the question is whose is first and whose is second.
+   - (a) **Recommended. Hers first, and her working partner's second.** *Basis:* inside her own head she is all words, so the reader meets a person before a silence, and the Book is only something she reaches for. She would not explain it, so it is seen in use first. The second head knows her and has nothing to adjust to, so it sees a colleague. *Cost:* the partner must be named for the scene, and the reader never sees how she looks to a stranger.
+   - (b) A householder who has not met her, first. *Basis:* she is *met*. *Cost:* she is looked at before she is known, which is how a person becomes a case.
+   - (c) Hers first, and a householder's second. *Basis:* it shows a stranger's ease. *Cost:* the second block has to carry a stranger's adjustment without making a point of it.
 
 ## 9. What this design does not settle
 
-Which thread or season carries the scene, beyond *not Season 22*. Her partner's name. Whether her trade holds a ticket or licence in the city, and who gives it. What Venice speaks. Which part of the city she lives in. How she came by the Book, who bound its cover, and how old the form is. Whether she has a page before or after the scene. No portrait is owed while she has no page.
+Which thread or season carries the scene, beyond *not Season 22*. Her partner's name. Whether her trade holds a ticket or licence in the city, and who gives it. What Venice speaks. Which part of the city she lives in. How she came by the Book, who bound its cover, and how old the form is. Whether she has a page before or after the scene, and whether a viewpoint block needs one first, which was not established here. No portrait is owed while she has no page.
 
 ## Figures and facts for Opus to check
 
