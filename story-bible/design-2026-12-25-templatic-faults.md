@@ -1,13 +1,15 @@
 # Design: what a Templatic fault is (25 December 2026)
 
-**Status. DESIGNED by Fable, 25 December 2026. OPEN: four numbered choices are his, in section 8.** Story bible only: no page under `src/` changes, and nothing here is canon until a page says it. The cosmology is not changed. One phrase that the pages use and never define is given a definition that the pages already support. Indexed in `open-questions.md`.
+**Status. Designed by Fable, 25 December 2026; the four numbered choices in section 8 RULED the same day, all as recommended, and landed on five pages in the same pull request.** What those pages say is canon; the rest of this design is not until a page says it. The cosmology is not changed. One phrase that the pages use and never define is given a definition that the pages already support. Indexed in `open-questions.md`.
 
 ## His words
+
+**RULED 25 December 2026** (`origin: accepted`), verbatim *"Templatic faults are recommended"*, then *"as recommended"*: all four choices as recommended. 1 (a), the flexure's own unevenness, given as the Survey's working reading and marked as unproved; 2 (a), *Templatic fault line* is kept and defined once; 3 (a), a short section on the dryadic trees page and one bullet in the Templatic glossary entry; 4 (a), the five place-phrases are reworded and *reach into* stays. The options not taken are in section 8.
 
 - **The question** (`origin: his`), 24 December 2026, verbatim: *"in what sense does the Templatic layer have faults? https://fianilchruinne.com/lore/the-forest-is-waiting/"*.
 - **The go-ahead** (`origin: accepted`), 25 December 2026, verbatim *"Yes, start it"*, to a short design put to him by the coordinating session. That short design is not in this repository and is not restated. It was relayed with one lead, marked as a lead to test and not as a ruling: that the fault may be in the ground's conditions, a line where one set of rules gives way to another, and not a crack in the layer.
 
-**Origin labels.** The four choices are `origin: recommendation` until he rules. Everything else is `origin: extension` of the pages quoted in section 1, and each new statement is marked *proposed*.
+**Origin labels.** The four choices are `origin: accepted`. Everything else is `origin: extension` of the pages quoted in section 1, and each new statement is marked *proposed*.
 
 ## 1. What the record says now
 
@@ -119,9 +121,9 @@ The narrower form is the definition in section 3. It was held against six things
 - **Not a place where the neighbour's rules have taken over.** At a Type II site they displace nothing.
 - **Not a hazard in itself, and not anyone's doing.** Nobody makes one and nobody can close one.
 
-## 7. What each page would change
+## 7. What each page changes
 
-For Opus to place and check once he has ruled. The sentences assume the recommended option of each choice. Nothing is written to a page now.
+Landed 25 December 2026, in the sentences below, placed and checked by Opus. The *before* lines are the pages as they stood that morning.
 
 **`src/lore/dryadic-trees.md`**
 
@@ -181,9 +183,9 @@ For Opus to place and check once he has ruled. The sentences assume the recommen
 
 **No change.** `s01e02c02.md` and `s01e03c02.md` keep every word, title and tag: they are voices, and *the Etheric fault line* is working speech. The `canon_facts` line of S01E02C02 is the chapter's own record in the practitioners' words and is left as it is. `src/lore/planets/tir-na-nog.md`, `mathematics-of-the-etheric-layer.md`, `concordant-membranes.md` and `five-layers.md` need nothing.
 
-## 8. The choices, his, OPEN
+## 8. The choices, RULED 25 December 2026
 
-Each is `origin: recommendation`.
+Each is `origin: accepted`: he took (a) in all four. The other options were offered and not taken. They are kept as they were put to him.
 
 1. **What makes a fault.**
    - (a) **Recommended. The flexure's own unevenness, given as the Survey's working reading and marked as unproved.** *Basis:* it uses only things on file: the crease, its fixed address, and local values that are *"loud near a boundary"*. It explains why groves are found only at boundary sites and why a fault keeps its place for eight hundred years. *Cost:* faults can then exist only inside boundary zones, so no later story can put a dryadic grove on quiet ground.
@@ -211,7 +213,15 @@ Each is `origin: recommendation`.
 - Whether the two older Union land-survey entries of S05E06C02 lie on faults.
 - Any Union Irish form. None is needed unless choice 3 (b) is taken.
 
-## For Opus to check before anything reaches a page
+## What Opus checked before the pages changed
+
+- **The sentence on `boundary-zones.md` and the glossary bullet both stand.** The Archive is open (the 20 September 2026 ruling in `CLAUDE.md`): no page is hidden until read, and a page may hold what the record's institutions know at the record's present. The Survey knows its own fault lines. `revealed_by` is information and never a gate, and `scripts/revelation-ledger.js` says that Archive text naming a later-revealed subject is not a fault. `boundary-zones.md` already links the dryadic trees page and names *The Grove at the Fault Line*. No `revealed_by` or `revised_by` value changes.
+- **No row in the canonical glossary and migration guide.** The rule in `CLAUDE.md` asks for one when a term is renamed or split. Choice 2 (a) keeps the term, so there is no legacy phrase to map.
+- **Kind of edit, under the canon rule.** The rewordings are clarifications. The new section, the glossary bullet and the boundary zones sentence are extensions. No published fact is removed.
+- **Anchor:** `#what-a-fault-line-is`. The two links are moved to it.
+
+The list as the design left it:
+
 
 - The line numbers above, read on `origin/main` on 25 December 2026; they move with any edit.
 - The anchor of the new section, and the two links moved to it (`check-internal-links.js` checks fragments).

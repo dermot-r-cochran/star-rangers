@@ -1,3 +1,0 @@
-### Added
-
-- **A design note on what a Templatic fault is, held for Dermot's choice** (`story-bible/design-2026-12-25-templatic-faults.md`, indexed in `story-bible/open-questions.md`, 2026-12-25, Fable). Story bible only: no page under `src/` changes and nothing is canon. `origin: his` for the question, his *"in what sense does the Templatic layer have faults?"* (24 December 2026); `origin: accepted` for the go-ahead, his *"Yes, start it"* (25 December). The design is `origin: extension`: four lore pages use *Templatic fault line* and none defines it. It proposes a definition, before-and-after sentences for each page, and four choices, each `origin: recommendation` and open.

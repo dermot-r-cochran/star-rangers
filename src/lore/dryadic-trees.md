@@ -5,7 +5,7 @@ revealed_by: s01e02c02
 category: "Flora"
 tags: [dryadic-trees, flora, etheric, boundary, anchor-points]
 description: "Dryadic trees are organisms whose root systems extend into the Templatic layer, making them permanent anchor points on which a fold of a nearby boundary can catch and be held still."
-plain: "Dryadic trees grow where Templatic fault lines meet the ground near boundary sites, and their roots reach into the Templatic layer as well as the soil. They are long-lived, with pale bark and leaves that move a fraction of a second behind the wind. Because they are permanent anchors, a fold of a nearby boundary can catch on their joined roots and be held still while the rest of the boundary moves. What is held there cannot be released by stabilising the boundary alone: the root coupling itself must be worked on. The 'Dryad' figures sometimes seen at these groves are neither the trees nor beings with bodies but projections, found only where the Harmonic Membrane runs close."
+plain: "Dryadic trees grow along Templatic fault lines: lines on the ground at boundary sites where the strength of the layer's effects changes sharply from one side to the other. Nothing is cracked there. Their roots reach into the Templatic layer as well as the soil. They are long-lived, with pale bark and leaves that move a fraction of a second behind the wind. Because they are permanent anchors, a fold of a nearby boundary can catch on their joined roots and be held still while the rest of the boundary moves. What is held there cannot be released by stabilising the boundary alone: the root coupling itself must be worked on. The 'Dryad' figures sometimes seen at these groves are neither the trees nor beings with bodies but projections, found only where the Harmonic Membrane runs close."
 known: specialist
 image: "dryadic-grove-by-day.jpg"
 image_alt: "Seven old trees with bone-white bark standing close together on a low mound at the edge of a reed marsh under a grey sky, a few yellow leaves left on their twigs, their roots spread over the ground, a still pool in front reflecting the trunks and a low ring of old mossy stonework curving round them."
@@ -20,7 +20,7 @@ At Marsh Causeway, the wind moves first and the leaves answer a heartbeat later.
 
 *Ten seconds from a fixed survey camera at the edge of the marsh: one breath of wind crosses the grove, through the reeds first and then, a moment behind it, through the leaves.*
 
-Dryadic trees are long-lived plant organisms found where Templatic fault lines intersect physical ground near boundary-proximate sites. Their anomalies are lawful. Over centuries, their roots adapt not only through soil but downward into the Templatic layer.
+Dryadic trees are long-lived plant organisms found where Templatic fault lines intersect physical ground near boundary-proximate sites. Their anomalies are lawful. Over centuries their roots adapt to two things: the soil, and the Templatic conditions that change across the fault.
 
 They were named after old tree-spirit folklore. The name stayed. The explanation changed. What people took for haunting is better understood as a piece of boundary held still at the roots, not an innate spirit inside the tree.
 
@@ -36,11 +36,23 @@ The consequence is the one [the Levril entry](/star-rangers/lore/levrils/) sets 
 
 Everything below concerns the tree.
 
+## What a Fault Line Is
+
+A Templatic fault is not a break in anything. Inside a boundary zone the layer's effects are not equally strong everywhere, and in places their strength changes sharply across a thin sheet of ordinary space. That sheet is a fault, and the line where it meets the ground is a fault line.
+
+The rule templates are the same on both sides. What differs is how strongly they apply.
+
+The word is the surveyors', borrowed from geology for ground that does not match across a line. The layer itself has no faults: it is a causal mode, and a mode has nothing in it to crack.
+
+The Survey reads a fault as the mark of the flexure's own unevenness: the crease that narrows the Interval does not narrow it evenly, and a fault lies where the narrowing changes most steeply. That is a reading. No instrument sees the crease, and no fault has been matched to one.
+
+Nothing flows along a fault and nothing crosses it. It does not move.
+
 ## Physical Characteristics
 
 Dryadic trees are identifiable by several consistent features:
 
-- **Bark coloration:** Typically pale — white, silver-grey, or bleached ochre — due to Templatic-layer mineral uptake interfering with the standard chromophore chemistry of the outer bark.
+- **Bark coloration:** Typically pale — white, silver-grey, or bleached ochre — because the tree's Templatic coupling alters its uptake of minerals, which interferes with the standard chromophore chemistry of the outer bark.
 - **Growth geometry:** Root systems and canopy structure follow the geometry of local Templatic fault lines rather than standard nutrient gradients. From above, a grove of dryadic trees traces the fault pattern precisely.
 - **Leaf phase-lag:** Leaves move slightly out of phase with local air currents. The lag is small, typically 0.1 to 0.4 seconds, but consistent and measurable. Wind affects the physical layer first. The Templatic coupling of the foliage produces a delayed resonance. This is a reliable field indicator.
 - **Longevity:** Specimens confirmed at over eight hundred years. Ring structure in felled samples shows Templatic-layer coupling strengthens with age, not weakening, which is the inverse of what standard nutrient-limitation models predict.
@@ -49,9 +61,9 @@ Dryadic trees are identifiable by several consistent features:
 
 Ordinary roots answer gravity, moisture, and soil chemistry. Dryadic roots do that as well, but trees growing directly over Templatic fault lines develop a second extension that does not track physical gradients.
 
-Survey Corps instruments read this extension as a coherence structure in the Templatic layer, an organized continuation of the tree's growth pattern below the physical band.
+Survey Corps instruments read this extension as a coherence structure: an organised continuation of the tree's growth pattern that soil, water and gravity do not account for.
 
-The mechanism is not fully solved. Current models treat it as the same lawful growth process expressed into Templatic substrate. The tree is not choosing mystically. It is following the gradients available to it.
+The mechanism is not fully solved. Current models treat it as the same lawful growth process answering a second gradient: the change in Templatic conditions across the fault. The tree is not choosing mystically. It is following the gradients available to it.
 
 The practical consequence is clear: a mature dryadic tree is a stable, Material-anchored structure that also reaches into the Templatic layer. That makes it unlike transient boundary openings, overlap windows, or fold-proximate instabilities.
 
@@ -68,7 +80,7 @@ This changes the operational profile considerably:
 - An ordinary boundary disturbance can be addressed by stabilising the boundary event.
 - A static component held at a grove cannot be released by boundary stabilisation alone. The anchor point must be found and the root coupling worked on, which requires constraint-literate intervention at the root-extension level, not simply boundary management.
 
-The arrangement does no harm to the tree. Groves holding a static component show accelerated growth, denser foliage and deeper root systems, as though the held fold supplied a steady Templatic pressure to the trees' lower-layer extension. The trees have no agency in the arrangement.
+The arrangement does no harm to the tree. Groves holding a static component show accelerated growth, denser foliage and deeper root systems, as though the held fold supplied a steady Templatic coupling to the trees' second extension. The trees have no agency in the arrangement.
 
 Older filings read a held fold as something using the grove, an entity anchored to it. The Survey Archive has withdrawn that classification. What was measured stands; what it was attributed to does not.
 
