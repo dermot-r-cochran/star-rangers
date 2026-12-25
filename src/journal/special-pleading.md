@@ -65,3 +65,5 @@ appear to have built an entire fictional Archive that agrees with me.
 The repository's own description has carried the creed from the start: *the
 stars call us forward with hope; to protect what is good and to see what is
 true.* The rest of the setting is just the working-out.
+
+*Added 25 December 2026: [When a Plan Is a Spell](/star-rangers/journal/when-a-plan-is-a-spell/) takes the question of prayer further.*
