@@ -243,6 +243,19 @@ reading*.
 
 ---
 
+## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); not placed
+
+**RULED 25 December 2026** (`origin: accepted`), verbatim *"Flavia scene approved"*, after he was sent a reading copy. The scene stands as drafted, with the names **Nives Ghezzo**, her working partner, a woman, and **Orsola**, the householder. No alternatives were put to him. Of the two robots he said the same day, verbatim (`origin: his`): *"In Flavia scene I like the quiet mention of helper robots without overstating them"* and *"It acts as a tiny hint that this is the future"*. They stay exactly as they are.
+
+His go-ahead, 25 December 2026 (`origin: accepted`), verbatim *"Yes, start it"*, to a design job and then this scene, as relayed by the coordinating session. Story bible only. Nothing is written to `src/`, nothing is canon, and the scene is not placed in any season or thread. It is not for Season 22. What it adds beyond the six rulings of the design below was drafted as `origin: extension`.
+
+**What it holds.** One scene in two viewpoint blocks, hers first and her working partner's second, on an ordinary working day in 2826 UCSD: a stair door mended three times, a fault she decides on before the householder has finished the sentence, the wrong fault mended well, and the whole sentence let be said. The Book is used once, at a table, and is not explained. Then notes listing every reading and invention.
+
+**Open, and his:**
+
+1. **Where it is published:** which thread or season carries it. Nothing goes to `src/` until he says.
+2. **Still unsettled, and left untouched by the scene:** a trade ticket; what Venice speaks; where she lives; how she came by the Book; the boat, which is not in the scene; and whether a viewpoint block needs a character page first, which must be checked against `scripts/validate-content.js` before placing.
+
 ## What a Templatic fault is — `design-2026-12-25-templatic-faults.md`, 25 December 2026 — DESIGNED by Fable on his *"Yes, start it"*; RULED the same day, all four as recommended (*"as recommended"*)
 
 **RULED 25 December 2026** (`origin: accepted`), verbatim *"Templatic faults are recommended"*, then *"as recommended"*: all four choices as recommended. 1 (a), the flexure's own unevenness, given as the Survey's working reading and marked as unproved; 2 (a), *Templatic fault line* is kept and defined once; 3 (a), a short section on the dryadic trees page and one bullet in the Templatic glossary entry; 4 (a), the five place-phrases are reworded and *reach into* stays. Landed the same day on `dryadic-trees.md`, `the-forest-is-waiting.md`, `stone-fire-and-ice.md`, `boundary-zones.md` and the glossary's `etheric.md`.
