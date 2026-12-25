@@ -12,7 +12,7 @@ known_note: "Known only by report, through a boundary analyst's account of what 
 era: recent
 ---
 
-The [scope ladder](/star-rangers/lore/the-scope-of-physical-law/) puts fold transit one tier higher than most travellers ever think about. A fold is a fact about the [Common Manifold](/star-rangers/lore/post-eleven-dimensional-manifold/), and the manifold is a [Formwright's formtype](/star-rangers/glossary/formcluster/). So folding is a **formcluster-scoped privilege**, held because our Formwright's template includes it. Wholecloth is the formcluster the record holds on report in which it does not.
+The [scope ladder](/star-rangers/lore/the-scope-of-physical-law/) puts fold transit one tier higher than most travellers ever think about. A fold is a fact about the [Common Manifold](/star-rangers/lore/post-eleven-dimensional-manifold/), and the manifold is a [Formwright's formtype](/star-rangers/glossary/formtype/). So folding is a **formcluster-scoped privilege**, held because our Formwright's template includes it. Wholecloth is the formcluster the record holds on report in which it does not.
 
 ## The Weave
 
