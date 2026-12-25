@@ -243,6 +243,27 @@ reading*.
 
 ---
 
+## What a Templatic fault is — `design-2026-12-25-templatic-faults.md`, 25 December 2026 — DESIGNED by Fable on his *"Yes, start it"*; OPEN: four choices are his
+
+His question, 24 December 2026, verbatim (`origin: his`): *"in what sense does the Templatic layer have faults? https://fianilchruinne.com/lore/the-forest-is-waiting/"*. The go-ahead is his (`origin: accepted`), 25 December 2026, verbatim *"Yes, start it"*, to a short design put to him by the coordinating session, which is not in this repository. Story bible only. Nothing is written to `src/`, and the cosmology does not change.
+
+**Found in the record.** Four lore pages use *Templatic fault line* in the Archive's voice and none defines it: `dryadic-trees.md`, `rivers-old-lakes-young.md`, `stone-fire-and-ice.md` and `the-forest-is-waiting.md`. Two chapters use it as working speech (S01E02C02, S01E03C02) and keep every word. The dryadic trees page also has five place-words for the layer that go past the idiom the glossary allows: *downward into*, *mineral uptake*, *below the physical band*, *substrate* and *lower-layer*.
+
+**The answer the design gives** (proposed, `origin: extension`). The layer has no faults. A Templatic fault line is a line on the ground, inside a boundary zone, where the strength of the layer's effects changes sharply from one side to the other, and nothing there is cracked. Exactly: a fault is a thin sheet of ordinary space across which the local values of the Templatic extension terms change steeply, and the fault line is where the sheet meets the ground. The templates are the same on both sides. It does not move, nothing flows along it and nothing crosses it. It is built from what the pages already hold: local values that are *"loud near a boundary"*, and a flexure that *"keeps its address"*.
+
+**The lead that came with the brief was tested and narrowed.** *A line where one set of rules gives way to another* describes the edge between two Concordant Zones, which no one can reach. What changes across a fault is how strongly the same rules apply.
+
+**The choices** (each `origin: recommendation`; set out in the design with basis and cost):
+
+1. **What makes a fault.** (a) The flexure's own unevenness, given as the Survey's working reading and marked as unproved. (b) The page defines a fault and gives no cause. (c) A fault belongs to this universe alone, with no neighbour needed. **Recommended: (a).** Basis: it uses only the crease, its fixed address and the local values already on file, and it explains why groves stand only at boundary sites and why a fault keeps its place for centuries. Cost: no later story can put a dryadic grove on quiet ground.
+2. **The Archive's word for it.** (a) Keep *Templatic fault line*, defined once. (b) A new Archive word, *Templatic seam*, with *fault line* left to practitioners. (c) *Templatic gradient line*. **Recommended: (a).** Basis: `stone-fire-and-ice.md` already files *fault line* as a word with two registers, geology's plane and trace fit the definition, and the chapter title stays true. Cost: *fault* goes on suggesting a break, so the definition must deny one.
+3. **Where the definition lives.** (a) A short section on the dryadic trees page, with one bullet in the Templatic glossary entry. (b) A new glossary entry. (c) A section on the boundary zones page. **Recommended: (a).** Basis: the links on *Templatic fault lines* already land there, and the page is revealed by the chapter that first shows a fault line. Cost: a feature of boundary zones is defined on a page about trees.
+4. **How far the dryadic trees page's place-words are reworded.** (a) The five that say more than the idiom does; *reach into* stays. (b) Every one, the title included. (c) None, with one sentence sending the reader to the glossary. **Recommended: (a).** Basis: the glossary and `ensemble-multiverse.md` allow *reach into* by name and allow none of the five. Cost: the page keeps one spatial idiom in the Archive's voice.
+
+**Owed after he rules, and Opus's:** the page edits, which the design gives as before-and-after sentences; the anchor and two moved links; the revelation-ledger check for one sentence proposed on `boundary-zones.md`.
+
+**Left open by the design, and not put to him now:** whether a grove changes its fault; any width or size of step; whether a zone's own edge is a fault; in what frame a flexure's address is fixed.
+
 ## The first owner of the Answering Book — `design-2026-12-25-answering-book-owner.md`, 25 December 2026 — DESIGNED by Fable on his *"All as recommended"* to *"Design only, now"*; RULED the same day, all six as recommended (*"All as recommended"*)
 
 **RULED 25 December 2026** (`origin: accepted`), verbatim *"All as recommended"*, to *"Shall I record all six Answering Book choices as recommended and merge the design?"*: 1 (a), Venice; 2 (a), domestic repair, strongest in doors, shutters, stairs and frames; 3 (a), Flavia Zennaro; 4 (a), her slate, her hands and face, and the trade's working hand signals, which are not a language; 5 (a), she hears, shown and never stated; 6 (a), her eyes first and her working partner's second. He was shown the six choices with their options, and in summary her age, her years in the trade, her temperament, her want of an apprentice, her haste, the Book shut in her bag, and that no reason is given for her not speaking. The other particulars stay `origin: extension`, his to amend.
