@@ -184,7 +184,7 @@ A [Cerebraun](/star-rangers/lore/cerebraun/) presents one executive voice to the
 | Triumvirate | *the three voices the whole is answerable through* |
 | Field Triumvirate | *three voices, convened* |
 
-Hegemony diplomats describe the Corps' doctrine that [an order has to stop](/star-rangers/lore/star-rangers-command-hierarchy/) short of the method as the least natural thing in the ladder: a voice for *what* that may not reach the *how*, and a Chief whose voice on method an Archwarden may not overrule. The rendering does not argue with the doctrine. It had to name it, and in naming it made plain how far it is from the Hegemony's own arrangement. Whether any Cerebraun has served in the Corps the record does not say. The rendering is the Hegemony's, for dealing with Rangers, not for being one.
+Hegemony diplomats describe the Corps' doctrine that [an order has to stop](/star-rangers/lore/star-rangers-command-hierarchy/) short of the method as the least natural thing in the ladder: a voice for *what* that may not reach the *how*, and a Chief whose voice on method an Archwarden may not overrule. The rendering does not argue with the doctrine. It had to name it, and in naming it made plain how far it is from the Hegemony's own arrangement. The first Cerebraun the record names in the Corps is [High Captain Hevoran](/star-rangers/characters/hevoran/), who goes by the filed style. Whether others serve, the record does not say. The rendering is the Hegemony's, for dealing with Rangers, not for being one.
 
 ### Ollune — what an officer holds up
 
