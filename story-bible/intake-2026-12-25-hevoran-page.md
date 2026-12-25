@@ -63,7 +63,7 @@ Each line names what it extends.
 16. **The ladder page's sentence, and no `revised_by`.** The intake of 20 December says the page *"revises the sentence through `revised_by`"*. The field takes published chapter ids only (`lib/content-schema.js`), and `scripts/revelation-ledger.js --check` fails on any other value. No chapter has met Hevoran, so there is no chapter to name, and naming one that does not show them would be false. The sentence is revised in the body, and the field is owed: the first chapter to meet them adds its id to `revised_by` on that page.
 17. **The command-hierarchy sentence** (item 4 under *What changed*). Not asked for by the design. Without it the page would leave a published line false.
 18. **A fourth annotation in `species-design.md`.** The design lists three stale places. The line *"Named Rangers on record. None."* in the same section is a fourth, and is annotated with them.
-19. **The provenance entry was written by hand**, so that the picture file stays byte for byte as he kept it. The credit and licence line in the file is owed (`images.md` § 138).
+19. **The provenance entry was written by hand**, so that the picture file stays byte for byte as he kept it. The credit and licence line was then added on Opus the same day with `tag-provenance.js`, which changes the metadata and no pixel.
 
 ## Fit, as checked on 25 December 2026
 
@@ -78,4 +78,4 @@ Item 2 is annotated here. The others are left as they are. Item 1, the sentence 
 
 ## Still open
 
-The first thread and chapter to meet them, and with it `revised_by` on the ladder page. Their chief of staff. The instrument's voice (`character-voices.md`). A sheet for the *Sea Room* before any picture of it (`starship-design.md`). Their age and service, which are the Medical Corps' to set. Whether they hold a seat on the Triumvirate. The credit line in the portrait file. The dated log entry in `image-prompts.md` (22 December 2026) still says there is no character page, and is left as a record of that day.
+The first thread and chapter to meet them, and with it `revised_by` on the ladder page. Their chief of staff. The instrument's voice (`character-voices.md`). A sheet for the *Sea Room* before any picture of it (`starship-design.md`). Their age and service, which are the Medical Corps' to set. Whether they hold a seat on the Triumvirate. The dated log entry in `image-prompts.md` (22 December 2026) still says there is no character page, and is left as a record of that day.
