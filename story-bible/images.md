@@ -11148,6 +11148,7 @@ written to a page):
 | Two Copies, Forty Seconds Apart | `journal/two-copies-forty-seconds-apart.jpg` | *Grazing at a Tranquil Lake*, Amboseli, 2025 | two in matching poses, not quite the same |
 | What the Refusals Cost | `journal/what-the-refusals-cost.jpg` | *Elephant Family at Dusk*, Maasai Mara, 2025 | what walks away |
 | What Would Count Against It | `journal/what-would-count-against-it.jpg` | *Serval in the Long Grass*, Maasai Mara, 2025 | ears raised for the evidence |
+| When a Plan Is a Spell | `journal/when-a-plan-is-a-spell.jpg` | *Sunset at Sea*, Baltic Sea, 2025 | a quiet evening, with the lifeboat hanging ready (added with the entry, 25 December 2026) |
 | Where the Compression Was Trained | `journal/where-the-compression-was-trained.jpg` | *Prowling*, Nairobi National Park, 2025 | trained instinct, the gaze fixed |
 | Where the Record Lives | `journal/where-the-record-lives.jpg` | *Silk Fall*, Wicklow, 2026 | a plain photograph, which is the essay's point |
 | Who Thought of It | `journal/who-thought-of-it.jpg` | *Giraffe Above the Bush Line*, Maasai Mara, 2025 | the head above the thicket, looking back |
