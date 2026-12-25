@@ -270,7 +270,7 @@ Already ruled, 24 December 2026 (`origin: accepted`, `design-2026-12-24-smart-bo
 
 His words, 24 December 2026, verbatim (`origin: his`): *"This leadership principle varies slightly across different kinds of people"*, and, asked what he meant by kinds, *"Yes, the peoples"*. The design is `origin: extension` of the paragraph on leading in `src/lore/civilisation-comparison.md`, *Quieter Politics*, whose last sentence says the weights vary *"a little from one people to another"*. Story bible only. Nothing is written to `src/`. Reviewed on Opus the same day.
 
-**RULED 25 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: 1 (a), the whole set; 2 (b), one short passage on `civilisation-comparison.md` with the five weights the ladder page already shows; 3 (a), the Cerebraun line kept; 4 (a), the published paragraph is the human case, one among the cases. **Owed (Opus):** the passage under 2 (b), in its own pull request.
+**RULED 25 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: 1 (a), the whole set; 2 (b), one short passage on `civilisation-comparison.md` with the five weights the ladder page already shows; 3 (a), the Cerebraun line kept; 4 (a), the published paragraph is the human case, one among the cases. The passage under 2 (b) was written on Opus the same day, after the paragraph on leading in *Quieter Politics*. Nothing owed.
 
 **What it holds.** One line for each people on whom they follow and why, each with the page it rests on. Thirteen lines are proposed: Krenyi, Chthonari, Ilveth, Ovruhn, Veyr Basaltborn, Pelagene Littoral, Prismeri, Ollune, Verdani, Cerebraun, Meridian sapients, Mnemari and Solstavi. Three restate a page: humans, the Told (no leader on record) and the Convened (nobody leads). No line is proposed for the Serephine Dunekin, the Spiralites, the Doreth, the Ossiri, the Barsuni, the Clivari, the Tessellate or the Comitari, each with its reason.
 
@@ -386,6 +386,46 @@ He ruled on 24 December 2026, verbatim *"Yes (b) as recommended"* (`origin: acce
 ***Archetypal* was tested and is not recommended.** Archetypes are the Archewrights' work, so it has the fault he found in *Formative*, one tier down. Outside the record the word means shapes that recur across cultures, which is the observable of Layer 2.
 
 **Owed after he picks, and Opus's:** the canonical glossary row, the list of uses by voice, the sweep, and a fluent check of the Irish form.
+
+## The Mnemari body, checked for clumsiness: three small choices — `species-design.md` (*Mnemari — a body from Ilenne*, *Clumsy, or only strange: three checks of the body*), 24 December 2026 — REVIEWED by Fable at his *"Yes, add the Mnemari review"* (23 December 2026); the figures were checked on Opus the same day and hold; RULED 25 December 2026 (*"All as recommended"*): (A) on all three
+
+**RULED 25 December 2026, *"All as recommended"*** (`origin: accepted`; the alternatives he was offered are the ones listed below). (1) It stands with its feet let out and walks with them drawn in. (2) To work at the ground it folds its legs until the slung body hangs a forearm above it. (3) About 600 kg, with the two portraits' wider slung body standing as a named flaw. All three are written into points 1 and 5 of the design. No published page, portrait or prompt changes, and nothing is left open here. What follows is the entry as it stood when the choices were put.
+
+He asked which non-human peoples look *"unrealistically clumsy or awkward rather than simply odd, weird or different"* (`origin: his`), and on 23 December 2026 said *"Yes, add the Mnemari review"* (`origin: accepted`), both as the working folder's `TODO.md` records them; what else he was offered that day is not in this repository and is not restated. The three questions are Opus's reading and not his ruling. The answers are worked inside his settled choices (`origin: extension`): the tripod (*"A"*), the head on a long neck (*"H2"*), the slung body (*"Merge the two kinds please"*), the jointed neck carried folded (*"Head pick A"*), and the hub and slung body in every frame. Story bible only. Nothing is written to `src/`, no prompt is written, and no picture or model is made. A people's designed body is his (`CLAUDE.md`, *Never without Dermot*), so nothing here is settled by recommendation.
+
+**What the review found.** The body is strange and it is not clumsy. No settled choice fails.
+
+- **Balance: holds.** The body tips only when it leans about 26 degrees, and the neck at full reach uses less than half of the margin.
+- **The reach of the working limbs: holds, but is not stated.** At full height the limbs stop 0.15 to 0.5 m short of the ground, where the design puts their work. The legs' joints can lower the slung body to it, and no text says so.
+- **The walk: holds, but is not stated.** With one foot lifted, two feet make a line and not a triangle, and the design does not say what holds the body up. It can walk in two ways: slowly, with the legs carrying the hub over the two feet that stay down, or at a walking pace, with the feet drawn in and the slung body swinging. A stride at the standing spread would lurch.
+- **One figure fails: the mass.** *"some 200 kg"* does not fit *"thick"* legs under a hub at 2.2 m. The filed frames draw roughly 600 to 1,000 kg. No published sentence gives a mass.
+
+**The choices** (set out in full in the section, with the figures):
+
+1. **How a Mnemari walks.**
+   - **(A) State it.** It stands with its feet let out and walks with them drawn in. Before a foot lifts, the weight is carried over the two that stay down: step by step on bad ground and in a room, by the legs moving the hub across, and on open ground as one slow small circle of the slung body beneath the hub.
+   - **(B) The careful walk only,** step by step, at under 1 km/h.
+   - **(0) Keep it as it is.** The design stays silent.
+
+   **Recommended: (A).** Basis: it is the only answer that keeps *"one at a time, two always down"* and still lets the body cover ground, and S01E00C08 already has Ulessa gather her legs to move and let them out to stand. It is arithmetic only: no picture has tested a walking Mnemari. Its cost: no published sentence, no portrait and no shared frame; it binds later prose, prompts and clips. (B) is slow for an animal that `planets/ilenne.md` has living by walking between scattered water. (0) leaves the first walking picture or scene nothing to follow.
+2. **How the working limbs reach the ground.**
+   - **(A) State it.** To work at the ground it folds the legs' joints until the slung body hangs a forearm above it, and the head can come back beneath the body to see the work.
+   - **(0) Keep it as it is.**
+
+   **Recommended: (A).** Basis: it says what the jointed legs already allow, and the limbs stay *short*, as both alt texts say. Its cost: nothing published and no frame.
+3. **The mass.**
+   - **(A) The figure follows the frames, as far as a doorway allows.** Point 1's *"some 200 kg"* becomes about 600 kg, the build of the terrace frame, which a doorway built for a human still admits.
+   - **(B) The frames follow the figure.** 200 kg stands, and `ulessa.jpg`, `osune.jpg` and `chapters/s01e00c08.jpg` are re-made at a slighter build, with their alt texts on five pages.
+   - **(C) The figure follows the portraits.** About 1,000 kg, with a slung body a metre and more across, which does not pass such a doorway.
+   - **(0) Keep both as they are.**
+
+   **Recommended: (A).** Basis: it is the build of a frame he has already filed, the number was never checked against the frames, and it is the heaviest drawn build that meets the section's own derived line, a body *"of a size rooms and doors built for others admit"*. Its cost: one proposed figure in the story bible, and the two portraits' wider slung body standing as a named flaw of the pictures. The prompts of record keep *"about the mass of a pony"*, since they are the text that made the filed frames. (B) re-makes three frames and moves the build toward the thin-legged trap.
+
+**Not put as choices, and named in the section:** where only a picture is at fault (the neck drawn thicker than the legs; the frames disagreeing with each other on the size of the slung body and the length of the working limbs), and what was weighed and not offered (a fourth point of support, longer working limbs, a leg swung through the middle, two feet off the ground, a smaller animal, a narrower stance).
+
+**Noted, not a decision.** `civilian-dress.md`, *Mnemari, for contrast*, still describes the superseded body of 19 October 2026, *a level-backed six-limbed walker*. It is a stale story-bible line, and correcting it is mechanical work. **Corrected 25 December 2026,** in the same change as the ruling.
+
+**Owed, and not decisions (done 25 December 2026).** On his answers, the sentences written into points 1 and 5 in place, with a note quoting him, and the figure in point 1 changed. Nothing is re-made on the recommended answers.
 
 ## The Ilveth body: which outline — `species-design.md` (*Ilveth — the outline of the body, as options*), 24 December 2026 — DESIGNED by Fable at his *"Yes - option 1 as recommended"* (23 December 2026); RULED 24 December 2026, *"All as recommended"*: A, the arch; one clause in `ilveth.md` left open
 
@@ -6612,7 +6652,7 @@ night on Opus, in one PR:
   one answer to that world and gives no mechanism for either.
 - `species-design.md`, *Mnemari — a body from Ilenne*, re-made 20 October
   2026 at Dermot's direction (*"reconsider the whole body design"*, then
-  *"A"*, *"H2"* and *"Merge the two kinds please"*): Endoskelia, about 200 kg;
+  *"A"*, *"H2"* and *"Merge the two kinds please"*): Endoskelia, about 200 kg (about 600 kg since his ruling of 25 December 2026);
   three tall arched legs meeting at a hub above head height, the body slung
   beneath on a column, a long neck carrying a small-eyed head forward to
   table height; three working limbs curled beneath; hearing membranes on the
