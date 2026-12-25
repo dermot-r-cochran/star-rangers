@@ -243,15 +243,17 @@ reading*.
 
 ---
 
-## How each people leads — `design-2026-12-25-how-peoples-lead.md`, 25 December 2026 — DESIGNED by Fable at his *"This leadership principle varies slightly across different kinds of people"*; OPEN, four choices, nothing ruled
+## How each people leads — `design-2026-12-25-how-peoples-lead.md`, 25 December 2026 — DESIGNED by Fable at his *"This leadership principle varies slightly across different kinds of people"*; RULED the same day, all four as recommended (*"All as recommended"*)
 
-His words, 24 December 2026, verbatim (`origin: his`): *"This leadership principle varies slightly across different kinds of people"*, and, asked what he meant by kinds, *"Yes, the peoples"*. The design is `origin: extension` of the paragraph on leading in `src/lore/civilisation-comparison.md`, *Quieter Politics*, whose last sentence says the weights vary *"a little from one people to another"*. Story bible only. Nothing is written to `src/`. Not yet reviewed on Opus.
+His words, 24 December 2026, verbatim (`origin: his`): *"This leadership principle varies slightly across different kinds of people"*, and, asked what he meant by kinds, *"Yes, the peoples"*. The design is `origin: extension` of the paragraph on leading in `src/lore/civilisation-comparison.md`, *Quieter Politics*, whose last sentence says the weights vary *"a little from one people to another"*. Story bible only. Nothing is written to `src/`. Reviewed on Opus the same day.
+
+**RULED 25 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: 1 (a), the whole set; 2 (b), one short passage on `civilisation-comparison.md` with the five weights the ladder page already shows; 3 (a), the Cerebraun line kept; 4 (a), the published paragraph is the human case, one among the cases. **Owed (Opus):** the passage under 2 (b), in its own pull request.
 
 **What it holds.** One line for each people on whom they follow and why, each with the page it rests on. Thirteen lines are proposed: Krenyi, Chthonari, Ilveth, Ovruhn, Veyr Basaltborn, Pelagene Littoral, Prismeri, Ollune, Verdani, Cerebraun, Meridian sapients, Mnemari and Solstavi. Three restate a page: humans, the Told (no leader on record) and the Convened (nobody leads). No line is proposed for the Serephine Dunekin, the Spiralites, the Doreth, the Ossiri, the Barsuni, the Clivari, the Tessellate or the Comitari, each with its reason.
 
 **The method.** A line is a different weight on the same few qualities, or the sense by which a leader is noticed. It needs a rendering of the ladder, a published custom or an own-voice account behind it, never a body alone, under the ruling of 14 October 2026 (`mind-design.md`, *How a people holds standing*, choice 1). It gives no people a government, an office or a spokesperson, and it ranks nobody.
 
-**The choices** (each `origin: recommendation`; set out in the design with basis and cost):
+**The choices, as they were put** (set out in the design with basis and cost):
 
 1. **The per-people lines, as a set.** (a) Take the set as written. (b) Take only the lines that rest on the Archive's own pages; Veyr, Pelagene and Meridian wait. (c) Take none. **Recommended: (a).** Least sure: Pelagene, Verdani and Cerebraun.
 2. **Whether and where it is published.** (a) Story bible only, until a chapter shows it. (b) One short passage on `civilisation-comparison.md` giving only the five weights *The Ladder in Other Tongues* already shows (Krenyi, Ilveth, Ovruhn, Chthonari, Ollune), the rest staying in the story bible. (c) A line on each people's page. **Recommended: (b).** Basis: the passage would assert nothing the ladder page does not. Cost: one edit to a published page, Opus's to draft.

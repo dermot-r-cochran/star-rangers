@@ -1,12 +1,12 @@
 # Design: how each people leads (25 December 2026)
 
-**Status. PROPOSED by Fable, 25 December 2026. Nothing here is ruled.** Story bible only: no page under `src/` changes, and no scene, image, image prompt, name or new word is made. Nothing is canon until a page or a chapter shows it. Reviewed on Opus the same day: the ladder page, the Verdani line and the Cerebraun page were read against their rows, with one point added under choice 3. Chapters are still unread. Indexed in `open-questions.md`.
+**Status. DESIGNED by Fable and RULED by Dermot, both on 25 December 2026: 1 (a), 2 (b), 3 (a), 4 (a)**, verbatim *"All as recommended"* (`origin: accepted`), to a list that put the four choices with their options and recommendations. The options not taken stay below as the record of what was offered. Story bible only: no page under `src/` changes, and no scene, image, image prompt, name or new word is made. Nothing is canon until a page or a chapter shows it. Reviewed on Opus the same day: the ladder page, the Verdani line and the Cerebraun page were read against their rows, with one point added under choice 3. Chapters are still unread. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
 
 Dermot, 24 December 2026, verbatim, as relayed by the coordinating session: *"This leadership principle varies slightly across different kinds of people"*, and, asked what he meant by kinds, *"Yes, the peoples"*.
 
-**Origin labels.** Each numbered choice, and each line marked *proposed*, is `origin: recommendation` until he rules. A line marked *derived* restates its page and adds nothing. Every *From* note is `origin: extension`, and names the page it extends. Paths are under `src/` unless they begin `story-bible/`.
+**Origin labels.** Each numbered choice, and each line marked *proposed*, was `origin: recommendation` until he ruled, and is `origin: accepted` since. A line marked *derived* restates its page and adds nothing. Every *From* note is `origin: extension`, and names the page it extends. Paths are under `src/` unless they begin `story-bible/`.
 
 ## What is published
 
@@ -73,7 +73,7 @@ Dermot, 24 December 2026, verbatim, as relayed by the coordinating session: *"Th
 3. **Leading and office stay apart, as the Corps keeps them.** Where a page holds an office or a council, the line here says whom people follow and changes nothing about who holds what. The Ovruhn rendering heard *"two ladders where the tabs show one"*.
 4. **In the Corps nothing changes.** The order is leadership, expertise, rank, and *"the tab is right"*.
 
-## Choices that are his
+## Choices that are his — RULED 25 December 2026: 1 (a), 2 (b), 3 (a), 4 (a)
 
 1. **The per-people lines, as a set.**
    - (a) **Recommended. Take the set as written.** *Basis:* each line cites a rendering, a custom or an own-voice account, never a body alone. *Least sure:* Pelagene, Verdani and Cerebraun. *Cost:* the Veyr and Pelagene lines each lean on one Codex author.
