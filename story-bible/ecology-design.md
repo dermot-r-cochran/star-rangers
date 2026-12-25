@@ -2912,7 +2912,7 @@ Each is `origin: extension`, his to overrule.
 - **Lilias Holloway: type 2 diabetes and a long tiredness, for a later
   story** (Dermot, 22 December 2026, verbatim *"Type 2 and chronic
   fatigue"*, *"For the story"*, *"One character"* and then *"Record
-  Lilias"*; `origin: accepted`). The condition is his. That it belongs on the
+  Lilias"*; `origin: accepted`). The idea is his. That it belongs on the
   shelf, and that the one character is Anna's mother, the keeper of the
   Ambrey, 71 in 2826, were put to him and accepted. Not taken: Enoch
   Garrowby, Mercy Tarrant, Edith Rudge. **The condition is never named on a
