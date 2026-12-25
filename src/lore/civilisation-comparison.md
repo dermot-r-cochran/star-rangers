@@ -214,6 +214,8 @@ A made mind measures opinion and decides nothing by it. It holds no political vo
 
 Leading, too, is mostly done without power over anyone. In a workshop, a choir, a settlement or a school, people follow somebody because she is worth following: she sees what could be done, says it so that others can see it as well, and is usually already doing her share. She holds them by influence and by what she inspires, and they may stop whenever they like. The [Star Rangers](/star-rangers/lore/star-rangers-command-hierarchy/#where-authority-comes-from) put rank last for the same reason. That is so in most situations and not in all. A fire, a failing seal and a court each need somebody with the authority to decide, and that person answers for it afterwards. Nor is influence harmless because it is gentle. A person can be inspiring and wrong. So people look at two things before they follow anyone far: whether she listens, and what she does when she has made a mistake. How much each of these counts varies a little from one people to another, and from one kind of community to the next.
 
+That is the human way of it, and it is one among many. What some other peoples look for can be read in how they [render the Star Rangers' ranks](/star-rangers/lore/the-ladder-in-other-tongues/). The Krenyi name an officer by the work being done now, and a rank once held carries nothing forward. The Ilveth name the higher ranks as those who spend heat on others, so that to lead is a cost. The Ovruhn look for one whom others can check their own part against, the Chthonari for one whom others can brace against, and the Ollune for one who holds others up. Each gives its weight to a different thing, and none of them is the measure of the rest.
+
 ---
 
 ## Four Polities by Extent
