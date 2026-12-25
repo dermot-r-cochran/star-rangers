@@ -27,6 +27,8 @@ The distinction matters because it puts planning and freedom in different places
 
 ## Load-bearing walls
 
+*Note, 25 December 2026: this rule is stricter than my practice so far. While the work is in development and has few readers, a published chapter may still be rewritten, as the causeway chapters were on 10 December. Once it has readers, I will hold to the rule as written.*
+
 The second answer is a rule about change. Everything published in the seasons is canon, which means it is true in the world and binds everything written afterward. A story that grows without end has to be able to add to itself without knocking down what already stands. So a published canon page may be edited in exactly three ways: by *extension*, which adds without altering what stood; by *clarification*, which says better what was already true; or by resolving a *genuine dilemma*, meaning commitments that cannot all stand together. Anything else is new material, or it is nothing. On the day that rule was made, a direction that would have reopened a settled page was dropped, because nothing forced the change.
 
 Disagreement does not need a wall knocked through either. The [Codex](/star-rangers/codex/) holds documents written by named sources inside the world, each valid for its author and binding on nothing, so a contradiction is filed under somebody's name rather than smoothed out of the Lore. And the [reading tiers](/star-rangers/tiers/) nest: each carries everything below it and adds its own, and nothing read on a lower tier is withdrawn or contradicted on a higher one. A story with no last page grows outward and upward. It does not grow by revising what a reader has already been told.
