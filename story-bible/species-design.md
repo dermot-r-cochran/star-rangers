@@ -4646,8 +4646,7 @@ disagreement between a rendering and a tab, the tab is right"* (same page).
   High Captain Hevoran, the first Cerebraun the record names in the Corps and
   not asserted to be the only one (`design-2026-12-22-cerebraun-high-captain.md`).
   The ladder page's sentence quoted in the line above is revised to say so.
-  This and the three annotations below stand only if that page's pull request
-  is merged.
+  The page was published the same day at his *"Publish it"*.
 - **Uniform equivalent and rank.** DERIVED: the skin is the second channel, so
   a covering would silence half of what a Cerebraun says (`civilian-dress.md`,
   Cerebraun). PROPOSED, only if a page ever needs a Cerebraun Ranger: one seated

@@ -1,8 +1,8 @@
 # Intake: High Captain Hevoran's character page (25 December 2026)
 
-**Status.** Drafted by Fable on 25 December 2026. The page, its portrait and the lines below are in one pull request, **held open for one decision of his**: publish the page now, or keep it until a chapter needs them. Nothing here is canon until that pull request is merged. If it is closed unmerged, every change listed under *What changed* goes with it.
+**Status.** Drafted by Fable on 25 December 2026. The page, its portrait and the lines below are in one pull request, which was held for one decision of his. **RULED by Dermot the same day, (a), publish now**, verbatim *"Publish it"* (`origin: accepted`), after he was shown the full page and the portrait. The points listed below as chosen are still chosen and not ruled, his to amend.
 
-## The decision put to him (`origin: recommendation`)
+## The decision put to him — RULED 25 December 2026: (a), *"Publish it"*
 
 - **(a) Recommended: publish the page now.** Basis: his direction of 15 December 2026, verbatim *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"* (`intake-2026-12-15-new-material.md`), and the fact that every choice the page rests on is already ruled (below).
 - (b) Keep the page until a chapter needs them. `images.md` § 138 says the frame *"is filed when a chapter or he asks for the page"*, and the intake of 20 December says the ladder page's sentence is answered *"by a page, when a chapter needs one"*. No chapter has met them yet.
