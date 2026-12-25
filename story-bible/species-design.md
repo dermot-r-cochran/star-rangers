@@ -4642,6 +4642,12 @@ disagreement between a rendering and a tab, the tab is right"* (same page).
   seat (`cerebraun-hegemony.md`).
 - **Named Rangers on record.** None. Sohrel and Tavesh are Hegemony officials
   (`characters/sohrel.md`, `characters/tavesh.md`).
+  **Annotated 25 December 2026:** one, with the page `characters/hevoran.md`:
+  High Captain Hevoran, the first Cerebraun the record names in the Corps and
+  not asserted to be the only one (`design-2026-12-22-cerebraun-high-captain.md`).
+  The ladder page's sentence quoted in the line above is revised to say so.
+  This and the three annotations below stand only if that page's pull request
+  is merged.
 - **Uniform equivalent and rank.** DERIVED: the skin is the second channel, so
   a covering would silence half of what a Cerebraun says (`civilian-dress.md`,
   Cerebraun). PROPOSED, only if a page ever needs a Cerebraun Ranger: one seated
@@ -4653,6 +4659,10 @@ disagreement between a rendering and a tab, the tab is right"* (same page).
   doctrine (*Minds they make*, choice 1): a Cerebraun Ranger would find the
   guild boundary nearer to its own body than to its polity's doctrine. That is
   a reason the absence is interesting. It is not a reason to fill it.
+  **Annotated 25 December 2026:** the last sentence predates his *"A Cerebraun
+  High Captain"* (20 December 2026), which fills the absence (choice 2 below).
+  The proposal about the guild boundary is still PROPOSED, and Hevoran's page
+  does not state it.
 - **Recruitment.** DERIVED: Rangers enter Hegemony space only by invitation
   (`cerebraun-hegemony.md`), and a recruiter works on a world the Corps has no
   jurisdiction over (`star-rangers-academy.md`, *Intake*). A Cerebraun recruit
@@ -4787,6 +4797,9 @@ Meridian sapients have never been met except through a proxy. The Ollune
 cannot share a room. The Cerebraun's polity does not fund what it does not
 command, and no individual is on record. Each is a fact about a world or a
 polity. None is a fact about a mind.
+**Annotated 25 December 2026:** one individual is now on record, High Captain
+Hevoran (`characters/hevoran.md`), who came by their own choice and through no
+channel the Hegemony keeps. The polity's position is unchanged.
 
 **Recruitment follows contact, then becomes the people's own** (DERIVED in
 part). Recruiters are serving or retired Rangers who live where they recruit
@@ -4816,7 +4829,7 @@ instance of a rule whose other instances it has not written.
 | Prismeri | none sworn; Essarith (29 Oct), seconded instructor at the Academy | guild astrogators on Survey Corps fold-route work by compact; liaison postings by contract, Academy faculty only (choice 4, narrowed 29 Oct) | not established; nothing on wing or facet band (proposed); no tab, no rank | compact derived; secondment shape ruled 29 Oct; liaison gap filled 29 Oct |
 | Ollune | none | method only: Safety Corps standards | tab on the hull, office in the near word (proposed) | not established (choice 3) |
 | Verdani | Elsha Rootkin (25 Oct) | Survey Corps, Ecology Branch, planetary survey; light-mapping survey (proposed) | shell in small sections on the hide between the vane roots, tab off the vanes; kinstrain name, no token | derived; gap filled 25 Oct |
-| Cerebraun | none | none on record | nothing over the display skin (proposed) | marked absence (choice 2) |
+| Cerebraun | none; Hevoran, High Captain (25 Dec, with the page) | none on record; Hevoran: Survey Corps, Meteorology Branch, then general operations | nothing over the display skin (proposed); marks on the instrument's housing, not worn (ruled 22 Dec) | marked absence (choice 2); taken up 20 Dec, first named 25 Dec |
 | Meridian sapients | none | none | not proposed | not established |
 | The Told | none | none, and none sought | a role is told | do not serve (derived) |
 | Spiralites | none | none | not proposed | not established |
