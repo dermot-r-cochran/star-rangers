@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for the Lights Board** (`src/lore/lights-board.md`, 2026-12-25, Fable). The body that keeps the Sceir Light gets a page: what it asks of an attendant, the inspection sheet and its two boxes, the register, the replacement of movements, its one notice, and what it does not ask. It is gathered from five Season 1 chapters. `origin: his` for the direction of 15 December 2026 to add lore when Fable has spare capacity; `origin: extension` for two small statements (the Board's word *attendant*; an attendant also called *a hand*) and the choices of form, listed with the figures and thirteen unmended seams in `story-bible/intake-2026-12-25-lights-board.md`. The Board is linked on Nuala Beirne's page.
