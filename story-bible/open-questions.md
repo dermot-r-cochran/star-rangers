@@ -243,15 +243,17 @@ reading*.
 
 ---
 
-## The first owner of the Answering Book — `design-2026-12-25-answering-book-owner.md`, 25 December 2026 — DESIGNED by Fable on his *"All as recommended"* to *"Design only, now"*; six choices OPEN for him; not yet reviewed on Opus
+## The first owner of the Answering Book — `design-2026-12-25-answering-book-owner.md`, 25 December 2026 — DESIGNED by Fable on his *"All as recommended"* to *"Design only, now"*; RULED the same day, all six as recommended (*"All as recommended"*)
 
-Already ruled, 24 December 2026 (`origin: accepted`, `design-2026-12-24-smart-book.md`, choice 5 (a)): a new adult who does not speak, met at work, with no label. The Book only answers and has no mind. Not in Season 22. The go-ahead for the design is his (`origin: accepted`), 25 December 2026, verbatim *"All as recommended"*, where the recommended option was *"Design only, now"*; the options beside it were not relayed to the designing session. Story bible only. Nothing is written to `src/`, and no scene, glossary entry, character page, picture or prompt is made.
+**RULED 25 December 2026** (`origin: accepted`), verbatim *"All as recommended"*, to *"Shall I record all six Answering Book choices as recommended and merge the design?"*: 1 (a), Venice; 2 (a), domestic repair, strongest in doors, shutters, stairs and frames; 3 (a), Flavia Zennaro; 4 (a), her slate, her hands and face, and the trade's working hand signals, which are not a language; 5 (a), she hears, shown and never stated; 6 (a), her eyes first and her working partner's second. He was shown the six choices with their options, and in summary her age, her years in the trade, her temperament, her want of an apprentice, her haste, the Book shut in her bag, and that no reason is given for her not speaking. The other particulars stay `origin: extension`, his to amend.
 
-**What it holds.** A working adult first: her skill, temperament, friendships, what she wants, a mistake of her own that has nothing to do with speech, and how she already talks with the Book shut. Then how colleagues treat her, what the Book does and does not do for her, thirteen things that must not happen in the later scene, and the continuity checks with their files. Every particular is proposed, not ruled.
+Already ruled, 24 December 2026 (`origin: accepted`, `design-2026-12-24-smart-book.md`, choice 5 (a)): a new adult who does not speak, met at work, with no label. The Book only answers and has no mind. Not in Season 22. The go-ahead for the design is his (`origin: accepted`), 25 December 2026, verbatim *"All as recommended"*, where the recommended option was *"Design only, now"*; the option beside it was to wait. Story bible only. Nothing is written to `src/`, and no scene, glossary entry, character page, picture or prompt is made.
+
+**What it holds.** A working adult first: her skill, temperament, friendships, what she wants, a mistake of her own that has nothing to do with speech, and how she already talks with the Book shut. Then how colleagues treat her, what the Book does and does not do for her, thirteen things that must not happen in the later scene, and the continuity checks with their files. Every particular outside the six rulings is proposed.
 
 **Two readings taken, his to correct.** *First owner* means the first person the record shows with one, not the first who ever had one. *Does not speak* is the whole fact: the design holds no cause, no history and no name for it.
 
-**The choices** (each `origin: recommendation`; set out in the design with basis and cost):
+**The choices as put** (set out in the design with basis and cost):
 
 1. **Where she lives and works.** (a) Venice, on Earth. (b) Antariksha, a residential lane. (c) A Celtic Union town. **Recommended: (a).** Basis: `src/lore/venice.md` exists and has no resident, and a city of old houses rebuilt *"to their historic tolerances"* is the unstructured setting domestic repair is named for. Cost: a real place, whose real words must be right.
 2. **Her work.** (a) Domestic repair, strongest in doors, shutters, stairs and frames. (b) A boatbuilder at a small yard. (c) An inspector of the platform seams. **Recommended: (a).** Basis: it is the one trade he has named as wanting a person's touch (`src/lore/civilisation-comparison.md`), so nothing new is claimed; her hands are full, so the Book is shut most of the day. Cost: *domestic* could be misread as housework in a later picture.
@@ -262,7 +264,7 @@ Already ruled, 24 December 2026 (`origin: accepted`, `design-2026-12-24-smart-bo
 
 **Left open by the design, and not put to him now:** which thread or season carries the scene, her partner's name, whether her trade holds a ticket, what Venice speaks, and how she came by the Book.
 
-**Owed after he rules:** the scene (Fable), then the glossary entry. **Owed before any name reaches a page (Opus):** the three sums, the Venetian glosses given from memory, and a search for real people of the same name.
+**Still owed:** the scene (Fable), then the glossary entry. **Owed before any name reaches a page (Opus; the three sums were checked on 25 December and hold):** the Venetian glosses given from memory, and a search for real people of the same name.
 
 ---
 

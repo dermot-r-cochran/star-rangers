@@ -1,13 +1,15 @@
 # Design: the first owner of the Answering Book (25 December 2026)
 
-**Status. PROPOSED by Fable, 25 December 2026. Six numbered choices wait for Dermot, and nothing here is ruled except what the brief already ruled.** Story bible only: no page under `src/` changes, and no scene, chapter, glossary entry, character page, image or image prompt is made. Nothing is canon until a page or a chapter shows it. Not yet reviewed on Opus; the figures for Opus to check are listed at the end. Indexed in `open-questions.md`.
+**Status. Designed by Fable, 25 December 2026; the six numbered choices RULED the same day, all as recommended.** Story bible only: no page under `src/` changes, and no scene, chapter, glossary entry, character page, image or image prompt is made. Nothing is canon until a page or a chapter shows it. The three sums at the end were checked on Opus the same day and hold; the other checks listed there are still owed before a name reaches a page. Indexed in `open-questions.md`.
 
 ## His words, and what is already ruled
 
-- **Ruled 24 December 2026** (`origin: accepted`, `design-2026-12-24-smart-book.md`, choice 5 (a)): the first owner is *"A new adult who does not speak, met at work, with no label put on them."* and *"The book is seen in use before it is explained."* The Book only answers and has no mind (choice 1 (a)). It is not first seen in Season 22.
-- **The go-ahead, 25 December 2026** (`origin: accepted`): verbatim *"All as recommended"*, where the recommended option was *"Design only, now"*, as relayed by the coordinating session. The options that stood beside it were not relayed to this session. So this is the design, with choices. The scene and the glossary entry come after he rules.
+**RULED 25 December 2026** (`origin: accepted`), verbatim *"All as recommended"*, to *"Shall I record all six Answering Book choices as recommended and merge the design?"*: 1 (a), Venice; 2 (a), domestic repair, strongest in doors, shutters, stairs and frames; 3 (a), Flavia Zennaro; 4 (a), her slate, her hands and face, and the trade's working hand signals, which are not a language; 5 (a), she hears, shown and never stated; 6 (a), her eyes first and her working partner's second. He was shown the six choices with their options, and in summary her age, her years in the trade, her temperament, her want of an apprentice, her haste, the Book shut in her bag, and that no reason is given for her not speaking. The other particulars stay `origin: extension`, his to amend.
 
-**Origin labels.** Each numbered choice in section 8 is `origin: recommendation` until he rules. Everything else is `origin: extension` of the ruled brief and of the lines quoted in section 7. **Every particular below is proposed, not ruled:** her name, her city, her trade, her age, her partner, her boat, her mistake and her want. They are written in the present tense only so that they can be read quickly.
+- **Ruled 24 December 2026** (`origin: accepted`, `design-2026-12-24-smart-book.md`, choice 5 (a)): the first owner is *"A new adult who does not speak, met at work, with no label put on them."* and *"The book is seen in use before it is explained."* The Book only answers and has no mind (choice 1 (a)). It is not first seen in Season 22.
+- **The go-ahead, 25 December 2026** (`origin: accepted`): verbatim *"All as recommended"*, where the recommended option was *"Design only, now"*, as relayed by the coordinating session. The option beside it was to wait. So this is the design, with choices. The scene and the glossary entry come later.
+
+**Origin labels.** Each numbered choice in section 8 was `origin: recommendation` until his ruling above, which settles it (`origin: accepted`). Everything else is `origin: extension` of the ruled brief and of the lines quoted in section 7. **Her name, her city and her trade are ruled. Every other particular below is proposed, not ruled:** her age, her partner, her boat, her mistake and her want. They are written in the present tense only so that they can be read quickly.
 
 **Two readings taken, his to correct.**
 
@@ -16,7 +18,7 @@
 
 ## 1. Who she is (proposed, `origin: extension`)
 
-**A house repairer in Venice, thirty-nine years old, twenty years in the trade.** The proposed name is **Flavia Zennaro** (choice 3). Born 2787 UCSD (2826 − 39 = 2787). She took up the trade at nineteen, in 2806 UCSD (2787 + 19 = 2806), so twenty years ago (2826 − 2806 = 20).
+**A house repairer in Venice, thirty-nine years old, twenty years in the trade.** Her name is **Flavia Zennaro** (choice 3, ruled). Born 2787 UCSD (2826 − 39 = 2787). She took up the trade at nineteen, in 2806 UCSD (2787 + 19 = 2806), so twenty years ago (2826 − 2806 = 20).
 
 **Her skill.** Domestic repair, and within it the moving wooden parts of old houses: doors, shutters, stairs, window frames, and the frames they hang in. Venice rebuilt its old face *"to their historic tolerances"* on top of platform hulls (`src/lore/venice.md`), so no two openings in the city are the same size, and nothing is square. She is the repairer who is sent for when a door has been mended three times and still drags. She works with tools that help and with two or three small repair robots, which are ordinary machines and not minds. This is the trade the record already names: *"Domestic repair is one such trade: it often wants an evolved person's touch, with advanced tools and robotic assistants to hand"* (`src/lore/civilisation-comparison.md`). The design names no second trade.
 
@@ -110,9 +112,9 @@ Searched on 25 December 2026, on `origin/main`.
 - **The new-material tests** (`CLAUDE.md`, tests 2 to 4): she moves nothing, closes no shadow, gives no remedy, and is a kind of person a reader would expect the present to hold.
 - **Names searched** in `src/`, `story-bible/` and `lib/`: *Flavia*, *Zennaro*, *Vianello*, *Marangon*, *Alvise*, *Hana*. No clash.
 
-## 8. Choices that are his
+## 8. The choices, all ruled (a) on 25 December 2026
 
-Each is `origin: recommendation`. None is ruled.
+Each was put as `origin: recommendation`; option (a) of each is now ruled (`origin: accepted`). The other options are kept as the record of what was put.
 
 1. **Where she lives and works.**
    - (a) **Recommended. Venice, on Earth.** *Basis:* the lore page exists and has no resident. A city of old houses rebuilt to their old sizes is the unstructured setting that domestic repair is named for. It is civic and ordinary, far from the Corps. *Cost:* a real place, so its real words must be right; the page says nothing of the city's trades or daily language.
