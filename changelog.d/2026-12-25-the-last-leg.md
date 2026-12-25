@@ -1,3 +1,0 @@
-### Added
-
-- **A film, *The Last Leg*, and one idea from it** (`src/journal/the-last-leg.md`, `src/video/the-last-leg.mp4`, 2026-12-25, Opus). Fifty-two seconds: a watch, a painted crossing, a waking and a page on a wall, shown as an impression. Tobble's page gains *The chart*: a route Shepherd left unresolved in 2826 stands complete in his universe. A generated clip may be painted for a dream or for Tobble. `origin: his` for the dream and the memory; `origin: accepted` for the chart (*"Option A, all approved as recommended"*; the alternative was an impression only) and for the date and the paint (*"Yes, all three"*); `origin: extension` for what stays unsaid (`story-bible/intake-2026-12-25-the-last-leg.md`).

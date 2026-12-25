@@ -1,3 +1,0 @@
-### Added
-
-- **A first scene for Flavia Zennaro, first owner of the Answering Book, approved by Dermot** (`story-bible/scene-draft-2026-12-25-flavia-zennaro.md`, indexed in `story-bible/open-questions.md`, 2026-12-25, drafted by Fable). Story bible only: no page under `src/` changes, and the scene is not placed in any season or thread. `origin: accepted`, his *"Flavia scene approved"* (25 December 2026), with the names Nives Ghezzo and Orsola; no alternatives were put to him. The draft was `origin: extension` of `story-bible/design-2026-12-25-answering-book-owner.md`, ruled by him the same day.
