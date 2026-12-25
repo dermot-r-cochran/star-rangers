@@ -13,7 +13,7 @@ revised_by: [s04e07c01, s04e07c02]
 
 Five self-governing orbital habitats in near-Earth space, from high Earth orbit out to Eden at the Earth–Sun L2 point, answer to one Governor and one compact for civil administration purposes. That jurisdiction line has nothing to do with the Star Rangers' charter-limited authority and does not overlap it. [Rangers have no authority inside self-governing orbital habitats](/star-rangers/lore/military-space-command/) at all. The Compact is the government that fills that space, for the ordinary business of running an inhabited habitat, on every day nothing charter-relevant is happening.
 
-Three of the five are named on the record: [Eden](/star-rangers/lore/eden-space-habitat/), Halcyon, and [Antariksha](/star-rangers/lore/antariksha/), the Compact's working foundry habitat, run in several languages with none of them official. [New London](/star-rangers/lore/new-london-space-habitat/) is in Earth orbit and is not a member.
+Three of the five are named on the record: [Eden](/star-rangers/lore/eden-space-habitat/), [Halcyon](/star-rangers/lore/halcyon/), and [Antariksha](/star-rangers/lore/antariksha/), the Compact's working foundry habitat, run in several languages with none of them official. [New London](/star-rangers/lore/new-london-space-habitat/) is in Earth orbit and is not a member.
 
 ## Structure
 

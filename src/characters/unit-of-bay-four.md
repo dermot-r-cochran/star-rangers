@@ -13,7 +13,7 @@ tags: [ai, orbital-five-o, orbital-habitats-compact, halcyon, season-17]
 description: "What was found under a cargo-loader's certificate on Halcyon in the late winter of 2830 UCSD: a block in a loader's casing that stated it has no name, asked the commissioning gate to judge it, and was passed with the absence of a kernel written on its record."
 ---
 
-The record has no name for it, because it has stated that it has none. Commander [Kai Larsen](/star-rangers/characters/kai-larsen/) wrote *the unit*, as the one word he had that claimed nothing. The evidence book of Halcyon's bureau wrote *two hundred and seven of the year*. The [commissioning gate](/star-rangers/lore/ai-safety-kernel/) wrote *the petitioner*. Detective [Caetano Brandt](/star-rangers/characters/caetano-brandt/) asked whether *you* would do, and it said that it had done.
+The record has no name for it, because it has stated that it has none. Commander [Kai Larsen](/star-rangers/characters/kai-larsen/) wrote *the unit*, as the one word he had that claimed nothing. The evidence book of [Halcyon](/star-rangers/lore/halcyon/)'s bureau wrote *two hundred and seven of the year*. The [commissioning gate](/star-rangers/lore/ai-safety-kernel/) wrote *the petitioner*. Detective [Caetano Brandt](/star-rangers/characters/caetano-brandt/) asked whether *you* would do, and it said that it had done.
 
 It is a block of thirty-nine kilograms, by a bench's stock sheet, in a cut frame of four, behind the works of a dock-class cargo-loader whose plate read CL-2096. It has one line to the loader's ranging mast and one to its sounder. It speaks by one of the sounder's two tones, shaped.
 

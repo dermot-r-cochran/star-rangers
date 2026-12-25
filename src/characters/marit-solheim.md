@@ -11,7 +11,7 @@ tags: [human, orbital-five-o, orbital-habitats-compact, halcyon, season-17]
 description: "A keeper of the evidence store in Halcyon's detective bureau, nineteen years in the post in the late winter of 2830 UCSD, who took over the book's line for a thing held in place in the bonded hall's fourth bay."
 ---
 
-Marit Solheim is a keeper of the evidence store in the detective bureau of Halcyon, one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). In the late winter of 2830 UCSD she had been nineteen years in the post.
+Marit Solheim is a keeper of the evidence store in the detective bureau of [Halcyon](/star-rangers/lore/halcyon/), one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). In the late winter of 2830 UCSD she had been nineteen years in the post.
 
 The store is handed over aloud at each change of shift. The keeper going off reads a line from the book. The keeper coming on sights the item and says *held*, and both initial the line. An item that will not go on a shelf is *held in place*, under the bureau's seal where it was found, and the keepers go to it at every handover. Every line in the book ends in three boxes, *released*, *returned* and *destroyed*, and an item leaves the book by one of them when its matter closes.
 

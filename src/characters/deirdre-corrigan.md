@@ -11,7 +11,7 @@ tags: [human, orbital-habitats-compact, halcyon, detective, inspector, detective
 description: "The Detective Inspector who leads the investigations unit of Halcyon's bureau, four people who take the files a desk has set down, and who in 2826 UCSD closed four losses from one bank of lockers by waiting seven months for the week in which each of them had happened."
 ---
 
-Deirdre Corrigan is a Detective Inspector in the detective bureau of Halcyon, one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). On Halcyon she is called Inspector. She came to the bureau in 2801 UCSD and worked a desk for eighteen years. Since 2819 she has led its investigations unit, which is four people: herself, a forensic analyst, a junior officer and a records clerk.
+Deirdre Corrigan is a Detective Inspector in the detective bureau of [Halcyon](/star-rangers/lore/halcyon/), one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). On Halcyon she is called Inspector. She came to the bureau in 2801 UCSD and worked a desk for eighteen years. Since 2819 she has led its investigations unit, which is four people: herself, a forensic analyst, a junior officer and a records clerk.
 
 The unit takes what the desks have set down. A file closes when the bureau can say what happened, or can say that the matter lies beyond Halcyon's wall. Now and then a desk can say neither, about a thing that happened on its own deck. It writes *open, nothing further* on the file. When a file has stood a year under those words, it comes to her.
 
