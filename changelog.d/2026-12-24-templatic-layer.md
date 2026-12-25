@@ -1,3 +1,0 @@
-### Changed
-
-- **The third of the Five Layers is *Templatic* in the Archive's voice** (`src/glossary/etheric.md`, `src/lore/five-layers.md`, `src/lore/mathematics-of-the-etheric-layer.md` and the other lore and glossary pages that name it, `src/story-engine/canonical-glossary-and-migration-guide.md`, two emblem cards; 2026-12-24, Opus). Dermot's ruling, **origin: accepted**, *"All as recommended"*. Rangers and other practitioners go on saying *Etheric*, and no chapter prose changes. Addresses are unchanged. The layer's definition, mechanism and constraints are the same; one sentence now says that archetypes take hold there as the universe's own local rule templates.

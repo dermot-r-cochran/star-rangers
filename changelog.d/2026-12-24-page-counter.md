@@ -1,3 +1,0 @@
-### Added
-
-- **A cookie-free page counter for fianilchruinne.com, off until its account is named** (`src/_data/counter.js`, `src/_includes/counter.njk`, `src/_includes/base.njk`, `.github/workflows/deploy.yml`, `src/about/index.md`, `TECHNICAL-README.md`, `test/counter.test.js`, 2026-12-24, Opus). The site had no record of which pages are read. With the repository variable `GOATCOUNTER_CODE` set, the GitHub Pages build loads GoatCounter's pinned script, and the About page gains *What this site counts*. The other editions and any fork never count. Dermot's *"Prepare the counter"*, which revisits his pick of 10 November (`story-bible/intake-2026-11-10.md`) to add nothing to the site; how a page locks is unchanged.

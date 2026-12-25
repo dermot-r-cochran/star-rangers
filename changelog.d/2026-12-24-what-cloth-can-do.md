@@ -1,3 +1,0 @@
-### Added
-
-- **What Cloth Can Do** (`src/lore/environmental-technology-design.md`, `story-bible/civilian-dress.md`; 2026-12-24, Opus). Everyday clothes of 2826 are warm without bulk, hold shut by a standing charge, can send lamplight back at night and stiffen under a blow, and none of it thinks. From three ideas of Dermot's that day (**origin: his**): *"clothes could still be highly reflective at night as needed"*, *"electrostatic or magnetic fastenings or similar technology"* and, for the Fifth Millennium, clothes that *"even harden as needed"*. The details are **origin: extension**, written at his *"Yes, write it"*.
