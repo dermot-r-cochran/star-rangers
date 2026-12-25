@@ -1,6 +1,8 @@
 # Scene draft — Flavia Zennaro's first scene (25 December 2026)
 
-**Status: draft, unpublished, story-bible only, HELD for Dermot to read.** Drafted by Fable on 25 December 2026. Not a chapter file: no front matter, no `comment_id`, nothing under `src/`. Nothing here is canon. It is not placed in any season or thread, and it is not for Season 22.
+**Status: APPROVED by Dermot, 25 December 2026, as drafted. Unpublished, story-bible only, not placed.** Drafted by Fable the same day. Not a chapter file: no front matter, no `comment_id`, nothing under `src/`. Nothing here is canon. It is not placed in any season or thread, and it is not for Season 22.
+
+**RULED 25 December 2026** (`origin: accepted`), verbatim *"Flavia scene approved"*, after he was sent a reading copy. The scene stands as drafted, with the names **Nives Ghezzo**, her working partner, a woman, and **Orsola**, the householder. No alternatives were put to him. Of the two robots he said the same day, verbatim (`origin: his`): *"In Flavia scene I like the quiet mention of helper robots without overstating them"* and *"It acts as a tiny hint that this is the future"*. They stay exactly as they are.
 
 **The go-ahead** (`origin: accepted`): Dermot, 25 December 2026, verbatim *"Yes, start it"*, to a design job and then this scene, as relayed by the coordinating session.
 
@@ -86,7 +88,7 @@ At the end of the day Flavia asked Orsola for the card, with an open hand and he
 
 ## Notes
 
-Everything below is `origin: extension` of the two designs unless it says otherwise, and every item is his to change.
+Written with the draft, before he read it. Everything below was `origin: extension` of the two designs unless it says otherwise. The scene and its names are now approved as they stand (see the ruling at the top).
 
 ### Names chosen
 

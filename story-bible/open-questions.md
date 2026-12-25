@@ -243,18 +243,41 @@ reading*.
 
 ---
 
-## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; HELD for him to read
+## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); not placed
 
-His go-ahead, 25 December 2026 (`origin: accepted`), verbatim *"Yes, start it"*, to a design job and then this scene, as relayed by the coordinating session. Story bible only. Nothing is written to `src/`, nothing is canon, and the scene is not placed in any season or thread. It is not for Season 22. Everything in it beyond the six rulings of the design below is `origin: extension`, his to change.
+**RULED 25 December 2026** (`origin: accepted`), verbatim *"Flavia scene approved"*, after he was sent a reading copy. The scene stands as drafted, with the names **Nives Ghezzo**, her working partner, a woman, and **Orsola**, the householder. No alternatives were put to him. Of the two robots he said the same day, verbatim (`origin: his`): *"In Flavia scene I like the quiet mention of helper robots without overstating them"* and *"It acts as a tiny hint that this is the future"*. They stay exactly as they are.
+
+His go-ahead, 25 December 2026 (`origin: accepted`), verbatim *"Yes, start it"*, to a design job and then this scene, as relayed by the coordinating session. Story bible only. Nothing is written to `src/`, nothing is canon, and the scene is not placed in any season or thread. It is not for Season 22. What it adds beyond the six rulings of the design below was drafted as `origin: extension`.
 
 **What it holds.** One scene in two viewpoint blocks, hers first and her working partner's second, on an ordinary working day in 2826 UCSD: a stair door mended three times, a fault she decides on before the householder has finished the sentence, the wrong fault mended well, and the whole sentence let be said. The Book is used once, at a table, and is not explained. Then notes listing every reading and invention.
 
 **Open, and his:**
 
-1. **Whether the scene stands as drafted.** He reads it before anything is published.
-2. **The partner's name, Nives Ghezzo, and that the partner is a woman.** Both are the draft's choices. No clash in the repo, and a web search found no page about a real person of that name.
-3. **The householder's name, Orsola,** and the smaller inventions listed in the draft's notes (the historic lean, the terrazzo floor, the closed fist for *take the weight*, the seed card, a bench).
-4. **Still unsettled, and left untouched by the scene:** which thread or season carries it; a trade ticket; what Venice speaks; where she lives; how she came by the Book; the boat, which is not in the scene; and whether a viewpoint block needs a character page first, which must be checked against `scripts/validate-content.js` before placing.
+1. **Where it is published:** which thread or season carries it. Nothing goes to `src/` until he says.
+2. **Still unsettled, and left untouched by the scene:** a trade ticket; what Venice speaks; where she lives; how she came by the Book; the boat, which is not in the scene; and whether a viewpoint block needs a character page first, which must be checked against `scripts/validate-content.js` before placing.
+
+## What a Templatic fault is — `design-2026-12-25-templatic-faults.md`, 25 December 2026 — DESIGNED by Fable on his *"Yes, start it"*; RULED the same day, all four as recommended (*"as recommended"*)
+
+**RULED 25 December 2026** (`origin: accepted`), verbatim *"Templatic faults are recommended"*, then *"as recommended"*: all four choices as recommended. 1 (a), the flexure's own unevenness, given as the Survey's working reading and marked as unproved; 2 (a), *Templatic fault line* is kept and defined once; 3 (a), a short section on the dryadic trees page and one bullet in the Templatic glossary entry; 4 (a), the five place-phrases are reworded and *reach into* stays. Landed the same day on `dryadic-trees.md`, `the-forest-is-waiting.md`, `stone-fire-and-ice.md`, `boundary-zones.md` and the glossary's `etheric.md`.
+
+His question, 24 December 2026, verbatim (`origin: his`): *"in what sense does the Templatic layer have faults? https://fianilchruinne.com/lore/the-forest-is-waiting/"*. The go-ahead is his (`origin: accepted`), 25 December 2026, verbatim *"Yes, start it"*, to a short design put to him by the coordinating session, which is not in this repository. The cosmology does not change.
+
+**Found in the record.** Four lore pages used *Templatic fault line* in the Archive's voice and none defined it: `dryadic-trees.md`, `rivers-old-lakes-young.md`, `stone-fire-and-ice.md` and `the-forest-is-waiting.md`. Two chapters use it as working speech (S01E02C02, S01E03C02) and keep every word. The dryadic trees page also had five place-words for the layer that went past the idiom the glossary allows: *downward into*, *mineral uptake*, *below the physical band*, *substrate* and *lower-layer*.
+
+**The answer the design gives** (proposed, `origin: extension`). The layer has no faults. A Templatic fault line is a line on the ground, inside a boundary zone, where the strength of the layer's effects changes sharply from one side to the other, and nothing there is cracked. Exactly: a fault is a thin sheet of ordinary space across which the local values of the Templatic extension terms change steeply, and the fault line is where the sheet meets the ground. The templates are the same on both sides, and both sides lie inside one Concordant Zone. It does not move, nothing flows along it and nothing crosses it. It is built from what the pages already hold: local values that are *"loud near a boundary"*, and a flexure that *"keeps its address"*.
+
+**The lead that came with the brief was tested and narrowed.** *A line where one set of rules gives way to another* describes the edge between two Concordant Zones, which no one can reach. What changes across a fault is how strongly the same rules apply.
+
+**The choices, as they were put to him** (each now `origin: accepted`, (a) in all four; set out in the design with basis and cost):
+
+1. **What makes a fault.** (a) The flexure's own unevenness, given as the Survey's working reading and marked as unproved. (b) The page defines a fault and gives no cause. (c) A fault belongs to this universe alone, with no neighbour needed. **Recommended: (a).** Basis: it uses only the crease, its fixed address and the local values already on file, and it explains why groves stand only at boundary sites and why a fault keeps its place for centuries. Cost: no later story can put a dryadic grove on quiet ground.
+2. **The Archive's word for it.** (a) Keep *Templatic fault line*, defined once. (b) A new Archive word, *Templatic seam*, with *fault line* left to practitioners. (c) *Templatic gradient line*. **Recommended: (a).** Basis: `stone-fire-and-ice.md` already files *fault line* as a word with two registers, geology's plane and trace fit the definition, and the chapter title stays true. Cost: *fault* goes on suggesting a break, so the definition must deny one.
+3. **Where the definition lives.** (a) A short section on the dryadic trees page, with one bullet in the Templatic glossary entry. (b) A new glossary entry. (c) A section on the boundary zones page. **Recommended: (a).** Basis: the links on *Templatic fault lines* already land there, and the page is revealed by the chapter that first shows a fault line. Cost: a feature of boundary zones is defined on a page about trees.
+4. **How far the dryadic trees page's place-words are reworded.** (a) The five that say more than the idiom does; *reach into* stays. (b) Every one, the title included. (c) None, with one sentence sending the reader to the glossary. **Recommended: (a).** Basis: the glossary and `ensemble-multiverse.md` allow *reach into* by name and allow none of the five. Cost: the page keeps one spatial idiom in the Archive's voice.
+
+**Checked by Opus when the pages changed:** the sentence on `boundary-zones.md` and the glossary bullet may stand on pages revealed before S01E02C02, because the Archive is open and `revealed_by` is never a gate; and the canonical glossary needs no row, because the term is neither renamed nor split.
+
+**Left open by the design, and not put to him now:** whether a grove changes its fault; any width or size of step; whether a zone's own edge is a fault; in what frame a flexure's address is fixed.
 
 ## The first owner of the Answering Book — `design-2026-12-25-answering-book-owner.md`, 25 December 2026 — DESIGNED by Fable on his *"All as recommended"* to *"Design only, now"*; RULED the same day, all six as recommended (*"All as recommended"*)
 
