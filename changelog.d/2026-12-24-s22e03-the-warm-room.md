@@ -1,3 +1,0 @@
-### Added
-
-- **S22E03C01, *The Warm Room*: the third chapter of Season 22, *A Half Abroad*** (`src/seasons/s22/e03/`, `src/seasons/s22/index.md`, `story-bible/intake-2026-12-24-s22e03.md`; 2026-12-24, drafted by Fable). A room built nine years ago for worn carriers has never been entered. A carrier of another sea lays a pad to its door, asks who made it, and rests outside. The physician takes the lip down and lets rain fall on the door. No lore, glossary or character page, and no image. **origin: his** for the direction (*"Start Episode 3"*); **origin: accepted** for the treatment and designs; **origin: extension** for the prose. He ruled all seven choices as recommended the same day (**origin: accepted**, *"All as recommended"*).

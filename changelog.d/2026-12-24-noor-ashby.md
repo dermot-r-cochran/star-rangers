@@ -1,3 +1,0 @@
-### Added
-
-- **Noor Ashby** (`src/characters/noor-ashby.md`, `story-bible/intake-2026-12-24-noor-ashby.md`, 2026-12-24, Fable; figures checked on Opus; published on his *"All as recommended"*). One more seed of 8 December (`origin: accepted`) gets a page, under his direction of 15 December to add new characters. She is a Survey Corps officer who has kept a relay post alone since 2819 UCSD, at the far end of a corridor route, and drinks at the end of each watch from a stoneware cup brought from Earth. New (`origin: extension`, every choice his to amend): a relay between stars is where a carried message changes hulls, and the post's place, term and supply. No chapter and no image; a picture and a design sheet are owed.
