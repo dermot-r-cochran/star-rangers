@@ -43,6 +43,7 @@ The older word, *Etheric*, was once asked to carry more than one job, and two of
 
 - It is **not** the seven [compact dimensions](/star-rangers/glossary/compact-dimensions/). Those are ordinary space, part of the home universe's dimensional floor. The layer's templates have geometric extent *through* them, which is where a Layer 3 effect becomes measurable; that is not the same as the layer being made of them.
 - It is **not** the gap between two [cosmic membranes](/star-rangers/lore/concordant-membranes/). That is [the Interval](/star-rangers/glossary/interval/), and its narrowing is what produces [Intermembrane Bleed](/star-rangers/glossary/intermembrane-bleed/) — a Templatic *signature*, carried across the Interval by the trans-concordant constraint field.
+- It has **no faults**. A *Templatic fault line* is a line on the ground, inside a boundary zone, where the strength of the layer's effects changes sharply from one side to the other. The fault is in the local conditions, never in the layer.
 
 ## Working Jargon and the Archive Voice
 

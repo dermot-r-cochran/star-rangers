@@ -51,6 +51,8 @@ Rapid discontinuity growth with high instrumentation disagreement.
 
 **A Type II example, in the numbers.** Threshold Station's chronometer discrepancy is the best-documented case on the books, and it is worth quoting as a figure rather than a category: forty seconds, present for at least eleven years by 2826 UCSD, and carried for most of that period as a calibration fault rather than a boundary reading. That is what Type II looks like from inside: not an alarm, but a small stable wrongness that survives every attempt to correct it, because the drift is not an error in the instrument and there is nothing in the instrument to correct. [The Forty-Second Discrepancy (S01E01C02)](/star-rangers/seasons/s01/e01/s01e01c02/) is the meeting where the station's own record is read back in that light for the first time.
 
+A zone's conditions do not change evenly across it. Where they change sharply across a line on the ground, the Survey calls that line a Templatic fault line.
+
 ## Operational Constraints
 
 - Recalibration alone cannot remove Type II/III drift.
