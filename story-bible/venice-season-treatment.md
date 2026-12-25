@@ -1,6 +1,6 @@
 # Venice: *The Second Showing* (proposed Season 24)
 
-**Status.** TREATMENT, drafted by Fable on 25 December 2026. **Nothing here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, no thread is registered, `lib/storyline-threads.js` is not edited, and no image prompt is written. The approved scene draft is not touched. Thirteen numbered choices are his. They are indexed in `open-questions.md`. **No figure here has been checked by Opus yet** (*Figures*, below). The pull request that carries this file stays open for his ruling.
+**Status.** TREATMENT, drafted by Fable on 25 December 2026. **Nothing here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, no thread is registered, `lib/storyline-threads.js` is not edited, and no image prompt is written. The approved scene draft is not touched. Thirteen numbered choices are his. They are indexed in `open-questions.md`. Opus has recomputed the figures, and all agree (*Opus review*, below). The pull request that carries this file stays open for his ruling.
 
 **His words.** No word of his asked for this treatment by name. It is drafted under his standing direction of 15 December 2026, verbatim (`origin: his`): *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"* (`intake-2026-12-15-new-material.md`). Two rulings of 25 December 2026 are what it builds on (`origin: accepted`): *"Flavia scene approved"*, and of the two robots in it (`origin: his`), *"In Flavia scene I like the quiet mention of helper robots without overstating them"* and *"It acts as a tiny hint that this is the future"* (`scene-draft-2026-12-25-flavia-zennaro.md`). The brief for this file came from the coordinating session and is not his words.
 
@@ -326,7 +326,7 @@ Each is `origin: extension`.
 4. Flavia's page and the Answering Book's glossary entry, after Episode 1 lands: the canon check and the Union Irish line.
 5. Any image prompt. None is written here. For any picture of her: tools and a door off its hinges, never housework.
 
-## Figures, with their working (not yet checked by Opus)
+## Figures, with their working (recomputed by Opus, 25 December 2026)
 
 **Fixed by the approved scene.**
 
@@ -364,4 +364,12 @@ Each is `origin: extension`.
 
 ## Who wrote it
 
-Fable 5.2 wrote this treatment and worked its figures on 25 December 2026. No Opus review has been made. No chapter prose, image or image prompt was made, and the approved scene was not edited.
+Fable 5.2 wrote this treatment and worked its figures on 25 December 2026. The Opus review below followed the same day. No chapter prose, image or image prompt was made, and the approved scene was not edited.
+
+## Opus review, 25 December 2026
+
+**Figures.** The dates, ages, spans and tread count under *Figures* were recomputed from their inputs and all agree. The ring stands 37.7 degrees above the southern horizon from Venice and 29.4 degrees from latitude 53 degrees north, as given. Nothing in the season depends on whether 29 degrees is called *low*, so `lunasa.md` is left alone.
+
+**Read against the approved scene.** Its quotations of the scene, and what it takes from it, match the scene draft. The scene is unchanged.
+
+**Not checked here.** The real words of the trade, standing rowing, the origins of the two names, and a fuller search for the name and the title. They stay under *Owed before Episode 1*. The benevolent-critic skill was not run.
