@@ -290,9 +290,9 @@ const DESIGNS = [
   },
   {
     id: "fel-trohen", name: "Fel Trohen (a High Captain's command ship)", kind: "ship", sheet: null, principles: [11, 12], openItemPrinciples: [12],
-    owner: { text: "the Star Rangers; High Captain Karla Wender", quote: "One is named in the record so far: the Fel Trohen" },
+    owner: { text: "the Star Rangers; High Captain Karla Wender", quote: "Two are named in the record so far: the Fel Trohen" },
     era: { text: "crewed 2831 UCSD", quote: "2831 UCSD, Late Spring" },
-    sources: [["src/lore/star-rangers-command-hierarchy.md", "One is named in the record so far: the Fel Trohen"], ["src/seasons/s05/e00/s05e00c02.md", "2831 UCSD, Late Spring"], ["src/characters/arashobal.md", "Fel Trohen"]],
+    sources: [["src/lore/star-rangers-command-hierarchy.md", "Two are named in the record so far: the Fel Trohen"], ["src/seasons/s05/e00/s05e00c02.md", "2831 UCSD, Late Spring"], ["src/characters/arashobal.md", "Fel Trohen"]],
     images: [],
   },
   {
