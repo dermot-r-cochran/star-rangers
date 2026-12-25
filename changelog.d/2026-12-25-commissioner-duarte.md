@@ -1,0 +1,3 @@
+### Added
+
+- **A character page for Commissioner Anselm Duarte of Halcyon** (`src/characters/anselm-duarte.md`, 2026-12-25, Fable). A short page of what Seasons 2 and 4 put on record of him, each statement cited: his office, the call of 2826, his letter of 2828 with its last sentence, and his endorsement of the stamp as struck late. No biography, no motive, no image. `origin: his` for the direction of 15 December 2026; `origin: accepted` for his *"Yes, as recommended"* of 27 November, which left the page for later (the alternative offered was this short page); `origin: extension` for each choice, listed in `story-bible/intake-2026-12-25-duarte.md`. His name is linked on Kai Larsen's page and the Halcyon page.
