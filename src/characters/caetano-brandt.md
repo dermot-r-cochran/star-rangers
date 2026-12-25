@@ -11,7 +11,7 @@ tags: [human, orbital-five-o, orbital-habitats-compact, halcyon, detective, seas
 description: "The detective at the freight desk of Halcyon's bureau, who sent a crate's two figures up to Orbital Five-O in the late winter of 2830 UCSD because no paper he could reach was the one in error."
 ---
 
-Caetano Brandt keeps the freight desk in the detective bureau of Halcyon, one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). In the late winter of 2830 UCSD he had been fourteen years in the bureau, and nine of them at that desk.
+Caetano Brandt keeps the freight desk in the detective bureau of [Halcyon](/star-rangers/lore/halcyon/), one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). In the late winter of 2830 UCSD he had been fourteen years in the bureau, and nine of them at that desk.
 
 The desk takes what the bonded hall sends across: a slip, a manifest, a figure that does not agree with another figure. What he mostly learned from the audit of 2827 was how much of a hall's paper is honest.
 

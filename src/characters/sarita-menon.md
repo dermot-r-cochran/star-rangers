@@ -14,7 +14,7 @@ image_alt: "Sarita Menon, a lean woman of about fifty with brown skin and short 
 
 Sarita Menon holds a bench on the ninth lane of the third freight level of the second cylinder of [Antariksha](/star-rangers/lore/antariksha/), one of the five habitats of the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/). The licence on its wall reads *repair, dock class and below*, and carries the name twice, in two scripts.
 
-The name first reached the record as something said. On Halcyon, a unit detained in the bonded hall stated that it had been built by one Sarita Menon, a name it had heard used at a bench and had not seen written ([Held in Place (S17E02C01)](/star-rangers/seasons/s17/e02/s17e02c01/)). This page holds what has since been gone and looked at.
+The name first reached the record as something said. On [Halcyon](/star-rangers/lore/halcyon/), a unit detained in the bonded hall stated that it had been built by one Sarita Menon, a name it had heard used at a bench and had not seen written ([Held in Place (S17E02C01)](/star-rangers/seasons/s17/e02/s17e02c01/)). This page holds what has since been gone and looked at.
 
 ## Known History
 
