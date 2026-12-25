@@ -8,7 +8,7 @@
 
 **What it leans on.** `src/lore/venice.md` (*"rebuilt to their historic tolerances"*; canals carrying *"ordinary boat traffic and a controlled, cosmetic swell"*); `src/lore/civilisation-comparison.md` (domestic repair, *"with advanced tools and robotic assistants to hand"*); `src/lore/environmental-technology-design.md`, *Displays and Light*; `story-bible/prose-style.md`, sections 5, 12 and 13; the twenty-ninth-century look (a kept, clean house; nothing glows).
 
-**Timing.** An ordinary working day in 2826 UCSD, in the late spring. No day is given and the prose states no date.
+**Timing.** An ordinary working day in 2826 UCSD, in the early autumn. No day is given and the prose states no date.
 
 **Viewpoint ids are provisional.** `flavia-zennaro` and `nives-ghezzo` have no character pages. See the open points below.
 
@@ -36,15 +36,15 @@ Flavia went up to twelve and stood on it and rocked from heel to toe. It was not
 
 They sat down to it in the kitchen: Orsola, a nephew of hers who was staying the month and had not met them, Nives, and the coffee. Canal light moved on the ceiling. The nephew asked Nives how long the stair would be shut. Nives turned her face to Flavia and waited, and after a moment the nephew looked where Nives was looking.
 
-Flavia took her book out of the bag, from between the rules and the long level, and opened it at her own leaf. Twenty years of joints and fittings lay where she had put them. She built the sentence, and laid her hand to it.
+Flavia took her book out of the bag, from between the rules and the long level, and opened it at her own leaf. Twenty years of joints and fittings lay where she had put them. She built the sentence a word at a time, with her hand on the leaf.
 
-"The stair is sound in its strings," she said. "Two treads are not. Nine has come out of its housing on the wall side, and twelve will follow it by the summer. There are three ways. I re-seat the two, which is one day, and you have me back for the rest inside five years. I take up nine to fourteen and re-seat the run, which is three days. Or I do all fourteen, which is six days, and which this stair does not need yet. I would take the three days."
+"The stair is sound in its strings," she said. "Two treads are not. Nine has come out of its housing on the wall side, and twelve will follow it by the winter. There are three ways. I re-seat the two, which is one day, and you have me back for the rest inside five years. I take up nine to fourteen and re-seat the run, which is three days. Or I do all fourteen, which is six days, and which this stair does not need yet. I would take the three days."
 
 It came out level, at the size of the table. She had chosen the words for that, as she would have for a letter.
 
 "Three days," the nephew said to her. "Can we go up at night?"
 
-"Every night," she said. "I leave it safe when I go."
+She found the words on the leaf. "Every night," she said. "I leave it safe when I go."
 
 Then, because it was for one person, she wrote *Six days is what YOU would do* on the slate and turned it to Nives alone.
 
@@ -68,13 +68,13 @@ Nives Ghezzo had seen the card at about ten, on her way past the waste with a tr
 
 So at the table she was not surprised, and she had no right to be clever about it. She had sat through the three ways with her own opinion ready. It was six days. It had been six days when the nephew asked her. That was one reason the question had not been hers to take, and the other was that it was Flavia's stair. She was still composing the case for six days when the latch went and Flavia's head came round at it.
 
-What Nives watched after that was Flavia's hands. When Flavia was cross she used her hands, fast, and her whole face; Nives could have read her from the far bank of a canal. This was different. She shut the book, wrote three short lines, turned the slate, and then put her hands down on the table and left them there while Orsola talked. Orsola talked for most of four minutes. She went by way of her sister. Nives had once been told on the slate that she talked for a living and mended houses when it was convenient, and Flavia had not once let anyone go by way of their sister.
+What Nives watched after that was Flavia's hands. When Flavia was cross she used her hands, fast, and her whole face; Nives could have read her from the far bank of a canal. This was different. She shut the book, wrote three short lines, turned the slate, and then put her hands down on the table and left them there while Orsola talked. Orsola talked for most of four minutes. She went by way of her sister. Nives had once been told on the slate that she talked for a living and mended houses when it was convenient, and in fifteen years she had not seen Flavia let anyone go by way of their sister.
 
 The afternoon went on the door. Flavia put the long level against the hinge post and chalked a 5 on the frame at the head, for five millimetres out over the height of the door. She took the two grey leaves out of the waste and held them a while. Then one of them went back behind the lower hinge, where somebody had once put it for a reason, and the keep moved two millimetres. When the door was hung she stood it half open and took her hand away. It stayed. Orsola came and tried it at three angles, and it stayed at all of them.
 
 The stair would start a day late. Flavia wrote that herself, *Stair tomorrow. My doing.*, and turned it to Orsola and not to Nives.
 
-Flavia meant to take an apprentice next season. Nives had been told so in the winter, and had said what she thought, at length: that Flavia could teach anyone anything, provided they had it by the second showing. A learner takes an hour over a door edge. A learner asks what a keep is for, and asks again on the Thursday.
+Flavia meant to take an apprentice next season. Nives had been told so in the summer, and had said what she thought, at length: that Flavia could teach anyone anything, provided they had it by the second showing. A learner takes an hour over a door edge. A learner asks what a keep is for, and asks again on the Thursday.
 
 At the end of the day Flavia asked Orsola for the card, with an open hand and her eyebrows, and Orsola gave it to her. It went into the bag between the rules and the book. Nives talked all the way down to the street door about tread twelve, and was not contradicted, and did not ask what anyone wanted with a seed card. She thought it would be pinned over the bench by the end of the week, and that anyone new to the bench would ask what it was.
 
@@ -105,11 +105,11 @@ Everything below is `origin: extension` of the two designs unless it says otherw
 10. **Canal light moving on a ceiling** reads the page's *"controlled, cosmetic swell"*.
 11. **Hand signals shown:** a closed fist for *take the weight* is invented. The flat hand for *stop* is in the design and is not used in the scene. Pointing, the open hand and the eyebrows are the design's.
 12. **Two robots,** where the design says two or three. They have no names and do one thing.
-13. **What the Book does on the page:** she opens it at her own leaf, builds a sentence, lays her hand to it, and it is heard *"at the size of the table"*. Her two spoken sentences are tagged *she said*. Nobody remarks on it and nothing explains it. The scene works with the Book taken out: the slate could carry the stair.
+13. **What the Book does on the page:** she opens it at her own leaf and builds a sentence with her hand on the leaf, and it is heard *"at the size of the table"*. Her two spoken sentences are tagged *she said*. Nobody remarks on it and nothing explains it. The scene works with the Book taken out: the slate could carry the stair.
 14. **Her teasing on the slate** (*Six days is what YOU would do*; that Nives talks for a living) and Nives's dry returns.
 15. **The seed card kept** and the bench it may be pinned over. A bench implies a workshop, which the design does not give her.
 16. **The daily argument** is given a subject: Nives would do more of a job than Flavia thinks it needs.
-17. **Time of year:** late spring (*since the spring*, *by the summer*, told *in the winter*). *Next season* is the design's wording for the apprentice and is left as vague as the design left it.
+17. **Time of year:** early autumn (the door *since the spring*, the tread *by the winter*, Nives told *in the summer*). *Next season* is the design's wording for the apprentice and is left as vague as the design left it.
 18. **Tools named:** rule, long level, tread gauge, chalk. Coffee is drunk.
 
 ### What the design left open, and how the scene treats it
