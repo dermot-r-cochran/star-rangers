@@ -56,11 +56,11 @@ The lead was: *a line where one set of rules gives way to another*. It holds in 
 - **At the Marsh Causeway nothing gives way.** A Type II site carries Membrane Resonance, where the neighbour's templates *"are detectable but do not displace local ones"* (`src/glossary/intermembrane-bleed.md`).
 - **What does change from place to place is on file:** the local values of the terms. The rules are the same on both sides of the line. How strongly they apply is not.
 
-The narrower form is the definition in section 3. It was held against six things the pages require, and it meets each:
+The narrower form is the definition in section 3. It was held against six things the pages require. It meets five, and the third only in part:
 
 1. It stays in one place for centuries (specimens *"over eight hundred years"*; the causeway grove is older than the causeway). The only standing cause on file is the flexure's fixed address.
 2. It gives lines that cross (*"fault-line intersection"*, *"the fault pattern"*).
-3. A tree can follow it with no sense for it (*"following the gradients available"*).
+3. A tree can follow it with no sense for it (*"following the gradients available"*). In part: the design says what the gradient is, and does not say why a grove keeps to the line (section 4).
 4. It needs no number and no claim about what a template is (*"No constant has been measured"*; *"How a template is represented is not known"*).
 5. It does not need the Harmonic Membrane. Groves stand where no Dryad is reported.
 6. It makes the layer no more of a place than the pages already do.
@@ -75,11 +75,12 @@ The narrower form is the definition in section 3. It was held against six things
 - A **Templatic fault** is a thin sheet of ordinary space, in the three extended dimensions, across which one or more of those local values changes by more than it changes over a much longer distance on either side.
 - A **Templatic fault line** is the line where that sheet meets the ground. This is the same relation as a fault plane and its trace in geology, and it is why *"fault lines intersect physical ground"* can stand as written.
 - Two faults can cross. Where they do, conditions change in two directions at once. That is a *fault-line intersection*.
+- Both sides of a fault lie inside one Concordant Zone and one coherence envelope. This is what separates a fault from the edge between two zones, where the envelope itself differs (`src/glossary/coherence-envelope.md`). A fault is a change of local value inside one rule-set.
 - The templates are the same on both sides. A fault is a feature of the map of local values, as an isotherm is a line on a chart and not a wire in the air. It is not a feature of the layer, which is a causal mode and has no parts that could break.
 - *Fault* is the surveyors' word, borrowed from geology for ground that does not match across a line. It names the mismatch. It claims no break and no slip.
 - No width, no size of step and no unit is given, since the record holds no measured constant.
 
-**Why the change is sharp, and why it stays put** (proposed; this is choice 1). The Survey reads a fault as the mark of the flexure's own unevenness. The crease that narrows the Interval does not narrow it evenly over its patch, and a fault lies where the narrowing changes most steeply. Two things on file support that reading. A crease is a sharp thing, which is the pages' own comparison with a crack in lake ice. And the Templatic channel has an onset: a Type I state is *"undetectable"* in it and a Type II state is not, so a smooth narrowing can still give a sharp line. A flexure keeps its address, so the fault keeps its place. The depth of a flexure may vary slowly, so the size of the change across a fault may vary while the line does not move. This stays a reading. No instrument sees the crease, and no fault has been matched to one.
+**Why the change is sharp, and why it stays put** (proposed; this is choice 1). The Survey reads a fault as the mark of the flexure's own unevenness. The crease that narrows the Interval does not narrow it evenly over its patch, and a fault lies where the narrowing changes most steeply. One thing on file supports that reading: a crease is a sharp thing, which is the pages' own comparison with a crack in lake ice. The line is set by the crease's shape and by nothing else. A flexure keeps its address, so the fault keeps its place. The depth of a flexure may vary slowly, and a Type II zone oscillates, so the size of the change across a fault may vary while the line does not move. The Templatic channel also has an onset (a Type I state is *"undetectable"* in it). That bears only on whether a fault can be read at a given site, never on where it lies. This stays a reading. No instrument sees the crease, and no fault has been matched to one.
 
 ## 4. What a fault does, and does not do
 
@@ -104,16 +105,16 @@ The narrower form is the definition in section 3. It was held against six things
 - **From the air:** a line of trees that does not follow the water (on file).
 - **At the trees:** pale bark and the leaf lag. These mark the trees, and so mark a fault only where trees have grown on one (on file).
 - **By hand:** chalk and thread. A line laid on one side holds and the same line laid on the other drifts, and the practitioner moves the line until the edge is found. This is the hand the mathematics page already describes; the design only says that a fault is one of the edges it finds.
-- **By instrument** (proposed): two identical instruments a few paces apart, one on each side, disagree by a step where the rest of the zone gives a slope. The same driven pattern outlasts its trigger for longer on one side than on the other, which is the layer's one observable, persistence, read twice.
+- **By instrument** (proposed): two identical instruments, one on each side, disagree by a step where the rest of the zone gives a slope. The same driven pattern outlasts its trigger for longer on one side than on the other, which is the layer's one observable, persistence, read twice.
 - **Not directly.** An instrument *"is a kernel device"* and reads the extension only through its correlates. No instrument shows the fault itself.
-- **Most faults are unmarked** (proposed). A grove shows where a fault is. A fault does not need a grove.
+- **A fault does not need a grove** (proposed). A grove shows where one is. How many lie unmarked is not known.
 
 ## 6. What a fault is not
 
 - **Not a crack, flaw or weak place in the Templatic layer.** The layer has none.
 - **Not a geological fault.** `stone-fire-and-ice.md` already keeps the two apart. The words share the geometry of a sheet and its trace, and nothing else.
 - **Not the flexure.** A flexure is a bend in the membrane's higher-dimensional shape. A fault is on ordinary ground inside the zone that the flexure makes.
-- **Not the edge between two Concordant Zones.** That edge is where rule-sets differ, and it is beyond any horizon.
+- **Not the edge between two Concordant Zones.** That edge is where rule-sets and coherence envelopes differ, and it is beyond any horizon. A fault lies inside one zone.
 - **Not the Interval, and not a fold.**
 - **Not a place where the neighbour's rules have taken over.** At a Type II site they displace nothing.
 - **Not a hazard in itself, and not anyone's doing.** Nobody makes one and nobody can close one.
@@ -138,7 +139,8 @@ For Opus to place and check once he has ruled. The sentences assume the recommen
    - "Nothing flows along a fault and nothing crosses it. It does not move."
 4. Line 43, bark.
    - *Before:* "due to Templatic-layer mineral uptake interfering with the standard chromophore chemistry of the outer bark."
-   - *After:* "because the tree's Templatic coupling shifts the standard chromophore chemistry of the outer bark."
+   - *After:* "because the tree's Templatic coupling alters its uptake of minerals, which interferes with the standard chromophore chemistry of the outer bark."
+   - The minerals stay. They come from the soil, and the coupling changes how the tree takes them up. That reading is proposed.
 5. Line 52.
    - *Before:* "Survey Corps instruments read this extension as a coherence structure in the Templatic layer, an organized continuation of the tree's growth pattern below the physical band."
    - *After:* "Survey Corps instruments read this extension as a coherence structure: an organised continuation of the tree's growth pattern that soil, water and gravity do not account for."
@@ -204,7 +206,7 @@ Each is `origin: recommendation`.
 
 - Why a grove keeps to the line and does not spread over the stronger side. Whether a grove changes the fault it grows on, and what the trees' second extension is made of. The page's *"not fully solved"* stands.
 - How wide a fault is, how large the change across it is, and whether either can be measured in units.
-- Whether a fault can cross the edge of a zone, and whether the zone's own edge is a fault.
+- Whether a fault can run to the edge of a boundary zone, and whether that edge is itself a fault.
 - In what frame a flexure's address is fixed. The pages put zones on particular ground for centuries (the causeway, the hollow in the Boirinn Uplands), and this design takes that as given.
 - Whether the two older Union land-survey entries of S05E06C02 lie on faults.
 - Any Union Irish form. None is needed unless choice 3 (b) is taken.
@@ -213,6 +215,8 @@ Each is `origin: recommendation`.
 
 - The line numbers above, read on `origin/main` on 25 December 2026; they move with any edit.
 - The anchor of the new section, and the two links moved to it (`check-internal-links.js` checks fragments).
-- The revelation ledger for the sentence proposed on `boundary-zones.md`.
+- The revelation ledger for the sentence proposed on `boundary-zones.md` and for the glossary bullet (`etheric.md` is `revealed_by: s01e02c00`, two chapters before the fault line is shown).
+- Whether *Templatic fault line* needs a row in `src/story-engine/canonical-glossary-and-migration-guide.md` once it is a defined term.
+- That each page edit is a clarification under the canon rule in `CLAUDE.md`: it says better what the page already meant and removes no published fact.
 - That no proposed sentence gives a number, and that none says what a template is.
 - The quotations in sections 1 and 2 were read on their pages on 25 December 2026. No figure in this design is computed.
