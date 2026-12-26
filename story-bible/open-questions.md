@@ -243,11 +243,11 @@ reading*.
 
 ---
 
-## S24E03, *Four Minutes* — `intake-2026-12-26-s24e03.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 3"*; four choices OPEN; the pull request is held for his reading
+## S24E03, *Four Minutes* — `intake-2026-12-26-s24e03.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 3"*; RULED 26 December 2026, *"Publish as recommended"*, (a) on all four
 
-His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 3"*. One chapter, S24E03C01, two scenes and three blocks in two viewpoints (Tullio Ravagnan, Flavia Zennaro, Tullio Ravagnan), winter, early 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. Nothing here is ruled.
+His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 3"*. One chapter, S24E03C01, two scenes and three blocks in two viewpoints (Tullio Ravagnan, Flavia Zennaro, Tullio Ravagnan), winter, early 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 26 December 2026: all four choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
 
-**The four choices, each OPEN, (a) recommended** (`origin: recommendation`; basis and cost are in the intake):
+**The four choices, each RULED (a)** (basis and cost are in the intake):
 
 1. **Whether the reader knows about the chair before the four minutes, or after:** (a) before, as drafted: his day and a half first, then her four minutes, read forwards; (b) after: her block first, and the asking told inside his twenty minutes.
 2. **Flavia lifts the chair aside:** (a) as drafted: she moves it to reach the stay and sets it back on its marks; (b) the chair is not in her way.
