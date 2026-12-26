@@ -1306,10 +1306,11 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
   (`eden-space-habitat.md`). The hours of modification were *"listed under
   all three"* names on the manifest, and the captain *"had overseen every
   hour"* (S00E01C01). A *modification record* was in the Safety Corps' file
-  in 2723 with the log and the flight plan (S00E06C01). The hull had an
-  airlock at Eden's docking ring, an *"aft compartment"* that Renner
-  *"sealed and cross-checked twice"*, and *"drift-corridor telemetry"* that
-  Dez ran three times before the threshold (S00E01C01, S00E06C01). The log
+  in 2723 with the log and the flight plan (S00E06C01). The hull lay at an
+  airlock of Eden's docking ring (the airlock is the ring's, as `images.md`
+  reads it). It had an *"aft compartment"* that Renner *"sealed and
+  cross-checked twice"*, and *"drift-corridor telemetry"* that Dez ran
+  three times before the threshold (S00E01C01, S00E06C01). The log
   is in the captain's own hand (*"her own hand, eleven years younger"*,
   S00E06C01). The record gives no class, size, mass, drive, builder,
   registry or trade, and no picture: `images.md` says of her portrait,
@@ -1323,13 +1324,17 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
   did not go to it. The sheet uses the three words in those senses only.
   Two published lines use them otherwise, and are recorded as a seam in the
   intake.
-- **Not a fold-capable hull** (canon, and one derivation). Principle 2 says
-  a fold-capable hull carries a scaffold generator. This hull is taken to
-  have carried none, because the route asks none: the Eden Passage is a
-  natural route, *"a stable, naturally-occurring tunnel, no engineering and
-  no scaffold generation required"* (`lagrange-fold-points.md`), and
-  Pitch's model is for *"entering and traversing the route using modified
-  Eden hardware"* (`eden-space-habitat.md`). *So:* the modification is
+- **Not a fold-capable hull** (a reading of canon, and one derivation).
+  Principle 2 says a fold-capable hull carries a scaffold generator. This
+  hull is taken to have carried none, because the route is read as asking
+  none. `lagrange-fold-points.md` says of quiet-zone tunnels that the
+  result is *"a stable, naturally-occurring tunnel, no engineering and no
+  scaffold generation required"*, and calls their condition *"the same
+  rare condition documented at the Eden Passage"*. That the sentence
+  covers the Eden Passage as well is this sheet's reading, and no page
+  says it of the Passage in so many words. Pitch's model is for *"entering
+  and traversing the route using modified Eden hardware"*
+  (`eden-space-habitat.md`). *So:* the modification is
   instruments, sealing and endurance. The drive was not touched, and this
   sheet says nothing of how a route is entered.
 - **The trade** (*chosen*). The hull is taken as one of the haulers on
@@ -1419,8 +1424,8 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
   the absence of a physician (`intake-2026-12-24-noor-ashby.md`, *Care*).
 - **Layout** (*chosen*), nose to tail, about **185 m** (5 + 8 + 12 + 30 +
   105 + 25):
-  - the nose, 5 m: the docking collar and **one lock**, the airlock of
-    S00E01C01;
+  - the nose, 5 m: the docking collar and **one lock**, which meets the
+    ring's airlock of S00E01C01;
   - the crew module, 8 m: a cylinder 4 m across inside, π × 2² × 8 =
     **100 m³**;
   - *the aft compartment*, 12 m: the pressurised hold, a cylinder 6 m
@@ -1454,8 +1459,9 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
      module for the transit (the sealing canon; the reason *chosen*): the
      instruments ride in one volume and the people in the other, and
      either holds if the other is lost. It is why the compartment was
-     cross-checked twice, and why a captain checks the aft seals herself
-     (S00E07C02).
+     cross-checked twice. In 2723, on a hull the record does not name,
+     the same captain still checks the aft seals herself (S00E07C02);
+     nothing here makes the two hulls one.
   3. *Water where the cargo rides.* The cargo tanks of the frame carried
      water, so that the hull left at its ordinary laden mass with nothing
      aboard but itself, three people and reaction mass (*The load in
@@ -1509,15 +1515,20 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
   *"as it was logged"* (S00E07C02).
 - **The far end** (canon distance; the sums derived). 1.4 light-years is
   1.3245 × 10¹³ km, 88,540 AU, and 511 days by light. At 300 km/s, which
-  is the page's *"a few hundred at most on long hauls"*, it is 1.3245 ×
+  is the page's *"a few hundred at most on long hauls"* for a continuous
+  drive, it is 1.3245 ×
   10¹³ ÷ 300 = 4.415 × 10¹⁰ s, **1,399 years**; at the 250 km/s a year's
   burn gives, 1,679 years. This hull, spending half its 66.7 km/s to get
   under way and half to stop, would take 1.3245 × 10¹³ ÷ 33.3 = 3.97 ×
-  10¹¹ s, about 12,600 years. *So:* from the transit point the route is
-  the only road home, and no word of the hull could reach Eden before the
-  hull did (S00E01C01: *"nothing carried faster than the ship carrying
-  it"*). The lore page uses the first of these figures as *on the order of
-  a thousand years* and no other.
+  10¹¹ s, about 12,600 years. An ark's pulsed drive is another matter
+  and is not a hauler's: at a twentieth of light, with ten years to speed
+  up and ten to slow (0.25 light-years each), the rest is 0.9 ÷ 0.05 = 18
+  years, about 38 years in all. *So:* for a working hull on a continuous
+  drive the route is the only road home from the transit point, and no
+  word of the hull could reach Eden before the hull did (S00E01C01:
+  *"nothing carried faster than the ship carrying it"*). The lore page
+  uses the first of these figures as *on the order of a thousand years*,
+  said of a continuous drive, and no other.
 - **How the hull lay at Eden** (open; not chosen). `eden-ring-rail.md`
   puts docking and cargo transfer at the habitat's *"low-gravity hub"*.
   The chapters say *"the docking ring"*, and the filed portrait shows the
@@ -1525,8 +1536,8 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
   hull at a turning ring is a design question this sheet does not answer.
 - **Surface** (principle 5; the *well kept* rule). Dull matte composite in
   greys, the honest seams of its panels, repairs made in kind, unmarked.
-  **No painted name.** A hull modified by the three who flew it, under a
-  captain who oversaw every hour, is kept.
+  **No painted name.** A hull whose captain oversaw every hour of its
+  modification is kept.
 - **For a picture, if one is made** (Opus's). What a frame may use: a
   plain spine about 185 m long; a small crew module and a wider hold
   behind the collar; a frame of tanks; two long flat radiator panels in
@@ -1566,7 +1577,7 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
       3.67 km/s; 2.00 days and 5.19 km/s; 194, 778, 1,750 and 3,110 km;
       7.70 m/s² and 0.78 g; 119 t.
   14. The far end: 1.3245 × 10¹³ km; 88,540 AU; 511 days; 1,399 and 1,679
-      years; about 12,600 years.
+      years; about 12,600 years; about 38 years for an ark's drive.
 
 ---
 

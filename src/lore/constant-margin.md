@@ -4,7 +4,7 @@ title: "The Constant Margin"
 category: "Technology"
 tags: [constant-margin, eden, fold-route, fold-transit, msc, founding, pre-charter, kilbride, history, technology]
 description: "The modified cargo hauler that left Eden Space Habitat in 2712 UCSD with three aboard and no authorisation, went out by the natural fold route beside the habitat, turned at a point about 1.4 light-years outside the Solar System and came home: what the record holds of the hull, its modification, the flight and the log, and how much of the ship it does not hold."
-plain: "The Constant Margin was a cargo hauler. In 2712 UCSD three people modified it at Eden Space Habitat and flew it out without permission, on a navigation model written by Eden's chief scientist, Dr. Ysolde Maren Pitch. It went through the natural fold route beside the habitat to a point about 1.4 light-years outside the Solar System, turned there and came home. It was the first confirmed extrasolar transit in human history. Its captain was Beatrix Kilbride, and the navigational data it brought back is named in the Star Rangers Charter as a founding asset. The record says very little about the ship itself. It does not give its size or its builder, how long the flight took, or what became of the hull afterwards."
+plain: "The Constant Margin was a cargo hauler. In 2712 UCSD it was modified at Eden Space Habitat and flown out by three people, without permission, on a navigation model written by Eden's chief scientist, Dr. Ysolde Maren Pitch. It went through the natural fold route beside the habitat to a point about 1.4 light-years outside the Solar System, turned there and came home. It was the first confirmed extrasolar transit in human history. Its captain was Beatrix Kilbride, and the navigational data it brought back is named in the Star Rangers Charter as a founding asset. The record says very little about the ship itself. It does not give its size or its builder, how long the flight took, or what became of the hull afterwards."
 known: learned
 known_note: "The first transit is taught as history. The log, the modification record and the board's finding of 2723 UCSD are read by the Survey Corps and the Safety Corps."
 era: historical
@@ -17,7 +17,7 @@ The ***Constant Margin*** was a cargo hauler, modified at [Eden Space Habitat](/
 
 ## What the Record Shows of the Hull
 
-The chapters call it a cargo hauler, and a modified one. They give it an airlock at Eden's docking ring and an aft compartment that could be sealed. They give nothing else of the hull. Its class, its size, its drive, its builder and its trade before 2712 UCSD are not on record.
+The chapters call it a cargo hauler, and a modified one. They put it at an airlock of Eden's docking ring, and give it an aft compartment that could be sealed. They give nothing else of the hull. Its class, its size, its drive, its builder and its trade before 2712 UCSD are not on record.
 
 Its captain was [Beatrix Kilbride](/star-rangers/characters/beatrix-kilbride/), a cargo captain who had watched Eden's compliance apparatus for three years before she took the hauler out. Who named the hull, and when, is not on record.
 
@@ -45,7 +45,7 @@ Past the threshold there was no further chance to reconsider. Nor could anything
 
 The hauler went as far as the place the record now calls the confirmed transit point, approximately 1.4 light-years outside the Solar System, and turned there. It did not go on to the terminus of the route. Nothing at or past the terminus had been measured when the hauler left, and the hauler measured nothing there.
 
-Light takes 1.4 years to cross that distance. A hull under its own drive, at the few hundred kilometres a second that [the fusion ceiling](/star-rangers/lore/the-fusion-ceiling/) allows at most, would take on the order of a thousand years. From the transit point the route was the only road home.
+Light takes 1.4 years to cross that distance. A working hull on a continuous fusion drive, at the few hundred kilometres a second that [the fusion ceiling](/star-rangers/lore/the-fusion-ceiling/) allows such a drive at most, would take on the order of a thousand years. For a cargo hauler, the route was the only road home from the transit point.
 
 It held. The hauler came back to Eden with its log and its navigational data, and the data proved where the corridor led. How the data fixed the distance is in the data, which the record cites and does not open. What the three saw at the transit point, what they did there and how long they stayed are not on record. Nor is the hour the hauler came back to the ring.
 

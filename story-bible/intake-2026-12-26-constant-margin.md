@@ -32,9 +32,9 @@ Searched and found empty: a sheet for the hauler, for *Patience First* or for Ed
 | Point of the sheet | Rests on |
 |---|---|
 | A modified cargo hauler, three aboard, no authorisation, out and back, 1.4 light-years | Record. S00E01C01 `canon_facts`; `eden-space-habitat.md` |
-| Hours of modification listed under three names; a modification record; an airlock, an aft compartment, drift-corridor telemetry; the log in the captain's hand | Record. S00E01C01; S00E06C01 |
+| Hours of modification listed under three names; a modification record; a place at an airlock of the docking ring; an aft compartment; drift-corridor telemetry; the log in the captain's hand | Record. S00E01C01; S00E06C01. The airlock is the ring's, as `images.md` reads it |
 | Threshold, confirmed transit point and terminus as three places | Record. S00E06C01 `canon_facts`; S00E01C02 `canon_facts`. See seam 2 |
-| The hull carried no scaffold generator | Derived. `lagrange-fold-points.md`: the Eden Passage is a natural tunnel, *"no engineering and no scaffold generation required"*; `eden-space-habitat.md`: *"using modified Eden hardware"* |
+| The hull carried no scaffold generator | Derived, from a **reading**. `lagrange-fold-points.md` says of quiet-zone tunnels *"no engineering and no scaffold generation required"*, and calls their condition *"the same rare condition documented at the Eden Passage"*. That the sentence covers the Passage too is the sheet's reading, and no page says it of the Passage in so many words. `eden-space-habitat.md`: *"using modified Eden hardware"* |
 | The trade: one of the haulers on Eden's supply run | **Chosen.** The record gives a cargo captain who had watched Eden for three years, and a habitat set *"where supply lines were steady"* |
 | 0.030 m/s² | **Chosen**, inside the page's *"a few thousandths of a g"* |
 | The run: 5.18 days each way, 6.71 km/s at turnover | Derived from the canon 1.5 million km |
@@ -49,7 +49,7 @@ Searched and found empty: a sheet for the hauler, for *Patience First* or for Ed
 | The modification: instruments of Eden's in the aft compartment; two pressure volumes; water where the cargo rides; sixty days of stores | Record for the phrase *"modified Eden hardware"*, the telemetry and the sealing. The placing, the reason for the sealing, the water and the sixty days are **chosen** |
 | The load in 2712: 25.7 days under drive, 66.7 km/s | Derived from the chosen load |
 | The approach: no distance given | Record on both sides, with the sum. See seam 1 |
-| The far end: 1,399 years at 300 km/s; the route the only road home | Derived from the canon 1.4 light-years and `the-fusion-ceiling.md` |
+| The far end: 1,399 years at 300 km/s for a continuous drive; for such a hull the route the only road home | Derived from the canon 1.4 light-years and `the-fusion-ceiling.md`. The arks' pulsed drive, about 38 years over the same distance, is set aside as not a hauler's |
 | How the hull lay at Eden | Left open. See seam 6 |
 | Surface: dull, unmarked, no painted name | Principle 5 |
 
@@ -62,12 +62,12 @@ In page order.
 | A cargo hauler, modified at Eden, flown out in 2712 UCSD with three, without the Command's authorisation | Record. S00E01C01 `canon_facts`. *Modified at Eden* is **chosen**, from the hours on the manifest, the captain's three years watching Eden, and the hardware being Eden's |
 | Went out by the natural fold route, reached a point approximately 1.4 light-years out, turned there and came back | Record. `eden-space-habitat.md`; S00E06C01: *"The far limit was where the hauler had turned"* |
 | The first confirmed extrasolar transit in human history | Record, in those words: `eden-space-habitat.md`, the 2712 timeline entry. See seam 4 |
-| The chapters give an airlock and an aft compartment and nothing else of the hull | Record, and an absence searched for |
+| The chapters put it at an airlock of the docking ring and give it an aft compartment, and nothing else of the hull | Record, and an absence searched for |
 | Kilbride a cargo captain who had watched Eden's compliance apparatus for three years | Record. S00E01C01 |
 | Who named the hull is not on record | Record, as an absence |
 | The route is natural; Pitch's model was for *using modified Eden hardware* | Record. `eden-space-habitat.md` |
 | *The hauler is the hardware the record shows modified* | **Chosen**, as a wording that holds on either reading of the phrase (Eden's instruments fitted to the hull, or the hull as Eden's own hardware) |
-| A natural route of that kind needs no scaffold generated; nothing in the record gives the hauler a fold drive of its own | Record for the first half (`lagrange-fold-points.md`, *Quiet-Zone Tunnels*). The second half is an absence, searched for. Setting them side by side is **chosen** |
+| A natural route of that kind needs no scaffold generated; nothing in the record gives the hauler a fold drive of its own | The first half is a **reading** of `lagrange-fold-points.md`, *Quiet-Zone Tunnels*, which says it of quiet-zone tunnels and names the Eden Passage as the same condition. The second half is an absence, searched for. Setting them side by side is **chosen** |
 | Three names; the hours listed under all three; Kilbride oversaw every one; not standard practice; the only way she would sign her own name | Record. S00E01C01 |
 | A modification record, in one file with the log and the flight plan in 2723 | Record. S00E06C01: *"It was not in the log, the flight plan or the modification record."* |
 | Telemetry that read the drift corridor, and the sealed compartment aft, as what the work left the hull with | Record for both things. That they came of the modification is **chosen** |
@@ -77,7 +77,7 @@ In page order.
 | The drift corridor read as the model said; the corridor closed at the threshold the model predicted | Record. S00E01C01 |
 | No further chance to reconsider; nothing sent ahead; her own voice; *hours or weeks later*; the record does not say which | Record. S00E01C01; `ftl-mechanics.md`. The last clause is an absence |
 | It did not go on to the terminus; nothing there had been measured, and the hauler measured nothing there | Record. S00E01C02 `canon_facts`: *"nothing about conditions at or past the terminus has ever been measured"*; S00E07C02, Pitch's paragraph |
-| Light takes 1.4 years; a hull under drive, on the order of a thousand years; the route the only road home | **Chosen**, as a derivation from the canon distance and `the-fusion-ceiling.md` (*"a few hundred at most on long hauls"*). Sum below |
+| Light takes 1.4 years; a working hull on a continuous fusion drive, on the order of a thousand years; for a cargo hauler the route the only road home | **Chosen**, as a derivation from the canon distance and `the-fusion-ceiling.md` (*"a few hundred at most on long hauls"*). The sentence is limited to a continuous drive, because the same page gives the arks a twentieth of light. That a cargo hauler was no ark is taken as plain. Sum below |
 | *It held.* The hauler came back with its log and its data, and the data proved where the corridor led | Record. `eden-space-habitat.md`; S00E03C02, Pitch: *"a model that got you there and back"* |
 | How the data fixed the distance is in the data, which the record cites and does not open | **Chosen**, as a marked absence: the Charter cites the data and no chapter gives its contents |
 | The log in her own hand; a good log; three passes; the threshold where the model put it; the margins to more places | Record. S00E06C01 |
@@ -102,7 +102,7 @@ In page order.
 - ***Patience First*.** One sentence that it flew on the same model and went on past the point where the hauler turned, and one that the page does not follow it. Nothing of its fate.
 - **The fold and Eden's anomalies.** The page repeats the Lagrange page's sentence on natural routes and the FTL page's on messages, and adds nothing to either. It gives no account of the drift corridor, of what the telemetry measures or of how a threshold is found. The sheet says of the modification only *instruments, sealing and endurance*.
 - **The distance from the ring to the threshold**, on the page and in the sheet. See seam 1.
-- **Renner and Dez.** One name each, what each did that morning, and the chapter's own pronouns. No trade, no second name, no later life.
+- **Renner and Dez.** One name each, what each did that morning, and the chapter's own pronouns. No trade, no second name, no later life. The page does not say that they did the work of the modification: the chapter says the hours were listed under all three names, and the page says that and no more.
 - **The later fate of the hull.** Searched for and absent. The page marks it absent and names no fate.
 - **The name.** No gloss, and nothing is drawn from the word *margin*.
 - **Interior.** Kilbride's thought about decisions and doors, her wondering whether to be grateful or unsettled, and Pitch's reasons for staying at her desk are left in their blocks. Two things come from inside a block: that the modification was, in her judgement, the only way she would sign her own name, which her own page already carries, and that there was no further chance to reconsider.
@@ -138,14 +138,13 @@ Everything here is Fable's choice. None of it is his ruling. All of it is **chos
 | *Modified at Eden* | | See the table above |
 | *The hauler is the hardware the record shows modified* | | Holds on either reading of *modified Eden hardware* |
 | No fold drive of its own | Stated as an absence, beside the Lagrange page's sentence | The sheet goes one step further (*carried none*); the page does not |
-| *Three people modified it* (the `plain:` line) | From the hours listed under all three names | |
-| On the order of a thousand years; the only road home | A derivation, with its sum below | The one point the page takes from the sheet's working, and it uses no chosen figure |
+| On the order of a thousand years; the only road home | A derivation, with its sum below, said of a working hull on a continuous drive | The one point the page takes from the sheet's working, and it uses no chosen figure |
 | *It held.* | | A plain statement that the hauler returned |
 | The data is cited and not opened | A marked absence | |
 | Twelve, and from 2827 thirteen | | Stands on both sides of seam 3 |
 | The four fates named as not on record | *kept, sold on, broken up or lost* | Naming them claims none |
 | The order of the page, and its last section | The hull, the modification, the morning, out and back, the log, the Command, the founding, the board, what is not held | |
-| Links | The first mention of the ship in the body of six pages (below) | No sentence is changed. No page is locked |
+| Links | The first mention of the ship in the body of eight pages (below) | No sentence is changed. No page is locked |
 
 ## Figures, for Opus to check
 
@@ -153,7 +152,7 @@ Everything here is Fable's choice. None of it is his ruling. All of it is **chos
 
 **The page.** No span is computed on it but two.
 
-1. **On the order of a thousand years.** 1.4 light-years is 1.3245 × 10¹³ km. At 300 km/s that is 4.415 × 10¹⁰ s, 1,399 years. At 250 km/s, the fusion ceiling page's figure for a year's burn, it is 1,679 years. At 200 and 500 km/s it is 2,099 and 840 years. *A few hundred at most* is the page's own bound.
+1. **On the order of a thousand years.** 1.4 light-years is 1.3245 × 10¹³ km. At 300 km/s that is 4.415 × 10¹⁰ s, 1,399 years. At 250 km/s, the fusion ceiling page's figure for a year's burn, it is 1,679 years. At 200 and 500 km/s it is 2,099 and 840 years. *A few hundred at most* is the fusion ceiling page's own bound for a continuous drive. The arks' pulsed drive is outside the sentence: at a twentieth of light, ten years of speeding up and ten of slowing cover 0.25 light-years each, and the remaining 0.9 light-years take 0.9 ÷ 0.05 = 18 years, about 38 years in all.
 2. **Light takes 1.4 years.** By definition; 511 days.
 3. **Eleven years**, twice: the binder from 2712 to 2723, and Pitch's sentence in the last week of 2723.
 4. **Copied, not computed:** 2712 UCSD; a crew of three; approximately 1.4 light-years; twenty to four; an hour before undock; sealed and cross-checked twice; a third pass, and three passes; read three times in 2723; 2714, six-person, two years before; three more monitoring officers; twelve requirements, and a thirteenth in 2827; 2719; three months after the signing; the last week of 2723; four trainees.
@@ -178,11 +177,11 @@ Everything here is Fable's choice. None of it is his ruling. All of it is **chos
 - **The sums.** Opus rechecks the sheet's fourteen items and the page's two before this merges.
 - **A picture, which is Opus's.** The page has none, and no prompt was written. Under the rule that every page carries an image it is pending. Two filed frames could be borrowed: `chapters/s00e01c01.jpg`, the model changing hands, which the 2712 timeline entry already borrows; and `characters/beatrix-kilbride.jpg`, the captain at the hatch, of which `images.md` says *the hatch and the ring carry* the hauler. A picture of the hull itself now has a sheet to be derived from, and every figure of that sheet is chosen.
 - **Kilbride's page**, the sentence in seam 9. A clarification, once he or Opus allows it: *named nowhere else* could become *named only aboard that hull*.
-- **Pages that name the ship and are not linked.** `ysolde-pitch.md` names it only in its `description` and inside the quoted preamble. The 2714, 2723 and 2827 timeline entries and the pages of Imogen Petrakis, Rasa Oyelaran and Agent Barsik name it in passing; the last four are on the children's edition, which does not carry the new page. No chapter is linked or edited, and no chapter's `related:` list names the page. *From the Archive* will show it under S00E01C01 through `revealed_by`, and *In the chapters* on the page will show the five it links.
+- **Pages that name the ship and are not linked.** `ysolde-pitch.md` names it only in its `description` and inside the quoted preamble. The 2827 timeline entry and the pages of Imogen Petrakis, Rasa Oyelaran and Agent Barsik name it in passing; all four are on the children's edition, which does not carry the new page. No chapter is linked or edited, and no chapter's `related:` list names the page. *From the Archive* will show it under S00E01C01 through `revealed_by`, and *In the chapters* on the page will show the five it links.
 
 ## Where it lands
 
 - `story-bible/starship-design.md`: sheet L, and its line under *Open items (his)*.
 - `src/lore/constant-margin.md` (new).
-- The first body mention of the ship linked on `src/lore/eden-space-habitat.md`, `src/lore/formation-of-star-rangers.md`, `src/characters/beatrix-kilbride.md`, `src/characters/mette-sarpong.md`, `src/characters/wren-okafor.md` and `src/timeline/2712-eden-fold-route.md`.
+- The first body mention of the ship linked on `src/lore/eden-space-habitat.md`, `src/lore/formation-of-star-rangers.md`, `src/characters/beatrix-kilbride.md`, `src/characters/mette-sarpong.md`, `src/characters/wren-okafor.md`, `src/timeline/2712-eden-fold-route.md`, `src/timeline/2714-patience-first-departs.md` and `src/timeline/2723-star-rangers-charter.md`.
 - `changelog.d/2026-12-26-constant-margin.md`.
