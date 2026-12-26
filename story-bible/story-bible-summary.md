@@ -239,16 +239,19 @@ Plurality — a single body hosting more than one person (headmates, or tulpas w
 
 | Level | Scope | In Season 24, *The Second Showing* |
 |---|---|---|
+| **Cycle** | A group of threads on the same story engine; a new cycle brings new characters, places or timelines | The first cycle. Only *The Fifth Millennium* is in the second |
+| **Thread** | A group of related seasons; every season belongs to exactly one | *Venice*, with one season so far |
 | **Season** | One complete arc, closing cleanly | Can Flavia teach someone slower than her, and stand second in her own oldest house? |
 | **Strand** | A parallel storyline within the season, with its own viewpoints, that meets the others | None; it follows one line |
 | **Episode** | A short story that stands on its own and moves the arc one step | *On the Thursday*: Tullio asks the same words but a different question |
 | **Chapter** | One movement within the episode | *On the Thursday* is a single movement, so one chapter |
 | **Scene** | One stretch of time and place, sometimes seen by two people | Nives sees the week, then Tullio does |
 
+- **An edition is not a level.** It is a site that chooses which threads to show, by readership, so one thread can appear in several editions.
 - **An episode** closes its own matter while the season's question carries on. One test: would the season lose a step without it?
 - **A chapter** need not stand alone. A new one starts only on a change of time, place or movement, and there is no minimum number.
 
-This gathers rules already in `CLAUDE.md` (an episode reads as a self-contained short story, 5 November 2026; no minimum number of chapters or scenes, 29 November 2026) and moves none of them. Where they differ, `CLAUDE.md` governs. Claude wrote the summary in answer to Dermot's question, *"If each season is a self-contained story arc with one or more strands, then what is the scope of each episode and chapter?"*, and he answered *"Add that summary to the story bible"* (`origin: accepted`).
+This gathers rules already in `CLAUDE.md` (an episode reads as a self-contained short story, 5 November 2026; no minimum number of chapters or scenes, 29 November 2026) and moves none of them. Where they differ, `CLAUDE.md` governs. Claude wrote the summary in answer to Dermot's question, *"If each season is a self-contained story arc with one or more strands, then what is the scope of each episode and chapter?"*, and he answered *"Add that summary to the story bible"* (`origin: accepted`). Cycle, thread and the line on editions were added the same day, at his *"Add them"* (`origin: accepted`); the terms are defined under *Terminology* and *Above the threads* in this section.
 
 ### The shape of the saga (Dermot's line, 21 September 2026; approved the same day)
 
