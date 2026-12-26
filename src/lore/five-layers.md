@@ -134,6 +134,10 @@ Material systems express lower-layer constraints through actionable processes.
 - Universe overlap/folding modifies geometry and observables, not hierarchy.
 - Archetypal interference is a measurable Templatic→Material transfer pattern.
 
+## Three Worlds, Not Three More Layers
+
+The physical world, a virtual world and an inner world are not three more layers. The physical world is what the Physical and Material layers hold in common. A virtual world is carried by machines, and an inner world by a mind. The meaning of each belongs to the Conceptual layer, and each is real in its own way.
+
 ## What Exists Is Not What Is Recorded
 
 <figure class="lore-diagram">
