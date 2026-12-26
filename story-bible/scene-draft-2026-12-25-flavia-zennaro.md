@@ -1,6 +1,8 @@
 # Scene draft — Flavia Zennaro's first scene (25 December 2026)
 
-**Status: APPROVED by Dermot, 25 December 2026, as drafted. Unpublished, story-bible only, not placed.** Drafted by Fable the same day. Not a chapter file: no front matter, no `comment_id`, nothing under `src/`. Nothing here is canon. It is not placed in any season or thread, and it is not for Season 22.
+**PUBLISHED 26 December 2026 as S24E01C01, *The Stair Door*** (`origin: accepted`). Asked *"Shall I merge the Season 24 plan and publish Flavia's scene as its first chapter?"*, he answered, verbatim: *"Yes, publish it"*. No word of the scene changed. The chapter title, its description, canon facts and viewpoint labels, and the season, episode and thread introductions are chosen, not ruled, and his to amend.
+
+**Status, as first written: APPROVED by Dermot, 25 December 2026, as drafted. Unpublished, story-bible only, not placed.** Drafted by Fable the same day. Not a chapter file: no front matter, no `comment_id`, nothing under `src/`. Nothing here is canon. It is not placed in any season or thread, and it is not for Season 22.
 
 **RULED 25 December 2026** (`origin: accepted`), verbatim *"Flavia scene approved"*, after he was sent a reading copy. The scene stands as drafted, with the names **Nives Ghezzo**, her working partner, a woman, and **Orsola**, the householder. No alternatives were put to him. Of the two robots he said the same day, verbatim (`origin: his`): *"In Flavia scene I like the quiet mention of helper robots without overstating them"* and *"It acts as a tiny hint that this is the future"*. They stay exactly as they are.
 

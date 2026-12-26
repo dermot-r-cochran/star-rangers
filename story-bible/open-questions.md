@@ -267,7 +267,7 @@ reading*.
 
 **Not offered:** a second season of *The Quiet Houses*, which he held on 16 December 2026. **Clashes reported in the treatment:** the age of Venice on `venice.md` against `thalassa.md`; and a rowing society, which `hobby-societies.md` does not list. **Owed:** placing the scene needs only his word on choices 1 to 3; six designs (Fable) and five checks (Opus) come before Episode 2.
 
-## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); not placed
+## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); PUBLISHED 26 December 2026 as S24E01C01
 
 **RULED 25 December 2026** (`origin: accepted`), verbatim *"Flavia scene approved"*, after he was sent a reading copy. The scene stands as drafted, with the names **Nives Ghezzo**, her working partner, a woman, and **Orsola**, the householder. No alternatives were put to him. Of the two robots he said the same day, verbatim (`origin: his`): *"In Flavia scene I like the quiet mention of helper robots without overstating them"* and *"It acts as a tiny hint that this is the future"*. They stay exactly as they are.
 
@@ -277,7 +277,7 @@ His go-ahead, 25 December 2026 (`origin: accepted`), verbatim *"Yes, start it"*,
 
 **Open, and his:**
 
-1. **Where it is published:** which thread or season carries it. Nothing goes to `src/` until he says.
+1. ~~**Where it is published:** which thread or season carries it. Nothing goes to `src/` until he says.~~ **PUBLISHED 26 December 2026 as S24E01C01, *The Stair Door*** (`origin: accepted`). Asked *"Shall I merge the Season 24 plan and publish Flavia's scene as its first chapter?"*, he answered, verbatim: *"Yes, publish it"*. No word of the scene changed. The chapter title, its description, canon facts and viewpoint labels, and the season, episode and thread introductions are chosen, not ruled, and his to amend.
 2. **Still unsettled, and left untouched by the scene:** a trade ticket; what Venice speaks; where she lives; how she came by the Book; the boat, which is not in the scene; and whether a viewpoint block needs a character page first, which must be checked against `scripts/validate-content.js` before placing.
 
 ## What a Templatic fault is — `design-2026-12-25-templatic-faults.md`, 25 December 2026 — DESIGNED by Fable on his *"Yes, start it"*; RULED the same day, all four as recommended (*"as recommended"*)
