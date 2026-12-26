@@ -313,6 +313,8 @@ Each is `origin: extension`.
 
 **Before Episode 2 is drafted. Fable's (design).**
 
+*Designed 26 December 2026:* all six are in `design-2026-12-26-venice-six-designs.md`, with six numbered choices held for his ruling.
+
 1. The learner: how he stands, works and talks, and three things he thinks the trade gets wrong.
 2. The bench: one room, to the twenty-ninth-century look (kept, clean, nothing glows).
 3. His table: what a page of it holds, and what it is written on.
