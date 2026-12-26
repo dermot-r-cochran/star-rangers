@@ -1,0 +1,3 @@
+### Added
+
+- **S24E02, *On the Thursday*, published** (`src/seasons/s24/e02/`, `story-bible/intake-2026-12-26-s24e02.md`, `story-bible/open-questions.md`, 2026-12-26, Fable). One chapter in two viewpoints, Nives Ghezzo and Tullio Ravagnan: the learner's first week, an hour over a door edge, and a question asked on the Monday and again on the Thursday. Drafted at his *"Start drafting Episode 2"* (`origin: his`) on the ruled treatment and designs (`origin: accepted`); the prose is `origin: extension`. Dermot read it and ruled *"Publish as recommended"*, (a) on all five choices (`origin: accepted`). No picture.

@@ -243,6 +243,21 @@ reading*.
 
 ---
 
+## S24E02, *On the Thursday* — `intake-2026-12-26-s24e02.md`, 26 December 2026 — DRAFTED by Fable on his *"Start drafting Episode 2"*; RULED 26 December 2026, *"Publish as recommended"*, (a) on all five
+
+His direction, 26 December 2026, verbatim (`origin: his`): *"Start drafting Episode 2"*. One chapter, S24E02C01, two viewpoints (Nives Ghezzo, then Tullio Ravagnan), early winter 2826 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 26 December 2026: all five choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
+
+**The five choices, each RULED (a)** (basis and cost are in the intake):
+
+1. **Where the third showing happens:** (a) Flavia takes him down the stair and shows him on Monday's door; (b) at the top door, with the plate held in place; (c) she writes it.
+2. **What the keep on Thursday's door is for:** (a) never answered: the door has shut by its own lean for twenty-two years with a latch that never caught; (b) a door whose keep has a plain use the reader can supply.
+3. **How Nives's block ends, and his line nearest to pointing:** (a) as drafted: *"She left that part out, and began again."*, and his *"This door did not want to be at the wall. It wanted to be where it was."* kept; (b) her block ends on *"it did not fit anywhere in an account of having been right"*; (c) end her block a sentence earlier and cut his two sentences.
+4. **His two phrases, first used here:** (a) *"I don't know yet"* and *"It will do"*, with *"It would do."* at the close; (b) the first only; (c) neither.
+5. **The question, one word apart** (*a keep* on the Monday, *the keep* on the Thursday): (a) keep the difference; (b) the same five words on both days.
+
+**Settled in the intake and his to overrule:** seventeen items, among them the house and its stair of nineteen treads, the unnamed householder, the times, the four slates, the two signals used, the bench in two paragraphs with the card in his head, and that his table, the word *below*, why he came up and his three opinions are all held for later episodes. **Owed:** his reading and ruling; an Opus read of the door's physics, the trade words, the sums, the `canon_facts` and the description; the counter-critic, which was not run.
+
+
 ## Season 24: the six designs owed before Episode 2 — `design-2026-12-26-venice-six-designs.md`, 26 December 2026 — DESIGNED by Fable; RULED 26 December 2026, *"All as recommended"*, (a) on all six
 
 **RULED 26 December 2026: all six choices (a)** (`origin: accepted`), verbatim *"All as recommended"*. He was shown a passage or a summary of each design in chat, and each choice in short with its options and some of the costs; he was not shown the whole file. The learner is **Tullio Ravagnan**: one web search on Opus found nobody of that full name (none found, not none exists). He was told that choices 3 (a) and 6 (a) still rest on unchecked practical points, and that either comes back to him if its check fails.
