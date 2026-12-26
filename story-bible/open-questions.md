@@ -251,7 +251,7 @@ His direction, 26 December 2026, verbatim (`origin: his`): *"Start drafting Epis
 
 1. **Where the third showing happens:** (a) Flavia takes him down the stair and shows him on Monday's door; (b) at the top door, with the plate held in place; (c) she writes it.
 2. **What the keep on Thursday's door is for:** (a) never answered: the door has shut by its own lean for twenty-two years with a latch that never caught; (b) a door whose keep has a plain use the reader can supply.
-3. **The two lines nearest to pointing:** (a) keep both; (b) cut *"This door did not want to be at the wall. It wanted to be where it was."*; (c) end Nives's block one sentence earlier.
+3. **How Nives's block ends, and his line nearest to pointing:** (a) as drafted: *"She left that part out, and began again."*, and his *"This door did not want to be at the wall. It wanted to be where it was."* kept; (b) her block ends on *"it did not fit anywhere in an account of having been right"*; (c) end her block a sentence earlier and cut his two sentences.
 4. **His two phrases, first used here:** (a) *"I don't know yet"* and *"It will do"*, with *"It would do."* at the close; (b) the first only; (c) neither.
 5. **The question, one word apart** (*a keep* on the Monday, *the keep* on the Thursday): (a) keep the difference; (b) the same five words on both days.
 
