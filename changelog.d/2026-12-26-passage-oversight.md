@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for Eden's Passage oversight** (`src/lore/eden-passage-oversight.md`, 2026-12-26, Fable). The office that holds the fold approach at Eden gets a page: the clearance list, the watch's notices and the seal they are passed under, the seam with the Compact, the two desks, who comes from it, and the independent reference. It is gathered from Seasons 1, 2, 4, 9 and 10 and answers nothing the chapters leave open. `origin: his` for the direction of 15 December 2026; `origin: extension` for sixteen derived statements and the choices of form, listed with eighteen unmended seams in `story-bible/intake-2026-12-26-passage-oversight.md`. Linked from Iklix Varn's, the Certification Office's and Eden's pages. No picture yet.

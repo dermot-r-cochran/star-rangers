@@ -100,7 +100,7 @@ Temporary works are notified, not certified, and need no countersign. The notice
 
 ([Read Something (S10E02C01)](/star-rangers/seasons/s10/e02/s10e02c01/))
 
-The notice of the permanent works came on the eighty-seventh day, in the summer. It said that for two shifts *monitoring carried by the mount will register the works and nothing else*. It said that no approach was booked to the dock ring's fold side for either shift, and that the Passage oversight had been told.
+The notice of the permanent works came on the eighty-seventh day, in the summer. It said that for two shifts *monitoring carried by the mount will register the works and nothing else*. It said that no approach was booked to the dock ring's fold side for either shift, and that the [Passage oversight](/star-rangers/lore/eden-passage-oversight/) had been told.
 
 Eden's notices of works that touch the approach monitoring end with a standing clause. In the notice of the eighty-seventh day it was the last line, in smaller type:
 
