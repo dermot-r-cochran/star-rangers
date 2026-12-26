@@ -243,6 +243,16 @@ reading*.
 
 ---
 
+## Debt, wealth and excess in the present — `design-2026-12-26-debt-and-wealth.md`, 26 December 2026 — DESIGNED by Opus on his *"Write them up"*; FIVE CHOICES OPEN
+
+His direction, verbatim (`origin: his`): *"A financial and economic system that somehow avoids severe debts and bankruptcy as well as extremes of wealth and excess consumption"*. Four rules: a debt belongs to the undertaking and not the person; money is for using; paying more does not move anyone forward; excess is unfashionable and not forbidden. Story bible only. **Open, (a) recommended in each** (`origin: recommendation`; basis and cost are in the file):
+
+1. **How far it reaches:** (a) the custom of human settled space, with old concerns and the far frontier as exceptions; (b) one law everywhere; (c) the Solar System only.
+2. **Who bears a failed undertaking:** (a) those who put up the cost, never the people who tried; (b) a common fund; (c) shared up to a limit.
+3. **What stops a personal fortune:** (a) unused entries lapse after a time, and at death; (b) at death only; (c) a ceiling.
+4. **How the scarce is shared out:** (a) need first, then turn, and paying more does not change the order; (b) need, then price; (c) by lot once need is met.
+5. **Concerns, which do not die:** (a) a fund names what it is for and whom it serves, and the old concerns, Halvern first, stand outside; (b) concerns lapse too; (c) say nothing.
+
 ## S24E04, *Two Oars* — `intake-2026-12-26-s24e04.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; RULED 26 December 2026, *"Publish as recommended"*, (a) on all three
 
 His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 4"*. One chapter, S24E04C01, two scenes and three blocks in two viewpoints (Bruna Pavan, Flavia Zennaro; then Flavia Zennaro), spring 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 26 December 2026: all three choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
