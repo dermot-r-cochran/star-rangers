@@ -243,11 +243,11 @@ reading*.
 
 ---
 
-## S24E02, *On the Thursday* — `intake-2026-12-26-s24e02.md`, 26 December 2026 — DRAFTED by Fable on his *"Start drafting Episode 2"*; HELD for his reading, five choices OPEN
+## S24E02, *On the Thursday* — `intake-2026-12-26-s24e02.md`, 26 December 2026 — DRAFTED by Fable on his *"Start drafting Episode 2"*; RULED 26 December 2026, *"Publish as recommended"*, (a) on all five
 
-His direction, 26 December 2026, verbatim (`origin: his`): *"Start drafting Episode 2"*. One chapter, S24E02C01, two viewpoints (Nives Ghezzo, then Tullio Ravagnan), early winter 2826 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. The pull request is held and not merged.
+His direction, 26 December 2026, verbatim (`origin: his`): *"Start drafting Episode 2"*. One chapter, S24E02C01, two viewpoints (Nives Ghezzo, then Tullio Ravagnan), early winter 2826 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 26 December 2026: all five choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
 
-**Open, and his** (each `origin: recommendation`; (a) is recommended; basis and cost are in the intake):
+**The five choices, each RULED (a)** (basis and cost are in the intake):
 
 1. **Where the third showing happens:** (a) Flavia takes him down the stair and shows him on Monday's door; (b) at the top door, with the plate held in place; (c) she writes it.
 2. **What the keep on Thursday's door is for:** (a) never answered: the door has shut by its own lean for twenty-two years with a latch that never caught; (b) a door whose keep has a plain use the reader can supply.
