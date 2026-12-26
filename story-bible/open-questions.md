@@ -249,7 +249,7 @@ His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 4"*. 
 
 **The three choices, each open, (a) recommended** (basis and cost are in the intake):
 
-1. **The two sentences that join the stern oar to the stay:** (a) as drafted, *"She could not have got at the stern oar if she had wanted to."* and *"That stay she could get at."*; (b) cut the first; (c) cut both.
+1. **Whether any sentence joins the stern oar to the stay** (this one sits on a limit of the brief): (a) as drafted, none does; (b) add *"She could not have got at the stern oar if she had wanted to."* and *"That stay she could get at."*; (c) those, and also *"She would only have had to leave a stay alone until he reached the top."*
 2. **The close:** (a) as drafted, *"The stair was thirty-five minutes from the bench by the short way. She had chosen it for that."*; (b) end one sentence earlier; (c) end on *"She took the bag and went."*
 3. **Whether the reader waits with her for the reason:** (a) as drafted: Bruna's block ends as her blade stays in the water, and the working boat is only in Flavia's block; (b) Bruna's block names the working boat and its hour before she turns.
 
