@@ -10,7 +10,7 @@ known_note: "Known on Eden to the people whose work passes through it: the habit
 revealed_by: s10e01c01
 ---
 
-The Certification Office certifies and files, and the record knows it by a question about one of its own files that it could not answer.
+A certification answers what it was asked. In the spring of 2828 UCSD the rest was in a second file.
 
 The **Certification Office** is the office on the Compact side of [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/)'s ring where the habitat certifies structural work and files the record. Eden's civil administration runs under the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/), and the ring is the habitat's own to certify. The office is two hundred metres further round the ring from the compartment where the Star Rangers' fold-approach watch stands its shift. Past it on the Compact side, in a corridor, is the room the Compact lends [Orbital Five-O](/star-rangers/characters/kai-larsen/).
 
@@ -18,7 +18,7 @@ The record follows the office through one year, 2828 UCSD, and through the paper
 
 ## The Counter and the Wall
 
-The office has a long counter. Behind it is a wall of leaf-sets, hung on rails. A leaf-set is a set of [record leaves](/star-rangers/glossary/record-leaf/), and the one the record sees hung there is a whole file.
+The office has a long counter. Behind it is a wall of leaf-sets, hung on rails. The one leaf-set the record sees hung there is a whole file.
 
 The record follows one clerk at the counter and does not name him. He was there in the spring of 2828 UCSD and again in the summer.
 
@@ -120,7 +120,7 @@ The Deputy took the countersigned leaf round to the office. The clerk checked th
 
 > "The engineers asked whether their note wanted striking. I said I didn't know whose question that was."
 
-He added: "So it went up as it was."
+He added: "So it went up as it was." ([Both Documents (S10E07C01)](/star-rangers/seasons/s10/e07/s10e07c01/))
 
 The record shows a log put in with its copy this once. Whether one now goes up the ring with every certification copy, it does not say.
 

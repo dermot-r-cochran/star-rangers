@@ -32,7 +32,7 @@ In page order. *Record* means a chapter states it. Statements that are chosen ar
 | Two hundred metres further round the ring from the watch's compartment | **Chosen** (the identification). S09E01C01: *"two hundred metres further around the ring, on the Compact's side, an office that would one day send a Deputy of hers a log with one line too many in it"*; S09E01C05: *"the office two hundred metres round the curve"* |
 | Past it, in a corridor, the room the Compact lends Five-O | S10E01C03, Varn's block and the `location:` line |
 | A long counter; a wall of leaf-sets on rails | S10E07C01, scene 2: *"across the long counter"*, *"the wall of leaf-sets behind him"*, *"hung the leaf-set on its rail"* |
-| A leaf-set is a set of record leaves; the one seen hung is a whole file | **Chosen** (the first half). The second half is S10E07C01: *"the certification, the countersign, and the log behind them, in one file"* |
+| The one leaf-set seen hung is a whole file | S10E07C01: *"the certification, the countersign, and the log behind them, in one file"*. What the leaves are is not said. See seam 21 |
 | One clerk, the same in spring and summer, unnamed; *he* | S10E07C01: *"the same clerk. He took the countersigned leaf"*. S10E01C01 gives the clerk no pronoun |
 | The Rangers hold no authority on the Compact side | `eden-space-habitat.md`; `eden-ring-rail.md`, *The Hub-Ward Restriction*; S10E01C06, third `canon_facts` line |
 | The tab a courtesy and not a rank; the clerk courteous back | S10E01C01, Varn's block |
@@ -104,12 +104,11 @@ Not stated and not marked: who brought the crew's log to the office, and when; w
 
 ## Chosen, not ruled
 
-Each is **origin: extension**, of the direction above. The first seven say something about the world, each derived from the chapters. The rest are form. All are his to amend.
+Each is **origin: extension**, of the direction above. The first six say something about the world, each derived from the chapters. A seventh in the first draft, that a leaf-set is a set of record leaves, was cut before landing (seam 21). The rest are form. All are his to amend.
 
 | Choice | What was chosen | Note |
 |---|---|---|
 | The unnamed office of Season 9 | The office *two hundred metres* round the ring in S09E01C01 and S09E01C05 is the Certification Office, so the page gives the distance | S09E01C01 says it is the office that *"would one day send a Deputy of hers a log with one line too many in it"*. The alternative was to leave the distance out |
-| Leaf-sets | A leaf-set is a set of record leaves | The glossary calls the record leaf the standard working medium and shows it on the habitats. No chapter says *record leaf* of the office's leaves |
 | The reconciliation desk | The party of record named *the reconciliation desk, Compact Administration* is the desk of S10E01C03 where five habitats' paperwork is laid side by side once a quarter | Both chapters describe it the same way; neither names it in the other's words. See seam 1 |
 | The contractor of record | Said in the Archive's voice to be the crew's log-keeper | It is Kattik's statement, in Kattik's block |
 | Items | *A certification names its items or says that it has none* | A wording for what three chapters show. No chapter defines an item |
@@ -119,8 +118,9 @@ Each is **origin: extension**, of the direction above. The first seven say somet
 | Category | *Institutions* | |
 | No `era` | Left out | No founding is on record (`known-in-story.md`: a subject whose date the record does not hold carries none) |
 | `revealed_by` | `s10e01c01` | The first chapter whose prose names the office. S09E01C01 comes earlier in story order and does not name it. No `revised_by`: the page is new |
-| Tags | `eden`, `orbital-habitats-compact`, `orbital-five-o`, `certification`, `jurisdiction`, `records`, `institutions` | `orbital-five-o` is Season 10's thread, so the editions that carry the chapters carry the page. No children's-tier tag: the season is not on that tier. No tier gate is touched |
+| Tags | `eden`, `orbital-habitats-compact`, `orbital-five-o`, `certification`, `jurisdiction`, `records`, `institutions` | `orbital-five-o` is Season 10's thread, and a tag that matches an edition's thread carries the page there (`hasMatchingTag` in `lib/content-filter.js`), so the editions that carry the chapters carry the page. No children's-tier tag: the season is not on that tier. No tier gate is touched |
 | One year | Every practice is stated as 2828 UCSD shows it, with one sentence saying so | No rule is asserted of other years or other work |
+| The opening line | *A certification answers what it was asked. In the spring of 2828 UCSD the rest was in a second file.* | The Archive opens on a dry line. It is S10E01C01 in two sentences: the two documents *"agreed about everything the certification had asked"*, and the log was *"in a second file"*. It passes no judgement on the office |
 | The order of the page | The counter and the wall, certified twice, the certification, the log, the question, notices, the ninety-sixth day, what is not held | The page ends its body on two crews' lines, the first marked and the second not, and draws nothing from that |
 | The link to *What Nobody Certifies* | One sentence, saying it is a different subject | The link is true as far as that: that page is about what is certified elsewhere in the record and the one thing no office certifies. The two pages share the `certification` tag. See seam 20 |
 | Orbital Five-O's link | To Kai Larsen's page | Four other lore pages link the task force that way; it has no lore page |
@@ -166,6 +166,7 @@ No figure is new and no span is computed. Each is copied.
 18. **Printed.** The clerk *printed* the log in the spring. In the summer the log itself hangs in the file. Whether the spring's log was a leaf or a held record is not said.
 19. **Varn's page** is in step with the chapters. Smith's, Kattik's and Tikket's pages give the certification and do not name the office, so none was linked.
 20. ***What Nobody Certifies*.** Its list, *What Is Certified*, names hulls, routes, people and minds, each with a body. A habitat certifying its own structure is a fifth kind of certification, not on that list. The list does not claim to be complete, so nothing is contradicted, and that page was not edited.
+21. **What the leaves are.** The office files *leaf-sets*, and the glossary's record leaf is stiff and is not paper. S10E02C01 calls the habitat's notice *"a leaf of paper from across the ring"*, and S10E06C01 has the watch's older notices on *"leaves that had gone soft at the edges"*. The glossary itself says the Compact runs its freight forms as paper originals. So no chapter settles whether the office's leaves are record leaves or paper. The page says *leaf-sets*, as S10E07C01 does, and links the glossary entry only under *See also*.
 
 ## Owed
 
