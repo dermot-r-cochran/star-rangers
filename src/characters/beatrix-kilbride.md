@@ -15,7 +15,7 @@ description: "The cargo captain who flew the first confirmed extrasolar transit 
 
 Beatrix Kilbride flew the first ship through a fold route on a model that made the flight correct rather than authorised, and eleven years later she was teaching the same corridor to people who would fly it under a charter. The record has her at both ends and almost nowhere in between.
 
-She was a cargo captain who had watched [Eden's](/star-rangers/lore/eden-space-habitat/) compliance apparatus for three years before she took the *Constant Margin* out. Three names were on the manifest, hers and Renner's and Dez's, and she had personally overseen every hour of hauler modification listed under all three, which was not standard practice for a cargo captain.
+She was a cargo captain who had watched [Eden's](/star-rangers/lore/eden-space-habitat/) compliance apparatus for three years before she took the [*Constant Margin*](/star-rangers/lore/constant-margin/) out. Three names were on the manifest, hers and Renner's and Dez's, and she had personally overseen every hour of hauler modification listed under all three, which was not standard practice for a cargo captain.
 
 ## Known History
 

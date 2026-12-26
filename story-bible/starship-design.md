@@ -1403,8 +1403,9 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
   two flat panels in one plane, each 27 m by 105 m (2,835 m²). At about
   10 kg/m² (*assumed*) they are 57 t, entered above as 60. Under way they
   glow a dull orange, because they would, and they are the one lit thing
-  on the hull. In the corridor, and at the ring, nothing is lit but a
-  steady point at the collar.
+  on the hull. With the drive down, as at the ring, nothing is lit but a
+  steady point at the collar. Whether the drive is up or down inside the
+  corridor is not said here.
 - **Weight** (derived from the trade; *chosen*). **Nothing is spun.**
   Lasting weight is always spun (principle 13), and weight is spun where
   people live long (principle 6). A hull whose legs are five days long,
