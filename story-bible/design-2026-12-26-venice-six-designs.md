@@ -1,6 +1,8 @@
 # Design: the six designs owed before Episode 2 of *The Second Showing* (26 December 2026)
 
-**Status. DESIGNED by Fable, 26 December 2026. Six numbered choices are his and are not ruled.** Story bible only. No chapter, no scene, no page under `src/` and no image prompt is made or changed. Nothing here is canon until a chapter shows it. The pull request that carries this file stays open for his ruling. Indexed in `open-questions.md`. Fable 5.2 wrote it and worked its figures by script. Opus has not yet read it.
+**RULED 26 December 2026: all six choices (a)** (`origin: accepted`), verbatim *"All as recommended"*. He was shown a passage or a summary of each design in chat, and each choice in short with its options and some of the costs; he was not shown the whole file. The learner is **Tullio Ravagnan**: one web search on Opus found nobody of that full name (none found, not none exists). He was told that choices 3 (a) and 6 (a) still rest on unchecked practical points, and that either comes back to him if its check fails. Everything under *Settled here* stays his to overrule. Where a line below says a choice is open or not ruled, it is as first written.
+
+**Status, as first written. DESIGNED by Fable, 26 December 2026. Six numbered choices are his and are not ruled.** Story bible only. No chapter, no scene, no page under `src/` and no image prompt is made or changed. Nothing here is canon until a chapter shows it. The pull request that carries this file stays open for his ruling. Indexed in `open-questions.md`. Fable 5.2 wrote it and worked its figures by script. Opus has not yet read it.
 
 **What this is.** `venice-season-treatment.md`, *Before Episode 2 is drafted*, lists six designs that are Fable's: the learner, the bench, his table, the hand signals, the boat and its society, and the households of Episodes 3 and 5. This file holds all six. It then lists the choices that are his, what was settled without asking him, what is owed before Episode 2, and what Opus must check.
 
@@ -17,9 +19,9 @@
 
 ---
 
-## 1. The learner: Tullio Penzo
+## 1. The learner: Tullio Ravagnan
 
-*Extends the treatment's choice 5 (a), its cast table, and its lines under* Settled here. *The surname is choice 1 below.*
+*Extends the treatment's choice 5 (a), its cast table, and its lines under* Settled here. *The surname is choice 1 below, ruled (a).*
 
 **On file already.** He is 57 at the opening, born 2769 UCSD. He spent thirty years on the staff of the platform system, a level down, from 2796. There, *"a tolerance is a number and nothing is touched before it is measured twice"*, and for thirty years *"a number had been brought to him, and he had said whether it would do"*. He is fit, exact, and slow by method and not by age. He talks when he has something to say. He is not wise and not humble. He carries the bag.
 

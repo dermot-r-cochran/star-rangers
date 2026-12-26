@@ -1,6 +1,6 @@
 # Venice: *The Second Showing* (proposed Season 24)
 
-**RULED 26 December 2026: all thirteen choices (a), as recommended** (`origin: accepted`). In the rounds he was shown choices 1 and 2 with their options, and the recommended answer to each of the other eleven in short. Asked *"Shall I go ahead with Season 24 in Venice, with all thirteen choices as recommended?"*, he answered, verbatim: *"Yes, as recommended"*. He was not shown the costs, or the options not taken for choices 3 to 13. The learner's name, Tullio Penzo, was shown to him as part of choice 5. The working titles and everything under *Settled here* stay chosen, not ruled, and his to amend. Where a line below says a choice is open, it is as first written.
+**RULED 26 December 2026: all thirteen choices (a), as recommended** (`origin: accepted`). In the rounds he was shown choices 1 and 2 with their options, and the recommended answer to each of the other eleven in short. Asked *"Shall I go ahead with Season 24 in Venice, with all thirteen choices as recommended?"*, he answered, verbatim: *"Yes, as recommended"*. He was not shown the costs, or the options not taken for choices 3 to 13. The learner's name, Tullio Penzo, was shown to him as part of choice 5. **It is now Tullio Ravagnan,** ruled the same day (`design-2026-12-26-venice-six-designs.md`, choice 1 (a)), because Gilberto Penzo is a real Venetian builder and author on lagoon boats. Where *Penzo* stands below, it is as first written. The working titles and everything under *Settled here* stay chosen, not ruled, and his to amend. Where a line below says a choice is open, it is as first written.
 
 **Status, as first written.** TREATMENT, drafted by Fable on 25 December 2026. **Nothing here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, no thread is registered, `lib/storyline-threads.js` is not edited, and no image prompt is written. The approved scene draft is not touched. Thirteen numbered choices are his. They are indexed in `open-questions.md`. Opus has recomputed the figures, and all agree (*Opus review*, below). The pull request that carries this file stays open for his ruling.
 
@@ -125,7 +125,7 @@ What no season has made its whole matter, and this one does: **a skill crossing 
 |---|---|---|
 | **Flavia Zennaro** | House repairer, 39 at the opening. Ruled and approved; nothing is added to her here but what the outline has her do | E01, E03, E04, E05, E06, E07 |
 | **Nives Ghezzo** | Her working partner of fifteen years. Approved in the scene | E01, E02, E06, E07 |
-| **Tullio Penzo** (name chosen, not ruled; *he*, chosen) | The learner. 57 at the opening, thirty years on the staff of the platform system, a level down. Fit, exact, slow by method and not by age. He talks when he has something to say. He is not wise and not humble, and he thinks some of the trade's habits are guesswork | E02, E03, E05, E07 |
+| **Tullio Ravagnan** (surname ruled 26 December 2026, first written *Penzo*; *he*, chosen) | The learner. 57 at the opening, thirty years on the staff of the platform system, a level down. Fit, exact, slow by method and not by age. He talks when he has something to say. He is not wise and not humble, and he thinks some of the trade's habits are guesswork | E02, E03, E05, E07 |
 | **Orsola** | Householder. Approved in the scene. Her house is where the season opens and closes | Seen from outside |
 | **The rowing partner** | The other oar in a two-oar boat. Not named until the chapter needs it (the design, section 1) | E04 |
 | **Householders of E03 and E05** | Not named here. Each takes *"about one sentence to adjust, and then talks about the door"*, and the sentence is not shown | Seen from outside |
@@ -294,7 +294,7 @@ Each is `origin: extension`.
 
 - **No page is written before a chapter lands.** `scripts/validate-content.js` asks a chapter for two viewpoints and does not ask a viewpoint for a page, and `CLAUDE.md` says *"An id with no page stays plain text"*. Season 20 ran on that. After Episode 1 lands, Flavia's page is offered as a proposal, since the ruling that made her named *"a new character and page"* as its cost. The glossary entry for the Answering Book follows the same chapter, as a revision.
 - **The scene's chapter title, *The Stair Door*, is a working title.** The scene draft has none. Placing the scene is a scaffold, the front matter the schema requires (*Owed before Episode 1*) and a paste. It changes no word of the scene.
-- **`flavia-zennaro` and `nives-ghezzo`** stay as the scene has them. The learner's id would be `tullio-penzo`.
+- **`flavia-zennaro` and `nives-ghezzo`** stay as the scene has them. The learner's id would be `tullio-ravagnan`.
 - **The stair is mended off the page,** in the week after Episode 1.
 - **Orsola's nephew is gone by Episode 7.** He was *"staying the month"*.
 - **How he heard she wanted a learner is one line:** Nives had told half the city.
@@ -313,7 +313,7 @@ Each is `origin: extension`.
 
 **Before Episode 2 is drafted. Fable's (design).**
 
-*Designed 26 December 2026:* all six are in `design-2026-12-26-venice-six-designs.md`, with six numbered choices held for his ruling.
+*Designed 26 December 2026:* all six are in `design-2026-12-26-venice-six-designs.md`, with six numbered choices, all RULED (a) the same day, *"All as recommended"*.
 
 1. The learner: how he stands, works and talks, and three things he thinks the trade gets wrong.
 2. The bench: one room, to the twenty-ninth-century look (kept, clean, nothing glows).

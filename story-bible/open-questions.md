@@ -243,11 +243,13 @@ reading*.
 
 ---
 
-## Season 24: the six designs owed before Episode 2 — `design-2026-12-26-venice-six-designs.md`, 26 December 2026 — DESIGNED by Fable; SIX CHOICES OPEN, held for his ruling
+## Season 24: the six designs owed before Episode 2 — `design-2026-12-26-venice-six-designs.md`, 26 December 2026 — DESIGNED by Fable; RULED 26 December 2026, *"All as recommended"*, (a) on all six
 
-**OPEN.** Drafted on his ruling of 26 December 2026 on the season's thirteen choices, verbatim *"Yes, as recommended"* (`origin: accepted`), which made six designs the next step, and on his *"Yes, add them"* of the same day (`origin: accepted`), for a householder who is generous, whom everybody relies on and nobody asks. The file holds the learner, the bench, his table with a worked page, eight hand signals, the two-oar boat and its society, and the households of Episodes 3 and 5. Story bible only: no chapter, no page under `src/` and no image prompt. Each choice is `origin: recommendation`; the rest is `origin: extension`; every new name is chosen, not ruled. None of the thirteen is reopened.
+**RULED 26 December 2026: all six choices (a)** (`origin: accepted`), verbatim *"All as recommended"*. He was shown a passage or a summary of each design in chat, and each choice in short with its options and some of the costs; he was not shown the whole file. The learner is **Tullio Ravagnan**: one web search on Opus found nobody of that full name (none found, not none exists). He was told that choices 3 (a) and 6 (a) still rest on unchecked practical points, and that either comes back to him if its check fails.
 
-**The six choices, each with (a) recommended.**
+Drafted on his ruling of 26 December 2026 on the season's thirteen choices, verbatim *"Yes, as recommended"* (`origin: accepted`), which made six designs the next step, and on his *"Yes, add them"* of the same day (`origin: accepted`), for a householder who is generous, whom everybody relies on and nobody asks. The file holds the learner, the bench, his table with a worked page, eight hand signals, the two-oar boat and its society, and the households of Episodes 3 and 5. Story bible only: no chapter, no page under `src/` and no image prompt. Each choice is `origin: recommendation`; the rest is `origin: extension`; every new name is chosen, not ruled. None of the thirteen is reopened.
+
+**The six choices, each RULED (a).**
 
 1. **The learner's surname, after the check:** (a) keep *Tullio* and change the surname, to the first of *Ravagnan*, *Voltolina* and *Tiozzo* that passes Opus's search, because Gilberto Penzo is a real and well-known Venetian builder and author on the boats of Episode 4; (b) keep *Tullio Penzo*, never in or near the boat; (c) a name of his.
 2. **Three things he thinks the trade gets wrong:** (a) a time is given from the doorway, nothing is kept, and sizes are settled at the frame, each with a day for it and a day against it; (b) replace the third with *the trade takes out old work it can see no reason for*, which ranks him over her; (c) three of his.
@@ -257,6 +259,31 @@ reading*.
 6. **The relied-on householder:** (a) Elda, in Episode 3, who wants the first hour at her own window, in a chair that is never moved, and has it; (b) Elda, with a want outside the house; (c) the household of Episode 5.
 
 **Settled in the file and his to overrule:** sixteen items, among them that his table is a bound log, that the word *stay* stays and is unchecked, that no Venetian boat word is used on the page, that the society has no name and no race, and that the second thing over the bench is not designed. **Resting on unchecked ground:** choice 3 (a) on whether a window can be made that way, and choice 6 (a) on how a shutter's stay is fixed and reached. **Owed:** his ruling; twenty checks by Opus, listed at the end of the file; then the draft of Episode 2.
+
+## A linguist's cycle on Thavren, *Ready to Be Told* — `scene-draft-2026-12-26-long-immersion.md`, `intake-2026-12-26-long-immersion.md`, 26 December 2026 — DRAFTED by Fable in a scheduled run, on his standing *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*; RULED 26 December 2026, *"All as recommended"*, (a) on all twelve; not placed
+
+**RULED 26 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: (a) on all twelve choices. He was shown the whole scene in chat first, and each choice in short with its options; he was not shown the costs. The scene stands as drafted, in the story bible only. It is not published, and it waits for the next season of *Young Star Rangers*. Everything under *Chosen, not ruled* in the intake that is not one of the twelve choices stays his to amend. Opus redid the sums the same day, and all agree.
+
+The idea is his, parked by ruling 13 of 13 December 2026 (`ideas.md`, *An immersion custom for linguists*): a young linguist lives inside another people's language for a full cycle before being recognised. The draft is `origin: extension` of the 15 December direction. Story bible only. Nothing is written to `src/`, nothing is canon, no thread or season is registered, and the scene is not placed.
+
+**What it holds.** Two scenes, 3,817 words, in the published chapters' shape. Kathir Ilango, a Deputy Officer of the Xenolinguistics Branch, sits his cycle with the meeting-chorus of Thavren. For six closings the keeping of the loud people ends on a line he takes for an old caution. On the desk's day 419 he finds that it has been about him for 396 days, and gives it back with *"Check me"*. The second viewpoint is a keeper's, Dhaven's. Then notes listing every reading and invention, and what the scene would make canon.
+
+**The twelve choices, each RULED (a),** with their options in the intake:
+
+1. **Whose custom:** the Xenolinguistics Branch school's, as a custom and never a regulation.
+2. **Which people:** the Ovruhn, at the meeting-chorus of Thavren.
+3. **The slot:** none yet; held for the next season of *Young Star Rangers*, whenever one is planned.
+4. **A full cycle on Thavren:** no day. *"The part has the one in it, and the one has heard that it has."* The desk's count is beside it, 419 days here.
+5. **The linguist:** Kathir Ilango, *he*, born on Antariksha.
+6. **The keeper:** Dhaven, *they*.
+7. **The custom's name on the page:** *sitting a cycle*. Not *immersion*.
+8. **The second viewpoint:** a keeper's.
+9. **What being recognised is:** none of the four kinds on `guild-distinctions.md`; a first reading under one's own name, and the Branch stops saying *candidate*.
+10. **Kathir's reading of what the language asks:** kept as his own, at fair, and stated nowhere as a fact of the language.
+11. **Whether this is the chapter that calls for the custom:** held as that chapter in waiting. Closing the pull request leaves the idea parked as it was.
+12. **How the `kiemeic-translation.md` check was read:** as a guard on the word and the shape. Nobody is translated or carried over, and the scene does not use the word.
+
+**Not settled by the draft:** whether the reader's edition of 2829 had what Kathir cites from it (the Codex holds the 2830 revision); one web search found no person called Kathir Ilango, which is *none found* only. The figures in the intake's *Sums* were redone on Opus and agree.
 
 ## The next season: *The Second Showing* (proposed Season 24) — `venice-season-treatment.md`, 25 December 2026 — TREATED by Fable under his direction of 15 December 2026; RULED 26 December 2026, all thirteen (a), *"Yes, as recommended"* (`origin: accepted`)
 
