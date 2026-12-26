@@ -1115,7 +1115,7 @@ Verbatim, in two turns of one conversation: *"Why the Hyperomnium does not need 
 
 **Held, then picked, 15 December 2026.** He held all five until the next season was planned (#2843). That season is Season 19 (`far-edge-season-treatment.md`), and he took its choice 3 (a) the same day, verbatim *"Yes, all eighteen"*: all five are used, seeds 2 and 5 as written and three adapted (seed 1 read as a Tally once off the hull, seed 3 as a list aboard where the seed has a habitat, seed 4 moved from a station deck to a hull). Nothing is drafted yet.
 
-## An immersion custom for linguists — parked from Sudowrite, ruled 13 December 2026, nothing drafted
+## An immersion custom for linguists — parked from Sudowrite, ruled 13 December 2026; one scene drafted and held, 26 December 2026
 
 From #2792 (ruling 13 in `intake-2026-12-13-open-questions.md`). Dermot's old Sudowrite story bible had a culture of linguists whose central custom was a long immersion: a young linguist lives inside another people's language for a full cycle before being recognised. It is parked here until a chapter needs it. It may become a custom of the Star Rangers' linguists or of one habitat's, not a separate people. Checks before use:
 - *xeno-* names a comparison across peoples, never a class of being;
@@ -1123,6 +1123,8 @@ From #2792 (ruling 13 in `intake-2026-12-13-open-questions.md`). Dermot's old Su
 - see `src/lore/kiemeic-translation.md`.
 
 `origin: extension` once used. Sudowrite's wording is not used.
+
+**Drafted and held, 26 December 2026** (`origin: extension`). One scene, *Ready to Be Told*, in `scene-draft-2026-12-26-long-immersion.md`, with twelve choices for him in `intake-2026-12-26-long-immersion.md`. It is not published or placed, and the idea stays parked until he rules. The three checks above are unchanged.
 
 ## A name and temperament pool for unnamed crew — from Sudowrite, ruled 13 December 2026, nothing drafted
 

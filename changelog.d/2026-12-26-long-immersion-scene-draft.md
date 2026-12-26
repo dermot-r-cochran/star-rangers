@@ -1,0 +1,3 @@
+### Added
+
+- **A held scene draft for the linguists' long stay** (`story-bible/scene-draft-2026-12-26-long-immersion.md`, `story-bible/intake-2026-12-26-long-immersion.md`; 2026-12-26, Fable; `origin: extension` of Dermot's 15 December direction, on the idea he parked on 13 December). Story bible only: one chapter-length scene, *Ready to Be Told*, in which a Deputy of the Xenolinguistics Branch sits a cycle with the meeting-chorus of Thavren. Nothing is published or placed, and no page under `src/` changes. Twelve choices are open for him, indexed in `open-questions.md`; `ideas.md` notes that a draft exists.
