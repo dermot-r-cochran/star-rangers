@@ -1,12 +1,14 @@
 # Intake: narcotics, medicine and the old vices (26 December 2026)
 
-Story bible only. No page under `src/` changes. Recorded by Opus.
+Recorded by Opus. The page paragraph was approved by him the same day and is on `src/lore/civilisation-comparison.md`.
 
 ## His words (`origin: his`)
 
 - *"Narcotics did not survive the 23rd century and medicine transformed around that time"*
 - Asked which count he meant: *"Yes, 23rd century CE"*
 - *"Most vices became impossible or less available or less of a temptation"*, and then *"or simply not meeting any plausible need"*
+- *"Lying becomes much harder in the digital age; except as social niceness"*
+- On the paragraph below, shown to him in full in two parts: *"Record and publish"* (`origin: accepted`)
 
 ## What it fixes
 
@@ -30,10 +32,14 @@ Story bible only. No page under `src/` changes. Recorded by Opus.
 5. **What *most* leaves.** The vices that no medicine and no plenty removes, such as pride, envy and lying. This agrees with the page's own line that most remaining suffering is caused by people, *"by mistake, or by a lie"*.
 6. **It is not a boast.** The present did not become better people. Much of what tempted them stopped being worth the trouble.
 
+7. **Lying is harder because a record is hard to falsify, not because people are watched.** What someone says at their own table is on nobody's record. A chapter must not turn this into surveillance.
+8. **What still works** is leaving something out, saying only true things that mislead, being honestly wrong, and lying to oneself. A lie that succeeds is rare and serious, which serves the ruling that the villains are falsehood and never a person.
+9. **Social niceness is manners and not evidence.** Both people know what is meant, so nobody is deceived and truth is not made relative.
+
 Nothing here names a real drug, law, policy or movement, and no character is given a history with any of it.
 
-## Proposed for the page, awaiting his word
+## On the page, approved by him
 
-In *Enough, and Nothing Wasted*, after *"as a warning, and then it heals."*:
+In *Enough, and Nothing Wasted*, as its own paragraph after the one on medicine. He was told it would follow *"as a warning, and then it heals."*; placed there it cut the medicine paragraph in two, so it follows that paragraph instead, straight after *"by mistake, or by a lie."* The words are as he saw them.
 
-> Narcotics did not outlast the 23rd century CE. Once medicine could mend what was causing the pain, and could treat a craving as one more injury, there was little left for them to do. Most of the old vices went in much the same way. Some became impossible and some hard to come by, and others lost their pull or no longer met any need that anyone had.
+> Narcotics did not outlast the 23rd century CE. Once medicine could mend what was causing the pain, and could treat a craving as one more injury, there was little left for them to do. Most of the old vices went in much the same way. Some became impossible and some hard to come by, and others lost their pull or no longer met any need that anyone had. Lying did not go, but it became much harder, because a record keeps its own history and people ask to see it. What passes easily is the small kindness at a supper table, and nobody there is deceived.

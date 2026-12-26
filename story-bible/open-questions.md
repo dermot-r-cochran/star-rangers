@@ -243,9 +243,9 @@ reading*.
 
 ---
 
-## Narcotics, medicine and the old vices — `intake-2026-12-26-medicine-and-vices.md`, 26 December 2026 — RECORDED from his words; one page wording AWAITING HIM
+## Narcotics, medicine and the old vices — `intake-2026-12-26-medicine-and-vices.md`, 26 December 2026 — RECORDED from his words; the page paragraph APPROVED, *"Record and publish"*
 
-His, verbatim: *"Narcotics did not survive the 23rd century and medicine transformed around that time"*; *"Yes, 23rd century CE"*; *"Most vices became impossible or less available or less of a temptation"*; *"or simply not meeting any plausible need"*. The century is 2201 to 2300 CE (2401 to 2500 UCSD). Six readings are `origin: recommendation`. **Awaiting him:** four sentences for *Enough, and Nothing Wasted*, quoted in the file.
+His, verbatim: *"Narcotics did not survive the 23rd century and medicine transformed around that time"*; *"Yes, 23rd century CE"*; *"Most vices became impossible or less available or less of a temptation"*; *"or simply not meeting any plausible need"*; *"Lying becomes much harder in the digital age; except as social niceness"*. The century is 2201 to 2300 CE (2401 to 2500 UCSD). Nine readings are `origin: recommendation`. One paragraph is on *Enough, and Nothing Wasted* (`origin: accepted`). Nothing is open.
 
 ## Debt, wealth and excess in the present — `design-2026-12-26-debt-and-wealth.md`, 26 December 2026 — DESIGNED by Opus on his *"Write them up"*; RULED 26 December 2026, *"All as recommended"*, (a) on all five
 
