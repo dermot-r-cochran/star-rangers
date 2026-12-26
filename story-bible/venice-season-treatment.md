@@ -318,7 +318,11 @@ Each is `origin: extension`.
 3. His table: what a page of it holds, and what it is written on.
 4. The hand signals the season uses, drawn from the *"few dozen"* the design gives the trade. Two are on file: the closed fist and the flat hand.
 5. The boat and the society, if choice 11 (a).
-6. The households of E03 and E05, known by household and not placed.
+6. The households of E03 and E05, known by household and not placed. **One of them has a person who is generous, whom everybody relies on and nobody asks.** Dermot, 26 December 2026, verbatim: *"Yes, add them"* (`origin: accepted`), when asked *"Shall I add that person to the household designs for Season 24?"* The rest of this item is a reading, offered to the designer and his to amend:
+   - **Where:** the householder of E03 is the closest fit. The outline already has Tullio ask her how she closes the shutter and hear *"the answer to its end"*. He may be the first in some while to ask her anything.
+   - **What the page shows:** what others bring to her door and leave with, seen in passing from the job. Nobody remarks on it, and the word *kind* is not used of her.
+   - **Limits:** nobody is a villain, and those who rely on her are busy, not calculating. She is not rescued, corrected or taught to refuse, and Tullio's question does not mend anything. She stays a householder seen from outside (choice 7), with one thing she wants for herself.
+   - **Apart from:** Kate Ukrainka, who made her messages small for one person and stopped. This is a whole stair's habit, and it has not stopped.
 
 **Opus's (figures and checks).**
 
