@@ -243,6 +243,23 @@ reading*.
 
 ---
 
+## Season 24: the six designs owed before Episode 2 — `design-2026-12-26-venice-six-designs.md`, 26 December 2026 — DESIGNED by Fable; RULED 26 December 2026, *"All as recommended"*, (a) on all six
+
+**RULED 26 December 2026: all six choices (a)** (`origin: accepted`), verbatim *"All as recommended"*. He was shown a passage or a summary of each design in chat, and each choice in short with its options and some of the costs; he was not shown the whole file. The learner is **Tullio Ravagnan**: one web search on Opus found nobody of that full name (none found, not none exists). He was told that choices 3 (a) and 6 (a) still rest on unchecked practical points, and that either comes back to him if its check fails.
+
+Drafted on his ruling of 26 December 2026 on the season's thirteen choices, verbatim *"Yes, as recommended"* (`origin: accepted`), which made six designs the next step, and on his *"Yes, add them"* of the same day (`origin: accepted`), for a householder who is generous, whom everybody relies on and nobody asks. The file holds the learner, the bench, his table with a worked page, eight hand signals, the two-oar boat and its society, and the households of Episodes 3 and 5. Story bible only: no chapter, no page under `src/` and no image prompt. Each choice is `origin: recommendation`; the rest is `origin: extension`; every new name is chosen, not ruled. None of the thirteen is reopened.
+
+**The six choices, each RULED (a).**
+
+1. **The learner's surname, after the check:** (a) keep *Tullio* and change the surname, to the first of *Ravagnan*, *Voltolina* and *Tiozzo* that passes Opus's search, because Gilberto Penzo is a real and well-known Venetian builder and author on the boats of Episode 4; (b) keep *Tullio Penzo*, never in or near the boat; (c) a name of his.
+2. **Three things he thinks the trade gets wrong:** (a) a time is given from the doorway, nothing is kept, and sizes are settled at the frame, each with a day for it and a day against it; (b) replace the third with *the trade takes out old work it can see no reason for*, which ranks him over her; (c) three of his.
+3. **How he takes a lean two ways at once:** (a) a weight on a line, which gives both leans of a post from one hanging, and a working at the bench that sets the lean up again, and what she does not have is the working; (b) an instrument from below; (c) two rods across the corners.
+4. **The hand signals:** (a) eight, with none for *again*, *slower* or *why*, and the closed fist shown by him to her in Episode 7; (b) four only; (c) about twelve.
+5. **The other oar, and whose the quiet in the boat is:** (a) Bruna Pavan, about seventy, fifty years at the stern, who has never called an order to any bow, so the quiet is her habit; (b) the society's custom before sunrise; (c) the pair's own habit.
+6. **The relied-on householder:** (a) Elda, in Episode 3, who wants the first hour at her own window, in a chair that is never moved, and has it; (b) Elda, with a want outside the house; (c) the household of Episode 5.
+
+**Settled in the file and his to overrule:** sixteen items, among them that his table is a bound log, that the word *stay* stays and is unchecked, that no Venetian boat word is used on the page, that the society has no name and no race, and that the second thing over the bench is not designed. **Resting on unchecked ground:** choice 3 (a) on whether a window can be made that way, and choice 6 (a) on how a shutter's stay is fixed and reached. **Owed:** his ruling; twenty checks by Opus, listed at the end of the file; then the draft of Episode 2.
+
 ## A linguist's cycle on Thavren, *Ready to Be Told* — `scene-draft-2026-12-26-long-immersion.md`, `intake-2026-12-26-long-immersion.md`, 26 December 2026 — DRAFTED by Fable in a scheduled run, on his standing *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*; RULED 26 December 2026, *"All as recommended"*, (a) on all twelve; not placed
 
 **RULED 26 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: (a) on all twelve choices. He was shown the whole scene in chat first, and each choice in short with its options; he was not shown the costs. The scene stands as drafted, in the story bible only. It is not published, and it waits for the next season of *Young Star Rangers*. Everything under *Chosen, not ruled* in the intake that is not one of the twelve choices stays his to amend. Opus redid the sums the same day, and all agree.
