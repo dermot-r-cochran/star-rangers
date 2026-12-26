@@ -1,0 +1,3 @@
+### Added
+
+- **S24E05, *Again, Slower*, published** (`src/seasons/s24/e05/`, `story-bible/intake-2026-12-26-s24e05.md`, `story-bible/open-questions.md`, 2026-12-26, Fable). One chapter in two viewpoints, Flavia Zennaro and Tullio Ravagnan: a line of his bound log, a window made at the bench to it and in at the first carry at the Furlans', and *Again. Slower.* on a slate that evening. Drafted at his *"Start Episode 5"* (`origin: his`) on the ruled treatment and designs (`origin: accepted`); the prose is `origin: extension`. Dermot read it and ruled *"Publish as recommended"*, (a) on all four choices (`origin: accepted`): the close, Tullio's paragraph on his thirty years, her book at the table, and her hand on his window. No picture.
