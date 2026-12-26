@@ -1,6 +1,8 @@
 # Design: debt, wealth and excess in the present (26 December 2026)
 
-**Status. DESIGNED by Opus, 26 December 2026. Five numbered choices are Dermot's and are not ruled.** Story bible only. No page under `src/` changes. Indexed in `open-questions.md`.
+**RULED 26 December 2026: all five choices (a)** (`origin: accepted`), verbatim *"All as recommended"*. He was shown the four rules in short and each choice with its options and some of the costs, not the whole file. The four rules stand with them. Everything under *Settled here* stays his to overrule. It is authorial canon in the story bible until a page or a chapter shows it. Where a line below says a choice is open, it is as first written.
+
+**Status, as first written. DESIGNED by Opus, 26 December 2026. Five numbered choices are Dermot's and are not ruled.** Story bible only. No page under `src/` changes. Indexed in `open-questions.md`.
 
 **His words** (`origin: his`), 26 December 2026, verbatim: *"A financial and economic system that somehow avoids severe debts and bankruptcy as well as extremes of wealth and excess consumption"*. He was shown four rules in chat and asked whether to write them up *"as a story bible design, with the open points as choices for you"*. He answered *"Write them up"* (`origin: accepted` for the writing up, not for the rules). The rules are `origin: recommendation` until he rules.
 

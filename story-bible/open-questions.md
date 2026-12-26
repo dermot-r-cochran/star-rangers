@@ -243,9 +243,9 @@ reading*.
 
 ---
 
-## Debt, wealth and excess in the present — `design-2026-12-26-debt-and-wealth.md`, 26 December 2026 — DESIGNED by Opus on his *"Write them up"*; FIVE CHOICES OPEN
+## Debt, wealth and excess in the present — `design-2026-12-26-debt-and-wealth.md`, 26 December 2026 — DESIGNED by Opus on his *"Write them up"*; RULED 26 December 2026, *"All as recommended"*, (a) on all five
 
-His direction, verbatim (`origin: his`): *"A financial and economic system that somehow avoids severe debts and bankruptcy as well as extremes of wealth and excess consumption"*. Four rules: a debt belongs to the undertaking and not the person; money is for using; paying more does not move anyone forward; excess is unfashionable and not forbidden. Story bible only. **Open, (a) recommended in each** (`origin: recommendation`; basis and cost are in the file):
+His direction, verbatim (`origin: his`): *"A financial and economic system that somehow avoids severe debts and bankruptcy as well as extremes of wealth and excess consumption"*. Four rules: a debt belongs to the undertaking and not the person; money is for using; paying more does not move anyone forward; excess is unfashionable and not forbidden. Story bible only. **RULED 26 December 2026: all five choices (a)** (`origin: accepted`), verbatim *"All as recommended"*. He was shown the four rules in short and each choice with its options and some of the costs, not the whole file. The options not taken are kept (basis and cost are in the file):
 
 1. **How far it reaches:** (a) the custom of human settled space, with old concerns and the far frontier as exceptions; (b) one law everywhere; (c) the Solar System only.
 2. **Who bears a failed undertaking:** (a) those who put up the cost, never the people who tried; (b) a common fund; (c) shared up to a limit.
