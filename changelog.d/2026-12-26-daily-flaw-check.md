@@ -1,0 +1,3 @@
+### Fixed
+
+- **Four pages caught up with the record** (`src/characters/nuala-beirne.md`, `adaeze-okafor.md`, `beatrix-kilbride.md`, `src/lore/eden-space-habitat.md`; 2026-12-26, Opus, daily flaw check). Nuala Beirne's page stopped at early autumn 2826 UCSD; it now takes in S01E04C02 and S01E06C01, counts five movements and drops the absences those chapters fill. Two sentences saying that Adaeze Okafor, and Renner and Dez, are named nowhere else are corrected. Eden's summary called the *Constant Margin* the first ever ship to leave the Solar System, which the generation arks did centuries earlier; it now says the first by that route. Clarifications only, with no new canon and no chapter edited.

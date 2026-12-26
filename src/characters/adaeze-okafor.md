@@ -24,7 +24,7 @@ The form letter had arrived eleven months before she came to Mars. *The Military
 
 ## Character Notes
 
-She appears in one scene, and the Archive names her nowhere else. The record places her nowhere after 2715 UCSD, and says nothing of what she learned in 2732, when her sister's ship was found and the crew were alive.
+She appears in one scene, and is named in others. The record places her nowhere after 2715 UCSD, and says nothing of what she learned in 2732, when her sister's ship was found and the crew were alive.
 
 ## See also
 
