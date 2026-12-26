@@ -1,6 +1,8 @@
 # Intake, 26 December 2026: a linguist's cycle on Thavren, one held scene draft
 
-**Status: HELD. Twelve choices are open for you, each with a recommendation.** Nothing is published. Nothing under `src/` changes, no chapter is scaffolded, no thread or season is registered, and no image or image prompt is written. The draft is `scene-draft-2026-12-26-long-immersion.md`, working title *Ready to Be Told*. Drafted by Fable in a scheduled run with nobody present, so every choice below was made on the recommendation and is yours to amend. The figures are for Opus to recheck (`CLAUDE.md`, *Which model does which work*); they are gathered under *Sums*.
+**RULED 26 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: (a) on all twelve choices. He was shown the whole scene in chat first, and each choice in short with its options; he was not shown the costs. The scene stands as drafted, in the story bible only. It is not published, and it waits for the next season of *Young Star Rangers*. Everything under *Chosen, not ruled* in the intake that is not one of the twelve choices stays his to amend. Opus redid the sums the same day, and all agree.
+
+**Status, as first written: HELD. Twelve choices are open for you, each with a recommendation.** Nothing is published. Nothing under `src/` changes, no chapter is scaffolded, no thread or season is registered, and no image or image prompt is written. The draft is `scene-draft-2026-12-26-long-immersion.md`, working title *Ready to Be Told*. Drafted by Fable in a scheduled run with nobody present, so every choice below was made on the recommendation and is yours to amend. The figures are for Opus to recheck (`CLAUDE.md`, *Which model does which work*); they are gathered under *Sums*.
 
 ## Your words
 
@@ -141,7 +143,7 @@ Each is `origin: extension` of the 15 December direction, and yours to amend. Th
 
 ## Sums
 
-For Opus to redo. UCSD is CE plus 200 on every day (`src/glossary/ucsd.md`), so the calendar dates are worked in CE and converted.
+**Redone on Opus, 26 December 2026; all agree.** UCSD is CE plus 200 on every day (`src/glossary/ucsd.md`), so the calendar dates are worked in CE and converted.
 
 | Figure | Working | Result |
 |---|---|---|

@@ -1,6 +1,8 @@
 # Scene draft — *Ready to Be Told*: a linguist's cycle on Thavren (26 December 2026)
 
-**Status: HELD for Dermot's reading. Unpublished, story-bible only, not placed.** Drafted by Fable on 26 December 2026 in a scheduled run, with nobody present to ask. Not a chapter file: no front matter, no `comment_id`, nothing under `src/`. Nothing here is canon. No thread, season or episode is registered or scaffolded for it. The title is a working title.
+**RULED 26 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: (a) on all twelve choices. He was shown the whole scene in chat first, and each choice in short with its options; he was not shown the costs. The scene stands as drafted, in the story bible only. It is not published, and it waits for the next season of *Young Star Rangers*. The choices are in `intake-2026-12-26-long-immersion.md`.
+
+**Status, as first written: HELD for Dermot's reading. Unpublished, story-bible only, not placed.** Drafted by Fable on 26 December 2026 in a scheduled run, with nobody present to ask. Not a chapter file: no front matter, no `comment_id`, nothing under `src/`. Nothing here is canon. No thread, season or episode is registered or scaffolded for it. The title is a working title.
 
 **The authority** (`origin: his`, a standing direction, not a ruling on this draft): Dermot, 15 December 2026, verbatim *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"* (`intake-2026-12-15-new-material.md`). **The idea** is his older one, parked by ruling 13 of 13 December 2026 (`intake-2026-12-13-open-questions.md`; `ideas.md`, *An immersion custom for linguists*): a young linguist lives inside another people's language for a full cycle before being recognised. That ruling parks it *"until a chapter calls for it"*. Whether this draft is that chapter is choice 11 of the intake. Closing the pull request leaves the idea parked exactly as it was.
 

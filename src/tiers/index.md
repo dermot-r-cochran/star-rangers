@@ -35,10 +35,10 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
 <ul>
   <li>
     <strong>A thread is a storyline.</strong> It is a set of whole seasons that read as one
-    story, and every season belongs to exactly one thread. Fourteen are registered — the
+    story, and every season belongs to exactly one thread. Fifteen are registered — the
     Founding Era, Tissadelle Shepherd's Arc, Undercover Pets, Orbital Five-O, Young Star
     Rangers, Below the Roof, The Infinite Castle and the Timeless Library, The Quiet Houses, The Far Edge,
-    New Cotswolds, The Dark Register, The Fifth Millennium, The Hegemony's Side, and Church Space — and the <a href="/star-rangers/threads/">Threads</a> page
+    New Cotswolds, The Dark Register, The Fifth Millennium, The Hegemony's Side, Venice, and Church Space — and the <a href="/star-rangers/threads/">Threads</a> page
     lists the ones the address you are on can see.
   </li>
   <li>
@@ -186,6 +186,10 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
     And <a href="/star-rangers/threads/hegemony-side/">The Hegemony's Side</a>, Season 23 — a
     classifier of the Cerebraun Hegemony's survey service, posted to Halyx Relay Station to finish
     the standing reading on humans. One short season.
+  </p>
+  <p class="thread-section__description">
+    And <a href="/star-rangers/threads/venice/">Venice</a>, Season 24 — the floating city from
+    inside its houses, with the people who keep them in repair. One season, begun.
   </p>
   <p class="thread-section__description">
     <strong>Where:</strong> <strong>fianilchruinne.com</strong>, the canonical address,

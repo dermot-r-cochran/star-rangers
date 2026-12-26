@@ -5,7 +5,7 @@ revealed_by: s00e02c01
 category: "Locations"
 tags: [eden, space-habitat, fold-route, msc, history, formation, boundary, young-star-rangers]
 description: "Eden Space Habitat: built in the wrong place for the right reasons, and accidentally positioned near one of the Solar System's first confirmed natural higher-dimensional fold routes."
-plain: "Eden is a space station far out past the Moon, about one and a half million kilometres from Earth, built in 2671 as an ordinary research habitat. By accident, it was placed right next to a natural fold route — a hidden shortcut through higher dimensions that leads out of the Solar System. Eden's own scientists proved the route was real, and in 2712 the first ship ever to leave the Solar System, the Constant Margin, launched from here without permission. The slow official response to all of this is a large part of why the Star Rangers were founded. The route is now mapped and monitored, and is called the Eden Passage."
+plain: "Eden is a space station far out past the Moon, about one and a half million kilometres from Earth, built in 2671 as an ordinary research habitat. By accident, it was placed right next to a natural fold route — a hidden shortcut through higher dimensions that leads out of the Solar System. Eden's own scientists proved the route was real, and in 2712 the first ship to leave the Solar System by that route, the Constant Margin, launched from here without permission. The slow official response to all of this is a large part of why the Star Rangers were founded. The route is now mapped and monitored, and is called the Eden Passage."
 known: common
 era: historical
 galaxy: "Milky Way"
@@ -45,7 +45,7 @@ The instruction was filed. In practice, it could not be enforced. Dr. Pitch was 
 
 So the first unauthorised expedition launched.
 
-In 2712 UCSD, the modified cargo hauler *Constant Margin* traversed the route with a crew of three and returned with navigational data proving the corridor led to a point approximately 1.4 light-years outside the Solar System. It was the first confirmed extrasolar transit in human history. See [Supplementary Material (S00E01C01)](/star-rangers/seasons/s00/e01/s00e01c01/) for the departure itself.
+In 2712 UCSD, the modified cargo hauler [*Constant Margin*](/star-rangers/lore/constant-margin/) traversed the route with a crew of three and returned with navigational data proving the corridor led to a point approximately 1.4 light-years outside the Solar System. It was the first confirmed extrasolar transit in human history. See [Supplementary Material (S00E01C01)](/star-rangers/seasons/s00/e01/s00e01c01/) for the departure itself.
 
 In 2714 UCSD, the six-person *Patience First* followed. It did not return. Its fate remained unconfirmed for another eighteen years. See [Beyond MSC Liability (S00E01C02)](/star-rangers/seasons/s00/e01/s00e01c02/) for the departure itself.
 

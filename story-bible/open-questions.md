@@ -243,13 +243,16 @@ reading*.
 
 ---
 
-## A linguist's cycle on Thavren, *Ready to Be Told* — `scene-draft-2026-12-26-long-immersion.md`, `intake-2026-12-26-long-immersion.md`, 26 December 2026 — DRAFTED by Fable in a scheduled run, on his standing *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*; HELD; twelve choices OPEN
+<<<<<<< HEAD
+## A linguist's cycle on Thavren, *Ready to Be Told* — `scene-draft-2026-12-26-long-immersion.md`, `intake-2026-12-26-long-immersion.md`, 26 December 2026 — DRAFTED by Fable in a scheduled run, on his standing *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*; RULED 26 December 2026, *"All as recommended"*, (a) on all twelve; not placed
+
+**RULED 26 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: (a) on all twelve choices. He was shown the whole scene in chat first, and each choice in short with its options; he was not shown the costs. The scene stands as drafted, in the story bible only. It is not published, and it waits for the next season of *Young Star Rangers*. Everything under *Chosen, not ruled* in the intake that is not one of the twelve choices stays his to amend. Opus redid the sums the same day, and all agree.
 
 The idea is his, parked by ruling 13 of 13 December 2026 (`ideas.md`, *An immersion custom for linguists*): a young linguist lives inside another people's language for a full cycle before being recognised. The draft is `origin: extension` of the 15 December direction. Story bible only. Nothing is written to `src/`, nothing is canon, no thread or season is registered, and the scene is not placed.
 
 **What it holds.** Two scenes, 3,817 words, in the published chapters' shape. Kathir Ilango, a Deputy Officer of the Xenolinguistics Branch, sits his cycle with the meeting-chorus of Thavren. For six closings the keeping of the loud people ends on a line he takes for an old caution. On the desk's day 419 he finds that it has been about him for 396 days, and gives it back with *"Check me"*. The second viewpoint is a keeper's, Dhaven's. Then notes listing every reading and invention, and what the scene would make canon.
 
-**Open, and his.** Twelve choices, each with options in the intake. The recommendation on each is (a):
+**The twelve choices, each RULED (a),** with their options in the intake:
 
 1. **Whose custom:** the Xenolinguistics Branch school's, as a custom and never a regulation.
 2. **Which people:** the Ovruhn, at the meeting-chorus of Thavren.
@@ -264,9 +267,36 @@ The idea is his, parked by ruling 13 of 13 December 2026 (`ideas.md`, *An immers
 11. **Whether this is the chapter that calls for the custom:** held as that chapter in waiting. Closing the pull request leaves the idea parked as it was.
 12. **How the `kiemeic-translation.md` check was read:** as a guard on the word and the shape. Nobody is translated or carried over, and the scene does not use the word.
 
-**Not settled by the draft:** whether the reader's edition of 2829 had what Kathir cites from it (the Codex holds the 2830 revision); one web search found no person called Kathir Ilango, which is *none found* only. **Figures for Opus:** the intake's *Sums*.
+**Not settled by the draft:** whether the reader's edition of 2829 had what Kathir cites from it (the Codex holds the 2830 revision); one web search found no person called Kathir Ilango, which is *none found* only. The figures in the intake's *Sums* were redone on Opus and agree.
 
 ## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); not placed
+=======
+## The next season: *The Second Showing* (proposed Season 24) — `venice-season-treatment.md`, 25 December 2026 — TREATED by Fable under his direction of 15 December 2026; RULED 26 December 2026, all thirteen (a), *"Yes, as recommended"* (`origin: accepted`)
+
+**RULED 26 December 2026: all thirteen choices (a), as recommended** (`origin: accepted`). In the rounds he was shown choices 1 and 2 with their options, and the recommended answer to each of the other eleven in short. Asked *"Shall I go ahead with Season 24 in Venice, with all thirteen choices as recommended?"*, he answered, verbatim: *"Yes, as recommended"*. The costs were not shown to him. Next: the approved scene below is placed as S24E01C01, unchanged. Six designs (Fable) and five checks (Opus) come before Episode 2.
+
+*As first written:* Drafted under his standing direction of 15 December 2026, verbatim (`origin: his`): *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*. No word of his asked for this treatment by name. It weighs four premises and recommends one: Venice, early autumn 2826 to early autumn 2827, with the approved scene below as the first chapter, unchanged, and the season as the first year of the apprentice that scene says Flavia Zennaro means to take. The learner is exact and slow, and she is neither. Her one mistake of the season is to re-do his work without asking, and she works out why she never asks. The climax is a question at Orsola's table that she passes to him, with her own answer ready and right. Nothing under `src/` changes, the approved scene is not touched, no thread is registered, and no chapter is drafted before he rules. **No figure has been checked by Opus.** Each choice is `origin: recommendation`.
+
+**RULED, all (a).** *As put:*
+
+1. **The premise:** (a) *The Second Showing*, Venice, the learner's first year; (b) Maeve's watch, 2841, the thread he reserved, with no character page written; (c) a second season of *The Fifth Millennium*; (d) the scene alone, as a short season of one episode; (e) another direction of his.
+2. **Where the approved scene sits:** (a) S24E01C01, whole, an episode by itself; (b) S24E00C01, a prologue; (c) held out of the season and published elsewhere.
+3. **The thread:** (a) a new thread, *Venice*, id `venice`, registered with the first chapter; (b) `unsorted` until he names one; (c) a name of his.
+4. **The title:** (a) *The Second Showing*, Nives's phrase in the scene; (b) *An Hour Over a Door Edge*; (c) his.
+5. **The learner:** (a) Tullio Penzo, 57, thirty years on the staff of the platform system a level down (name and *he* chosen, not ruled); (b) a new adult of nineteen; (c) someone from New Venice on Thalassa; (d) a person of his.
+6. **Viewpoints:** (a) Flavia, Nives and the learner, and the rowing partner once; (b) the same, and one householder who has not met her; (c) Flavia and Nives only.
+7. **Her mistake this season:** (a) she re-sets a stay he hung, without asking; (b) none beyond Episode 1's; (c) another, of his.
+8. **The climax:** (a) she passes Orsola's question to him and keeps back an answer that was right; (b) the same, and her answer was wrong; (c) his first job alone, with her kept away.
+9. **Whether anything strange arrives:** (a) nothing, beyond what the city already is; (b) the earlier repairer's packing, found in other houses; (c) a lean his figures cannot account for.
+10. **Places, words, and what the city speaks:** (a) as the scene has it, with no place and no language named; (b) real places, each checked; (c) a design of what Venice speaks.
+11. **The boat:** (a) one episode, a two-oar boat rowed standing and a rowing society; (b) left out again; (c) a second line in every episode.
+12. **The level down:** (a) never entered; (b) one scene below.
+13. **Number, span and what follows:** (a) Season 24, seven episodes and eight chapters, early autumn 2826 to early autumn 2827, general and ungated, with what follows decided after he has read it; (b) the same with no season or month given past Episode 1; (c) hold the number until Episode 2 is approved.
+
+**Not offered:** a second season of *The Quiet Houses*, which he held on 16 December 2026. **Clashes reported in the treatment:** the age of Venice on `venice.md` against `thalassa.md`; and a rowing society, which `hobby-societies.md` does not list. **Owed:** placing the scene needs only his word on choices 1 to 3; six designs (Fable) and five checks (Opus) come before Episode 2.
+
+## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); PUBLISHED 26 December 2026 as S24E01C01
+>>>>>>> origin/main
 
 **RULED 25 December 2026** (`origin: accepted`), verbatim *"Flavia scene approved"*, after he was sent a reading copy. The scene stands as drafted, with the names **Nives Ghezzo**, her working partner, a woman, and **Orsola**, the householder. No alternatives were put to him. Of the two robots he said the same day, verbatim (`origin: his`): *"In Flavia scene I like the quiet mention of helper robots without overstating them"* and *"It acts as a tiny hint that this is the future"*. They stay exactly as they are.
 
@@ -276,7 +306,7 @@ His go-ahead, 25 December 2026 (`origin: accepted`), verbatim *"Yes, start it"*,
 
 **Open, and his:**
 
-1. **Where it is published:** which thread or season carries it. Nothing goes to `src/` until he says.
+1. ~~**Where it is published:** which thread or season carries it. Nothing goes to `src/` until he says.~~ **PUBLISHED 26 December 2026 as S24E01C01, *The Stair Door*** (`origin: accepted`). Asked *"Shall I merge the Season 24 plan and publish Flavia's scene as its first chapter?"*, he answered, verbatim: *"Yes, publish it"*. No word of the scene changed. The chapter title, its description, canon facts and viewpoint labels, and the season, episode and thread introductions are chosen, not ruled, and his to amend.
 2. **Still unsettled, and left untouched by the scene:** a trade ticket; what Venice speaks; where she lives; how she came by the Book; the boat, which is not in the scene; and whether a viewpoint block needs a character page first, which must be checked against `scripts/validate-content.js` before placing.
 
 ## What a Templatic fault is — `design-2026-12-25-templatic-faults.md`, 25 December 2026 — DESIGNED by Fable on his *"Yes, start it"*; RULED the same day, all four as recommended (*"as recommended"*)

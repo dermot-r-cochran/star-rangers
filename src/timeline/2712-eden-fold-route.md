@@ -26,7 +26,7 @@ image_alt: "Two pairs of hands meet over a plain pale worktable: from the left, 
 
 Three crew members. One modified cargo hauler. No authorisation from the Military Space Command.
 
-In 2712 UCSD, the *Constant Margin* departs [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/), traverses the natural higher-dimensional fold route adjacent to the habitat, and returns carrying navigational data confirming a transit point approximately 1.4 light-years outside the Solar System. It is the first confirmed extrasolar transit in human history.
+In 2712 UCSD, the [*Constant Margin*](/star-rangers/lore/constant-margin/) departs [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/), traverses the natural higher-dimensional fold route adjacent to the habitat, and returns carrying navigational data confirming a transit point approximately 1.4 light-years outside the Solar System. It is the first confirmed extrasolar transit in human history.
 
 The MSC had been formally reviewing Eden's anomaly data for over a year when the ship departed. No operational guidance had been issued. Dr. Ysolde Maren Pitch had submitted a navigation model to the reviewing committee as supplementary material; the crew of the *Constant Margin* used it instead.
 

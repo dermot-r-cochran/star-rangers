@@ -17,7 +17,7 @@ The Star Rangers were not founded because of a dream. They were founded because 
 
 ## The Preconditions
 
-Three pressures converged in the decade after the *Constant Margin* expedition.
+Three pressures converged in the decade after the [*Constant Margin*](/star-rangers/lore/constant-margin/) expedition.
 
 **First:** The Eden fold route proved that extrasolar contact was no longer a theory for later centuries. It was a present operational fact, and civilians were already living beside it. See [Supplementary Material (S00E01C01)](/star-rangers/seasons/s00/e01/s00e01c01/) for the transit itself, and the buried analysis that made it possible before any committee finished reading it.
 
