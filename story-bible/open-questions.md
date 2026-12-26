@@ -243,6 +243,10 @@ reading*.
 
 ---
 
+## Narcotics, medicine and the old vices — `intake-2026-12-26-medicine-and-vices.md`, 26 December 2026 — RECORDED from his words; one page wording AWAITING HIM
+
+His, verbatim: *"Narcotics did not survive the 23rd century and medicine transformed around that time"*; *"Yes, 23rd century CE"*; *"Most vices became impossible or less available or less of a temptation"*; *"or simply not meeting any plausible need"*. The century is 2201 to 2300 CE (2401 to 2500 UCSD). Six readings are `origin: recommendation`. **Awaiting him:** four sentences for *Enough, and Nothing Wasted*, quoted in the file.
+
 ## Debt, wealth and excess in the present — `design-2026-12-26-debt-and-wealth.md`, 26 December 2026 — DESIGNED by Opus on his *"Write them up"*; RULED 26 December 2026, *"All as recommended"*, (a) on all five
 
 His direction, verbatim (`origin: his`): *"A financial and economic system that somehow avoids severe debts and bankruptcy as well as extremes of wealth and excess consumption"*. Four rules: a debt belongs to the undertaking and not the person; money is for using; paying more does not move anyone forward; excess is unfashionable and not forbidden. Story bible only. **RULED 26 December 2026: all five choices (a)** (`origin: accepted`), verbatim *"All as recommended"*. He was shown the four rules in short and each choice with its options and some of the costs, not the whole file. The options not taken are kept (basis and cost are in the file):
