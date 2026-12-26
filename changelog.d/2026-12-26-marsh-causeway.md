@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for the Marsh Causeway** (`src/lore/marsh-causeway.md`, 2026-12-26, Fable). The old causeway down the shore from Threshold Station gets a page: the stones, the outpost and its books, the grove of seven dryadic trees, the loop and the anchor of 2826, and what is not held. It is gathered from Season 1 and the published pages and answers nothing they leave open. `origin: his` for the direction of 15 December 2026; `origin: extension` for fifteen derived statements and the choices of form, listed with nineteen unmended seams in `story-bible/intake-2026-12-26-marsh-causeway.md`. Five links whose text is *Marsh Causeway* now point to it. No picture yet.
