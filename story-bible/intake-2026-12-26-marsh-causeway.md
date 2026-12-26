@@ -202,3 +202,11 @@ No figure is new. One span is computed, for a front-matter field only (item 12).
 - `src/lore/marsh-causeway.md` (new).
 - `src/lore/threshold-station.md` (line 21), `src/lore/dun-ri.md`, `src/lore/fellowship-of-light.md`, `src/lore/planets/tir-na-nog.md`, `src/lore/rivers-old-lakes-young.md`: in each, the one link whose text is *Marsh Causeway* now goes to the new page in place of `boundary-zones`. Each sentence means the place. Nothing else on those pages is changed, and none is locked.
 - `changelog.d/2026-12-26-marsh-causeway.md`.
+
+## Opus review, 26 December 2026
+
+Read against the chapters before merging. Every quotation was matched to its source by script. Three changes, each a clarification:
+
+- *"the only two such places in the Solar System that can be stood on"* became *"the two such sites the record has on its books"*. `boundary-zones.md` says the two on the books *"are not the two that exist"*.
+- Elvira's kind is stated once, in *Since*. It is published canon (S01E03C06, S01E05C01 and her page), so withholding it here would hide what the record already files. Any line above that says the page leaves it unstated is superseded by this.
+- `src/atlas/index.md` no longer lists the causeway as not yet documented.

@@ -70,7 +70,7 @@ eleventyComputed:
 {% endif %}
 {% endfor %}
 {% if system == "Sol System" %}
-<p class="page-intro">Also in this system, referenced but not yet individually documented: Earth, the Belt, and the Marsh Causeway.</p>
+<p class="page-intro">Also in this system, referenced but not yet individually documented: Earth and the Belt.</p>
 {% endif %}
 </div>
 {% endfor %}

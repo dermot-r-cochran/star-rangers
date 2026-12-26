@@ -18,7 +18,7 @@ For three years the outpost on the Marsh Causeway and the station up the shore e
 
 The **Marsh Causeway** is an old stone causeway in a reed marsh, a short walk down the shore from [Threshold Station](/star-rangers/lore/threshold-station/). The station is a shore station on Earth, and the causeway lies on the same coast. There is one small outpost on it, and a grove of seven [dryadic trees](/star-rangers/lore/dryadic-trees/). The causeway was built around the trees, and the old stonework leaves a gap.
 
-It is a boundary site. The causeway and the station both sit where a flexure brings this membrane close to a neighbour, and they are the only two such places in the Solar System that can be stood on ([Boundary Zones and Concordant Edges](/star-rangers/lore/boundary-zones/)). At the outpost the boundary is Type II oscillatory and the [Interval](/star-rangers/glossary/interval/) is narrow. The membrane on the far side is not named, here or at the station.
+It is a boundary site. The causeway and the station both sit where a flexure brings this membrane close to a neighbour, and they are the two such sites the record has on its books in the Solar System ([Boundary Zones and Concordant Edges](/star-rangers/lore/boundary-zones/)). At the outpost the boundary is Type II oscillatory and the [Interval](/star-rangers/glossary/interval/) is narrow. The membrane on the far side is not named, here or at the station.
 
 ## The Shore and the Stones
 
@@ -96,7 +96,7 @@ Older filings read the trouble at the causeway as something using the grove, an 
 
 ## Since
 
-In the late winter of 2827 UCSD Dr. Vale walked a clinical finding out along the stones and handed it to Elvira in person. Elvira directed it to the clinic's record, the station's casualty sheet and the survey file's line for the outpost ([What the File Wants (S01E05C01)](/star-rangers/seasons/s01/e05/s01e05c01/)). What it found is on her own page. The outpost's medical kit had sat sealed through her three years. It was replaced that day. The new one has gloves on top, and a card in the lid for whoever answers a call there. A pair of the gloves hangs on a nail inside the door, where a lamp once hung.
+In the late winter of 2827 UCSD Dr. Vale walked a clinical finding out along the stones and handed it to Elvira in person. Elvira directed it to the clinic's record, the station's casualty sheet and the survey file's line for the outpost ([What the File Wants (S01E05C01)](/star-rangers/seasons/s01/e05/s01e05c01/)). The finding was Krenyi, two readings agreeing, and it is told on her own page. The outpost's medical kit had sat sealed through her three years. It was replaced that day. The new one has gloves on top, and a card in the lid for whoever answers a call there. A pair of the gloves hangs on a nail inside the door, where a lamp once hung.
 
 On the evening the loop ended, Aldera logged a circle half reset, and the first evening in three years on which no working would be discharged into that ground. Her later logs, in the early winter of 2826 UCSD and the late winter of 2827 UCSD, close on the same two sentences: *The circle is reset for the night. It will fail correctly.*
 
