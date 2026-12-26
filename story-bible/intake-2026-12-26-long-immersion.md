@@ -41,7 +41,7 @@ Searched and found empty: any chapter set on Thavren; any standing delegation na
 
 ## What was drafted
 
-Two scenes, 3,826 words in the scene blocks, in the `::::: scene` and `::: pov` shape of the published chapters. Scene 1 has two viewpoints on one closing of the keeping of the loud people: Kathir Ilango's, then the keeper Dhaven's. Scene 2 is Kathir's alone. It is the last day of his cycle, though he does not know that until the keeping changes.
+Two scenes, 3,817 words in the scene blocks, in the `::::: scene` and `::: pov` shape of the published chapters. Scene 1 has two viewpoints on one closing of the keeping of the loud people: Kathir Ilango's, then the keeper Dhaven's. Scene 2 is Kathir's alone. It is the last day of his cycle, though he does not know that until the keeping changes.
 
 For six closings the keeping has ended on three forms that Kathir knows by heart from the Archive's rendering, and he has taken them for an old caution restated. On the morning of the seventh he has not slept and cannot find the level he trained into his breath, and the keeper gives two forms where there were three. He works out that the line has been about him since his twenty-third day, that the chorus has been ready to be told for 396 days, and that the quiet it could not read was his own work. He gives the line back with his heart loud under it and says *"Check me"*. Dhaven's block is the same closing from the floor: the wish to answer a body that was not addressed to anyone, held back through the whole part, and let go when the small one at last says something to the room. In scene 2 he enters his first reading, with two things declined and one error owned, and goes back out to listen without a sheet.
 
@@ -58,7 +58,7 @@ The tone is your rule of 8 December: no raised voice, no villain, no hook. The c
 Each has a recommendation, (a), with its basis and its cost. `origin: recommendation` on all twelve. Choices 1, 2, 4 and 10 decide the most.
 
 1. **Whose custom it is.**
-   (a) **Recommended.** The Xenolinguistics Branch school's, so the Star Rangers' linguists', and a custom, never a regulation. *Basis:* the Academy page says the school teaches a temperament past the technique, and the reader says every failure is one of deciding; a cycle in which a candidate may not decide is that teaching given a shape. *Cost:* it says something about every Branch linguist the record has named or will name (Strozzi, the unnamed L): each of them sat one somewhere.
+   (a) **Recommended.** The Xenolinguistics Branch school's, so the Star Rangers' linguists', and a custom, never a regulation. *Basis:* the Academy page says the school teaches a temperament past the technique, and the reader says every failure is one of deciding; a cycle in which a candidate may not decide is that teaching given a shape. *Cost:* it says something about every Branch linguist the record has named or will name: each of them sat one somewhere. The pages of the two named ones were checked on 26 December 2026 and no conflict was found. Ernesto Strozzi was *"certified through the Survey Corps' Xenolinguistics school and posted to the Five Islands delegation on its establishment"*, and Emma la Chapelle's Vellamar posting is *"her first independent posting"*, which leaves room for a supervised one before it. Neither page says where a cycle was sat, and none is assigned to either here.
    (b) The Thavren desk's own habit, and nobody else's. *Cost:* *"as that people counts one"* loses its meaning, and the scene's contrast with a people that has a year goes.
    (c) One habitat's: Antariksha's council interpreters send their young to live a year in a language their family does not speak. *Cost:* it is among humans only, and the scene would have to be rewritten on another floor.
 
@@ -133,11 +133,11 @@ Each is `origin: extension` of the 15 December direction, and yours to amend. Th
 | The day counts | 419 for the cycle; 23 for the first close he heard; 396 between them |
 | Keepings given entire | Seven in the 419 days, the seventh on the last |
 | The closing lines | Three forms for six closes, two on the seventh, as rendered in the draft |
-| The listener's line | *"Nothing is held against it."* |
+| The listener's line | *"Nothing is held otherwise."* A first version, *"Nothing is held against it"*, was dropped: S17E04C01 is titled *Nothing Held Against It*, and *held against* is the Antariksha trades desk's own term, which a reader would take as a meant echo of Kathir's home |
 | The cycle's answer on file | *"There is no day. The part has the one in it, and the one has heard that it has."*, at fair |
 | His two mistakes | Hearing the Archive's rendering in place of the line; quieting his body. Both his own |
 | The school's guidance for Thavren | One paragraph, with *Heard Alone*'s content |
-| The made mind | One sentence; *"confidence high"* |
+| The made mind | One he trained beside at the school; one reported answer, *"confidence high"* |
 
 ## Sums
 
@@ -145,23 +145,28 @@ For Opus to redo. UCSD is CE plus 200 on every day (`src/glossary/ucsd.md`), so 
 
 | Figure | Working | Result |
 |---|---|---|
+| A desk's day | Read as one standard day of the UCSD count, as the desk's days are in *Heard Alone*. The record does not say so in terms | 1 day |
 | Day 1, his arrival | Chosen: 21 August 2628 CE | 21 August 2828 UCSD, Late Summer |
 | Day 23, the first close | 21 August + 22 days: 10 days to 31 August, then 12 | 12 September 2828 UCSD |
 | Day 419, the scene | Day 1 + 418 days: 365 days to 21 August 2629 CE (2629 is not a leap year, and 29 February 2628 falls before the start), then 53 days: 10 to 31 August, 30 to 30 September, 13 to 13 October | 13 October 2829 UCSD, Autumn |
 | Days the chorus was ready | 419 − 23 | 396 |
 | Closes before the scene | Chosen | 6; the scene's is the 7th |
 | Where the caution falls in the desk's rendering | The sixth of eight paragraphs of Vhen's line, the italic notes not counted. It begins 5 ÷ 8 = 0.63 of the way through and ends at 6 ÷ 8 = 0.75 | *"two-thirds of the way through"*, which lies inside it |
-| Words in the scene blocks | Counted from `::::: scene 1` to the rule before the canon list, container lines removed | 3,826 |
+| Words in the scene blocks | Counted from `::::: scene 1` to the rule before the canon list, container lines removed | 3,817 |
 
-Other dates the draft touches, each from the record: the handbook's revised edition is 2830 UCSD, a year after the scene, and the scene quotes only what the reader says in substance; *Heard Alone* is 2824 UCSD, five years before; the present of the record is 2826. **The scene is set after Season 9 (2828) and before Season 21 (2842).** Nothing in it meets either.
+**The season labels are not derived.** *Late Summer* for 21 August and *Autumn* for 13 October follow ordinary northern usage and the labels the chapters already carry; no page was found that maps a label to a span of days, so Opus has nothing to check them against but that usage.
+
+Other dates the draft touches, each from the record: *Heard Alone* is 2824 UCSD, five years before the scene; the present of the record is 2826; the reader's revised edition is 2830 UCSD, a year after the scene (see *Not checked*). **The scene is set after Season 9 (2828) and before Season 21 (2842).** Nothing in it meets either.
 
 ## Not checked, or unsure
 
-- **No web search for a real person called Kathir Ilango.** A scheduled run cannot ask you for one. Both names are common, so a living person of that name is likely. It is owed before any placing.
+- **A real person called Kathir Ilango.** One web search on 26 December 2026 found no page about a person of that full name. That is *none found*, not *none exists*: both names are common, and the search tool is limited.
+- **The reader's edition.** The Codex holds the failure-modes chapter in its *"revised edition 2830 UCSD"*. The scene is in 2829, and Kathir cites the fifth of the ten failures, the name going on a reading, and the closing summary (*not one is a failure of hearing*). The draft assumes that the edition he was issued had all three. Nothing on file says what the revision changed.
+- **The made mind.** The scene says only that he trained beside one at the school. Whether a Branch linguist keeps one made mind through a career is not on file, and a clause that implied it was cut.
 - **Whether "a casting rung all night" is fair to a foundry that tests by listening.** It reads *Metallurgy by Ear* as including repeated ringing through a night. The page does not say when the work is done.
 - **Whether the keeping of the loud people ends on individual arrivals.** Vhen's rendering names no single human. The draft reads *"still arriving"* as the near edge of the keeping holding the newest one on the floor. It is the draft's largest extension about the Ovruhn.
 - **Whether a Deputy may enter a reading that the supervising officer has not seen.** The ladder says a Deputy works under supervision. The draft makes the first reading the one exception, by the custom. If that is too much, the desk reads it first and changes nothing.
-- **Dhaven's last paragraph**, which has a chorus sing a part *"to hear"* after a human has left. It is Dhaven's expectation only.
+- **Dhaven's last paragraph**, which holds of a human who leaves what the oldest chorus says of its own in the quiet: not dead, and the part not unheld. It is Dhaven's holding only.
 - **The trailer.** This run's brief asks for *Co-Authored-By: Claude Fable 5.1*, and the session reports itself as Fable 5.2. The brief was followed.
 
 ## Where it lands

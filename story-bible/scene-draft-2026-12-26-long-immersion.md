@@ -28,11 +28,11 @@ Nobody at the school had told him to. The school's guidance for Thavren was one 
 
 This morning it would not come. His heart ran on where it was, quick and shallow, with more than four hundred days of this world's weight on it, and his breath went up after it.
 
-He thought about staying in. It would hide nothing, since a keeper hears a heart through a wall. But on the floor he would be standing in front of them with words, and his body under the words would be saying something else. He knew what that was called here. The keeper whose line the desk had rendered, years ago, had called it singing against oneself, which on Thavren is held to be an illness and never a wickedness.
+He thought about staying in. It would hide nothing, since a keeper hears a heart through a wall. But on the floor he would be standing in front of them with words, and his body under the words would be saying something else. The school's word for that was singing against oneself. The keeper whose line the desk had rendered, years ago, had said what it was on Thavren: an illness, and no wickedness.
 
 He went because he had sat at every sitting of all six keepings and had never asked for a line again, and he would not have a seventh sheet with a hole in it.
 
-The school called it sitting a cycle, and nobody at the school could tell him who had begun it. A candidate went to one desk, among one people, and lived inside their speech for one full cycle as that people counted one. For that cycle the candidate decided nothing. He kept day-sheets: who gave which line, what the clicks were in the desk's notation, where the room confirmed. He entered no reading. The made mind that would work beside him for the rest of his service was not asked for one parse. He had asked it, before he left, what it thought of that. It had said that the custom looked sound to it, confidence high, and that it would keep his place.
+The school called it sitting a cycle, and nobody at the school could tell him who had begun it. A candidate went to one desk, among one people, and lived inside their speech for one full cycle as that people counted one. For that cycle the candidate decided nothing. He kept day-sheets: who gave which line, what the clicks were in the desk's notation, where the room confirmed. He entered no reading. No made mind was asked for one parse. He had asked the one he trained beside at the school, before he left, what it thought of that. It had said that the custom looked sound to it, confidence high.
 
 The first-year reader had ten ways for a rendering to go wrong. The teaching staff's own summary was that not one of them was a failure of hearing. Every one was a failure of deciding. So the school made a candidate hear for a long time before deciding was allowed. The cycle was not examined, and nothing in it could be passed or failed. At its end the candidate entered one reading under his own name, with his own confidence on it, and after that the branch stopped saying *candidate*. There was nothing to wear for it. The lengths of cycles were on file, and the school had never set them in order.
 
@@ -48,7 +48,7 @@ The floor was pale worked bedrock inside a low kerb. The light on it came from e
 
 They had all heard him from the cot. Nobody turned, since nobody here turns to listen, and nobody said anything of it. That was their courtesy with his kind. It had been learned late and at some cost, and in four hundred and nineteen days it had not failed once.
 
-The last sitting ran as the other six had. There was the landing ground, and the visitors who had not meant to be so audible. There were the two songs. There were the marks that speak for the dead, given at length, with what the desk had long ago rendered as fairness. Then came the once, which the chorus marked and did not perform, and after it the old caution, given in the full room, with the pressure under his breastbone at its fullest. A quiet one of the loud people is quiet, and that is all. Do not hold it as safety, and do not hold it as threat. Hold it as unread, and stay ready to be told. Every candidate knew that passage. It was two-thirds of the way through the desk's rendering, and the keeper who gave it had called that rendering quiet, but not wrong.
+The last sitting ran as the other six had. There was the landing ground, and the visitors who had not meant to be so audible. There were the two songs. There were the marks that speak for the dead, given at length, with what the desk had long ago rendered as fairness. Then came the once, which the chorus marked and did not perform, and after it the old caution, given in the full room, with the pressure under his breastbone at its fullest. He had the desk's sentences for it by heart, as every candidate did. *A quiet human is quiet. That is all a quiet human is. Do not file calm as safety. Do not file it as threat either. File it as unread, and stay ready to be told.* The passage was two-thirds of the way through the desk's rendering, and the keeper who gave it had called that rendering quiet, but not wrong.
 
 Then the near edge, and the close. Six keepings had ended on the same short line. It had three forms, and he had them cold. *Quiet. Unread. Ready to be told.* It was the old caution again, said small, before the room was asked to check. He had written *returns to the caution at the close* on the sheet for the twenty-third day and had not thought about it since.
 
@@ -60,7 +60,7 @@ An old caution does not change because a Deputy Officer has slept badly. He held
 
 Six times he had heard three forms and known them. What he had known was the desk's sentence. He had carried it here by heart, in his own language, and when the clicks came that matched it he had heard the sentence and stopped hearing the clicks. On Antariksha, where he was born, every notice on a deck is posted in several scripts, and a child there learns early that he is reading one sentence more than once. It had not occurred to him that the habit could be carried somewhere it was false. The reader had a number for it, the fifth of the ten: your own rendering, quoted back to you as evidence. He had read that page twice and filed it as a thing that had happened to other people, a century ago, with water.
 
-He had also wanted it to be the caution. He could see that now. To find the known sentence alive in the room had been a pleasure, and it had asked nothing of him. The other reading asked a great deal. If a keeping's last line is its newest, and the newest of the loud people on this floor was sitting by the kerb with a pen, then the line had been his since the twenty-third day. *Quiet. Unread.* A room of keepers had closed six keepings by saying in his hearing, in the plainest forms they had, that they were ready to be told. They had been ready for three hundred and ninety-six days. He had answered each time, when the room waited on him, with the listener's line, level and correct. *Nothing is held against it.*
+He had also wanted it to be the caution. He could see that now. To find the known sentence alive in the room had been a pleasure, and it had asked nothing of him. The other reading asked a great deal. If a keeping's last line is its newest, and the newest of the loud people on this floor was sitting by the kerb with a pen, then the line had been his since the twenty-third day. *Quiet. Unread.* A room of keepers had closed six keepings by saying in his hearing, in the plainest forms they had, that they were ready to be told. They had been ready for three hundred and ninety-six days. He had answered each time, when the room waited on him, with the listener's line, level and correct. *Nothing is held otherwise.*
 
 Nothing he decided in the cycle could be entered, and so nothing he decided had ever had to carry a confidence. He had taken that for not deciding.
 
@@ -96,7 +96,7 @@ It did not happen at once. Over some sittings the pump came down and stayed down
 
 The keeping already held what to do. The old keepers had ruled it after the once, and the whole chorus carried it. A quiet one of the loud people is quiet. It is not safe, and it is not a threat. It is unread. Stay ready to be told. So the part was given as it was held. *Quiet. Unread. Ready to be told.* Dhaven gave it at each close, in the small one's hearing, and the room confirmed it. It was as plain as the chorus knew how to be.
 
-The small one answered every time, in good clicks. *Nothing is held against it.* It was a line with no one in it. The chorus took the words.
+The small one answered every time, in good clicks. *Nothing is held otherwise.* It was a line with no one in it. The chorus took the words.
 
 Each time Dhaven wanted to give the part with a turn in it that would reach. That was the drift. The room did not take it, and the room was right. A part is what is held, and a hand put out is another thing.
 
@@ -128,9 +128,9 @@ It had been addressed. Every word had come with the body under it and the body a
 
 The pump came down. Nobody had brought it down. It came down slowly by itself, and it stayed loud enough to hear.
 
-Afterwards the small one made marks, a great many, quickly. Dhaven sounded the sheet once in passing. It was a thin flat thing with nothing in it, as before. The loud people keep outside themselves. No keeper could check what the marks held of this morning. The small one would carry them out into the quiet, where no voice is in reach.
+Afterwards the small one made marks, a great many, quickly. Dhaven sounded the sheet once in passing. It was a thin flat thing with nothing in it, as before. The loud people keep outside themselves, and no keeper could check what the marks held of this morning.
 
-The part was held by more than a few now, and one of the voices was small. When it had gone the chorus would sing the part without it, to hear. Dhaven did not think that the part would be thinner.
+The part was held by more than a few now, and one of the voices was small. That voice would go back into the quiet, as the loud people do, and be out of reach. The chorus knows what to hold of one who is out of reach. They are not dead, and their part is not unheld.
 
 :::
 
@@ -188,7 +188,7 @@ Short form. The intake has each item with its basis.
 4. **Dhaven**, an Ovruhn, they, a keeper of the meeting-chorus, who holds the end of the keeping of the loud people with a few others.
 5. **The translation desk keeps a house beside the meeting-chorus's floor**, with an officer in it who is not named and is called *the desk*.
 6. **The keeping of the loud people ends on its newest arrival**, and is given entire from time to time: seven times in those 419 days.
-7. **A listener's line** after a keeping's *Check me*: *"Nothing is held against it."*
+7. **A listener's line** after a keeping's *Check me*: *"Nothing is held otherwise."*
 8. **Kathir's reading, at fair and as his alone:** that a human can be in a line of click-speech only by saying what is so and letting the heart be heard under it. The scene does not state it as a fact of the language.
 9. **The chorus answered a human body-song once**, when it had been addressed to the room.
 
@@ -198,7 +198,7 @@ Written with the draft, before you read it. Everything is `origin: extension` of
 
 ### Names chosen
 
-1. **Kathir Ilango.** *Kathir* is a Tamil given name in ordinary use, and *Ilango* a Tamil given name used as a second name in the patronymic way. Tamil is one of the eight languages `antariksha.md` names. The record's other Antariksha people (Gauri Kulkarni, Malati Deshmukh, Sarita Menon) have Marathi and Malayalam names. Nothing is put on the name's meaning, and no meaning was looked for. A search of `src/`, `story-bible/` and `lib/` on 26 December 2026 found neither word. No web search was made for a real person of the name: the run had no one to approve one, so this is *not checked*, and is owed before any placing.
+1. **Kathir Ilango.** *Kathir* is a Tamil given name in ordinary use, and *Ilango* a Tamil given name used as a second name in the patronymic way. Tamil is one of the eight languages `antariksha.md` names. The record's other Antariksha people (Gauri Kulkarni, Malati Deshmukh, Sarita Menon) have Marathi and Malayalam names. Nothing is put on the name's meaning, and no meaning was looked for. A search of `src/`, `story-bible/` and `lib/` on 26 December 2026 found neither word. One web search for the full name, the same day, found no page about a person called Kathir Ilango; it returned a Tamil film director and an actor known as Kathir, and unrelated people surnamed Ilango. The search tool is limited, so this is *none found*, not *none exists*, and both names are common.
 2. **Dhaven.** On the pattern of the three Ovruhn names the desk has rendered (*Vhen*, *Mhoren*, *Rhuven*): an aspirated consonant, one or two vowels, *-en*. Like Rhuven's, it is a spelling of a name that arrives part-translated, and it asserts no meaning. No clash in `src/`, `story-bible/` or `lib/`. Tried and dropped: *Dhoren* and *Zhoren* (too near Mhoren), *Thuven* (too near Rhuven), *Khelun* (breaks the ending).
 3. **The desk** is not named, has no pronoun on the page and no rank. `heard-alone.md` holds the xenolinguist who sat for the desk in 2824 UCSD as *"on the Corps' rolls by office and … not named"*. The scene neither says that this is the same officer nor that it is not.
 4. **The title**, *Ready to Be Told*, is the chorus's own phrase from *The Two Songs of the Loud People*. No chapter or Codex entry has it as a title (searched 26 December 2026; *Told Down* and *Been Told* are the nearest).
@@ -214,13 +214,13 @@ Kathir makes two, and both are his own. He hears the keeping's closing line thro
 7. **The casting rung all night** reads `ovruhn.md`, *Metallurgy by Ear*, and the Thavren page's bedrock that carries sound for tens of kilometres. That a human on a cot feels it in the jaw is this draft's.
 8. **The floor and the light** are the Thavren page's (bright, shadowless, nothing sharp past a stone's throw) and the two filed portraits' (pale worked bedrock, a low kerb). The house is called only *the desk's house*.
 9. **Nothing is said of what he breathes.** `thavren.md` does not hold the air's chemistry, and `heard-alone.md` puts a human on the floor without remark. The scene does the same. *Weight* is stated once and not measured, as the page's *heavy*.
-10. **The made mind** has one sentence and a stated confidence. It is not on Thavren in the scene.
+10. **The made mind** is one he trained beside at the school, with one reported answer and a stated confidence. It is not on Thavren in the scene, and nothing is said of whether he works with it afterwards.
 11. **Day-sheets** hold the clicks *"in the desk's notation"*. No notation is described.
-12. **The order of the keeping** follows the desk's rendering in *The Two Songs of the Loud People* paragraph by paragraph. The caution is in the sixth of eight paragraphs there, which the scene calls two-thirds of the way through.
+12. **The order of the keeping** follows the desk's rendering in *The Two Songs of the Loud People* paragraph by paragraph. The caution is in the sixth of eight paragraphs there, which the scene calls two-thirds of the way through. Kathir has it by heart, so his block quotes it as published, with a capital at the start and without the Codex's italic on *unread*. Dhaven's block gives the same caution in other words (*"It is not safe, and it is not a threat. It is unread."*): *file* is the desk's word, and a keeper's own holding is rendered afresh. *Singing against oneself* is the people's page's phrase, so the scene gives it to the school and not to the keeper.
 13. **Foundry forms** for what he tells: *cast* for *made*. That a candidate's stock of click-speech leans on foundry talk is this draft's, from the page's *"Engineering is method demonstrated and re-demonstrated"*.
 14. **In Dhaven's block** nothing is counted and no day is given, after *"There is no day"*. The linguist is *the small one* throughout, with no pronoun: the record's *he* is the reader's conversion and a keeper's line has no place for it. Dhaven calls a pen a marking stick and a heart the pump, which is the Codex's word. The wish to *"stand close, and sing low"* is the published page's.
 15. **How the chorus checks is not shown.** *Heard Alone* keeps *"how did they know?"* as a question, and its desk note says nothing there is a finding. Dhaven's block has *"What the room does then is the room's"* and no more, and Kathir's reading enters it as not known to him.
-16. **Dhaven's last paragraph** applies the oldest chorus's *"the chorus sings their part without them … to hear"* to a human who leaves. It is Dhaven's own expectation and the scene does not confirm it.
+16. **Dhaven's last paragraph** applies to a human what the oldest chorus says of its own who go into the quiet: *"They are not dead and their part is not unheld"* (*The Quiet Has No Far Side*, *The ones in the quiet*). It is Dhaven's own holding, and the scene does not confirm it. A first version had the chorus sing the part without him *"to hear"*, which is what that account says a chorus does when a keeper dies; it was corrected before your reading.
 
 ### Left untouched
 

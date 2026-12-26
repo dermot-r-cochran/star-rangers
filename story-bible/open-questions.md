@@ -247,7 +247,7 @@ reading*.
 
 The idea is his, parked by ruling 13 of 13 December 2026 (`ideas.md`, *An immersion custom for linguists*): a young linguist lives inside another people's language for a full cycle before being recognised. The draft is `origin: extension` of the 15 December direction. Story bible only. Nothing is written to `src/`, nothing is canon, no thread or season is registered, and the scene is not placed.
 
-**What it holds.** Two scenes, 3,826 words, in the published chapters' shape. Kathir Ilango, a Deputy Officer of the Xenolinguistics Branch, sits his cycle with the meeting-chorus of Thavren. For six closings the keeping of the loud people ends on a line he takes for an old caution. On the desk's day 419 he finds that it has been about him for 396 days, and gives it back with *"Check me"*. The second viewpoint is a keeper's, Dhaven's. Then notes listing every reading and invention, and what the scene would make canon.
+**What it holds.** Two scenes, 3,817 words, in the published chapters' shape. Kathir Ilango, a Deputy Officer of the Xenolinguistics Branch, sits his cycle with the meeting-chorus of Thavren. For six closings the keeping of the loud people ends on a line he takes for an old caution. On the desk's day 419 he finds that it has been about him for 396 days, and gives it back with *"Check me"*. The second viewpoint is a keeper's, Dhaven's. Then notes listing every reading and invention, and what the scene would make canon.
 
 **Open, and his.** Twelve choices, each with options in the intake. The recommendation on each is (a):
 
@@ -264,7 +264,7 @@ The idea is his, parked by ruling 13 of 13 December 2026 (`ideas.md`, *An immers
 11. **Whether this is the chapter that calls for the custom:** held as that chapter in waiting. Closing the pull request leaves the idea parked as it was.
 12. **How the `kiemeic-translation.md` check was read:** as a guard on the word and the shape. Nobody is translated or carried over, and the scene does not use the word.
 
-**Not checked:** a web search for a real person called Kathir Ilango, owed before any placing. **Figures for Opus:** the intake's *Sums*.
+**Not settled by the draft:** whether the reader's edition of 2829 had what Kathir cites from it (the Codex holds the 2830 revision); one web search found no person called Kathir Ilango, which is *none found* only. **Figures for Opus:** the intake's *Sums*.
 
 ## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); not placed
 
