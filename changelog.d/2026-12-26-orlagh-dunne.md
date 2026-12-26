@@ -1,0 +1,3 @@
+### Added
+
+- **A character page for Orlagh Dunne** (`src/characters/orlagh-dunne.md`, 2026-12-26, Fable). The warden of the settlement below the green hill holds a viewpoint in two Season 8 chapters and had no page. The page gathers what her own blocks say: the search, the two entries in her book, and the line she left empty. It draws on no tier-marked block, gives no account of the night, and carries the `church-space` tag, so it sits at the gate her chapters have. It borrows the picture of *No Brighter*; a portrait is owed. Her name is linked on the Episode 5 index. `origin: his` for the directions of 9 October and 15 December 2026; `origin: extension` for the choices, listed in `story-bible/intake-2026-12-26-orlagh-dunne.md`.

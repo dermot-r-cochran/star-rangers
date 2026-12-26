@@ -18,7 +18,7 @@ threadId: church-space
 
 <h1 class="page-title">Season 8 · Episode 5</h1>
 <p class="page-intro">
-  The other house, and the cost of a kind sentence. A young man walks onto the drowned ground because he has heard what the chapter house thinks about the night the children came home. He is pulled out by a ladder, and Orlagh Dunne drives up the hill to ask whose sentence it was. This episode keeps the day the house said in public what it did that night, which was nothing, and the evening a novice was left to keep the door.
+  The other house, and the cost of a kind sentence. A young man walks onto the drowned ground because he has heard what the chapter house thinks about the night the children came home. He is pulled out by a ladder, and <a href="/star-rangers/characters/orlagh-dunne/">Orlagh Dunne</a> drives up the hill to ask whose sentence it was. This episode keeps the day the house said in public what it did that night, which was nothing, and the evening a novice was left to keep the door.
 </p>
 
 {% set seasonNumber = "8" %}
