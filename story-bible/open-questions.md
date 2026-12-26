@@ -243,6 +243,19 @@ reading*.
 
 ---
 
+## Narcotics, medicine and the old vices — `intake-2026-12-26-medicine-and-vices.md`, 26 December 2026 — RECORDED from his words; the page paragraph APPROVED, *"Record and publish"*
+
+His, verbatim: *"Narcotics did not survive the 23rd century and medicine transformed around that time"*; *"Yes, 23rd century CE"*; *"Most vices became impossible or less available or less of a temptation"*; *"or simply not meeting any plausible need"*; *"Lying becomes much harder in the digital age; except as social niceness"*. The century is 2201 to 2300 CE (2401 to 2500 UCSD). Nine readings are `origin: recommendation`. One paragraph is on *Enough, and Nothing Wasted* (`origin: accepted`). Nothing is open.
+
+## Debt, wealth and excess in the present — `design-2026-12-26-debt-and-wealth.md`, 26 December 2026 — DESIGNED by Opus on his *"Write them up"*; RULED 26 December 2026, *"All as recommended"*, (a) on all five
+
+His direction, verbatim (`origin: his`): *"A financial and economic system that somehow avoids severe debts and bankruptcy as well as extremes of wealth and excess consumption"*. Four rules: a debt belongs to the undertaking and not the person; money is for using; paying more does not move anyone forward; excess is unfashionable and not forbidden. Story bible only. **RULED 26 December 2026: all five choices (a)** (`origin: accepted`), verbatim *"All as recommended"*. He was shown the four rules in short and each choice with its options and some of the costs, not the whole file. The options not taken are kept (basis and cost are in the file):
+
+1. **How far it reaches:** (a) the custom of human settled space, with old concerns and the far frontier as exceptions; (b) one law everywhere; (c) the Solar System only.
+2. **Who bears a failed undertaking:** (a) those who put up the cost, never the people who tried; (b) a common fund; (c) shared up to a limit.
+3. **What stops a personal fortune:** (a) unused entries lapse after a time, and at death; (b) at death only; (c) a ceiling.
+4. **How the scarce is shared out:** (a) need first, then turn, and paying more does not change the order; (b) need, then price; (c) by lot once need is met.
+5. **Concerns, which do not die:** (a) a fund names what it is for and whom it serves, and the old concerns, Halvern first, stand outside; (b) concerns lapse too; (c) say nothing.
 ## S24E05, *Again, Slower* — `intake-2026-12-26-s24e05.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 5"*; OPEN: four choices, held for his reading
 
 His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 5"*. One chapter, S24E05C01, three scenes and four blocks in two viewpoints (Flavia Zennaro; Tullio Ravagnan; Flavia Zennaro, then Tullio Ravagnan), early summer 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **Nothing here is ruled. The pull request is held for his reading and is not merged.**
