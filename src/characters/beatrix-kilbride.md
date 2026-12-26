@@ -28,7 +28,7 @@ She was a cargo captain who had watched [Eden's](/star-rangers/lore/eden-space-h
 
 She had never yet found a way to want a decision that still had a door, which is the whole of her as the record has her. Pitch remembered her for a particular flatness, the flatness of a person who had once been told that the model made a thing *correct* and not *authorised*, and had flown on the difference. Of her own rank in the new corps she said only that the Survey Corps rank structure had taken her old title and made it mean something slightly different by committee.
 
-Renner and Dez have no pages and are named nowhere else. The record places Kilbride nowhere after 2723 UCSD.
+Renner and Dez have no pages of their own. The record places Kilbride nowhere after 2723 UCSD.
 
 ## See also
 
