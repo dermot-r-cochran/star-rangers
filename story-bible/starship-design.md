@@ -1284,6 +1284,301 @@ first-cycle page learns of it.
   the corps that sent it, the other bodies of the basin world's system, and
   the relay star (`design-2026-12-23-half-abroad.md`, section 8).
 
+### L. A modified habitat supply hauler (the *Constant Margin*, Eden, 2712 UCSD)
+
+Added 26 December 2026 under Dermot's standing direction of 15 December
+2026, verbatim *"add new characters, locations, lore, chapters, seasons and
+episodes when Fable has spare capacity"*, for the lore page
+`src/lore/constant-margin.md` of the same day
+(`intake-2026-12-26-constant-margin.md`). The design is Fable's (Fable 5.2).
+Every designed point is `origin: extension` and is *chosen, not ruled*: his
+to amend. Each figure is marked *canon*, *derived*, *assumed* or *chosen*.
+**Opus has not yet checked the sums.** They are numbered at the foot, each
+with its working. Nothing here is canon until a page carries it, and the
+lore page carries none of this sheet's chosen figures. No picture is made
+from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
+
+- **What the record gives** (canon). A *"modified cargo hauler"* with *"a
+  crew of three"*, flown out of Eden in 2712 UCSD *"without Military Space
+  Command authorisation"* (S00E01C01, `canon_facts`). It *"traversed the
+  route ... and returned with navigational data proving the corridor led to
+  a point approximately 1.4 light-years outside the Solar System"*
+  (`eden-space-habitat.md`). The hours of modification were *"listed under
+  all three"* names on the manifest, and the captain *"had overseen every
+  hour"* (S00E01C01). A *modification record* was in the Safety Corps' file
+  in 2723 with the log and the flight plan (S00E06C01). The hull lay at an
+  airlock of Eden's docking ring (the airlock is the ring's, as `images.md`
+  reads it). It had an *"aft compartment"* that Renner *"sealed and
+  cross-checked twice"*, and *"drift-corridor telemetry"* that Dez ran
+  three times before the threshold (S00E01C01, S00E06C01). The log
+  is in the captain's own hand (*"her own hand, eleven years younger"*,
+  S00E06C01). The record gives no class, size, mass, drive, builder,
+  registry or trade, and no picture: `images.md` says of her portrait,
+  *"The record describes the hauler only as modified; the hatch and the
+  ring carry it."*
+- **Three places, kept apart** (canon wording; S00E06C01, `canon_facts`).
+  *The threshold* is where the corridor closes round a hull, on the Eden
+  side. *The confirmed transit point* is where the hauler turned, about 1.4
+  light-years out, and is the far limit of the certified profile. *The
+  terminus* is past that. Nothing at it has been measured, and this hull
+  did not go to it. The sheet uses the three words in those senses only.
+  Two published lines use them otherwise, and are recorded as a seam in the
+  intake.
+- **Not a fold-capable hull** (a reading of canon, and one derivation).
+  Principle 2 says a fold-capable hull carries a scaffold generator. This
+  hull is taken to have carried none, because the route is read as asking
+  none. `lagrange-fold-points.md` says of quiet-zone tunnels that the
+  result is *"a stable, naturally-occurring tunnel, no engineering and no
+  scaffold generation required"*, and calls their condition *"the same
+  rare condition documented at the Eden Passage"*. That the sentence
+  covers the Eden Passage as well is this sheet's reading, and no page
+  says it of the Passage in so many words. Pitch's model is for *"entering
+  and traversing the route using modified Eden hardware"*
+  (`eden-space-habitat.md`). *So:* the modification is
+  instruments, sealing and endurance. The drive was not touched, and this
+  sheet says nothing of how a route is entered.
+- **The trade** (*chosen*). The hull is taken as one of the haulers on
+  Eden's own supply run, from near-Earth space to the Earth–Sun L2 region,
+  *"about 1.5 million kilometres beyond Earth"* (canon,
+  `eden-space-habitat.md`), where *"supply lines were steady and traffic
+  was thin"*. The record says only that its captain was *"a cargo captain
+  who had watched Eden's compliance apparatus for three years"*. No port at
+  the Earth end is named, and whose hull it was is not chosen.
+- **The run** (derived; the acceleration *chosen*). A continuous drive
+  (principle 14) held at **0.030 m/s²**, 3.06 thousandths of a g, which is
+  the page's *"a few thousandths of a g"*. From rest to rest with turnover
+  at the midpoint, a leg of length *d* takes *T* = 2√(*d*/*a*):
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | The leg | Eden's distance from Earth | 1.5 × 10⁹ m | canon |
+  | Time | 2 × √(1.5 × 10⁹ ÷ 0.030) | 447,214 s: **5.18 days**, 124 hours | derived |
+  | Peak speed, at turnover | 0.030 × 447,214 ÷ 2 | 6.71 km/s | derived |
+
+  A round trip is about ten and a half days under way. A run this short
+  has no still hour to speak of: the hull carries no rotor (*Weight*,
+  below), so turnover is a swing on the attitude jets.
+- **The law, and the mass** (derived; the masses *chosen*). Sheet I's law,
+  d(1/*m*)/d*t* = *a*²/2*P*, gives over one leg 1/*m*₁ − 1/*m*₀ =
+  *a*²*T*/2*P*. Jet power is **1.2 GW**: the page's working figure of
+  1 kW/kg, taken per kilogram of laden departure mass, as sheet I reads it.
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | *a*²*T*/2*P* | 0.030² × 447,214 ÷ (2 × 1.2 × 10⁹) | 1.677 × 10⁻⁷ per kg | derived |
+  | The hull light | plant and drive 250 t; radiators 60; spine, tank frame and tanks 190; crew module and aft compartment 40; reserve water 60 | **600 t** | chosen |
+  | Leaving Eden for home | 1 ÷ (1/600,000 − 1.677 × 10⁻⁷) | 667.1 t, so 67.1 t of water for the leg home | derived |
+  | Leaving for Eden, laden | | **1,200 t** | chosen |
+  | Arriving at Eden | 1 ÷ (1/1,200,000 + 1.677 × 10⁻⁷) | 999.0 t, so 201.0 t of water for the leg out | derived |
+  | Cargo landed | 999.0 − 667.1 | **331.8 t** | derived |
+  | Water for the round trip | 201.0 + 67.1 | 268.2 t | derived |
+  | Check | 600 + 67.1 + 331.8 + 201.0 | 1,199.9 t (1,200 before rounding) | derived |
+
+  Water is the reaction mass, as on sheet I. Fusion fuel is small: the
+  plant's heat is twice the jet power (waste heat is taken as equal to jet
+  power, sheet I's convention), so one leg burns 2.4 × 10⁹ W × 447,214 s =
+  1.07 × 10¹⁵ J, which is **3.2 kg** at 3.4 × 10¹⁴ J/kg. Two things a
+  checker will meet:
+  - *The hull light is 2 kW/kg* (1.2 GW ÷ 600 t), between the working
+    figure and the edge of the possible, as sheet I's hull is on arrival.
+  - *This hull flies far below sheet I's product.* Sheet I takes
+    α₀(*R* − 1) = 3.5 kW/kg from the page's Mars and Jupiter times. Here
+    α₀(*R* − 1) = 1 kW/kg × 0.2012 = 0.20 kW/kg. At 3.5 kW/kg the same leg
+    would take (8*d*²/3,500)^(1/3) = 172,611 s, 2.00 days, at 4*d*/*T*² =
+    0.201 m/s², which is 20.5 thousandths of a g and not *"a few
+    thousandths"*. Over a distance this short the page's words bind before
+    the product does, and the sheet follows the words.
+- **Drive and thrust** (derived). Exhaust speed is 2*P*/(*m a*) and thrust
+  is *m a*:
+
+  | Mass | Exhaust speed | Thrust | Jet power per kilogram |
+  |---|---|---|---|
+  | 1,200 t | 66.7 km/s | 36.0 kN | 1.00 kW/kg |
+  | 999.0 t | 80.1 km/s | 30.0 kN | 1.20 kW/kg |
+  | 667.1 t | 119.9 km/s | 20.0 kN | 1.80 kW/kg |
+  | 600 t | 133.3 km/s | 18.0 kN | 2.00 kW/kg |
+
+  The page's figures are of the record's present. That the same ceiling
+  bound a hull of 2712 is *assumed*: it is set by radiators, which are
+  physics and not a date.
+- **Heat, and what is lit** (derived; principle 8, sheet I's convention).
+  Waste heat 1.2 GW. A panel at 1,200 K sheds σ*T*⁴ = 5.670 × 10⁻⁸ ×
+  1,200⁴ = 117,581 W/m² from each face, and at an emissivity of 0.9 from
+  both faces 211,646 W for each square metre of panel. So **5,670 m²**:
+  two flat panels in one plane, each 27 m by 105 m (2,835 m²). At about
+  10 kg/m² (*assumed*) they are 57 t, entered above as 60. Under way they
+  glow a dull orange, because they would, and they are the one lit thing
+  on the hull. With the drive down, as at the ring, nothing is lit but a
+  steady point at the collar. Whether the drive is up or down inside the
+  corridor is not said here.
+- **Weight** (derived from the trade; *chosen*). **Nothing is spun.**
+  Lasting weight is always spun (principle 13), and weight is spun where
+  people live long (principle 6). A hull whose legs are five days long,
+  with a ring at each end of them, carries no rotor. Under way the drive
+  gives a lean aft of 3 thousandths of a g: a thing let go falls a metre
+  in √(2 ÷ 0.030) = 8.2 seconds, and a person of 70 kg presses on the aft
+  wall with the weight of 0.21 kg. With the drive down there is none. So
+  the three were weightless for as long as the hull was neither under
+  drive nor at a ring, and how long that was in 2712 is not on record
+  (*What this sheet keeps shut*). It is a cost they carried knowingly, like
+  the absence of a physician (`intake-2026-12-24-noor-ashby.md`, *Care*).
+- **Layout** (*chosen*), nose to tail, about **185 m** (5 + 8 + 12 + 30 +
+  105 + 25):
+  - the nose, 5 m: the docking collar and **one lock**, which meets the
+    ring's airlock of S00E01C01;
+  - the crew module, 8 m: a cylinder 4 m across inside, π × 2² × 8 =
+    **100 m³**;
+  - *the aft compartment*, 12 m: the pressurised hold, a cylinder 6 m
+    across inside, π × 3² × 12 = **339 m³**, where palleted stores ride
+    on a supply run. It is aft of the crew module and joined to it by one
+    hatch. This is the sheet's reading of the chapter's phrase. The
+    chapter does not say what the compartment was;
+  - the tank frame, 30 m: an open frame 6 m across (π × 3² × 30 = 848 m³)
+    for the hull's own water and for bulk cargo in tanks. It sits between
+    the people and the plant, where it also shields them;
+  - the radiators, 105 m of spine;
+  - the plant and the drive, 25 m.
+- **Crew space** (*chosen*). One room does most things, as on any small
+  hull: the watch position, the galley and the table in the crew module,
+  with sleeping berths off it. **There is no bridge** (principle 11): the
+  watch is a person awake and answerable, with a slate, which is how the
+  model is carried in S00E01C01 (*"the data slate"*). How many berths the
+  module has is not chosen, because the hull's ordinary complement is not
+  on record: three were filled. **Ports:** one in the lock. Nothing
+  depends on it, and the windows item stays open.
+- **The modification** (canon where marked; the rest *chosen*). Four
+  things, none of them to the drive:
+  1. *Instruments.* Hardware of Eden's own, modified, went aboard: the
+     published phrase is *"modified Eden hardware"*, and the chapters'
+     *"drift-corridor telemetry"* is what it returned (both canon). The
+     sheet puts it in the aft compartment (*chosen*). How many
+     instruments, of what kind and on what principle is not said here or
+     anywhere. A second reading of the phrase, that the hauler was itself
+     Eden's hardware, is not excluded and is not chosen.
+  2. *Two pressure volumes.* The aft compartment was sealed from the crew
+     module for the transit (the sealing canon; the reason *chosen*): the
+     instruments ride in one volume and the people in the other, and
+     either holds if the other is lost. It is why the compartment was
+     cross-checked twice. In 2723, on a hull the record does not name,
+     the same captain still checks the aft seals herself (S00E07C02);
+     nothing here makes the two hulls one.
+  3. *Water where the cargo rides.* The cargo tanks of the frame carried
+     water, so that the hull left at its ordinary laden mass with nothing
+     aboard but itself, three people and reaction mass (*The load in
+     2712*, next). Nobody could say what the far end would ask of the
+     drive.
+  4. *Stores for sixty days* for three (*chosen*; the chapter's own bound
+     is *"hours or weeks later"*): 3 × 2.0 kg × 60 = **360 kg** of food
+     at sheet I's issue figure (*assumed* to hold for another line a
+     century earlier), with the air and the drinking water made from the
+     tanks (oxygen 3 × 0.84 kg × 60 = 151 kg, water 3 × 4 kg × 60 =
+     720 kg, against 600 t aboard).
+
+  The hours are in the modification record, which no chapter opens. No
+  figure for them is chosen.
+- **The load in 2712** (derived; the load *chosen*). The light hull and
+  600 t of water, **1,200 t** at undock.
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | Time under drive the water buys, at 0.030 m/s² | (1/600,000 − 1/1,200,000) × 2 × 1.2 × 10⁹ ÷ 0.030² | 2,222,222 s: **25.7 days** | derived |
+  | Speed change | 0.030 × 2,222,222 | **66.7 km/s** | derived |
+  | The same with the hull's own tanks alone (268.2 t) | (1/600,000 − 1/868,166) × 2.667 × 10¹² | 15.9 days, 41.2 km/s | derived |
+  | Fusion fuel for the whole of it | 2.4 × 10⁹ × 2,222,222 ÷ 3.4 × 10¹⁴ | 15.7 kg | derived |
+
+  The margin was in water: about five times a supply leg's time under
+  drive.
+- **The approach: a seam, with its sum** (canon on both sides; nothing
+  chosen). Eden's page puts the route *"within 0.003 AU of the habitat"*:
+  448,794 km, 1.50 seconds by light. S00E07C02 reads as though the
+  corridor takes a hull the same night it undocks: undock is at twenty to
+  four, Pitch says she will stay *"until it closes"*, a copy of the logged
+  margin reaches her desk *"before she had walked back to it"*, and she
+  sets it aside *"to check in the morning"*. S00E01C01 reads the same way
+  for 2712, less firmly.
+
+  | Quantity | Working | Value |
+  |---|---|---|
+  | 0.003 AU from rest to rest at 0.030 m/s² | 2 × √(4.488 × 10⁸ ÷ 0.030) | 244,620 s: 2.83 days, peak 3.67 km/s |
+  | The same without slowing | √(2 × 4.488 × 10⁸ ÷ 0.030) | 172,973 s: 2.00 days, arriving at 5.19 km/s |
+  | Distance from rest in one hour | ½ × 0.030 × 3,600² | 194 km |
+  | In two, three and four hours | the same, with 7,200 s, 10,800 s and 14,400 s | 778 km, 1,750 km and 3,110 km |
+  | Acceleration to cover 0.003 AU in three hours | 2 × 4.488 × 10⁸ ÷ 10,800² | 7.70 m/s², 0.78 g |
+  | Water spent on 0.003 AU, rest to rest, from 1,200 t | 1,200 − 1 ÷ (1/1,200,000 + 0.030² × 244,620 ÷ 2.4 × 10⁹) ÷ 1,000 | 119 t |
+
+  So the two published readings agree only if the threshold lay some
+  hundreds of kilometres from the ring, far inside the page's bound, or if
+  *within 0.003 AU* is read as that bound and nothing more. The record
+  gives no distance from the ring to the threshold. This sheet gives none
+  and the lore page gives none. One thing does hold either way: at 1.5
+  seconds by light or less, a board at the ring can show a hull's margin
+  *"as it was logged"* (S00E07C02).
+- **The far end** (canon distance; the sums derived). 1.4 light-years is
+  1.3245 × 10¹³ km, 88,540 AU, and 511 days by light. At 300 km/s, which
+  is the page's *"a few hundred at most on long hauls"* for a continuous
+  drive, it is 1.3245 ×
+  10¹³ ÷ 300 = 4.415 × 10¹⁰ s, **1,399 years**; at the 250 km/s a year's
+  burn gives, 1,679 years. This hull, spending half its 66.7 km/s to get
+  under way and half to stop, would take 1.3245 × 10¹³ ÷ 33.3 = 3.97 ×
+  10¹¹ s, about 12,600 years. An ark's pulsed drive is another matter
+  and is not a hauler's: at a twentieth of light, with ten years to speed
+  up and ten to slow (0.25 light-years each), the rest is 0.9 ÷ 0.05 = 18
+  years, about 38 years in all. *So:* for a working hull on a continuous
+  drive the route is the only road home from the transit point, and no
+  word of the hull could reach Eden before the hull did (S00E01C01:
+  *"nothing carried faster than the ship carrying it"*). The lore page
+  uses the first of these figures as *on the order of a thousand years*,
+  said of a continuous drive, and no other.
+- **How the hull lay at Eden** (open; not chosen). `eden-ring-rail.md`
+  puts docking and cargo transfer at the habitat's *"low-gravity hub"*.
+  The chapters say *"the docking ring"*, and the filed portrait shows the
+  ring's passage curving up with the spin. Eden has no sheet, and a 185 m
+  hull at a turning ring is a design question this sheet does not answer.
+- **Surface** (principle 5; the *well kept* rule). Dull matte composite in
+  greys, the honest seams of its panels, repairs made in kind, unmarked.
+  **No painted name.** A hull whose captain oversaw every hour of its
+  modification is kept.
+- **For a picture, if one is made** (Opus's). What a frame may use: a
+  plain spine about 185 m long; a small crew module and a wider hold
+  behind the collar; a frame of tanks; two long flat radiator panels in
+  one plane, dark at the ring and dull orange only under drive; no rotor,
+  no ring, no drum; nothing lit but a point at the collar. What it may
+  not show: any glow, shimmer or opening for the route, which the record
+  does not describe.
+- **What this sheet keeps shut.** How a route is entered, and anything of
+  the corridor's inside. The distance from the ring to the threshold. How
+  long the hull was gone (*"hours or weeks later"* is the captain's bound
+  before she knew). What the hull's instruments recorded at the transit
+  point, and how the distance was fixed. Anything at or past the terminus.
+  What Renner and Dez were aboard for beyond the one thing each did that
+  morning. Who built the hull, who owned it, what it was called on a
+  registry, and who named it. Where it went after 2712.
+- **Figures, for Opus.** Constants used: *g* = 9.80665 m/s²; 1 AU =
+  1.495979 × 10¹¹ m; *c* = 299,792,458 m/s; 1 light-year = 9.4607 ×
+  10¹⁵ m; σ = 5.670 × 10⁻⁸ W/m²K⁴; a year of 365.25 days.
+  1. 0.030 m/s² is 3.06 thousandths of a g.
+  2. The run: 447,214 s, 5.18 days, 124 hours; 6.71 km/s at turnover.
+  3. *a*²*T*/2*P* = 1.677 × 10⁻⁷ per kg at 1.2 GW.
+  4. The masses: 667.1 t and 67.1 t; 999.0 t and 201.0 t; 331.8 t of
+     cargo; 268.2 t of water; the check to 1,200 t; the light hull's
+     parts summing to 600 t.
+  5. Fuel: 3.2 kg a leg; 15.7 kg for 25.7 days.
+  6. The product: 0.20 kW/kg here; 2.00 days and 20.5 thousandths of a g
+     at sheet I's 3.5 kW/kg.
+  7. Exhaust speeds and thrusts, the four rows.
+  8. Radiators: 117,581 W/m² a face; 211,646 W per square metre of panel;
+     5,670 m²; 2 × 27 × 105; 57 t at 10 kg/m². The same working returns
+     principle 14's own example: 20,000 m² sheds 4.2 GW.
+  9. The lean: 8.2 s to fall a metre; 0.21 kg.
+  10. Volumes and length: 100 m³, 339 m³, 848 m³, 185 m.
+  11. Stores: 360 kg, 151 kg, 720 kg.
+  12. The load in 2712: 25.7 days and 66.7 km/s; 15.9 days and 41.2 km/s.
+  13. The approach: 448,794 km and 1.50 light-seconds; 2.83 days and
+      3.67 km/s; 2.00 days and 5.19 km/s; 194, 778, 1,750 and 3,110 km;
+      7.70 m/s² and 0.78 g; 119 t.
+  14. The far end: 1.3245 × 10¹³ km; 88,540 AU; 511 days; 1,399 and 1,679
+      years; about 12,600 years; about 38 years for an ark's drive.
+
 ---
 
 ## How a prompt uses this
@@ -1433,5 +1728,17 @@ first-cycle page learns of it.
   Chosen and his to amend: every mass, the wheel's 110 m, the pellet's one
   part in four, the tanks full in 4274, and that the twelve change by need
   with no schedule. Opus has recomputed its sums. The works remain its weakest point.
+- The modified supply hauler (L), 26 December 2026. Nothing in it is ruled,
+  and none of it waits on an answer. Chosen and his to amend: the trade
+  (Eden's own supply run), every mass, the 0.030 m/s², that nothing is spun,
+  the layout and its lengths, the reading of *the aft compartment* as the
+  pressurised hold, the instruments placed there, the two pressure volumes,
+  the water carried where the cargo rides, and the sixty days of stores.
+  Left open and not chosen: the distance from the ring to the threshold (a
+  seam between `eden-space-habitat.md` and S00E07C02, with its sum in the
+  sheet), how a hull lies at Eden's ring, the number of berths, and
+  everything under *What this sheet keeps shut*. Opus has not yet checked
+  the sums. The lore page `src/lore/constant-margin.md` carries none of the
+  chosen figures.
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)
   once he has ruled on the open items; until then they are planning.
