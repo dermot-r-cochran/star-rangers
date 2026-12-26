@@ -1,6 +1,8 @@
 # Venice: *The Second Showing* (proposed Season 24)
 
-**Status.** TREATMENT, drafted by Fable on 25 December 2026. **Nothing here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, no thread is registered, `lib/storyline-threads.js` is not edited, and no image prompt is written. The approved scene draft is not touched. Thirteen numbered choices are his. They are indexed in `open-questions.md`. Opus has recomputed the figures, and all agree (*Opus review*, below). The pull request that carries this file stays open for his ruling.
+**RULED 26 December 2026: all thirteen choices (a), as recommended** (`origin: accepted`). In the rounds he was shown choices 1 and 2 with their options, and the recommended answer to each of the other eleven in short. Asked *"Shall I go ahead with Season 24 in Venice, with all thirteen choices as recommended?"*, he answered, verbatim: *"Yes, as recommended"*. He was not shown the costs, or the options not taken for choices 3 to 13. The learner's name, Tullio Penzo, was shown to him as part of choice 5. The working titles and everything under *Settled here* stay chosen, not ruled, and his to amend. Where a line below says a choice is open, it is as first written.
+
+**Status, as first written.** TREATMENT, drafted by Fable on 25 December 2026. **Nothing here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, no thread is registered, `lib/storyline-threads.js` is not edited, and no image prompt is written. The approved scene draft is not touched. Thirteen numbered choices are his. They are indexed in `open-questions.md`. Opus has recomputed the figures, and all agree (*Opus review*, below). The pull request that carries this file stays open for his ruling.
 
 **His words.** No word of his asked for this treatment by name. It is drafted under his standing direction of 15 December 2026, verbatim (`origin: his`): *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"* (`intake-2026-12-15-new-material.md`). Two rulings of 25 December 2026 are what it builds on (`origin: accepted`): *"Flavia scene approved"*, and of the two robots in it (`origin: his`), *"In Flavia scene I like the quiet mention of helper robots without overstating them"* and *"It acts as a tiny hint that this is the future"* (`scene-draft-2026-12-25-flavia-zennaro.md`). The brief for this file came from the coordinating session and is not his words.
 
@@ -210,7 +212,7 @@ Also checked: no named person of the published record appears, no loss is named,
 - **Go a level down** (choice 12), or name a place in the city (choice 10).
 - **End on a promise, a parting or a hook.**
 
-## Choices that are his
+## Choices that are his: all thirteen RULED (a), 26 December 2026
 
 Each has a recommendation, (a) unless said, with its basis and its cost. **Choices 1 and 2 decide the rest.** Each is `origin: recommendation` until he rules. None reopens anything he has ruled.
 
