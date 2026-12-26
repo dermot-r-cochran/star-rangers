@@ -243,11 +243,11 @@ reading*.
 
 ---
 
-## S24E04, *Two Oars* — `intake-2026-12-26-s24e04.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; three choices OPEN; the pull request is held for his reading
+## S24E04, *Two Oars* — `intake-2026-12-26-s24e04.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; RULED 26 December 2026, *"Publish as recommended"*, (a) on all three
 
-His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 4"*. One chapter, S24E04C01, two scenes and three blocks in two viewpoints (Bruna Pavan, Flavia Zennaro; then Flavia Zennaro), spring 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. Nothing here is ruled, and the chapter is not published until he has read it.
+His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 4"*. One chapter, S24E04C01, two scenes and three blocks in two viewpoints (Bruna Pavan, Flavia Zennaro; then Flavia Zennaro), spring 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 26 December 2026: all three choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
 
-**The three choices, each open, (a) recommended** (basis and cost are in the intake):
+**The three choices, each RULED (a)** (basis and cost are in the intake):
 
 1. **Whether any sentence joins the stern oar to the stay** (this one sits on a limit of the brief): (a) as drafted, none does; (b) add *"She could not have got at the stern oar if she had wanted to."* and *"That stay she could get at."*; (c) those, and also *"She would only have had to leave a stay alone until he reached the top."*
 2. **The close:** (a) as drafted, *"The stair was thirty-five minutes from the bench by the short way. She had chosen it for that."*; (b) end one sentence earlier; (c) end on *"She took the bag and went."*
