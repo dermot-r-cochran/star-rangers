@@ -243,6 +243,31 @@ reading*.
 
 ---
 
+## A linguist's cycle on Thavren, *Ready to Be Told* — `scene-draft-2026-12-26-long-immersion.md`, `intake-2026-12-26-long-immersion.md`, 26 December 2026 — DRAFTED by Fable in a scheduled run, on his standing *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*; RULED 26 December 2026, *"All as recommended"*, (a) on all twelve; not placed
+
+**RULED 26 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: (a) on all twelve choices. He was shown the whole scene in chat first, and each choice in short with its options; he was not shown the costs. The scene stands as drafted, in the story bible only. It is not published, and it waits for the next season of *Young Star Rangers*. Everything under *Chosen, not ruled* in the intake that is not one of the twelve choices stays his to amend. Opus redid the sums the same day, and all agree.
+
+The idea is his, parked by ruling 13 of 13 December 2026 (`ideas.md`, *An immersion custom for linguists*): a young linguist lives inside another people's language for a full cycle before being recognised. The draft is `origin: extension` of the 15 December direction. Story bible only. Nothing is written to `src/`, nothing is canon, no thread or season is registered, and the scene is not placed.
+
+**What it holds.** Two scenes, 3,817 words, in the published chapters' shape. Kathir Ilango, a Deputy Officer of the Xenolinguistics Branch, sits his cycle with the meeting-chorus of Thavren. For six closings the keeping of the loud people ends on a line he takes for an old caution. On the desk's day 419 he finds that it has been about him for 396 days, and gives it back with *"Check me"*. The second viewpoint is a keeper's, Dhaven's. Then notes listing every reading and invention, and what the scene would make canon.
+
+**The twelve choices, each RULED (a),** with their options in the intake:
+
+1. **Whose custom:** the Xenolinguistics Branch school's, as a custom and never a regulation.
+2. **Which people:** the Ovruhn, at the meeting-chorus of Thavren.
+3. **The slot:** none yet; held for the next season of *Young Star Rangers*, whenever one is planned.
+4. **A full cycle on Thavren:** no day. *"The part has the one in it, and the one has heard that it has."* The desk's count is beside it, 419 days here.
+5. **The linguist:** Kathir Ilango, *he*, born on Antariksha.
+6. **The keeper:** Dhaven, *they*.
+7. **The custom's name on the page:** *sitting a cycle*. Not *immersion*.
+8. **The second viewpoint:** a keeper's.
+9. **What being recognised is:** none of the four kinds on `guild-distinctions.md`; a first reading under one's own name, and the Branch stops saying *candidate*.
+10. **Kathir's reading of what the language asks:** kept as his own, at fair, and stated nowhere as a fact of the language.
+11. **Whether this is the chapter that calls for the custom:** held as that chapter in waiting. Closing the pull request leaves the idea parked as it was.
+12. **How the `kiemeic-translation.md` check was read:** as a guard on the word and the shape. Nobody is translated or carried over, and the scene does not use the word.
+
+**Not settled by the draft:** whether the reader's edition of 2829 had what Kathir cites from it (the Codex holds the 2830 revision); one web search found no person called Kathir Ilango, which is *none found* only. The figures in the intake's *Sums* were redone on Opus and agree.
+
 ## The next season: *The Second Showing* (proposed Season 24) — `venice-season-treatment.md`, 25 December 2026 — TREATED by Fable under his direction of 15 December 2026; RULED 26 December 2026, all thirteen (a), *"Yes, as recommended"* (`origin: accepted`)
 
 **RULED 26 December 2026: all thirteen choices (a), as recommended** (`origin: accepted`). In the rounds he was shown choices 1 and 2 with their options, and the recommended answer to each of the other eleven in short. Asked *"Shall I go ahead with Season 24 in Venice, with all thirteen choices as recommended?"*, he answered, verbatim: *"Yes, as recommended"*. The costs were not shown to him. Next: the approved scene below is placed as S24E01C01, unchanged. Six designs (Fable) and five checks (Opus) come before Episode 2.
