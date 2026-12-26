@@ -243,6 +243,20 @@ reading*.
 
 ---
 
+## S24E04, *Two Oars* — `intake-2026-12-26-s24e04.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; three choices OPEN; the pull request is held for his reading
+
+His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 4"*. One chapter, S24E04C01, two scenes and three blocks in two viewpoints (Bruna Pavan, Flavia Zennaro; then Flavia Zennaro), spring 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. Nothing here is ruled, and the chapter is not published until he has read it.
+
+**The three choices, each open, (a) recommended** (basis and cost are in the intake):
+
+1. **The two sentences that join the stern oar to the stay:** (a) as drafted, *"She could not have got at the stern oar if she had wanted to."* and *"That stay she could get at."*; (b) cut the first; (c) cut both.
+2. **The close:** (a) as drafted, *"The stair was thirty-five minutes from the bench by the short way. She had chosen it for that."*; (b) end one sentence earlier; (c) end on *"She took the bag and went."*
+3. **Whether the reader waits with her for the reason:** (a) as drafted: Bruna's block ends as her blade stays in the water, and the working boat is only in Flavia's block; (b) Bruna's block names the working boat and its hour before she turns.
+
+**Settled in the intake and his to overrule:** nineteen items, among them the late key as the reason for the turn, the slate in her coat in the boat store, the four slates, nine boats and the other sterns' calls, the boy of nineteen, the pair behind who take the wash on the side, no count of years between Bruna and Flavia, a Monday window that is not the Furlans', and that no robot, hand signal or Book is in the chapter. **Owed:** his reading and ruling; an Opus read of every movement in the boat against the intake's *The boat on paper*, of the wash, the words, the `canon_facts` and the description; the outside search for the name *Bruna Pavan*, which the designs list as owed and no file records; the counter-critic, which was not run.
+
+---
+
 ## S24E03, *Four Minutes* — `intake-2026-12-26-s24e03.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 3"*; RULED 26 December 2026, *"Publish as recommended"*, (a) on all four
 
 His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 3"*. One chapter, S24E03C01, two scenes and three blocks in two viewpoints (Tullio Ravagnan, Flavia Zennaro, Tullio Ravagnan), winter, early 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 26 December 2026: all four choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
