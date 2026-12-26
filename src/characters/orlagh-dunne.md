@@ -30,7 +30,7 @@ She wrote it down: the times, the tracks searched, the temperature, the hour of 
 
 ## The Spring
 
-On the second day of the thaw a man of twenty, Eoin Brack, lifted the two hurdles out of the gap in the wall and went onto the drowned ground with a lamp. The Sorley girl came to Dunne's door to say so, and Dunne did not stop to ask her anything else. She took the long ladder from the hall and four people from their suppers. It took forty minutes to bring him out, and she wrote that down. She noted the hurdles too, leaned against the stones side by side. *It was what a man does when he expects to come back the same way and put them in again.*
+On the second day of the thaw a young man, Eoin Brack, lifted the two hurdles out of the gap in the wall and went onto the drowned ground with a lamp. The Sorley girl came to Dunne's door to say so, and Dunne did not stop to ask her anything else. She took the long ladder from the hall and four people from their suppers. It took forty minutes to bring him out, and she wrote that down. She noted the hurdles too, leaned against the stones side by side. *It was what a man does when he expects to come back the same way and put them in again.*
 
 She asked him why, *plainly, in front of the others, because it would be asked behind her if she did not.* He had been told what the chapter house thought about the night the children came home, and had gone to look at the ground for himself. The report had come to him from his aunt, and to his aunt from Rhona Maddren, whose two boys were among the three. *Dunne did not ask where Rhona Maddren had it. Rhona was in the hall, at the back, with her coat still on, and Dunne had known her forty years.*
 
@@ -50,6 +50,6 @@ What she asks of a decision, and of a line in the book, is whether she can stand
 
 She notes what she sees and says little about it: two pairs late off the hill, two hurdles leaned tidily against a wall. She asks her questions aloud, in company. *Nobody was going to be blamed in her hearing.* In the autumn that was a shepherd who had counted the flock and not the children. In the spring it was everybody a report had passed through. Peran Slade had seen her twice, across the settlement's hall, and had never heard her speak.
 
-The record gives her no age and no family, and does not say how she came to be warden or how long she has been. It gives one span, the forty years she has known Rhona Maddren. It names neither the settlement nor its world.
+The record gives her no age, names none of her family, and does not say how she came to be warden or how long she has been. It gives one span, the forty years she has known Rhona Maddren. It names neither the settlement nor its world.
 
 In the spring the line after *route* was still empty. She had been content to leave it.

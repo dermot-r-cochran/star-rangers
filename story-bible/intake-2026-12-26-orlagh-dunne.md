@@ -38,7 +38,7 @@ Season 8's other chapters do not name her and were not read through.
 
 The reason is the scene draft's own. The marker was kept on Asteria's blocks *"so the chapter could move to a general-tier home later without editing"*. A page that leaned on those blocks would have to be edited on the same day. This one would not.
 
-**The page stays at the grade of her own book.** Her entry for the autumn has the route and nothing after it. The page does not say, suggest or rule out what brought the three children home. It does not repeat the sentence that came down the hill, though an unmarked block of each chapter carries it. It says that the chapter house was reported to have said something, that the report was accurate, and that the chapter leader told the hall what her house had done, which was nothing, and what she would not walk on.
+**The page stays at the grade of her own book.** Her entry for the autumn has the route and nothing after it. The page does not say, suggest or rule out what brought the three children home. It does not repeat the sentence that came down the hill. In S08E02C01 that sentence stands only in Asteria's marked block. In S08E05C01 unmarked blocks carry it: her first block, Peran's first block and the speech in the hall. It says that the chapter house was reported to have said something, that the report was accurate, and that the chapter leader told the hall what her house had done, which was nothing, and what she would not walk on.
 
 Every italic passage on the page is the chapters' own text, word for word. A script checked each one as an exact run of the unmarked blocks, and checked that no run of six words on the page appears only in a marked block.
 
@@ -62,7 +62,7 @@ The new prose uses no dashes, as S08E05C01 uses none.
 | Twenty past five; wet to the thigh; none in difficulty; the closed track, in the dark, with no lamp | Record. Her block |
 | Her two questions to the older boy, and his one answer | Record. Her block. The page gives both questions so that the answer does not stand as an account |
 | What she wrote, and the line after *route* | Record. Her block, last paragraph |
-| Eoin Brack, twenty; the hurdles; the lamp; the Sorley girl at her door; the ladder, four people, forty minutes | Record. S08E05C01, her first block |
+| Eoin Brack, a young man; the hurdles; the lamp; the Sorley girl at her door; the ladder, four people, forty minutes | Record. S08E05C01, her first block. *A young man* is the Episode 5 index's; her block has *"He was twenty"*, and the page gives nobody's age |
 | She asked him why, in front of the others | Record. Her first block |
 | He had been told what the chapter house thought about the night the children came home | Record. The wording is the Episode 5 index's: *"because he has heard what the chapter house thinks about the night the children came home"* |
 | His aunt; Rhona Maddren; forty years | Record. Her first block. *Whose two boys were among the three* is S08E02C01 and Peran's first block |
@@ -90,7 +90,7 @@ The new prose uses no dashes, as S08E05C01 uses none.
 
 ## Marked absent on the page
 
-Her age. Her family. How she came to be warden, and how long she has been. The name of the settlement, and of its world.
+Her age. The name of anyone in her family. How she came to be warden, and how long she has been. The name of the settlement, and of its world.
 
 Not stated and not marked: a year for either chapter; what the office is in the settlement's own law, and who gives it; what she looks like; whether her grandmother was of the settlement, which *"in her grandmother's time"* does not say; whether the line is empty after the spring.
 
