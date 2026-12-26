@@ -243,7 +243,6 @@ reading*.
 
 ---
 
-<<<<<<< HEAD
 ## A linguist's cycle on Thavren, *Ready to Be Told* — `scene-draft-2026-12-26-long-immersion.md`, `intake-2026-12-26-long-immersion.md`, 26 December 2026 — DRAFTED by Fable in a scheduled run, on his standing *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*; RULED 26 December 2026, *"All as recommended"*, (a) on all twelve; not placed
 
 **RULED 26 December 2026** (`origin: accepted`), verbatim *"All as recommended"*: (a) on all twelve choices. He was shown the whole scene in chat first, and each choice in short with its options; he was not shown the costs. The scene stands as drafted, in the story bible only. It is not published, and it waits for the next season of *Young Star Rangers*. Everything under *Chosen, not ruled* in the intake that is not one of the twelve choices stays his to amend. Opus redid the sums the same day, and all agree.
@@ -269,8 +268,6 @@ The idea is his, parked by ruling 13 of 13 December 2026 (`ideas.md`, *An immers
 
 **Not settled by the draft:** whether the reader's edition of 2829 had what Kathir cites from it (the Codex holds the 2830 revision); one web search found no person called Kathir Ilango, which is *none found* only. The figures in the intake's *Sums* were redone on Opus and agree.
 
-## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); not placed
-=======
 ## The next season: *The Second Showing* (proposed Season 24) — `venice-season-treatment.md`, 25 December 2026 — TREATED by Fable under his direction of 15 December 2026; RULED 26 December 2026, all thirteen (a), *"Yes, as recommended"* (`origin: accepted`)
 
 **RULED 26 December 2026: all thirteen choices (a), as recommended** (`origin: accepted`). In the rounds he was shown choices 1 and 2 with their options, and the recommended answer to each of the other eleven in short. Asked *"Shall I go ahead with Season 24 in Venice, with all thirteen choices as recommended?"*, he answered, verbatim: *"Yes, as recommended"*. The costs were not shown to him. Next: the approved scene below is placed as S24E01C01, unchanged. Six designs (Fable) and five checks (Opus) come before Episode 2.
@@ -296,7 +293,6 @@ The idea is his, parked by ruling 13 of 13 December 2026 (`ideas.md`, *An immers
 **Not offered:** a second season of *The Quiet Houses*, which he held on 16 December 2026. **Clashes reported in the treatment:** the age of Venice on `venice.md` against `thalassa.md`; and a rowing society, which `hobby-societies.md` does not list. **Owed:** placing the scene needs only his word on choices 1 to 3; six designs (Fable) and five checks (Opus) come before Episode 2.
 
 ## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); PUBLISHED 26 December 2026 as S24E01C01
->>>>>>> origin/main
 
 **RULED 25 December 2026** (`origin: accepted`), verbatim *"Flavia scene approved"*, after he was sent a reading copy. The scene stands as drafted, with the names **Nives Ghezzo**, her working partner, a woman, and **Orsola**, the householder. No alternatives were put to him. Of the two robots he said the same day, verbatim (`origin: his`): *"In Flavia scene I like the quiet mention of helper robots without overstating them"* and *"It acts as a tiny hint that this is the future"*. They stay exactly as they are.
 
