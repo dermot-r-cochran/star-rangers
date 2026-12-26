@@ -226,7 +226,7 @@ The trade has a few dozen. The others are not designed. A draft that needs a nin
 
 - **Episode 1 (published).** The closed fist, from her to a robot.
 - **Episode 3.** Tullio alone with a pair of shutters and a robot. He shows each signal square and holds it.
-- **Episode 7, the second chapter.** The outline has the door *"hung at his pace, with her at the foot taking the weight"*. He shows her the closed fist. She shows it back and takes the weight at the foot, where the robot stood in Episode 1. Nobody remarks on it. It is the trade's manners about whose job it is, and nothing else.
+- **Episode 7, the second chapter.** The outline has the door *"hung at his pace, with her at the foot taking the weight"*. He shows her the closed fist. She shows it back and takes the weight at the foot. Nobody remarks on it. It is the trade's manners about whose job it is, and nothing else.
 - **Episode 4.** None. Both rowers face forward (section 5).
 
 ---
@@ -294,14 +294,14 @@ It is a hobby society, and the lore page's common shape holds for it.
 **The person everybody relies on and nobody asks** (`origin: accepted` for the person; the particulars are `origin: extension`).
 
 - **What she holds for the stair.** She holds the house's dealings: what the stair answers the civic office about the roof, the water door and the mooring posts; the keys; who is away and until when; what was delivered for whom. She is quick at it and good at it.
-- **What the page shows,** in passing, from the job at her window: a key left on her table *for whoever comes about the roof*; a parcel taken in for the top floor; a neighbour who needs two sentences on what to tell the civic office, gets them, and goes; a message for somebody who is out. Each caller thanks her and means it. Nobody stays. Nobody pays for anything, and nothing is owed.
+- **What the page shows,** in passing, through the open door of the room where the job is: a key left with her *for whoever comes about the roof*; a parcel taken in for the top floor; a neighbour who needs two sentences on what to tell the civic office, gets them, and goes; a message for somebody who is out. Each caller thanks her and means it. Nobody stays. Nobody pays for anything, and nothing is owed.
 - **What the stair says of her is all verbs:** *Leave it with Elda. Elda has it. Elda will know.* No word for what she is like is used of her by anyone, the narration included. The word *kind* is not used of her.
 - **Those who rely on her are busy, not calculating.** Each has a boat to meet or a child to fetch. They are fond of her. Any of them would do anything she asked. She does not ask, and it does not occur to them to offer. Nobody is a villain.
 - **She is not shown at housework,** and she is not shown tired, put upon or made small. What she does for the stair is knowing and arranging.
-- **The one thing she wants for herself** (choice 6). The first hour of the day at her own window, in her own chair, with the shutters opened by her own hand, before the stair is up. She has it. Nobody gave it to her and nobody needs to. It is the only thing in the house that she is exact about. Of anything else she says *whatever is easiest for you*.
-- **Why the stay sits a hand low.** She opens and closes those shutters from the chair, morning and night. That is habit and her own choice of seat. It is not frailty: she is up and down the stair all day. The outline has Tullio ask how she closes the shutter and hear *"the answer to its end"*. The first part of her answer sounds like anyone's: last thing at night, from inside. The end of it is *from the chair*. He sets the stay where a seated hand reaches. He may be the first person in some while to ask her anything (the treatment's reading). No line says so.
-- **What Flavia moves.** She re-sets the stay to where the trade sets it, for a person standing. That evening the householder *"reaches for it where she has always reached"* (the outline). Elda would say that it will do. Flavia has to see the reach to know what she did. Those are the words of Tullio's verdict, and in her mouth they do not mean what they mean in his. A draft may use that or leave it.
-- **What does not happen.** Nobody tells her to refuse anyone. No neighbour comes to see what she carries. Nobody rewards her. The stair is the same at the end of the episode as at its beginning. Tullio's question mends nothing: it puts a stay at the right height. Putting the stay back is Flavia correcting her own work, and it is not a rescue.
+- **The one thing she wants for herself** (choice 6). The first hour of the day at her own window, in her own chair, with the shutters opened by her own hand, before the stair is up. She has it. Nobody gave it to her and nobody needs to. The chair stands at that window and is never moved. It is the only thing in the house that she is exact about. Of anything else she says *whatever is easiest for you*.
+- **Why the stay sits a hand low.** She opens and closes those shutters over the back of the chair, morning and night, because the chair stays where it is. Reaching past it, her hand comes to the wall about a hand lower than it would if she stood at the sill. That is habit, and her own arrangement of her own room. It is not frailty: she is up and down the stair all day. The outline has Tullio ask how she closes the shutter and hear *"the answer to its end"*. The first part of her answer sounds like anyone's: last thing at night, from inside. The end of it is *over the chair; I don't move the chair*. He sets the stay where that hand arrives. He may be the first person in some while to ask her anything (the treatment's reading). No line says so.
+- **What Flavia moves.** She re-sets the stay to where the trade sets it, for a person standing at the sill. That evening the householder *"reaches for it where she has always reached"* (the outline). Elda would say that it will do. Flavia has to see the reach to know what she did. Those are the words of Tullio's verdict, and in her mouth they do not mean what they mean in his. A draft may use that or leave it.
+- **What does not happen.** Nobody tells her to refuse anyone. No neighbour comes to see what she carries. Nobody rewards her. The stair is the same at the end of the episode as at its beginning. Tullio's question mends nothing: it puts a stay at the right height. When the stay goes back, that is the trade putting its own work right: she writes what she did, and he puts it back. It is not a rescue.
 - **Apart from Kate Ukrainka** (`src/characters/kate-ukrainka.md`). She found that she had been making what she asked small, for one person, and she stopped. Elda has made nothing small, and nothing stops. This is a habit of a whole stair, it concerns no one person, and it is not a wound. The two are not set side by side, and no line of Elda's echoes that page.
 
 ### Episode 5: the Furlans' (name chosen, not ruled)
@@ -320,7 +320,7 @@ It is a hobby society, and the lore page's common shape holds for it.
 Each is `origin: recommendation` until he rules. Option (a) is the recommendation in each. None reopens any of the thirteen.
 
 1. **The learner's surname, now that it has been checked.** The treatment's choice 5 (a), who he is, stands. The name was shown to him with it and is *chosen, not ruled*. The check found something that was not known then: Gilberto Penzo is a real and well-known Venetian builder and author on the boats of the lagoon and their oarlocks, which is the subject of Episode 4.
-   - (a) **Recommended. Keep *Tullio* and change the surname,** to the first of *Ravagnan*, *Voltolina* and *Tiozzo* that passes Opus's search. *Basis:* the treatment dropped *Scarpa* for the same reason, a celebrated Venetian in a neighbouring craft. The rule the names were chosen by is that a name says nothing about a trade, and to a reader who knows the lagoon this one says *boats*. The name is on no published page, so changing it costs nothing today. A published name is hard to change, and cannot be changed once its page is locked. *Cost:* the name he was shown changes. The three surnames are offered from memory as names of the southern lagoon and are unchecked.
+   - (a) **Recommended. Keep *Tullio* and change the surname,** to the first of *Ravagnan*, *Voltolina* and *Tiozzo* that passes Opus's search. *Basis:* the treatment dropped *Scarpa* for the same reason, a celebrated Venetian in a neighbouring craft. The rule the names were chosen by is that a name says nothing about a trade, and to a reader who knows the lagoon this one says *boats*. The name is on no published page: `src/` and `lib/` were searched for *Penzo* and *Tullio* on 26 December 2026, after the season's first pages were published, with no hit. So changing it costs little today. A published name is hard to change, and cannot be changed once its page is locked. *Cost:* the name he was shown changes, and with it the id `tullio-penzo` and the treatment's wording. The three surnames are offered from memory as names of the southern lagoon and are unchecked.
    - (b) Keep *Tullio Penzo*, with a guard: he is never in or near the boat, and he says nothing of boats or oars. *Basis:* the surname is listed among the typical ones of the southern lagoon, the given name differs, and he is not in Episode 4. *Cost:* the name still stands beside *Venice* and *wood*, and the guard has to be kept by every later draft.
    - (c) A name of his.
 2. **The three things he thinks the trade gets wrong.**
@@ -328,7 +328,7 @@ Each is `origin: recommendation` until he rules. Option (a) is the recommendatio
    - (b) Replace the third with: the trade takes out old work that it can see no reason for. *Cost:* that is her mistake of Episodes 1 and 3, said aloud by him before she has worked it out. It ranks him over her.
    - (c) Three of his.
 3. **How he takes a lean two ways at once (Episode 5).**
-   - (a) **Recommended. A weight on a line.** It is hung from the head of a post, a fixed distance off its face. When the weight has come to rest, he measures from the line to the foot of the post, along the wall and through it: two figures from one hanging. What she *"does not have"* is the wait for the weight to come to rest. She reads it while it is still moving, and gets two different figures. *Basis:* a level gives one lean at a time, and a hanging line gives both. It is a plain old tool with nothing to explain, and *Again. Slower.* then asks for exactly what the method needs. *Cost:* it is close to a moral about patience. The draft must show that her level is still the faster tool on every frame that leans one way, which is most of them, and the narration must draw nothing from it.
+   - (a) **Recommended. A weight on a line, and a working at the bench.** The line is hung from the head of a post, a fixed distance off its face, and he measures from the line to the foot of the post, along the wall and through it. That is two figures from one hanging, and four for the opening. At the bench he sets the lean up again. He marks the opening on the bench top from the widths and the two leans along the wall. Then he packs up the corners by the two leans through the wall, so that the window is made lying in the lean of its own frame. For the water window of the example page, one corner stands six millimetres above the other. What she *"does not have"* is the working: which way each of the four figures runs once the piece is lying on its back on the bench, where *into the room* has become *up*, and left may have changed places with right. *Basis:* a level gives one lean at a time, and a hanging line gives both, so the tool is plain and old and needs no explaining. The hard part is a working and not a virtue. She has let a line settle a thousand times. What she has never needed is four figures held at once. *Again. Slower.* then asks for a second showing of his working, which is the season's title turned round. *Cost:* it puts a small sum on the page of Episode 5, and whether a window can be made this way is unchecked. The draft must also show that her level is still the faster tool on every frame that leans one way, which is most of them.
    - (b) An instrument he brought from below, which reads both leans at once. *Cost:* the machine has the skill and he does not, and it invites the level down onto the page.
    - (c) Two rods across the corners of the opening. *Cost:* that finds a frame out of square, which she can already see. It leaves nothing for her not to have.
 4. **The hand signals.**
@@ -340,7 +340,7 @@ Each is `origin: recommendation` until he rules. Option (a) is the recommendatio
    - (b) The society's custom: no boat calls before the sun is up. *Cost:* a society of quiet boats, joined by Flavia, reads as chosen to fit her.
    - (c) The pair's own habit, grown over eleven years. *Cost:* it is the nearest of the three to being about her.
 6. **The relied-on householder: where she is, and the one thing she wants.**
-   - (a) **Recommended. Elda, in Episode 3. What she wants is the first hour at her own window, from her own chair, and she has it.** *Basis:* the treatment's own reading places her in Episode 3. The want and the height of the stay are then one fact, so the outline's mistake lands on the one thing in that house that was set for its householder alone, and nobody has to say so. Because she already has what she wants, nobody can give it to her, and there is nothing to rescue. *Cost:* it ties the added person closely to the season's one mistake, which may be neater than he wants.
+   - (a) **Recommended. Elda, in Episode 3. What she wants is the first hour at her own window, in a chair that is never moved, and she has it.** *Basis:* the treatment's own reading places her in Episode 3. The want and the height of the stay are then one fact, so the outline's mistake lands on the one thing in that house that was set for its householder alone, and nobody has to say so. Because she already has what she wants, nobody can give it to her, and there is nothing to rescue. *Cost:* it ties the added person closely to the season's one mistake, which may be neater than he wants. It also rests on two things that are unchecked: that the height of such a fitting is the repairer's to choose, and that a reach over a chair arrives about a hand lower (Opus, item 8).
    - (b) Elda, in Episode 3, with a want outside the house, such as a seat in a choir that meets on the evening when the stair calls most. *Cost:* she is seen from outside, so the page has to leave the house or have her say it, and a want she does not have reads as a wound.
    - (c) The household of Episode 5. *Cost:* it loses Tullio's question, which the outline already has.
 
@@ -369,6 +369,7 @@ Each is `origin: extension`.
 
 **Considered and set aside.**
 
+- *That what she does not have, in Episode 5, is the wait for the weight to settle.* That is a moral about patience, and a repairer of twenty years has let a line settle before.
 - *A weight on a line that never quite comes to rest, because the city floats.* It would say something new about the platforms, and it is close to the treatment's choice 9 (c), which was not taken.
 - *A count of Elda's callers in Tullio's head.* A count is a remark, and nobody remarks on it.
 - *A signal for* leave it as it is, *shown by a flat hand laid on the work.* It is too near *stop*, and too near her hands on the table in Episode 1.
@@ -393,33 +394,30 @@ Each is `origin: extension`.
 
 ## The checks this design relies on (Opus, 26 December 2026)
 
-These were made outside the repository and are copied here so that the record holds them.
+These were made outside the repository. They are copied here word for word, from the heading *Figures* to the end, so that the record holds them. *Joinery* in them is the sources' word, and the season never uses it. Where they offer the design a choice, section 5 and *Settled here* say which was taken.
 
-**Figures.** Every plain sum under *Figures* in the treatment was read again and holds: 2810, 2811, 2806, 2787, 2769 (57 at the opening), 2796 (27 on starting below), ten years there before she took up the trade, 14 − 9 + 1 = 6 treads, 336 years, and seventeen and sixteen years by Episode 7. The ring stands about 38 degrees up from Venice and about 29 from Ireland.
+**Figures.** Every plain sum under *Figures* in `venice-season-treatment.md` was read again and holds: 2810, 2811, 2806, 2787, 2769 (57 at the opening), 2796 (27 on starting below), ten years there before she took up the trade, 14 − 9 + 1 = 6 treads, 336 years, seventeen and sixteen years by Episode 7. Ring elevation: about 38° from Venice, about 29° from Ireland.
 
-**Names.** One extended web search for *Tullio Penzo* found no person of that full name: none found, which is not the same as none exists. *Penzo* is listed among the typical surnames of Chioggia (iamnotmakingthisup.net). No source tied it to Pellestrina. Its origin is disputed (geneanet, houseofnames, namecensus), so no meaning is stated. Gilberto Penzo is a real and well-known Venetian builder and author on lagoon boats and oarlocks (*Forcole, remi e voga alla veneta*), and Pier Luigi Penzo was a real aviator. The given names differ, but Gilberto Penzo's subject is the boat of Episode 4. A second search for *The Second Showing* again found no work of that title.
+**Names.** One extended web search for "Tullio Penzo" found no person of that full name (none found, not none exists). *Penzo* is listed among the typical surnames of Chioggia (iamnotmakingthisup.net); no source tied it to Pellestrina. Its origin is disputed (geneanet, houseofnames, namecensus), so state no meaning. NOTE: Gilberto Penzo is a real and well-known Venetian builder and author on lagoon boats and oarlocks (*Forcole, remi e voga alla veneta*), and Pier Luigi Penzo was a real aviator. Different given names, but Gilberto Penzo's subject is the boat of Episode 4. "The Second Showing": a second search again found no work of that title.
 
-**Words of the work,** confirmed from joinery glossaries. (That is the sources' word. The season never uses it.)
+**Trade words, confirmed from joinery glossaries.**
+- *Keep*: the strike plate; the part that receives the bolt or latch and holds the door shut.
+- *Rebate*: a rectangular recess along the edge of a piece of timber, to take a door or sash.
+- *String*: the side member of a stair that carries treads and risers. *Closed string*: its face is trenched so that treads and risers sit inside it. *Housing*: that trench. Treads in it are glued and wedged. *Nosing*: the edge of the tread projecting past the riser.
+- Shutters: a hinge has two halves, the *pintle* (the upright pin, fixed on the window side) and the *gudgeon* (the knuckle on the shutter that drops over it). A *strap hinge* carries the gudgeon. What holds a shutter open is a *holdback* or *shutter dog* (US); *stay* for the same job is plain British use but no source read confirms it. Venetian names for shutter fittings: not confirmed, so use none.
 
-- *Keep*: the strike plate, the part that receives the bolt or latch and holds the door shut.
-- *Rebate*: a rectangular recess along the edge of a piece of timber, to take a door or a sash.
-- *String*: the side member of a stair, which carries the treads and risers. *Closed string*: its face is trenched so that treads and risers sit inside it. *Housing*: that trench. Treads in it are glued and wedged. *Nosing*: the edge of a tread that projects past the riser.
-- Shutters: a hinge has two halves, the *pintle* (the upright pin, fixed on the window side) and the *gudgeon* (the knuckle on the shutter that drops over it). A *strap hinge* carries the gudgeon. What holds a shutter open is a *holdback*, or in the United States a *shutter dog*. *Stay* for the same thing is plain British use, but no source read confirms it. Venetian names for shutter fittings were not confirmed, so none is used.
-
-**Standing rowing with two oars** (bucintoro.org, *Lessico della Voga alla Veneta per forestieri*). No source was found for wash or for signals.
-
-- Both rowers stand and face forward. The oar rests in an open, carved oarlock, the *fórcola*, shaped for its position.
-- The bow rower (*provier*) rows on the left, the port side, and sets the rhythm. The stern rower (*poppier*) rows on the right, the starboard side, is the helmsman, and is captain of the crew.
-- The forward stroke is *premere*. The corrective return, *stalìr*, keeps the blade under water and pulls the boat to the rower's own side. A blade turned vertical suddenly acts as a brake, and can throw the rower or break the oar.
-- Real crews have spoken orders: row, leave off, half stroke, port side only, starboard side only.
-- Boats rowed by two: the *mascareta*, a light sort of sandolo, about 6 to 8 metres by source and crew; the *puparin*, whose stern rower stands on a raised platform; and the wider *batela*.
+**Standing rowing, two oars** (bucintoro.org, *Lessico della Voga alla Veneta per forestieri*; wash and signals: no source found).
+- Both stand and face forward. The oar rests in an open, carved oarlock, the *fórcola*, shaped for its position.
+- **The bow rower (*provier*) rows on the left (port) and sets the rhythm. The stern rower (*poppier*) rows on the right (starboard), is the helmsman, and is captain of the crew.**
+- The forward stroke is *premere*; the corrective return, *stalìr*, keeps the blade under water and pulls the boat to the rower's own side. A blade turned vertical suddenly acts as a brake, and can throw the rower or break the oar.
+- Spoken orders exist in real crews: row, leave off, half stroke, port side only, starboard side only.
+- Boats rowed by two: the *mascareta*, a light kind of sandolo, about 6 to 8 m by source and crew; the *puparin*, whose stern rower stands on a raised platform; the wider *batela*.
 
 **What follows for Episode 4.**
-
-1. The partner takes a line, so the partner steers and has the stern. Flavia has the bow and sets the rhythm. That fits the outline: her stroke comes a hair early and the partner meets it a hair late.
-2. Facing forward at the bow, Flavia cannot see her partner without turning. So no hand signal passes from stern to bow.
-3. She has the clearer view ahead. So the reason for the line has to come from somewhere the bow does not see first.
-4. Real crews call their orders. The record says this boat *"needs no speech from either rower and gets none"*. That is to be a habit of the pair or of the society, and not of the city.
+1. The partner *takes a line*, so the partner steers and has the stern. Flavia has the bow and sets the rhythm. That fits the outline: her stroke comes a hair early and the partner meets it a hair late.
+2. Facing forward from the bow, Flavia cannot see her partner without turning. So hand signals between them do not pass from stern to bow. A choice for the design: how a line is known at the bow (by the feel of the boat, for one).
+3. She has the clearer view ahead, so the reason for the line has to come from somewhere the bow does not see first: from behind, from the side, or by the partner's knowledge of the hour.
+4. Real crews call their orders. The record says this boat *"needs no speech from either rower and gets none"*. Make that a habit of this pair or of the society, not of the city.
 
 ---
 
@@ -436,7 +434,7 @@ These were made outside the repository and are copied here so that the record ho
 
 1. Under choice 1 (a): *Ravagnan*, *Voltolina* and *Tiozzo*, each with *Tullio*. For each, whether it is a surname of the southern lagoon, whether a well-known person carries the full name, and whether the surname alone points at a trade, at speech or at a pace. All three are given from memory.
 2. *Bruna Pavan*: a search for a well-known person of that full name.
-3. *Elda* and *Furlan*: that neither says anything unintended. No meaning or origin is stated for any name in this file.
+3. *Elda*, *Bruna*, *Pavan* and *Furlan*: that none says anything unintended about speech, a trade or a pace. In particular, whether *Pavan* and *Furlan* are names for people who come from another place, and whether that matters for a household of this city. No meaning or origin is stated for any name in this file.
 4. Searched on 26 December 2026 in `src/`, `story-bible/` and `lib/`, with no hit: *Bruna*, *Pavan*, *Elda*, *Furlan*, *Ravagnan*, *Voltolina*, *Tiozzo*. *Ines* was tried first and is in use, so it was dropped.
 
 **Figures.**
@@ -447,8 +445,8 @@ These were made outside the repository and are copied here so that the record ho
 **Words and tools, all unchecked.**
 
 7. *Stay*, for what holds a shutter back: one source.
-8. Whether the fitting that holds a shutter back can be fixed at a height of the repairer's choosing, and reached and freed from inside by a person seated at the window. Episode 3 rests on this.
-9. *A weight on a line* (a plumb line): that one hanging gives the lean of a post two ways, and that it has to come to rest before it is read.
+8. Whether the fitting that holds a shutter back can be fixed at a height of the repairer's choosing and freed from inside; and whether a person who reaches it over the back of a chair arrives about a hand lower than one standing at the sill. Episode 3 and choice 6 (a) rest on this.
+9. *A weight on a line* (a plumb line): that one hanging gives the lean of a post two ways; and that a window can be made at a bench to a frame that leans two ways by packing up the corners by the measured leans. Choice 3 (a) rests on this.
 10. The word for the part of a window that is made at the bench and carried to its frame. The design says *window*, as the treatment does.
 11. That nothing here names a second trade. A window made at the bench includes its glass, and the season must not use the word for the person who fits glass.
 
