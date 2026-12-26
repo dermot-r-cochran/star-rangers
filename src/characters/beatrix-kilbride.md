@@ -15,7 +15,7 @@ description: "The cargo captain who flew the first confirmed extrasolar transit 
 
 Beatrix Kilbride flew the first ship through a fold route on a model that made the flight correct rather than authorised, and eleven years later she was teaching the same corridor to people who would fly it under a charter. The record has her at both ends and almost nowhere in between.
 
-She was a cargo captain who had watched [Eden's](/star-rangers/lore/eden-space-habitat/) compliance apparatus for three years before she took the *Constant Margin* out. Three names were on the manifest, hers and Renner's and Dez's, and she had personally overseen every hour of hauler modification listed under all three, which was not standard practice for a cargo captain.
+She was a cargo captain who had watched [Eden's](/star-rangers/lore/eden-space-habitat/) compliance apparatus for three years before she took the [*Constant Margin*](/star-rangers/lore/constant-margin/) out. Three names were on the manifest, hers and Renner's and Dez's, and she had personally overseen every hour of hauler modification listed under all three, which was not standard practice for a cargo captain.
 
 ## Known History
 
@@ -28,7 +28,7 @@ She was a cargo captain who had watched [Eden's](/star-rangers/lore/eden-space-h
 
 She had never yet found a way to want a decision that still had a door, which is the whole of her as the record has her. Pitch remembered her for a particular flatness, the flatness of a person who had once been told that the model made a thing *correct* and not *authorised*, and had flown on the difference. Of her own rank in the new corps she said only that the Survey Corps rank structure had taken her old title and made it mean something slightly different by committee.
 
-Renner and Dez have no pages and are named nowhere else. The record places Kilbride nowhere after 2723 UCSD.
+Renner and Dez have no pages of their own. The record places Kilbride nowhere after 2723 UCSD.
 
 ## See also
 

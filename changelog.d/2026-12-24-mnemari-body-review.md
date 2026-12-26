@@ -1,3 +1,0 @@
-### Changed
-
-- **The Mnemari body: walk, reach and mass** (`story-bible/species-design.md`, `story-bible/open-questions.md`, `story-bible/civilian-dress.md`, 2026-12-25, reviewed by Fable, figures checked on Opus). A check for clumsiness found the body strange and not clumsy. Ruled *"All as recommended"* (`origin: accepted`, over keeping each as it was, a careful walk only, 200 kg with three frames re-made, or 1,000 kg): it stands with its feet out and walks with them drawn in; it folds its legs to work at the ground; and it weighs about 600 kg, not some 200 kg. The clothing note no longer describes the six-limbed walker he rejected in October. Nothing under `src/` changes, and no picture is re-made.

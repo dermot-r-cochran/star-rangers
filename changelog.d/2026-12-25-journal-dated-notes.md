@@ -1,3 +1,0 @@
-### Changed
-
-- **Dated notes and links on six older Journal entries** (2026-12-25, Opus, after a read of the whole Journal in date order). *Where the Record Lives* says who drafts the prose; *The Name Was Never Mine* and *Almost Despaired* say that *Drithane* was retired as the title; *The Up-People's First Stone* points to the later rule on films. *Special Pleading* and *Creative Rather Than Imperative* gain a link to the entry that takes each further. The essays are kept as they were written. `origin: his` for the question, *"do we need to add comments, links or updates to journal entries that are now outdated or superseded?"*; `origin: accepted` for the notes, his *"Yes please"*.
