@@ -243,6 +243,20 @@ reading*.
 
 ---
 
+## S25E00C02, *Not to Be Offered* — `scene-draft-2026-12-27-not-to-be-offered.md`, 27 December 2026 — DRAFTED by Fable after his *"All as recommended"* on the eight design choices; HELD for his reading; three choices OPEN
+
+**HELD, not ruled.** Drafted on 27 December 2026 (`origin: accepted` for what it rests on: the six ruled choices of the treatment, the eight of the designs, and *"Use Siraen Thol"*). He was told that the ruling on the designs lets this chapter be drafted, and that he reads the draft before anything is published. Story bible only: no chapter file, nothing under `src/` or `lib/`, and no image prompt. Everything the draft adds is `origin: extension`, chosen and not ruled.
+
+**What it holds.** Two scenes, 2,523 words, in the published chapters' shape, with viewpoints for Jaro Mekk and Brígh Tennant. Callisto Station, 20 October 2829 UCSD. The crew list of the *Made Fast* is signed, and the mail desk gives the pilot a sealed sleeve from the school with it. He reads the cover line four times. He puts the list and the sleeve on the rigger's bench together, and she reads the line as well. Neither says a word to the other about it. On the list is a name that she last read in 2825, and she loses a count that she had her finger on. Aboard, he works out why he put the sleeve down as he did, settles what he will and will not say, and puts it in the drawer under the first board. Then notes: what it would make canon, what is chosen, how each bound is kept, what the two critic passes changed, and what was not checked.
+
+**The three choices, each with a recommended (a),** with basis and cost in the file:
+
+1. **Whether it stands as S25E00C02:** (a) it stands as drafted, to be published at his word; (b) it stands and waits for Episode 1; (c) it is redrafted to a direction of his.
+2. **How Tennant comes to read the cover line:** (a) by Mekk's slip, since he carries the list and the sleeve as one thing; (b) he shows it to her on purpose; (c) the clerk hands it to him at her bench.
+3. **How much the page shows at Thol's name:** (a) as drafted: the line printed alone, the list of 2825, the lost count, and the posted list read twice; (b) the lost count only; (c) one thing remembered from 2826.
+
+**Flagged in the file:** how the craft lies at Callisto and how its crew reach it are not narrated, and Episode 1 will need them; scene 2 gives the house its weight at Callisto, which sheet M does not say; the list's wording, with a Cadet's year of taking-on on his line, is new; Thol is put at the instrument bench in 2825 as well; an arm drill on 27 October and a drill speed of one centimetre a second bind Episode 1 lightly. **Not run:** the counter-critic and a panel read. Both critic passes were the drafter's own.
+
 ## Season 25: the seven designs owed before S25E00C02 — `design-2026-12-27-season-25-seven-designs.md`, 27 December 2026 — DESIGNED by Fable on his *"Start the designs"*; RULED 27 December 2026, *"All as recommended"*, (a) on all eight
 
 **RULED 27 December 2026: all eight choices (a), as recommended** (`origin: accepted`), verbatim *"All as recommended"*. He was shown each choice in chat with its options and the main cost of (a), the cover line and the four lines of the letter in full, and a short list of what else the designs settle. Nothing is owed by him before S25E00C02 is drafted.
@@ -258,7 +272,7 @@ Asked for on 27 December 2026, verbatim (`origin: his`): *"Start the designs"*. 
 7. **Whether the commander has read the school's line:** (a) she has not: she knows from the manifest that a sealed sleeve from the college is in the pilot's keeping, and has not asked to see it; (b) she has, and is a third who keeps it; (c) Mekk shows it to her in Episode 6.
 8. **Whether the Cadet's board works the arm during an outing:** (a) yes, on the rigger's word and under Mekk's eye; (b) no, Mekk works it and the second board shows the counts; (c) the riggers work it from outside.
 
-**Flagged in the file:** the treatment's 106 days were reached by dividing the distance by a steady speed, and by the method of the Knarr hauler's sheet they need a hull hotter than any other in the record (choice 2); no hull can carry the water for both legs at 106 days (one just could at 122), so a water store in each swarm is added; the Medical Corps has no shell or tab colour on file; *Sol* is also the record's word for the Sun. **Owed:** the draft of S25E00C02, which is Fable's.
+**Flagged in the file:** the treatment's 106 days were reached by dividing the distance by a steady speed, and by the method of the Knarr hauler's sheet they need a hull hotter than any other in the record (choice 2); no hull can carry the water for both legs at 106 days (one just could at 122), so a water store in each swarm is added; the Medical Corps has no shell or tab colour on file; *Sol* is also the record's word for the Sun. **Owed:** nothing more here. S25E00C02 is drafted and held for his reading (the section above).
 
 ## The next season: *Somebody to Come To* (proposed Season 25, *Young Star Rangers*) — `young-star-rangers-second-season-treatment.md`, 27 December 2026 — TREATED by Fable under his direction of 15 December 2026; RULED 27 December 2026, all six (a), *"All as recommended"*; the crewmate RULED the same day, *"Use Siraen Thol"*
 
