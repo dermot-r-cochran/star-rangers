@@ -27,3 +27,14 @@ Three things Dermot said while the Season 24 portraits were being filed. All are
 > *"Consider the difference between ancient Vikings and modern Danes as an example of how society becomes more mature, civilized and peaceful over centuries"*
 
 **Filed as an example to work from, not as canon.** It answers a different question from the entry on tools: how a people changes over centuries without becoming another people. **Two cautions for a drafter** (Opus's, not his): most people of the Viking age were farmers and traders, and *Viking* names the raiding, not a nation; and the change came through law, institutions, trade and faith, with setbacks, so no page draws it as a smooth climb. Nobody living is ranked by it.
+
+## Britain and France
+
+> *"Also contrast the relatively smooth transition to a constitutional democratic monarchy in the UK compared with the more sudden upheaval in France"*
+
+**Filed beside the Vikings and Danes, for the same possible entry:** how a people changes over centuries, and at what pace. **Cautions for a drafter** (Opus's, not his; dates to be checked before drafting):
+
+- *Relatively* carries the sentence. Britain had its upheaval earlier: civil war, a king executed in 1649, a republic, and the settlement of 1688 and 1689. The vote then widened by stages, from 1832 to 1928.
+- 1688 was not smooth in Ireland, where it was a war, and much of what followed there was not smooth either. An entry that calls the British path gentle says for whom.
+- France's change was sudden in 1789 and long in settling: republics, empires and restored kings before a lasting republic in the 1870s. It also gave the world the *Declaration of the Rights of Man and of the Citizen*, so the sudden road is not simply the worse one.
+- Denmark joins the two examples: an absolute monarchy from 1660 that took a constitution in 1849 with little violence over the change itself.
