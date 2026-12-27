@@ -31,3 +31,11 @@ Dermot, verbatim, the same day (`origin: his`):
 > *"So the influence of AI safety systems actually makes society more peaceful in general"*
 
 **Filed as an extension: one influence among several.** Machines that cannot be made into weapons, and that step between people, take away one of the ways a quarrel grows. **Reading, his to amend:** the peace is not theirs alone. The record also has survival needs met, war refused as a default, and what the Coherence Wars taught. No page says that the machines keep people peaceful, or watch them to do it, since that would make the present a managed one. It belongs beside his Vikings and Danes, and Britain and France (`intake-2026-12-27-tools-chosen.md`), where a people changes by its own doing.
+
+## The last war of its kind
+
+Dermot, verbatim, the same day (`origin: his`):
+
+> *"Yes the Coherence Wars were the very last war of that scale and kind"*
+
+**Filed as a clarification of the peaceable-present rule** (`CLAUDE.md`: lethal armed conflict *almost unheard of after the founding*). The Coherence Wars, 2503 to 2543 UCSD, cost three billion dead. No page has said outright that none like it followed. **Readings, his to amend:** *of that scale and kind* leaves room for smaller and different trouble, so *almost* stands; and it is said of the peoples the record knows, up to its present. The forced peace that came straight after it, the Imperium's sixty years, is not the peace meant above.
