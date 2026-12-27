@@ -830,6 +830,7 @@
     {"path":"src/images/lore/ilveth.jpg","source":"generated","iptc":"trainedAlgorithmicMedia","tool":null,"record":"story-bible/images.md, 5c. Outstanding lore illustrations; git ca763b47","tagged":false},
     {"path":"src/images/lore/island-watchtower.jpg","source":"photograph","iptc":"digitalCapture","tool":null,"record":"story-bible/images.md, 6. Images that should not stay; git 479c68d9","tagged":false},
     {"path":"src/images/lore/kalypsis-dawn.jpg","source":"generated","iptc":"trainedAlgorithmicMedia","tool":null,"record":"story-bible/images.md, Technology (4); git 1c79f058","tagged":false},
+    {"path":"src/images/lore/keeping-company.jpg","source":"card","tool":"Fian Ilchruinne image pipeline (dermot-r-cochran/star-rangers)","note":"Designed card for Fian Ilchruinne, made by script, not photographed.","tagged":true,"iptc":"digitalCreation","updated":"2026-12-27"},
     {"path":"src/images/lore/kieme-visible-hand.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md, 5a. Missing lore illustrations (19 pages); git c2ee4a38","tagged":false},
     {"path":"src/images/lore/kiemeic-translation.jpg","source":"card","tool":"scripts/make-emblem-card.ps1","record":"story-bible/images.md § 123","note":"Emblem card for a page split from The Cosmic Cascade, 10 Dec 2026.","tagged":true,"iptc":"digitalCreation","updated":"2026-12-10"},
     {"path":"src/images/lore/knarr-line.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md, Batch 2 closed; git e1fa3f85","tagged":false},
