@@ -15,7 +15,7 @@ permalink: /seasons/s24/e06/
 
 <h1 class="page-title">Season 24 · Episode 6</h1>
 <p class="page-intro">
-  The late summer, in <a href="/star-rangers/lore/venice/">Venice</a>. Every working evening Flavia Zennaro and Nives Ghezzo argue at the bench, from the bag coming off a shoulder to the last tool going on the wall. This argument is about a job for their learner, who is at the other end of the bench with his book.
+  The late summer, in <a href="/star-rangers/lore/venice/">Venice</a>. Every working evening Flavia Zennaro and Nives Ghezzo argue at the bench, from the bag coming off a shoulder to the last tool going on the wall. This argument is about a job for Flavia's learner, who is at the other end of the bench with his book.
 </p>
 <p class="page-intro">
   One chapter, and a whole short story. It begins on the third evening of an argument, and ends with a slate wiped clean.

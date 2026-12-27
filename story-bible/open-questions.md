@@ -275,12 +275,12 @@ His direction, 27 December 2026, verbatim (`origin: his`): *"Start Episode 6"*. 
 
 **The four choices, each OPEN, (a) recommended** (`origin: recommendation`; basis and cost are in the intake):
 
-1. **He is in the room while his job is argued over:** (a) as drafted: he is at his end of the bench with his figures and hears it, nobody asks him, and he is asked on the slate the next morning; (b) Nives puts it to him across the bench and he says *"I don't know yet"*; (c) he is kept out of the room that week.
-2. **His day, and the first of his three opinions:** (a) as drafted: at midday he asks whether the time is his too and says that a time said before anything is measured is a guess, she writes that nine times in ten it is right and that a house has to know, and neither concedes; (b) the day passes with no question from him, and the opinion stays held.
+1. **He is in the room while his job is argued over:** (a) as drafted: he is at his end of the bench with his figures and hears it, nobody asks him, and he is asked on the slate the next morning; (b) the same scene with nobody remarking on it once he has gone, so that it is said only in Flavia's head the next morning.
+2. **His day, and the first of his three opinions:** (a) as drafted: at midday he asks whether the time is his too and says that a time said before anything is measured is a guess, she writes that nine times in ten it is right, and neither concedes; (b) the day passes with no question from him, and the opinion stays held.
 3. ***Nothing of mine in that door*:** (a) as drafted: Flavia has never worked on Orsola's street door, which binds Episode 7; (b) cut the line, and leave Episode 7 free.
-4. **The sentence in which Nives sees it:** (a) keep *"picked out the one door she would find it hardest to keep her hands off, and she had not picked it by accident"*; (b) cut it, and end on the four reasons agreed to.
+4. **The sentence in which Nives sees it:** (a) keep *"picked out the one door she would find it hardest to keep her hands off, and she had not picked it by accident"*; (b) cut it, and end on the reasons agreed to.
 
-**Settled in the intake and his to overrule:** eleven items, among them that no count of years is printed; that *"I don't know yet"* is not said and stays whole for Episode 7; that her book is shut, with one table left of three; no robot, no hand signal and no mention of the card; and that why he came up and his second and third opinions stay held. **Committed about the door:** seven points, listed in the intake; the page does not say what is wrong with it, or what Orsola knows. **Not yet done:** Opus's read; the counter-critic.
+**Settled in the intake and his to overrule:** eleven items, among them that no count of years is printed; that *"I don't know yet"* is not said and stays whole for Episode 7; that her book is shut, with one table left of three; no robot, no hand signal and no mention of the card; and that why he came up and his second and third opinions stay held. **Committed about the door:** six points, listed in the intake; the page does not say what is wrong with it, or what Orsola knows. **Not yet done:** Opus's read; the counter-critic.
 
 ---
 
