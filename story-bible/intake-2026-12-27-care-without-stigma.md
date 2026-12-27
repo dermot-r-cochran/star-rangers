@@ -27,3 +27,17 @@ Dermot, verbatim (`origin: his`):
 *One door* was offered as possibly also how medicine works. He did not choose it, so it is not ruled.
 
 **Next:** Fable drafts one lore page. He sees it in full before anything is published. The two mentions of counselling in S01E03C04 wait for his word on exact replacements.
+
+## Time, chores and companion robots
+
+> *"No one is so busy that they need to work through pain and identity is not derived from paid employment or wealth"*
+
+> *"Chores are delegated to machines when people are indifferent or unaware of perhaps not able to cope"*
+
+(*Of perhaps* is read as a slip for *or perhaps*.)
+
+> *"As with DI Albercombe and Jeeves, domestic companion robots are are assigned to those that need them the most"*
+
+**Filed as extensions** (`origin: his`). The first agrees with *Civilisation Comparison* on work and wealth. The third makes general what `src/characters/jeeves.md` already shows of one man: Eden's welfare programme assigned him Jeeves, unrequested.
+
+**Reading, his to amend:** a companion robot comes to the person and may be declined, and needing one is no mark against anyone. This squares *assigned* with the rule that nobody is sent. The robot takes the chores; a person who keeps company is asked, and is there for the person.
