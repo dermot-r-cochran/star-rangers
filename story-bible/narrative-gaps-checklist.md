@@ -322,8 +322,10 @@ against `src/seasons/` on 20 October 2026 and held.
   `intake-2026-12-27-s24e06.md`, `-s24e07.md`). The season is complete: seven
   episodes, eight chapters. It was then read as one story, and four lines
   were changed (#3138). Flavia Zennaro has a page and the Answering Book an
-  entry (#3140). **Not owed, and possible:** pages for Nives Ghezzo, Tullio
-  Ravagnan and Bruna Pavan; pictures for the seven chapters after the first.
+  entry (#3140). Nives Ghezzo, Tullio Ravagnan and
+  Bruna Pavan have pages too (#3144), published on 27 December 2026 at his
+  *"Publish all three"*, after he was shown each in full. **Not owed, and
+  possible:** pictures for the seven chapters after the first, and portraits.
   What follows the season is his to decide.
 
 ### Thread completion: the map of 27 November 2026
