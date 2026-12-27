@@ -47,3 +47,11 @@ Dermot, verbatim, the same day (`origin: his`):
 > *"People do not live in fear but neither do they ignore social norms, customs or expectations"*
 
 **Filed as an extension.** It has the same shape as his *"People neither fear technology nor overuse it"* (`intake-2026-12-27-tools-chosen.md`), and it says what holds the peace when nobody is forcing it: people keep customs because they are theirs. **Readings, his to amend:** a custom is kept by regard for the people who share it, not by dread of a penalty; and a person may still decline one openly, as the record's people do, and is answered with courtesy. In prose it is shown by someone keeping a custom, and never explained.
+
+## The setting in one line
+
+Dermot, verbatim, the same day (`origin: his`):
+
+> *"Pragmatic idealism without naive utopia or cynical dystopia"*
+
+**Filed as his summary of the setting's outlook,** and of the remarks above. It is a test for a draft: does the page show people making something good work, with its limits and costs in view? It is not a phrase for any character or page of the record to say.
