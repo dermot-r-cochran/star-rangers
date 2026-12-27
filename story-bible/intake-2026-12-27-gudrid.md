@@ -42,7 +42,7 @@ In page order. *Narration* means a viewpoint block's plain narration, never a te
 
 | Statement on the page | Rests on |
 |---|---|
-| The registry holds the hull by a number, and nobody aboard has been heard to use it | S19E01C01 `canon_facts` (*"the Survey Corps' orders for the run had it by its registry number"*) and narration (*"nobody aboard had used the number once"*); S19E03C01 (*"She has a number too. Nobody uses it."*). The opening sentence is a framing, **chosen** |
+| The registry holds the hull by a number, and the people aboard call it something else; the convoy call sent the number to the Tally | S19E01C01 `canon_facts` (*"the Survey Corps' orders for the run had it by its registry number"*) and narration (*"nobody aboard had used the number once"*); S19E03C01 (*"She has a number too. Nobody uses it."*, and *"Tove had him send the Tally the hull's number"*, so the page does not say that the number is never used; corrected in the Opus review). The opening sentence is a framing, **chosen** |
 | A hauler of the Knarr Line, held by this name for one run on the far-edge heading; cast off in convoy, early spring 2838, Tove Strand senior pilot | S19E01C01 `canon_facts`. *By this name* is **chosen**, so that the sentence does not lean either way on the hull of 2826 |
 | The run goes out from Knarrheim past the last of the Belt's worked claims to the far edge, where the Tally are moored | `tove-strand.md` (*"out past the last of the Belt's worked claims and back"*); S19E03C01 `canon_facts` |
 | Onto its collar at Knarrheim in the autumn of 2840, nine hundred and fifty days out | S19E07C02 `canon_facts` |

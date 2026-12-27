@@ -10,13 +10,13 @@ known_note: "The name is its crew's and is painted nowhere. The Knarr Line's reg
 revealed_by: s19e01c01
 ---
 
-The Knarr Line's registry holds this hull by a number, and nobody aboard it has been heard to use the number once.
+The Knarr Line's registry holds this hull by a number, and the people aboard it call it something else.
 
 ***Gudrid*** is a hauler of the [Knarr Line](/star-rangers/lore/knarr-line/). The record holds the hull by this name for one run on the far-edge heading. The run goes out from [Knarrheim](/star-rangers/lore/knarrheim/), past the last of the Belt's worked claims, to the far edge, where [the Tally](/star-rangers/lore/the-tally/) are moored, and comes back. *Gudrid* cast off in convoy in the early spring of 2838 UCSD, with [Tove Strand](/star-rangers/characters/tove-strand/) as its senior pilot, and came onto its collar at Knarrheim again in the autumn of 2840 UCSD, nine hundred and fifty days out. It took one passenger out, [Calla Brede](/star-rangers/characters/calla-brede/) of the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/). It brought two in. The second was [Tare](/star-rangers/characters/tare/), a reader of the Tally's ledgers.
 
 ## The Name
 
-*Gudrid* is what its crew call it. The Line paints no name on a hull, and a passenger who looked for one at the collar found none. The Survey Corps' orders for the run had the hull by its registry number. No chapter gives the number.
+*Gudrid* is what its crew call it. The Line paints no name on a hull, and a passenger who looked for one at the collar found none. The Survey Corps' orders for the run had the hull by its registry number. The convoy call sent the number to the Tally at the far edge. No chapter gives it.
 
 The chapters first show the name on the first night out, when that passenger asked the engineer what the hull was called and wrote down his answer ([The Long One (S19E01C01)](/star-rangers/seasons/s19/e01/s19e01c01/)). At the far edge the senior pilot gave it to a second passenger, who had been told the pilot's name and not the hull's: *"Gudrid. She has a number too. Nobody uses it."* The passenger said that she would use the name ([The Standing-Off Distance (S19E03C01)](/star-rangers/seasons/s19/e03/s19e03c01/)).
 
