@@ -12,7 +12,7 @@ revealed_by: s00e02c01
 
 For nine years the office kept a book that it forwarded to no one, because no one asked for it.
 
-The **Casualty Correspondence Office** was an office of the [Military Space Command](/star-rangers/lore/military-space-command/) at Solar Command, on [Mars](/star-rangers/lore/planets/mars/). The record holds one correspondence of it. In 2714 UCSD the vessel *Patience First* left [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/) with six aboard, without the Command's authorisation, and [did not return](/star-rangers/timeline/2714-patience-first-departs/). Their families wrote to the Command, and this office wrote back.
+The **Casualty Correspondence Office** was an office of the [Military Space Command](/star-rangers/lore/military-space-command/) at [Solar Command](/star-rangers/lore/solar-command/), on [Mars](/star-rangers/lore/planets/mars/). The record holds one correspondence of it. In 2714 UCSD the vessel *Patience First* left [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/) with six aboard, without the Command's authorisation, and [did not return](/star-rangers/timeline/2714-patience-first-departs/). Their families wrote to the Command, and this office wrote back.
 
 The record does not say when the office was set up, how many served in it, who headed it, or what else it wrote.
 

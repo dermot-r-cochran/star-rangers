@@ -47,7 +47,7 @@ The MSC governed through a hierarchy of technically qualified officers, appointe
 - **Competent** at addressing problems it had already categorized.
 - **Slow** at recognizing problems outside those categories.
 - **Resistant** to information that implied structural revision.
-- **Overcentralised**: decisions affecting a single habitat or outpost still routed through Solar Command on Mars, creating delays measured in weeks or months.
+- **Overcentralised**: decisions affecting a single habitat or outpost still routed through [Solar Command](/star-rangers/lore/solar-command/) on Mars, creating delays measured in weeks or months.
 - **Deeply bureaucratic**: the MSC generated more forms, protocols, and filing requirements than any comparable institution in documented Solar System history. Officers called this rigor. Those governed by it often called it paralysis.
 
 The MSC admitted centralization and praised it. What it could not name was overcentralization, because naming it would have required structural self-critique.

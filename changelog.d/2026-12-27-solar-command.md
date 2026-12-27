@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for Solar Command, Mars** (`src/lore/solar-command.md`, 2026-12-27, Fable). The headquarters where the Consolidation Hearing sat in 2719 UCSD and the Charter was ratified in 2723 was named by seven Season 0 chapters and eleven character pages, and had no page. The page gathers its rooms, each with its year and the Command that then held it, and marks the rest absent: its site on Mars, its size and its layout. Seven pages gain a link at their first mention; no sentence is changed. No image yet. `origin: extension` of his 15 December direction; the choices and fourteen seams are in `story-bible/intake-2026-12-27-solar-command.md`.
