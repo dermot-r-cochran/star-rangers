@@ -1,3 +1,0 @@
-### Added
-
-- **A Codex letter, *Who Lives There*, on the Spiritual and Conceptual layers** (`src/codex/who-lives-there.md`, 2026-12-27, Fable; ruled by Dermot, *"All as recommended"*). A cadet asks Asteria Wessex who lives in the two upper layers. She gives the record's answer, then her own view of being carried and a wider use of *unfounded*, which the receiving desk's note marks as hers. No lore or glossary page is edited; her character page takes the slug in `known_codex`. `origin: his` for the ideas of 24 and 26 December 2026, `origin: extension` for the rest; four choices, all settled, in `story-bible/intake-2026-12-27-who-lives-there.md`.
