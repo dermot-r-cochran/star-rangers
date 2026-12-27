@@ -15,3 +15,15 @@ Dermot, verbatim (`origin: his`):
 **The new concept.** Not designed and not named; his to choose. The tests any design must pass, from his words: it does not talk down; it forces no system on anyone; it does not degrade; it carries no stigma; and nobody is ever sent. The last is a reading of his fourth remark, his to amend: whoever a person turns to stays with them and does not pass them along.
 
 **On no page yet.** No page may name a present-day therapy or our century's practice as a failure. One published chapter does mention it, S01E03C04 (2826 UCSD, the Pelagos Minor shelters): *queues for grief counselling*, and Iona writing *referral after referral* to counsellors past capacity. It is set in the present the new concept belongs to, so it needs his ruling. It stands until then.
+
+## Less sharp lines, and his choice
+
+> *"So the distinction between physical and mental and even spiritual health is less sharp"*
+
+**Reading, his to amend:** care is not sorted by kind, so nobody is marked out by which kind they need. The published limit stays: grief is not an illness, and no medicine answers it.
+
+**The direction, RULED** (`origin: accepted`). He was shown three: *keeping company*, *one door* and *the open table*. He answered, verbatim: *"Keeping company"*. What he was shown and chose: a person asks someone they trust to keep them company, and that person comes to them. It is a custom and not a service: no office, title, notes or course to finish. They usually do something ordinary side by side. The one who asked talks if they want to. No advice is given unless it is asked for. Some people are known for being good at it. Medicine still treats illness of any kind, alongside it. Being asked is an honour.
+
+*One door* was offered as possibly also how medicine works. He did not choose it, so it is not ruled.
+
+**Next:** Fable drafts one lore page. He sees it in full before anything is published. The two mentions of counselling in S01E03C04 wait for his word on exact replacements.
