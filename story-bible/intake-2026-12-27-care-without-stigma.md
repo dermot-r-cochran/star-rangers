@@ -55,3 +55,12 @@ Dermot, verbatim (`origin: his`):
 (*As as* is read as a slip for *it as*.)
 
 **Filed as an extension** (`origin: his`). It answers where a person goes to be left in peace: somewhere made for it by people who chose the work. It extends his ruling of 15 November 2026 that hand gardening is a vocation while routine care is automated, and adds builders beside gardeners. **Reading, his to amend:** *often* is kept, so it is not every gardener or builder; and *interesting* is kept, so a peaceful place is not a bare one. It does not say that machines cannot build or garden, so the trades rule in `CLAUDE.md` is unchanged.
+
+## The page as drafted, and two corrections
+
+`src/lore/keeping-company.md`, drafted by Fable, checked by Opus, held for his word. Opus made four repairs: a neighbour unseen *for a week* became a door shut *for a few days*; a paragraph on vigils was cut; one sentence on gardens made by gardeners and builders was added; and *may be declined* was taken out of the companion-robot sentence, because `src/characters/jeeves.md` says Albercombe *"did not request him"* and has only *"stopped requesting his removal"*. **Whether a companion robot may be declined is open for him.** The earlier reading above does not settle it.
+
+**Proposed for S01E03C04, not applied, his to approve:**
+
+- *queues for grief counselling* becomes *queues for news of the missing*.
+- *Iona wrote referral after referral, knowing the counsellors on this rotation were already past capacity and would be for months.* becomes *Iona went from cot to cot asking who would sit with whom, knowing that the people best at it were worn out already and would be for months.*
