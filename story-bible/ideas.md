@@ -1124,7 +1124,7 @@ From #2792 (ruling 13 in `intake-2026-12-13-open-questions.md`). Dermot's old Su
 
 `origin: extension` once used. Sudowrite's wording is not used.
 
-**Drafted and held, 26 December 2026** (`origin: extension`). One scene, *Ready to Be Told*, in `scene-draft-2026-12-26-long-immersion.md`, with twelve choices in `intake-2026-12-26-long-immersion.md`. RULED the same day, *"All as recommended"*: this is the chapter that calls for the custom, held until the next season of *Young Star Rangers* places it. It is not published. The three checks above are unchanged.
+**Published 27 December 2026 as S25E00C01**, his *"Publish it"*. As first recorded: **Drafted and held, 26 December 2026** (`origin: extension`). One scene, *Ready to Be Told*, in `scene-draft-2026-12-26-long-immersion.md`, with twelve choices in `intake-2026-12-26-long-immersion.md`. RULED the same day, *"All as recommended"*: this is the chapter that calls for the custom, held until the next season of *Young Star Rangers* places it. It is not published. The three checks above are unchanged.
 
 ## A name and temperament pool for unnamed crew — from Sudowrite, ruled 13 December 2026, nothing drafted
 
