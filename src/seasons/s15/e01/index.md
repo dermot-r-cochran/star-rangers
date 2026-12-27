@@ -15,7 +15,7 @@ permalink: /seasons/s15/e01/
 
 <h1 class="page-title">Season 15 · Episode 1</h1>
 <p class="page-intro">
-  A man from Dock Seven comes up to the boundary desk for a copy of one line of the sheet, and for the first time he has brought no question with him. At ten the Analyst relieves the watch, takes the reading that is hers to take, and opens the drift log at the oldest entry in it.
+  A man from Dock Seven comes up to the boundary desk for a copy of one line of the sheet, and for the first time he has brought no question with him. At ten the Analyst relieves the watch, takes the reading that is hers to take, and opens the drift log at the oldest open entry in it.
 </p>
 <p class="page-intro">
   One afternoon watch and the change after it, in a later summer. It reads on its own, and it settles nothing the earlier seasons left open.

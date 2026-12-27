@@ -14,7 +14,7 @@ permalink: /seasons/s18/
 
 <h1 class="page-title">Season 18</h1>
 <p class="page-intro">
-  The first season of The Quiet Houses. Teach na Faire is a working house of the <a href="/star-rangers/lore/fellowship-of-light/">Fellowship of Light</a>: seventeen people, each with a trade, and a night vigil kept over a place on the low ground below the yard. The house calls such a place by its old name, the <a href="/star-rangers/glossary/overfold/">Overfold</a>. It has written a line in its book for every night, and the book now in use is the thirty-eighth.
+  The first season of The Quiet Houses. <a href="/star-rangers/lore/teach-na-faire/">Teach na Faire</a> is a working house of the <a href="/star-rangers/lore/fellowship-of-light/">Fellowship of Light</a>: seventeen people, each with a trade, and a night vigil kept over a place on the low ground below the yard. The house calls such a place by its old name, the <a href="/star-rangers/glossary/overfold/">Overfold</a>. It has written a line in its book for every night, and the book now in use is the thirty-eighth.
 </p>
 <p class="page-intro">
   Episode 1 opens on a custom, the morning the keeper of the vigil initials the night's line and gives the book to the day. It is midsummer of 2836. Before noon an analyst of the <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a> has walked up from the mast to say that a closing count has opened on the place, and by lamp-lighting there are two chairs in use in the vigil room. The season runs from that night to midwinter.
@@ -32,7 +32,7 @@ permalink: /seasons/s18/
   Episode 5 opens on a visit home, late in the autumn. Ailbhe goes a day down the road to the bakehouse where she was raised, and tells her people that she has asked to sit her first vigil. Her mother asks her what a night of it is for, and she has no answer that she can show. She comes back up the lane with a loaf for the house's table and a packet from Mars for the keeper, which is put at the keeper's place to wait for her.
 </p>
 <p class="page-intro">
-  Episode 6 opens on the place itself, on a morning late in the autumn: the low ground below the house, under frost and then sun, and the Survey's mast, where the analyst enters a night's readings at the grade the instruments give them. At the house the keeper opens the packet from Mars. Thirteen days later, on the evening the house reckons its month, the asking made at midsummer has its answer, and the analyst sets the count's last night.
+  Episode 6 opens on the place itself, on a morning late in the autumn: the low ground below the house, under frost and then sun, and the Survey's mast, where the analyst enters a night's readings at the grade the instruments give them. At the house the keeper opens the packet from Mars. Thirteen days later, on the day the house reckons its month, the asking made at midsummer has its answer, and the analyst sets the count's last night.
 </p>
 <p class="page-intro">
   Episode 7 opens on the night, the longest of the year, and closes the season in two chapters. The keeper says what is known of the low ground, reads the house's leaf from the second chair, and goes out. Ailbhe sits her first vigil, and the analyst sits the last night of the count in the same room. In the morning there is a line in a new hand to read, an entry to make at the mast, and a lamp glass to take out of the oven. The season is complete in seven episodes, and stands alone.
