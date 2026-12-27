@@ -44,3 +44,9 @@ Fable drafts. He sees it in full before anything is published.
 - 1688 was not smooth in Ireland, where it was a war, and much of what followed there was not smooth either. An entry that calls the British path gentle says for whom.
 - France's change was sudden in 1789 and long in settling: republics, empires and restored kings before a lasting republic in the 1870s. It also gave the world the *Declaration of the Rights of Man and of the Citizen*, so the sudden road is not simply the worse one.
 - Denmark joins the two examples: an absolute monarchy from 1660 that took a constitution in 1849 with little violence over the change itself.
+
+## Safety comes first
+
+> *"Yes a safety risk would force someone to consider more automated tools if they are safer to use"*
+
+**Filed as an extension** (`origin: his`, 27 December 2026, on reading the letter). Taste chooses between tools until somebody could be hurt; then the safer tool is weighed first, and that is often the more automated one. *Consider* and *if they are safer* are both kept: it is not a rule that the machine always wins. The letter says so in the keeper's voice, in a line added after this remark.
