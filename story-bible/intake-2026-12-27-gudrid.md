@@ -203,3 +203,4 @@ Derived: every statement is from a landed chapter or a published page, with its 
 - `src/lore/gudrid.md` (new).
 - The first mention of *Gudrid* linked on `src/characters/tove-strand.md`, `src/characters/tare.md`, `src/characters/calla-brede.md`, `src/seasons/s19/index.md` and `src/threads/far-edge/index.md`.
 - `changelog.d/2026-12-27-gudrid.md`.
+- `scripts/revelation-ledger.js`: one line in `NOT_NAMED_ACCEPTED`. S19E01C01 names the hull three times in its prose, each time as *Gudrid* in italics, and the first-naming check passes over a one-word name that follows an asterisk. Without the line `npm test` warns that the declared chapter never mentions the page. The check itself is not changed.

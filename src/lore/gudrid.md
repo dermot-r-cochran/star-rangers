@@ -56,7 +56,7 @@ A Line hull has no master apart from its senior pilot, who signs for the hull, i
 - **Ragnhild Haugland, medic, who also kept the galley.** She made a round of the house every day. Her word on rest lay on everyone aboard.
 - **Hrafn Einarsson, assayer.** He put his name to the ice that the hold took on for the leg home. The balance on the assay bench was his.
 
-Under the convoy safety protocols that the Thing binds on every hull of the Line, a medic's word on rest binds everyone aboard, the senior pilot included ([The Ninth Version (S19E02C01)](/star-rangers/seasons/s19/e02/s19e02c01/)). The protocols are kept as a table, and *Gudrid* had it on the slate with the hull's other books. The Knarr Line's page gives the figures of it that are on the record.
+Under the convoy safety protocols that the Thing binds on every hull of the Line, a medic's word on rest binds everyone aboard, the senior pilot included ([The Ninth Version (S19E02C01)](/star-rangers/seasons/s19/e02/s19e02c01/)). The protocols are kept as a table, and *Gudrid* had it on the slate with the hull's other books. Three of its figures are on the record, [under the Thing](/star-rangers/lore/knarr-line/#the-thing).
 
 A passenger is not one of the company. The Line's word for one is *carried*. She holds no watch and is set no duty, and her berth is her own. The senior pilot signs for the carried with the rest of the complement. At the far edge in 2839 UCSD the line read: *seven aboard, five hands, two carried*.
 

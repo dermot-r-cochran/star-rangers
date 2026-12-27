@@ -98,6 +98,7 @@ const NOT_NAMED_ACCEPTED = {
   "lore/counterpane-archecluster.md": "S03E02C03 (Honest Clocks) is set on the surveyed membrane of Counterpane and names it only in its front matter; the 5 Oct 2026 ruling (story-bible/intake-2026-10-05.md, point 5) keeps revealed_by on that chapter.",
   "glossary/hearting.md": "S20E01C01 uses the word twice in lower case, as the common noun it is, which the check for a capitalised or linked name does not see.",
   "lore/teach-na-faire.md": "S18E01C01 (The Night's Line) is set at the house and establishes it, and names it only in its front matter (its location line and first canon_facts line); the Season 18 intakes record the page as owed by revealed_by s18e01c01 (story-bible/intake-2026-12-08-s18e01.md, Owed after this lands).",
+  "lore/gudrid.md": "S19E01C01 names the hull three times in its prose, each time in italics as a ship's name (*Gudrid*), and the check passes over a one-word name that follows an asterisk, as it does one that opens a sentence.",
 };
 
 const ROOT = path.join(__dirname, "..");
