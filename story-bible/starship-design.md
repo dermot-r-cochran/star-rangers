@@ -1579,6 +1579,210 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
   14. The far end: 1.3245 × 10¹³ km; 88,540 AU; 511 days; 1,399 and 1,679
       years; about 12,600 years; about 38 years for an ark's drive.
 
+### M. A Callisto survey craft (the *Made Fast*, Jupiter's Trojans, 2829 to 2830 UCSD)
+
+**RULED 27 December 2026**, verbatim *"All as recommended"*: the name, the
+106-day leg and the second board working the arm are all (a)
+(`origin: accepted`). The other designed points stay *chosen, not ruled*.
+Where a line below says a choice is not ruled, it is as first written.
+
+As first written: **HELD, not ruled.** Added 27 December 2026 for Season 25
+(`young-star-rangers-second-season-treatment.md`, *Owed before Episode 1*,
+design 1), on Dermot's word of that day, verbatim *"Start the designs"*.
+The design is Fable's (Fable 5.2). Every designed point is
+`origin: extension` and is *chosen, not ruled*: his to amend. The name
+and the length of the leg are choices 1 and 2 of
+`design-2026-12-27-season-25-seven-designs.md`, and whether the second
+board works the arm is its choice 8. None of the three is ruled. Each
+figure is marked *canon*, *derived*, *assumed* or *chosen*. **Opus
+recomputed the sums the same day and they agree**, but for the plant and
+the tapered burn, which were not worked. They are numbered at the foot. Nothing here
+is canon until a chapter carries it, and no picture is made from it.
+
+- **What the record gives** (canon). Callisto Station's *"survey craft
+  carry them out to the two swarms on voyages measured in months"*, and
+  the station's work is *"instrument benches, buoy cradles and the long
+  quiet of craft that will not be back until next season"*
+  (`callisto-station.md`). One such craft *"carries seven"*. *"The crew
+  deck turns, and has weight. The spine does not turn. The buoys ride on
+  it in cradles, and the outside work is done there."* *"The craft's arm
+  does the carrying."* A leg takes *"between three and four months"* and
+  a voyage is *"about a year"*. A buoy is four tonnes. The spine has
+  rails, guides, handrails and anchors, and the craft has a lock, a
+  galley and a watch bill (`brigh-tennant.md`). The record gives no
+  name, class, size, mass, drive or builder.
+- **The name** (*choice 1, not ruled*). The *Made Fast*, in the form of
+  the record's other hulls (*Sea Room*, *Steerage Way*, *Patience
+  First*), from her page's *"one is made fast before the other is let
+  go"*. It is painted nowhere. It is taken as the hull of her voyages of
+  2823 and 2826 (*chosen*), since her page has the guide's bright line
+  in the present tense. Callisto has at least one other such craft,
+  which is given no name.
+- **Purpose, and the crew** (derived; principle 11). It carries twelve
+  buoys out, sets them, brings twelve in and comes home. Seven aboard:
+  a commander, a pilot, the second board, two riggers, an instrument
+  officer and a medic. Each answers for something that a person has to
+  answer for: the voyage, a burn, a release, an instrument, the care of
+  six others at 43 minutes' delay. Whether the craft carries a made
+  mind is left unsaid, by the treatment, and this sheet says nothing
+  of one.
+- **The leg** (*choice 2, not ruled*; the 106 days are the treatment's).
+  Sheet I's law: steady acceleration from rest to rest, turnover at the
+  midpoint, *a* = 4*d*/*T*², and α₀(*R* − 1) = 8*d*²/*T*³.
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | The leg | 5.2 AU, Callisto to either swarm | 7.779 × 10¹¹ m | canon |
+  | Time | the treatment's | 106 days, 9,158,400 s | chosen |
+  | Acceleration | 4 × 7.779 × 10¹¹ ÷ 9,158,400² | 0.03710 m/s², 3.78 thousandths of a g | derived |
+  | Peak speed, at turnover | 0.03710 × 9,158,400 ÷ 2 | 169.9 km/s | derived |
+  | Mean speed | 7.779 × 10¹¹ ÷ 9,158,400 | 84.9 km/s | derived |
+  | The product | 8 × (7.779 × 10¹¹)² ÷ 9,158,400³ | **6.30 kW/kg** | derived |
+
+  **This is not sheet I's product.** Sheet I takes 3.5 kW/kg from the
+  page's Mars and Jupiter times, and at 3.5 this leg takes 129 days,
+  which is over four months and outside her published page. At 6.30 the
+  same law gives Earth to Jupiter, 4.2 to 6.2 AU, in 92 to 119 days,
+  which is the page's *"three to four"* months across the whole range.
+  Sheet I fits the page over 4.2 to 5.2 AU. The two readings differ, and
+  the difference is flagged for Opus. Whatever the mass ratio, a hull
+  that makes this leg arrives at more than 6.30 kW/kg. At 122 days, the
+  top of her page's range, the product is 4.13.
+- **One burn, with a turnover** (derived). Leaving on 1 November 2829,
+  the craft turns over on day 53, 24 December, with the drive down for
+  about an hour, and is on station on day 106, 15 February 2830. A
+  *burn*, aboard, is any lighting of the main drive: two on a leg, and
+  one for each move on station. An *approach* is a closing on the small
+  jets. The pilot reads a written criterion aloud before each, and the
+  second board answers it (the design file, section 1).
+- **Water is taken on in the swarm** (derived). Over two legs with
+  nothing taken on, 1/*m*(end) − 1/*m*(start) = 2 × 8*d*²/(*T*³*P*), so
+  the hull as it comes home would have to carry more than 2 × 6.30 =
+  12.6 kW/kg, past the page's *"edge of the possible"*. At 122 days the
+  bound is 8.3, inside the edge, and a hull could just carry both loads
+  at a mass ratio near 8; the store would then be chosen, not forced.
+  So each swarm has a **water store**, kept
+  filled from Callisto's ice by slow uncrewed tankers (the manner
+  *chosen*; the page gives Callisto *"ice to make reaction mass and air
+  from"*). A tanker that takes a year over the leg needs a product of
+  154 W/kg, and at 1 kW/kg delivers about 87% of what it left with. The
+  store is not described, and the season closes before the craft goes
+  to it.
+- **Mass and power** (the hull and the power *chosen*; the rest
+  derived). Jet power **4.5 GW**.
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | The hull, with twelve buoys | radiators 213 t; plant and drive 140; rotor 55; spine, tank, cradles, arm, lock and bench bays 44; buoys 48 | **500 t** | chosen |
+  | Water for the work on station | | 60 t | chosen |
+  | Arriving at the swarm | 500 + 60 | 560 t | derived |
+  | 8*d*²/(*T*³*P*) | 6,302 ÷ 4.5 × 10⁹ | 1.4005 × 10⁻⁶ per kg | derived |
+  | Leaving Callisto | 1 ÷ (1/560,000 − 1.4005 × 10⁻⁶) | **2,596 t**, so 2,036 t of water | derived |
+  | Mass ratio, out | 2,596 ÷ 560 | 4.64 | derived |
+  | After twelve moves on station | below | 505 t | derived |
+  | Leaving the swarm | 1 ÷ (1/505,173 − 1.4005 × 10⁻⁶) | 1,727 t, so 1,222 t of water | derived |
+  | Mass ratio, home | 1,727 ÷ 505 | 3.42 | derived |
+  | Fusion fuel, each leg | 9 × 10⁹ W × 9,158,400 s ÷ 3.4 × 10¹⁴ J/kg | 242 kg | derived |
+
+  | | Mass | Exhaust speed | Thrust | Jet power per kilogram |
+  |---|---|---|---|---|
+  | Leaving Callisto | 2,596 t | 93 km/s | 96 kN | 1.73 kW/kg |
+  | Arriving at the swarm | 560 t | 433 km/s | 21 kN | 8.04 kW/kg |
+  | Leaving the swarm | 1,727 t | 140 km/s | 64 kN | 2.61 kW/kg |
+  | Arriving at Callisto | 505 t | 480 km/s | 19 kN | 8.91 kW/kg |
+
+  As it leaves Callisto this is the page's own example: *"A hull of a
+  few thousand tonnes carries a few gigawatts and some twenty thousand
+  square metres of radiator."* As it arrives it is the hottest hull on
+  these sheets, at 8 to 9 kW/kg against sheet I's 4.5. **The weakest
+  figure here** is the plant: 140 t that gives 4.5 GW of jet power and
+  as much heat. The page caps the whole ship and this hull is inside the
+  cap, but the plant was not worked. For Opus.
+- **On station** (*chosen*; the sums derived). Twelve sites, 500,000 km
+  apart. At each a serviced buoy is set, and the old one is brought in
+  to the cradle that has just been emptied. A move is four days at
+  3 GW: *a* = 4 × 5 × 10⁸ ÷ 345,600² = 0.01674 m/s², 1.71 thousandths
+  of a g, peaking at 2.9 km/s. Each move spends *a*²*T*/2*P* =
+  1.615 × 10⁻⁸ per kg. Twelve moves (eleven between sites, and one to
+  the store) take the craft from 560 t to 505.2 t, which is 54.8 t of
+  the 60. Exhaust speed is 640 to 709 km/s, against sheet I's 690.
+  Twelve moves are 48 days of the 150, which leaves eight and a half
+  days at each site. Two jobs a site at about two outings a job is
+  forty-eight outings, one in 3.1 days.
+- **Heat, and what is lit** (derived; principle 8, sheet L's
+  convention). Waste heat 4.5 GW. At 1,200 K and an emissivity of 0.9 a
+  panel sheds 211,646 W for each square metre, from both faces, so
+  **21,262 m²**: two flat panels in one plane, each 50 m by 213 m. At
+  10 kg/m² (*assumed*) they are 213 t, which is more than two-fifths of
+  the hull. Under way they glow a dull orange, because they would. On
+  station the plant is nearly idle and they are dark. Nothing else is
+  lit but the riggers' own lamps on the shaded row.
+- **Weight** (principle 13; sheet I's figures, taken whole). A rotor of
+  two arms turning about the spine, which is the line of thrust
+  (principle 7). One arm carries **the house**, one deck, 8 m by 30 m,
+  with its floor **60 m from the axis**. The other carries the stores,
+  the loop water and the air plant as its counterweight, trimmed by
+  pumping water. **Three turns a minute for 0.60 g** (60 × 3² ÷ 895 =
+  0.603). One turn takes 20 seconds, and the floor moves at 18.8 m/s.
+  The house holds seven berths, the galley, the washroom, the medic's
+  bay and the two boards. Under way the thrust adds a lean aft of 3.8
+  thousandths of a g. The rotor is not stopped on station.
+- **The spine** (*chosen*), which does not turn. From forward: the hub,
+  where the arms meet it; the lock and the lock bay, with the suits and
+  the riggers' own bench; the bench bay, pressurised and without weight,
+  with a port through which the arm passes in an instrument core;
+  **twelve cradles in two rows of six**, with guides, rails and anchor
+  points, and the arm on a track between the rows; the water tank, 10 m
+  across and 26 m long; the radiators, either side of the plant; the
+  drive. About 300 m in all. Dull, unmarked, and patched where it has
+  been repaired. No window band and no glazed nose.
+- **A lit row and a shaded row** (*chosen*). On station the craft is
+  held with its radiators edge-on to the Sun, so one row of cradles is
+  in sunlight and the other in the hull's shadow all day. Sunlight is a
+  twenty-seventh of Earth's (canon), 50 W/m². A rail in the shaded row
+  *"takes the warmth out of a glove"* (canon). The design file's
+  section 6 depends on the two rows.
+- **The arm** (canon that it does the carrying; the rest *chosen*). One
+  arm. In an outing it is worked from the second board, on the rigger's
+  word (*choice 8, not ruled*). In the hours without an outing the
+  bench has it, to take cores out of the buoys in their cradles. One
+  arm cannot do both at once, and the change to the watch bill in
+  Episode 6 comes from that.
+- **The two boards** (*chosen*). Side by side in the house, and alike.
+  Either can hold the craft. *Second board* is the record's term
+  (S05E03C01). The second board can be put **in hold**: cut off from
+  the craft and fed a written profile, for a crew's own drills, and for
+  a sitting sent out by the school. What it shows and records in hold
+  is in the design file, section 1.
+- **What a picture would show.** Two long flat panels, a thin spine
+  with two rows of drums on it, and far forward a two-armed rotor with
+  a small box on one arm. Lit hard from one side, and black on the
+  other.
+- **What this sheet keeps shut.** Whether the craft has a mind. Its
+  builder and its age. How many such craft Callisto has beyond two. The
+  water store's size, place and keeping. The other craft's name. What
+  the buoys measure, and whether they have found anything.
+- **For Opus: figures to check.** Each is worked in
+  `design-2026-12-27-season-25-seven-designs.md`, *Figures*.
+  1. The leg: 0.03710 m/s², 169.9 km/s, 84.9 km/s; day 53 is 24
+     December 2829.
+  2. The product: 6.30 kW/kg at 106 days; 4.13 at 122; 129 days at 3.5;
+     92 to 119 days for 4.2 to 6.2 AU at 6.30.
+  3. Two legs on one load: 12.6 kW/kg at 106 days, 8.3 at 122.
+  4. The masses: 560 t, 2,596 t, 2,036 t; 505 t, 1,727 t, 1,222 t; the
+     hull's parts summing to 500 t.
+  5. Exhaust speeds, thrusts and kilowatts a kilogram, the four rows.
+  6. Fuel: 242 kg a leg.
+  7. The moves: 0.01674 m/s², 2.9 km/s, 1.615 × 10⁻⁸ per kg, 54.8 t,
+     640 to 709 km/s, 48 days and 102.
+  8. Radiators: 211,646 W/m²; 21,262 m²; 2 × 50 × 213; 213 t.
+  9. The rotor: 0.60 g at 60 m and three turns a minute; 20 s; 18.8 m/s.
+  10. The tanker: 154 W/kg and a ratio of 1.15.
+  11. Sunlight: 1,361 ÷ 27.04 = 50.3 W/m².
+  12. Not worked: the plant; a tapered burn, which would need
+      6*d*²/*T*³ = 4.73 kW/kg; the Sun's pull and the two ends' own
+      speeds, each a few per cent.
+
 ---
 
 ## How a prompt uses this

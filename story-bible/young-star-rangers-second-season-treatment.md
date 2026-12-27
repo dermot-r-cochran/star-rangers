@@ -286,7 +286,7 @@ Each is `origin: extension`, and each rests on the precedent named.
 
 **Before E00C01 is placed.** Done 27 December 2026. As first written: Nothing is drafted for it. The scaffold (`npm run new -- chapter`), the scene's text unchanged, two viewpoint labels, and the registry line. The `description` and the `canon_facts` are Opus's.
 
-**Before E00C02 is drafted. Fable's (design).**
+**Before E00C02 is drafted. Fable's (design).** Drafted 27 December 2026, at his *"Start the designs"*, in `design-2026-12-27-season-25-seven-designs.md` and sheet M of `starship-design.md`. RULED the same day, *"All as recommended"*, (a) on all eight choices there.
 
 1. The craft: a sheet in `starship-design.md` (her page's intake already owes one) and a name. The second board, and what a sitting shows on it.
 2. The commander, the other rigger and one more, with names from the pool where they fit. Jaro Mekk's rank and manner, and the pool's own conditions for his name (`ideas.md`): a check against the language-design rules for a human name, no rank from the old list, and `origin: extension` on the page that first carries it.
