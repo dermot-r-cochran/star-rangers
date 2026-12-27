@@ -14,7 +14,7 @@ description: "A Ranger of the Survey Corps' liaison staff who makes the pictures
 
 Calla Brede is a Ranger of the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), on its liaison staff. She is that staff's outreach imager: she makes the pictures by which the Corps is shown to the public. Each is filed under the Corps' own rule, which is to observe under protocol, log with provenance, and claim no more than the instrument showed.
 
-In the early spring of 2838 UCSD she rode out from [Knarrheim](/star-rangers/lore/knarrheim/) on the [Knarr Line](/star-rangers/lore/knarr-line/)'s far-edge run, the one passenger of the hauler its crew call *Gudrid*. In the first weeks of that year [the Tally](/star-rangers/lore/the-tally/) had asked the Survey Corps to be shown what the Survey's readers wrote at the three showings of the ledgers, and a reader of theirs was to ride in on the Line's run to see those leaves where they are kept. The Corps sent one Ranger out to ride in beside her, and the Ranger it sent was Brede.
+In the early spring of 2838 UCSD she rode out from [Knarrheim](/star-rangers/lore/knarrheim/) on the [Knarr Line](/star-rangers/lore/knarr-line/)'s far-edge run, the one passenger of the hauler its crew call [*Gudrid*](/star-rangers/lore/gudrid/). In the first weeks of that year [the Tally](/star-rangers/lore/the-tally/) had asked the Survey Corps to be shown what the Survey's readers wrote at the three showings of the ledgers, and a reader of theirs was to ride in on the Line's run to see those leaves where they are kept. The Corps sent one Ranger out to ride in beside her, and the Ranger it sent was Brede.
 
 ## Known History
 
