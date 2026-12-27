@@ -24,7 +24,7 @@ His own upkeep falls to peer units of his kind, where a posting has them, or to 
 
 ## Dock Seven
 
-When Wender took the *Fel Trohen* in 2831, he did not go across with her. He took a berth on [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/)'s *Sufficient Cause*, with [Lumbarian](/star-rangers/characters/lumbarian/). On the morning of Dock Seven the ship's log has him still aboard after the fourth lift, offered the lift by the Line Captain and declining it. His grounds are on file: he held Lumbarian's file, and no lift on the water could take Lumbarian. The vessel was not recovered.
+When Wender took the *Fel Trohen* in 2831, he did not go across with her. He took a berth on [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/)'s [*Sufficient Cause*](/star-rangers/lore/sufficient-cause/), with [Lumbarian](/star-rangers/characters/lumbarian/). On the morning of Dock Seven the ship's log has him still aboard after the fourth lift, offered the lift by the Line Captain and declining it. His grounds are on file: he held Lumbarian's file, and no lift on the water could take Lumbarian. The vessel was not recovered.
 
 What the parent side has of him ends there. The record has more, on the founder's own account: he went through with the seed, and in a later year held the second place of the young universe to become lawful. He was known by his work, since nothing in the place stopped that had been going and nothing started, and he was talking as he worked, not to the founder. He was seated by a greeting, and did not leave off ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)). What his staying cost Falkorian is not in the record.
 
