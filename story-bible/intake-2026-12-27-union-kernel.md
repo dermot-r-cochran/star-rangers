@@ -14,3 +14,5 @@ He was shown each with its alternatives and answered, verbatim: *"All as recomme
 4. **How far it has got: (a)** five worlds have adopted it; Aethelrock keeps it in practice, and its five clans are still arguing over the wording. Not taken: (b) all six have finished.
 
 **Where it goes, as he was told:** a new section on `src/lore/celtic-union-of-planets.md`, and a line on `src/lore/ai-safety-kernel.md` pointing to it. Fable drafts. He sees it in full before anything is published. No Irish wording until a fluent speaker can check it. **Superseded the same day** by his words: *"The Irish wording is 29th Century Celtic Irish rather than modern Irish Gaelic, it is also slightly more regular in structure so you have some scope."* The section therefore carries *Cead Diúltaithe*, *leave to refuse*, and sets *cead*, leave, against *ceart*, a right (`origin: extension`, Fable, his to amend). The check before a page is locked (11 November 2026) still applies.
+
+**RULED, 27 December 2026:** he was shown the whole section and the Kernel page line in chat, with the Irish explained, and answered, verbatim: *"Publish both"* (`origin: accepted`).
