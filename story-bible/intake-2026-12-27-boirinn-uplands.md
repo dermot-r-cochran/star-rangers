@@ -71,7 +71,7 @@ In page order. *Record* means a chapter or a published page states it. Statement
 | Worked by hand | Tissadelle's page, *Character Notes* |
 | The count: the ewes through the gap, the hurdle, the back gate shut, in the yard before dusk, for longer than there is anyone to ask | S05E05C01, scene 1. **Chosen** to say it in the Archive's voice |
 | Forty-three, counted twice; *a number you get once is only a number you got* | The same scene, quoted |
-| The world keeps its technology out of sight; the two chapters show none at work | `planets/tir-na-nog.md`, *Settlement Character*. **Chosen**: the second half is an observation of S05E05C01 and S05E06C01 |
+| The world keeps its technology out of sight | `planets/tir-na-nog.md`, *Settlement Character*. **Chosen** to set it beside *worked by hand* |
 | A shallow fold behind the home pasture, pale-barked trees, the Hollow, worked around | S05E06C01; `planets/tir-na-nog.md`, *The Hollow* |
 | The three wordings of the rule | The planet page; S05E06C01, the narration of Órla's block, quoted as what she holds; S05E05C01, scene 3, her two speeches to the sergeant. **Chosen** to set them side by side |
 | *"It was the rule before the house had this roof."* | S05E05C01, quoted exactly |
@@ -140,7 +140,7 @@ Each is **origin: extension**, of the direction above. The first eighteen say so
 | The registry | Its measuring of the townlands said in the Archive's voice, with a pointer to her page | Her page's first paragraph only |
 | The parts of the holding | The gate, yard, byre, house, track and walls, in the Archive's voice | From Órla's block as the sergeant walked it. The page names the parts in the chapter's own nouns and draws no plan |
 | The count | Said as the holding's standing custom | From Órla's block |
-| Out of sight | The world's design register, and that the two chapters show no technology at work | The first half is the planet page's. The second is an observation, and it is set beside *worked by hand*. See seam 17 |
+| Out of sight | The world's design register, set beside *worked by hand* | The sentence is the planet page's. The page says nothing of what technology the holding has: the clip under S05E06C01 is captioned as taken by a fixed camera at the edge of the rough ground. See seam 17 |
 | The smell of the hill | Given as *one account* | Shepherd's block |
 | The turn of the mouth | Given as one daughter's account | Shepherd's block, S01E00C06 |
 | Near the holding | The flagged coordinate is *close to the Shepherd holding*, and names no holding or family | Shepherd's block, S05E06C02 |

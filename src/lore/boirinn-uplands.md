@@ -51,7 +51,7 @@ The chapters give the place in pieces, as the sergeant walked it. A road comes u
 
 The holding is worked by hand, and its day ends with the count. A little before the light goes, the ewes come down and are counted in through the gap in the home wall, and the gap is closed with a hurdle. The back gate is seen shut. The holder is in her own yard before dusk and not after. The count has ended the day for longer than there is anyone to ask. One evening in the early autumn of 2831 UCSD it came to forty-three. Órla counted again, on her own reasoning that *a number you get once is only a number you got*.
 
-Tír na nÓg keeps its technology out of sight, in the design register the Union's biosphere worlds share ([Environmental Technology Design](/star-rangers/lore/environmental-technology-design/)). The two chapters set on the holding show none of it at work.
+Tír na nÓg keeps its technology out of sight, in the design register the Union's biosphere worlds share ([Environmental Technology Design](/star-rangers/lore/environmental-technology-design/)).
 
 ## The Hollow
 
