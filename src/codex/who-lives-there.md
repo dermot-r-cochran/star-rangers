@@ -21,7 +21,7 @@ description: "A Survey Corps cadet wrote to Asteria Wessex to ask who lives in t
 
 You asked whether the question was valid before you asked it. That is more care than most people take, and for once I know where to begin.
 
-It is half valid. The half that fails is *lives*. The layers are not places. The surveyors call them causal modes, and I have never found a way of saying it that improves on theirs. They are not rooms, and neither is over the other the way one deck is over the next. So nobody lives in either of them as I live on this hill, and anyone who offers you a list of residents is describing a building.
+It is half valid. The half that fails is *lives*. The layers are not places. The surveyors call them causal modes, and I have never found a way of saying it that improves on theirs. They are not rooms. One is above the other as a law is above a case, and not as one deck is above the next. So nobody lives in either of them as I live on this hill, and anyone who offers you a list of residents is describing a building.
 
 The half that stands is *who*. It has two answers, one for each layer, and they are not alike.
 
