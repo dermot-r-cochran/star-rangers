@@ -11,6 +11,7 @@ aliases:
 tags: [star-rangers, star-captain, retired, fellowship-of-light, sage, cascade]
 image: "asteria-the-sage.jpg"
 image_alt: "Asteria Wessex, a strong, upright, broad-shouldered woman with thick, short white hair, in a long, pleated midnight-blue robe with a high plain collar. One open hand is held out at her waist, and she smiles, amused, at a visitor whose grey shoulder shows at the edge of the frame. Behind her, a wide window in a pale curved room looks onto green hills under a faint daytime moon."
+known_codex: [who-lives-there]
 description: "A retired Star Captain of the Star Rangers who withdrew to a quiet planet and now leads its local Fellowship of Light chapter — consulted, sighed at, and quoted on the Cascade more often than she would like. Known to the chapter as Asteria the Sage, which is the chapter's word and not hers."
 ---
 
