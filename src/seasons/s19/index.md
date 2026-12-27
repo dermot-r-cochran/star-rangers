@@ -14,7 +14,7 @@ permalink: /seasons/s19/
 
 <h1 class="page-title">Season 19</h1>
 <p class="page-intro">
-  The first season of The Far Edge. The <a href="/star-rangers/lore/knarr-line/">Knarr Line</a> flies a far-edge run, out past the last of the Belt's worked claims and back, and at the end of it is the body where <a href="/star-rangers/lore/the-tally/">the Tally</a> have been moored for three centuries. It is told from one hauler of the convoy, which its crew call <em>Gudrid</em>. The leg is long and nothing on it can be hurried.
+  The first season of The Far Edge. The <a href="/star-rangers/lore/knarr-line/">Knarr Line</a> flies a far-edge run, out past the last of the Belt's worked claims and back, and at the end of it is the body where <a href="/star-rangers/lore/the-tally/">the Tally</a> have been moored for three centuries. It is told from one hauler of the convoy, which its crew call <a href="/star-rangers/lore/gudrid/"><em>Gudrid</em></a>. The leg is long and nothing on it can be hurried.
 </p>
 <p class="page-intro">
   Episode 1 opens on a custom, the first night out of <a href="/star-rangers/lore/knarrheim/">Knarrheim</a>. It is the early spring of 2838. The senior pilot, <a href="/star-rangers/characters/tove-strand/">Tove Strand</a>, tells the long one at the table of the common berth, and her company corrects her. The hull has one passenger, <a href="/star-rangers/characters/calla-brede/">Calla Brede</a>, a Ranger of the <a href="/star-rangers/lore/star-rangers-survey-corps/">Survey Corps</a> who makes the Corps' pictures. She writes down what she is told, listens to half of the story, and asks where she may work after the meal.
