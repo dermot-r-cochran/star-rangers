@@ -26,7 +26,7 @@ Three things Dermot said while the Season 24 portraits were being filed. All are
 2. **Anna's wall is left out.** His *maybe* about the laser is not canon.
 3. **Vikings and Danes, Britain and France** are for a separate entry later.
 
-Fable drafts. He sees it in full before anything is published.
+Fable drafted it as *Three Steps from the Bench Machine* (`src/codex/three-steps-from-the-bench-machine.md`). He was shown it in full, and then the added line on safety, and answered *"Publish it"* (`origin: accepted`, 27 December 2026).
 
 ## Vikings and Danes
 
