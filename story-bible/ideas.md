@@ -1137,7 +1137,7 @@ From #2794 (ruling 15 in `intake-2026-12-13-open-questions.md`). The pool is for
 - **Nira Sol**: medical; eager, compassionate.
 - **Ral-Vesh** (they): treats every problem as a harmonic equation.
 - **Helion-3**: a made mind; calm and neutral under pressure. It must fit the AI rules: standing is custom, not law.
-- **Siraen Thol**: a doctor; calm, methodical.
+- **Siraen Thol**: a doctor; calm, methodical. **Taken 27 December 2026** for Season 25, *"Use Siraen Thol"*: *he*, human, at the instrument bench of Tennant's survey craft, and not a doctor.
 
 Before any name is used, check it against the language-design rules for the person's people (respelling is Fable's), give it no rank from the Sudowrite list, and treat no one as "supporting". Mark the result `origin: extension`.
 

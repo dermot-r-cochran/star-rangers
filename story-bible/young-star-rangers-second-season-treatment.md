@@ -1,6 +1,8 @@
 # Young Star Rangers: *Somebody to Come To* (Season 25)
 
-**RULED 27 December 2026: all six choices (a), as recommended** (`origin: accepted`). He was shown the six choices with their options in short, and the recommended answer to each. Asked *"Do you want all six Season 25 choices as recommended?"*, he answered, verbatim: *"All as recommended"*. He was not shown the costs. He was told that choice 4 (a) needs the crewmate's name, pronoun, kind and work from him, and that the ruling does not cover them. **They are still owed, and E00C02 is not drafted before he gives them.** The working titles and everything under *Settled here* stay chosen, not ruled, and his to amend. Where a line below says a choice is open, it is as first written.
+**RULED 27 December 2026: all six choices (a), as recommended** (`origin: accepted`). He was shown the six choices with their options in short, and the recommended answer to each. Asked *"Do you want all six Season 25 choices as recommended?"*, he answered, verbatim: *"All as recommended"*. He was not shown the costs. He was told that choice 4 (a) needs the crewmate's name, pronoun, kind and work from him, and that the ruling does not cover them. **They were still owed that evening, and are given in the next paragraph.** The working titles and everything under *Settled here* stay chosen, not ruled, and his to amend. Where a line below says a choice is open, it is as first written.
+
+**The crewmate is Siraen Thol: *he*, human, at the instrument bench.** RULED 27 December 2026 (`origin: accepted`), verbatim *"Use Siraen Thol"*. He had asked for options and was shown three from the accepted pool: Siraen Thol (*he*, instrument bench, recommended), Nira Sol (*she*, medic) and Lira Tomasi (*they*, air and water; the surname invented). He was asked whether to record Siraen Thol as *he*, human and at the instrument bench. The bench is where the buoys Tennant brings in are serviced, and in Episode 6 the watch bill is rewritten for the bench work, so the change comes from his own job. The pool has him as *"a doctor; calm, methodical"*: the temperament is kept and the doctoring is not. One web search for the full name the same day found no person or character called that: *none found*, not *none exists*. His rank is for the design. Everything the season withholds about him stays withheld: no viewpoint, and nothing about what he makes of the hour or whether he knows of the book.
 
 **S25E00C01, *Ready to Be Told*, is published**, 27 December 2026, at his *"Publish it"*, unchanged. Its `description`, `canon_facts` and the season and episode introductions are Opus's: chosen, not ruled.
 
@@ -136,7 +138,7 @@ It is written at the young-adult rung: *"sensual and romantic as decency allows,
 | **Ruairi Reyne** | Cadet, piloting and navigation track, in his fifth year in the autumn of 2829. Published page. He reads the tab first | E01 to E07 |
 | **Brígh Tennant** | Rigger, Field Officer, engineering track, 31 or 32 in the autumn of 2829. Published page | E00C02, E02, E03, E04, E05, E07C02 |
 | **Jaro Mekk** (*he*, chosen) | The craft's pilot, and the officer the Cadet is handed to. From the accepted pool: *"calm in a crisis, clipped at work"*. His rank is owed in design | E00C02, E01, E06, E07C01 |
-| **The crewmate of the late watch** | As her page has it: does not work outside, keeps a watch that ends late, and bakes. Not named here. The name, pronoun, kind and work are his (choice 4) | Seen from outside |
+| **Siraen Thol** (*he*), the crewmate of the late watch | Human; services the instruments at the bench. As her page has it: does not work outside, keeps a watch that ends late, and bakes. Calm and methodical, from the accepted pool. Ruled 27 December 2026 | Seen from outside |
 | **The commander**, **the other rigger** and one more | With the four above who are aboard, that is seven, which is her page's count. The Cadet has the seventh berth (chosen). None of these three is named until the design | Seen from outside |
 
 **On the one name taken.** *Jaro Mekk* is in the record only in the pool (searched in `src/`, `lib/` and `story-bible/`, 27 December 2026). One web search the same day found no person of that full name: *none found*, not *none exists*. The pool fixes no pronoun. *He* is chosen, and the commander's pronoun is left for the design, so that the craft's officers are not all of one kind.
@@ -280,9 +282,9 @@ Each is `origin: extension`, and each rests on the precedent named.
 
 ## Owed before Episode 1
 
-**His.** A ruling on choices 1 to 6, and the crewmate's name, pronoun, kind and work (choice 4).
+**His.** Nothing. Choices 1 to 6 and the crewmate (Siraen Thol) were ruled on 27 December 2026.
 
-**Before E00C01 is placed.** Nothing is drafted for it. The scaffold (`npm run new -- chapter`), the scene's text unchanged, two viewpoint labels, and the registry line. The `description` and the `canon_facts` are Opus's.
+**Before E00C01 is placed.** Done 27 December 2026. As first written: Nothing is drafted for it. The scaffold (`npm run new -- chapter`), the scene's text unchanged, two viewpoint labels, and the registry line. The `description` and the `canon_facts` are Opus's.
 
 **Before E00C02 is drafted. Fable's (design).**
 
