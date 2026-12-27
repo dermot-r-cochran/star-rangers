@@ -12,15 +12,15 @@ revealed_by: s19e01c01
 
 The Knarr Line's registry holds this hull by a number, and nobody aboard it has been heard to use the number once.
 
-***Gudrid*** is a hauler of the [Knarr Line](/star-rangers/lore/knarr-line/) on the far-edge run. The run goes out from [Knarrheim](/star-rangers/lore/knarrheim/), past the last of the Belt's worked claims, to the far edge, where [the Tally](/star-rangers/lore/the-tally/) are moored, and comes back. The record holds the hull for one such run. *Gudrid* cast off in convoy in the early spring of 2838 UCSD, with [Tove Strand](/star-rangers/characters/tove-strand/) as its senior pilot, and came onto its collar at Knarrheim again in the autumn of 2840 UCSD, nine hundred and fifty days out. It took one passenger out, [Calla Brede](/star-rangers/characters/calla-brede/) of the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/). It brought two in. The second was [Tare](/star-rangers/characters/tare/), a reader of the Tally's ledgers.
+***Gudrid*** is a hauler of the [Knarr Line](/star-rangers/lore/knarr-line/). The record holds the hull by this name for one run on the far-edge heading. The run goes out from [Knarrheim](/star-rangers/lore/knarrheim/), past the last of the Belt's worked claims, to the far edge, where [the Tally](/star-rangers/lore/the-tally/) are moored, and comes back. *Gudrid* cast off in convoy in the early spring of 2838 UCSD, with [Tove Strand](/star-rangers/characters/tove-strand/) as its senior pilot, and came onto its collar at Knarrheim again in the autumn of 2840 UCSD, nine hundred and fifty days out. It took one passenger out, [Calla Brede](/star-rangers/characters/calla-brede/) of the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/). It brought two in. The second was [Tare](/star-rangers/characters/tare/), a reader of the Tally's ledgers.
 
 ## The Name
 
 *Gudrid* is what its crew call it. The Line paints no name on a hull, and a passenger who looked for one at the collar found none. The Survey Corps' orders for the run had the hull by its registry number. No chapter gives the number.
 
-The name came onto the record on the first night out, when that passenger asked the engineer what the hull was called and wrote down his answer ([The Long One (S19E01C01)](/star-rangers/seasons/s19/e01/s19e01c01/)). At the far edge the senior pilot gave it to a second passenger, who had been told the pilot's name and not the hull's: *"Gudrid. She has a number too. Nobody uses it."* The passenger said that she would use the name ([The Standing-Off Distance (S19E03C01)](/star-rangers/seasons/s19/e03/s19e03c01/)).
+The chapters first show the name on the first night out, when that passenger asked the engineer what the hull was called and wrote down his answer ([The Long One (S19E01C01)](/star-rangers/seasons/s19/e01/s19e01c01/)). At the far edge the senior pilot gave it to a second passenger, who had been told the pilot's name and not the hull's: *"Gudrid. She has a number too. Nobody uses it."* The passenger said that she would use the name ([The Standing-Off Distance (S19E03C01)](/star-rangers/seasons/s19/e03/s19e03c01/)).
 
-It is a saga name, by the Line's settled habit. A hauler rarely goes by its registry number once its crew has given it one. This hull is named [for the far-travelled woman of the Vinland sagas](/star-rangers/characters/tove-strand/). Which crew gave it the name, on what leg and in what year, is not on record.
+It is a saga name, by the Line's settled habit. A hauler rarely goes by its registry number once its crew has given it a saga name. This hull is named [for the far-travelled woman of the Vinland sagas](/star-rangers/characters/tove-strand/). Which crew gave it the name, on what leg and in what year, is not on record.
 
 In 2826 UCSD Strand was already a hauler pilot on the far-edge allocation, and her hull then went by a saga name that its crew had given it. The record does not say whether *Gudrid* is that hull.
 
@@ -42,7 +42,7 @@ The arm came down into the common berth. It had the one table aboard that would 
 
 On the wall was the board. It gave the hour, by the clock the hull keeps, and the watch: whose it was and whose it would be next, round five names.
 
-A passage ran from the room past eight doors. Each sleeping berth had a bunk, a locker, a desk that folded out of the wall, and a light of its own that came up when someone went in. A voice at the table reached the last of them. On the leg out five berths were the hands', one was the passenger's and two were empty. On the leg home one was empty.
+A passage ran from the room past eight doors. The chapters describe one sleeping berth. It had a bunk, a locker, a desk that folded out of the wall, and a light of its own that came up when its passenger went in. A voice at the table reached the last berth on the passage. On the leg out five berths were the hands', one was the passenger's and two were empty. On the leg home one was empty.
 
 The chapters name the work house once and say nothing of what was in it. They give the hull a plant for its air and water, a pantry, and an assay bench with a balance. They place none of the three.
 
@@ -90,7 +90,7 @@ Asked on the first night out how long, how much and how many, the senior pilot g
 
 The stores were stowed in the Line's sealed canisters, filled at Knarrheim, and a person aboard was given one in a day. They rode in the spine and came down by the week ([The List (S19E05C01)](/star-rangers/seasons/s19/e05/s19e05c01/)). With seven aboard, the galley opened seven every morning. The manifest counted canisters, and nobody aboard weighed one. By the medic's word a canister held two kilograms, near enough.
 
-On the leg home they were weighed, once, for a passenger's count. On the fourth day of that leg the senior pilot opened the hull's stores and its books to the reader of the Tally. After that every canister went across the balance on the assay bench twice, sealed and then empty, and the difference was entered. The shells were not all of one weight. The galley opened 3,360 canisters on the leg. The first twenty-eight were opened before the books were, and no weight was taken of them. The other 3,332 held 6,665,774 grams. When the leg ended, 320 more were still sealed in the spine, and every one of them was on the manifest: 140 for the twenty days in hand, and 180 carried over from the leg out and the stay at the far edge. What the reader set her count beside, and what she entered, are in the chapters and on her page ([The Count (S19E04C01)](/star-rangers/seasons/s19/e04/s19e04c01/); [The Last Night In (S19E07C01)](/star-rangers/seasons/s19/e07/s19e07c01/)).
+On the leg home they were weighed, once, for a passenger's count. On the fourth day of that leg the senior pilot opened the hull's stores and its books to the reader of the Tally. After that the canisters were weighed for her on the balance of the assay bench. The galley opened 3,360 canisters on the leg. The first twenty-eight were opened before the books were, and no weight was taken of them. The other 3,332 held 6,665,774 grams. When the leg ended, 320 more were still sealed in the spine, and every one of them was on the manifest: 140 for the twenty days in hand, and 180 carried over from the leg out and the stay at the far edge. What the reader set her count beside, and what she entered, are in the chapters and on her page ([The Count (S19E04C01)](/star-rangers/seasons/s19/e04/s19e04c01/); [The Last Night In (S19E07C01)](/star-rangers/seasons/s19/e07/s19e07c01/)).
 
 The hull's books were on the slate: the logs of the watch and of the duties, the plant's log, the manifest and the Thing's table. A machine kept the plant's log. It had the hull's air and water, what the loop lost, what was drawn from the hold to make each loss good, and the hour of each drawing. It also had what the common berth drew for light and heat. In 2839 UCSD the reader of the Tally read it back through a forenoon and found no line open. The engineer told her that nobody had read it through since the yard. Which yard that was, and in what year, the chapters do not say.
 
@@ -106,7 +106,7 @@ The hull's books were on the slate: the logs of the watch and of the duties, the
 
 ## What the Record Does Not Hold
 
-Of the hull: its registry number, the yard that built it and the year, its length and its mass, the kind of drive and its power, the length of its arms and the weight in its houses, what was in the work house, what its hold carried on the leg out, and anything of how it looked from outside.
+Of the hull: the yard that built it and the year, its length and its mass, the kind of drive and its power, the length of its arms and the weight in its houses, what was in the work house, what its hold carried on the leg out, and anything of how it looked from outside.
 
 Of the name: who gave it, and when. Whether this is the hull Tove Strand flew in 2826 UCSD.
 

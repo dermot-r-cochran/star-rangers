@@ -43,13 +43,13 @@ In page order. *Narration* means a viewpoint block's plain narration, never a te
 | Statement on the page | Rests on |
 |---|---|
 | The registry holds the hull by a number, and nobody aboard has been heard to use it | S19E01C01 `canon_facts` (*"the Survey Corps' orders for the run had it by its registry number"*) and narration (*"nobody aboard had used the number once"*); S19E03C01 (*"She has a number too. Nobody uses it."*). The opening sentence is a framing, **chosen** |
-| A hauler of the Knarr Line on the far-edge run; cast off in convoy, early spring 2838, Tove Strand senior pilot | S19E01C01 `canon_facts` |
+| A hauler of the Knarr Line, held by this name for one run on the far-edge heading; cast off in convoy, early spring 2838, Tove Strand senior pilot | S19E01C01 `canon_facts`. *By this name* is **chosen**, so that the sentence does not lean either way on the hull of 2826 |
 | The run goes out from Knarrheim past the last of the Belt's worked claims to the far edge, where the Tally are moored | `tove-strand.md` (*"out past the last of the Belt's worked claims and back"*); S19E03C01 `canon_facts` |
 | Onto its collar at Knarrheim in the autumn of 2840, nine hundred and fifty days out | S19E07C02 `canon_facts` |
 | One passenger out, Calla Brede; two in, the second Tare | S19E01C01 and S19E03C01 `canon_facts` |
 | Its crew call it *Gudrid*; the Line paints no name; the passenger looked at the collar and found none; the orders had the number | S19E01C01 `canon_facts` and Calla Brede's first block |
 | No chapter gives the number | An absence, searched for |
-| The engineer gave the name on the first night out, and she wrote it down | S19E01C01; S19E07C01 (*"the hull's name, by the engineer's word"*) |
+| The chapters first show the name on the first night out: the engineer gave it, and she wrote it down | S19E01C01; S19E07C01 (*"the hull's name, by the engineer's word"*) |
 | The pilot's three sentences to the second passenger, and *"I will use the name"* | S19E03C01, quoted |
 | A saga name, by the Line's settled habit | `knarr-line.md`, *Culture and Language* |
 | Named for the far-travelled woman of the Vinland sagas | `tove-strand.md`; **accepted** (above). The page links the phrase to that page and adds nothing to it |
@@ -74,7 +74,7 @@ In page order. *Narration* means a viewpoint block's plain narration, never a te
 | The galley at one side, its counter within hearing of the table | S19E01C01 (*"the galley side"*); S19E04C01 |
 | One small port | S19E03C01; S19E06C01 |
 | The board: the hour, and the watch, whose now and whose next, round five names | S19E03C01; S19E04C01; S19E06C01 |
-| Eight doors; bunk, locker, folding desk, a light of its own; a voice at the table reaches the last berth; two empty out, one home | S19E01C01, both scene 2 blocks. Eight is counted: see *Figures*, 3 |
+| Eight doors; one berth described, with a bunk, a locker, a folding desk and a light of its own; a voice at the table reaches the last berth; two empty out, one home | S19E01C01, both scene 2 blocks. Eight is counted: see *Figures*, 3 |
 | The work house is named once; a plant, a pantry and an assay bench with a balance are given and not placed | S19E06C01; S19E04C01 `canon_facts`. That they are *not placed* is an absence: sheet I places them |
 | No master apart from the senior pilot; five hands; the watch round all five | S19E01C01 `canon_facts`; S19E02C01 |
 | Strand: signed; flew from her chair with a slate; turnover is the senior pilot's whoever has the watch; the first night's telling | S19E01C01; S19E03C01; S19E06C01 (*"The turning was hers all the same, as it was any senior pilot's"*); S19E07C02 |
@@ -103,7 +103,7 @@ In page order. *Narration* means a viewpoint block's plain narration, never a te
 | The three figures, without looking anything up; the same three at the berthing desk | S19E01C01 and S19E07C02 `canon_facts` |
 | 440 days out and 480 home by the flight plan; twenty days in hand on the manifest | S19E01C01, S19E04C01 and S19E07C01 |
 | Sealed canisters, filled at Knarrheim, one a person a day; in the spine; by the week; seven every morning; the manifest counts; two kilograms by the medic's word | S19E04C01, S19E05C01 and S19E07C01 `canon_facts` |
-| The books opened on the fourth day; each canister weighed sealed and empty; shells not of one weight; 3,360, 28, 3,332, 6,665,774 grams; 320 sealed, 140 and 180 | S19E04C01 and S19E07C01 `canon_facts`; S19E07C01, Tare's first block |
+| The books opened on the fourth day; the canisters weighed for her on the balance of the assay bench; 3,360, 28, 3,332, 6,665,774 grams; 320 sealed, 140 and 180 | S19E04C01 and S19E07C01 `canon_facts`; S19E07C01, Tare's first block |
 | The books on the slate; the plant's log kept by a machine; what it holds; read through and no line open; *since the yard* | S19E04C01; S19E07C01 |
 | The run, out, at the standing-off distance, home and after | S19E01C01, S19E03C01, S19E06C01, S19E07C01 and S19E07C02 `canon_facts`; S19E03C01 for the lights in the port |
 | The reader walked back to the hull the next afternoon; Strand signed for the next leg; no hull or day is named for it | S19E07C02. The last clause is an absence, kept on purpose by `intake-2026-12-16-s19e07.md` |
@@ -144,14 +144,14 @@ All of it is Fable's, **chosen, not ruled, his to amend**, and each is **origin:
 | *The chapters see the hull from inside* | | A statement about the record, from the chapters' location lines |
 | The company as a list | Name, trade, and what that trade kept aboard on this run | No trait, history or manner of any of the four. They are named as the chapters name them, and are not linked, since none has a page |
 | The Thing's table | Named, with a pointer to the Knarr Line's page for its figures | See *Kept clear of* |
-| The count | That the stores were weighed once, for a passenger; the canisters and the one total; a pointer to her page and two chapters | See *Kept clear of* |
+| The count | That the stores were weighed once, for a passenger; the canisters and the one total; a pointer to her page and two chapters | See *Kept clear of*. How the weight of a canister's shell is taken out is not on the page, as it is not on hers (`intake-2026-12-16-s19e07.md`, choice 20 (a)) |
 | The first night's story | One clause, reported as told | It asserts nothing about any hull |
 | The order of the page | The name, the hull, the berth house, the company, the day, the evenings, turnover, stores and logs, the run, what is not held | |
 | Links | The first mention of *Gudrid* on five pages (below) | No sentence is changed. No page is locked |
 
 ## Marked absent on the page
 
-The registry number. The yard and the year. Length, mass, drive and power. The arms' length and the weight in the houses. What is in the work house, and where the plant, the pantry and the assay bench are. What the hold carried on the leg out. The hull's outside. Who gave the name, and when. Whether it is the hull of 2826. How long a watch runs, where it is kept while the house sleeps, and what the eight hours of duties are. The turnover of the leg out. How many hulls flew in the convoy. The figure of the standing-off distance and the day of coming to rest at it. How far and how fast. Any leg before 2838 and who flew it. Whether the hull flies the leg Strand signed for in 2840.
+The registry number, as a figure that no chapter gives (the page says that the registry and the Corps' orders hold it). The yard and the year. Length, mass, drive and power. The arms' length and the weight in the houses. What is in the work house, and where the plant, the pantry and the assay bench are. What the hold carried on the leg out. The hull's outside. Who gave the name, and when. Whether it is the hull of 2826. How long a watch runs, where it is kept while the house sleeps, and what the eight hours of duties are. The turnover of the leg out. How many hulls flew in the convoy. The figure of the standing-off distance and the day of coming to rest at it. How far and how fast. Any leg before 2838 and who flew it. Whether the hull flies the leg Strand signed for in 2840.
 
 ## Kept clear of
 
@@ -161,6 +161,7 @@ The registry number. The yard and the year. Length, mass, drive and power. The a
 - **The Tally.** Nothing of their hull but a few small warm lights in a port. No figure for the standing-off distance. Nothing of the fault, the body, their number, their name or their language. No reading of the senior pilot's silence about the lights, which the page does not mention.
 - **The language aboard.** Not named, and no language of the Line's pages is brought across.
 - **The four hands.** No page, no link, no trait. Wanjiru Njoroge is not named on the page.
+- **The second weighing.** The page says that the canisters were weighed on the assay bench, as Tare's page does. That each went across the balance sealed and again empty, and that the shells differ in weight, is left to S19E07C01: his ruling on Episode 7 kept it off her page (choice 20 (a), *"Yes, as recommended"*; not taken: (b) other titles, (c) the character pages only, (d) the head left off her page), and the season leaves her name unremarked.
 - **The passengers' stories.** The plan, the order of rest, the lit lock, the leaf on the wall, the question and the return are on the three character pages and are not retold.
 - **The hull of 2826, and the hull of the next leg.** The first is marked as his ruling has it. The second is marked absent, as Episode 7's intake kept it.
 - **A verdict.** The page does not call the hull easy, loose, well found or anything else.
@@ -178,7 +179,7 @@ The first five are named in the season's own intakes and are carried forward. Th
 6. **Two ways of counting the leg home.** The chapters number its days from the first full day under way, so that day *N* is run day 470 + *N*, and yet the leg begins on the evening of day 470 and ends, 480 days later to the hour, on the evening of day 950, *"its four hundred and eightieth day"*. Sheet I dates the leg from day 470. The page uses the chapters' counts and never both at once.
 7. **One word for two collars.** *The collar* is the hull's own, onto which the tender comes back and at which each hull of the convoy shows a point of light (S19E03C01). It is also where the hull lies at Knarrheim (*"onto its collar at Knarrheim"*, *"at the collar"*, S19E07C02), and where the pilot signed at cast-off. Where the tender rides while the hull lies on Knarrheim's collar is not said. Sheet I puts the collar, one lock and the tender together at the nose. The page's sentence is written to hold on either reading.
 8. **Where the watch is kept.** S19E01C01's `canon_fact` has it kept at the table *"until the berth breaks up"*, and sheet I has the night watches change while the rest sleep. The chapters show it at the table in the forenoon (S19E03C01, S19E04C01), before the evening meal (S19E05C01) and after the berth has broken up (S19E06C01, S19E07C02), and show it nowhere else. Nothing contradicts; the *until* implies another place, and no chapter has one. The page marks it absent.
-9. **A name before the registry does.** `tove-strand.md` and `src/threads/far-edge/index.md` have *"a leg long enough that the crew gives the hull a name before the registry does"*, which reads as if the registry gives a name in time. The chapters have the registry hold a number and the Line paint none. The same page's line for 2826, *"the record holds its registry number and not the name"*, now stands beside a hull whose name the record holds and whose number no chapter gives. Both hold if the two hulls are not assumed to be one, which is his ruling.
+9. **A name before the registry does.** `tove-strand.md` and `src/threads/far-edge/index.md` have *"a leg long enough that the crew gives the hull a name before the registry does"*, which reads as if the registry gives a name in time. The chapters have the registry hold a number and the Line paint none. The same page's line for 2826, *"the record holds its registry number and not the name"*, now stands beside a hull whose name the record holds and whose number no chapter gives. Put plainly: Tove Strand's page has the record holding the number of her hull of 2826 and not its name, and the chapters have the Survey Corps' orders holding the number of the hull of 2838, whose name the record now also holds. If the two numbers were ever set side by side they would answer the question he ruled is not answered. No page gives either number, and the new page asserts neither that the hulls are one nor that they are two: it says *the record holds the hull by this name for one run*, and marks the question as his ruling has it.
 10. **A docking distance.** `tove-strand.md`: *"She has seen the lights from a docking distance."* Everywhere else, that page included, it is the standing-off distance, and no Line hull docks at the mooring.
 11. **At least four.** `knarr-line.md` has a hull on a leg beyond help carry *"at least four hands"*. S19E07C01 has the table give such a hull four, and *"was to carry four hands"*. *At least* is the lore page's.
 12. **The morning after.** S19E07C02 has the rotor left turning on the night of the berthing, to be braked *"in the morning, when the house was empty"*, and on the next afternoon the reader is walked *"back along the ring to the hull"*. Whether the house was empty by then, and where the two passengers lodged, is not said. The page says the rotor was left turning that night, and that she was walked back.
