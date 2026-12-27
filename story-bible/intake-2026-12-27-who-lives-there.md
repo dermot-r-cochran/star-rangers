@@ -1,8 +1,8 @@
 # Intake, 27 December 2026: *Who Lives There*, a Codex letter on the two upper layers
 
-**Status. DRAFT, HELD for Dermot's reading.** Nothing here is ruled. The pull request does not merge until Dermot has read the whole text. Drafted by Fable (Fable 5.2), a Codex entry in a narrative mode (a letter).
+**Status. RULED by Dermot, 27 December 2026: *"All as recommended"*.** They read the whole text first. All four choices are settled at (a), as drafted. One line was changed before that reading: the draft said neither layer is over the other, and `five-layers.md` puts the Spiritual above the Conceptual, so it now reads *"One is above the other as a law is above a case, and not as one deck is above the next."* Drafted by Fable (Fable 5.2), checked on Opus.
 
-**What this is.** One Codex entry, `src/codex/who-lives-there.md`: a letter from Asteria Wessex to a Survey Corps cadet who wrote to ask her one question. No lore, glossary, timeline or chapter page is edited, and no `canon_facts` change. `src/glossary/unfounded.md` is not touched. One existing page gains front matter only: `src/characters/asteria-the-sage.md` takes the slug in `known_codex`. No image is made; a title card from `scripts/make-codex-cover.ps1` is owed at the desktop if the entry lands.
+**What this is.** One Codex entry, `src/codex/who-lives-there.md`: a letter from Asteria Wessex to a Survey Corps cadet who wrote to ask her one question. No lore, glossary, timeline or chapter page is edited, and no `canon_facts` change. `src/glossary/unfounded.md` is not touched. One existing page gains front matter only: `src/characters/asteria-the-sage.md` takes the slug in `known_codex`. The title card is drawn, in the houses of faith family; its command is in `story-bible/image-prompts.md`.
 
 ## Dermot's words
 
@@ -52,7 +52,9 @@ Everything below extends the pages above under the Codex rule (valid for its aut
 
 *Never without Dermot*, item by item. *A second instance of a singular exception:* none. *An exception to the peaceable present:* none. *Anything ruled unestablished:* translation stays what many traditions hold. *A people's designed body:* none. *A tier gate:* none is moved; the entry carries no `church-space` tag and restates nothing from the gated Season 8 chapters (above). *The shut mysteries:* none is touched; there is no account from inside. The tests and this list are CLAUDE.md's *When Fable may extend canon lore on its own* (31 October 2026).
 
-## Choices for Dermot
+## Choices for Dermot: all four settled
+
+**RULED by Dermot, 27 December 2026: *"All as recommended"*.** Every point stands at (a).
 
 1. **The speaker.** (a) Asteria Wessex, as drafted. **Recommended.** *Basis:* the record already sends Cascade questions to her, and her one POV block draws the line between what she thinks and what the record carries. (b) An unnamed keeper of a contemplative house, as in *The Tetrahedral Soul Theory*, which commits nothing about a named person. (c) A Survey Archive voice answering and a devotional voice beside it, as a dialogue.
 2. **The date.** (a) Deposited 2833 UCSD, as drafted, which places her alive after the withdrawal. **Recommended.** *Basis:* her *"withdrew the filing, and was right to"* needs 2832 behind it. (b) No year anywhere, and her line about the withdrawal cut.

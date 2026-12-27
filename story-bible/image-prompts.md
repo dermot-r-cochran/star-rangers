@@ -9246,3 +9246,11 @@ Dermot, 27 December 2026, verbatim *"Publish it"*; it is filed as `src/images/ch
 > It stays a real photograph with a real lens and grain.
 
 **3. The worn quarter-circle,** drawn by a short script in the floor's perspective: centre at the hinge foot, radius the door's width, the stone chips dulled and paled along it.
+
+## Codex title card: *Who Lives There* (27 December 2026)
+
+Houses of faith family: the letter comes from a Fellowship of Light chapter, and the Survey Archive only received it.
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "WHO LIVES THERE" -Category "CORRESPONDENCE" -Institution "Fellowship of Light" -Author "ASTERIA WESSEX, RETIRED STAR CAPTAIN" -Motif rules -Accent "#CFAE6E" -Symbol arch -Out src\images\codex\who-lives-there.jpg
+```

@@ -6,6 +6,8 @@ library: "Survey Archive, Threshold Station"
 author: "Asteria Wessex, retired Star Captain of the Star Rangers, who leads a chapter of the Fellowship of Light; a letter in her own hand answering one written question, deposited by the cadet who asked it, with the receiving desk's note"
 institution: "Fellowship of Light, a contemplative chapter"
 location: "Survey Archive, Threshold Station; deposited 2833 UCSD by the recipient, a cadet of the Survey Corps, whose name is withheld at the cadet's asking. The letter carries no year: the house it was written in keeps none"
+image: "who-lives-there.jpg"
+image_alt: "Designed codex title card in the house navy palette, with muted gold accents and a mark of a round arch: the category line Correspondence, ruled lines, and the title Who Lives There above the line Fellowship of Light and the line Asteria Wessex, Retired Star Captain."
 tags: [fellowship-of-light, contemplative, cosmology, layers, correspondence]
 description: "A Survey Corps cadet wrote to Asteria Wessex to ask who lives in the Spiritual and Conceptual layers, if the question is valid. Her letter gives the record's answer first: nobody lives in either, every mind is kept in one, and of the other the Archive does not say. Then, under her own heading, she gives what she thinks it might be like to be carried, if it is like anything, and a wider use of the word unfounded than the Archive's. The receiving desk's note says which parts are the record's and which are hers."
 ---

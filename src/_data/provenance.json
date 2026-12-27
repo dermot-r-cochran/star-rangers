@@ -598,6 +598,7 @@
     {"path":"src/images/codex/what-was-carried.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/where-it-was-put.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/where-the-tellings-run-out.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
+    {"path":"src/images/codex/who-lives-there.jpg","source":"card","tool":"scripts/make-codex-cover.ps1","note":"Designed card for Fian Ilchruinne, made by script, not photographed.","tagged":true,"iptc":"digitalCreation","updated":"2026-12-27"},
     {"path":"src/images/codex/why-two-hundred.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
     {"path":"src/images/codex/withdrawing-the-predatory-classification.jpg","source":"card","iptc":"digitalCreation","tool":"scripts/make-codex-cover.ps1","record":"story-bible/image-prompts.md, 2026-12-10 cards for the predatory-entity withdrawal (#2525)","tagged":false},
     {"path":"src/images/codex/xenolinguistics-handbook-failure-modes.jpg","source":"card","iptc":"digitalCreation","tool":null,"record":"story-bible/images.md § 84; story-bible/image-prompts.md","tagged":false},
