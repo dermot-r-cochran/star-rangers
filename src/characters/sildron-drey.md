@@ -19,7 +19,7 @@ Drey came up through the Military Space Command's operations track rather than i
 
 ## Known History
 
-- Born 2662 UCSD; commissioned into the MSC's operations staff track in 2684 and posted to Solar Command, Mars, where she spent effectively her entire career.
+- Born 2662 UCSD; commissioned into the MSC's operations staff track in 2684 and posted to [Solar Command](/star-rangers/lore/solar-command/), Mars, where she spent effectively her entire career.
 - Overlapped at Solar Command with [Maren Solveig Krast](/star-rangers/characters/maren-solveig-krast/), three years her junior and commissioned five years after her, on the engineering track rather than the staff one. They were contemporaries and not intimates, and Drey's own account of the case for command by qualified officers is that she arrived at it herself, from the same teaching every officer of that intake received, and would have held it had Krast never existed.
 - Wrote *On the Cost of Speed* (2698 UCSD), a staff paper defending deliberate slowness as a design property rather than a defect — the qualified, footnoted, historically-argued version of the position Krast would state in one sentence at the Outer Stations Consolidation Hearing. It entered the Solar Command officer-track syllabus and stayed there for thirty years.
 - Appointed Director of Operations in 2711 UCSD, holding the post through the entire [Eden](/star-rangers/lore/eden-space-habitat/) sequence: the eleven months to form an investigative committee, the fourteen months to a preliminary report classifying Eden's fold-adjacent position as monitoring-recommended, and the six years to follow-up findings.

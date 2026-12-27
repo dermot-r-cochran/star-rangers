@@ -26,7 +26,7 @@ image_alt: "A full hearing chamber seen from the back of its tiered gallery: row
 
 Scheduled for three weeks. It ran six months.
 
-The Outer Stations Consolidation Hearing convened at Solar Command, Mars, in 2719 UCSD to assess the [Military Space Command](/star-rangers/lore/military-space-command/)'s operational adequacy across deep-range and boundary-proximate installations — a review forced, in large part, by the documented response-time failures around [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/) and the unresolved disappearance of *Patience First*.
+The Outer Stations Consolidation Hearing convened at [Solar Command](/star-rangers/lore/solar-command/), Mars, in 2719 UCSD to assess the [Military Space Command](/star-rangers/lore/military-space-command/)'s operational adequacy across deep-range and boundary-proximate installations — a review forced, in large part, by the documented response-time failures around [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/) and the unresolved disappearance of *Patience First*.
 
 Eleven weeks into testimony, General Maren Solveig Krast answered a direct question about the MSC's slow response times with the honest version of her institution's defence, ending in a sentence she had not planned in advance: *"We tried democracy. The result was forty years of the Coherence Wars and three billion dead. I would rather be called a tyrant than repeat the experiment."* Three civilian observers recorded the address without the hearing chair's authorisation. It reached twenty-seven outer-station news services within forty-eight hours, and outran every substantive finding the hearing would go on to produce.
 
