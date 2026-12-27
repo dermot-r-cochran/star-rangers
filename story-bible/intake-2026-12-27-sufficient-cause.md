@@ -4,7 +4,7 @@ No question is open for him here, so `open-questions.md` gains no entry. Nobody 
 
 **What this is.** Two things for the hull that Line Captain Shepherd commanded in 2831 UCSD and that was not recovered off Dock Seven.
 
-- A design sheet, **sheet N** of `starship-design.md`. `images.md` said of the Dock Seven frame, *"The* Sufficient Cause *has no sheet"*. The letter is N because open pull request #3167 holds M.
+- A design sheet, **sheet N** of `starship-design.md`. `images.md` said of the Dock Seven frame, *"The* Sufficient Cause *has no sheet"*. The letter is N because pull request #3167 took M the same day, for a Callisto survey craft.
 - A lore page, `src/lore/sufficient-cause.md`, which gathers what the published chapters say of the hull and marks the rest absent.
 
 No chapter is edited and no `canon_facts` change. No sentence of any published page is changed: five character pages gain a link on a name they already had. No image is made and no image prompt is written. No glossary entry is added, no person is named for the first time, and no name is coined, for the hull's mind least of all. **The page carries no figure that is only on the sheet.** Drafted by Fable (Fable 5.2).
@@ -118,7 +118,7 @@ All of it is Fable's, **chosen, not ruled, his to amend**, and each is **origin:
 
 | Choice | What was chosen | Note |
 |---|---|---|
-| The sheet's letter | N | M is held in open pull request #3167, and the sheet says so in one line |
+| The sheet's letter | N | M was held in pull request #3167 while this was written. That pull request merged first, and N now follows M with no note between them |
 | The sheet's heading | *A Line Captain's ship* | No class is coined. *Line ship* is his phrase in principle 12 and is not used as a class name |
 | Weight | Two rotors of two arms, turning opposite ways, floors 60 m out at 3 rpm | Principle 7's counter-rotation, for a hull that points certified instruments |
 | The four houses | Berth, mess, work and science | The flight deck and the cabin in the work house |
@@ -188,7 +188,6 @@ Twelve. The first three are named in the notes of 11 December and are carried fo
 - **Seam 11**, a clarification on Shepherd's page once he or Opus allows it. **Seam 7**, the same on the Codex entry's `description`.
 - **Seam 4**, if he wants the two hulls' relation said, on either page. It is his: it would be new canon about her line.
 - **Links from Toval's and Meret Kolhaas's pages**, if wanted.
-- **Sheet M.** Whichever of this change and pull request #3167 lands second meets the other at the same place in `starship-design.md`, and keeps both, M before N.
 - **A `SHEET_FACTS` row** in `scripts/extract-designs.js` for sheet N, at the next release, by whoever regenerates the artefact. The script warns and does not fail without one.
 
 ## The four tests, and the list
@@ -198,7 +197,7 @@ Derived: every statement on the page is from a landed chapter or a published pag
 ## Where it lands
 
 - `src/lore/sufficient-cause.md` (new).
-- `story-bible/starship-design.md`: sheet N after sheet L, with a line that M is held, and one entry under *Open items (his)*.
+- `story-bible/starship-design.md`: sheet N after sheet M, and one entry under *Open items (his)*.
 - The first mention of the hull linked on `src/characters/tissadelle-shepherd.md`, `tobble.md`, `lucene-9000.md`, `xenon.md` and `lumbarian.md`.
 - `changelog.d/2026-12-27-sufficient-cause.md`.
 - This note.
