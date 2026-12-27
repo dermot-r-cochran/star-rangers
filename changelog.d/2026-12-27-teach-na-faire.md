@@ -1,3 +1,0 @@
-### Added
-
-- **A lore page for Teach na Faire** (`src/lore/teach-na-faire.md`, 2026-12-27, Fable). The Fellowship working house of Season 18 gets its page: the yard and trades, the vigil, the book and how a line is read and initialled, the table's customs, a first vigil, and the Survey Corps' closing count of 2836 UCSD. It is gathered from the eight chapters, names no world, and does not say what the place on the low ground is. `origin: accepted` for the season's facts; `origin: extension` for the page's form and derived statements, listed with sixteen unmended seams in `story-bible/intake-2026-12-27-teach-na-faire.md`. Máire Aireach's and Ailbhe's pages link it, and the revelation ledger accepts that Episode 1 names the house only in its front matter.
