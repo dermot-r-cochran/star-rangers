@@ -15,7 +15,7 @@ permalink: /seasons/s25/e00/
 
 <h1 class="page-title">Season 25 · Episode 0</h1>
 <p class="page-intro">
-  <em>First Postings</em>. A chorus on <a href="/star-rangers/lore/planets/thavren/">Thavren</a> keeps everything its world knows about humans, and gives it aloud. A young linguist has been sitting at the edge of its floor for more than four hundred days, with a pen and one rule: he writes down what he hears, and he does not say what it means.
+  A chorus on <a href="/star-rangers/lore/planets/thavren/">Thavren</a> keeps everything its world knows about humans, and gives it aloud. A young linguist has been sitting at the edge of its floor for more than four hundred days, with a pen and one rule: he writes down what he hears, and he does not say what it means.
 </p>
 <p class="page-intro">
   The story stands alone, and a reader needs nothing from any other.
