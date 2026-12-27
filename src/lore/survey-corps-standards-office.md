@@ -12,7 +12,7 @@ revealed_by: s01e00c05
 
 The Survey Corps collects, and most of what it collects is somewhere else. Its Standards Office is on Earth, and has a floor that has never been anywhere.
 
-The **Survey Corps Standards Office** is an office of the [Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), on Earth. The record names it for three things: a calibration floor, an ephemeris desk, and the Chief Surveyor. As the record shows them, each stays while something else travels. A bench that has been through a fold comes home to the floor. A courier's clock standard is read, on arrival, against the ephemeris the desk keeps. A station far from Earth holds a copy of a protocol whose master copy is at the Office.
+The **Survey Corps Standards Office** is an office of the [Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), on Earth. The record names it for three things: a calibration floor, an ephemeris desk, and the Chief Surveyor. As the record shows them, each stays while something else travels. A bench that has been through a fold comes home to the floor. A courier's clock standard is read, on arrival, against the ephemeris the desk keeps. A protocol's master copy is at the Office, and the stations that work to it hold mirrors, brought up to date by courier.
 
 The record has no account of the Office as a whole. It follows the floor through two chapters, fourteen years apart. It knows the desk and the Chief Surveyor from one paper each, and from the pages that cite them. Everything on this page is the Office as those show it.
 
@@ -36,7 +36,7 @@ What else comes to the floor is not listed. The record gives its ordinary traffi
 
 The floor is the Standards Office's, and the Office is the Survey Corps'. Three corps are at work on it in the record.
 
-The [Safety Corps](/star-rangers/lore/star-rangers-safety-corps/) audits. The audit of the first party's instruments, in 2815 UCSD, was the Safety Corps', and it was clipped to the filing. Three sources had been taken apart on the floor, *each one asked whether the transit had changed it, each one certified unchanged*. In 2829 UCSD it was a Safety Corps Senior who took custody of the bench at the floor's door.
+The [Safety Corps](/star-rangers/lore/star-rangers-safety-corps/) audits. The audit of the first party's instruments was the Safety Corps'. It was clipped to the filing when the filing crossed to the Science Corps, in the spring of 2815 UCSD. Three sources had been taken apart on the floor, *each one asked whether the transit had changed it, each one certified unchanged*. In 2829 UCSD it was a Safety Corps Senior who took custody of the bench at the floor's door.
 
 The [Science Corps](/star-rangers/lore/star-rangers-science-corps/) explains. Adair was a Science Corps Principal. His section worked on the calibration floor in 2815 UCSD, and he thought of it as his own floor. The first party's filing reached the Science Corps through the Standards Office.
 
