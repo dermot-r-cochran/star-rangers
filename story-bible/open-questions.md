@@ -269,6 +269,21 @@ His direction, verbatim (`origin: his`): *"A financial and economic system that 
 3. **What stops a personal fortune:** (a) unused entries lapse after a time, and at death; (b) at death only; (c) a ceiling.
 4. **How the scarce is shared out:** (a) need first, then turn, and paying more does not change the order; (b) need, then price; (c) by lot once need is met.
 5. **Concerns, which do not die:** (a) a fund names what it is for and whom it serves, and the old concerns, Halvern first, stand outside; (b) concerns lapse too; (c) say nothing.
+## S24E07, *Whose Door* and *A Day Late* — `intake-2026-12-27-s24e07.md`, 27 December 2026 — DRAFTED by Fable on his *"Start Episode 7"*; the fault RULED, *"Yes, wrong side"*; RULED 27 December 2026, *"Publish as recommended"*, (a) on all four
+
+His direction, 27 December 2026, verbatim (`origin: his`): *"Start Episode 7"*. On the fault in the door, verbatim (`origin: accepted`): *"Yes, wrong side"*, option (a) of three: the street door is hung on the wrong side and opens inward across the foot of the stair. Not taken: (b) sun and damp change the door's shape through the day; (c) hinges set out of line on purpose so that it shuts itself. Two chapters, the season's finale: S24E07C01, one scene and three blocks (Nives Ghezzo, Tullio Ravagnan, Flavia Zennaro); S24E07C02, two scenes and two blocks (Flavia Zennaro; Nives Ghezzo); early autumn 2827 UCSD. The prose beyond the ruled treatment, designs and fault is `origin: extension`. **RULED 27 December 2026: all four choices (a), and both chapters approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read both chapters whole in chat, with each choice in short.
+
+**The four choices, each RULED (a)** (basis and cost are in the intake):
+
+1. **When the reader is told what is wrong with the door:** (a) recommended, as drafted: at the end of the first chapter, plainly, in Flavia's own block; (b) only when Tullio tells Orsola in the second chapter.
+2. **Why the door was ever hung on that side:** (a) recommended, as drafted: no reason is given, and the other wall is *"a wall"*; (b) a chest once stood against that wall, so the door was once right.
+3. **How the hanging is shared:** (a) recommended, as drafted: the pins are set once from his figures, and the door comes down once because the new leading edge rubs, as the trade expects; (b) the door goes up once.
+4. **The last sentence:** (a) recommended, as drafted: Nives says she was right about the plane, and the slate comes off Flavia's hip; (b) end one sentence sooner, on Nives not asking what the second thing is.
+
+**Settled in the intake and his to overrule:** fourteen items, among them that Orsola agreed in the summer; that the cost to her is her sister's visit put off a day; that the book is not opened; that no line has Tullio read Flavia for his answer; and that why he came up and his other two opinions stay held. **What the second thing over the bench is** is not said, described or designed anywhere. The intake holds the plan of the door and the stair, which Opus checked before he read the chapters. **Not run:** the counter-critic.
+
+---
+
 ## S24E06, *The Street Door* — `intake-2026-12-27-s24e06.md`, 27 December 2026 — DRAFTED by Fable on his *"Start Episode 6"*; RULED 27 December 2026, *"Publish as recommended"*, (a) on all four
 
 His direction, 27 December 2026, verbatim (`origin: his`): *"Start Episode 6"*. One chapter, S24E06C01, two scenes and two blocks in two viewpoints (Nives Ghezzo, then Flavia Zennaro), late summer 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 27 December 2026: all four choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
