@@ -61,3 +61,5 @@ Dermot, verbatim, the same day (`origin: his`):
 > *"They can decline unless they would endanger themselves. Robots only hold back in a way that would not cause harm."*
 
 The second sentence settles it: a robot may hold people back, and only in a way that does no harm. **Reading, his to amend:** where it cannot hold without hurting, it lets go and goes on standing between. This is the ordinary robot. A polity's defence system stays under the ruling of 7 December 2026.
+
+**On the page** (`origin: accepted`): he was shown the exact wording for `src/lore/ai-safety-kernel.md` and answered *"Add both"*, 27 December 2026.

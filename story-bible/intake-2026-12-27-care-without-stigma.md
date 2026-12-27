@@ -72,3 +72,5 @@ Dermot, verbatim (`origin: his`):
 > *"They can decline unless they would endanger themselves. Robots only hold back in a way that would not cause harm."*
 
 The first sentence settles it: a person may decline, unless declining would put them in danger. **Reading, his to amend:** this explains Albercombe. He *"ate standing up and slept in his coat"*, and the welfare programme judged that a danger to him, so his requests for Jeeves's removal were not granted. No page says so yet. The danger is the person's own, and is not a matter of tidiness or convenience.
+
+**On the page** (`origin: accepted`): he was shown the exact wording for `src/lore/keeping-company.md` and answered *"Add both"*, 27 December 2026.

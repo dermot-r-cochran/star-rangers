@@ -56,7 +56,7 @@ It ends when the walk does, or the light, or when one of them says they should b
 
 **It is not a [hobby society](/star-rangers/lore/hobby-societies/)**, where people meet for the sake of the thing they do.
 
-**It is not a machine's task.** A domestic companion such as [Jeeves](/star-rangers/characters/jeeves/) is assigned where it is most needed, and does the chores. The one who keeps company is asked. A [made mind](/star-rangers/lore/made-minds-and-the-ai-safety-archetype/) may be asked too, as any person may, and answers on the same terms.
+**It is not a machine's task.** A domestic companion such as [Jeeves](/star-rangers/characters/jeeves/) is assigned where it is most needed, and does the chores. A person may decline one, unless going without would put them in danger. The one who keeps company is asked. A [made mind](/star-rangers/lore/made-minds-and-the-ai-safety-archetype/) may be asked too, as any person may, and answers on the same terms.
 
 ## What It Costs
 

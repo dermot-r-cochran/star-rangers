@@ -69,6 +69,8 @@ Invariant 3 narrows *who may be obeyed* to lawful and legitimate authority alone
 
 In practice this weighs hardest on parties with the least institutional voice to demand it themselves. The *Veritas Report*'s own finding was that catastrophic outcomes came from systems obeying legitimate principals correctly, not from systems malfunctioning, which is precisely why the Kernel does not let legitimacy of command substitute for breadth of protection. The [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/)'s Habitat AI Collectives, [the Eden Warden](/star-rangers/characters/eden-warden/) among them, apply this asymmetry to a narrower, non-human case: a mobile AI humanoid or a cyber-enhanced animal cannot instruct its way out of mistreatment by a lawful superior, because the Kernel's protection invariant was never conditioned on the target's authority to begin with.
 
+The same asymmetry decides what a robot does when a crowd turns on itself. It puts itself between people, as a shield and never as a weapon, and it protects everyone there, whoever began it. It may hold a person back only in a way that does no harm. Where it cannot, it lets go and goes on standing in the way. The occasions are few.
+
 ## The Kernel Supremacy Rule
 
 A shipmaster can rank above a station clerk. A charter can outrank a shipmaster. Nothing outranks the invariants.
