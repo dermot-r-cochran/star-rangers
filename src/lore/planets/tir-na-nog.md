@@ -68,7 +68,7 @@ Two moons work the tides between them: **Donn**, the larger and closer, and **Cl
 
 ## The Boirinn Uplands
 
-Inland from the coasts, the ground climbs into stony, lichen-hung uplands the settlers named Boirinn, an old word for a rocky place, kept because nothing else fit. Low-canopy native trees, bent and silvered with age, hold the slopes above ground cover that turns rust-red for a good part of the local year. Conifer stands run the higher ridgelines, and winter mist sits in the folds between them for days at a stretch.
+Inland from the coasts, the ground climbs into stony, lichen-hung uplands the settlers named [Boirinn](/star-rangers/lore/boirinn-uplands/), an old word for a rocky place, kept because nothing else fit. Low-canopy native trees, bent and silvered with age, hold the slopes above ground cover that turns rust-red for a good part of the local year. Conifer stands run the higher ridgelines, and winter mist sits in the folds between them for days at a stretch.
 
 ![Bare, lichen-covered trees over rust-red ground cover on a misty upland slope, conifer plantation along the ridge above](/star-rangers/images/lore/boirinn-uplands-mist.jpg)
 

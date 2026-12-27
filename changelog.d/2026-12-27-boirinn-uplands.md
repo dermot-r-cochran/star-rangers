@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for the Boirinn Uplands** (`src/lore/boirinn-uplands.md`, 2026-12-27, Fable). The grazing district of Tír na nÓg gets a page: the ground, the flock-holdings and their stock, the Shepherd holding and its evening count, the Hollow and its rule in three wordings, the Highland Guard's posts, and what is not held. It is gathered from Seasons 1 and 5 and the published pages, is ungated, and stops at the early autumn of 2831 UCSD. `origin: his` for the direction of 15 December 2026; `origin: extension` for eighteen derived statements and the choices of form, listed with nineteen unmended seams in `story-bible/intake-2026-12-27-boirinn-uplands.md`. The Tír na nÓg page links to it. No picture yet.
