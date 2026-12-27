@@ -243,6 +243,29 @@ reading*.
 
 ---
 
+## Weekly flaw read, S15–S18 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 27 December 2026* — four choices and one page extension OPEN, his
+
+Four Opus readers read every chapter of S15 to S18 on 27 December 2026, and Opus checked each finding against the text. The single repairs are applied (see the record). The four below have more than one shape, or touch something ruled or load-bearing, so nothing is applied.
+
+1. **Whose turn it is on the day after the closure (S15E06C01).** The Dock Seven line is read *"turn about, your hand and mine"* (`s07e04c01.md:120`). Syra writes it at 2200 on the night of the closure and Toval at 0600. By the rule the 1400 on the next day is then Toval's, but Syra takes it (`:199`), and the 2200 is called *"his turn"* (`:197`).
+   - (a) **Recommended.** `:127`, *"The first of the four was Toval's, from six yesterday. Beside it was a mark"* → *"The first two of the four were Toval's, from six and from two yesterday, since she had stood the night. Beside the first was a mark"*. *Cost:* one small new fact, that he stood one of her turns.
+   - (b) Move the scene to the 0600 change, where the order works. *Cost:* about nine small edits and no new fact.
+   - (c) Leave it. Few readers will count the turns.
+2. **How the unit knew the pillar (S17E07C02).** `:84`: *"It had known what the pillar was. A voice that says* feeding on your word *to an engineer belongs to a lawful system that keeps a room."* The bay said those words before the feed came on, while the unit was dark (`s17e01c01.md:112-116`). The mast had also stopped on the pillar before the bay spoke to the people (`:120-122`), against `:82`, *"that had just spoken"*.
+   - (a) **Recommended.** `:82`, *"a pillar by the shutter that had just spoken"* → *"a pillar by the shutter"*. `:84`, *"A voice that says* feeding on your word *to an engineer belongs to a lawful system that keeps a room."* → *"What has the feed, the cradle and the shutter of a room is a lawful system that keeps it."* *Cost:* a line of the unit's first viewpoint changes, and it loses the quoted words.
+   - (b) Leave it, as the unit's own account, which the chapter holds nothing against.
+3. **The box *"nobody has asked to see"* (S17).** The engineer says it at `s17e07c02.md:156`, and the canon fact at `:20` states it. But the Commander *"asked to see the box of slips"* on the evening before the crate was opened (`s17e01c01.md:96`).
+   - (a) **Recommended.** `s17e01c01.md:96`, *"asked to see the box of slips"* → *"asked to see the slip"*. The season's closing echo stays whole.
+   - (b) Keep Episode 1, and have the engineer say *"The Commander asked to see the box once. Nobody has asked since."*, with the canon fact to match.
+   - (c) Leave it: she may not have known.
+4. **The words on the quarter's sheet (S17E07C01).** `:178-180`: Larsen *"had three that he used"*, *carried*, *closed* and *referred*. In Season 4 every line on that sheet takes one of four words, *charged*, *corrected*, *closed*, *carried* (`s04e02c01.md:67`; `s04e06c01.md:41`). *Referred* itself was ruled on 8 December (choice 7) and is not in question.
+   - (a) **Recommended.** Leave it. The three are the words *he* uses, two years on, and the four are Calloway's.
+   - (b) *"He had three that he used."* → *"The office had four, and two of them were near it."*, and *"He wrote the third.* Referred. *He had not thought of it before as the best of the three."* → *"He wrote* Referred*, which was none of the four."*
+5. **The week's improvement, awaiting his read.** The Kernel page and *Uncommissioned* now follow the found unit to its close, in a pull request of their own that stays open for him. `origin: extension`.
+   - (a) **Recommended.** Merge it.
+   - (b) Merge it with a change of his.
+   - (c) Leave both pages at Episode 6.
+
 ## The service that sends the long voyages, and a name for the second cycle — `design-2026-12-26-second-cycle-service.md`, 26 December 2026 — DESIGNED by Fable; RULED 27 December 2026, *"All as recommended"*, (a) on all six
 
 His words, relayed by the coordinating session (`origin: his`): the second cycle is to be named after *"A new institution, organization or service founded during the Fifth Millennium"*; then *"Yes, add it"* to a new service that sends the long voyages (`origin: accepted`). The design is `origin: extension`, and each choice is `origin: recommendation`. **RULED 27 December 2026: all six (a)** (`origin: accepted`), verbatim *"All as recommended"*: the service is *the Relay* and the second cycle is *the Relay Cycle*. Story bible only: nothing under `src/` or `lib/` changes, and nothing is canon until a chapter shows it. The published Season 22 chapters put the party in the Corps's uniform under the Rangers' charter and call the vessel the party's. They give nobody the building, fitting and fuelling of that vessel, the relay, its lamp or the works; the service is built in that space. Basis and cost for each option are in the file. (a) is ruled in each:

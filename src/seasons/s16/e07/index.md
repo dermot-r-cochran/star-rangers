@@ -15,7 +15,7 @@ permalink: /seasons/s16/e07/
 
 <h1 class="page-title">Season 16 · Episode 7</h1>
 <p class="page-intro">
-  The season's close, and the thread's. Above, it is the last shift. Aravena picks a stone, the size of two hands, and knocks, and is answered at once, as on every shift. Then there is a junction to carry up, a third shelf to seal, three counts to close and one more page of the log to write, in the form the log has always had. Ferrant asks for one line more on it.
+  The season's close, and the thread's. Above, it is the last shift. Aravena picks a stone, the size of two hands, and knocks, and is answered at once, as on every shift. Then there is a junction to carry up, a third shelf to seal, four counts to close and one more page of the log to write, in the form the log has always had. Ferrant asks for one line more on it.
 </p>
 <p class="page-intro">
   Below, Stone-First-Who-Waited goes up to the line before the working time, and the up-people's loud does not come down. The warm lies still for it, all but one. Then the warm argues it, Went-Round goes round stopping, a long telling is put together a piece at a time, and something said of the newest one goes round. Two chapters, one from each side of the line, as the thread has always been told; a reader who starts here has a whole short story, and a reader who began with <a href="/star-rangers/seasons/s11/e01/s11e01c01/">Nobody Looked Up</a> may want to read that one again afterwards.

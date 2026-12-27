@@ -356,3 +356,59 @@ One Opus reader, working with one helper per season, read every chapter of S11 t
   - Nothing else: the block is otherwise clean.
 
 **Found clean:** apart from the items above, the reader reported nothing against the S11 to S14 chapters. The near-misses it checked and dropped are listed above.
+
+## Weekly read, 27 December 2026 — S15–S18
+
+The first read of this block, on `origin/main` at `274d4172`. Four Opus readers, one per season, read every chapter in full with the episode indexes and the pages the chapters lean on. Opus checked each finding against the text. Fable was at 51% of its weekly allowance and made the prose repairs. A separate Opus counter-critic read the diff: ten improvements landed, two changes withheld.
+
+**Applied.**
+
+| # | Where | Before → after |
+|---|---|---|
+| 1 | `s15/e01/index.md:18` | *"the oldest entry in it"* → *"the oldest open entry in it"* (`s15e01c01.md:178`; certified gauges were in the log before hers, `s07e04c01.md:154`). |
+| 2 | `s15/index.md:20` | *"Each chapter gives a season of the year"* → *"Most chapters give a season of the year"*. The timestamps of Episodes 7 and 8 give none. |
+| 3 | `s15e01c01.md:156` (Fable) | *"we have each written down what it was"* → *"we have each said what it was"*. Toval *"wrote none of them down"* (`s07e04c01.md:84`). |
+| 4 | `s16e07c01.md:14`, `s16/e07/index.md:18` | *"Three counts"* → *"Four counts"*. Four are read out and printed (`:304-364`). |
+| 5 | `s16e04c01.md:118` (Fable) | *"late once, by forty-four minutes"* → *"late twice, once by forty-four minutes"*. Shift 72 is logged *"Answered, late"* (`s11e06c01.md:45`). |
+| 6 | `s17e05c01.md:40` (Fable) | *"He had asked nothing on those days"* → *"He had asked nothing with any of them"*. He put questions on two of those days (`s17e02c01.md`, `s17e03c01.md:262`). |
+| 7 | `s17e06c01.md:93` (Fable) | *"the first he had carried down that was addressed to the one he read it to"* → *"the second the gate had addressed to the one he read it to"*. The gate's return was addressed the same way (`s17e05c01.md:138`). |
+| 8 | `lore/antariksha.md:57` | *"The holder had not been charged"* → charged on the three in the late spring, to be heard in the summer (`s17e07c01.md:18`). |
+| 9 | `s18e06c01.md:12`, `s18/index.md:36` | *"on the evening the house reckons its month"* → *"on the day …"*. The asking is answered in the afternoon (`s18e06c01.md:198`). |
+| 10 | `s18/index.md:17` | *Teach na Faire* now links to its new lore page. |
+
+**Drafted and withheld**, on the counter-critic's verdict, CHANGE:
+- `s16e07c01.md:24` (canon fact), *"where any of the four went"* → *"went next"*. `characters/nakagawa.md:81` says *"It has Nakagawa next"* on Lentane, so the new word collided with it. The line reads as the day of the lift.
+- `s18e05c01.md:121`, *"said twice in her hearing in one day, in the same words"*. At the table Ailbhe heard the statement, then Conall's question answered *"in the same words"* (`s18e01c01.md:118`), which can be the two.
+
+**Put to him** (`open-questions.md`, *Weekly flaw read, S15–S18*): the turn-about order on the day after the closure (S15E06C01); how the unit knew the pillar (S17E07C02); the box nobody has asked to see (S17); the words on the quarter's sheet (S17E07C01); and the week's improvement.
+
+**Dropped**, each on an in-story reading or a ruling:
+- S15E06C02:121, *"It is three nights"*, said before the third night's visit: the span of the watch he is reporting on.
+- S15E08C01:183, Asteria hearing Tobble at the table she sat at: she has left the room, unsaid.
+- S15E02C01:167, *"nothing under it from the person who made it"*: her own minute is on the station's file, not the Council's.
+- S16E07C01:126, the imager at the far wall *"since before the first knock"*: its place, spoken of loosely.
+- S16E04's index, *"one knock"* for two shifts: the one the page is about.
+- S17, *"on the day it became so"*: the day it reached him.
+- S18E04C01:163, *"no column for what he thought"*: a deliberate echo of S08E08C01:131.
+- S18E05C01:77, the bakehouse's *"paper"*: some houses keep plain paper by choice (10 December).
+- S18E07C01:62, *"asked her nothing about the count"*: *"From this room"* asks about the chair.
+- S18E01C01:172, others who sat in the vigil room: no page says a sitter never had company.
+
+**The improvement** (next-improvement, Opus, on the block).
+- **Good and must not move:**
+  - The first word and its return (`s17e01c01.md:122-128`, `s17e07c02.md:140`).
+  - The last entry ending on four names and where each stood (`s16e07c01.md:352-374`).
+  - The pen that stops, and the panes looked at one by one (`s18e07c01.md:186-192`).
+  - *"One entry was warm, and the next had no place to read"* (`s15e06c01.md:201`).
+- **Lacking:** the reference pages stop one episode before Season 17 does. Halcyon's page sends the reader to the Kernel page for *"the matter at length"*, and that page and *Uncommissioned* still said *"Its custody is not settled"*.
+- **The one improvement:** one derived paragraph on the Kernel page and a matching sentence on *Uncommissioned*, drafted by Fable from the canon facts of S17E07C01. It was already recorded as owed in that episode's intake. It is in its own pull request, awaiting his read.
+- **Runners-up:**
+  - Larsen's page holds nothing of Season 17, though he has a viewpoint in five of its seven episodes. The same intake lists it as owed, with a clause for `commissioned-standing.md`.
+  - *Closing count* is explained only inside Season 18. One sentence on the Survey Corps page would carry it.
+
+**Found clean.**
+- **S15:** the day chain of E06; the counts of E08; the clock from 0447 to 0551; the quotations from S05 to S07.
+- **S16:** knocks, darks and handheld by their three rules at every shift named; the years; the last knock told from both sides.
+- **S17:** the masses (540 + 72 = 612, 655 − 612 = 43, 39 + 4 = 43); the stamp's clock; the bells and keepers; the gate's cases (60 − 52 = 8, 8 × 3 = 24).
+- **S18:** the count from night 1 to night 181 against every reckoning, letter and season; the sitters, books and glasses; the Reading word for word.
+- **Throughout:** names, ranks and pronouns.
