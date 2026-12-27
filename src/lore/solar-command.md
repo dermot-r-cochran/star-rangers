@@ -4,7 +4,7 @@ title: "Solar Command"
 category: "Locations"
 tags: [solar-command, mars, sol-system, msc, ssdc, military-space-command, consolidation-hearing, star-rangers-charter, founding, pre-charter, history, locations]
 description: "The headquarters on Mars that every government of the Solar System has commanded from, as the record has been inside it between 2715 and 2723 UCSD: a correspondence office, the chamber where the Consolidation Hearing sat and the Star Rangers Charter was ratified, the Directorate below it, a reception hall, the cadets' mess and the registry wing, each with its year and the Command that then held it."
-plain: "Solar Command is the headquarters on Mars from which the Solar System's governments have commanded. Until 2722 UCSD it was the seat of the Military Space Command, and since then of the Solar System Defence Command, which keeps it today. The record goes inside it five times, between 2715 and 2723 UCSD. It shows an office that wrote to the families of a ship that had not come back, and the chamber where the Outer Stations Consolidation Hearing sat in 2719. The Star Rangers Charter was ratified in that same chamber in 2723, under a different crest. It also shows a reception hall, a cadets' mess and a registry counter. The record does not say where on Mars Solar Command stands, how large it is or how its rooms are laid out."
+plain: "Solar Command is the headquarters on Mars from which the Solar System's governments have commanded. In 2715 and 2719 UCSD it was the seat of the Military Space Command. Since 2722 UCSD it has been the headquarters of the Solar System Defence Command, which keeps it today. The record goes inside it five times, between 2715 and 2723 UCSD. It shows an office that wrote to the families of a ship that had not come back, and the chamber where the Outer Stations Consolidation Hearing sat in 2719. The Star Rangers Charter was ratified in that same chamber in 2723, under a different crest. It also shows a reception hall, a cadets' mess and a registry counter. The record does not say where on Mars Solar Command stands, how large it is or how its rooms are laid out."
 known: common
 known_note: "The place is known across the Solar System. Its rooms, as this page gives them, are held by those who served or sat there and by readers of the record of the founding."
 era: historical
@@ -22,7 +22,7 @@ The Star Rangers Charter was ratified in the room where the hearing that led to 
 
 The record uses *Solar Command* in two ways. It is a place: an office is *at Solar Command*, and a paper is *filed at Solar Command*. It is also the body that sits there, with an officer corps and an officer track of its own. General [Maren Solveig Krast](/star-rangers/characters/maren-solveig-krast/) was commissioned into *Solar Command's engineering-track officer corps* in 2689 UCSD. The record does not separate the two uses, and this page keeps both.
 
-The name is older than either Command on this page. From 2590 UCSD, under [the Imperium](/star-rangers/lore/the-imperium/), an Assistant Deputy Viceroy in the Belt, [Osric Fenholt](/star-rangers/characters/osric-fenholt/), compiled quarterly reports that went up through a Deputy Viceroy and a Viceroy to Solar Command.
+The record also uses the name of years before either Command on this page. From 2590 UCSD, under [the Imperium](/star-rangers/lore/the-imperium/), an Assistant Deputy Viceroy in the Belt, [Osric Fenholt](/star-rangers/characters/osric-fenholt/), compiled quarterly reports that went up through a Deputy Viceroy and a Viceroy to Solar Command.
 
 In 2715 and 2719 UCSD Solar Command was the seat of the [Military Space Command](/star-rangers/lore/military-space-command/), which governed the Solar System. In 2722 UCSD the Consolidation Accords narrowed the Military Space Command into the Solar System Defence Command. Solar Command has been the Defence Command's headquarters since.
 
@@ -32,7 +32,7 @@ Officers were made here. [Sildron Drey](/star-rangers/characters/sildron-drey/) 
 
 In 2698 UCSD Drey's staff paper *On the Cost of Speed* was filed at Solar Command, and it was set before every officer-track intake after that. It stayed on the syllabus when the Command's name changed. In 2723 UCSD an intake under the Defence Command's name was issued it in the same grey cover, with one page on its argument due at first bell two days later.
 
-In 2724 UCSD an instructor on the syllabus wrote to Drey, by then a civilian on Mars, to ask whether the paper should still be taught. Her reply is filed in the Codex as [Bound In Behind It](/star-rangers/codex/bound-in-behind-it/), and what it says is hers. It is the one place the record names a syllabus board, which her letter puts *"two floors above"* the instructor's office.
+An instructor on the syllabus later wrote to Drey, by then a civilian on Mars, to ask whether the paper should still be taught. Her reply of 2724 UCSD is filed in the Codex as [Bound In Behind It](/star-rangers/codex/bound-in-behind-it/), and what it says is hers. It is the one place the record names a syllabus board, which her letter puts *"two floors above"* the instructor's office.
 
 ## An Office, 2715 UCSD
 
