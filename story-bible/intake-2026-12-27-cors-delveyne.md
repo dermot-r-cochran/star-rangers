@@ -33,12 +33,12 @@ Searched and found empty: a rank, a corps, a people, an origin or an age for him
 
 ## What is quoted
 
-Every italic run on the page is the record's own text. A script checked all fifty as exact runs of the file named here, with typographic and straight quotation marks treated alike and a closing full stop or comma allowed to differ.
+Every italic run on the page is the record's own text. A script checked all forty-nine as exact runs of the file named here, with typographic and straight quotation marks treated alike and a closing full stop or comma allowed to differ.
 
 | Source | Quoted on the page |
 |---|---|
 | `src/codex/incident-report-001.md` | *Calibration issue. Report closed. Units to be recalibrated at next maintenance cycle.* |
-| `src/codex/maintenance-log-day-49-dock-seven.md` | *Filed for manager review*; *operationally unsound* (the Archivist's note) |
+| `src/codex/maintenance-log-day-49-dock-seven.md` | *Filed for manager review* |
 | `src/codex/dock-seven-night-watch-addendum-day-52.md` | *Escalate to external survey review if any widening beyond forty seconds is observed.* |
 | `src/codex/survey-corps-protocol.md` | *Station managers retain full authority to classify Incident Reports as resolved without external review.* |
 | S01E04C01, Thorne's first block (his speech) | *"Sit down, Thorne. It's a review. It isn't the other thing."*; *"You went over. I read it at the hour they did."*; *"for twelve days Threshold told every hull in the sector that its margins were not to be trusted, on a finding I had not read"*; *"So I am asked to review an advisory under which nothing happened, and I cannot tell you whether it was needed, and neither can you."*; *"You don't know what it would have had. You did not send it."*; *"I'd sooner ask it of the person it concerns than of her team lead."* |
@@ -75,6 +75,7 @@ Every italic run on the page is the record's own text. A script checked all fift
 | He keeps nothing on the desk he is not using | S01E04C01: *"Cors Delveyne kept nothing on the desk he was not using."* |
 | He hears standing what he means to act on | S01E06C01, given as what Thorne had learned |
 | The survey team did not walk down the corridor for a season | S01E04C01, Thorne's first and second blocks |
+| Thorne said the signature was his; Syra answered that the certification was hers | S01E04C01, the end of Thorne's first block and the opening of Syra's. Whether Delveyne put the question to her directly falls between the two scenes, and the page says only what he said and who answered |
 | The timeline says the classification was incorrect | `year-minus-11-first-drift-report.md`, its second canon fact |
 | One acknowledgement of receipt; neither review returned by spring 2827 | S01E06C01, Rook-7's open items and fifth `canon_facts` line |
 | He put the leaf back in its sleeve and the sleeve in the drawer | S01E04C01: *"He had the old leaf in its sleeve again and was putting it back in the drawer."* |
@@ -82,7 +83,7 @@ Every italic run on the page is the record's own text. A script checked all fift
 ## Kept clear of
 
 - **Why the clocks disagree.** The page gives no cause, ranks none and hints at none. *Type II* stands only inside his own quoted response, where he attaches it *as the analyst's*.
-- **Whether he was right.** The page reports four gradings of the closure, each with its owner, and his own withdrawal of the word. It adds none, and its last section does not return to the question.
+- **Whether he was right.** The page reports three gradings of the closure, each with its owner (the timeline's, Syra's and Rook-7's), and his own withdrawal of the word. The Archivist's note on the Day 49 log is not among them (seam 2). It adds none, and its last section does not return to the question.
 - **His rank and his corps.** Neither is stated or implied. The page carries no `survey-corps` tag.
 - **His looks.** Nothing is described. The picture of S01E04C01 is not borrowed (see *Chosen*, 8, and seam 9).
 - **His motives.** His reasons are given as what he said, and other people's readings of him are given as theirs.
@@ -123,9 +124,9 @@ Each is **origin: extension**, of the direction of 15 December 2026 and the rule
 | 10 | Sections | *2815*, *The Test*, *The Review*, *The Shore*, *Character Notes*, *What the Record Does Not Hold*, *See also* | Narrative sections as on Orlagh Dunne's page, with a dated list for 2815 because the file's own days are the matter |
 | 11 | The cadet named | The watch log is given as Tissadelle Shepherd's, with a link | The `canon_facts` name her. Rook-7's log does not, and the page does not say that Delveyne was told her name. The other course is *a cadet* |
 | 12 | The framing paragraph | *The record never writes from inside his head … What it has of his reasons is what he said.* | It describes the page and may be cut without loss of a fact |
-| 13 | The gradings gathered | One paragraph sets the Archive's note, the timeline, Syra, Rook-7 and his own withdrawal side by side, and closes *They are filed here as they stand* | The other course is to cut the paragraph and leave each grading on its own page |
+| 13 | The gradings gathered | One paragraph sets the timeline, Syra, Rook-7 and his own withdrawal side by side, and closes *They are filed here as they stand* | The other course is to cut the paragraph and leave each grading on its own page |
 | 14 | The Starwarden sentence | The page says the station's page gives it a Starwarden and names none, and that whether that is his rank or another person is not said | It decides nothing. It may be cut if the question is better left unraised |
-| 15 | Two readings of him | That at the review he said first what he had no quarrel with and put his question to the person it concerned; that he would not forward another body's property on his own determination or sign a word he could not stand behind | Each is one act or one sentence of his, given as that and not as a habit |
+| 15 | Two readings of him | That at the review he said first what he had no quarrel with, and said he would sooner put his question to the person it concerned than to her team lead; that he would not forward another body's property on his own determination or sign a word he could not stand behind | Each is one act or one sentence of his, given as that and not as a habit |
 | 16 | The corridor and the spit | One paragraph sets the season in which the survey team did not ask him beside the years in which he sent down the spit for tide tables only | Both facts are the chapters'. The page draws no line between them. It may be cut |
 | 17 | The leaf | The page says where he keeps it and when he drew it out, and that the record does not say what is written on it | The chapter never says it is the addendum, though he takes it out as he says *"The watch officer gave me one"*. The other course is to say it is her line |
 | 18 | The closing line | *On the afternoon of the review he put the old leaf back in its sleeve, and the sleeve back in the drawer.* | The chapter's own act, placed last |
@@ -153,12 +154,12 @@ Computed here, to be redone:
 12. **Three papers in his own words**: the response of 2815, the response of 2826, and the note across the Board's notice.
 13. **Two occasions** on which the record hears him speak: the review (S01E04C01) and the day of the Board's notice (S01E06C01, scene 1).
 14. ***Three years before***, checked: 2818 − 2815 = 3.
-15. **Fifty** italic runs on the page, all found in their sources.
+15. **Forty-nine** italic runs on the page, all found in their sources.
 
 ## Seams found and not mended
 
 1. **The order of the return and the closure.** By the Codex's dates the units were recalibrated on Day 47, the discrepancy was back on Day 49, and he closed the report on Day 52. `threshold-station.md` (*"classified it as a calibration issue and closed the report. Within forty-eight hours the discrepancy returned"*) and the timeline entry read as closure first and return after. The forty-eight hours hold from the recalibration, not from the closure. The page gives each document's own day and asserts no order beyond them.
-2. ***The Day 47 closure determination.*** The Archivist's note on Isern's log dates the closure determination to Day 47; the administrative response is dated Day 52. Day 47 is the day of Halvard's *"No further action required"*. The page quotes two words of the note and no day.
+2. ***The Day 47 closure determination.*** The Archivist's note on Isern's log dates the closure determination to Day 47; the administrative response is dated Day 52. Day 47 is the day of Halvard's *"No further action required"*. So the note's *operationally unsound* may be said of Halvard's determination and not of his. The page does not quote the note, and does not count it among the gradings of his closure.
 3. ***Reopen*, on Day 49.** Isern recommends reopening the report three days before the manager's closure note. The same reading as seam 2 would hold. The page says what the escalation note recommends.
 4. **The addendum and the closure note, both Day 52.** Soln's addendum is for the 00:00 to 04:00 watch of Day 52 and was *"Filed after manager closure note"*. Either the note was written in the first hours of that day or the addendum was filed later in it. Syra's *"a watch officer told you so on the same day"* fits both.
 5. ***Administrators*.** S01E01C01 has *"The station administrators had filed two responses"*; S01E04C01 has one desk and one author of both. A loose plural reads it. The page says the desk sent out two and that Rook-7's log makes him the author of both.
@@ -186,6 +187,7 @@ Computed here, to be redone:
 - **The figures above.**
 - **A portrait.** None was made and no prompt was written, since image prompts are Opus's. A portrait would decide his people, age, build and dress, and the dress turns on a corps the record does not state; `images.md` already holds those for his eye. What the chapters give a prompt writer: a desk with nothing on it but the paper in use; a window on the landward side showing the service road, the marsh and the white stub of the light at the end of the spit; a drawer at his right hand; one old leaf in a sleeve; a man who writes by hand and hears standing what he means to act on. They give no face.
 - **The canon check** of a Fable draft: every fact, link and qualification against the sources named above.
+- **A Benevolent Critic read.** None was run here. The style scan was (`style-scan.py` against the character pages: no machine shape flagged; *eleven* at six uses, each the record's own span), and three line repairs followed a second reader's check of attribution.
 - **The wanted links**, where Opus judges them worth a mechanical change.
 - **Seam 10**, the *no rank before or after* lines, if it is to be mended.
 - `scripts/ruling-check.py` was run on this intake.
