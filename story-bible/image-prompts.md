@@ -9254,3 +9254,93 @@ Houses of faith family: the letter comes from a Fellowship of Light chapter, and
 ```powershell
 .\scripts\make-codex-cover.ps1 -TitleLines "WHO LIVES THERE" -Category "CORRESPONDENCE" -Institution "Fellowship of Light" -Author "ASTERIA WESSEX, RETIRED STAR CAPTAIN" -Motif rules -Accent "#CFAE6E" -Symbol arch -Out src\images\codex\who-lives-there.jpg
 ```
+
+## 27 December 2026 — Portraits: Flavia Zennaro, Nives Ghezzo, Tullio Ravagnan and Bruna Pavan (Opus) — PICKED
+
+Dermot, 27 December 2026, verbatim *"Publish all four"*. Filed in `src/images/characters/` at 1200 px, finish strength 1, tagged `generated`. Choices, flaws and lesson: `images.md`, section 159. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Twenty-one takes in all.
+
+### Flavia Zennaro
+
+Round 1, take 1 of 2, from words alone:
+
+> Documentary photograph taken inside the world by a far-future camera, held at eye height by someone standing across a room, never posed. A portrait of a house repairer at work in an old, well-kept house in Venice.
+>
+> She is a Venetian woman of thirty-nine, strong in the shoulders and forearms, with an olive skin, a broad lively face, thick dark brown hair cut short to the jaw and pushed behind one ear, and strong dark eyebrows. She is seen from the waist up, a little right of centre, turned three-quarters to our left, toward a person who is out of frame.
+>
+> She has just turned a small slate round so that this other person can read it. She holds it up in her left hand at chest height, at the size of a hand and a half, a thin plain dark matte sheet with softly rounded corners, no frame. We are behind it, so we see only its blank dark back. Her right hand is raised, with finger and thumb held a little apart, showing how small a gap she means. Her whole face is in it: eyebrows up, eyes bright and direct on the other person, lips closed with one corner tucked in, waiting for the answer, certain she is right and enjoying it.
+>
+> She wears a close, plain, long-sleeved top of deep madder red with the sleeves pushed up to the elbow, and dark trousers. Behind her, softly out of focus, are a pale lime-plaster wall and a plain old wooden door standing open, its frame leaning by a very little. A net of rippled light, thrown up off canal water, moves over the plaster.
+>
+> She is not touching her mouth, her throat or her ear, and she makes no gesture for silence. She is not sad, shy or straining.
+
+Round 2, take 1 of 2, on round 1:
+
+> Edit this photograph. Change these things only. First, the person at the left edge is gone completely, and there is only wall there, with the rippled light on it. Second, the walls are warm off-white lime plaster, with no green or yellow in them at all. Third, the door and its frame are old, plain and painted a soft worn grey-blue, clean and sound, without moulded panels; the door has one simple dark iron latch and no keyhole. Fourth, her smile is smaller: lips closed, one corner of the mouth tucked in, eyebrows still up, eyes still bright and direct, someone sure of her point and waiting for the answer. Fifth, the small white object at the bottom edge is gone. Her features, her hair, her raised finger and thumb, the dark blank slate, her deep red top, her position and the rippled light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+
+Round 3, the first of 2 takes, on round 2: **filed**:
+
+> Edit this photograph. Change these things only. First, her eyes: she is not looking at the camera. Her face is turned a little further toward the left of the picture and both her eyes look to the left, past the slate, at a person standing beyond the left edge of the frame. Second, the paint on the door and its frame is sound and even, with no chips, no bare patches and no rust, and there is no keyhole under the latch. Her features, her raised eyebrows, her closed one-sided smile, her hair, her raised finger and thumb, the dark blank slate, her deep red top, her position, the off-white walls and the rippled light stay exactly as they are. There is one door only. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+
+### Nives Ghezzo
+
+Round 1, take 2 of 2, from words alone:
+
+> Documentary photograph taken inside the world by a far-future camera, held at eye height by someone standing in the room, never posed. A portrait of a woman in the middle of an argument with a friend, late on a summer evening, in a clean old workshop in Venice.
+>
+> She is a Venetian woman in her middle forties, tall, long-armed and rangy, with a long, humorous, sharp-featured face, light brown skin with freckles, grey-green eyes, and a great deal of curling chestnut hair with some grey in it, tied up loosely off her neck. She sits sideways on a high plain wooden stool at the end of a long, old, thick timber bench, beside a tall window, one heel hooked on the rung of the stool, leaning forward from the waist. She is a little left of centre, turned three-quarters to our right, toward somebody out of frame.
+>
+> She is mid-sentence and winning, or thinks so: mouth open on a word, eyebrows raised, eyes bright on the person she is arguing with, her left hand open in the air, palm up, making her point. In her right hand, forgotten, resting on her knee, is one simple hand tool, a plain flat wooden gauge the length of a forearm with one sliding wooden crosspiece.
+>
+> She wears a loose long-sleeved shirt of strong ochre yellow with a wide open neck, and slim dark blue-green trousers and soft dark shoes. The bench top is planed flat and bare. On the pale plaster wall behind it, softly out of focus, a few hand tools hang in their own places, planes, chisels and a long wooden level, with one empty place among them. Low gold daylight comes along the bench from the window, and through the window there is only bright sky and moving light. Nothing is pinned to the wall.
+
+Round 2, take 2 of 2, on round 1: **filed**:
+
+> Edit this photograph. Change these things only. First, the two crossed sticks in her right hand become one simple tool: a single straight flat wooden rule as long as her forearm, with one small square wooden block that slides along it, held loosely and pointing down past her knee. Second, the long wooden bar on the wall is one plain solid length of wood with no glass, no green bubble and no metal in it. Third, the window has no metal handle, and outside it there is only pale bright sky and, low down and out of focus, light on water; no brick wall and no trees. Fourth, there is good warm colour in her face and the corners of her eyes are amused: she is enjoying this argument. Her features, her hair, her open hand, her ochre shirt, her dark green trousers, the stool, the bench, the other tools and the low gold light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+
+### Tullio Ravagnan
+
+Round 1, take 1 of 2, from words alone:
+
+> Documentary photograph taken inside the world by a far-future camera, held at eye height by someone standing in the room, never posed. A portrait of a man measuring the lean of an old window frame in a house in Venice.
+>
+> He is a Venetian man of fifty-seven, solidly built, upright and calm, with a square, clean-shaven, weathered face, brown skin, short iron-grey hair receding at the temples, and heavy straight eyebrows. He is seen from the thighs up, a little left of centre, turned three-quarters to our right.
+>
+> Beside him, close in front of an old painted wooden window post, a thin cord hangs straight down from a small wooden peg at the head of the frame, with one small, plain, smooth, pear-shaped weight at its end, hanging free just above the sill, touching nothing. The cord is perfectly vertical. The old post behind it leans by a very little, so that the gap between cord and post is slightly wider at the bottom than at the top. He stands a step back from it with both his arms down at his sides and his hands empty, quite still, looking at the weight and waiting for it to stop moving. His face is attentive and unhurried, brow smooth, someone who does not mind waiting for a figure. He leans on nothing.
+>
+> He wears a plain dark slate-blue coat to mid-thigh, open, thin and matte, over a pale stone-coloured fine knit top. The room is old, clean and lived in: warm off-white lime plaster, a deep window recess, soft morning light from the window on his face and on the cord. Through the window, out of focus, only pale water-light and the blurred front of a house across a canal.
+>
+> No beard, no spectacles. No tape measure, no laser, no pencil behind the ear, no tool belt, no helmet.
+
+Round 2, take 1 of 2, on round 1:
+
+> Edit this photograph. Change these things only. First, his head is bent a little and his eyes are lowered to the small hanging weight: he is looking straight at it, attentive and patient, his brow smooth, the corners of his mouth easy, waiting for it to be still. Second, his coat: the same dark slate-blue cloth and length, thin and matte, hanging open, with a low plain standing collar, no lapels, no buttons, no buttonholes, no pockets. Third, the old window post beside the cord leans only very slightly, a finger's width over its whole height, not steeply; the window is almost upright. The cord stays perfectly vertical. Fourth, the window woodwork is clean and well kept, with no cracks or flaking. His features, his hair, his build, his arms down and empty hands, the cord and the pale weight, the plaster, the canal outside and the light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+
+Round 3, the second of 3 takes, on round 2: **filed**:
+
+> Edit this photograph. Change one thing only: his head and eyes. His head is up and turned further to the right, toward the window, chin level, and his eyes are open, clear and bright, looking across and a little down at the small hanging weight at the end of the cord. We can see his eyes. His brow is smooth and his mouth is easy, with the least beginning of a smile: a patient, interested man who is content to wait for the weight to be still. He is not sad, not tired, not praying, not looking at the floor. His features, his hair, his build, his coat, his arms down and empty hands, the cord, the pale weight, the window, the plaster, the canal outside and the light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+
+### Bruna Pavan
+
+Round 1, take 1 of 2, from words alone:
+
+> Documentary photograph taken inside the world by a far-future camera, from another boat alongside on the water, held at standing eye height, never posed. A portrait of a rower at the stern of a light wooden boat on the lagoon of Venice, just before sunrise.
+>
+> She is a Venetian woman of seventy, fit, strong and compact, broad across the shoulders, with a brown, lined, outdoor face, dark eyes, and thick white hair cropped short and blown back. She stands upright in the stern of a narrow, light, low wooden boat, facing the way the boat is going, toward our right, one foot ahead of the other, her weight going forward onto the front foot as she pushes the stroke. She is seen from the knees up, a little left of centre, in three-quarter view from ahead of her.
+>
+> Both her hands are on one long, slender, plain wooden oar, one hand over its end and the other a shoulder's width down the shaft, at the height of her chest. The shaft runs down and away from her, across one open, carved, curving wooden oarlock standing up from the side of the boat, and its blade is in the water behind. There is one oar only. Her lips are closed. She is not looking at the oar: her eyes are on the water a long way ahead and a little to one side, exact and calm, as if she has thought of something and is already doing it.
+>
+> She wears a plain close long-sleeved top of deep sea green, sleeves pushed up, and plain dark trousers. The water is flat, grey and silver, with one low line of wake. Far behind her, very small and soft, are two more light boats, each with two standing rowers, and a low pale skyline of the old city, whole and clean. Cool blue-grey light, a band of pale apricot low in the sky ahead of her, no sun yet.
+>
+> Not a gondola, not a gondolier: no striped shirt, no straw hat, no ribbon, no ornamental metal prow, no black lacquer, no tourists. No engine, no life jacket, no mooring posts. Not frail, not stooped, not gaunt, not tired.
+
+Round 2, take 2 of 2, on round 1: **filed**:
+
+> Edit this photograph. Change these things only. First, her expression: she is wide awake and sharp, her eyes bright and fixed on something far across the water, her brow smooth, her lips closed and firm with the least trace of satisfaction at one corner, like someone who has just worked something out and is already doing it; good warm colour in her cheeks from the cold air and the work. Second, her weight is forward: her left foot is a step ahead of her right, her knees slightly bent and her body leaning a little into the oar. Third, her white hair is shorter, cropped close at the neck and ears, still lifted by the breeze. Her features, her age, both hands on the oar, the oar, the carved oarlock, the boat, her dark green top, the two boats behind, the city, the water, the sky and the light stay exactly as they are. Photographed, not rendered: natural colour, true skin texture, a little grain. No text, letters or numerals anywhere, no make-up, no jewellery, not airbrushed.
+
+### Added to the end of all four first-round prompts
+
+> Vitality: good colour in the skin, clear bright eyes, an upright, energetic bearing; the face of someone fed, rested and well, and nobody styled for a camera. Real skin with pores and lines, no make-up, no jewellery, not airbrushed, not glamorous, not a model. Not looking at the camera, not posing.
+>
+> Clothing of the twenty-ninth century: simple considered cuts, soft matte cloth, clean and cared for, fitting well, closing along one clean edge with no zip, button, toggle, drawcord or flapped pocket to be seen. No apron, no overalls, no jumpsuit, no shawl, no headscarf, no patterned cardigan, no tweed, no flat cap, no jeans, no logo, no lettering, no glowing trim.
+>
+> One single photograph, 16:9, natural light, natural colour, a real lens, fine grain, small imperfections. No text, letters or numerals anywhere. No clock, no lamp, no light fitting, no socket, no pipes, no screen, nothing that glows. No dirt, rust, peeling paint or clutter. Never a render, a painting or an illustration.

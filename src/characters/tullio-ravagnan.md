@@ -4,6 +4,8 @@ title: "Tullio Ravagnan"
 id: tullio-ravagnan
 species: Human
 role: "Learner in house repair, Venice"
+image: "tullio-ravagnan.jpg"
+image_alt: "Tullio Ravagnan, a solidly built man in his fifties with short dark hair going grey, in a long dark blue coat over a pale top. He stands in a plain plastered room with his arms down and his hands empty, looking at a small pale weight that hangs on a cord beside a wooden window frame. Outside, out of focus, are a canal and the front of an old house."
 aliases: []
 tags: [venice, human, domestic-repair, the-second-showing]
 description: "Flavia Zennaro's learner in Venice, who came to house repair at fifty-seven after thirty years on the staff of the platforms the city rides on, and who asks what a thing is for before he touches it."

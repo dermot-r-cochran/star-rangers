@@ -18043,3 +18043,18 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **Alt, as filed:** *In an old kitchen with off-white plaster walls and dark ceiling beams, a narrow pale door stands wide open against the side wall. Behind it, worn wooden stairs go up into shadow. A strip of unmatched wood is let into the door's edge and a newer rail runs along its foot, and a pale quarter-circle, as wide as the door, is worn into the stone-chip floor. Rippled light from water plays on the wall. In front is the corner of a table with four coffee cups. A low, smooth grey-brown machine stands by the wall on four short legs, its two arms folded flush along its side.*
 
 **What went wrong, and the lesson.** Four first takes gave the robot hanging arms and a dome, which read as a toy, and drew the worn mark as a clean painted line wider than the door. Describe a robot by its body and where its arms are stowed, never by *arms* alone. **A mark with an exact size is drawn by script:** the arc was computed in floor perspective from the hinge foot, the door's free corner and the latch post.
+
+### 159. Portraits — Flavia Zennaro, Nives Ghezzo, Tullio Ravagnan and Bruna Pavan (written, PICKED and filed 27 December 2026, Opus, desktop)
+
+**Why.** Dermot, 27 December 2026, verbatim: *"Start the portraits for Flavia, Nives, Tullio and Bruna"*. Shown one frame of each, with what was made up and the flaws named, he answered *"Publish all four"* (`origin: accepted`). Prompts as run: `image-prompts.md`, 27 December 2026. Workings on the desktop: `F:\CLAUDE\Star Rangers Photo Fixes\s24-portraits\`.
+
+**Their looks are now settled by these frames.** No chapter describes any of the four, so face, hair, build and dress were chosen here. A later picture keeps them.
+
+- **`flavia-zennaro.jpg`** — the slate turned to someone out of frame, finger and thumb for *this much*, waiting for the answer. Strong shoulders, black hair to the jaw, heavy eyebrows, deep red top. **The slate** is a thin, dark, matte sheet with rounded corners and no frame, about a hand and a half high. It is seen from behind, so it carries no writing.
+- **`nives-ghezzo.jpg`** — the high stool at the window end, mid-argument (*The Street Door*). Curling brown hair tied back, ochre shirt. Her age is on no page; mid-forties was asked for. **The tread gauge** is named in the chapters and not described: here a wooden rule with a sliding block.
+- **`tullio-ravagnan.jpg`** — a step back, hands empty, waiting for the weight to hang still (*Again, Slower*). Short dark hair going grey, long dark blue coat with a low standing collar.
+- **`bruna-pavan.jpg`** — the stern oar, lips closed, eyes off to her right, where she takes the boat in *Two Oars*. White hair, dark green top. The oar is on the right of the boat, as the chapter has it.
+- **Flaws passed, named.** Flavia: the door handle is a little modern. Nives: the window looks on open water, and no chapter says what the bench overlooks. Tullio: the window frame looks newer than the house, and its lean barely shows. Bruna: upright for mid-stroke; Flavia would be in the bow, out of frame.
+- **Alts** are in the pages' front matter.
+
+**What went wrong, and the lesson.** The first takes put a stranger's shoulder in the foreground when the prompt named *a person out of frame*, turned *lime plaster* green, gave the level a modern bubble and the coat lapels and buttons. An edit that made Flavia's smile smaller also turned her eyes to the camera, and *eyes lowered to the weight* sent Tullio's to the floor, so that he looked bereaved. **Say where the eyes land and that we can see them, and check the gaze again after every edit.**

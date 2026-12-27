@@ -4,6 +4,8 @@ title: "Nives Ghezzo"
 id: nives-ghezzo
 species: Human
 role: "House repairer, Venice"
+image: "nives-ghezzo.jpg"
+image_alt: "Nives Ghezzo, a tall woman in middle age with curling brown hair tied back, in a loose ochre shirt and dark green trousers. She sits on a high wooden stool at the end of a long timber bench by a window, leaning forward, talking and smiling, one hand open in the air. In her other hand, forgotten, is a long wooden rule with a square block on it. Planes, chisels and a straight length of wood hang on the plaster wall behind her, and through the window low sun shines on water."
 aliases: []
 tags: [venice, human, domestic-repair, the-second-showing]
 description: "A house repairer in Venice, mostly of its stairs, who has shared jobs with Flavia Zennaro for sixteen years and talks through all of them."

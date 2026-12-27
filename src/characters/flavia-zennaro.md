@@ -4,6 +4,8 @@ title: "Flavia Zennaro"
 id: flavia-zennaro
 species: Human
 role: "House repairer, Venice"
+image: "flavia-zennaro.jpg"
+image_alt: "Flavia Zennaro, a strong-shouldered woman of about forty with black hair cut to the jaw and heavy dark eyebrows, in a deep red top with the sleeves pushed up. She holds up a small dark slate, turned so that we see only its blank back, and shows a small gap between the finger and thumb of her other hand. Her eyebrows are raised and her lips are closed in a one-sided smile, and she is looking at someone out of the picture. Behind her a grey-blue door stands open, and rippled light from water moves on a pale plaster wall."
 aliases: []
 tags: [venice, human, domestic-repair, the-second-showing]
 description: "A house repairer in Venice, quick and good at the work, who mends what the city's leaning frames do to its doors, and who takes a learner in the winter of 2826."
