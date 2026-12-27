@@ -21,7 +21,7 @@ The **Fellowship of Light** is not a political faction, and does not appear on a
 
 No chapter, contemplative or operational, holds a formal worship ceremony, and none uses incense or chanting. Its houses are not silent either: they keep a gentle quiet, with soft music and voices in it.
 
-One such house — an old abbey on a tidal river, kept by Brother Daire — trained [Elvira](/star-rangers/characters/elvira/) informally, years before her arrival at the [Marsh Causeway](/star-rangers/lore/boundary-zones/). See [The Garden Gate](/star-rangers/seasons/s01/e00/s01e00c01/).
+One such house — an old abbey on a tidal river, kept by Brother Daire — trained [Elvira](/star-rangers/characters/elvira/) informally, years before her arrival at the [Marsh Causeway](/star-rangers/lore/marsh-causeway/). See [The Garden Gate](/star-rangers/seasons/s01/e00/s01e00c01/).
 
 Contemplative chapters are also where the Fellowship's comparative archive lives. It is the cross-chapter filing of independently-arising accounts of a teacher or witness who names a boundary truth no local authority will, catalogued under the shorthand [Arilon](/star-rangers/lore/arilon/) rather than credited to any one tradition's own version of the figure.
 

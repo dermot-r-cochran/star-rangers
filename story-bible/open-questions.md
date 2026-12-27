@@ -269,6 +269,20 @@ His direction, verbatim (`origin: his`): *"A financial and economic system that 
 3. **What stops a personal fortune:** (a) unused entries lapse after a time, and at death; (b) at death only; (c) a ceiling.
 4. **How the scarce is shared out:** (a) need first, then turn, and paying more does not change the order; (b) need, then price; (c) by lot once need is met.
 5. **Concerns, which do not die:** (a) a fund names what it is for and whom it serves, and the old concerns, Halvern first, stand outside; (b) concerns lapse too; (c) say nothing.
+## S24E05, *Again, Slower* — `intake-2026-12-26-s24e05.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 5"*; RULED 26 December 2026, *"Publish as recommended"*, (a) on all four
+
+His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 5"*. One chapter, S24E05C01, three scenes and four blocks in two viewpoints (Flavia Zennaro; Tullio Ravagnan; Flavia Zennaro, then Tullio Ravagnan), early summer 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 26 December 2026: all four choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
+
+**The four choices, each RULED (a)** (basis and cost are in the intake):
+
+1. **Whether the page says that she has it the second time:** (a) as drafted: his block gives the whole working, she looks along the corners and puts the six back, and whether she has it is not said; (b) she finishes it herself on the slate, *The bench is in the way.*; (c) end as he begins again, and give no working.
+2. **His one paragraph on his thirty years, where it is said and which figure** (the figure is new canon about the platform staff): (a) as drafted: aloud at the Furlans' table to the oldest Furlan's question, the tension in a mooring cable in kilonewtons, and *"Nobody tried it the other way."*; (b) the same figure in his own head at the bench; (c) another figure, the gap at a platform seam in millimetres.
+3. **Her book at the Furlans' table:** (a) as drafted: opened once, to five people, saying what hers have taken and giving no time for his; (b) not opened, and the oldest Furlan says the three carries.
+4. **She leans on the high corner of his window, uninvited, on the first page:** (a) as drafted: it does not go down, because it is packed, and she reads the line; (b) she looks and does not touch.
+
+**Settled in the intake and his to overrule:** nineteen items, among them that the chapter opens on one whole line of the log (nine figures become canon), with the year in that line and nowhere else; that Flavia reads it uninvited; three packings of 2, 2 and 6; the hinge post on the left from inside the room and the window room face up; his count of sixty openings; no robot and no hand signal; Nives's stool empty; and that why he came up and his three opinions stay held. **Checked by Opus before he read it:** the sums, left, right, up and down, the dates, the mooring cable against `venice.md`, and the name *Furlan* (the intake, *Opus's read of the draft*). **Not run:** the counter-critic.
+
+---
 
 ## S24E04, *Two Oars* — `intake-2026-12-26-s24e04.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 4"*; RULED 26 December 2026, *"Publish as recommended"*, (a) on all three
 

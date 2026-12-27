@@ -1,3 +1,0 @@
-### Added
-
-- **S24E04, *Two Oars*, published** (`src/seasons/s24/e04/`, `story-bible/intake-2026-12-26-s24e04.md`, `story-bible/open-questions.md`, 2026-12-26, Fable). One chapter in two viewpoints, Bruna Pavan and Flavia Zennaro: a rest day at first light in a two-oar boat, a line taken off the short way, and a working boat's wash a minute later; on the Monday Flavia leaves Tullio the bench work for a window. Drafted at his *"Start Episode 4"* (`origin: his`) on the ruled treatment and designs (`origin: accepted`); the prose is `origin: extension`. Dermot read it and ruled *"Publish as recommended"*, (a) on all three choices (`origin: accepted`). No picture.
