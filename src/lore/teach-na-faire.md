@@ -4,7 +4,7 @@ title: "Teach na Faire"
 category: "Locations"
 tags: [teach-na-faire, quiet-houses, fellowship-of-light, vigil, working-house, survey-corps, locations]
 description: "A working house of the Fellowship of Light's contemplative chapters, of seventeen people with a trade each: its yard and its rooms, the night vigil it keeps over a place on the low ground below it, the bound book in which each night has a line, the customs by which the line is read, initialled and given to the day, and what passed between the house and the Survey Corps' closing count of 2836 UCSD."
-plain: "Teach na Faire, the house of the watch, is a working house of the Fellowship of Light. It has seventeen people, and each has a trade: glass, binding, joinery and others. Every night one of them sits up in the vigil room with a lamp and watches a place on the low ground below the house. In the morning the night has a line in a bound book: who sat, the hours, and what was seen. The keeper of the vigil reads the line, initials it, and gives the book to the day. In 2836 UCSD the Survey Corps took its last run of readings at the same place, from a chair in the vigil room. Each of its 181 nights was under the floor, which is the least a reading can be and still be told from none. The Corps then stopped reading there, and the next night was the joiner's. The record does not say what the place is, and it names no world for the house."
+plain: "Teach na Faire, the house of the watch, is a working house of the Fellowship of Light. It has seventeen people, and each has a trade: glass, binding, joinery and others. Every night somebody of the house sits up in the vigil room with a lamp and watches a place on the low ground below the house. In the morning the night has a line in a bound book: who sat, the hours, and what was seen. The keeper of the vigil reads the line, initials it, and gives the book to the day. In 2836 UCSD the Survey Corps took its last run of readings at the same place, from a chair in the vigil room. Each of its 181 nights was under the floor, which is the least a reading can be and still be told from none. The Corps then stopped reading there, and the next night was the joiner's. The record does not say what the place is, and it names no world for the house."
 known: specialist
 known_note: "Known to its own people and to the settlements along its road, which buy its glass and its binding. The Survey Corps knows it by its book, the oldest record of the place it watches."
 era: historical
@@ -44,7 +44,7 @@ The house writes on what it binds. Its book and its letters are on its own paper
 
 The place the house watches is on the low ground below the rise, and the window of the vigil room holds it.
 
-On a morning late in the autumn of 2836 UCSD that ground was rough grass under frost, with rushes where the wet stands longest. A drain runs down its lane side. Toward the middle is a spread of shallow water. The hedge of the house's lower field closes it on the house's side, and there is a gate in the hedge. The [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/)' mast stands a little way out from the water. It is the one made thing on that ground ([At Grade (S18E06C01)](/star-rangers/seasons/s18/e06/s18e06c01/)).
+On a morning late in the autumn of 2836 UCSD that ground was rough grass under frost, with rushes where the wet stands longest. A drain runs down its lane side. Toward the middle is a spread of shallow water. The hedge of the house's lower field closes it on the house's side, and there is a gate in the hedge. Through the closing count of that year the [Survey Corps](/star-rangers/lore/star-rangers-survey-corps/)' mast stood a little way out from the water. It was the one made thing on that ground ([At Grade (S18E06C01)](/star-rangers/seasons/s18/e06/s18e06c01/)).
 
 This page says nothing more of the place than that. What the house's book, the house's leaf and the Survey's register each say of it is given under their own headings.
 
@@ -82,7 +82,7 @@ Two sentences go with the handing over. On the mornings that the chapters show, 
 
 When the keeper is away, the line waits. The sitter carries the book to the day, and nobody else initials the line. A line cannot wait to be written, but it can wait for its initials. In the middle of the autumn of 2836 UCSD the keeper was a night away. Conall's line stood as he left it at first light until she read it at lamp-lighting, on the evening she came home ([The Ruled Page (S18E04C01)](/star-rangers/seasons/s18/e04/s18e04c01/)).
 
-By the keeper's account the book has the one column: who sat, the hours, and what was seen. The rest is not in the book. The handover words are not in it, and it has never said what the place is.
+By the keeper's account the book has the one column: who sat, the hours, and what was seen. The rest is not in the book. The handover words are not in it. In 2836 UCSD the keeper said that the book has never said what the place is.
 
 ## The Table
 
@@ -132,7 +132,7 @@ The keeper also put one thing to the table as the house's, since the leaf is the
 
 The longest night was the hundred and eighty-first of the count, and its last. Before lamp-lighting the keeper asked the analyst what the count had found, and was told. Then she said it to Ailbhe, with the year of the register and the twelve years in it. The Survey does not say that the place is gone or that it is there, she said, and the house cannot tell either. The leaf says in its first line what the place is, she said, and she could not tell Ailbhe that it was so, or that it was not. She called the first part what is known and the leaf what is held, and read the leaf whole and unaltered ([Go and Sit Down (S18E07C01)](/star-rangers/seasons/s18/e07/s18e07c01/)).
 
-The analyst stood at the shelf by the door while the leaf was read. When the keeper had gone she took the second chair. The four first vigils before this one were sat with nobody else in the room.
+The analyst stood at the shelf by the door while the leaf was read. When the keeper had gone she took the second chair. The four first vigils that Máire Aireach granted before this one were sat with nobody else in the room.
 
 Ailbhe sat from lamp-lighting. At the middle of the night she wrote the hour, and that nothing was seen and the lamp was steady. At first light her line recorded nothing seen, and frost on the lowest pane of the window from after the middle of the night. The keeper read it, looked up at the pane, and initialled it. It was the last line that its leaf of the thirty-eighth volume would hold. The day's first work was Ailbhe's that morning, and the keeper gave the book to her at the bindery with the words of every morning.
 
@@ -158,7 +158,7 @@ A packet came back late in the autumn. It held one leaf: the hermitage's standin
 
 Which world the house is on. How old the house is, who began it, and when the vigil began. How long a volume of the book lasts. The name of the keeper before Máire Aireach, and how a keeper comes to the keeping. The names of twelve of the seventeen and the trades of eleven, and who plays the flute. What the other roofs cover, and where the house sleeps. How a person comes to the house, beyond the binder's one line to Ailbhe: *Come for a month and see.* How the house stands to the Fellowship's other chapters. What its people call one another besides their given names. How long its year is. Where it keeps what it keeps on paper, apart from the book.
 
-Of the place: its address as the register gives it, the grade at which it was entered, and the figure of the floor. What the readings were in any year before the twelve. What, if anything, the thirty-seven earlier volumes record as seen. Whether the place or the reading of it has changed. What the place is.
+Of the place: its address as the register gives it, the name of the grade at which it was entered, and the figure of the floor. What the readings were in any year before the twelve. What, if anything, the thirty-seven earlier volumes record as seen. Whether the place or the reading of it has changed. What the place is.
 
 Of the count: why the analyst set its last night as she did, and what becomes of the mast.
 
