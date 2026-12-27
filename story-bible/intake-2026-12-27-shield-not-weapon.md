@@ -23,3 +23,11 @@ Dermot, verbatim (`origin: his`):
 **Open for him:** whether a shield may also *hold people back* or shut a way, or only stand between. The defence ruling's *contains* allows it to a defence system; his word here is *stand in the way*.
 
 **Not on a page yet.** The natural home is one or two sentences on `src/lore/ai-safety-kernel.md`, under *Obedience Is Narrow. Protection Is Not.*
+
+## A more peaceful society
+
+Dermot, verbatim, the same day (`origin: his`):
+
+> *"So the influence of AI safety systems actually makes society more peaceful in general"*
+
+**Filed as an extension: one influence among several.** Machines that cannot be made into weapons, and that step between people, take away one of the ways a quarrel grows. **Reading, his to amend:** the peace is not theirs alone. The record also has survival needs met, war refused as a default, and what the Coherence Wars taught. No page says that the machines keep people peaceful, or watch them to do it, since that would make the present a managed one. It belongs beside his Vikings and Danes, and Britain and France (`intake-2026-12-27-tools-chosen.md`), where a people changes by its own doing.
