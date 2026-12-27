@@ -21,3 +21,9 @@ Three things Dermot said while the Season 24 portraits were being filed. All are
 > *"A codex entry on why people do not always use the most automated available tools in all situations"*
 
 **Status: to be proposed to him before anything is drafted.** It is Fable's to draft.
+
+## Vikings and Danes
+
+> *"Consider the difference between ancient Vikings and modern Danes as an example of how society becomes more mature, civilized and peaceful over centuries"*
+
+**Filed as an example to work from, not as canon.** It answers a different question from the entry on tools: how a people changes over centuries without becoming another people. **Two cautions for a drafter** (Opus's, not his): most people of the Viking age were farmers and traders, and *Viking* names the raiding, not a nation; and the change came through law, institutions, trade and faith, with setbacks, so no page draws it as a smooth climb. Nobody living is ranked by it.
