@@ -1581,7 +1581,12 @@ from it. `beatrix-kilbride.jpg` stays as filed, with no ship in frame.
 
 ### M. A Callisto survey craft (the *Made Fast*, Jupiter's Trojans, 2829 to 2830 UCSD)
 
-**HELD, not ruled.** Added 27 December 2026 for Season 25
+**RULED 27 December 2026**, verbatim *"All as recommended"*: the name, the
+106-day leg and the second board working the arm are all (a)
+(`origin: accepted`). The other designed points stay *chosen, not ruled*.
+Where a line below says a choice is not ruled, it is as first written.
+
+As first written: **HELD, not ruled.** Added 27 December 2026 for Season 25
 (`young-star-rangers-second-season-treatment.md`, *Owed before Episode 1*,
 design 1), on Dermot's word of that day, verbatim *"Start the designs"*.
 The design is Fable's (Fable 5.2). Every designed point is

@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## Season 25: the seven designs owed before S25E00C02 — `design-2026-12-27-season-25-seven-designs.md`, 27 December 2026 — DESIGNED by Fable on his *"Start the designs"*; HELD, not ruled; eight choices are his
+## Season 25: the seven designs owed before S25E00C02 — `design-2026-12-27-season-25-seven-designs.md`, 27 December 2026 — DESIGNED by Fable on his *"Start the designs"*; RULED 27 December 2026, *"All as recommended"*, (a) on all eight
+
+**RULED 27 December 2026: all eight choices (a), as recommended** (`origin: accepted`), verbatim *"All as recommended"*. He was shown each choice in chat with its options and the main cost of (a), the cover line and the four lines of the letter in full, and a short list of what else the designs settle. Nothing is owed by him before S25E00C02 is drafted.
 
 Asked for on 27 December 2026, verbatim (`origin: his`): *"Start the designs"*. The file holds the seven designs that `young-star-rangers-second-season-treatment.md` lists as owed before S25E00C02 is drafted: the craft and its second board (with sheet M of `starship-design.md`, also held); the commander, the other rigger and the medic, with Jaro Mekk's rank and manner and Siraen Thol's rank; the school's cover line and its packet; Ruairi Reyne's years from 2827 to 2829 and how he knew Kathir Ilango in 2825; Brígh Tennant's years from 2826 to 2829 and the swarm; the check line's counter and its fault; and the four lines above the reading in Kathir's letter. Story bible only: no chapter, no page under `src/` or `lib/` and no image prompt. Each choice is `origin: recommendation`, and (a) is recommended in each. The rest is `origin: extension`, and every new name, rank, date and figure is chosen, not ruled. None of the season's six ruled choices is reopened. **Opus recomputed the main figures the same day, and they agree.** Basis and cost for each option are in the file.
 
@@ -256,7 +258,7 @@ Asked for on 27 December 2026, verbatim (`origin: his`): *"Start the designs"*. 
 7. **Whether the commander has read the school's line:** (a) she has not: she knows from the manifest that a sealed sleeve from the college is in the pilot's keeping, and has not asked to see it; (b) she has, and is a third who keeps it; (c) Mekk shows it to her in Episode 6.
 8. **Whether the Cadet's board works the arm during an outing:** (a) yes, on the rigger's word and under Mekk's eye; (b) no, Mekk works it and the second board shows the counts; (c) the riggers work it from outside.
 
-**Flagged in the file:** the treatment's 106 days were reached by dividing the distance by a steady speed, and by the method of the Knarr hauler's sheet they need a hull hotter than any other in the record (choice 2); no hull can carry the water for both legs at 106 days (one just could at 122), so a water store in each swarm is added; the Medical Corps has no shell or tab colour on file; *Sol* is also the record's word for the Sun. **Owed:** his ruling on the eight; then the draft of S25E00C02, which is Fable's.
+**Flagged in the file:** the treatment's 106 days were reached by dividing the distance by a steady speed, and by the method of the Knarr hauler's sheet they need a hull hotter than any other in the record (choice 2); no hull can carry the water for both legs at 106 days (one just could at 122), so a water store in each swarm is added; the Medical Corps has no shell or tab colour on file; *Sol* is also the record's word for the Sun. **Owed:** the draft of S25E00C02, which is Fable's.
 
 ## The next season: *Somebody to Come To* (proposed Season 25, *Young Star Rangers*) — `young-star-rangers-second-season-treatment.md`, 27 December 2026 — TREATED by Fable under his direction of 15 December 2026; RULED 27 December 2026, all six (a), *"All as recommended"*; the crewmate RULED the same day, *"Use Siraen Thol"*
 
