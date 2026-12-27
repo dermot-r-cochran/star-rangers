@@ -9210,3 +9210,39 @@ The slab taken out (one take):
 
 > Edit this photograph. Keep the ledge, the cliffs, the rain, the light, the camera, the building, its broad round feet, its door, its steps and the person in the dark blue rain shell exactly as they are. 
 > Change only one thing: remove the flat slab that leans against the building at its right-hand corner behind the person; there is nothing there now but the wall and the open air. It stays a real photograph with grain.
+
+## 27 December 2026 — Season 24, Episode 1, *The Stair Door* (Opus) — PICKED
+
+Dermot, 27 December 2026, verbatim *"Publish it"*; it is filed as `src/images/chapters/s24e01c01.jpg` (1600 px, finish strength 1, tagged `generated`). Scene, verdicts and alt: `images.md`, section 158. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Eight takes in all; two steps and a script made this one.
+
+**1. The scene,** from words alone (run 1, take 2 of 4 takes):
+
+> Documentary photograph taken inside the world by a far-future camera held by someone standing in the room at eye height, available light, 16:9, never posed. Late morning in early autumn, a kitchen on the second floor of an old house in Venice, on a canal. The room is empty of people for a moment.
+>
+> The subject is one door. In the corner of the far room a plain, narrow, old painted wooden door has just come open by itself into the room. It is a little more than half open and still moving slowly. Behind it, in the doorway, the bottom four or five worn wooden treads of a steep enclosed stair go up into soft shadow. The door hangs on two plain iron pins, one high and one low, on the side nearest the corner, so that when it is fully open it will lie against the side wall. That side wall is bare plaster.
+>
+> On the floor, which is old polished terrazzo of small grey, cream and rust-coloured stone chips, one pale curved line is scoured into the surface: a clean quarter of a circle, centred exactly on the hinge side of the doorway, its radius exactly the width of the door. The free lower corner of the door stands exactly over that line, and the line runs on ahead of it to the side wall and back behind it to the door frame. There is only one such mark.
+>
+> The door has been mended three times, long ago and well: a long narrow strip of paler, unpainted wood let into its free edge, and a newer plain wooden rail along its foot. A simple lever handle.
+>
+> Nothing in the room is quite square. The door frame, the walls and the ceiling beams each lean by a very little, their own way, as they always have, and everything is clean, sound and well kept. The walls are warm off-white lime plaster. The ceiling is low, with old dark beams, and across it and the top of the wall moves a net of bright rippled light, thrown up off the canal water through a tall window out of frame at the left.
+>
+> In the near foreground at the lower left, slightly soft, is the corner of a well-used wooden table with four small plain coffee cups, half drunk, set down unevenly by four different people, and a chair pushed back from it at an angle, as if someone has just turned round to look.
+>
+> Against the wall beyond the table, quite still, stands one small working robot, knee high: a low, rounded, well-made body of warm matte grey-brown composite on four short sturdy legs, with two plain folded padded arms for holding and carrying. It has no face, no eyes, no head, no screen and no light on it. It is an ordinary good tool, and it is not what the picture is about.
+>
+> What the picture is about: a door that has been mended, opening by itself. Quiet, domestic, exact, a little funny; never eerie, never a ghost story. Fresh morning light, natural colour, deep focus, real lens rendering, fine grain, small imperfections.
+>
+> No people, no hands, no reflections of people. No lamp, no light fitting, no switch, no socket, no radiator, no pipes, no cooker, no refrigerator, no tap, no tiles, no pictures, no clock, no calendar, no books, no papers, no lettering, no numbers. No cobwebs, dirt, peeling paint or cracks. Not a holiday apartment, not an antique shop, not a museum. Never a render, a painting or an illustration.
+
+**2. The robot redrawn and the floor cleared** (run 2, take 2 of 4 takes), on step 1:
+
+> Edit this photograph. Keep the room, the walls, the beams, the door, the doorway, the stair, the table, the four cups, the chair, the light, the colour, the grain, the camera and the framing exactly as they are. Change only two things.
+>
+> One: the thin pale curved line on the floor is gone. The terrazzo there is simply the same old polished floor of small stone chips, with the same soft reflections, with no line or mark on it anywhere.
+>
+> Two: the small working robot against the wall is redesigned, in the same place and at the same size or a little smaller, standing on the floor with a soft contact shadow. It is a beautifully made tool and not a toy or a creature. One low, long, plain rounded body like a smooth river stone, wider than it is tall, in matte dark grey-brown composite with a band of real oiled walnut let in along its top edge. It stands on four short, straight, sturdy legs set well apart at its corners, each with a flat rubbed foot. Its two flat lifting arms are folded away flush along its front, so that they read as two padded bars lying in shallow recesses. No shoulders, no hanging arms, no hands, no head, no face, no eyes, no mouth line, no lid, no screen, no light, no lettering. Not a barrel, not a figure, not a stool, not a suitcase, not a vacuum cleaner.
+>
+> It stays a real photograph with a real lens and grain.
+
+**3. The worn quarter-circle,** drawn by a short script in the floor's perspective: centre at the hinge foot, radius the door's width, the stone chips dulled and paled along it.
