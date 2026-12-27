@@ -140,6 +140,22 @@ The working words (*cell*, *wall*, *tiling*, *retiling*, *the facing side*, *a f
 
 **Counted, 15 December 2026** (`origin: accepted`): they are one of five new peoples known to the Community (`intake-2026-12-15-regions-and-peoples-by-4275.md`). Ruling 3, the undated arrival, stands: he confirmed it the same day, verbatim *"Keep it open"*.
 
+## A threat, or friends in the making (27 December 2026, `origin: his`)
+
+> *"In the Fifth Millennium the Community needs to evaluate if the Tesselate energy beings are a threat or new friends in the making, much like the Cerebraun were once suspicious of Humans"*
+
+**What it adds.** The question the arrival puts, and who has to answer it: the four polities of the Community. It fits the rulings above. The meeting stays peaceable on both sides; the doubt is real and is settled by finding out.
+
+**The parallel is on the page already.** The Cerebraun account files humans as *"the descendants of predators: violent, warlike, vicious and savage"*, whose *"moderation came late and came slowly"* (`src/lore/cerebraun.md`, *What the Cerebraun Make of Humans*). In the Fifth Millennium humans hold the seat the Cerebraun held then, and the Cerebraun sit in the same Community beside them.
+
+**Readings, his to amend** (`origin: extension`):
+
+- The Cerebraun are the ones who know what it is to have been the doubters, and humans to have been the doubted. Neither people says so as a lesson.
+- The Tessellate may be making the same evaluation of the Community.
+- Friendship is *in the making*: the season would end on trust begun, and not completed.
+
+**Left open, as he left it:** the date (*"Keep it open"*, 15 December 2026), what the Tessellate want, and how the question is answered.
+
 ## Not designed here
 
 The following are left for Fable's design, when a chapter needs them (the first two answered in part by the body ruled 14 December 2026, above):
