@@ -19,3 +19,5 @@ He was also told that neither writer claims people became better by nature, or t
 - England, 1688 to 1689: relatively peaceful in England; a war in Ireland from March 1689 to October 1691, and fighting in Scotland. The vote widened in 1832, 1867, 1884, 1918 and 1928.
 - France: revolution in 1789; a constitutional monarchy from 1791 that ended in 1792; republics, empires and restored kings; the Third Republic from September 1870, settled by the laws of February to July 1875, drafted largely by monarchists.
 - Homicide in Europe fell over centuries, and the early figures are disputed. **The entry gives no number for violence.**
+
+**RULED, 27 December 2026:** the letters are `src/codex/corrections-exchanged.md`. He was shown all six in chat and answered, verbatim: *"Publish it"* (`origin: accepted`).
