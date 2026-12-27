@@ -18030,3 +18030,16 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **Flaws passed, named.** The frames are hidden under their covers, so the loads read as bundles. The door is in a longer side here than in Episode 3's picture (§ 152). The three pieces behind the first show no marks, being out of focus.
 
 **What went wrong, and the lesson.** The room was first drawn from an earlier picture and not from its dimensions, and it came out too short and tall, on thin legs. **Give a built thing the record's own measurements, and ask what holds it down.** Loads drawn on visible frames came back as stretchers on timber poles.
+
+### 158. Chapter illustration — Season 24, Episode 1, *The Stair Door* (written, PICKED and filed 27 December 2026, Opus, desktop)
+
+**Why.** Dermot, 27 December 2026, verbatim: *"Start the picture"*. Shown one frame, with what was guessed and its flaws named, he answered *"Publish it"* (`origin: accepted`). Prompts as run: `image-prompts.md`, 27 December 2026. The workings are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s24e01-stair-door-picture\`.
+
+- **`s24e01c01.jpg`**, at the head of the chapter — *all the way round its quarter-circle until it touched the wall and stayed there.* The household is at the table, out of frame.
+- **From the chapter:** the quarter-circle in the terrazzo, exactly as wide as the door; the strip in the leading edge and the newer foot rail; the stair behind; four cups for four people; light off the canal, on the wall here.
+- **Guessed:** the beams, the table, the door's colour, the doorway in a corner, and the robot's shape. The chapter says only that it is small and takes a weight. **Flavia's robots:** a later picture keeps this one: low, matte grey-brown, a walnut band, four short legs, two lifting arms folded flush, no face.
+- **Nobody is shown,** so the picture does not settle how Flavia, Nives or Orsola looks.
+- **Flaws passed, named.** The door has a keyhole the chapter does not mention. The robot can be read as a bench at a glance. The dresser is out of view.
+- **Alt, as filed:** *In an old kitchen with off-white plaster walls and dark ceiling beams, a narrow pale door stands wide open against the side wall. Behind it, worn wooden stairs go up into shadow. A strip of unmatched wood is let into the door's edge and a newer rail runs along its foot, and a pale quarter-circle, as wide as the door, is worn into the stone-chip floor. Rippled light from water plays on the wall. In front is the corner of a table with four coffee cups. A low, smooth grey-brown machine stands by the wall on four short legs, its two arms folded flush along its side.*
+
+**What went wrong, and the lesson.** Four first takes gave the robot hanging arms and a dome, which read as a toy, and drew the worn mark as a clean painted line wider than the door. Describe a robot by its body and where its arms are stowed, never by *arms* alone. **A mark with an exact size is drawn by script:** the arc was computed in floor perspective from the hinge foot, the door's free corner and the latch post.
