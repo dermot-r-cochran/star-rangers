@@ -1,0 +1,3 @@
+### Added
+
+- **S24E06, *The Street Door*, drafted and held** (`src/seasons/s24/e06/`, `story-bible/intake-2026-12-27-s24e06.md`, `story-bible/open-questions.md`, 2026-12-27, Fable). One chapter in two viewpoints, Nives Ghezzo and Flavia Zennaro: the evening argument at the bench, three evenings on which job is to be Tullio Ravagnan's from the doorstep, Flavia's choice of Orsola's street door, and his yes a day after he is asked. Drafted at his *"Start Episode 6"* (`origin: his`) on the ruled treatment and designs (`origin: accepted`); the prose is `origin: extension`. Four choices are his and open (`origin: recommendation`), listed in the intake. The page does not say what is wrong with the door. No picture.
