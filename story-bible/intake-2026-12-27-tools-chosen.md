@@ -20,7 +20,13 @@ Three things Dermot said while the Season 24 portraits were being filed. All are
 
 > *"A codex entry on why people do not always use the most automated available tools in all situations"*
 
-**Status: to be proposed to him before anything is drafted.** It is Fable's to draft.
+**Proposed to him in chat the same day, with three choices.** He answered, verbatim: *"Yes the Tool Lender could have an almost promotional tone"*. Read as his go-ahead for the recommended three (`origin: accepted`), with the tone added in his words:
+
+1. **The author** is someone who runs a lending store for tools on a habitat, answering a young borrower. Not Tullio Ravagnan, whose letter would raise why he left the platforms.
+2. **Anna's wall is left out.** His *maybe* about the laser is not canon.
+3. **Vikings and Danes, Britain and France** are for a separate entry later.
+
+Fable drafts. He sees it in full before anything is published.
 
 ## Vikings and Danes
 

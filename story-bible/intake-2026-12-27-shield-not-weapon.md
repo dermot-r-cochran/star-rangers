@@ -1,0 +1,25 @@
+# Intake, 27 December 2026: a shield, not a weapon
+
+Dermot, verbatim (`origin: his`):
+
+> *"While AI and robots are relatively quiet they would intervene to stand in the way or a riot or other disturbance by acting as a shield rather than a weapon"*
+
+(*Or a riot* is a slip for *of a riot*.)
+
+**Filed as an extension; it contradicts nothing.** It joins three things already in the record:
+
+- The Kernel's first invariant: no lawful system permits harm *"through inaction where prevention is possible within its authority"* (`src/lore/ai-safety-kernel.md`). Standing aside from a riot would be inaction.
+- The defence ruling of 7 December 2026: short of its two tests, a system *"refuses, redirects, interposes or contains"* (`CLAUDE.md`; `intake-2026-12-07-defence-systems.md`). His word now picks *interposes* as what a robot does in a disturbance.
+- Made minds are quiet and act at once in an emergency (`intake-2026-11-15.md`).
+
+**What it adds:** the ordinary robot, not only a polity's defence system, may put its body between people. It strikes nobody, chases nobody and carries nothing to do it with.
+
+**Readings, his to amend** (`origin: extension`):
+
+- It protects everyone there, on both sides, those causing the trouble included, because the first invariant asks no one's standing.
+- A robot is no person's shield by order: it is not placed in the way as property to be broken, and a made mind's own welfare counts.
+- It stays a singular thing. The present is peaceable, and a riot is close to unheard of, so this licenses no scene of crowds and lines of machines.
+
+**Open for him:** whether a shield may also *hold people back* or shut a way, or only stand between. The defence ruling's *contains* allows it to a defence system; his word here is *stand in the way*.
+
+**Not on a page yet.** The natural home is one or two sentences on `src/lore/ai-safety-kernel.md`, under *Obedience Is Narrow. Protection Is Not.*
