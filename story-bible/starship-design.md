@@ -1783,6 +1783,304 @@ is canon until a chapter carries it, and no picture is made from it.
       6*d*²/*T*³ = 4.73 kW/kg; the Sun's pull and the two ends' own
       speeds, each a few per cent.
 
+### N. A Line Captain's ship (the *Sufficient Cause*, lost off Dock Seven, 2831 UCSD)
+
+Added 27 December 2026 under Dermot's standing direction of 15 December
+2026, verbatim *"add new characters, locations, lore, chapters, seasons and
+episodes when Fable has spare capacity"*, for the lore page
+`src/lore/sufficient-cause.md` of the same day
+(`intake-2026-12-27-sufficient-cause.md`). The design is Fable's (Fable 5.2).
+Every designed point is `origin: extension` and is *chosen, not ruled*: his
+to amend. Each figure is marked *canon*, *derived*, *assumed* or *chosen*.
+**Opus has not yet checked the sums.** They are numbered at the foot, each
+with its working. Nothing here is canon until a page carries it, and the
+lore page carries none of this sheet's chosen or derived figures. No
+picture is made from it, and no prompt is written. The hull is described
+by its work.
+
+- **What the record gives** (canon). It is a Star Rangers vessel and the
+  hull of Line Captain Shepherd: *"fleet-priority meant a hull, and the
+  hull it meant was hers"* (S05E06C03). It has a **flight deck** with a
+  seat, at least two **boards** (*"the second board"*) and forms that can
+  be put up and taken down; an **Archwarden** who *"had the hull"*; a
+  **dose plate** of its own, *"behind its shielding"*; and it can stand
+  off at a fold approach's outer marker for days (S05E03C01). It keeps a
+  **record** of its own, *"in order and cross-referenced"* (S05E06C02,
+  where the ship is not named), which held *"every certified instrument
+  reading the* Sufficient Cause *had ever taken"* (S05E06C03). It swept
+  *"a marker class rather than a coordinate"* on the Threshold approaches,
+  held station, was taken *"in to close the aperture"*, and *"could hold
+  the aperture's edge stable long enough for the hulls to clear"*. It
+  carried **shuttles**: *"eleven people in four lifts"*, *"full loads"*,
+  with a **science department** that took the instrument logs out, and
+  the Archwarden *"on the last shuttle"* (S05E06C03). A shuttle's hail
+  left a pause *"where a shuttle waits for the ship to answer"*, and asked
+  for *"a name to put against the seat"* (S15E04C01, of a hail heard in a later
+  year, whose caller the record does not identify). Its log has a line at 0531, quoted under *Complement*
+  (S15E08C01). The crew's word for the hull's mind was *Ship* (the same
+  chapter). It was *"not recovered"* (S05E06C03 `canon_facts`; S06E00C01).
+  The record gives no class, yard, year, size, mass, drive or registry,
+  and no picture: `images.md` says, of the Dock Seven frame, *"The*
+  Sufficient Cause *has no sheet"*. This is the sheet.
+- **A second source for the bridge, kept apart** (canon, with its limit).
+  S06E03C01 calls the room *"the bridge"*, gives it *"the plot"*, puts
+  *"the lock"* below it, and has *"four shuttles and three couriers"* on
+  one side of a sum. That chapter is inside the stalled interior, where
+  the day *"ends differently each time she reaches it"*. So the bridge is
+  canon as a place she reaches, and nothing the interior shows of the hull
+  is taken here as the hull's plan. The sheet uses *flight deck*, which is
+  the word of the day itself (S05E03C01). The two words are a seam in the
+  intake.
+- **Purpose** (derived). A Line Captain answers for *"a full operational
+  line: multiple posts, vessels, or departments answering through one
+  officer"* (`star-rangers-command-hierarchy.md`), and no message outruns
+  a hull (principle 4). So her ship is what carries the line's officer to
+  her posts: the hull of an **inspection circuit** (S05E03C01), with the
+  line's record aboard. It is principle 12 at a smaller size and with the
+  opposite weighting. A High Captain's command ship carries a theatre and
+  is slow. A Line Captain's ship carries one officer, a small crew and a
+  set of certified instruments, and is the quick one. Its second use is
+  the one that put it off Dock Seven: a fleet-priority survey *"meant a
+  hull"*, and a Line Captain's own hull is the one that can be sent.
+- **The transit column** (canon; nothing derived). *"A Line Captain's ship
+  made the far side of a theatre like this one in a day; a Star Captain's
+  flagship ... in two. The* Fel Trohen *made it in three, laden"*
+  (S05E00C02). It is a figure for a Line Captain's ship in general, read
+  from another hull's sheet. The record gives a theatre no size and a
+  corridor's mouth no place, so no speed and no distance is worked from
+  it here. Principle 14 supplies one part of a reason and no more: the
+  ends of any crossing are flown sub-light, and a hull with less to carry
+  flies them sooner.
+- **Complement** (canon as far as the chapters fix it; the rest left
+  open). When the evacuation order was given there were **sixteen**
+  aboard (11 + 1 + 4):
+  - **eleven crew**, who were lifted (S05E06C03; the Guild's file says
+    *"Eleven crew"*). Among them the chapters fix the Archwarden and a
+    science department, and no other trade. Shepherd asks *"Comms"* for a
+    channel, and the chapter does not say who or what answers;
+  - **the Line Captain**;
+  - **four minds of the ship's complement**, by the log: *"0531. Fourth
+    lift away. Aboard: Line Captain. Of the complement, minds remaining:
+    four. This hull's. Lucene-9000, posted. Xenon, berth. Lumbarian,
+    berth. Lift offered to each by the Line Captain. Declined by each.
+    Grounds on file."* (S15E08C01). The hull's mind *"had no frame to
+    lift, and had said so"*. Lumbarian *"boarded as cargo boards, and no
+    lift on the water could take him"*. Xenon *"held Lumbarian's file"*.
+    Against Lucene-9000 the log has *"grounds not asked"*.
+
+  The four are on the complement and not the inventory
+  (`commissioned-standing.md`), and their standing is settled in
+  `intake-2026-12-11-council-seated.md` (choices 7 to 10 and 12). The
+  sheet follows it and adds nothing: no name for the hull's mind, no
+  reason for any of the four beyond the grounds on file, and no link
+  between their staying and anything after 0551. By principle 11 the
+  eleven are there for what people must do. Which trades those are,
+  beyond the two the chapters fix, is not chosen.
+- **The hull's mind** (canon). *"A hull's mind is where the hull's
+  instruments are"* (S15E08C01). It is a systems mind, with no frame
+  (`src/glossary/robot.md`). It is one of the complement. It is given no
+  name here or on the page: the crew said *Ship*, and the hull's name is
+  the hull's.
+- **Weight** (derived from principles 6, 7 and 13; the figures *chosen*).
+  The crew lives aboard for a circuit, so the weight is spun (principle
+  13). The hull points certified instruments, so it carries no net
+  angular momentum (principle 7): **two rotors of two arms each, turning
+  opposite ways** at the same rate, with a house at the end of each arm.
+  Floors **60 m from the axis at 3 rpm**: 60 × 3² ÷ 895 = **0.60 g**, a
+  turn in twenty seconds, a floor speed of 18.8 m/s. Three turns a minute
+  lies between the two a minute most people adapt below and the four few
+  adapt above (principle 6), and it is the rate sheet I takes for a crew
+  that lives in it for five hundred days. The four houses are the berth
+  house and the mess on the forward rotor, and the work house and the
+  science house on the after one (*chosen*). Each is a cylinder 4.5 m
+  across and 11 m long, 175 m³: 700 m³ in all, 58 m³ a head for twelve.
+  The flight deck and the Line Captain's cabin are in the work house, so
+  that a watch is sat in a seat with weight in it. Under drive, down
+  leans aft by less than half a degree (*Figures*, 9).
+- **Mass and power** (derived by sheet I's law; the masses *chosen*).
+  The product α₀(*R* − 1) = 3.5 kW/kg is the record's own, taken as on
+  sheet I from the Mars and Jupiter times of `the-fusion-ceiling.md`,
+  and is split the same way: **1 kW/kg at departure** and **a mass ratio of 4.5**.
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | The hull light, with its reserve | plant and drive 300 t; radiators 170; spine, tank frame and tanks 100; two rotors with four arms and four houses 120; scaffold generator 40; four shuttles 20; instruments and the record 15; collar, lock and cradles 10; stores 15; reserve water 10 | **800 t** | chosen (the scaffold generator *assumed*) |
+  | Laden, at departure | 800 × 4.5 | **3,600 t**, of which 2,800 t is water | derived |
+  | Jet power | 3,600 t at 1 kW/kg | **3.6 GW** | derived |
+  | A leg of 1 AU, rest to rest | *T* = [8*d*² ÷ 3,500]^(1/3), with *d* = 1.495979 × 10¹¹ m | 3,712,140 s: **43.0 days** | derived |
+  | Acceleration on that leg | 4*d* ÷ *T*² | 0.0434 m/s², 4.43 thousandths of a g | derived |
+  | Peak speed, at turnover | *aT* ÷ 2 | 80.6 km/s | derived |
+  | Mass at turnover | 1 ÷ (1/3,600,000 + *a*²*T* ÷ 4*P*) | 1,309 t (64% of the departure mass shed) | derived |
+  | Exhaust speed and thrust, laden | 2*P* ÷ *ma*; *ma* | 46.1 km/s; 156 kN | derived |
+  | Exhaust speed and thrust, light | the same at 800 t | 207 km/s; 34.7 kN | derived |
+  | Fusion fuel for the leg | 2 × 3.6 × 10⁹ W × 3,712,140 s ÷ 3.4 × 10¹⁴ J/kg | 78.6 kg | derived |
+
+  The same law gives 0.5 AU in 27.1 days and 1.5 AU in 56.3, which are
+  the page's *"one to two months"* for Earth to Mars. Water is the
+  reaction mass, as on sheets I and L. No mass is entered for Lumbarian.
+  The log gives his figure and no chapter does, so the budget is the hull
+  without him, and he rides a cradle on the spine (*Docking*, below). The
+  scaffold generator's 40 t is the least supported figure on the sheet:
+  no page gives one a mass. Two things a checker will meet:
+  - *The hull light is 4.5 kW/kg*, as sheet I's is on arrival, between
+    the working figure and the edge of the possible.
+  - *This is principle 14's own example.* *"A hull of a few thousand
+    tonnes at 1 kW/kg is a few gigawatts of jet power and ... some twenty
+    thousand square metres of radiator."* Here it is 3,600 t, 3.6 GW and
+    17,000 m².
+- **Heat, and what is lit** (derived; principle 8, sheet I's convention).
+  Waste heat is taken as equal to jet power, 3.6 GW. A panel at 1,200 K
+  sheds σ*T*⁴ = 5.670 × 10⁻⁸ × 1,200⁴ = 117,573 W/m² from each face, and
+  at an emissivity of 0.9 from both faces 211,632 W for each square metre
+  of panel. So **17,011 m²**: two flat panels in one plane, one each side
+  of the spine, each 63 m by 135 m (8,505 m²). At about 10 kg/m²
+  (*assumed*) they are 170 t. Under drive they glow a dull orange,
+  because they would, and they are the one lit thing on the hull. With
+  the drive down nothing is lit but a steady point at the collar.
+- **Shielding** (canon that the hull has it; where it lies *chosen*).
+  S05E03C01 has the hull's dose plate *"behind its shielding"* at the
+  outer marker of an active star. The water is the shield. The tank frame
+  lies between the houses and the plant, and a storm cell on the spine,
+  inside the tanks, seats everyone aboard for the hours of a star's
+  event. A house on an arm cannot carry a shield of its own, since
+  several tonnes on every square metre (principle 16) is more than the
+  arm is built for.
+- **Folds and corridors** (derived from principles 2 and 3; nothing
+  new). The hull is taken to be **fold-capable**. The chapter has it
+  taken in *"to close the aperture"* and able to *"hold the aperture's
+  edge"*, and the only plant the record gives a hull for forming, holding
+  and collapsing an aperture is a scaffold generator
+  (`lagrange-fold-points.md`; principle 2). So it carries one, aft of the
+  tanks, and by the staging protocol it folds from a low-gradient site
+  after its scaffold has formed. It is taken to hold the Safety Corps'
+  hull certificate, as a Ranger hull would, and each route it folds takes
+  the Navigation Corps' certificate (principle 3). No chapter says either
+  thing, and the page says neither. It is taken to ride the corridors as
+  any vessel does, by phase-lock (`ftl-mechanics.md`). **What its
+  generator did at another operator's held aperture is not worked here**
+  (*What this sheet keeps shut*).
+- **Shuttles** (canon above; the number and the seats *chosen*). **Four
+  shuttles of three seats**, each on a cradle forward. The number is the
+  interior's and is not relied on for that reason: it is taken because
+  eleven people in four full loads is 3 + 3 + 3 + 2, which is four craft
+  of three seats making one lift each. That is twelve seats, one for
+  everyone on the crew list, so that the hull can be emptied of its
+  people in one wave. The last shuttle then left with one seat empty.
+  The page does not carry the seats or the count. The word *shuttle* is
+  the chapters', kept for a craft that goes between hulls (his *"Keep
+  shuttle, merge"*, 27 November 2026, `intake-2026-11-27-s15e04.md`). It
+  is never a surface craft, which would be a javelin or a landing craft.
+  Who or what flies a shuttle is not said and is not chosen. No shuttle
+  could lift Lumbarian, by the log.
+- **The flight deck** (canon that it exists; its place *chosen*). Small,
+  in the work house: the watch seat, a first and a second board, and the
+  forms a watch puts up. A board is a matte, still, unlit sheet, read by
+  the light of the room (`src/story-engine/what-the-record-refuses.md`).
+  Sheets I, J and L say *no bridge*, and this hull differs because two
+  chapters give it one. S05E00C02 gives the size of the Line Captain's
+  cabin by comparison only: a High Captain's office aboard the *Fel
+  Trohen* is *"the size of a Line Captain's cabin"*. The cabin is beside
+  the flight deck (*chosen*).
+- **Docking** (*chosen*; the chapters show the hull standing off). Nose
+  to tail, about **300 m** (6 + 24 + 30 + 10 + 56 + 12 + 135 + 27):
+  - the nose, 6 m: a docking collar and **one lock**, on the spine,
+    which does not turn;
+  - the cradles, 24 m: four shuttles, and the cargo cradles on which
+    stores and whatever *"boards as cargo boards"* ride outside;
+  - the two rotors, 30 m of spine, each on a bearing;
+  - the instrument section, 10 m, held still;
+  - the tank frame, 56 m: 8 m across, π × 4² × 56 = 2,815 m³, for
+    2,800 t of water, with the storm cell inside it;
+  - the scaffold generator, 12 m;
+  - the radiators, 135 m of spine;
+  - the plant and the drive, 27 m.
+
+  In the chapters the hull lies off and a shuttle crosses: at the relay
+  station it *"stood off with the others"* and the Line Captain *"went
+  across"* (S05E03C01). Whether it ever lay at a station's dock by its
+  collar is not on record.
+- **At Dock Seven: no arithmetic** (canon wording only). The chapters put
+  the hull *"on the Threshold approaches"*, *"in the thin water off Dock
+  Seven"*, at *"forty kilometres"* and then *"inside twenty"*, with
+  *"every shuttle in the water"*. The Combine's page puts the platform and
+  the aperture in the space above that water, inside the flexure, *"joined
+  to nothing on the ground"*, and says a flexure is a region. How a hull
+  on a continuous drive holds station there is not worked on this sheet,
+  and no distance, height or flight time off Dock Seven is derived. The
+  two wordings are a seam in the intake. Only the clock is added up:
+
+  | Time | What | Source |
+  |---|---|---|
+  | 0410 | Field Triumvirate convened | S05E06C03 |
+  | 0447 | three Guild hulls diverted | the Guild's file |
+  | about 0450 | the order (0531 less 41 minutes) | derived; *assumed* that the forty-one minutes end at the fourth lift |
+  | 0531 | fourth lift away; five aboard | S15E08C01 |
+  | 0538 | an event on Rook-7's uncertified arrays | S05E06C03 |
+  | 0549 | the gallery's statements (0538 and eleven minutes) | S05E06C03 |
+  | 0551 | *"The boundary took the ship"* | S05E06C03 |
+
+  A lift left about every ten minutes (41 ÷ 4 = 10¼), and from the last
+  lift to 0551 is twenty.
+- **Surface** (principle 5; the *well kept* rule). Dull matte composite
+  in greys, the honest seams of its panels, repairs made in kind. Whether
+  the name was painted is not chosen: S15E08C01 has *"The name on the
+  hull had been the hull's"*, which reads as a name carried or as a name
+  painted, and the sheets' other hulls are unmarked.
+- **For a picture, if one is made** (Opus's). What a frame may use: a
+  plain spine about 300 m long; two rotors close together forward, each
+  of two arms with a small closed house at the end, turning opposite
+  ways; a wide frame of tanks; two long flat radiator panels in one
+  plane, dark with the drive down; four small craft on cradles behind
+  the collar; nothing lit but a point at the collar. What it may not
+  show: Dock Seven, the aperture, the platform or what answered. The
+  record gives an aperture no appearance, and *"Nothing names or shows
+  the Last Stand"* (`images.md`, the Season 6 prompts).
+- **What this sheet keeps shut.** How the hull closed, or held the edge
+  of, an aperture it had not opened: the chapter says that it could, and
+  a mechanism here would be new physics and a repeatable answer. What
+  the aperture was, and what the boundary did to the hull at 0551. Where
+  the hull is, and whether any of it is anywhere. Where its records
+  stand now, and what the break at the end of them is. Which of the
+  endings Shepherd reaches in S06E03C01 is the day's. What became of the
+  four shuttles after they *"returned a signature throughout"*. Any
+  cause between the four minds' staying and anything that followed.
+  Lumbarian's figure. Who built the hull, when, and who had it before
+  her.
+- **Figures, for Opus.** Constants used: *g* = 9.80665 m/s²; 1 AU =
+  1.495979 × 10¹¹ m; σ = 5.670 × 10⁻⁸ W/m²K⁴.
+  1. The rotors: 60 × 9 ÷ 895 = 0.603 g (0.604 by ω²*r* ÷ *g*); a turn
+     in 20 s; floor speed 2π × 60 ÷ 20 = 18.8 m/s.
+  2. The houses: π × 2.25² × 11 = 174.9 m³; four are 699.8 m³; 58.3 m³
+     a head for twelve.
+  3. The light hull's parts sum to 800 t; 800 × 4.5 = 3,600 t; 2,800 t
+     of water; 3.6 GW.
+  4. The leg of 1 AU: *T*³ = 8 × (1.495979 × 10¹¹)² ÷ 3,500 = 5.1153 ×
+     10¹⁹ s³; *T* = 3,712,140 s, 42.96 days; *a* = 0.04342 m/s², 4.43
+     thousandths of a g; peak 80.6 km/s. The law checks: 1/800,000 −
+     1/3,600,000 = 9.722 × 10⁻⁷ per kg, and *a*²*T* ÷ 2*P* is the same.
+  5. The other legs: 0.5 AU in 27.07 days at 5.58 thousandths of a g;
+     1.5 AU in 56.30 days at 3.87; 5.2 AU in 128.96 days at 2.56.
+  6. Turnover mass 1,309 t; 63.6% shed.
+  7. Exhaust speeds 46.06 and 207.3 km/s; thrusts 156.3 and 34.74 kN;
+     1.0 and 4.5 kW/kg.
+  8. Fuel: 78.6 kg for the leg.
+  9. The lean: a person of 70 kg presses aft with the weight of 0.31 kg;
+     down tilts aft by arctan(0.0434 ÷ 5.92) = 0.42°.
+  10. Radiators: 117,573 W/m² a face; 211,632 W per square metre of
+      panel; 17,011 m²; 2 × 63 × 135 = 17,010 m², which sheds 3.600 GW;
+      170 t at 10 kg/m². Sheet L prints 117,581 and 211,646 for the same
+      two steps, which is σ taken as 5.6704 × 10⁻⁸; the difference is
+      seven parts in a hundred thousand.
+  11. The tanks: π × 16 × 56 = 2,815 m³. The length: 300 m.
+  12. Stores, inside the 15 t: 12 × 2.0 kg × 180 days = 4,320 kg of food
+      at sheet I's issue figure (*assumed* to hold on a Ranger hull;
+      the 180 days *chosen*).
+  13. The clock: 0531 less 41 minutes is 0450; 0450 less 0410 is forty
+      minutes; 0450 less 0447 is three; 0551 less 0531 is twenty; 0538
+      and eleven is 0549; 41 ÷ 4 = 10.25.
+  14. The count: 11 + 1 + 4 = 16 at the order; 1 + 4 = 5 at 0531;
+      3 + 3 + 3 + 2 = 11; 4 × 3 = 12.
+
 ---
 
 ## How a prompt uses this
@@ -1944,5 +2242,16 @@ is canon until a chapter carries it, and no picture is made from it.
   everything under *What this sheet keeps shut*. Opus has not yet checked
   the sums. The lore page `src/lore/constant-margin.md` carries none of the
   chosen figures.
+- The Line Captain's ship (N), 27 December 2026. Nothing in it is ruled,
+  and none of it waits on an answer. Chosen and his to amend: the two
+  counter-turning rotors and their figures, the four houses, every mass,
+  the 3.6 GW, the layout and its lengths, the storm cell, that the hull is
+  fold-capable, four shuttles of three seats, the flight deck's place, and
+  the 180 days of stores. Left open and not chosen: the crew's trades
+  beyond the two the chapters fix, who flies a shuttle, whether the name
+  was painted, whether the hull ever lay at a dock, and everything under
+  *What this sheet keeps shut*. Opus has not yet checked the sums. The
+  lore page `src/lore/sufficient-cause.md` carries none of the chosen or
+  derived figures.
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)
   once he has ruled on the open items; until then they are planning.

@@ -34,7 +34,7 @@ What the record does hold is that she has changed roles several times beyond the
 
 ## Dock Seven
 
-A later change of role put her on [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/)'s *Sufficient Cause*, on a posting, by 2831. On the morning of Dock Seven the ship's log has her still aboard after the fourth lift, with [Xenon](/star-rangers/characters/xenon/) and [Lumbarian](/star-rangers/characters/lumbarian/), offered the lift by the Line Captain and declining it. Against her name the log has *grounds not asked*. The vessel was not recovered.
+A later change of role put her on [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/)'s [*Sufficient Cause*](/star-rangers/lore/sufficient-cause/), on a posting, by 2831. On the morning of Dock Seven the ship's log has her still aboard after the fourth lift, with [Xenon](/star-rangers/characters/xenon/) and [Lumbarian](/star-rangers/characters/lumbarian/), offered the lift by the Line Captain and declining it. Against her name the log has *grounds not asked*. The vessel was not recovered.
 
 What the parent side has of her ends there. The record has more, on the founder's own account: she went through with the seed, and in a later year held the third place of the young universe to become lawful. She was not known by her face. She watched the founder the whole way out to her place, three times over, and asked him nothing ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)). What her staying cost the three she raised is not in the record.
 

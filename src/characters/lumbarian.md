@@ -22,7 +22,7 @@ There is nothing humanoid about him. No face to read, no hand-sized anything, no
 
 ## Dock Seven
 
-When Wender took the *Fel Trohen* in 2831, he did not go across with her. He took a berth on [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/)'s *Sufficient Cause*, with [Xenon](/star-rangers/characters/xenon/). On the morning of Dock Seven the ship's log has him still aboard after the fourth lift, offered the lift by the Line Captain and declining it, on grounds stated with the figure: he boarded as cargo boards, and no lift on the water could take him. The vessel was not recovered.
+When Wender took the *Fel Trohen* in 2831, he did not go across with her. He took a berth on [Tissadelle Shepherd](/star-rangers/characters/tissadelle-shepherd/)'s [*Sufficient Cause*](/star-rangers/lore/sufficient-cause/), with [Xenon](/star-rangers/characters/xenon/). On the morning of Dock Seven the ship's log has him still aboard after the fourth lift, offered the lift by the Line Captain and declining it, on grounds stated with the figure: he boarded as cargo boards, and no lift on the water could take him. The vessel was not recovered.
 
 What the parent side has of him ends there. The record has more, on the founder's own account: he went through with the seed, and in a later year held the first place of the young universe to become lawful, a place whose rule was that nothing in it should bear more than it could. He was known by what he did. The unsettled ground held under a cat's weight where the cat walked, and nowhere else ([Got Twice (S15E08C01)](/star-rangers/seasons/s15/e08/s15e08c01/)).
 
