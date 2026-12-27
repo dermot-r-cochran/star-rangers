@@ -1,0 +1,3 @@
+### Added
+
+- **A treatment for a proposed Season 25, a second season of *Young Star Rangers*** (`story-bible/young-star-rangers-second-season-treatment.md`, `story-bible/open-questions.md`, 2026-12-27, Fable). Drafted under Dermot's standing direction of 15 December 2026 (`origin: his`); he did not ask for it by name. It weighs four premises and recommends one, working title *Somebody to Come To*: the approved scene *Ready to Be Told* as an Episode 0 story, and Cadet Ruairi Reyne's voyage on a Callisto survey craft as the season. Six numbered choices are open for him (`origin: recommendation`); everything else is `origin: extension`. Story bible only: nothing under `src/` or `lib/` changes, the scene is untouched, and no chapter is drafted before he rules.

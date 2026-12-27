@@ -243,6 +243,19 @@ reading*.
 
 ---
 
+## The next season: *Somebody to Come To* (proposed Season 25, *Young Star Rangers*) — `young-star-rangers-second-season-treatment.md`, 27 December 2026 — TREATED by Fable under his direction of 15 December 2026; six choices OPEN, his; nothing drafted
+
+Drafted under his standing direction of 15 December 2026, verbatim (`origin: his`): *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"*. No word of his asked for this treatment by name, and what follows Season 24 is his to decide (`venice-season-treatment.md`, choice 13 (a)). It weighs four premises and recommends one: a second season of *Young Star Rangers*, 13 October 2829 to the early summer of 2830. The approved scene *Ready to Be Told* is the first story of its Episode 0, unchanged. The season proper is Ruairi Reyne's, still a Cadet in his fifth year, at the second board of a Callisto survey craft that Brígh Tennant rigs for. The school has sent a sitting with him and asked that it not be offered. The climax is his asking. Nothing under `src/` changes, the approved scene is not touched, `lib/storyline-threads.js` is not edited, and no chapter is drafted before he rules. **No figure has been checked by Opus.** Each choice is `origin: recommendation`, and (a) is recommended in each.
+
+1. **The premise:** (a) *Somebody to Come To*, the season above; (b) the cycle told whole on Thavren, with the scene as finale; (c) Stand One, Edda Fernhaugh and the dieback, on a new thread; (d) a second season of *The Fifth Millennium*, at the Relay's home end.
+2. **Where *Ready to Be Told* sits, and whether Kathir Ilango is heard from again:** (a) S25E00C01, and one letter from him in Episode 6; (b) S25E00C01 and no letter; (c) an episode by itself in mid-season; (d) held again.
+3. **Whose first posting:** (a) Ruairi Reyne, still a Cadet on the piloting track, under Jaro Mekk; (b) Reyne on the engineering track already, as Tennant's Deputy rigger; (c) a new Deputy.
+4. **Tennant's late watch:** (a) in the season as its second line, with the crewmate seen from outside and **named by him before E00C02 is drafted** (name, pronoun, kind and work); (b) Tennant as a rigger only; (c) the late watch as the first line.
+5. **What he asks for, and what the page shows:** (a) the sitting, held aboard, with the call shown and the finding never given, and then the copper tab, asked for before any finding exists; (b) the sitting only; (c) the copper tab only; (d) the sitting on return, unshown.
+6. **Number, title, span and what follows:** (a) Season 25, *Somebody to Come To*, Episode 0 with two stories and seven episodes, ten chapters, the young-adult rung, with what follows decided after he has read it; (b) the same, titled *At the Criterion*; (c) hold the number until E00C02 is approved.
+
+**Not offered:** a second season of *The Quiet Houses* and Maeve's watch of 2841, both of which he holds. **Chosen, not ruled:** the season title, ten working titles, every date after 13 October 2829, and *he* for Jaro Mekk, a name taken from the accepted pool in `ideas.md`. **Flagged in the treatment:** a sitting held away from the school's bay extends Reyne's page; the letter puts a ceiling of about seven months on mail from Thavren, whose distance no page holds; the intake for Reyne's page recommended a change of track sooner than this season makes it. **Owed:** his ruling, with the crewmate's name; seven designs (Fable) and five checks (Opus) before E00C02 is drafted.
+
 ## Weekly flaw read, S15–S18 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 27 December 2026* — four choices and one page extension OPEN, his
 
 Four Opus readers read every chapter of S15 to S18 on 27 December 2026, and Opus checked each finding against the text. The single repairs are applied (see the record). The four below have more than one shape, or touch something ruled or load-bearing, so nothing is applied.
