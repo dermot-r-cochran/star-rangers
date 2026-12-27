@@ -65,4 +65,10 @@ Dermot, verbatim (`origin: his`):
 - *queues for grief counselling* becomes *queues for news of the missing*.
 - *Iona wrote referral after referral, knowing the counsellors on this rotation were already past capacity and would be for months.* becomes *Iona went from cot to cot asking who would sit with whom, knowing that the people best at it were worn out already and would be for months.*
 
-**RULED, 27 December 2026:** he was shown the whole page and both Season 1 lines, and answered *"Publish both"*. Whether a companion robot may be declined stays open.
+**RULED, 27 December 2026:** he was shown the whole page and both Season 1 lines, and answered *"Publish both"*. Whether a companion robot may be declined was left open, and is ruled below.
+
+## RULED: declining a companion robot (27 December 2026, `origin: his`)
+
+> *"They can decline unless they would endanger themselves. Robots only hold back in a way that would not cause harm."*
+
+The first sentence settles it: a person may decline, unless declining would put them in danger. **Reading, his to amend:** this explains Albercombe. He *"ate standing up and slept in his coat"*, and the welfare programme judged that a danger to him, so his requests for Jeeves's removal were not granted. No page says so yet. The danger is the person's own, and is not a matter of tidiness or convenience.

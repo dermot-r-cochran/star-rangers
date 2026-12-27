@@ -20,7 +20,7 @@ Dermot, verbatim (`origin: his`):
 - A robot is no person's shield by order: it is not placed in the way as property to be broken, and a made mind's own welfare counts.
 - It stays a singular thing. The present is peaceable, and a riot is close to unheard of, so this licenses no scene of crowds and lines of machines.
 
-**Open for him:** whether a shield may also *hold people back* or shut a way, or only stand between. The defence ruling's *contains* allows it to a defence system; his word here is *stand in the way*.
+**Ruled below.** The question was whether a shield may also *hold people back* or shut a way, or only stand between. The defence ruling's *contains* allows it to a defence system; his word here is *stand in the way*.
 
 **Not on a page yet.** The natural home is one or two sentences on `src/lore/ai-safety-kernel.md`, under *Obedience Is Narrow. Protection Is Not.*
 
@@ -55,3 +55,9 @@ Dermot, verbatim, the same day (`origin: his`):
 > *"Pragmatic idealism without naive utopia or cynical dystopia"*
 
 **Filed as his summary of the setting's outlook,** and of the remarks above. It is a test for a draft: does the page show people making something good work, with its limits and costs in view? It is not a phrase for any character or page of the record to say.
+
+## RULED: holding back (27 December 2026, `origin: his`)
+
+> *"They can decline unless they would endanger themselves. Robots only hold back in a way that would not cause harm."*
+
+The second sentence settles it: a robot may hold people back, and only in a way that does no harm. **Reading, his to amend:** where it cannot hold without hurting, it lets go and goes on standing between. This is the ordinary robot. A polity's defence system stays under the ruling of 7 December 2026.
