@@ -243,6 +243,19 @@ reading*.
 
 ---
 
+## The service that sends the long voyages, and a name for the second cycle — `design-2026-12-26-second-cycle-service.md`, 26 December 2026 — DESIGNED by Fable; RULED 27 December 2026, *"All as recommended"*, (a) on all six
+
+His words, relayed by the coordinating session (`origin: his`): the second cycle is to be named after *"A new institution, organization or service founded during the Fifth Millennium"*; then *"Yes, add it"* to a new service that sends the long voyages (`origin: accepted`). The design is `origin: extension`, and each choice is `origin: recommendation`. **RULED 27 December 2026: all six (a)** (`origin: accepted`), verbatim *"All as recommended"*: the service is *the Relay* and the second cycle is *the Relay Cycle*. Story bible only: nothing under `src/` or `lib/` changes, and nothing is canon until a chapter shows it. The published Season 22 chapters put the party in the Corps's uniform under the Rangers' charter and call the vessel the party's. They give nobody the building, fitting and fuelling of that vessel, the relay, its lamp or the works; the service is built in that space. Basis and cost for each option are in the file. (a) is ruled in each:
+
+1. **Whose the people aboard are:** (a) the service is the home end, and the party stays the Corps's, as published; (b) everyone aboard belongs to both; (c) the service is a corps of the Star Rangers.
+2. **The name, and the cycle's:** (a) *the Relay*, so *the Relay Cycle*; (b) *the Outbound*; (c) *the Sending*, so *the Sender Cycle*; (d) *the Lamp Service*, *the Long Watch*, *the Voyage Service*, or a name of his.
+3. **When it was founded, and why:** (a) 4130 UCSD, for no event, the year the people first given the treatment passed the old human span; (b) 4096, the earliest year that reasoning allows; (c) either year, after one unanswered lamp; (d) before the first voyage, by foresight; (e) another year of his before about 4150.
+4. **Who it answers to:** (a) the people it sent, when they are home; (b) the Oversight Council; (c) an organ of the Community.
+5. **What it owes a people a voyage meets:** (a) three plain things and no rule; (b) a standing rule of its own; (c) unsaid.
+6. **A person born out:** (a) on the book from birth and owed all that a signer is; (b) births out are against the articles; (c) unsaid.
+
+Checked by Opus before he ruled: the quotations and the plain arithmetic (the file, *Opus's check*).
+
 ## Narcotics, medicine and the old vices — `intake-2026-12-26-medicine-and-vices.md`, 26 December 2026 — RECORDED from his words; the page paragraph APPROVED, *"Record and publish"*
 
 His, verbatim: *"Narcotics did not survive the 23rd century and medicine transformed around that time"*; *"Yes, 23rd century CE"*; *"Most vices became impossible or less available or less of a temptation"*; *"or simply not meeting any plausible need"*; *"Lying becomes much harder in the digital age; except as social niceness"*. The century is 2201 to 2300 CE (2401 to 2500 UCSD). Nine readings are `origin: recommendation`. One paragraph is on *Enough, and Nothing Wasted* (`origin: accepted`). Nothing is open.
