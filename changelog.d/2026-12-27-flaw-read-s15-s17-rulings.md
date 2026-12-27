@@ -1,0 +1,3 @@
+### Changed
+
+- **Three small repairs from the weekly flaw read of Seasons 15 to 18** (`src/seasons/s15/e06/s15e06c01.md`, `src/seasons/s17/e01/s17e01c01.md`, `src/seasons/s17/e07/s17e07c02.md`, 2026-12-27). In *None Further*, Toval stood one of Syra's turns on the day of the closure, so the turns on the Dock Seven line now fall in order. In *Because the Bed Was Free*, the unit knows the pillar by what it controls, and no longer quotes words said before it had power. In *Declared Mass*, the Commander asks to see the slip, not the box, so the engineer's later line that nobody had asked to see the rest holds. Ruled by Dermot, *"All as recommended"*.

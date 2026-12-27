@@ -243,9 +243,11 @@ reading*.
 
 ---
 
-## Weekly flaw read, S15–S18 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 27 December 2026* — four choices and one page extension OPEN, his
+## Weekly flaw read, S15–S18 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 27 December 2026* — RULED 27 December 2026, *"All as recommended"*, (a) on all five
 
-Four Opus readers read every chapter of S15 to S18 on 27 December 2026, and Opus checked each finding against the text. The single repairs are applied (see the record). The four below have more than one shape, or touch something ruled or load-bearing, so nothing is applied.
+Four Opus readers read every chapter of S15 to S18 on 27 December 2026, and Opus checked each finding against the text. The single repairs are applied (see the record). The four below have more than one shape, or touch something ruled or load-bearing, so nothing was applied before his ruling.
+
+**RULED by Dermot, 27 December 2026: *"All as recommended"*, (a) on all five** (`origin: accepted`). 1 to 3 are applied in the chapters; 4 stands as it was; 5 merged as #3146.
 
 1. **Whose turn it is on the day after the closure (S15E06C01).** The Dock Seven line is read *"turn about, your hand and mine"* (`s07e04c01.md:120`). Syra writes it at 2200 on the night of the closure and Toval at 0600. By the rule the 1400 on the next day is then Toval's, but Syra takes it (`:199`), and the 2200 is called *"his turn"* (`:197`).
    - (a) **Recommended.** `:127`, *"The first of the four was Toval's, from six yesterday. Beside it was a mark"* → *"The first two of the four were Toval's, from six and from two yesterday, since she had stood the night. Beside the first was a mark"*. *Cost:* one small new fact, that he stood one of her turns.
@@ -261,7 +263,7 @@ Four Opus readers read every chapter of S15 to S18 on 27 December 2026, and Opus
 4. **The words on the quarter's sheet (S17E07C01).** `:178-180`: Larsen *"had three that he used"*, *carried*, *closed* and *referred*. In Season 4 every line on that sheet takes one of four words, *charged*, *corrected*, *closed*, *carried* (`s04e02c01.md:67`; `s04e06c01.md:41`). *Referred* itself was ruled on 8 December (choice 7) and is not in question.
    - (a) **Recommended.** Leave it. The three are the words *he* uses, two years on, and the four are Calloway's.
    - (b) *"He had three that he used."* → *"The office had four, and two of them were near it."*, and *"He wrote the third.* Referred. *He had not thought of it before as the best of the three."* → *"He wrote* Referred*, which was none of the four."*
-5. **The week's improvement, awaiting his read.** The Kernel page and *Uncommissioned* now follow the found unit to its close, in a pull request of their own that stays open for him. `origin: extension`.
+5. **The week's improvement, awaiting his read.** The Kernel page and *Uncommissioned* now follow the found unit to its close, in a pull request of their own (#3146, merged 27 December 2026). `origin: extension`.
    - (a) **Recommended.** Merge it.
    - (b) Merge it with a change of his.
    - (c) Leave both pages at Episode 6.
