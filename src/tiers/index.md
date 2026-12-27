@@ -120,7 +120,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   <p class="thread-section__description">
     Adds <a href="/star-rangers/threads/orbital-five-o/">Orbital Five-O</a>, Seasons 4, 10 and 17 —
     the Governor's Investigative Task Force — and
-    <a href="/star-rangers/threads/young-star-rangers/">Young Star Rangers</a>, Season 9 —
+    <a href="/star-rangers/threads/young-star-rangers/">Young Star Rangers</a>, Seasons 9 and 25 —
     Cadets and Deputies in their first field postings. The young-adult reader's proxy is a
     raw Deputy or trainee; older characters appear here as the people who have seen it
     all before, unless the chronology makes them young at the right time, as it does for

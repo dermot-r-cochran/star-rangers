@@ -1,0 +1,3 @@
+### Added
+
+- **Season 25, *Somebody to Come To*, opens with *Ready to Be Told*** (`src/seasons/s25/`, `lib/storyline-threads.js`, `lib/editions.js`, `src/tiers/index.md`, `src/seasons/s09/index.md`, 2026-12-27). It is the second season of *Young Star Rangers*. The approved scene of a linguist's cycle on Thavren is published unchanged as S25E00C01, at Dermot's *"Publish it"*, after his *"All as recommended"* on the season's six choices the same day. Drafted by Fable, placed by Opus. The chapter description, its canon facts and the page introductions are chosen, not ruled. No picture yet. `origin: accepted`.
