@@ -1,6 +1,6 @@
 # Young Star Rangers: *Somebody to Come To* (proposed Season 25)
 
-**Status.** TREATMENT, drafted by Fable (Fable 5.2) on 27 December 2026. **Nothing here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, `lib/storyline-threads.js` is not edited, no image prompt is written, and the approved scene draft is not touched. Six numbered choices are his. They are indexed in `open-questions.md`. **No figure has been checked by Opus.** The pull request that carries this file stays open for his ruling.
+**Status.** TREATMENT, drafted by Fable (Fable 5.2) on 27 December 2026. **Nothing here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, `lib/storyline-threads.js` is not edited, no image prompt is written, and the approved scene draft is not touched. Six numbered choices are his. They are indexed in `open-questions.md`. Opus has recomputed the figures, and all agree (*Opus review*, at the end). The pull request that carries this file stays open for his ruling.
 
 **His words.** No word of his asked for this treatment by name, and what follows Season 24 is his to decide (`venice-season-treatment.md`, choice 13 (a), ruled 26 December 2026). It is drafted under his standing direction of 15 December 2026, verbatim (`origin: his`): *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"* (`intake-2026-12-15-new-material.md`). One ruling of 26 December 2026 is what it builds on (`origin: accepted`), verbatim *"All as recommended"*, on the twelve choices of `intake-2026-12-26-long-immersion.md`: the scene *Ready to Be Told* stands as drafted and *"waits for the next season of Young Star Rangers"*. The brief for this file came from the coordinating session and is not his words.
 
@@ -298,7 +298,7 @@ Each is `origin: extension`, and each rests on the precedent named.
 4. Whether the scene, as E00C01, links or names anything that young.fianilchruinne.com does not carry (`scripts/check-edition-isolation.js`).
 5. The registry line, the pages after each chapter lands, and any image prompt. None is written here.
 
-## Figures, with their working (not yet checked by Opus)
+## Figures, with their working
 
 UCSD is CE plus 200 on every day (`src/glossary/ucsd.md`), so calendar dates are worked in CE. 2629 CE and 2630 CE are not leap years.
 
@@ -344,4 +344,8 @@ UCSD is CE plus 200 on every day (`src/glossary/ucsd.md`), so calendar dates are
 
 ## Who wrote it
 
-Fable 5.2 wrote this treatment and worked its figures on 27 December 2026, in one session with nobody present to ask. No chapter prose, image or image prompt was made. The approved scene, the two character pages and `lib/storyline-threads.js` were not edited. The benevolent-critic skill was not run, and Opus has checked nothing here.
+Fable 5.2 wrote this treatment and worked its figures on 27 December 2026, in one session with nobody present to ask. No chapter prose, image or image prompt was made. The approved scene, the two character pages and `lib/storyline-threads.js` were not edited. The benevolent-critic skill was not run.
+
+## Opus review, 27 December 2026
+
+Read in full by Opus 5.6 against the pages of Ruairi Reyne and Brígh Tennant and the name pool. Every figure under *Chosen here* was recomputed: the voyage's dates and its 362 days, the 245-day span, the letter's 212 days, the link's 43.2 minutes, the years of Reyne, Tennant and Kathir Ilango, the crew of seven, and the ten chapters and twenty viewpoint entries. All agree. The approved scene and Season 9 were not re-read for this, and the fuller name and title searches are still owed. No choice was changed.
