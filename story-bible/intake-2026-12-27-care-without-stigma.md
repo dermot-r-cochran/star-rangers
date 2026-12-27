@@ -47,3 +47,11 @@ Dermot, verbatim (`origin: his`):
 > *"Some people also just need quiet time in a peaceful environment or not to be forced into a tiring conversation"*
 
 **Filed as an extension** (`origin: his`). **Reading, his to amend:** company is one thing a person may want and being left in peace is another, and neither is the better answer. Nobody presses company on someone who has not asked for it, wanting to be alone is not taken as a sign that something is wrong, and a visitor who is asked for may sit without talking.
+
+## Who makes the peaceful places
+
+> *"Gardeners and builders often see as as their vocation to create peaceful, harmonious and interesting places, experiences and environments"*
+
+(*As as* is read as a slip for *it as*.)
+
+**Filed as an extension** (`origin: his`). It answers where a person goes to be left in peace: somewhere made for it by people who chose the work. It extends his ruling of 15 November 2026 that hand gardening is a vocation while routine care is automated, and adds builders beside gardeners. **Reading, his to amend:** *often* is kept, so it is not every gardener or builder; and *interesting* is kept, so a peaceful place is not a bare one. It does not say that machines cannot build or garden, so the trades rule in `CLAUDE.md` is unchanged.
