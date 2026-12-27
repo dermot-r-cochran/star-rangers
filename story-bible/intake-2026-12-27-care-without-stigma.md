@@ -41,3 +41,9 @@ Dermot, verbatim (`origin: his`):
 **Filed as extensions** (`origin: his`). The first agrees with *Civilisation Comparison* on work and wealth. The third makes general what `src/characters/jeeves.md` already shows of one man: Eden's welfare programme assigned him Jeeves, unrequested.
 
 **Reading, his to amend:** a companion robot comes to the person and may be declined, and needing one is no mark against anyone. This squares *assigned* with the rule that nobody is sent. The robot takes the chores; a person who keeps company is asked, and is there for the person.
+
+## Left in peace
+
+> *"Some people also just need quiet time in a peaceful environment or not to be forced into a tiring conversation"*
+
+**Filed as an extension** (`origin: his`). **Reading, his to amend:** company is one thing a person may want and being left in peace is another, and neither is the better answer. Nobody presses company on someone who has not asked for it, wanting to be alone is not taken as a sign that something is wrong, and a visitor who is asked for may sit without talking.
