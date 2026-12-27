@@ -20,3 +20,5 @@ Dermot, verbatim (`origin: his`):
 Proposed wording for `src/glossary/virtual-reality.md`. *"The surviving use is instrumental, and it is the only one."* becomes *"The main surviving use is instrumental."* After that section comes a new paragraph:
 
 > **Two other uses continue.** Some training cannot be done safely in any other way, and it is done in a rig, in short sessions, by people who then go and learn the rest on a real deck. And a few makers still work in the rig, for things that can be made nowhere else. The audience grew tired of the same picture arranged again. It never tired of a new one.
+
+**RULED and applied, 27 December 2026** (`origin: accepted`): he was shown the three uses and the exact wording, and answered *"Make the change"*. The entry's plain summary gained one sentence to match.
