@@ -1,0 +1,3 @@
+### Added
+
+- **A character page for Cors Delveyne** (`src/characters/cors-delveyne.md`, 2026-12-27, Fable). The Station Manager of Threshold Station acts in three Season 1 chapters and had no page. The page gathers the three days of 2815, the test he kept for eleven years, the review of mid-winter 2826 with his third response in full, and his two letters to the Lights Board. It gives him no rank, corps, people or looks, no cause for the forty seconds and no verdict on the closure. It borrows the cover of Incident Report 001; a portrait is owed. `origin: his` for the direction of 15 December 2026 and the ruling of 29 October 2026; `origin: extension` for the choices, listed in `story-bible/intake-2026-12-27-cors-delveyne.md`.
