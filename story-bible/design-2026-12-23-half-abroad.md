@@ -139,7 +139,7 @@ A tally is a flat piece of clay about 20 cm long, scored across the middle. **Th
 - **A fold's staging site,** from which a hull reaches the Council and returns inside a year (the treatment's assumption).
 - **The works that fuelled the vessel,** which left there in 4172 with 305,400 t aboard. They are the same kind of works it carried out.
 - **A keeper,** since the file goes home by the lamp.
-- **Unnamed and undescribed:** the star, the station, its people, its distance from any world of the Community, and whether other voyages left from it.
+- **Unnamed and undescribed:** the star, the station, its people, its distance from any world of the Community, and whether other voyages left from it. (Amended 27 December 2026, his *"All as recommended"*: the people there are still unnamed, and are now described by office, as a holder, a yard and works, in `design-2026-12-26-second-cycle-service.md`.)
 - **The clocks.** The vessel's count runs about five weeks behind the relay's (the treatment's figure). Every date on a page of the file is the vessel's, with the relay's beside it where a letter gives one.
 
 ## Figures, with their working

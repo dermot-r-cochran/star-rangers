@@ -1,6 +1,8 @@
 # Design: the service that sends the long voyages, and a name for the second cycle (26 December 2026)
 
-**Status. PROPOSED by Fable, 26 December 2026. Six numbered choices wait for Dermot, and nothing here is ruled.** Nothing is canon until he rules and a chapter shows it. Story bible only: no page under `src/` or `lib/` changes, no first-cycle page learns of it, and no prose or image prompt is written. The figures are marked for Opus's check. Indexed in `open-questions.md`.
+**RULED 27 December 2026: all six choices (a)** (`origin: accepted`), verbatim *"All as recommended"*, after he was shown each choice with its options and costs in chat. **The service is named *the Relay*, and the second cycle is *the Relay Cycle*.** What he was shown in short is the idea, the four undertakings, the holder and the six choices; the rest of the file stays `origin: extension`, his to overrule. Where a line below says a choice is open or waits for him, it is as first written.
+
+**Status. PROPOSED by Fable, 26 December 2026.** Nothing is canon until a chapter shows it. Story bible only: no page under `src/` or `lib/` changes, no first-cycle page learns of it, and no prose or image prompt is written. The figures are marked for Opus's check. Indexed in `open-questions.md`.
 
 **His words** (26 December 2026, relayed by the coordinating session and not seen by this one). The first cycle was named the Ranger Cycle that day (`story-bible-summary.md`, *Above the threads*). Asked what the second cycle should be named after, he answered, verbatim, *"A new institution, organization or service founded during the Fifth Millennium"* (`origin: his`). Offered a new service that sends the long voyages, he answered *"Yes, add it"* (`origin: accepted`; the alternatives he was offered were not relayed to this session, so they are not named here). That accepts that such a service exists. It accepts nothing of what follows.
 
@@ -214,7 +216,7 @@ On the 150-year bearing nothing the service itself sent is home by the close of 
 
 ## Choices that are his
 
-Each is `origin: recommendation`, with its basis and its cost. (a) is recommended in each. Choice 1 decides the most.
+**All six RULED (a), 27 December 2026.** As first written: each is `origin: recommendation`, with its basis and its cost. (a) is recommended in each. Choice 1 decides the most.
 
 1. **Whose the people aboard are.** The chapters put the party in the Corps's uniform under the Rangers' charter, and call the vessel the party's (fixed lines 1 to 3).
    - (a) **Recommended.** The service is the home end, and its people are the ones who stay. Everyone aboard is on its book, carried and held for, and is not its member. The party is the Corps's and the keepers are the Keeping's, as published. While it is out the vessel is the party's, as the chapters say (*"its vessel"*), under a master who acts for the Corps. The service's part is to have built, fitted and fuelled it, and to keep its way home. The treatment's *"A Star Rangers survey vessel"* is read as a vessel carrying a Star Rangers survey party. *Basis:* the chapters give the Corps everything done at the terrace, and give nobody the building, fitting and fuelling of the vessel, the relay, the lamp or the works. It needs no published line re-read. *Cost:* the body the cycle is named for is never met in person in Season 22. It is there as *the relay*, the lamp and the things that came with the vessel.
@@ -295,6 +297,13 @@ The core theme is shown and not stated. The service's whole work is trust kept o
 ## For Opus
 
 Every row under *Figures*. The counts of *relay* in `src/` and in Season 22. The quotations under *What the record fixes*, each against its file. Whether *holder* should be another word.
+
+## Opus's check (27 December 2026, before he ruled)
+
+- **The quotations** were searched for by script against `src/` and the story bible, and each was found; the Season 22 lines are all in Season 22 chapters. His own words of 26 December were spelled *Millenium* in chat.
+- **The figures** that are plain arithmetic were worked again and hold. The rates taken from the treatment and the sheets were not re-derived.
+- **The count of *relay***, 94 files of `src/` outside Season 22, holds. The count of eleven inside Season 22 was not confirmed; the word is used there several times.
+- **Two names to keep apart in prose:** the body is *the Relay*, capital; a station is *a relay*, lower case, as published. Season 22's *the relay* is the station and stays in lower case.
 
 ## Who wrote it
 

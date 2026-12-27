@@ -243,9 +243,9 @@ reading*.
 
 ---
 
-## The service that sends the long voyages, and a name for the second cycle — `design-2026-12-26-second-cycle-service.md`, 26 December 2026 — DESIGNED by Fable; **OPEN for him: six choices, none ruled**
+## The service that sends the long voyages, and a name for the second cycle — `design-2026-12-26-second-cycle-service.md`, 26 December 2026 — DESIGNED by Fable; RULED 27 December 2026, *"All as recommended"*, (a) on all six
 
-His words, relayed by the coordinating session (`origin: his`): the second cycle is to be named after *"A new institution, organization or service founded during the Fifth Millennium"*; then *"Yes, add it"* to a new service that sends the long voyages (`origin: accepted`). The design is `origin: extension`, and each choice is `origin: recommendation`. Story bible only: nothing under `src/` or `lib/` changes, and nothing is canon until he rules. The published Season 22 chapters put the party in the Corps's uniform under the Rangers' charter and call the vessel the party's. They give nobody the building, fitting and fuelling of that vessel, the relay, its lamp or the works; the service is built in that space. Basis and cost for each option are in the file. (a) is recommended in each:
+His words, relayed by the coordinating session (`origin: his`): the second cycle is to be named after *"A new institution, organization or service founded during the Fifth Millennium"*; then *"Yes, add it"* to a new service that sends the long voyages (`origin: accepted`). The design is `origin: extension`, and each choice is `origin: recommendation`. **RULED 27 December 2026: all six (a)** (`origin: accepted`), verbatim *"All as recommended"*: the service is *the Relay* and the second cycle is *the Relay Cycle*. Story bible only: nothing under `src/` or `lib/` changes, and nothing is canon until a chapter shows it. The published Season 22 chapters put the party in the Corps's uniform under the Rangers' charter and call the vessel the party's. They give nobody the building, fitting and fuelling of that vessel, the relay, its lamp or the works; the service is built in that space. Basis and cost for each option are in the file. (a) is ruled in each:
 
 1. **Whose the people aboard are:** (a) the service is the home end, and the party stays the Corps's, as published; (b) everyone aboard belongs to both; (c) the service is a corps of the Star Rangers.
 2. **The name, and the cycle's:** (a) *the Relay*, so *the Relay Cycle*; (b) *the Outbound*; (c) *the Sending*, so *the Sender Cycle*; (d) *the Lamp Service*, *the Long Watch*, *the Voyage Service*, or a name of his.
@@ -254,7 +254,7 @@ His words, relayed by the coordinating session (`origin: his`): the second cycle
 5. **What it owes a people a voyage meets:** (a) three plain things and no rule; (b) a standing rule of its own; (c) unsaid.
 6. **A person born out:** (a) on the book from birth and owed all that a signer is; (b) births out are against the articles; (c) unsaid.
 
-Also for Opus: the figures in the file, each with its working.
+Checked by Opus before he ruled: the quotations and the plain arithmetic (the file, *Opus's check*).
 
 ## Narcotics, medicine and the old vices — `intake-2026-12-26-medicine-and-vices.md`, 26 December 2026 — RECORDED from his words; the page paragraph APPROVED, *"Record and publish"*
 
