@@ -42,6 +42,12 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 | **The Quiet Houses** | 18 | 8 | **Season 18 complete** — registered 8 December 2026 with S18E01C01 *The Night's Line* (#2456); seven episodes, closed 9 December by the finale S18E07C01 *Go and Sit Down* and S18E07C02 *The Next Leaf* (#2492). Not tier-gated. Whether a second season follows is his, after he has read this one (treatment choice 16 (a)) |
 | **The Far Edge** | 19 | 8 | **Season 19 complete** — registered 15 December 2026 with S19E01C01 *The Long One* (#2860); seven episodes, closed 16 December by the finale S19E07C01 *The Last Night In* and S19E07C02 *The Reading Room* (#2889). Not tier-gated. |
 | **New Cotswolds** | 20 | 8 | **Season 20 complete** — registered 16 December 2026 with S20E01C01 *A Wall That Has Moved* (#2872); seven episodes, closed the same day by the finale S20E07C01 *The Reading* and S20E07C02 *On Its Footing* (#2893). Not tier-gated. |
+| **The Dark Register** | 21 | 8 | **Season 21 complete** — *The Measure*, registered 17 December 2026 with S21E01C01 *At Rest* (#2909); seven episodes, closed by the finale S21E07C01 *As the Light Goes* and S21E07C02 *This Is Sixty*, ruled 22 December 2026. Not tier-gated. |
+| **The Fifth Millennium** | 22 | 8 | **Season 22 complete** — *A Half Abroad*, the second cycle's first season, registered 23 December 2026 with S22E01C01 *Stops*; seven episodes, closed by the finale S22E07C01 *Counted from the Path* and S22E07C02 *The Rains*, 24 December 2026. Not tier-gated. |
+| **The Hegemony's Side** | 23 | 4 | **Season 23 published** — *The Humans File*, registered 23 December 2026: by his ruling a short season of its own, one episode of four chapters, so it is not measured against seven episodes. Not tier-gated. |
+| **Venice** | 24 | 8 | **Season 24 complete** — *The Second Showing*, registered 26 December 2026 with S24E01C01 *The Stair Door* (#3112); seven episodes, closed 27 December 2026 by the finale S24E07C01 *Whose Door* and S24E07C02 *A Day Late* (#3136). Not tier-gated. |
+
+**Seasons 21 to 24 added 27 December 2026**, on the close of Season 24, and the total re-counted from disk: **297 chapter files in twenty-five seasons (0 to 24) and fifteen threads**. 269 + 8 + 8 + 4 + 8 = 297; no earlier season changed its count.
 
 **Seasons 19 and 20 added 16 December 2026**, on their finales, and the total re-counted from disk: 269 chapter files in twenty-one seasons (0 to 20) and eleven threads. The other rows are as counted on 14 December (253), and 253 + 8 + 8 = 269.
 
@@ -201,7 +207,7 @@ against `src/seasons/` on 20 October 2026 and held.
   (#2893; `intake-2026-12-16-s20e07.md`). The season is complete: seven
   episodes, eight chapters.
 
-- [ ] **A first contact with the Ossiri: *The Measure*, working title.**
+- [x] **A first contact with the Ossiri: *The Measure*, Season 21.**
   Treated 15 December 2026 (`first-contact-season-treatment.md`;
   `intake-2026-12-15-first-contact-season.md`), as the treatment the Ossiri
   design owed: a Survey contact party on Lentane in 2842 UCSD, with a road
@@ -267,10 +273,11 @@ against `src/seasons/` on 20 October 2026 and held.
   recommended"*: (a) on all thirteen (`intake-2026-12-22-s21e07.md`). It settles
   Maalouf's answer, the two sayings and what came back, the raising for the
   saying, what Vantry wrote, and the party's standing as Nakagawa entered it.
-  With it the season has all seven episodes written and ruled.
+  With it the season has all seven episodes written and ruled. It is
+  published, and in the tables above since 27 December 2026.
 
-- [ ] **The Fifth Millennium, first season: *A Half Abroad*, working
-  title.** Treated 23 December 2026 (`fifth-millennium-season-treatment.md`)
+- [x] **The Fifth Millennium, first season: *A Half Abroad*, Season
+  22.** Treated 23 December 2026 (`fifth-millennium-season-treatment.md`)
   at his *"start the Fifth Millennium treatment now"*: a proposed Season 22,
   the second cycle's first, set in 4275 to 4276 UCSD on the Barsuni's world.
   Fourteen choices, all ruled (a) the same day, his *"All as recommended"*. The season
@@ -294,8 +301,30 @@ against `src/seasons/` on 20 October 2026 and held.
   Episode 7, the finale, S22E07C01 *Counted from the Path* and S22E07C02
   *The Rains*, was drafted on 24 December 2026 at his *"Start Episode 7"*
   (`intake-2026-12-24-s22e07.md`) ruled the same day (*"All as
-  recommended"*) and published. **The season is complete.** Its rows in the
-  tables above are owed (Opus).
+  recommended"*) and published. **The season is complete.** Its row in the
+  table above was added on 27 December 2026.
+
+- [x] **Season 23: *The Humans File*.** Treated 23 December 2026
+  (`cerebraun-viewpoint-treatment.md`), and its four chapters, S23E01C01 to
+  C04, drafted, ruled and published the same day (his *"Publish as
+  recommended"*; `intake-2026-12-23-s23-the-humans-file.md`).
+
+- [x] **Season 24: *The Second Showing*.** Treated 25 December 2026
+  (`venice-season-treatment.md`), its choices ruled on 26 December, and its
+  six designs ruled the same day (#3116;
+  `design-2026-12-26-venice-six-designs.md`). Episode 1, *The Stair Door*,
+  landed that day (#3112), as did Episode 2, *On the Thursday* (#3117),
+  Episode 3, *Four Minutes* (#3120), Episode 4, *Two Oars* (#3125) and
+  Episode 5, *Again, Slower* (#3127). Episode 6, *The Street Door* (#3134),
+  and the finale in two chapters, *Whose Door* and *A Day Late* (#3136),
+  landed on 27 December 2026. Each was published on his word, with (a) on
+  every choice (`intake-2026-12-26-s24e02.md` to `-s24e05.md`,
+  `intake-2026-12-27-s24e06.md`, `-s24e07.md`). The season is complete: seven
+  episodes, eight chapters. It was then read as one story, and four lines
+  were changed (#3138). Flavia Zennaro has a page and the Answering Book an
+  entry (#3140). **Not owed, and possible:** pages for Nives Ghezzo, Tullio
+  Ravagnan and Bruna Pavan; pictures for the seven chapters after the first.
+  What follows the season is his to decide.
 
 ### Thread completion: the map of 27 November 2026
 
@@ -499,6 +528,7 @@ Recorded here so a later pass doesn't reopen them.
 - **Seasons 6–7** — ratified canon as of 2026-07-25. Strand A in `s06e01c02`, Strand B in `s06e01c01`/`c03`, the strands meeting in `s07e01c03` — later than the treatment outlined, noted rather than corrected.
 - **"Who gets to name the truth" stays live**, not settled: `s07e01c03` holds the Council's citation, the Codex's account and what Wender privately knows permanently unreconciled — true for the reader, true in-world.
 - **The arc's cosmological endgame** — the protouniverse's "Saint Aoife" is a Telearch avatar. In `tissadelle-arc-s6-7.md`, spoiler-safe, deliberately not in public lore.
+- **Season 24, *The Second Showing*: open on purpose.** What the second thing pinned over the bench is, which is never hinted at. Why Flavia does not speak, which no page raises. Why Tullio Ravagnan left the platforms, which no chapter says (the treatment holds the reason), and whether he stays in the trade. Who packed Orsola's hinge. Whose pace is the better one. That Nives Ghezzo never learns what his question on the Thursday was about. None of these is a loose end, and a later story in Venice answers none of them by accident.
 - **The marked absences** — the *Patience First* terminus, the 2732 recovery, the Krenyi origin, what Aoife met, the shadow at the edge, Threshold's report-numbering base. Gaps in the record by the record's own doctrine; never gaps in the work.
 
 ---
