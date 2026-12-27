@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for the Survey Corps Standards Office** (`src/lore/survey-corps-standards-office.md`, 2026-12-27, Fable). The office on Earth with the calibration floor, the ephemeris desk and the Chief Surveyor had two chapters, three character pages and three Codex papers resting on it, and no page. The page gathers what the record says of it and marks the rest absent, where on Earth it stands included. No other page is edited; wanted links are listed in the intake. One line in `scripts/revelation-ledger.js` accepts the title against S01E00C05's prose. `origin: extension` of his 15 December direction; the choices, seams and what is owed are in `story-bible/intake-2026-12-27-survey-standards-office.md`.
