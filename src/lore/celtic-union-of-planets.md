@@ -81,6 +81,20 @@ The Union's charter wariness is not rhetoric kept for the council chamber, and t
 
 The escort is a courtesy the Union owes its own charter rather than a comment on the officer, and it is offered as one. It also makes plain, without a word of it needing to be said, whose planet this remains. [What the Hill Keeps (S05E06C01)](/star-rangers/seasons/s05/e06/s05e06c01/) follows that arrangement from both ends: an officer going home to her mother's holding, and the guard detail that walks her back out.
 
+### Adopting the Kernel
+
+The [AI Safety Kernel](/star-rangers/lore/ai-safety-kernel/) is the Concord's, and the Union had no hand in it. The last of the arks left more than a century before the Kernel Accords were ratified in 2694 UCSD. Nobody from the Fleet's worlds was at the ratification, and nobody at the ratification knew those worlds existed.
+
+The arks had a custom of their own, and the Fleet's records give it a name in the charter's Irish: **Cead Diúltaithe**, *leave to refuse*. On a sealed ship, a machine that sees harm coming must be allowed to refuse. The Archive holds no account of how the custom began: what the Union has shared of those records gives it a name and no date, no ship and no author. It crossed with the arks and was kept on the six worlds as custom, which is how the Union keeps a good deal else.
+
+Contact came within the last generation, and with it the four rules. The Union's worlds read them and found their own custom there, set down in writing, with a good deal beside it: four rules in a fixed order, and an approval before any new machine enters service.
+
+The Union itself could adopt nothing. Its charter covers mutual defence, navigation and trade between member worlds, and a council that mediates, and it gives the Union nothing to sign such a thing with. So the worlds adopted the Kernel one at a time, each under its own law and in its own words. The texts differ from world to world. The four rules stand in every one as they stand in the Accords, in the same order.
+
+Approval went the same way. Each world approves its own new machines, and there is no Union-wide approval, for the reason there is no Union-wide executive. The Concord and the Union's worlds accept each other's approvals.
+
+Five worlds have adopted it. The sixth is [Aethelrock](/star-rangers/lore/planets/aethelrock/), which keeps the Kernel in practice and has not adopted it, because its five clans have not agreed a text. No clan disputes that a machine may refuse. The dispute is over one word. The custom's name says *cead*, leave, and one wording before the Ridgemoot keeps it. The other writes *ceart*, a right, on the argument that leave is given by somebody and may be withdrawn by them. The reply is that the custom was never for the machine's sake. It was for the ship's. The Ridgemoot, which meets twice a local year and binds only the clans that choose to honour it, has not closed the matter. The drones on the grazing fences work to the custom in the meantime, as they did before there was a draft.
+
 ## Member Worlds
 
 Six worlds hold Union charter membership, across several star systems. In extent the Union is third of the four polities on record and larger only than the Solar System ([Four Polities by Extent](/star-rangers/lore/civilisation-comparison/#four-polities-by-extent)). Most remain undocumented outside Union records. The flagship and most populous is [Tír na nÓg](/star-rangers/lore/planets/tir-na-nog/), the only surveyed world on record naturally compatible with unmodified human atmosphere and gravity. It is a standing scientific anomaly as much as it is the Union's cultural and diplomatic capital.
