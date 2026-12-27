@@ -380,7 +380,7 @@ The first read of this block, on `origin/main` at `274d4172`. Four Opus readers,
 - `s16e07c01.md:24` (canon fact), *"where any of the four went"* → *"went next"*. `characters/nakagawa.md:81` says *"It has Nakagawa next"* on Lentane, so the new word collided with it. The line reads as the day of the lift.
 - `s18e05c01.md:121`, *"said twice in her hearing in one day, in the same words"*. At the table Ailbhe heard the statement, then Conall's question answered *"in the same words"* (`s18e01c01.md:118`), which can be the two.
 
-**Put to him** (`open-questions.md`, *Weekly flaw read, S15–S18*): the turn-about order on the day after the closure (S15E06C01); how the unit knew the pillar (S17E07C02); the box nobody has asked to see (S17); the words on the quarter's sheet (S17E07C01); and the week's improvement.
+**Put to him** (`open-questions.md`, *Weekly flaw read, S15–S18*): the turn-about order on the day after the closure (S15E06C01); how the unit knew the pillar (S17E07C02); the box nobody has asked to see (S17); the words on the quarter's sheet (S17E07C01); and the week's improvement. **RULED 27 December 2026, *"All as recommended"*, (a) on all five.**
 
 **Dropped**, each on an in-story reading or a ruling:
 - S15E06C02:121, *"It is three nights"*, said before the third night's visit: the span of the watch he is reporting on.
