@@ -39,3 +39,11 @@ Dermot, verbatim, the same day (`origin: his`):
 > *"Yes the Coherence Wars were the very last war of that scale and kind"*
 
 **Filed as a clarification of the peaceable-present rule** (`CLAUDE.md`: lethal armed conflict *almost unheard of after the founding*). The Coherence Wars, 2503 to 2543 UCSD, cost three billion dead. No page has said outright that none like it followed. **Readings, his to amend:** *of that scale and kind* leaves room for smaller and different trouble, so *almost* stands; and it is said of the peoples the record knows, up to its present. The forced peace that came straight after it, the Imperium's sixty years, is not the peace meant above.
+
+## Neither fear nor disregard
+
+Dermot, verbatim, the same day (`origin: his`):
+
+> *"People do not live in fear but neither do they ignore social norms, customs or expectations"*
+
+**Filed as an extension.** It has the same shape as his *"People neither fear technology nor overuse it"* (`intake-2026-12-27-tools-chosen.md`), and it says what holds the peace when nobody is forcing it: people keep customs because they are theirs. **Readings, his to amend:** a custom is kept by regard for the people who share it, not by dread of a penalty; and a person may still decline one openly, as the record's people do, and is answered with courtesy. In prose it is shown by someone keeping a custom, and never explained.
