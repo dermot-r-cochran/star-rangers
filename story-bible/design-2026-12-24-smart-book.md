@@ -116,7 +116,7 @@ All five are RULED (a), 24 December 2026 (`origin: accepted`). They are kept as 
    - (b) Picture-signs first: a leaf of drawn signs, not words. *Cost:* it needs a sign set designed, which is language design and his.
    - (c) Tones: a short sound that is not a voice. *Cost:* it is the device announcing itself, which the record refuses.
 4. **Its name in the record.**
-   - (a) **Recommended, if 1 (a): *Answering Book*,** and in talk simply *her book*. In Union Irish *Leabhar Freagrach*, to be checked by a fluent speaker. *Basis:* it says what the thing does and where it stops. *Cost:* it undersells the reader who speaks through it, since that is not answering.
+   - (a) **Recommended, if 1 (a): *Answering Book*,** and in talk simply *her book*. In Union Irish *Leabhar Freagrach*, to be checked by a fluent speaker. (Published 27 December 2026 as *Leabhar Freagartha*, since *freagrach* means responsible; the fluent check is still owed.) *Basis:* it says what the thing does and where it stops. *Cost:* it undersells the reader who speaks through it, since that is not answering.
    - (b) ***Smart Book***, his working name. In Union Irish *Leabhar Cliste*, after *Peata Cliste*. *Basis:* it is his, and the record already says *Smart Pet*. *Cost:* on the Smart Pet page *Smart* means a certified AI subsystem, so the name fits 1 (b) and misleads under 1 (a). It also sounds like our century.
    - (c) *Speaking Book*. *Cost:* it leaves out the silent channels, which are the point.
    - (d) No name. It is *a book*, as the display already is, and the page says what this one does. *Cost:* no glossary entry to point at.
