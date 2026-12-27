@@ -9,7 +9,7 @@ tags: [venice, human, domestic-repair, the-second-showing]
 description: "A house repairer in Venice, quick and good at the work, who mends what the city's leaning frames do to its doors, and who takes a learner in the winter of 2826."
 ---
 
-Flavia Zennaro repairs houses in [Venice](/star-rangers/lore/venice/), where nothing is square, *because every opening had been rebuilt to the lean it had always had*. A door that clears its floor in such a frame *was a thing she was good at, and she knew it.* She learned the trade at nineteen. She shares her bench and her jobs with Nives Ghezzo, and works with two small robots that hold and carry.
+Flavia Zennaro repairs houses in [Venice](/star-rangers/lore/venice/), where nothing is square, *because every opening had been rebuilt to the lean it had always had*. A door that clears its floor in such a frame *was a thing she was good at, and she knew it.* She learned the trade at nineteen. She shares her bench and her jobs with [Nives Ghezzo](/star-rangers/characters/nives-ghezzo/), and works with two small robots that hold and carry.
 
 The record keeps one year of hers, from the early autumn of 2826 UCSD to the early autumn of 2827. It begins with a door she mended too soon, and ends with one she left for somebody else to work out.
 
@@ -31,11 +31,11 @@ She kept the folded seed card that had been wedging the door shut. It is pinned 
 
 ## Her Learner
 
-Tullio Ravagnan came to her that winter, at fifty-seven, after thirty years on the staff of the platforms the city rides on. Nives had said that Flavia could teach anyone anything, *provided they had it by the second showing.* On his first Thursday Flavia showed him a thing for the third time, *as slowly as she could stand, which was not very* ([On the Thursday (S24E02C01)](/star-rangers/seasons/s24/e02/s24e02c01/)).
+[Tullio Ravagnan](/star-rangers/characters/tullio-ravagnan/) came to her that winter, at fifty-seven, after thirty years on the staff of the platforms the city rides on. Nives had said that Flavia could teach anyone anything, *provided they had it by the second showing.* On his first Thursday Flavia showed him a thing for the third time, *as slowly as she could stand, which was not very* ([On the Thursday (S24E02C01)](/star-rangers/seasons/s24/e02/s24e02c01/)).
 
 His first pair of shutters she read from across the water, and found one stay a hand lower than the other. She put it level in four minutes while he was downstairs. He had set it to the householder's own reach, because he had asked her. *I moved it up to match, while you were down. 4 minutes. My doing* ([Four Minutes (S24E03C01)](/star-rangers/seasons/s24/e03/s24e03c01/)).
 
-She found the rest of it in a boat. She rows bow for Bruna Pavan in one of the city's rowing societies, and one morning in 2827 she rowed for about a minute on a line she thought was wrong, until the reason for it came across the water. On the steps afterwards she tried to think of a time when she had asked anybody working beside her why they had done a thing. *She could not find one. She had never been made to, and so she had never done it* ([Two Oars (S24E04C01)](/star-rangers/seasons/s24/e04/s24e04c01/)).
+She found the rest of it in a boat. She rows bow for [Bruna Pavan](/star-rangers/characters/bruna-pavan/) in one of the city's rowing societies, and one morning in 2827 she rowed for about a minute on a line she thought was wrong, until the reason for it came across the water. On the steps afterwards she tried to think of a time when she had asked anybody working beside her why they had done a thing. *She could not find one. She had never been made to, and so she had never done it* ([Two Oars (S24E04C01)](/star-rangers/seasons/s24/e04/s24e04c01/)).
 
 By the summer she was asking. He had made a window that lay crooked on her bench and fitted a crooked frame at the first carry, and she did not follow how. She wrote *Again. Slower.* and turned it to him ([Again, Slower (S24E05C01)](/star-rangers/seasons/s24/e05/s24e05c01/)).
 
