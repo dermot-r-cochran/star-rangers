@@ -1809,8 +1809,9 @@ by its work.
   where the ship is not named), which held *"every certified instrument
   reading the* Sufficient Cause *had ever taken"* (S05E06C03). It swept
   *"a marker class rather than a coordinate"* on the Threshold approaches,
-  held station, was taken *"in to close the aperture"*, and *"could hold
-  the aperture's edge stable long enough for the hulls to clear"*. It
+  held station, and was taken *"in to close the aperture"*. By its
+  captain's arithmetic it *"could hold the aperture's edge stable long
+  enough for the hulls to clear"*. It
   carried **shuttles**: *"eleven people in four lifts"*, *"full loads"*,
   with a **science department** that took the instrument logs out, and
   the Archwarden *"on the last shuttle"* (S05E06C03). A shuttle's hail
@@ -1947,8 +1948,8 @@ by its work.
   arm is built for.
 - **Folds and corridors** (derived from principles 2 and 3; nothing
   new). The hull is taken to be **fold-capable**. The chapter has it
-  taken in *"to close the aperture"* and able to *"hold the aperture's
-  edge"*, and the only plant the record gives a hull for forming, holding
+  taken in *"to close the aperture"*, and has its captain reckon that it
+  could *"hold the aperture's edge"*, and the only plant the record gives a hull for forming, holding
   and collapsing an aperture is a scaffold generator
   (`lagrange-fold-points.md`; principle 2). So it carries one, aft of the
   tanks, and by the staging protocol it folds from a low-gradient site
@@ -2036,8 +2037,8 @@ by its work.
   record gives an aperture no appearance, and *"Nothing names or shows
   the Last Stand"* (`images.md`, the Season 6 prompts).
 - **What this sheet keeps shut.** How the hull closed, or held the edge
-  of, an aperture it had not opened: the chapter says that it could, and
-  a mechanism here would be new physics and a repeatable answer. What
+  of, an aperture it had not opened: the chapter has its captain reckon
+  that it could, and a mechanism here would be new physics and a repeatable answer. What
   the aperture was, and what the boundary did to the hull at 0551. Where
   the hull is, and whether any of it is anywhere. Where its records
   stand now, and what the break at the end of them is. Which of the

@@ -20,7 +20,7 @@ No chapter describes the hull from outside, and none gives it a class. What the 
 
 The flight deck had a seat for the officer of the watch, and more than one board. On one watch of her inspection circuit Shepherd took the seat herself, and her Archwarden brought a station's solar watch up on the second board. A form could be put up for her and taken down again. The hull had a dose plate of its own, behind its shielding, and on that watch the plate read nothing ([Assume Stable (S05E03C01)](/star-rangers/seasons/s05/e03/s05e03c01/)).
 
-The hull carried shuttles, and the chapters do not count them. A shuttle hailed the ship in a set form, with a pause where it waited for the ship to answer ([None Admitted (S15E04C01)](/star-rangers/seasons/s15/e04/s15e04c01/)). The hull had a science department, which kept instrument logs. Off Dock Seven the Line Captain asked *Comms* for a channel, and the chapter does not say who or what answered her.
+The hull carried shuttles, and no chapter set on the day counts them. A shuttle hailed the ship in a set form, with a pause where it waited for the ship to answer ([None Admitted (S15E04C01)](/star-rangers/seasons/s15/e04/s15e04c01/)). The hull had a science department, which kept instrument logs. Off Dock Seven the Line Captain asked *Comms* for a channel, and the chapter does not say who or what answered her.
 
 Two things are said of a Line Captain's ship in general. It has a cabin for her, and a High Captain's office aboard the command ship *Fel Trohen* is the size of that cabin. It is also quick. The *Fel Trohen*, laden, takes three days to reach the far side of its theatre, and a Star Captain's flagship takes two. A Line Captain's ship takes one ([Asked Across (S05E00C02)](/star-rangers/seasons/s05/e00/s05e00c02/)). No chapter gives a figure for this hull.
 
@@ -42,7 +42,7 @@ Shepherd signed the order that sent the scout [Sethka Ru](/star-rangers/characte
 
 The hull kept a record of its own, in order and cross-referenced. On the night she filed her survey flag, in the early autumn of 2831 UCSD, Shepherd had her readings laid down in her own ship's record before she slept. That chapter does not name the ship ([A Fraction of a Second (S05E06C02)](/star-rangers/seasons/s05/e06/s05e06c02/)).
 
-By the morning of Dock Seven the record held every certified instrument reading the hull had ever taken. With them it held the log of the Field Triumvirate, the survey flag in its four lines, four months of telemetry of the aperture and sixteen years of Threshold Station's discrepancy. The last two are older than the hull's days on the approaches. How they came aboard is not on record.
+By the morning of Dock Seven the record held every certified instrument reading the hull had ever taken. With them it held the log of the Field Triumvirate, the survey flag in its four lines, four months of telemetry of the aperture and sixteen years of Threshold Station's discrepancy.
 
 ## On the Threshold Approaches
 
@@ -62,7 +62,7 @@ The grounds are on the file. The hull's mind had no frame to lift, and had said 
 
 ## Not Recovered
 
-With the lifts away, the hull could hold the aperture's edge stable long enough for the other hulls to clear, or they could clear on their own. Shepherd stayed aboard, on an order she gave herself. How a hull holds the edge of an aperture is not in the chapters, and this page does not supply it.
+With the lifts away, Shepherd did the arithmetic, and then did it again. By it the hull could hold the aperture's edge stable long enough for the other hulls to clear, or they could clear on their own and hope. She stayed aboard, on an order she gave herself. How a hull holds the edge of an aperture is not in the chapters, and this page does not supply it.
 
 [Rook-7](/star-rangers/characters/rook-7/)'s arrays on the station, which are not certified, logged what followed from 0538. By that log the *Sufficient Cause* returned a signature throughout. So did the three couriers, and so did every shuttle in the water. The boundary took the ship at 0551 ([What Came Off the Ship (S05E06C03)](/star-rangers/seasons/s05/e06/s05e06c03/)).
 
@@ -90,7 +90,7 @@ Of the hull: its class, its yard and its year. Its length and its mass, how it w
 
 Of its company: the name of the Archwarden, and the names and trades of the other ten. Who or what answered to *Comms*. The figure Lumbarian gave with his grounds. The grounds Lucene-9000 was not asked for.
 
-Of its service: when the hull became Shepherd's, and who had it before her. Which posts and vessels made up her line. The Lee-class [*Kalypsis Dawn*](/star-rangers/lore/kalypsis-dawn/) is also filed under Line Captain Shepherd, and the record does not say how the two hulls stood to each other. Any voyage of this one before the late summer of 2831 UCSD.
+Of its service: when the hull became Shepherd's, and who had it before her. Which posts and vessels made up her line. Any voyage before the late summer of 2831 UCSD.
 
 Of Dock Seven: where the hull lay, beyond the chapters' own words for it, which are the thin water, forty kilometres, and inside twenty. How it was to close the aperture. What became of its shuttles after that morning. What became of the hull.
 
