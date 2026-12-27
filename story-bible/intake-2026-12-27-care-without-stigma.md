@@ -60,7 +60,9 @@ Dermot, verbatim (`origin: his`):
 
 `src/lore/keeping-company.md`, drafted by Fable, checked by Opus, held for his word. Opus made four repairs: a neighbour unseen *for a week* became a door shut *for a few days*; a paragraph on vigils was cut; one sentence on gardens made by gardeners and builders was added; and *may be declined* was taken out of the companion-robot sentence, because `src/characters/jeeves.md` says Albercombe *"did not request him"* and has only *"stopped requesting his removal"*. **Whether a companion robot may be declined is open for him.** The earlier reading above does not settle it.
 
-**Proposed for S01E03C04, not applied, his to approve:**
+**S01E03C04, RULED and applied** (`origin: accepted`):
 
 - *queues for grief counselling* becomes *queues for news of the missing*.
 - *Iona wrote referral after referral, knowing the counsellors on this rotation were already past capacity and would be for months.* becomes *Iona went from cot to cot asking who would sit with whom, knowing that the people best at it were worn out already and would be for months.*
+
+**RULED, 27 December 2026:** he was shown the whole page and both Season 1 lines, and answered *"Publish both"*. Whether a companion robot may be declined stays open.
