@@ -324,8 +324,9 @@ against `src/seasons/` on 20 October 2026 and held.
   were changed (#3138). Flavia Zennaro has a page and the Answering Book an
   entry (#3140). Nives Ghezzo, Tullio Ravagnan and
   Bruna Pavan have pages too (#3144), published on 27 December 2026 at his
-  *"Publish all three"*, after he was shown each in full. **Not owed, and
-  possible:** pictures for the seven chapters after the first, and portraits.
+  *"Publish all three"*, after he was shown each in full. All four pages have
+  portraits (`images.md`, section 159; *"Publish all four"*, the same day).
+  **Not owed, and possible:** pictures for the seven chapters after the first.
   What follows the season is his to decide.
 
 ### Thread completion: the map of 27 November 2026

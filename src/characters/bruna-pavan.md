@@ -4,6 +4,8 @@ title: "Bruna Pavan"
 id: bruna-pavan
 species: Human
 role: "Stern oar in a rowing society, Venice"
+image: "bruna-pavan.jpg"
+image_alt: "Bruna Pavan, a fit woman of about seventy with short white hair blown back, in a dark green top with the sleeves pushed up. She stands in the stern of a light wooden boat with both hands on one long oar, which rests in a curved, carved wooden oarlock. Her lips are closed and she is looking away to her right across flat grey water. Far behind her are two more boats, each with two people standing, and the low skyline of Venice under a pale dawn sky."
 aliases: []
 tags: [venice, human, rowing, the-second-showing]
 description: "A rower in Venice who has had a stern oar for fifty years, talks all the way down the steps, and has never called an order in a boat."
