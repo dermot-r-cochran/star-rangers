@@ -20,7 +20,13 @@ Three things Dermot said while the Season 24 portraits were being filed. All are
 
 > *"A codex entry on why people do not always use the most automated available tools in all situations"*
 
-**Status: to be proposed to him before anything is drafted.** It is Fable's to draft.
+**Proposed to him in chat the same day, with three choices.** He answered, verbatim: *"Yes the Tool Lender could have an almost promotional tone"*. Read as his go-ahead for the recommended three (`origin: accepted`), with the tone added in his words:
+
+1. **The author** is someone who runs a lending store for tools on a habitat, answering a young borrower. Not Tullio Ravagnan, whose letter would raise why he left the platforms.
+2. **Anna's wall is left out.** His *maybe* about the laser is not canon.
+3. **Vikings and Danes, Britain and France** are for a separate entry later.
+
+Fable drafted it as *Three Steps from the Bench Machine* (`src/codex/three-steps-from-the-bench-machine.md`). He was shown it in full, and then the added line on safety, and answered *"Publish it"* (`origin: accepted`, 27 December 2026).
 
 ## Vikings and Danes
 
@@ -38,3 +44,9 @@ Three things Dermot said while the Season 24 portraits were being filed. All are
 - 1688 was not smooth in Ireland, where it was a war, and much of what followed there was not smooth either. An entry that calls the British path gentle says for whom.
 - France's change was sudden in 1789 and long in settling: republics, empires and restored kings before a lasting republic in the 1870s. It also gave the world the *Declaration of the Rights of Man and of the Citizen*, so the sudden road is not simply the worse one.
 - Denmark joins the two examples: an absolute monarchy from 1660 that took a constitution in 1849 with little violence over the change itself.
+
+## Safety comes first
+
+> *"Yes a safety risk would force someone to consider more automated tools if they are safer to use"*
+
+**Filed as an extension** (`origin: his`, 27 December 2026, on reading the letter). Taste chooses between tools until somebody could be hurt; then the safer tool is weighed first, and that is often the more automated one. *Consider* and *if they are safer* are both kept: it is not a rule that the machine always wins. The letter says so in the keeper's voice, in a line added after this remark.
