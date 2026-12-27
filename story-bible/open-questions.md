@@ -269,6 +269,21 @@ His direction, verbatim (`origin: his`): *"A financial and economic system that 
 3. **What stops a personal fortune:** (a) unused entries lapse after a time, and at death; (b) at death only; (c) a ceiling.
 4. **How the scarce is shared out:** (a) need first, then turn, and paying more does not change the order; (b) need, then price; (c) by lot once need is met.
 5. **Concerns, which do not die:** (a) a fund names what it is for and whom it serves, and the old concerns, Halvern first, stand outside; (b) concerns lapse too; (c) say nothing.
+## S24E06, *The Street Door* — `intake-2026-12-27-s24e06.md`, 27 December 2026 — DRAFTED by Fable on his *"Start Episode 6"*; RULED 27 December 2026, *"Publish as recommended"*, (a) on all four
+
+His direction, 27 December 2026, verbatim (`origin: his`): *"Start Episode 6"*. One chapter, S24E06C01, two scenes and two blocks in two viewpoints (Nives Ghezzo, then Flavia Zennaro), late summer 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 27 December 2026: all four choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
+
+**The four choices, each RULED (a)** (basis and cost are in the intake):
+
+1. **He is in the room while his job is argued over:** (a) as drafted: he is at his end of the bench with his figures and hears it, nobody asks him, and he is asked on the slate the next morning; (b) the same scene with nobody remarking on it once he has gone, so that it is said only in Flavia's head the next morning.
+2. **His day, and the first of his three opinions:** (a) as drafted: at midday he asks whether the time is his too and says that a time said before anything is measured is a guess, she writes that nine times in ten it is right, and neither concedes; (b) the day passes with no question from him, and the opinion stays held.
+3. ***Nothing of mine in that door*:** (a) as drafted: Flavia has never worked on Orsola's street door, which binds Episode 7; (b) cut the line, and leave Episode 7 free.
+4. **The sentence in which Nives sees it:** (a) keep *"picked out the one door she would find it hardest to keep her hands off, and she had not picked it by accident"*; (b) cut it, and end on the reasons agreed to.
+
+**Settled in the intake and his to overrule:** eleven items, among them that no count of years is printed; that *"I don't know yet"* is not said and stays whole for Episode 7; that her book is shut, with one table left of three; no robot, no hand signal and no mention of the card; and that why he came up and his second and third opinions stay held. **Committed about the door:** six points, listed in the intake; the page does not say what is wrong with it, or what Orsola knows. Opus read the draft first and corrected one slip (the intake). **Not run:** the counter-critic.
+
+---
+
 ## S24E05, *Again, Slower* — `intake-2026-12-26-s24e05.md`, 26 December 2026 — DRAFTED by Fable on his *"Start Episode 5"*; RULED 26 December 2026, *"Publish as recommended"*, (a) on all four
 
 His direction, 26 December 2026, verbatim (`origin: his`): *"Start Episode 5"*. One chapter, S24E05C01, three scenes and four blocks in two viewpoints (Flavia Zennaro; Tullio Ravagnan; Flavia Zennaro, then Tullio Ravagnan), early summer 2827 UCSD, drafted on the ruled treatment and the six ruled designs (`origin: accepted`). The prose beyond them is `origin: extension`. **RULED 26 December 2026: all four choices (a), and the chapter approved to publish** (`origin: accepted`), verbatim *"Publish as recommended"*. He read the whole chapter in chat, with each choice in short.
