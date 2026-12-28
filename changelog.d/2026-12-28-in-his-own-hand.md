@@ -1,0 +1,3 @@
+### Added
+
+- **S25E06C01, *In His Own Hand*, Episode 6 of Season 25** (`src/seasons/s25/e06/`, `story-bible/starship-design.md`, `story-bible/scene-draft-2026-12-28-in-his-own-hand.md`, `story-bible/open-questions.md`, 2026-12-28). A new watch bill, and a leaf from Thavren. Drafted by Fable, dates recomputed and the letter compared with the published reading by Opus, and published unchanged at Dermot's *"Yes, publish it and add all three"*, with (a) on its five choices. Sheet M gains the bill from 11 May. The chapter description, its canon facts and the episode introduction are chosen, not ruled. No picture yet. `origin: accepted`.

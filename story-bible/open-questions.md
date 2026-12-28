@@ -243,6 +243,24 @@ reading*.
 
 ---
 
+## S25E06C01, *In His Own Hand* — `scene-draft-2026-12-28-in-his-own-hand.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the seven published chapters; PUBLISHED 28 December 2026 as S25E06C01, *"Yes, publish it and add all three"*, (a) on all five choices
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"Yes, publish it and add all three"*: (a) on all five choices, the chapter published unchanged. The paragraphs below are as first written.
+
+**HELD, not ruled.** Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 6"*. A note sent during the drafting, verbatim (`origin: his`): *"The 'Commander' as a role rather than a rank"*; the draft keeps *the commander* and *the pilot* in lower case as jobs, and says once of each that the rank is Chief and Principal. The file is the draft, and Dermot reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 6 one chapter, and this is it.
+
+**What it holds.** Part A is a small design: the calendar to 13 May 2830 and why the day is 11 May; who moves the arm for the bench, and the count of cores; the bill before and after, day by day to 24 May; what the bill takes away and what Ruairi has of it; the mail, at forty-three minutes and seven months; and what Ruairi and Mekk each know. Part B is the chapter, three scenes of 3,538 words with viewpoints for Ruairi Reyne and Jaro Mekk, all on 11 May 2830. The four lines of the letter are the ruled design's and the reading under them is S25E00C01's, both put in and compared by script. Part C is the notes.
+
+**The five choices, each with a recommended (a):**
+
+1. **How much Ruairi is seen to take from the leaf.** (a) He reads it twice, writes nothing, and leaves it face up on the ledge; (b) the same, and he puts it with the pages he keeps from the times he was wrong; (c) less, with the second reading seen only by Mekk.
+2. **What Ruairi does about the bill.** (a) He sees what it moves, tells nobody, and leaves the table for his board when the bread is begun; (b) he does nothing at all; (c) he asks the commander for the late watch back on one day at each site.
+3. **How Mekk gives the hour.** (a) To the second board first, and then down the house; (b) to the house, once, as always; (c) to the Cadet only.
+4. **The day.** (a) 11 May 2830, at the seventh site, with the burn on the thirteenth; (b) 30 May, with the burn on 8 June; (c) 12 May, the day before the burn.
+5. **Whether it stands as S25E06C01.** (a) As drafted, once Opus has recomputed part A; (b) with the bench working its own arm; (c) redrafted to open on the mail.
+
+**Flagged in the file:** the day and every hour are chosen; the arm is worked from the second board for the bench, on the bench's word, and a core wants it six times; the plain-day meal stays at fourteen hundred, so the bread is made after it, which bears on the design's *"in the galley at 1400"* for Episode 7, chapter 2; a rigger never has the night before an outing, and Sol has six nights running at each site; Thol has eight hours between his last late watch and his first day watch; cargo mail is dated by the bag and the month; Mekk's second and third accounts of the Cadet are new; the hour of the burn is given twice. S25E03C01's canon fact that Thol keeps the late watch would become dated, and no published sentence becomes untrue. The chapter opens on the bill and not on the mail. **Not run:** Opus's check of the figures, the counter-critic, a panel read, and the site build.
+
 ## S25E05C01, *A Full Watch* — `scene-draft-2026-12-28-a-full-watch.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the six published chapters; PUBLISHED 28 December 2026 as S25E05C01, *"All as recommended"*, (a) on all five choices
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*: (a) on all five choices, the chapter published unchanged. The paragraphs below are as first written.
