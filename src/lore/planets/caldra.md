@@ -4,7 +4,7 @@ title: "Caldra"
 category: "Locations"
 tags: [caldra, ice-moon, biosphere-moon, locations]
 description: "An ice-shelled moon of a gas giant whose ocean has never been lit: its only warmth comes up through the floor, its life is rooted where the warmth comes out, and its water runs one way along each fault for longer than anyone has been there to measure."
-plain: "Caldra is an ice-covered moon of a gas giant with a deep, dark ocean under its shell. No starlight has ever reached the water; its only warmth rises through the floor along fault zones, driven by the tidal flexing of its core, and all its life crowds into the metre of water around each vent. The vents wander, quake and collapse, and that is what kills there — nothing found there hunts anything big enough to see. The water runs one way along each fault. The moon has a catalogue number and no name of its own."
+plain: "Caldra is an ice-covered moon of a gas giant with a deep, dark ocean under its shell. No starlight has ever reached the water; its only warmth rises through the floor along fault zones, driven mostly by the tidal flexing of its core, and all its life crowds into the metre of water around each vent. The vents wander, quake and collapse, and that is what kills there — nothing found there hunts anything big enough to see. The water runs one way along each fault. The moon has a catalogue number and no name of its own."
 known: specialist
 galaxy: "Milky Way"
 locationType: "Moon"
@@ -21,6 +21,10 @@ Most worlds are surveyed from above. Caldra was surveyed from below its own sky,
 Caldra's ocean is not warmed from above. The moon's orbit is slightly eccentric, and the gas giant's pull flexes the rocky core every few days as the moon swings nearer and further, and the flexing heats the rock. The heat comes out of the floor of the ocean along a small number of long fault zones, as hot water forced up through the rock: at the mouth of a vent it is hot enough to scald, and a metre away it is the near-freezing water of the open ocean. Everything alive on Caldra lives in that metre.
 
 The vents do not stay put. A fault releases its heat where the rock is cracked, the cracks seal with the minerals the hot water drops, and the water finds a new way up a little further along. A vent field lasts for centuries; any one vent in it wanders by a few metres a year, cools in one place and opens in another. A body that cannot move with its warmth dies when the warmth leaves it.
+
+Left alone, the tide would end itself. The flexing that warms the rock also makes the orbit rounder, and a moon on a circular orbit is not flexed. Caldra's orbit does not round off, because another of the gas giant's moons keeps step with it and pulls it out of true again and again.
+
+If that step were ever lost, the tide's heat would halve over some tens of millions of years. The rest would not go with it: about a quarter of the warmth comes from slow radioactive decay in the rock. The ice would thicken, and the vents would be fewer. Nothing at a vent could tell that loss from the ordinary kind, because vents go cold on Caldra all the time. The orbit would show it first. The survey measures the orbit, and it holds.
 
 ## The Pressure and the Floor
 
