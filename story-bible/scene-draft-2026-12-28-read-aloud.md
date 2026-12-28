@@ -1,6 +1,8 @@
 # Scene draft — *Read Aloud*: the leg out to the trailing swarm (28 December 2026)
 
-**Status: HELD for Dermot's reading. Unpublished, story-bible only. Drafted by Fable (Fable 5.2) on 28 December 2026.** Not a chapter file: no front matter, no `comment_id`, nothing under `src/` or `lib/`, no image prompt, and `starship-design.md` is not edited. Nothing here is canon until he has read it and it is published. The slot is S25E02C01, the one chapter of Episode 2 of Season 25, *Somebody to Come To* (*Young Star Rangers*). The title is the treatment's working title.
+**PUBLISHED 28 December 2026 as S25E02C01** (`src/seasons/s25/e02/s25e02c01.md`), (a) on all five choices (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*. The scenes are published unchanged, and the chapter is the text of record from that day. The line for sheet M is added.
+
+**Status, as first written: HELD for Dermot's reading. Unpublished, story-bible only. Drafted by Fable (Fable 5.2) on 28 December 2026.** Not a chapter file: no front matter, no `comment_id`, nothing under `src/` or `lib/`, no image prompt, and `starship-design.md` is not edited. Nothing here is canon until he has read it and it is published. The slot is S25E02C01, the one chapter of Episode 2 of Season 25, *Somebody to Come To* (*Young Star Rangers*). The title is the treatment's working title.
 
 **His words.** Asked for on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 2"*. The brief for this file came from the coordinating session and is not his words.
 
