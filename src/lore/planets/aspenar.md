@@ -4,7 +4,7 @@ title: "Aspenar"
 category: "Locations"
 tags: [aspenar, federation-of-sentient-beings, dome-world, mining-world, locations, orbital-habitat]
 description: "A rocky, resource-rich member world of the Federation of Sentient Beings — gravity close to 9.8 m/s² on a barren surface too bright and too metal-rich to walk unshielded, worked by humans and Federation species alike from bio-domes and orbital habitats."
-plain: "Aspenar is a barren, resource-rich planet in the Calder's Reach System and a charter member of the Federation of Sentient Beings. Its dense core gives it a surface gravity close to 9.8 m/s², so a human weighs there about what they would on Earth. It also puts iron, lanthanides (metals, some of them used in strong magnets) and heavy metals within reach of the crust, but the surface is too bright and radiation-laden to walk unshielded. People live under sealed domes and in an orbital ring, each species in its own air. Its refined ore and alloy, sold under long Federation contract, are the material backbone of the Federation's support for the Star Rangers."
+plain: "Aspenar is a barren, resource-rich planet in the Calder's Reach System and a charter member of the Federation of Sentient Beings. Long ago a collision tore away much of its rock and left a small world that is mostly iron core. That gives it a surface gravity close to 9.8 m/s², so a human weighs there about what they would on Earth. The collision also left iron, lanthanides (metals, some of them used in strong magnets) and heavy metals close to the surface, but the surface is too bright and radiation-laden to walk unshielded. People live under sealed domes and in an orbital ring, each species in its own air. Its refined ore and alloy, sold under long Federation contract, are the material backbone of the Federation's support for the Star Rangers."
 known: learned
 era: recent
 galaxy: "Milky Way"
@@ -20,7 +20,9 @@ No survey report calls Aspenar beautiful. Every survey report calls it valuable,
 
 ## Why Anyone Stayed
 
-Aspenar's core is unusually dense even for a rocky world of its size, a consequence of an ancient collision history its geologists are still reconstructing from the debris field still tracked in Calder's Reach. That density gives Aspenar a surface gravity close to 9.8 m/s² despite a diameter well short of what gravity like that should require. It means the same iron, lanthanide, and heavy-metal deposits that built the planet's core are also, in far shallower and far more convenient concentrations, sitting in its crust.
+Aspenar is mostly core. An ancient collision, whose history its geologists are still reconstructing from the debris field tracked in Calder's Reach, stripped away much of the planet's mantle and left a small world made mostly of iron. That gives Aspenar a surface gravity close to 9.8 m/s² despite a diameter well short of what gravity like that would require of a world with its mantle intact.
+
+The same collision is why its metals can be mined. The rock that remained had melted. As it set again, the lanthanides, which hardly enter iron and fit poorly into most minerals, gathered in the last of the melt, close under the surface. Most of the iron and the heavy metals that go with it lie in the core, beyond any mine. Much of the metal in the crust was thrown up in the collision and fell back too late to sink. It and the lanthanides sit in shallow and convenient concentrations.
 
 The system's star runs hot and bright for its class, and Aspenar orbits closer to it than comfort would dictate. Surface daylight arrives with a UV and hard-radiation load that the unshielded skin of any known Federation species cannot tolerate for more than minutes. No terraforming proposal has ever been costed as cheaper than just building downward and staying under glass.
 
