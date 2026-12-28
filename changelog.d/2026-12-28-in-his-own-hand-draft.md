@@ -1,0 +1,3 @@
+### Added
+
+- **A held draft of S25E06C01, *In His Own Hand*** (`story-bible/scene-draft-2026-12-28-in-his-own-hand.md`, `story-bible/open-questions.md`, 2026-12-28, Fable). Drafted at Dermot's *"Draft Episode 6"* on the rulings of 27 December 2026 (`origin: accepted`) and the seven published chapters of Season 25; Dermot reads it before anything is published. It holds a small design of 11 May 2830 UCSD, the new watch bill, the cores and the mail, and three scenes of 3,538 words with viewpoints for Ruairi Reyne and Jaro Mekk. The letter's text was copied and compared by script. Five choices are Dermot's, each with a recommended (a). Everything it adds is `origin: extension`, and Opus has not yet checked its figures. Story bible only.
