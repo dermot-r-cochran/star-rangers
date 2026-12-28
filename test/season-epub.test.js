@@ -5,6 +5,7 @@ const os = require("os");
 const path = require("path");
 const zlib = require("node:zlib");
 const { buildSeasonEpub, chapterHtml, zip, STILLS } = require("../lib/season-epub");
+const { parseSeasonBack } = require("../lib/season-back");
 
 // Reads a zip back through its central directory, checking each local header.
 function unzip(buf) {
@@ -81,4 +82,22 @@ test("a season book lists every file, dates itself and is the same twice", () =>
   assert.match(files.get("OEBPS/title.xhtml").raw.toString(), /Updated 28 December 2026/);
   assert.match(files.get("OEBPS/nav.xhtml").raw.toString(), /Episode 1[\s\S]*s99e01c02\.xhtml/);
   fs.rmSync(srcDir, { recursive: true });
+});
+
+test("the back section follows the last chapter and is in both contents lists", () => {
+  const back = parseSeasonBack("<!-- note -->\n## People\n\n- **Ann Lee**: Mends doors & stairs.\n\n## Words\n- **The lean**: How a wall stands.\n");
+  const chapters = [{ id: "s99e01c01", episode: 1, chapter: 1, title: "One", timestamp: "T", location: "L", povs, raw: "Text.\n" }];
+  const build = (more) => unzip(buildSeasonEpub({ season: 99, updated: "2026-12-28", siteName: "Site", siteUrl: "https://example.org/", srcDir: os.tmpdir(), chapters, ...more }));
+  const files = build({ back });
+  assert.match(files.get("OEBPS/back.xhtml").raw.toString(), /<dt>Ann Lee<\/dt><dd>Mends doors &amp; stairs\.<\/dd>/);
+  assert.match(files.get("OEBPS/content.opf").raw.toString(), /idref="s99e01c01"\/><itemref idref="back"\/><\/spine>/);
+  assert.match(files.get("OEBPS/nav.xhtml").raw.toString(), /href="back\.xhtml">People, places and words/);
+  assert.match(files.get("OEBPS/toc.ncx").raw.toString(), /playOrder="2"[^]*src="back\.xhtml"/);
+  assert.ok(![...build().keys()].includes("OEBPS/back.xhtml"));
+});
+
+test("a back list that cannot be read stops the build", () => {
+  assert.throws(() => parseSeasonBack("- **Ann**: No heading.\n"), /line 1/);
+  assert.throws(() => parseSeasonBack("## People\nAnn mends doors.\n"), /line 2/);
+  assert.throws(() => parseSeasonBack("## People\n"), /no entries/);
 });

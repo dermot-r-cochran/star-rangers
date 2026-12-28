@@ -15,6 +15,7 @@ const { isPlaceholderImage } = require("./lib/placeholder-marker");
 const { seasonPortraits } = require("./lib/season-portraits");
 const { chapterNeighbours, episodeNeighbours, seasonNeighbours } = require("./lib/episode-nav");
 const { buildSeasonEpub, lastChanged, longDate } = require("./lib/season-epub");
+const { seasonBack, backFile } = require("./lib/season-back");
 const { readingMinutes, chapterPosition } = require("./lib/reading-time");
 const { shortSetting } = require("./lib/short-setting");
 const { followNeighbours } = require("./lib/follow-character");
@@ -735,11 +736,11 @@ module.exports = function(eleventyConfig) {
     if (!own.length) return null;
     const code = `s${String(season).padStart(2, "0")}`;
     const updated = lastChanged(
-      own.map((c) => c.inputPath),
+      [...own.map((c) => c.inputPath), backFile(season)],
       own.map((c) => new Date(c.data.date).toISOString().slice(0, 10)).sort().pop()
     );
     const file = buildSeasonEpub({
-      season, updated,
+      season, updated, back: seasonBack(season),
       siteName: site.name,
       siteUrl: `${String(site.canonicalBase || site.url).replace(/\/+$/, "")}/seasons/${code}/`,
       buildTier: getEdition().tier,
