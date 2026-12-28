@@ -69,6 +69,6 @@ Eden remains active. It is now designated a Class I Fold-Proximate Research Plat
 
 Who may come to live at Eden is the habitat's own decision, made on its civil side by [the common custom of the Compact's habitats](/star-rangers/lore/orbital-habitats-compact/#coming-to-live-in-a-habitat). A research platform beside a fold route is most often short of the studies and trades its research depends on, though the record does not hold what Eden names at present.
 
-The route is now mapped, monitored, and named: the Eden Passage.
+The route is now mapped, [monitored](/star-rangers/lore/eden-fold-approach-watch/), and named: the Eden Passage.
 
 *Patience First* was found in 2732 UCSD. The crew were alive. The classified record contains the full account. Publicly, only this is stated: they were found by entities who were not human, not [Krenyi](/star-rangers/lore/krenyi/), and not mechanical—and who had been waiting for someone to arrive.

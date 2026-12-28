@@ -294,6 +294,26 @@ Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Start the characte
 
 **Flagged in the file:** twelve small things are chosen and listed, among them that Dhaven's page uses the name and no pronoun, as the chapter does, after stating that an Ovruhn individual is *they*; that Vesh's page is built on counting; and that Sol's is a list. Six things were found unsettled and left: where the shared table was in the autumn of 2826, which voyages Tennant made in the *Made Fast*, whether Vesh was the Deputy of 2826, Sol's watch after 11 May, Dhaven's pronoun in prose, and that the Young Star Rangers edition carries the three viewpoint pages by the cast rule and leaves out Tomasi's, Thol's, Vesh's and Sol's, which is for Opus to settle before the pages land. No chapter was found to contradict another. No link is added from a lore page, since no rule asks for one, and the three viewpoint ids already match the chapters' `povs:`. **Not run:** an Opus read, the critic skills as skills, and the site build.
 
+---
+
+## The fold-approach watch: its hours, and what is in the housings — `intake-2026-12-28-fold-approach-watch.md`, 28 December 2026 — RAISED by Fable while gathering the lore page; NOT RULED; nothing waits on it
+
+**Not a block.** The page *The Fold-Approach Watch* (`src/lore/eden-fold-approach-watch.md`) is published with both points marked as things the record does not hold. Each is a design point that a later chapter at the hatch might want. `origin: extension` for the page; the options below are proposals only.
+
+**1. When a shift runs, and who is nearest between shifts.** Season 9's shift is an afternoon one that ends *"at the hour"*; S10E02C01 has both officers in the compartment at *"Ring's night, the thirty-first day"*; the day counts give one shift a day (S10E06C01, *"fifty-six shifts since"*); and in S09E07C02 Smith shuts the hatch behind her at ring's night. No chapter states an hour or a second officer.
+
+- (a) **Recommended: leave it unstated.** The page's absence stands, and a chapter that needs an hour gives one. It costs nothing and keeps *"the nearest qualified officer"* a sentence the reader weighs.
+- (b) One stood shift a day at an hour the Field Officer sets, moved when a notice names a window (which fits the thirty-first day); between shifts the instruments call the Field Officer.
+- (c) Other Field Officers stand the other shifts and the record has not met them. This sits badly with a file that holds four Field Officers' hands one after another.
+
+**2. What is in the six housings.** The rack and its six lights are in the compartment (S09E01C01). The six instruments hang from approach mount three under the dock ring (S10E01C03), on the far side of the ring (S10E02C01). One of the habitat's notified works was *"a housing re-seated twice"* (S10E02C01).
+
+- (a) **Recommended: leave it unstated,** as the page does, until a picture or a chapter needs it. If a picture needs it first, it goes through `starship-design.md`.
+- (b) The housings hold each instrument's own recorder and its light, and the sensing part hangs at the mount, joined by the conduits the habitat certifies.
+- (c) The housings are the instruments, and the compartment's wall is itself carried by the member. This would move the compartment under the dock and clashes with *"the far side of the ring"*.
+
+---
+
 ## S25E07C02, *No Entry for That Day* — `scene-draft-2026-12-28-no-entry-for-that-day.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the nine published chapters; PUBLISHED 28 December 2026 as S25E07C02, *"Publish as recommended"*, (a) on all six choices; Season 25 complete
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"Publish as recommended"*: (a) on all six choices, with two repairs that Opus had recommended. The paragraphs below are as first written.
