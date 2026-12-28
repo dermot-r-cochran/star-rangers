@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page and a design sheet for the *Fel Trohen*, High Captain Wender's command ship** (`src/lore/fel-trohen.md`; `story-bible/starship-design.md`, sheet O; 2026-12-28, Fable). The page gathers what three chapters of Season 5 say: the hull seen once from a yard's tender, the records deck, the offices, the flight deck, three days across a theatre, and an order brought back unsent. The name stays unglossed. Class, size, yard and the previous High Captain are marked absent, and no figure comes from the sheet. `origin: his` for the direction of 15 December 2026; `origin: extension` for the choices, listed with nine unmended seams in `story-bible/intake-2026-12-28-fel-trohen.md`. No other page is changed. No picture yet.

@@ -2083,6 +2083,341 @@ by its work.
   14. The count: 11 + 1 + 4 = 16 at the order; 1 + 4 = 5 at 0531;
       3 + 3 + 3 + 2 = 11; 4 × 3 = 12.
 
+### O. A High Captain's command ship (the *Fel Trohen*, High Captain Wender's from 2831 UCSD)
+
+Added 28 December 2026 under Dermot's standing direction of 15 December
+2026, verbatim *"add new characters, locations, lore, chapters, seasons and
+episodes when Fable has spare capacity"*, for the lore page
+`src/lore/fel-trohen.md` of the same day
+(`intake-2026-12-28-fel-trohen.md`). The design is Fable's (Fable 5.2).
+Every designed point is `origin: extension` and is *chosen, not ruled*: his
+to amend. Each figure is marked *canon*, *derived*, *assumed* or *chosen*.
+**Opus has not yet checked the sums.** They are numbered at the foot, each
+with its working. Nothing here is canon until a page carries it, and the
+lore page carries none of this sheet's chosen or derived figures. No
+picture is made from it, and no prompt is written. **Principle 12's open
+item stands.** The class, the size, how a session is hosted and the reason
+for the slower arrival are his. This sheet coins no class, says nothing of
+how a session is hosted, gives no reason for the slower arrival beyond
+mass, and chooses a size only so that the sums can be done.
+
+- **What the record gives** (canon). The order of late spring 2831 UCSD
+  has *"Command ship: Fel Trohen, at yard, crewed."* (S05E00C02). The
+  staff's schedule *"ran to three pages. Records. Weighing. Relay. A watch
+  across the whole theatre's traffic."*, with *"Every post on it filled
+  from the lists, by the Corps, in the ordinary way, except one"*, the
+  chief of staff. From outside, once, from *"the yard's own tender"*:
+  *"the hull was long and deep and had the lines of a thing built to carry
+  weight and keep it dry. Not a ship. A building with a drive in it."*
+  Inside: *"A records deck, two decks of it"*, with the theatre's files
+  coming aboard *"in sealed crates"* and *"the people who weighed them
+  already at the desks"*; *"A relay watch across the whole theatre's
+  traffic."*; *"A room with a long table and a seal on the wall where the
+  Council would sit when it sat here."*; the High Captain's office, *"the
+  size of a Line Captain's cabin"*, which *"had been the previous High
+  Captain's, and still looked it"*; *"A chief of staff's office beside it,
+  empty."*; and the flight deck, of which the chapter says *"It was
+  small."* A Principal holds the flight deck, *"a pilot on the navigation
+  track with a certified boundary plate beside the rank bars"*, and gives
+  the High Captain *"the hull's sheet"*, which has a transit column. On
+  the first day people stand, sit and work at desks, and crates come
+  aboard, while the hull lies at the yard. Six weeks on (S05E02C01) an order goes
+  *"across the eight paces to the other door, which stood open, as it had
+  since the first day"*; the staff office sends by *"the relay"*; a
+  bulkhead of the High Captain's office keeps the outline of *"the previous
+  High Captain's theatre chart"*; and of the records deck, *"They keep what
+  comes down for fair copy, sent or unsent."* In the early autumn the hull
+  is *"in at Threshold that week for the inspection review"* (S05E06C02).
+  `star-rangers-command-hierarchy.md` has a command ship as *"less a
+  starship than a headquarters that moves"*, and says *"The record does not
+  gloss the name"*. The record gives no class, yard, year, size, mass,
+  drive or registry, no count of the people aboard, and no picture of the
+  outside: `images.md` says *"The hull is not pictured."* and *"The ship
+  still has no sheet."* This is the sheet.
+- **Purpose** (canon; principle 12). A High Captain answers for a theatre,
+  and no message outruns a hull (principle 4). So the theatre's command,
+  its records and the people who weigh them travel with her, and the ship
+  is *"crewed for that work rather than for flying"* (the same page). It
+  is sheet N's opposite. A Line Captain's ship carries one officer, a
+  small crew and a set of certified instruments, and is the quick one. A
+  command ship carries a theatre, and is the slow one. It is unarmed, like
+  every Ranger hull (principle 12).
+- **The transit column** (canon; two checks derived; no speed and no
+  distance). *"A Line Captain's ship made the far side of a theatre like
+  this one in a day; a Star Captain's flagship, which she had just stepped
+  off, in two. The* Fel Trohen *made it in three, laden, and would always
+  be laden, because what she carried was the theatre, and a theatre did not
+  get lighter."* The record gives a theatre no size and a corridor's mouth
+  no place, so no speed and no distance is worked from the column here, as
+  on sheet N. Two checks bound what it can be.
+  1. *It is not a sub-light figure.* On sheet I's law at the record's
+     product of 3.5 kW/kg, a day from rest to rest covers √(3,500 ×
+     86,400³ ÷ 8) = 531,202 km, which is 1.77 seconds by light, and even
+     that asks 0.285 m/s², 29 thousandths of a g, where the page allows
+     *"a few thousandths of a g"*. At the 0.0434 m/s² of sheet N's own
+     leg, a day covers 0.0434 × 86,400² ÷ 4 = 80,995 km. A summary from the far side of this theatre
+     was *"thirty hours on the relay"* (S05E02C01), where light would
+     have crossed either distance in under two seconds. So the column is
+     a figure for a crossing by channel, with sub-light ends.
+  2. *Mass alone does not make three days of one.* For the same sub-light
+     leg, sheet I's law gives a time that goes as the product to the power
+     of minus one third. This hull's product is 0.45 kW/kg (*Mass and
+     power*, below) against sheet N's 3.5, so every sub-light leg takes it
+     (3,500 ÷ 450)^(1/3) = 1.98 times as long. Three times as long would
+     need a product of 3,500 ÷ 27 = 130 W/kg. And the time spent in a
+     corridor is no hull's to shorten: *"on the order of one light-year per
+     day"* is *"close to a ceiling"* for any vessel (`ftl-mechanics.md`).
+
+  So on these masses the hull's weight gives part of the difference and
+  not all of it. The rest is not worked. The chapter has the other half
+  in the yard's own note: *"We can shave it a little with the records deck
+  sealed and the relay watch standing down for the transit, if a crisis
+  asked."* That is canon wording. It says that a headquarters at work
+  costs the hull time in transit, and it does not say how. No mechanism
+  is given here. It is the open item's *reason for the slower arrival*,
+  and it is his.
+- **The relay's clock** (canon; only added up). The summary was *"thirty
+  hours on the relay"* coming, and the order *"would be thirty hours going
+  back"*: sixty hours, which is the chapter's *"sixty hours the round
+  trip"*. The station is *"three days away"* as this hull flies, 72 hours,
+  so the relay is 72 ÷ 30 = 2.4 times as quick as the hull. It is slower
+  than a Line Captain's ship, by 30 ÷ 24 = 1.25. The reply is in the
+  theatre's summary *"on the ninth day"*. Nothing is derived from these
+  but the two ratios.
+- **Complement** (canon for who is named; the count *chosen*, for the
+  sums only). The chapters fix the High Captain; the chief of staff, a
+  Chief; a Principal on the flight deck; the people who weigh the files;
+  and a clerk of the records deck. They give no number. Principle 11
+  sizes a crew by the people-work, and here that is weighing, keeping and
+  watching. The sheet takes **54 aboard and berths for 60**:
+
+  | Post | Count | Mark |
+  |---|---|---|
+  | The High Captain | 1 | canon |
+  | The chief of staff | 1 | canon |
+  | Weighing: the desks of the staff | 16 | chosen |
+  | Records | 12 | chosen |
+  | The relay watch: four seats, three watches | 12 | chosen |
+  | The flight deck: the Principal and three, one seat a watch | 4 | canon that a Principal holds it; the three *chosen* |
+  | Plant and hull, beside the hull's machines | 2 | chosen |
+  | Medical | 2 | chosen |
+  | Mess and stores | 4 | chosen |
+  | **Aboard** | **54** | |
+
+  That is 53 posts on the schedule and the High Captain. It lies inside
+  the Lee-class's forty to sixty, which principle 11 calls the largest
+  crew in the record, and does not pass it. The schedule's four heads are
+  read as three departments: scene 3 of the chapter has *"A relay watch
+  across the whole theatre's traffic"* as one thing. Six berths are in
+  hand for people in passage. No berths are counted for a sitting
+  Council: the number of High Captains is not on record, and how a
+  session is hosted is the open item's.
+- **Weight** (derived from principles 6, 7 and 13; the figures *chosen*).
+  The staff lives aboard, so the weight is spun (principle 13). The
+  relay watch's arrays and the hull's instruments must hold still, so the
+  hull carries no net angular momentum (principle 7): **two rotors of two
+  arms each, turning opposite ways** at the same rate, with a house at
+  the end of each arm. **The rotors turn at the berth.** The chapter has
+  people standing, sitting and at desks on a hull lying at a yard, and
+  nothing but spin gives a moored hull weight. Floors **60 m from the
+  axis at 3 rpm**: 60 × 3² ÷ 895 = **0.60 g**, a turn in twenty seconds,
+  a floor speed of 18.8 m/s. These are the figures of sheets I and N: a
+  command ship is given no heavier a floor than the hulls it commands.
+  Each house is a cylinder **10 m across and 36 m long**, lying along the
+  axis so that its decks run long and level: 2,827 m³ a house, 11,310 m³
+  in all, 188 m³ a berth. Each has three decks, at 60 m, 56.5 m and 53 m
+  from the axis, which weigh 0.60, 0.57 and 0.53 g. The four houses are
+  (*chosen*):
+  - *the records house*, forward rotor: the records deck on its lower two
+    decks, which is the chapter's *"two decks of it"*, and the flight deck
+    on the deck above, so that the High Captain *"went down to the records
+    deck"* from it;
+  - *the staff house*, forward rotor, on the other arm: the weighing
+    desks, the High Captain's office and the chief of staff's office
+    eight paces apart on one deck, and the relay watch;
+  - *the table house*, after rotor: the room with the long table, the
+    mess and the medical bay;
+  - *the berth house*, after rotor, on the other arm.
+
+  Under drive, down leans aft by about a tenth of a degree (*Figures*, 9).
+  Two equal rotors turning opposite ways leave the hull no net spin to
+  fight, so it is swung at turnover without braking either (*chosen*, on
+  principle 7), and the work in the houses does not stop.
+- **The shell** (*chosen*, to meet the chapter's words). The rotors turn
+  inside a fixed, unpressurised shell: a plain cylinder **132 m across and
+  80 m long** (2 + 36 + 4 + 36 + 2), closed at both ends, which does not
+  turn. It gives the hull the outline the chapter reports: long and deep,
+  and a building more than a ship. It has three uses. Tenders, boats and
+  couriers can come alongside a headquarters at any hour without an arm
+  sweeping past them. The still surface carries the relay watch's arrays.
+  And the houses are shaded from the sun and from the radiators. It is
+  thin: 60,545 m² at about 10 kg/m² (*assumed*) is 605 t. It is not the
+  shield (*Shielding*, below). What Wender meant by *"keep it dry"* is the
+  chapter's and is not explained here.
+- **Mass and power** (derived by sheet I's law; the masses *chosen*). The
+  plant is **sheet N's plant**, 3.6 GW of jet power, in a hull five times
+  sheet N's weight when light. That is the design: a headquarters is not
+  built round its drive.
+
+  | Quantity | Working | Value | Mark |
+  |---|---|---|---|
+  | The hull light, with its reserve | plant and drive 300 t; radiators 170; spine, tank frame and tanks 330; two rotors with four arms and four houses, fitted, 1,940; the shell 610; the records and their cases 200; the relay arrays and the hull's instruments 60; collar, locks and cradles 60; four boats 40; stores 90; reserve water 200 | **4,000 t** | chosen (the shell and the records *assumed*) |
+  | Laden, at departure | 4,000 × 2 | **8,000 t**, of which 4,000 t is water for the drive | chosen |
+  | Jet power | sheet N's plant | **3.6 GW**, 0.45 kW/kg laden | chosen |
+  | The product | 0.45 kW/kg × (2 − 1) | **0.45 kW/kg**, against the record's 3.5 | derived |
+  | A leg of 1 AU, rest to rest | *T* = [8*d*² ÷ 450]^(1/3), with *d* = 1.495979 × 10¹¹ m | 7,354,890 s: **85.1 days** | derived |
+  | Acceleration on that leg | 4*d* ÷ *T*² | 0.0111 m/s², 1.13 thousandths of a g | derived |
+  | Peak speed, at turnover | *aT* ÷ 2 | 40.7 km/s | derived |
+  | Mass at turnover | 1 ÷ (1/8,000,000 + *a*²*T* ÷ 4*P*) | 5,333 t (33% of the departure mass shed) | derived |
+  | Exhaust speed and thrust, laden | 2*P* ÷ *ma*; *ma* | 81.4 km/s; 88.5 kN | derived |
+  | Exhaust speed and thrust, light | the same at 4,000 t | 162.7 km/s; 44.2 kN | derived |
+  | Fusion fuel for the leg | 2 × 3.6 × 10⁹ W × 7,354,890 s ÷ 3.4 × 10¹⁴ J/kg | 155.8 kg | derived |
+
+  The same law gives 0.5 AU in 53.6 days and 1.5 AU in 111.5, against
+  sheet N's 27.1 and 56.3. Water is the reaction mass, as on sheets I, L
+  and N. The houses' 1,940 t is sheet N's ratio (120 t for 700 m³) taken
+  to 11,310 m³. The records' 200 t is the least supported figure on the
+  sheet: no page says what a theatre's files weigh, or what they are kept
+  on. Two things a checker will meet:
+  - *The hull flies far below the record's product*, 0.45 against 3.5.
+    The page's Mars and Jupiter times are a working hull's, and this is
+    not one. Light, it is 0.9 kW/kg, under the working figure of 1.
+  - *The acceleration is at the low edge of the page's words.* A little
+    over one thousandth of a g is fewer than *"a few thousandths"*. That
+    is what the same plant does with more than twice the mass.
+- **Heat, and what is lit** (derived; principle 8, sheet I's convention).
+  Waste heat is taken as equal to jet power, 3.6 GW, so the radiators are
+  sheet N's: 17,011 m², two flat panels in one plane, one each side of
+  the spine, each 63 m by 135 m, 170 t at about 10 kg/m² (*assumed*). The
+  headquarters' own heat is small beside the plant's: taken as 1 MW
+  (*assumed*), it needs 4.7 m² of panel. Under drive the panels glow a
+  dull orange, because they would, and they are the one lit thing on the
+  hull. With the drive down, as at a yard, nothing is lit but a steady
+  point at the collar.
+- **Shielding** (*chosen*; the chapters say nothing of it). The water is
+  the shield, as on sheet N. The tank frame lies between the houses and
+  the plant, and a storm cell inside the tanks seats sixty for the hours
+  of a star's event. A house on an arm cannot carry a shield of its own
+  (principle 16, and sheet N), and the shell is too thin to be one.
+- **Folds and corridors** (nothing chosen). No chapter has the hull fold,
+  and whether it is fold-capable is not chosen: no scaffold generator is
+  entered in the mass. It is taken to ride the corridors as any vessel
+  does, by phase-lock (`ftl-mechanics.md`), and to hold the Safety Corps'
+  hull certificate as a Ranger hull would (principle 3). No chapter says
+  either thing, and the page says neither.
+- **The relay watch, the boats and the collar** (derived from principle
+  4; the counts *chosen*). Nothing carries a message but a hull
+  (`ftl-mechanics.md`: *"a vessel, drone, or courier"*), so a watch
+  across a theatre's traffic is a watch across what hulls bring and take.
+  The sheet gives it four seats in the staff house and its arrays on the
+  shell, and gives the hull **two cradles for couriers alongside**. The
+  chapters name no carrier for this theatre's relay, and none is chosen.
+  **Four boats** ride cradles forward, for people and sealed cases
+  between hulls. The chapter has the new High Captain cross by the yard's
+  tender, *"which a High Captain did not, as a rule"*, and does not say
+  what a High Captain does as a rule. The nose carries the docking collar
+  and **two locks**, on the spine, which does not turn. Crates come in at
+  the collar, along the spine to a rotor's hub, and down an arm.
+- **The flight deck** (canon that it is small and who holds it; its place
+  *chosen*). On the top deck of the records house, at 0.53 g. A seat for
+  the watch, and the instruments *"in the places she would have put
+  them"*. A board is a matte, still, unlit sheet, read by the light of the
+  room (`src/story-engine/what-the-record-refuses.md`). The hull's sheet
+  is a sheet in that sense too, handed across and read standing. Sheets
+  I, J and L say *no bridge*. This hull has a flight deck because the
+  chapter gives it one, as sheet N's has.
+- **The Council's room** (canon that it exists; its place *chosen*). In
+  the table house: the long table, and the seal on the wall. The number
+  of seats is not chosen, since the number of High Captains is not on
+  record. How a session is hosted (whose ship, by what turn, and how the
+  others come) is the open item's and is not chosen. No chapter shows a
+  session aboard this hull.
+- **Layout** (*chosen*), nose to tail, about **350 m** (8 + 32 + 80 + 12
+  + 54 + 135 + 27):
+  - the nose, 8 m: the docking collar and two locks;
+  - the cradles, 32 m: four boats, two couriers alongside, and stores;
+  - the shell, 80 m, 132 m across, with the two rotors inside it;
+  - the still section, 12 m: the hull's instruments, held still;
+  - the tank frame, 54 m: 10 m across, π × 5² × 54 = 4,241 m³, for
+    4,000 t of water for the drive and the 200 t reserve, with the storm
+    cell inside it;
+  - the radiators, 135 m of spine, 126 m across the two panels;
+  - the plant and the drive, 27 m.
+
+  The shell and the radiators are nearly the same width, so from abeam
+  the hull is one deep block forward and a long flat tail.
+- **The hull's machines, and its mind** (nothing chosen). The council
+  note of 11 December has the hull come *"with its own machines on its
+  own books"* (`intake-2026-12-11-council-seated.md`, choice 8 (a),
+  `origin: accepted`). That is on no page, and this sheet does not put it
+  on one. No chapter gives the hull a systems mind, a name for one, or a
+  made mind on its complement. None is entered in the count of 54, and
+  none is named here.
+- **Stores** (*chosen*). A year for sixty: 60 × 2.0 kg × 360 days =
+  43,200 kg of food at sheet I's issue figure (*assumed* to hold on a
+  Ranger hull), inside the 90 t.
+- **Surface** (principle 5; the *well kept* rule). Dull matte composite
+  in greys, the honest seams of its panels, repairs made in kind. Whether
+  the name is painted is not chosen: the sheets' other hulls are
+  unmarked. The two filed frames of the inside
+  (`s05e00c02.jpg`, `s05e02c01-returned.jpg`) guessed sand-coloured walls
+  and a blue-grey floor, and `images.md` records that as a guess.
+- **For a picture, if one is made** (Opus's). What a frame may use: a
+  plain closed cylinder about 130 m across and 80 m long, with nothing
+  turning that can be seen; a short nose forward of it with a collar and
+  small craft on cradles; a frame of tanks behind it; two long flat
+  radiator panels in one plane, dark with the drive down; nothing lit
+  but a point at the collar. What it may not show: a window band, a
+  glazed nose, a lit flank, a painted name, or any second command ship
+  lying by for a session, which is not designed.
+- **What this sheet keeps shut.** What the name means, whose language it
+  is in, and who gave it. The yard, by name or place. The previous High
+  Captain, by name, people or date, and how the theatre came open. The
+  theatre, by name, extent or posts, and so any distance or speed. What
+  the yard's note would change, and by how much. How a session of the
+  Council or the Triumvirate is hosted, and how many sit. The hull's
+  class, builder and year. Where the hull lay at Threshold, a station on
+  a shore, and where it went after that week.
+- **Figures, for Opus.** Constants used: *g* = 9.80665 m/s²; 1 AU =
+  1.495979 × 10¹¹ m; *c* = 299,792,458 m/s; σ = 5.670 × 10⁻⁸ W/m²K⁴.
+  1. The column's first check: 86,400³ = 6.44973 × 10¹⁴; × 3,500 ÷ 8 =
+     2.82175 × 10¹⁷ m²; the root is 531,202 km; ÷ *c* = 1.77 s; 4*d* ÷
+     *T*² = 0.2846 m/s², 29 thousandths of a g. And 0.0434 × 86,400² ÷ 4
+     = 80,995 km, 0.27 s by light.
+  2. The column's second check: 3,500 ÷ 450 = 7.778; its cube root is
+     1.981. 3,500 ÷ 27 = 129.6.
+  3. The relay: 30 + 30 = 60; 72 ÷ 30 = 2.4; 30 ÷ 24 = 1.25.
+  4. The count: 1 + 1 + 16 + 12 + 12 + 4 + 2 + 2 + 4 = 54; 54 − 1 = 53
+     posts; 60 − 54 = 6 berths in hand.
+  5. The rotors: 60 × 9 ÷ 895 = 0.603 g (0.604 by ω²*r* ÷ *g*); a turn
+     in 20 s; floor speed 2π × 60 ÷ 20 = 18.8 m/s. The upper decks: 56.5
+     × 9 ÷ 895 = 0.568 g; 53 × 9 ÷ 895 = 0.533 g.
+  6. The houses: π × 5² × 36 = 2,827.4 m³; four are 11,309.7 m³; 188.5 m³
+     a berth for sixty. 11,310 m³ × (120 ÷ 700) t/m³ = 1,939 t, entered
+     as 1,940.
+  7. The shell: 2π × 66 × 80 = 33,175 m²; two ends, 2π × 66² = 27,370 m²;
+     60,545 m² in all; 605 t at 10 kg/m², entered as 610. 2 + 36 + 4 +
+     36 + 2 = 80.
+  8. The light hull's parts: 300 + 170 + 330 + 1,940 + 610 + 200 + 60 +
+     60 + 40 + 90 + 200 = 4,000 t; 4,000 × 2 = 8,000 t; 3.6 GW ÷ 8,000 t
+     = 0.45 kW/kg; 3.6 GW ÷ 4,000 t = 0.9 kW/kg.
+  9. The leg of 1 AU: *T*³ = 8 × (1.495979 × 10¹¹)² ÷ 450 = 3.9786 ×
+     10²⁰ s³; *T* = 7,354,890 s, 85.13 days; *a* = 0.011062 m/s², 1.128
+     thousandths of a g; peak 40.68 km/s. The law checks: 1/4,000,000 −
+     1/8,000,000 = 1.25 × 10⁻⁷ per kg, and *a*²*T* ÷ 2*P* is the same.
+     The lean: a person of 70 kg presses aft with the weight of 0.079 kg;
+     down tilts aft by arctan(0.01106 ÷ 5.92) = 0.107°.
+  10. The other legs: 0.5 AU in 53.63 days at 1.42 thousandths of a g;
+      1.5 AU in 111.55 days at 0.99; 5.2 AU in 255.5 days at 0.65.
+  11. Turnover mass 5,333 t; 33.3% shed. Exhaust speeds 81.36 and
+      162.7 km/s; thrusts 88.50 and 44.25 kN. Fuel: 155.8 kg for the leg.
+  12. Radiators: 117,573 W/m² a face; 211,632 W per square metre of
+      panel; 17,011 m²; 2 × 63 × 135 = 17,010 m². One megawatt needs
+      1,000,000 ÷ 211,632 = 4.7 m².
+  13. The tanks: π × 25 × 54 = 4,241 m³. The length: 8 + 32 + 80 + 12 +
+      54 + 135 + 27 = 348 m. The radiators' span: 2 × 63 = 126 m.
+  14. Stores: 60 × 2.0 × 360 = 43,200 kg.
+
 ---
 
 ## How a prompt uses this
@@ -2109,7 +2444,7 @@ by its work.
 - ~~The record's strongest hull material (principle 16).~~ Ruled 20 December 2026, verbatim: *"Allow nanotube hulls by 2826"*. Bulk nanotube-class hulls can be built by the record's present, so a habitat up to about 1,000 km in radius is possible. Who builds them, and whether any such habitat exists, is not ruled.
 - Antariksha's hub figures (G): its diameter and length, whether a spine runs the full axis, and where docking sits; the page fixes the drums and the hub's purpose and nothing else.
 - Ligeia's ring figures (H): its diameter and spin rate, how many spokes, how many people it holds, and whether its hub carries the Authority's docks alone or a landing-craft yard as well; the page fixes full spin gravity, high orbit around Titan and the ring, and nothing else.
-- The High Captain's command ship (principle 12): its class name, its size, how a session is hosted (whose ship, by rotation or by the Triumvirate's), and whether it gets a sheet (G) before any page or picture needs it.
+- The High Captain's command ship (principle 12): its class name, its size, how a session is hosted (whose ship, by rotation or by the Triumvirate's), and whether it gets a sheet (G) before any page or picture needs it. It has a sheet since 28 December 2026: sheet O, for the *Fel Trohen*, which chooses a size for its sums and rules nothing. The class name, the size, how a session is hosted and the reason for the slower arrival are still open here.
 - The far-edge hauler (I). The length of the leg and the mooring's unexplained
   distance are **ruled, 15 December 2026** (H1 (a) and H2 (a), in the sheet).
   The rest is *chosen, not ruled*, and his to amend. None of it waits on an
@@ -2255,5 +2590,19 @@ by its work.
   *What this sheet keeps shut*. Opus has not yet checked the sums. The
   lore page `src/lore/sufficient-cause.md` carries none of the chosen or
   derived figures.
+- The High Captain's command ship (O), 28 December 2026. Nothing in it is
+  ruled, and none of it waits on an answer. Chosen and his to amend: the
+  count of 54 and its split, the berths for 60, the two counter-turning
+  rotors and their figures, the four houses and what each holds, the fixed
+  shell, every mass, sheet N's plant in this hull, the layout and its
+  lengths, the storm cell, the two courier cradles, the four boats, the two
+  locks, the flight deck's place, the Council room's place, and the year of
+  stores. Left open and not chosen: the class, whether the hull is
+  fold-capable, how a session is hosted and how many sit, what the yard's
+  note would change, the carrier of the theatre's relay, whether the hull
+  has a systems mind, whether the name is painted, and everything under
+  *What this sheet keeps shut*. Opus has not yet checked the sums. The
+  lore page `src/lore/fel-trohen.md` carries none of the chosen or derived
+  figures.
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)
   once he has ruled on the open items; until then they are planning.
