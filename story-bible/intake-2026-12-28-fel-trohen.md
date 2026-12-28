@@ -4,7 +4,7 @@ No question is open for him here that blocks anything, so `open-questions.md` ga
 
 **What this is.** Two things for High Captain Karla Wender's command ship, which three chapters of Season 5 are set aboard or beside and which had neither.
 
-- A design sheet, **sheet O** of `starship-design.md`. `images.md` says of the two filed frames of the ship's inside, *"The hull is not pictured."* and *"The ship still has no sheet."* O was free: N is the last sheet on `main`, and the one open pull request (#3172) does not touch the file.
+- A design sheet, **sheet O** of `starship-design.md`. `images.md` says of the two filed frames of the ship's inside, *"The hull is not pictured."* and *"The ship still has no sheet."* O was free: N is the last sheet on `main`. Pull request #3172 merged while this was being made and added one line to sheet M, and this branch is rebased on it.
 - A lore page, `src/lore/fel-trohen.md`, which gathers what the published chapters and pages say of the ship and marks the rest absent.
 
 No chapter is edited and no `canon_facts` change. **No sentence of any other page is changed, and no other page gains a link.** No image is made and no image prompt is written. No glossary entry is added, no person is named for the first time, and no name is coined: not for a class, the yard, the previous High Captain, the theatre or the hull's mind. **The page carries no figure that is only on the sheet.** Drafted by Fable (Fable 5.2).
