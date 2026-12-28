@@ -50,14 +50,14 @@ He looked for a commander's name on the notice that confirmed him as a Cadet, an
 
 Three of the officers who taught him in his first year have gone back to the field. He took that at first for a school that could not keep its teachers. He now asks each new instructor where they were last posted, since that is what they have come to teach.
 
-The colleges teach failures by name. He has asked that his two sittings be taught with his name on them, if the school has a use for them.
+The colleges teach failures by name. He has asked that his two sittings be taught with his name on them, if the school has a use for them. [Kathir Ilango](/star-rangers/characters/kathir-ilango/), who was taken on in the same winter, asked him why, and did not follow the answer.
 
 ## What the Record Does Not Hold
 
-The record gives no birth year, no family and no world of birth, and it does not say who recommended him to the Corps. It does not say where the college sits. It names neither the officer who supervises him nor the officer who keeps the bay. It names one instructor at the school in 2826, [Essarith](/star-rangers/characters/essarith/), and does not say whether he has sat in their room.
+The record gives no birth year, no family and no world of birth, and it does not say who recommended him to the Corps. It does not say where the college sits. It names neither the officer who supervises him nor the officer who keeps the bay. For his voyage of 2829 to 2830 he is held under [Jaro Mekk](/star-rangers/characters/jaro-mekk/), the pilot of the *Made Fast*. It names one instructor at the school in 2826, [Essarith](/star-rangers/characters/essarith/), and does not say whether he has sat in their room.
 
-It does not say how many times the school lets the assessment be sat, or whether he will sit it a third time. A Ranger's track may change while the corps stays the same, and the record does not say whether his will. It gives a failed sitting no consequence beyond the one above: he is not put forward, and he is still a Cadet.
+It does not say how many times the school lets the assessment be sat. He sat it a third time on 8 June 2830 UCSD, at the second board of the survey craft *Made Fast*, and the record of that sitting is sealed, to be read at the college ([At the Criterion (S25E07C01)](/star-rangers/seasons/s25/e07/s25e07c01/)). A Ranger's track may change while the corps stays the same. The next day he asked his school for the engineering track, and the record does not hold an answer ([No Entry for That Day (S25E07C02)](/star-rangers/seasons/s25/e07/s25e07c02/)). It gives a failed sitting no consequence beyond the one above: he is not put forward, and he is still a Cadet.
 
 It does not say what he looks like, and the page carries no portrait until it does.
 
-See also: [The Star Rangers Academy](/star-rangers/lore/star-rangers-academy/), [Rank and the Chain of Command](/star-rangers/lore/star-rangers-command-hierarchy/), [Rank, Insignia, and the Ranger Uniform](/star-rangers/lore/rank-insignia-and-uniform/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/).
+See also: [Jaro Mekk](/star-rangers/characters/jaro-mekk/), [Kathir Ilango](/star-rangers/characters/kathir-ilango/), [Brígh Tennant](/star-rangers/characters/brigh-tennant/), [The Star Rangers Academy](/star-rangers/lore/star-rangers-academy/), [Rank and the Chain of Command](/star-rangers/lore/star-rangers-command-hierarchy/), [Rank, Insignia, and the Ranger Uniform](/star-rangers/lore/rank-insignia-and-uniform/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/).

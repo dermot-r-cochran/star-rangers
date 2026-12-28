@@ -276,6 +276,24 @@ the 21 December triage left.
 
 ---
 
+## The character pages of Season 25 — `intake-2026-12-28-s25-character-pages.md`, 28 December 2026 — DRAFTED by Fable at his *"Start the character pages"*; PUBLISHED 28 December 2026, *"Publish as recommended"*, (a) on all three choices
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown all seven pages in chat with each choice, and answered, verbatim, *"Publish as recommended"*: (a) on all three. The paragraphs below are as first written.
+
+Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Start the character pages"*. Seven new pages are drafted for the people of *Somebody to Come To* who had none: `kathir-ilango.md`, `dhaven.md`, `jaro-mekk.md`, `lira-tomasi.md`, `siraen-thol.md`, `ral-vesh.md` and `nira-sol.md`. He reads them before anything is published, and Opus reviews and lands them. No chapter and no existing page is edited. Everything the pages add is `origin: extension`: wording and selection over ten published chapters, the design's ruled choice 3 (a), his *"Use Siraen Thol"* and the Ovruhn pronoun ruling of 29 August 2026.
+
+**What they hold.** Ilango's has the cycle, the level, the six notes, the first reading and the table he shared with Reyne (about 1,450 words). Mekk's has how he says what comes next, the card, the sleeve, the Cadet he made up three times, and 8 June 2830 from his seat (about 1,700). Dhaven's has the part held, what Dhaven wanted, and the line that came back with the one in it (about 840). Thol's has the bench, the bread and one night's answers about a counter (about 850). Tomasi's has what she says once, and the watch bill (about 780). Vesh's is built on what they count (about 500), and Sol's is a list of the questions she asks (about 450). No page has an image or an image prompt.
+
+**Kept off the pages.** The finding of the third sitting. Whether the school grants the track, and that a track was asked for. Whether the school was right. What Thol makes of the late hour, whether he knows of the book, the long outings, the kept meal and the afternoon of 9 June. Anything that names what is between Thol and Tennant. Everything that only the design holds and marks as chosen: Mekk's year of birth, Vesh's first voyage, that Vesh keeps no book, where Thol was posted after 2826.
+
+**The three choices, each with a recommended (a):**
+
+1. **How far the new pages go into the last episode.** (a) As drafted: Mekk's page tells 8 June 2830 from his seat, with the drawer opened and a sitting held of which nobody aboard knows the result; (b) the pages stop before 8 June; (c) as (a), with Mekk's last section held back for a time.
+2. **What Thol's page holds.** (a) As drafted: the bench, the bread, and the night he answered the Cadet's questions, and nothing of the long outings; (b) the same, with one plain paragraph on the kept meal and the rigger at the table; (c) no page for him yet.
+3. **The two existing pages.** (a) Apply the six proposed additions to `ruairi-reyne.md` and `brigh-tennant.md`, which are written out in the intake and not applied; (b) apply them without the sentence that says he asked for the engineering track; (c) leave both pages as they stand.
+
+**Flagged in the file:** twelve small things are chosen and listed, among them that Dhaven's page uses the name and no pronoun, as the chapter does, after stating that an Ovruhn individual is *they*; that Vesh's page is built on counting; and that Sol's is a list. Six things were found unsettled and left: where the shared table was in the autumn of 2826, which voyages Tennant made in the *Made Fast*, whether Vesh was the Deputy of 2826, Sol's watch after 11 May, Dhaven's pronoun in prose, and that the Young Star Rangers edition carries the three viewpoint pages by the cast rule and leaves out Tomasi's, Thol's, Vesh's and Sol's, which is for Opus to settle before the pages land. No chapter was found to contradict another. No link is added from a lore page, since no rule asks for one, and the three viewpoint ids already match the chapters' `povs:`. **Not run:** an Opus read, the critic skills as skills, and the site build.
+
 ## S25E07C02, *No Entry for That Day* — `scene-draft-2026-12-28-no-entry-for-that-day.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the nine published chapters; PUBLISHED 28 December 2026 as S25E07C02, *"Publish as recommended"*, (a) on all six choices; Season 25 complete
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"Publish as recommended"*: (a) on all six choices, with two repairs that Opus had recommended. The paragraphs below are as first written.
