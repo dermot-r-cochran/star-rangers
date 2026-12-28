@@ -243,6 +243,25 @@ reading*.
 
 ---
 
+## S25E07C01, *At the Criterion* — `scene-draft-2026-12-28-at-the-criterion.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the eight published chapters; HELD for Dermot's reading; 6 choices OPEN
+
+**HELD, not ruled.** Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Draft At the Criterion"*. The file is the draft, and Dermot reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 7 two chapters. This is the first, the season's climax. The second, *No Entry for That Day*, is not drafted.
+
+**What it holds.** Part A is the working: the calendar to 8 June 2830 and why the burn is that one; the card's figures; the hour of the sitting, 1500 to 1700 in the late watch, and why it is right for the craft and the bill; what Ruairi can know when he asks, and the two sentences; the sleeve and what comes out of it; the criterion and the profile; what Mekk can know in the two hours; what the house is told; and what is left for the second chapter to place. Part B is the chapter, two scenes of 3,613 words with viewpoints for Jaro Mekk and Ruairi Reyne in each, all on 8 June 2830. The six lines of the cover were compared by script with S25E00C02 and are the published ones. Part C is the reading.
+
+**The two sentences:** *"I have failed the school's piloting assessment twice, and I am asking to sit it a third time. I want that sent to the school today, over my name."* He does not know that a sleeve exists or that a sitting can be held on a craft, so he asks his school, through the officer who holds him.
+
+**The six choices, each with a recommended (a):**
+
+1. **What he asks for, in the two sentences.** (a) As drafted: he asks to sit, and asks that it be sent to the school that day over his name; (b) the first sentence without the count of two; (c) he asks whether hold can run one of the school's profiles.
+2. **Whether he reads the cover.** (a) Yes: Mekk puts the sleeve on his ledge with the cover up and says only *"After the light."*; (b) the cover stays down and Mekk says that a sitting can be held aboard; (c) he is shown the seal and the routing only.
+3. **Who gives the hour, and which.** (a) He does, the next watch, fifteen hundred, and Mekk reads it back; (b) Mekk gives it; (c) he names the day watch of the ninth.
+4. **The burn.** (a) 8 June 2830, leaving the ninth site; (b) 21 June; (c) 26 May.
+5. **What the house is told.** (a) That the second board is in hold and the boards are the pilot's, with the commander told that it is the college's sleeve; (b) that the Cadet is sitting the school's assessment; (c) nothing, with the sitting in the night watch.
+6. **Whether it stands as S25E07C01.** (a) As drafted, once Opus has recomputed part A; (b) without Mekk's paragraph on the question he never put; (c) with the board in hold unreadable from the first seat by the board itself, and without *"he did not lean"*.
+
+**Flagged in the file:** the day and every hour are chosen; Mekk opens the sleeve on an asking that was addressed to the school, and settles in his own block that it is no offer; the Cadet reads the school's second sentence an hour before he sits; the profile runs two hours, and its criterion gives thirty centimetres a second for the closing speed and three for the drift, all chosen; the reading that goes past is the drift at the approach, at twenty-six minutes to seventeen hundred, and the cause is never named; Mekk learns from the asking that there were two sittings, and finds that in 226 days he asked the Cadet nothing that wanted more than a figure; the commander keeps the house from the boards for the two hours without saying why; the return sleeve is left unsealed in the drawer, and the pilot's log goes back on top of it. A card is read at the turnover of a move, which sits loosely beside the plan's count of *"six burns left on station"* in S25E06C01. His page's sentence that a Cadet sits the assessment in the school's bay would become dated, and no published sentence becomes untrue. **Left for the second chapter:** the one more leaf, the open return sleeve, the hour after the meal on 9 June, and what Tennant knows of the eighth. **Not run:** Opus's check of the figures, the critic skills as skills, the counter-critic, a panel read, and the site build.
+
 ## S25E06C01, *In His Own Hand* — `scene-draft-2026-12-28-in-his-own-hand.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the seven published chapters; PUBLISHED 28 December 2026 as S25E06C01, *"Yes, publish it and add all three"*, (a) on all five choices
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"Yes, publish it and add all three"*: (a) on all five choices, the chapter published unchanged. The paragraphs below are as first written.

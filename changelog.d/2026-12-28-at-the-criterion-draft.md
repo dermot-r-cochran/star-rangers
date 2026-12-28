@@ -1,0 +1,3 @@
+### Added
+
+- **A held draft of S25E07C01, *At the Criterion*** (`story-bible/scene-draft-2026-12-28-at-the-criterion.md`, `story-bible/open-questions.md`, 2026-12-28, Fable). Drafted at Dermot's *"Draft At the Criterion"* on the rulings of 27 December 2026 (`origin: accepted`) and the eight published chapters of Season 25; Dermot reads it before anything is published. It holds the working for 8 June 2830 UCSD and two scenes of 3,613 words with viewpoints for Jaro Mekk and Ruairi Reyne. The cover of the sleeve was compared by script with S25E00C02. Six choices are Dermot's, each with a recommended (a). Everything it adds is `origin: extension`, and Opus has not yet checked its figures. Story bible only.
