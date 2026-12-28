@@ -9344,3 +9344,23 @@ Round 2, take 2 of 2, on round 1: **filed**:
 > Clothing of the twenty-ninth century: simple considered cuts, soft matte cloth, clean and cared for, fitting well, closing along one clean edge with no zip, button, toggle, drawcord or flapped pocket to be seen. No apron, no overalls, no jumpsuit, no shawl, no headscarf, no patterned cardigan, no tweed, no flat cap, no jeans, no logo, no lettering, no glowing trim.
 >
 > One single photograph, 16:9, natural light, natural colour, a real lens, fine grain, small imperfections. No text, letters or numerals anywhere. No clock, no lamp, no light fitting, no socket, no pipes, no screen, nothing that glows. No dirt, rust, peeling paint or clutter. Never a render, a painting or an illustration.
+
+## 28 December 2026 — Season 2, Episode 10, *A Quarter To* (Opus) — PICKED
+
+Dermot, 28 December 2026, verbatim *"Publish it"*; it is filed as `src/images/chapters/s02e10c02.jpg` (1600 px, finish strength 1, tagged `generated`). Scene, choices, flaws and alt: `images.md`, section 160. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Four takes in one round, from words alone; the third is filed as generated.
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, taken at standing eye height from inside a small galley, looking past a work bench and out through its open doorway, with everything in focus from the bench to the far end of the passage: a baker has stopped work and is standing in the doorway with his back to us, looking out along an empty passage.
+>
+> The place is a galley on Deck 7 of Eden Space Habitat, a great spinning civil habitat, in the year 2827 UCSD, eight centuries from now, on an afternoon late in the summer.
+>
+> The man stands a little right of centre, in the doorway, one shoulder close to its edge, seen from behind at full length from head to feet. He is a solidly built man of about fifty with dark brown skin and close-cut black hair going grey, upright and healthy. His head is turned a little to the left, up the passage, so that only the edge of a cheek shows and his face is not seen. His arms hang at his sides, his hands are empty, and there is a little flour on his forearms. He wears a loose collarless long-sleeved tunic of soft undyed woven cloth with the sleeves pushed up, loose trousers of slate-blue woven cloth, a plain grey-green cloth apron wrapped round him and tied behind, and seamless grey felt boots.
+>
+> On the floor just outside the doorway, plainly visible to the left of his feet, in a patch of warm light that falls out of the galley, lie one small folded pale cloth and one plain empty saucer. Nothing else is on the floor. Nobody and no animal is there.
+>
+> Beyond him runs a plain, clean, empty passage of pale warm matte composite with rounded corners where the walls meet the floor, its speckled honey-coloured floor rising very gently in the distance as it follows the curve of the habitat's ring. There is nobody in it at all.
+>
+> In the foreground, across the lower left of the picture, is the end of a deep pale stone work bench dusted with flour. On it, set out unevenly in two loose rows on a length of undyed cloth, are seven round loaves of raw shaped dough, pale and unbaked, no two quite the same. In the left wall beside the bench is the oven, a smooth sealed cream housing set flush into the wall with one plain dark window and a single tiny amber indicator, and through the window the faint shapes of loaves baking.
+>
+> The light is warm and even in the galley and cooler and quieter in the passage, and comes from no visible fitting. The room is kept, clean and used by one person who likes it.
+>
+> It is a real photograph, with fine grain, natural skin and cloth, small honest marks of use, and an off-centre composition. No lamp, bulb, light panel or ceiling fitting; no knobs, dials, taps, stainless steel, hanging pans, hooks, shelves of jars, tiles, screws, rivets or vents; no screen; no baker's hat, jeans, buttons, zip, belt or shoes with laces; no animal, no second person, no text, letters, numerals or signs anywhere.
