@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## S25E07C01, *At the Criterion* — `scene-draft-2026-12-28-at-the-criterion.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the eight published chapters; HELD for Dermot's reading; 6 choices OPEN
+## S25E07C01, *At the Criterion* — `scene-draft-2026-12-28-at-the-criterion.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the eight published chapters; PUBLISHED 28 December 2026 as S25E07C01, *"Publish as recommended"*, (a) on all six choices
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"Publish as recommended"*: (a) on all six choices, with one change that Opus had recommended (*"Nobody aboard would read them."* for two sentences near the end). The paragraphs below are as first written.
 
 **HELD, not ruled.** Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Draft At the Criterion"*. The file is the draft, and Dermot reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 7 two chapters. This is the first, the season's climax. The second, *No Entry for That Day*, is not drafted.
 
