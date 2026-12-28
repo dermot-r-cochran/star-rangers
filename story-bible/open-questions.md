@@ -243,6 +243,22 @@ reading*.
 
 ---
 
+## S25E05C01, *A Full Watch* — `scene-draft-2026-12-28-a-full-watch.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the six published chapters; HELD for Dermot's reading; five choices OPEN
+
+**HELD, not ruled.** Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 5"*. The file is the draft, and Dermot reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 5 one chapter, and this is it.
+
+**What it holds.** Part A is a small design: the calendar to 17 April 2830; the three plans and the four loads on the lit row; what he expects, writes and does on 9 April, hour by hour; the housing's night in the closed lock against the two-hour store; the trying in the lock and the fifty-eight minutes; the sheet of 2823, clause by clause against her page; and his last entry, clause by clause against what the reader has been shown. Part B is the chapter, three scenes of 3,312 words with viewpoints for Ruairi Reyne and Brígh Tennant, from the end of March to 11 April 2830. Part C is the notes.
+
+**The five choices, each with a recommended (a):**
+
+1. **Where *found* is written.** (a) In the craft's fault log, over his name, and struck there; (b) on his own leaf; (c) said at the table and written nowhere.
+2. **What Tennant says with the sheet, and where.** (a) The lock bay in a working hour, with Vesh there: *"That goes with a buoy that's due in. I set it."*; (b) she says nothing at all; (c) she names the failure aloud.
+3. **The wording of the sheet.** (a) As drafted, every clause from *One Rail Aft*, in the first person; (b) the cause in two sentences; (c) words of Dermot's.
+4. **How far he gets.** (a) The design's last entry, ending *Cause not opened*; (b) a last scene in which a full watch shows the cause and changes nothing; (c) less, with the clues cut.
+5. **Whether it stands as S25E05C01.** (a) As drafted, once Opus has recomputed part A; (b) with the trying in the lock made the practice at every outing; (c) redrafted to Dermot's direction.
+
+**Flagged in the file:** every date after 29 March and every hour is chosen; the treatment's *"at the lock"* is read as a second trying, in the lock, of a housing that has been open, since Episode 3 shows the trying at the anchor; one of the design's four lit-row loads is taken from Episode 3 and not from a plan; a Cadet enters the fault log on the rigger's word; kit is laid in the lock the afternoon before, housings come off a lit rack on the morning, and the lock's lamps go out with its door; a suit counts from the closing of its seals; the wording of the sheet of 2823 is new, and the guide with the bright line is put on this spine; the cause of the fault is in no chapter. No published sentence becomes untrue. **Not run:** Opus's check of the figures, the counter-critic, a panel read, and the site build.
+
 ## S25E04C01, *The Watch Bill* — `scene-draft-2026-12-28-the-watch-bill.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the five published chapters; PUBLISHED 28 December 2026 as S25E04C01, *"Publish with changes"*, (a) on all five choices, with two sentences changed
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`), (a) on all five choices, with two sentences changed. Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a). Dermot asked, verbatim, *"What kind of 'bills'?"*. The chapter had said *bill* and never *watch bill*. Two sentences were changed, both shown first: Tennant's now begins *"The watch bill for the sixteenth"*, and Ruairi's reads *"The commander's watch bill, which said who was on duty and when, went up beside the galley door each morning"*. The answer, verbatim: *"Publish with changes"*. The paragraphs below are as first written.
