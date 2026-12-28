@@ -6,7 +6,7 @@
 
 Saved as an idea on 24 December 2026, verbatim:
 
-> reject Star Trek style food replicators
+> reject [soft science fiction] style food replicators
 
 He then asked for it to be triaged, and was shown a draft of the entry, what the refusal rests on and what stays allowed. Asked *"Write the \"no food replicators\" entry now?"*, he answered, verbatim, *"Yes, write it"* (`origin: accepted` for the wording and the bounds below; the alternative offered was *Later*).
 

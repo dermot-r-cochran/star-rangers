@@ -82,7 +82,7 @@ blueprint figure not cited is a derivation from real physics and is marked
     wreck.
 
 11. **A crew is sized by the people-work, never the machine-work** (Dermot,
-    11 October 2026, on *"Star Trek and Andromeda tend to have much larger crews
+    11 October 2026, on *"[Soft science fiction series] tend to have much larger crews
     than an advanced starship would actually need"*, choosing to record it as a
     principle). Derived from what the record already holds: the *Constant
     Margin* flew with three, *Patience First* with six, Threshold Station runs
