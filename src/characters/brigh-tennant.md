@@ -94,7 +94,7 @@ She services her own suit, and reads the other rigger's seals before every outin
 
 ## What the Record Does Not Hold
 
-The record does not name the commander of the voyage of 2826 or any of the crew. It gives the other rigger of that voyage no name. The crew list for her next voyage in the *Made Fast* is in [S25E00C02](/star-rangers/seasons/s25/e00/s25e00c02/). It does not name the crewmate of the late watch, or say what work that watch is. It does not say what the crewmate makes of the hour, or whether the crewmate knows that there is a book.
+The record does not name the commander of the voyage of 2826 or most of the crew. It gives the other rigger of that voyage no name. The crew list for her next voyage in the *Made Fast* is in [S25E00C02](/star-rangers/seasons/s25/e00/s25e00c02/). It does not name the crewmate of the late watch, or say what work that watch is. It does not say what the crewmate makes of the hour, or whether the crewmate knows that there is a book.
 
 It gives her no family and no world of birth, and it does not say where she trained or where she is between voyages. It does not say why she began the book.
 
