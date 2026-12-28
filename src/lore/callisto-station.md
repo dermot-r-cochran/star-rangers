@@ -10,6 +10,7 @@ era: historical
 galaxy: "Milky Way"
 system: "Sol System"
 locationType: "Station"
+revised_by: [s25e01c01]
 image: "callisto-station.jpg"
 image_alt: "The surface of Callisto under a black sky: a grey cratered plain with bright crater rims, three low mounds of shielding over a buried station with flat sealed hatches and worn tracks between them, two figures in olive pressure suits working at a cylindrical buoy under a plain open shelter, and a gibbous banded Jupiter above the horizon."
 ---
@@ -34,7 +35,7 @@ At the restructuring of 2609 UCSD, the outer stations with civil populations und
 
 The discovery of the [Eden Passage](/star-rangers/lore/eden-space-habitat/) in 2712 UCSD showed that Lagrange geometry is one of the strongest indicators that a natural fold route may exist. The record says plainly that this should have prompted an immediate systematic survey of the Solar System's L4 and L5 points, and that it [came late](/star-rangers/lore/lagrange-fold-points/). Callisto Station is where the late survey's outer half is run from.
 
-Jupiter's L4 and L5 points, sixty degrees ahead of the planet and sixty behind, hold two great swarms of small bodies, the Trojans. Each swarm is as far from Jupiter as Jupiter is from the Sun, so no base near the planet is close to either. But Callisto is the same distance from both, it has ice to make reaction mass and air from, and it is the nearest solid ground outside the radiation. The station builds, calibrates and services long-baseline instrument buoys, and its survey craft carry them out to the two swarms on voyages measured in months.
+Jupiter's L4 and L5 points, sixty degrees ahead of the planet and sixty behind, hold two great swarms of small bodies, the Trojans. Each swarm is as far from Jupiter as Jupiter is from the Sun, so no base near the planet is close to either. But Callisto is the same distance from both, it has ice to make reaction mass and air from, and it is the nearest solid ground outside the radiation. The station builds, calibrates and services long-baseline instrument buoys, and its survey craft carry them out to the two swarms on voyages measured in months. The craft themselves never touch the ice. They lie at a mooring in low orbit, an unturning frame that nobody lives in, and their crews go up to them from the surface hatches by tender.
 
 The survey has not confirmed a natural fold route at either point. It has not ruled one out either, and the Corps files the absence that way: as a measurement still running, not a finding.
 

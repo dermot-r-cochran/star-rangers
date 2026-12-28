@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## S25E01C01, *Tab First* — `scene-draft-2026-12-28-tab-first.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the published Episode 0; HELD for his reading; five choices OPEN
+## S25E01C01, *Tab First* — `scene-draft-2026-12-28-tab-first.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the published Episode 0; PUBLISHED 28 December 2026 as S25E01C01, *"All as recommended"*, (a) on all five choices
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). He was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*: (a) on all five choices, and the chapter published unchanged. The paragraphs below are as first written.
 
 **HELD, not ruled.** Drafted on 28 December 2026 (`origin: accepted` for what it rests on: the six ruled choices of the treatment, the eight of the designs, *"Use Siraen Thol"*, and the two published stories of Episode 0). No word of his asked for it by name, and he reads the draft before anything is published. Story bible only: no chapter file, nothing under `src/` or `lib/`, no image prompt, and `starship-design.md` is not edited. Everything the draft adds is `origin: extension`, chosen and not ruled.
 

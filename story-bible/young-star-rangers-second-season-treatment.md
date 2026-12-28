@@ -4,6 +4,8 @@
 
 **The crewmate is Siraen Thol: *he*, human, at the instrument bench.** RULED 27 December 2026 (`origin: accepted`), verbatim *"Use Siraen Thol"*. He had asked for options and was shown three from the accepted pool: Siraen Thol (*he*, instrument bench, recommended), Nira Sol (*she*, medic) and Lira Tomasi (*they*, air and water; the surname invented). He was asked whether to record Siraen Thol as *he*, human and at the instrument bench. The bench is where the buoys Tennant brings in are serviced, and in Episode 6 the watch bill is rewritten for the bench work, so the change comes from his own job. The pool has him as *"a doctor; calm, methodical"*: the temperament is kept and the doctoring is not. One web search for the full name the same day found no person or character called that: *none found*, not *none exists*. His rank is for the design. Everything the season withholds about him stays withheld: no viewpoint, and nothing about what he makes of the hour or whether he knows of the book.
 
+**S25E01C01, *Tab First*, is published**, 28 December 2026, at his *"All as recommended"*, unchanged. Its `description`, `canon_facts` and the episode introduction are Opus's: chosen, not ruled. Episode 1 is complete.
+
 **S25E00C02, *Not to Be Offered*, is published**, 28 December 2026, at his *"Change and publish"*. Its `description`, `canon_facts` and page introductions are Opus's: chosen, not ruled. Episode 0 is complete.
 
 **S25E00C01, *Ready to Be Told*, is published**, 27 December 2026, at his *"Publish it"*, unchanged. Its `description`, `canon_facts` and the season and episode introductions are Opus's: chosen, not ruled.
