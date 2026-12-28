@@ -243,7 +243,11 @@ reading*.
 
 ---
 
-## Season 2: the cook scene — `scene-draft-2026-12-28-the-cook.md`, 28 December 2026 — DRAFTED by Fable at his *"Start the cook scene"*; HELD for him to read
+## Season 2: the cook scene — `scene-draft-2026-12-28-the-cook.md`, 28 December 2026 — DRAFTED by Fable at his *"Start the cook scene"*; RULED 28 December 2026, *"All as recommended"*, (a) on all four; the day cook's block AWAITS HIS READING; still HELD
+
+**RULED 28 December 2026** (`origin: accepted`), verbatim *"All as recommended"*. He read the whole scene in chat with the four choices below: 1 (a), a new chapter straight after *Four Seconds*, S02E10C02; 2 (a), two cooks; 3 (a), Odell Marwa; 4 (a), the two looks kept. A chapter needs two viewpoints (`scripts/validate-content.js`), so (a) on the first was put to him as: a short passage from the day cook is added, and he reads it before anything is published.
+
+**AWAITING HIS READING.** The day cook's block, 397 words, drafted after the ruling and placed first in the scene, before Marwa's, which is unchanged. It is the walkway of the fourth day from the one who gives the bit of roll and laughs, and it does not mention the quarter to. Two choices are his, in part D of the draft: (1) whether the block stands and stands first, recommended (a) as drafted; (2) her name, Anouk Tolliver, and that she is a woman, recommended (a) as drafted, with no clash in the repo and no web search. Nothing is published and nothing under `src/` is written until he has read it.
 
 His go-ahead, 28 December 2026 (`origin: accepted`), verbatim *"Start the cook scene"*, to the idea on his list: *"The cook scene: Muffin and the cook he waits for, from the cook's side."* Story bible only. Nothing is written to `src/`, nothing is canon, and no chapter slot is taken. Everything in the scene is `origin: extension`, his to change.
 
@@ -251,7 +255,7 @@ His go-ahead, 28 December 2026 (`origin: accepted`), verbatim *"Start the cook s
 
 **The seam, and how it is read.** S02E10C01 has a cook who gives a bit of a roll and laughs (Lev's block), and a cook who gives a look and stands in the doorway (Achebe's and Barsik's). The file has one cook from whom it has never accepted anything. The draft reads them as two people at one shift change, the day cook going off and the late cook coming on, which leans on no published line.
 
-**Open, and his:**
+**The four choices, as put and now ruled (a):**
 
 1. **Where it goes.** (a) Recommended: a new chapter, S02E10C02, after *Four Seconds*; the slot is free. (b) A fifth block inside S02E10C01. (c) A Codex or Journal piece. (d) It stays in the story bible.
 2. **One cook or two.** (a) Recommended: two, as drafted. (b) One, who offers the roll on the walkway and is not taken up.

@@ -1,6 +1,10 @@
 # Scene draft — *A Quarter To*: Muffin and the cook it waits for, from the cook's side (28 December 2026)
 
-**Status: HELD for Dermot's reading. Unpublished, story-bible only. Drafted by Fable (Fable 5.2) on 28 December 2026.** Not a chapter file: no front matter, no `comment_id`, nothing under `src/` or `lib/`, no image prompt. Nothing here is canon until he has read it and it is published.
+**RULED 28 December 2026** (`origin: accepted`), verbatim *"All as recommended"*. He read the whole scene in chat, with the four choices: 1 (a), a new chapter straight after *Four Seconds*, S02E10C02; 2 (a), two cooks, as drafted; 3 (a), the name Odell Marwa; 4 (a), the two looks kept. A chapter needs at least two viewpoints (`scripts/validate-content.js`, `checkChapterConsistency`), and the draft had one, so (a) on the first choice was put to him as: a short passage from the day cook is added, and he reads it before anything is published. Odell Marwa's block is as he read it, with no line changed.
+
+**AWAITING HIS READING: the day cook's block, and where it sits.** It was drafted after his ruling and he has not read it. It is the first block of the scene below, `anouk-tolliver`. Its notes, and the two choices it leaves him, are in part D. **Still held: nothing is published, no chapter file is made, and nothing under `src/` is written until he has read that block.**
+
+**Status, as first written: HELD for Dermot's reading. Unpublished, story-bible only. Drafted by Fable (Fable 5.2) on 28 December 2026.** Not a chapter file: no front matter, no `comment_id`, nothing under `src/` or `lib/`, no image prompt. Nothing here is canon until he has read it and it is published.
 
 **The authority** (`origin: accepted` for the go-ahead only): he chose this idea on 28 December 2026, verbatim *"Start the cook scene"*. The idea as it stood on his list: *"The cook scene: Muffin and the cook he waits for, from the cook's side."* The note that came with it was an earlier suggestion of Claude's and not a ruling of his: a short scene with no explanation, the cook cooking by choice, ending perhaps on the empty warm patch. The brief for this draft came from the coordinating session and is not his words. Everything the scene adds is `origin: extension`, chosen and not ruled.
 
@@ -8,15 +12,41 @@
 
 **Timing and place.** Late summer 2827 UCSD, the fourth day of S02E10C01, on Eden's Deck 7, with nine months behind it. Proposed for a chapter file: `timestamp` *2827 UCSD, Late Summer* and `location` *Eden Space Habitat, Deck 7 galley and galley approach*.
 
-**The viewpoint id is provisional.** `odell-marwa` has no character page. The title is a working title.
+**The viewpoint ids are provisional.** Neither `odell-marwa` nor `anouk-tolliver` has a character page; the validator asks a viewpoint for an id and a label, and not for a page. Proposed labels: *Anouk Tolliver (Human)* and *Odell Marwa (Human)*. The title is a working title.
 
-**Three parts.** A is the scene. B is the notes. C is the four choices that are his, each with a recommended (a).
+**Four parts.** A is the scene. B is the notes as first written, for Marwa's block. C is the four choices, now ruled. D, added after the ruling, is the day cook's block: its notes and the two choices it leaves.
 
 ---
 
 ## A. The scene
 
 ::::: scene 1
+
+::: pov anouk-tolliver
+
+Anouk Tolliver came off the early shift at the midday change with a roll in her apron pocket. It was the fourth day, and she still had not learned to go out through dry stores.
+
+The walkway was full and standing. She knew most of the backs. In the middle of them, where the galley's warm air crosses the floor, was Muffin, and she went forward to it as everybody else had, a little bent.
+
+She had put things down for it every morning for nine months. She could have given the galley's stores to the gram. She could not have said what she had given that animal the day before.
+
+It looked up. She took off her apron and rolled it and set it on the floor, because the roll was in the pocket and she wanted a hand for it. She broke the end off and put that down as well. The roll was her lunch.
+
+Marwa was at the back. She saw him over somebody's shoulder, with his apron still under his arm. He was the only person she could see who had put nothing down. He was late for his doughs, and he was not looking at her.
+
+Then it got up, and went along the foot of the wall and into the little hatch that the inspection units use. Everybody breathed out together. A rabbit went in after it, and after the rabbit a small boy with a box. She thought that somebody ought to stop him. Nobody did, and she was one of the nobody.
+
+The word came out of the wall at her ankles. It was a child's voice, and it did not sound rude.
+
+The boy came out backwards, pulling the box, and stood up. What had stopped a deck for four days was in a box, and the box had a handle. She laughed, once, before she knew that she was going to.
+
+Marwa came up beside her as the walkway began to move. "Whose boy is that?"
+
+"Never seen him."
+
+She picked up her apron. The end of the roll was still on the floor where she had put it, and she picked that up too, since nobody was going to want it now. She was on the stairs before she noticed that she was hungry, and that the rest of the roll was in the apron.
+
+:::
 
 ::: pov odell-marwa
 
@@ -156,9 +186,9 @@ Both were made by the drafter in the drafting session, so neither is an independ
 
 ---
 
-## C. The choices that are his
+## C. The choices that were his
 
-Four. Each has a recommended (a), its basis and its cost.
+**All four RULED 28 December 2026, (a), verbatim *"All as recommended"*.** They stand below as they were put. Each has a recommended (a), its basis and its cost.
 
 1. **Where it goes.**
    - (a) **Recommended. A new chapter, S02E10C02,** straight after *Four Seconds*. *Basis:* the slot is free (`src/seasons/s02/e10/` holds `index.md` and `s02e10c01.md` only). The scene begins where C01 ends, on the cook in the doorway, and an episode of two chapters is the common shape in Season 2 (Episode 3 has three). It is the gentle release after the four seconds, and it does not move a line of C01. *Cost:* Episode 10 would end on the same image twice, once from Barsik's cabinet and once from the doorway. The episode's introduction on `index.md` would need a sentence, and S02E11 would follow a quieter close.
@@ -175,6 +205,72 @@ Four. Each has a recommended (a), its basis and its cost.
 4. **The two looks.**
    - (a) **Recommended. As drafted:** on the walkway he sees that the look it gives everyone is not the look he gets, and he has no word for his. *Basis:* it is what Barsik's paper already holds (*"does not work"*), found by the one person who could not have known it, and it leaves the question larger than it was. *Cost:* it is the nearest the scene comes to saying something about Muffin. A reader may take it as an answer (that he was the one it did not want anything from) when the scene means only that he noticed.
    - (b) Cut from *"It looked up, and a hand went out"* to *"still looking for a word for it"*. He watches, and the scene says nothing of what he sees. *Cost:* the walkway gives him nothing that the door had not, and the ending has less behind it.
+
+---
+
+## D. The day cook's block (added 28 December 2026, after the ruling; awaiting his reading)
+
+### Where it sits, and why
+
+**First, before Marwa's block, in the same scene.**
+
+- Marwa's block has to be last. It ends in the doorway some hours after the walkway, on the image that the ruling's first choice was made for, and a block placed after it would take the ending from him.
+- It cannot go between, since Marwa's side is one block, read and approved as one.
+- Placed first, hers is the walkway only, about ten minutes of one day. His then goes back nine months and comes through the same ten minutes from the back of the crowd. That is the order of S02E10C01's own scenes: the near view, then the one who knows more.
+- It gives the reader the deck's side before the exception to it. She is somebody it works: she puts things down every morning and cannot say what. He is the one it does not work. Neither block says so.
+
+### What it keeps from Marwa's side
+
+- **The quarter to is not in it.** She is the one who has seen it for herself, and her block does not mention it, the side passage or the waiting. The reader first hears of it in his block, as he did, from her.
+- **She does not read his look.** She sees that he has put nothing down and is not looking at her. Achebe's *"a look from a cook"* stays Achebe's.
+- **She does not know about his six weeks** of offerings, and he *"never told the day cook about the roll"*.
+- **The roll is the morning's.** His block has him bake the first batch for the morning. Hers has a roll in her pocket at midday. Nobody joins the two.
+
+### Checked
+
+| Point | Where it stands |
+|---|---|
+| A cook gives a bit of a roll; the cook laughs once, when the box comes out | S02E10C01, Lev, scene 2 |
+| A rolled apron among the things set down | the alt text of `s02e10c01.jpg` |
+| It gets up, goes along the foot of the wall and into the hatch; one soft noise; the rabbit; the boy with the box | Lev, scene 2: *"All the people made one soft noise together"*; the hatch is *"built for the Warden's inspection units"* (Achebe) |
+| The word from the grilles at ankle height; not thought rude | Achebe, scene 2; Barsik, scene 3: *"the deck had heard it happen and had not thought it rude either"* |
+| He comes out backwards, pulling the box | Lev: *"He went out backwards, pulling the box."* |
+| The fourth day; four days of the stoppage; nine months | canon facts 1 to 3 |
+| What it is | No body part, colour, sound or kind. It *looked up*, *got up* and *went*. It is *it*. |
+| The power and the heat | Not in the block. The warm air is the galley's. |
+| `muffin.md` | *"It is given food, all day, by people who did not mean to"*: she is one of them. *"It eats some of it ... and leaves the rest"*: the end of her roll is left. |
+| `src/characters/thrum.md`, now read | Thrum *"lives in the service voids off the Deck 7 galley approach, comes out for warmth, and drums"*, and S02E03C01 has it at the warm wall *"every evening"*. Neither block is set in the evening at that wall, and neither mentions it. The run behind the galley wall is a service void, and S02E10C01 does not put Thrum in it on those days; nor does this. |
+| The join with Marwa's block | His has: the apron set down to free a hand, the bit of roll, the one laugh, *"Whose boy is that?"*, *"Never seen him."*, and *"The day cook picked up the apron and went off shift."* Hers agrees with each. **No line of his block is changed.** |
+
+### What the block would make canon
+
+1. **The day cook has a name, Anouk Tolliver, and is a woman.** She works the early shift and goes off at the midday change.
+2. **She put things down for it every morning for nine months,** and could not say what.
+3. **The bit of roll was the end of her own lunch,** and it was still on the floor when the box had gone. She picked it up.
+4. **She thought that somebody ought to stop the boy,** and did nothing.
+5. **She laughed before she knew that she was going to.**
+
+### Chosen, and not ruled
+
+- **The name.** *Anouk* and *Tolliver* each return no file in `src/` or `story-bible/` (`git grep -i -w`). Not searched on the web. A label needs a name, so she could not stay *the day cook* in her own block.
+- **A woman.** Marwa's block gives the day cook no pronoun, so either would join. She is the one in a hurry who gives without thinking, and he is the one who carried bread out to it for six weeks, which is the reverse of the stock arrangement.
+- **In Marwa's block she is still *the day cook*,** nine times, as he read it. A reader meets her name first and then his word for her.
+- **Which things she could list to the gram.** The galley weighs what leaves it (his block).
+
+### Measured
+
+397 words in her block, counted by script, and about 1,500 in the two together. On the two blocks together `tier-read.py` gives a Flesch-Kincaid grade of 3.4, unchanged, inside the children's band of 2 to 5. The scanner marks nothing at twice the Season 2 rate: *does not* and *did not* at 1.1 times, no em-dash, no denial-then-assertion pair, no *seemed*, no *quiet*, no *eleven*. Short sentences are 14% against the season's 25%. The critic passes on her block were the drafter's own, as before.
+
+### The choices this leaves him
+
+1. **Whether the day cook's block stands, and stands first.**
+   - (a) **Recommended. As drafted, first in the scene.** *Basis:* it meets the two-viewpoint rule with the one person already in the scene, tells nothing that Marwa only knows by being told, and leaves his ending where it was. *Cost:* the chapter no longer opens on *"Nobody on Eden has to cook"*, and the walkway is crossed twice in 1,500 words.
+   - (b) It stands, as a scene of its own before his (`scene 1` hers, `scene 2` his). *Cost:* two scene pages for one afternoon.
+   - (c) Another second viewpoint, or a redraft to a direction of his.
+2. **Her name, and that she is a woman.**
+   - (a) **Recommended. Anouk Tolliver, a woman,** as drafted. *Cost:* a second named cook with no page.
+   - (b) A man, with the same block. Four pronouns change.
+   - (c) A name of his.
 
 ---
 
