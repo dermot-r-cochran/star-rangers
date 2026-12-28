@@ -2,7 +2,7 @@
 
 **RULED 28 December 2026** (`origin: accepted`), verbatim *"All as recommended"*. He read the whole scene in chat, with the four choices: 1 (a), a new chapter straight after *Four Seconds*, S02E10C02; 2 (a), two cooks, as drafted; 3 (a), the name Odell Marwa; 4 (a), the two looks kept. A chapter needs at least two viewpoints (`scripts/validate-content.js`, `checkChapterConsistency`), and the draft had one, so (a) on the first choice was put to him as: a short passage from the day cook is added, and he reads it before anything is published. Odell Marwa's block is as he read it, with no line changed.
 
-**AWAITING HIS READING: the day cook's block, and where it sits.** It was drafted after his ruling and he has not read it. It is the first block of the scene below, `anouk-tolliver`. Its notes, and the two choices it leaves him, are in part D. **Still held: nothing is published, no chapter file is made, and nothing under `src/` is written until he has read that block.**
+**PUBLISHED 28 December 2026 as S02E10C02** (`src/seasons/s02/e10/s02e10c02.md`), *A Quarter To* (`origin: accepted`). He read the day cook's passage in chat, was told that it opens the chapter, what that costs, and that her name and her being a woman were the drafter's choices and his to change, and was asked whether to publish it so. His answer, verbatim: *"Publish it"*. The scene is published unchanged and is the text of record from that day. The chapter's description, its canon facts, the sentence added to the episode's introduction and the link on Muffin's page are chosen, not ruled.
 
 **Status, as first written: HELD for Dermot's reading. Unpublished, story-bible only. Drafted by Fable (Fable 5.2) on 28 December 2026.** Not a chapter file: no front matter, no `comment_id`, nothing under `src/` or `lib/`, no image prompt. Nothing here is canon until he has read it and it is published.
 
@@ -208,7 +208,7 @@ Both were made by the drafter in the drafting session, so neither is an independ
 
 ---
 
-## D. The day cook's block (added 28 December 2026, after the ruling; awaiting his reading)
+## D. The day cook's block (added 28 December 2026, after the ruling; read and published the same day)
 
 ### Where it sits, and why
 
@@ -261,7 +261,7 @@ Both were made by the drafter in the drafting session, so neither is an independ
 
 397 words in her block, counted by script, and about 1,500 in the two together. On the two blocks together `tier-read.py` gives a Flesch-Kincaid grade of 3.4, unchanged, inside the children's band of 2 to 5. The scanner marks nothing at twice the Season 2 rate: *does not* and *did not* at 1.1 times, no em-dash, no denial-then-assertion pair, no *seemed*, no *quiet*, no *eleven*. Short sentences are 14% against the season's 25%. The critic passes on her block were the drafter's own, as before.
 
-### The choices this leaves him
+### The choices this left him, both settled as (a) by *"Publish it"*
 
 1. **Whether the day cook's block stands, and stands first.**
    - (a) **Recommended. As drafted, first in the scene.** *Basis:* it meets the two-viewpoint rule with the one person already in the scene, tells nothing that Marwa only knows by being told, and leaves his ending where it was. *Cost:* the chapter no longer opens on *"Nobody on Eden has to cook"*, and the walkway is crossed twice in 1,500 words.

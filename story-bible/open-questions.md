@@ -243,11 +243,11 @@ reading*.
 
 ---
 
-## Season 2: the cook scene — `scene-draft-2026-12-28-the-cook.md`, 28 December 2026 — DRAFTED by Fable at his *"Start the cook scene"*; RULED 28 December 2026, *"All as recommended"*, (a) on all four; the day cook's block AWAITS HIS READING; still HELD
+## Season 2: the cook scene — `scene-draft-2026-12-28-the-cook.md`, 28 December 2026 — DRAFTED by Fable at his *"Start the cook scene"*; RULED 28 December 2026, *"All as recommended"*, (a) on all four; PUBLISHED the same day as S02E10C02, *"Publish it"*
 
 **RULED 28 December 2026** (`origin: accepted`), verbatim *"All as recommended"*. He read the whole scene in chat with the four choices below: 1 (a), a new chapter straight after *Four Seconds*, S02E10C02; 2 (a), two cooks; 3 (a), Odell Marwa; 4 (a), the two looks kept. A chapter needs two viewpoints (`scripts/validate-content.js`), so (a) on the first was put to him as: a short passage from the day cook is added, and he reads it before anything is published.
 
-**AWAITING HIS READING.** The day cook's block, 397 words, drafted after the ruling and placed first in the scene, before Marwa's, which is unchanged. It is the walkway of the fourth day from the one who gives the bit of roll and laughs, and it does not mention the quarter to. Two choices are his, in part D of the draft: (1) whether the block stands and stands first, recommended (a) as drafted; (2) her name, Anouk Tolliver, and that she is a woman, recommended (a) as drafted, with no clash in the repo and no web search. Nothing is published and nothing under `src/` is written until he has read it.
+**PUBLISHED 28 December 2026 as S02E10C02** (`src/seasons/s02/e10/s02e10c02.md`), *A Quarter To* (`origin: accepted`). He read the day cook's passage in chat, was told that it opens the chapter, what that costs, and that her name and her being a woman were the drafter's choices and his to change, and was asked whether to publish it so. His answer, verbatim: *"Publish it"*. The scene is published unchanged and is the text of record from that day. The chapter's description, its canon facts, the sentence added to the episode's introduction and the link on Muffin's page are chosen, not ruled.
 
 His go-ahead, 28 December 2026 (`origin: accepted`), verbatim *"Start the cook scene"*, to the idea on his list: *"The cook scene: Muffin and the cook he waits for, from the cook's side."* Story bible only. Nothing is written to `src/`, nothing is canon, and no chapter slot is taken. Everything in the scene is `origin: extension`, his to change.
 
@@ -263,6 +263,24 @@ His go-ahead, 28 December 2026 (`origin: accepted`), verbatim *"Start the cook s
 4. **The two looks.** (a) Recommended: as drafted. (b) Cut them, so that he watches and the scene says nothing of what he sees.
 
 **Found and not moved.** Barsik's last block in S02E10C01 has the warm patch *"empty for the first time since the spring"*; `src/characters/muffin.md` has the animal eleven days in the laundry over the summer. The two stood side by side before this draft, which repeats neither count.
+
+## S25E02C01, *Read Aloud* — `scene-draft-2026-12-28-read-aloud.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the three published chapters; PUBLISHED 28 December 2026 as S25E02C01, *"All as recommended"*, (a) on all five choices
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*: (a) on all five choices, and the chapter published unchanged. The paragraphs below are as first written.
+
+**HELD, not ruled.** He asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 2"*. The file is the draft, and he reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited.
+
+**What it holds.** Part A is a small design of the leg: the two burns, how the *Made Fast* turns over with its rotor turning, why the thrust line creeps from two millimetres to nine as the water is burned, why it passes forty for a minute at the relight, and what an hour's delay costs. Part B is the chapter, three scenes of 2,751 words with viewpoints for Brígh Tennant and Ruairi Reyne, from 1 November 2829 to the first approach on 15 February 2830. Part C is the notes.
+
+**The five choices, each with a recommended (a):**
+
+1. **Which line passes its limit.** (a) The thrust line at the relight, because the water left in the spine's tank is still swinging after the turn; (b) the design's wording, water pumped to trim the rotor; (c) the radiators' return.
+2. **How the craft turns over.** (a) The rotor is left turning and the craft is forced round in forty minutes; (b) the rotor is stopped, as on the Knarr haulers; (c) the chapter does not say.
+3. **His mistake of December.** (a) As drafted: he opens a housing for a figure that is only the craft getting lighter; (b) he reads it off the board and opens nothing; (c) no creep.
+4. **What he says at the limit.** (a) *"Thrust line, forty-one. Turn-back."*; (b) the figure only; (c) the pilot says the word.
+5. **Whether it stands as S25E02C01.** (a) As drafted, once Opus has recomputed part A; (b) it waits for Episode 3; (c) redrafted to his direction.
+
+**Flagged in the file:** the design file's cause for Episode 2 is set aside, with the reason; the thrust line's creep rests on reading the published *two* of 1 November as a fixed moment; the approach card's two lines are printed for the first time, without limits; the board shows a picture from the head of the arm. **Not run:** Opus's check of the figures, the counter-critic, a panel read, and the site build.
 
 ## S25E01C01, *Tab First* — `scene-draft-2026-12-28-tab-first.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the published Episode 0; PUBLISHED 28 December 2026 as S25E01C01, *"All as recommended"*, (a) on all five choices
 

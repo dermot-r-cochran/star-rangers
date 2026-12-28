@@ -1,0 +1,3 @@
+### Added
+
+- **S02E10C02, *A Quarter To*** (`src/seasons/s02/e10/`, `src/characters/muffin.md`, `story-bible/scene-draft-2026-12-28-the-cook.md`, `story-bible/open-questions.md`, 2026-12-28). The fourth day of *Four Seconds* from two cooks of the Deck 7 galley: the day cook going off shift, and the late cook Muffin waits for and takes nothing from. No reason is given. Drafted by Fable at Dermot's *"Start the cook scene"*, settled on four choices at his *"All as recommended"*, and published unchanged at his *"Publish it"*. The description, the canon facts, the added sentence in the episode's introduction and the link on Muffin's page are chosen, not ruled. No picture yet. `origin: accepted`.
