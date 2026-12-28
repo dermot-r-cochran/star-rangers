@@ -1028,7 +1028,7 @@ depth.
 ### What the record says
 
 - An old, quiet orange dwarf that has *"not flared on any instrument"*;
-  gravity *"a little under nine-tenths of standard"*; air *"nitrogen and oxygen
+  gravity *"a little under 8.8 m/s²"*; air *"nitrogen and oxygen
   at about Earth's surface pressure, with somewhat less oxygen than Earth's and
   about seventy times as much carbon dioxide"* (`src/lore/planets/ilenne.md`).
 - Rain in wet runs, then dry spells that *"have no period"*, from three years
@@ -2072,7 +2072,7 @@ All from `src/lore/planets/caldra.md` unless another path is given.
 - The moon is *"a little smaller than Earth's Moon, rock at the core"*, under
   *"a shell of water ice between twenty and thirty kilometres thick"* and *"an
   ocean about a hundred kilometres deep that covers the moon entirely"*.
-  *"Surface gravity is about a seventh of standard."* *"Nothing under the ice
+  *"Surface gravity is about 1.4 m/s²"*, a seventh of Earth's. *"Nothing under the ice
   has ever been lit by the star, and nothing that lives there has eyes."*
 - *"The gas giant's pull flexes the rocky core every few days"*, and the heat
   *"comes out of the floor of the ocean along a small number of long fault

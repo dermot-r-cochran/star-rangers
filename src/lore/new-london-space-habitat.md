@@ -32,7 +32,7 @@ New London did not close. Its founding rationale expired and its population stay
 
 ## Structure
 
-Three interconnected Stanford torus rings, each **1.5 kilometres in diameter**, rotating for Earth-standard gravity at the rim: a shade under **1.1 rotations per minute**, with a rim speed of about 86 metres per second. The rate matters. It sits well under the threshold at which the inner ear begins to object to head movement, which is why New London's residents can be born, live and die in the rings without the vestibular adaptation regimes shallower habitats require.
+Three interconnected Stanford torus rings, each **1.5 kilometres in diameter**, rotating at a shade under **1.1 rotations per minute**, with a rim speed of about 86 metres per second, to give about 9.8 m/s² at the rim, a human's full weight. The rate matters. It sits well under the threshold at which the inner ear begins to object to head movement, which is why New London's residents can be born, live and die in the rings without the vestibular adaptation regimes shallower habitats require.
 
 The rings are named **Westminster**, **City**, and **Crown**, after the traditional divisions of historical London.
 
