@@ -243,6 +243,22 @@ reading*.
 
 ---
 
+## S25E01C01, *Tab First* — `scene-draft-2026-12-28-tab-first.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the published Episode 0; HELD for his reading; five choices OPEN
+
+**HELD, not ruled.** Drafted on 28 December 2026 (`origin: accepted` for what it rests on: the six ruled choices of the treatment, the eight of the designs, *"Use Siraen Thol"*, and the two published stories of Episode 0). No word of his asked for it by name, and he reads the draft before anything is published. Story bible only: no chapter file, nothing under `src/` or `lib/`, no image prompt, and `starship-design.md` is not edited. Everything the draft adds is `origin: extension`, chosen and not ruled.
+
+**What it holds.** Part A, a small design that the C02 draft left owed: the craft cannot come down, so it lies made fast by its spine to an uncrewed mooring in low orbit round Callisto, with the house still turning, and its crew come up by tender to the lock and go down the way in the house arm by car. Each figure has its working. Part B, three scenes, 2,610 words, in the published chapters' shape, with viewpoints for Ruairi Reyne and Jaro Mekk, 25 October to 1 November 2829 UCSD. He comes aboard, finds why the fan of his berth runs loud, answers the burn card once with a look at the housing beside the board and once with numbers only, and the craft undocks. Part C, notes: what it would make canon, what is chosen, how each bound is kept, what the two critic passes changed, and what was not checked.
+
+**The five choices, each with a recommended (a),** with basis and cost in the file:
+
+1. **What the craft is made fast to at Callisto:** (a) an uncrewed mooring in low orbit, kept by the station; (b) nothing, and *undocking* is the last tender leaving; (c) a small crewed dock in orbit.
+2. **The word for the craft that lifts him:** (a) *tender*, the record's word, used of one that also stands on ice; (b) the direction rule kept, with two names for one craft; (c) a word of his.
+3. **Jupiter's phases in the opening:** (a) as drafted, chosen and marked so; (b) no phase given; (c) the two sentences wait for an ephemeris.
+4. **Where Mekk keeps the log:** (a) on the ledge from 21 October, so that the drawer is not opened beside the Cadet; (b) in the drawer, as before; (c) the chapter says nothing of it.
+5. **Whether it stands as S25E01C01:** (a) it stands as drafted, to be published at his word once Opus has recomputed part A; (b) it stands and waits for Episode 2; (c) it is redrafted to a direction of his.
+
+**Flagged in the file:** no figure of part A has been checked by Opus, and Callisto's constants are from outside the record; the mooring would add a sentence to the Callisto page, which has the station *"dug into the moon's crust rather than set in orbit"*; the station is taken to be near Callisto's equator; the phases of Jupiter on the two dates are chosen, with no ephemeris worked; the lines that sheet M and the Callisto page would gain are written out and not added; a last line on Mekk's leaf, the limit on the card's second line and the cause of the fan's note are new. **Not run:** the counter-critic and a panel read. Both critic passes were the drafter's own.
+
 ## S25E00C02, *Not to Be Offered* — `scene-draft-2026-12-27-not-to-be-offered.md`, 27 December 2026 — DRAFTED by Fable after his *"All as recommended"* on the eight design choices; PUBLISHED 28 December 2026 as S25E00C02, *"Change and publish"*, (a) on all three
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). He read the whole scene in chat, asked *"Mail desk?"*, was offered a courier officer at a courier lock in its place, and answered, verbatim, *"Change and publish"*: (a) on all three choices, with that change. The paragraphs below are as first written.
