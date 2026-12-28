@@ -2092,7 +2092,7 @@ episodes when Fable has spare capacity"*, for the lore page
 (`intake-2026-12-28-fel-trohen.md`). The design is Fable's (Fable 5.2).
 Every designed point is `origin: extension` and is *chosen, not ruled*: his
 to amend. Each figure is marked *canon*, *derived*, *assumed* or *chosen*.
-**Opus has not yet checked the sums.** They are numbered at the foot, each
+**Opus recomputed the sums the same day and they agree.** They are numbered at the foot, each
 with its working. Nothing here is canon until a page carries it, and the
 lore page carries none of this sheet's chosen or derived figures. No
 picture is made from it, and no prompt is written. **Principle 12's open
@@ -2611,7 +2611,7 @@ mass, and chooses a size only so that the sums can be done.
   fold-capable, how a session is hosted and how many sit, what the yard's
   note would change, the carrier of the theatre's relay, whether the hull
   has a systems mind, whether the name is painted, and everything under
-  *What this sheet keeps shut*. Opus has not yet checked the sums. The
+  *What this sheet keeps shut*. Opus recomputed the sums the same day and they agree. The
   lore page `src/lore/fel-trohen.md` carries none of the chosen or derived
   figures.
 - Whether these sheets become a lore page (*Hulls of the Record*, Technology)

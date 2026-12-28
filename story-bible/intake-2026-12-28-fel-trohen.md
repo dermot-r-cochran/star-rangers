@@ -192,7 +192,7 @@ Nine. No chapter, page or sheet is changed for any of them.
 
 ## What is owed
 
-- **The figures.** Opus rechecks the fourteen numbered items at the foot of sheet O before anything is built on them.
+- **The figures.** Done 28 December 2026: Opus 5.6 recomputed them, and they agree. It also read the page against the three chapters. As first written: Opus rechecks the fourteen numbered items at the foot of sheet O before anything is built on them.
 - **A picture, which is Opus's.** The page has none, and no prompt was written. Under the rule that every page carries an image it is pending. Sheet O is the sheet to derive an exterior from, and every figure of it that a picture would need is *chosen, not ruled*. Until one is made, the page could borrow `chapters/s05e00c02.jpg`, the records deck, which is a filed frame of the same ship. The two lines of `images.md` that say the ship has no sheet are now out of date, and are Opus's to revise.
 - **Links from other pages, which are Opus's.** The first mention of the ship on `karla-wender.md`, `arashobal.md`, `star-rangers-command-hierarchy.md`, `sufficient-cause.md`, `xenon.md` and `lumbarian.md`, and the Season 5 Episode 2 index. No sentence need change.
 - **`related:` on the three chapters.** None names the page, and none was edited. *From the Archive* shows it under S05E00C02 through `revealed_by`, and *In the chapters* on the page shows the three it links.
