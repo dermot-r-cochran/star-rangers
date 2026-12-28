@@ -4,6 +4,8 @@ title: "Brígh Tennant"
 id: brigh-tennant
 species: Human
 role: "Field Officer, Star Rangers Survey Corps (engineering track); rigger aboard one of Callisto Station's survey craft"
+image: "brigh-tennant.jpg"
+image_alt: "Brígh Tennant, a strongly built woman of thirty-two with dark brown skin and close-cropped curly black hair, in a deep olive field uniform with a copper tab of four bars at the collar. She holds a short length of flat grey tether level between her two hands and looks closely at its weave. The rest of the tether floats away on both sides in long loose curves. Behind her are a pale rail and a plain rounded wall."
 status: Active
 aliases: []
 tags: [human, star-rangers, survey-corps, engineering, rigger, eva, callisto, jupiter, lagrange, outer-system]
@@ -97,7 +99,5 @@ She services her own suit, and reads the other rigger's seals before every outin
 The record does not name the commander of the voyage of 2826 or most of the crew. It gives the other rigger of that voyage no name. The crew list for her next voyage in the *Made Fast* is in [S25E00C02](/star-rangers/seasons/s25/e00/s25e00c02/). The other six on that list have pages: [Lira Tomasi](/star-rangers/characters/lira-tomasi/), [Jaro Mekk](/star-rangers/characters/jaro-mekk/), [Ruairi Reyne](/star-rangers/characters/ruairi-reyne/), [Ral Vesh](/star-rangers/characters/ral-vesh/), [Siraen Thol](/star-rangers/characters/siraen-thol/) and [Nira Sol](/star-rangers/characters/nira-sol/). The crewmate of the late watch is named in [S25E03C01](/star-rangers/seasons/s25/e03/s25e03c01/). The record does not say what the crewmate makes of the hour, or whether the crewmate knows that there is a book.
 
 It gives her no family and no world of birth, and it does not say where she trained or where she is between voyages. It does not say why she began the book.
-
-It does not say what she looks like, and the page carries no portrait until it does.
 
 See also: [Callisto Station](/star-rangers/lore/callisto-station/), [Lagrange Points and Fold-Space Transit](/star-rangers/lore/lagrange-fold-points/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/), [Rank, Insignia, and the Ranger Uniform](/star-rangers/lore/rank-insignia-and-uniform/), [The Fusion Ceiling](/star-rangers/lore/the-fusion-ceiling/), [Dail Coppen](/star-rangers/characters/dail-coppen/), a rigger at Threshold Station.

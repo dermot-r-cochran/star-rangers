@@ -4,6 +4,8 @@ title: "Siraen Thol"
 id: siraen-thol
 species: Human
 role: "Field Officer, Star Rangers Survey Corps (survey track); instrument bench of the survey craft Made Fast"
+image: "siraen-thol.jpg"
+image_alt: "Siraen Thol, a tall, lean man in his forties with a long face and greying black hair tied back in a small knot, in a deep olive field uniform with a grey-green tab of four bars at the collar and the sleeves rolled up. He stands at a floured wooden counter, folding a round of pale dough over on itself and looking down at it. A wide plain bowl stands beside it, and shut wooden cupboards fill the wall behind him."
 status: Active
 aliases: []
 tags: [human, star-rangers, survey-corps, survey, field-officer, instrument-bench, made-fast, callisto, jupiter, trojans, young-star-rangers]

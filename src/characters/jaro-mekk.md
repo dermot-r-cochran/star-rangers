@@ -4,6 +4,8 @@ title: "Jaro Mekk"
 id: jaro-mekk
 species: Human
 role: "Principal, Star Rangers Survey Corps (piloting and navigation track); pilot of the survey craft Made Fast"
+image: "jaro-mekk.jpg"
+image_alt: "Jaro Mekk, a heavily built man in his fifties, bald, with a short grey beard and dark brows, in a dark olive-brown field uniform with an indigo tab of six bars at the collar. He sits side-on at a plain, dark, sloping board with nothing lit on it, a small card in his right hand and his left hand flat on the front of a shut drawer. He has looked up from the card at someone out of the picture and is waiting."
 status: Active
 aliases: []
 tags: [human, star-rangers, survey-corps, piloting-and-navigation, principal, pilot, made-fast, callisto, jupiter, trojans]
@@ -81,7 +83,5 @@ He entered two hours of hold in his log. Then he put the log back in the drawer,
 The record gives him no birth year, no family and no world of birth. It does not say where he trained, or name any craft or crew that he flew with before this voyage. It has the commander of the *Made Fast* as somebody he had met aboard, and says no more of that.
 
 Nobody has told him why the Cadet had not been put forward. He has not read the board's record of the sitting, and nobody else aboard has.
-
-The record does not say what he looks like.
 
 See also: [Lira Tomasi](/star-rangers/characters/lira-tomasi/), the commander of the voyage, [Callisto Station](/star-rangers/lore/callisto-station/), [Rank and the Chain of Command](/star-rangers/lore/star-rangers-command-hierarchy/), [Rank, Insignia, and the Ranger Uniform](/star-rangers/lore/rank-insignia-and-uniform/).

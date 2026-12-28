@@ -9364,3 +9364,113 @@ Dermot, 28 December 2026, verbatim *"Publish it"*; it is filed as `src/images/ch
 > The light is warm and even in the galley and cooler and quieter in the passage, and comes from no visible fitting. The room is kept, clean and used by one person who likes it.
 >
 > It is a real photograph, with fine grain, natural skin and cloth, small honest marks of use, and an off-centre composition. No lamp, bulb, light panel or ceiling fitting; no knobs, dials, taps, stainless steel, hanging pans, hooks, shelves of jars, tiles, screws, rivets or vents; no screen; no baker's hat, jeans, buttons, zip, belt or shoes with laces; no animal, no second person, no text, letters, numerals or signs anywhere.
+
+## 28 December 2026 — Portraits: Kathir Ilango, Brígh Tennant, Jaro Mekk, Siraen Thol, Ruairi Reyne and Ral Vesh (Opus) — PICKED
+
+Dermot, 28 December 2026, verbatim *"Publish all six"*. Filed in `src/images/characters/` at 1200 px, finish strength 1, tagged `generated`. Choices, flaws and lesson: `images.md`, section 161. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Twenty-two takes in all. The tabs of Kathir, Tennant, Mekk and Reyne were redrawn by script, with the count of bars the pages give.
+
+### Kathir Ilango
+
+Round 1, take 2 of 2, from words alone: **filed**, tab redrawn:
+
+> Documentary photograph taken inside the world by a far-future camera, held at eye height by someone standing a few paces away, never posed, 16:9 landscape. A portrait of a young linguist on another world, sitting on the ground at the edge of a wide stone floor, listening.
+>
+> He is twenty-six, slight and narrow-shouldered, of South Indian descent, with deep brown skin, a thin, clever, tired face, large dark eyes, a straight nose, and thick black hair that has not been cut for some time and falls over his forehead and ears. He is clean-shaven. He has not slept. He is seen at almost full length, left of centre, sitting cross-legged close to a low plain stone kerb, turned three-quarters to our right.
+>
+> His hands lie open and empty on his knees. He has no paper and no pen. His eyes are open and look steadily to the right, out over the floor, at someone we do not see. His mouth is closed and soft. All the care has gone out of the way he sits: his shoulders are down for the first time in a year. He looks like a man who has just said that he was wrong, and has been heard.
+>
+> He wears the deep olive field uniform of a survey service: a plain, matte, soft jacket with a low standing collar and no visible fastening, and plain dark olive trousers. The only mark on it is one small flat tab at the collar, pale, with three short bars side by side. No name tape, no patch, no badge, no other mark.
+>
+> The floor is pale worked bedrock inside the low kerb. It is a bright world under a thick haze: the light comes from everywhere at once, so nothing casts a shadow, and past a stone's throw everything is lost in pale, warm, white haze. No sun, no buildings, no plants, no water, no other being.
+>
+> Photographed, not rendered: natural colour, true skin with pores and small unevennesses, a real lens, fine grain, off-centre composition. The eyes can be seen and are in focus. The light is soft and even and comes from no visible source. Clean and well kept. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp, no make-up, no jewellery, no glasses, not airbrushed, not a fashion portrait. One person only: nobody else, not even a shoulder at the edge.
+
+### Brígh Tennant
+
+Round 1, take 1 of 2, from words alone:
+
+> Documentary photograph taken inside the world by a far-future camera, held at eye height by someone standing across a room, never posed, 16:9 landscape. A portrait of a rigger, a woman who works outside a spacecraft, checking her gear in a small weightless workshop.
+>
+> She is thirty-two, of middle height, strong and compact through the shoulders and forearms, with dark brown skin, a broad calm face with wide cheekbones, a small old scar through the end of her left eyebrow, and tightly curled black hair cropped close to her head. She is seen from the waist up, left of centre, turned three-quarters to our right.
+>
+> There is no weight here. She floats upright, quite still, one hip against a pale rail. Between her two bare hands she holds a hand's width of a flat, tightly woven, pale grey tether, stretched level at the height of her chest, and looks closely at that one short piece of it. Her eyes are on the weave and we can see them. The rest of the tether drifts away from both hands in long, loose, weightless curves, to the left and to the right, falling nowhere. Her face is absorbed, level and unhurried: somebody who has never signed for a thing she did not look at.
+>
+> She wears the deep olive field uniform of a survey service: a plain, matte, soft jacket with a low standing collar and no visible fastening, and plain dark olive trousers. The only mark on it is one small flat tab at the collar, copper-coloured, with four short bars side by side. No name tape, no patch, no badge, no other mark. Behind her, softly out of focus, is a plain pale rounded wall and one empty dark olive pressure suit on a rack. No tools, no carabiners, no climbing gear.
+>
+> Photographed, not rendered: natural colour, true skin with pores and small unevennesses, a real lens, fine grain, off-centre composition. The eyes can be seen and are in focus. The light is soft and even and comes from no visible source. Clean and well kept. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp, no window, no make-up, no jewellery, no glasses, not airbrushed, not a fashion portrait. One person only: nobody else, not even a shoulder at the edge.
+
+Round 2, take 2 of 2, on round 1:
+
+> Edit this photograph. Change these things only. First, her eyes: they are lowered to the short level piece of tether between her two hands, and she is plainly looking at its weave; her head is bent toward it by a very little. Second, the coverall hanging on the wall behind her, its hanger and its rail are gone completely, and there is only the plain pale rounded wall there. Everything else stays exactly as it is: the face and its features, the hair, the skin, the uniform, the collar tab and its bars, the position, the framing and the light. Photographed, not rendered: true skin texture, natural colour, a little grain. No text, letters or numerals anywhere.
+
+Round 3, take 1 of 2, on round 2: **filed**, tab redrawn:
+
+> Edit this photograph. Change one thing only: the thin white metallic mark that crosses the outer part of her eyebrow is gone, and the eyebrow there is a plain, whole, natural eyebrow with smooth skin above and below it. No piercing, no jewellery. Everything else stays exactly as it is: her face and features, her lowered eyes, her hair, her skin, the uniform, the collar tab, the tether, her hands, the framing and the light. Photographed, not rendered: true skin texture, a little grain. No text anywhere.
+
+### Jaro Mekk
+
+Round 1, take 1 of 2, with a trial frame of the board for *At the Criterion* as input:
+
+> Documentary photograph taken inside the world by a far-future camera, held at eye height by someone standing across a room, never posed, 16:9 landscape. A portrait of a pilot at his board, reading a list of limits aloud and waiting for the answer to the first line.
+>
+> He is fifty-four, big, heavy-boned and upright, in good health, with light brown weathered skin, a completely bald head, a short thick iron-grey beard, a broad nose and deep-set dark eyes under heavy brows. He is seen from the waist up, seated, right of centre, turned three-quarters to our left.
+>
+> The attached photograph shows the control board he sits at: a wide, plain, matte, dark warm grey panel sloping like a writing desk, with nothing lit on it, a narrow ledge along its top, and a shallow drawer beneath it. Keep that board, seen here from its far side corner so that we face him across it. The drawer is shut. His left hand lies flat on the face of the shut drawer, at rest, as if it always lay there. In his right hand he holds one small stiff plain card, a little below his chin, its blank back toward us. He has just stopped speaking. His lips are closed, and his eyes have lifted from the card to a point beside us, out of the picture, where the answer will come from. He is patient, attentive and grave, and would wait all day.
+>
+> He wears the deep olive field uniform of a survey service: a plain, matte, soft jacket with a low standing collar and no visible fastening, and plain dark olive trousers. The only mark on it is one small flat tab at the collar, dark indigo blue, with six short thin bars side by side. No name tape, no patch, no badge, no other mark. Behind him are pale matte composite walls with rounded corners. No envelope, no buttons, no switches, no joystick, no headset.
+>
+> Photographed, not rendered: natural colour, true skin with pores and small unevennesses, a real lens, fine grain, off-centre composition. The eyes can be seen and are in focus. The light is soft and even and comes from no visible source. Clean and well kept. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp, no window, no make-up, no jewellery, no glasses, not airbrushed, not a fashion portrait. One person only: nobody else, not even a shoulder at the edge.
+
+Round 2, take 1 of 2, on round 1: **filed**, tab redrawn:
+
+> Edit this photograph. Change one thing only. His left hand is no longer on top of the board. It lies flat against the pale wooden front of the shut drawer below the edge of the board, fingers together and pointing down and forward, relaxed, as if it always rested there; the forearm comes down to it naturally. The drawer stays shut. Everything else stays exactly as it is: the face and its features, the hair, the skin, the uniform, the collar tab and its bars, the position, the framing and the light. Photographed, not rendered: true skin texture, natural colour, a little grain. No text, letters or numerals anywhere.
+
+### Siraen Thol
+
+Round 1, take 2 of 2, from words alone:
+
+> Documentary photograph taken inside the world by a far-future camera, held at eye height by someone standing across a room, never posed, 16:9 landscape. A portrait of a man in the small galley of a spacecraft that has weight, making the next day's bread.
+>
+> He is forty-three, tall, spare and a little stooped, with warm olive-tan skin, a long, quiet, narrow face, high forehead, grey-green eyes with fine lines at their corners, and straight black hair, streaked with grey at the temples, tied back in a short low knot. He is clean-shaven. He is seen from the hips up, right of centre, behind a pale wooden counter, facing us three-quarters.
+>
+> He has his sleeves pushed up to the elbow, and both hands in a round of soft, pale dough on the floured counter, folding it over on itself. He has paused with the fold half made, and his head is a little on one side. His eyes are open and rest on the dough just in front of his hands, and we can see them. He is judging how far it has risen and working out a figure, with a trace of private interest at one corner of the mouth. To his left stands a wide plain ceramic bowl.
+>
+> He wears the deep olive field uniform of a survey service: a plain, matte, soft jacket with a low standing collar and no visible fastening, and plain dark olive trousers. The only mark on it is one small flat tab at the collar, pale grey-green, with four short bars side by side. No name tape, no patch, no badge, no other mark. Behind him are shut cupboards of plain pale wood, set flush in a warm, pale, matte wall with rounded corners. No apron, no taps, no stove, no hanging pans, no jars, no scales, no clock.
+>
+> Photographed, not rendered: natural colour, true skin with pores and small unevennesses, a real lens, fine grain, off-centre composition. The eyes can be seen and are in focus. The light is soft and even and comes from no visible source. Clean and well kept. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp, no window, no make-up, no jewellery, no glasses, not airbrushed, not a fashion portrait. One person only: nobody else, not even a shoulder at the edge.
+
+Round 2, take 1 of 2, on round 1: **filed**:
+
+> Edit this photograph. Change these things only. First, his eyes: they are lowered to the dough in his hands, and he is plainly looking at it, with his head bent toward it a little; the eyelids are lowered but the eyes are open and can be seen. Second, the doorways at the far left and far right edges are gone, and the plain warm wall and cupboards go on to both edges. Everything else stays exactly as it is: the face and its features, the hair, the skin, the uniform, the collar tab and its bars, the position, the framing and the light. Photographed, not rendered: true skin texture, natural colour, a little grain. No text, letters or numerals anywhere.
+
+### Ruairi Reyne
+
+Round 1, take 1 of 2, from words alone:
+
+> Documentary photograph taken inside the world by a far-future camera, held at eye height by someone standing across a room, never posed, 16:9 landscape. A portrait of a young man training to be a pilot, who has found something to repair instead.
+>
+> He is twenty-four, long-limbed and lanky, with fair, freckled skin, a bony, open, serious face, a wide mouth, ears that stand out a little, light brown eyes, and thick, wavy, dark copper-brown hair, cut short at the sides and untidy on top. He is clean-shaven. He is seen from the waist up, a little left of centre, seated at a plain pale table, turned three-quarters to our right and leaning over it on his forearms.
+>
+> On the table in front of him, an arm's length away, stands a smooth, sealed, dull grey case as big as two fists, with rounded corners and one narrow slot at each end. It is shut and he is not touching it. Under his right hand is one thin sheet, with a few short lines of small handwriting that cannot be read at this angle, and in that hand is a plain matte stylus, stopped above the sheet. He has looked up from the page at the shut case. His eyes are on it and we can see them: narrowed a little, wholly interested, trying to see through the lid. His lips are just parted.
+>
+> He wears the deep olive field uniform of a survey service: a plain, matte, soft jacket with a low standing collar and no visible fastening, and plain dark olive trousers. The only mark on it is one small flat tab at the collar, dark indigo blue, with two short bars side by side. No name tape, no patch, no badge, no other mark. Behind him is a plain pale matte composite wall that meets the floor in a rounded cove, softly out of focus, with one shut flush door. No tools, no wires.
+>
+> Photographed, not rendered: natural colour, true skin with pores and small unevennesses, a real lens, fine grain, off-centre composition. The eyes can be seen and are in focus. The light is soft and even and comes from no visible source. Clean and well kept. No print, numerals or signs, and no writing except on the one sheet, no screen, nothing that glows, no lamp, no window, no make-up, no jewellery, no glasses, not airbrushed, not a fashion portrait. One person only: nobody else, not even a shoulder at the edge.
+
+Round 2, take 1 of 2, on round 1: **filed**, tab redrawn:
+
+> Edit this photograph. Change these things only. First, the door in the background, with its handle, hinges and frame, is gone completely, and so is the round column at the left; there is only a plain, smooth, pale wall there that curves into the floor. Second, his lips are closed, and his brows are a little less drawn, so that he looks curious and absorbed and not worried. Everything else stays exactly as it is: the face and its features, the hair, the skin, the uniform, the collar tab and its bars, the position, the framing and the light. Photographed, not rendered: true skin texture, natural colour, a little grain. No other writing anywhere.
+
+### Ral Vesh
+
+Round 1, take 1 of 2, from words alone: **filed**:
+
+> Documentary photograph taken inside the world by a far-future camera, held at eye height by someone standing across a room, never posed, 16:9 landscape. A portrait of a rigger off duty at the galley table of a spacecraft, eyes shut, counting.
+>
+> This person is twenty-nine, androgynous, neither plainly a man nor plainly a woman, small, wiry and quick-looking, with East Asian features, light golden-brown skin, a pointed chin, straight dark brows, and straight black hair cropped very short at the back and sides and longer on top, brushed forward. They are seen from the waist up, a little right of centre, seated at a plain pale table, facing us three-quarters to the left.
+>
+> Their left hand lies flat on the bare table, fingers spread, feeling for something through the wood. Their right hand is raised a little off the table with one finger just lifted, about to mark a beat. Their eyes are gently shut. The head is up and slightly tilted, and the whole face is awake: brows a little raised, the start of a smile at one corner of the mouth, listening to a slow turning that nobody else has noticed. They are not asleep, praying, sad or in pain.
+>
+> They wear the deep olive field uniform of a survey service: a plain, matte, soft jacket with a low standing collar and no visible fastening, and plain dark olive trousers. The only mark on it is one small flat tab at the collar, copper-coloured, with three short bars side by side. No name tape, no patch, no badge, no other mark. On the table stand one plain pale cup and nothing else. Behind them are shut cupboards of plain pale wood set flush in a warm, pale, matte wall with rounded corners, softly out of focus.
+>
+> Photographed, not rendered: natural colour, true skin with pores and small unevennesses, a real lens, fine grain, off-centre composition. The shut eyelids are in focus. The light is soft and even and comes from no visible source. Clean and well kept. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp, no window, no make-up, no jewellery, no glasses, not airbrushed, not a fashion portrait. One person only: nobody else, not even a shoulder at the edge.

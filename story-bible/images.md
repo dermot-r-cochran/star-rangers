@@ -18070,3 +18070,20 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **Flaws passed, named.** A small oval fitting shows in the passage ceiling, where none was asked. The oven reads slightly retro. The doorway and floor are not the ones in `muffin.jpg` (grey floor, a vent in the wall).
 - **Not taken:** take 1 had no fault noted and a plainer doorway; take 2 has light fittings in the passage, a handle on the oven and the saucer inside the galley; take 4 has a switch-like fitting on the wall.
 - **Alt, as filed:** *In the doorway of a small, warm-lit galley a solidly built man with dark brown skin and short greying hair stands with his back to us, head turned to look left along a plain, empty passage that curves out of sight. He wears a loose undyed tunic, a grey-green apron and grey felt boots, and there is flour on his forearms. On the floor just past the threshold, in a patch of warm light, lie a folded cloth and an empty saucer. On a floured bench in the left foreground are eight rounds of raw dough, and loaves show dimly through the window of an oven set flush in the wall.*
+
+### 161. Portraits — Kathir Ilango, Brígh Tennant, Jaro Mekk, Siraen Thol, Ruairi Reyne and Ral Vesh (written, PICKED and filed 28 December 2026, Opus, desktop)
+
+**Why.** Dermot, 28 December 2026, asked before the chapter pictures went further: *"Would it be easier to design the characters and portraits before the pictures for each chapter and season?"*, and then *"Portraits first"*. Shown one frame of each, with what was made up and the flaws named, he answered *"Publish all six"* (`origin: accepted`). Prompts as run: `image-prompts.md`, 28 December 2026. Workings on the desktop: `F:\CLAUDE\Star Rangers Photo Fixes\s25-chapter-pictures\`.
+
+**Their looks are now settled by these frames.** No chapter describes any of the six. A later picture, the Season 25 chapter pictures first, keeps them.
+
+- **`kathir-ilango.jpg`** — the last the record shows of him: by the kerb, without a sheet. About twenty-six, slight, deep brown skin, uncut black hair. His looks follow his name and Antariksha's founders. His tab's colour is on no page; pale is a guess.
+- **`brigh-tennant.jpg`** — along a tether *a hand's width at a time* (S25E05C01), with no weight. Thirty-two, from her birth in 2797; strong shoulders, dark brown skin, close-cropped curls.
+- **`jaro-mekk.jpg`** — a line of the card read, and the wait; his left hand on the face of the drawer. About fifty-four, heavy, bald, short grey beard. **The board** is a plain dark slope with a ledge above and a shallow wooden drawer below; the chapter pictures keep it.
+- **`siraen-thol.jpg`** — turning the dough and folding it. About forty-three, tall and lean, long face, greying black hair in a low knot.
+- **`ruairi-reyne.jpg`** — the page begun before the housing is opened. About twenty-four, lanky, freckled, dark copper-brown curls.
+- **`ral-vesh.jpg`** — *Read Aloud*: eyes shut, a hand flat on the table, counting the rotor. About twenty-nine, androgynous, East Asian features, short black hair.
+- **Flaws passed, named.** Mekk is a little sterner than the page and his shell browner than olive. Reyne's housing is larger than it should be, and stands on a table and not on the riggers' bench. Vesh's cupboards have present-day handles.
+- **Alts** are in the pages' front matter.
+
+**What went wrong, and the lesson.** *An old scar through the eyebrow* came back as a metal piercing, and an inpaint left a smudge; an edit that asked for a whole eyebrow fixed it. **The generator cannot count bars:** four of six tabs came back with the wrong number or no clear one, and were drawn by script (`portraits/tabs.py` in the workings). **Settle a person's portrait before any chapter picture that shows a hand, a head of hair or a build.**
