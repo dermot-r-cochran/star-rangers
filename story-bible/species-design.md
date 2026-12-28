@@ -408,7 +408,8 @@ distinct histories, rather than five body plans with the same story attached.
   single-ocean world. Now a standing refusal on
   `src/story-engine/what-the-record-refuses.md`.
 - **The allegory.** A species designed as a metaphor for a human subgroup
-  or country — the Star Trek pattern, rejected by Dermot outright
+  or country — a pattern common in soft science
+  fiction, rejected by Dermot outright
   (29 August 2026, verbatim in `intake-2026-08-29.md`; theme note in
   `ideas.md`). The test: if the page summarises as "they're basically X"
   for any human group, start over from the world. This file's method is

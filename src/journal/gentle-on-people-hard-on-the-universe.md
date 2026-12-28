@@ -9,7 +9,7 @@ image_alt: "An adult gannet standing over its large dark-speckled chick on a whi
 image_caption: "Gannet and Chick, Wexford, Ireland, 2026"
 ---
 
-*A statement of how the work is made, written for readers who study the writing. Two television series are named below as examples of what the record refuses. They are discussed by name and not quoted.*
+*A statement of how the work is made, written for readers who study the writing.*
 
 Someone asked me which parts of this story are softer than science fiction and fantasy usually allow. The question deserves a straight answer, because the softness is deliberate and it is not evenly spread. The record is gentle about what people may do to one another. It is strict about what the universe may do for them. I want to set both halves down plainly, so that neither is mistaken for an accident or for timidity.
 
@@ -27,7 +27,7 @@ Someone asked me which parts of this story are softer than science fiction and f
 
 **The mysteries are shadows, not crimes.** There are no murder mysteries, and no season runs on a detective plot. A mystery is a real thing seen through a gap that cannot be crossed. It stays unsolved because it cannot be solved, and the record marks it rather than closing it.
 
-**The tone stops short of horror and of mockery.** The setting may unsettle, but it hints at the dark fact rather than showing it, and no dark passage is allowed to leave hope worse off than it found it. Quiet jokes are welcome; sarcasm and mockery are not. I have named the two registers I refuse: the sarcasm and mockery of *Red Dwarf*, and the cynical horror of *Doctor Who*.
+**The tone stops short of horror and of mockery.** The setting may unsettle, but it hints at the dark fact rather than showing it, and no dark passage is allowed to leave hope worse off than it found it. Quiet jokes are welcome; sarcasm and mockery are not, and neither is cynical horror.
 
 **Intimacy is never displayed.** Romance is longing, devotion and choice. It is written through the senses and never put on show. Nothing erotic appears at any reading level. Every image on the site has to pass a simple test: a parent reading the children's edition aloud would turn the page without noticing it.
 

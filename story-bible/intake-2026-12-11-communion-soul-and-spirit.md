@@ -17,7 +17,7 @@ No Communion position. `src/lore/communion-of-the-called.md` covered judgement, 
 - The church-space telling keeps life beyond death and the bodily resurrection as two promises and refuses *the soul's bare survival* (`src/lore/resurrection-and-the-life.md`).
 - The Holy Spirit is the subtle influence (`src/lore/the-subtle-influence.md`).
 - *The Rota Bible* sets apparently contradictory passages on one page and chooses between no two churches (`src/codex/the-rota-bible.md`).
-- The check of 6 December for any made mind: the record's own voice neither asserts nor denies a soul (`intake-2026-12-06-banks-minds.md`, *Use*).
+- The check of 6 December for any made mind: the record's own voice neither asserts nor denies a soul (`intake-2026-12-06-made-minds-bounds.md`, *Use*).
 - One Codex author already counts souls by person in a plural system: Brother Daire's *"a body ... carries sometimes more than one soul, each as much a person as the other"* (`src/codex/two-in-the-one-currach.md`). It is valid for its author, and of the Fellowship, not the Communion.
 
 ## Decisions, with their origins

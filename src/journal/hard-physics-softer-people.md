@@ -9,9 +9,9 @@ image_alt: "Two pigeons, one white and speckled and one grey, standing apart on 
 image_caption: "Pigeons in the Tower Window, Dublin, Ireland, 2026"
 ---
 
-*A statement of how the work is made, written for readers who study the writing. Two popular series are named as examples. They are discussed by name and not quoted.*
+*A statement of how the work is made, written for readers who study the writing.*
 
-Bookshops put science fiction on one shelf and fantasy on the next, as though the gap between them were the one that mattered. For me it is not. There is less difference between hard fantasy and hard science fiction than there is between hard science fiction and soft science fiction like *Star Wars* or *Star Trek*. This entry says why, and where it leaves this story.
+Bookshops put science fiction on one shelf and fantasy on the next, as though the gap between them were the one that mattered. For me it is not. There is less difference between hard fantasy and hard science fiction than there is between hard science fiction and soft science fiction. This entry says why, and where it leaves this story.
 
 ## The line is not where the shelves put it
 

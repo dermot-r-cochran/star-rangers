@@ -170,8 +170,8 @@ and the record now holds no character who dresses old. See* Ashcombe, ruled
 
 16. **Warm cloth is thin.** RULED 24 December 2026 (`origin: accepted`). Dermot's
     idea (`origin: his`), verbatim: *"29th century clothes can less bulky with
-    more high tech fibres but still not look like the pyjama uniforms of Star
-    Trek"*. Shown four outfits for a cold wet day, with three recommended
+    more high tech fibres but still not look like the pyjama uniforms of
+    [soft science fiction]"*. Shown four outfits for a cold wet day, with three recommended
     together as a range, he answered *"All as recommended"*. It extends
     principle 3 (*smart-weave clothing that reads as ordinary fabric until it
     needs to be more*). What the three share is the standard: **cloth as thin as

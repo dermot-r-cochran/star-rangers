@@ -661,16 +661,15 @@ against the doctrines already on the books:
 
 ## Aliens Are Not Allegories — Dermot's direction, 29 August 2026
 
-Verbatim: *"I reject the popular science fiction trope (for example Star
-Trek) in which alien civilizations are taken as metaphors of subgroups or
+Verbatim: *"I reject the popular science fiction trope (for example
+[soft science fiction]) in which alien civilizations are taken as metaphors of subgroups or
 countries within human society."*
 
 The rejection names the principle the species roster already runs on
 rather than imposing a new one. Every people in the record is derived
 from a world and a body — the Veyr from gravity, the Ilveth from cold,
 the Ovruhn from dense air, the Krenyi's politics from their bounded
-emotional range — and none is a cipher: there is no Klingon-Soviet, no
-Ferengi-capitalist, no species standing in for an Earth nation, faith,
+emotional range — and none is a cipher: there is no species standing in for an Earth nation, faith,
 or class. The method that produces this is `species-design.md`'s (world
 first, body from world, politics from body), and the trope it forecloses
 is that method's inverse: starting from a human subgroup and dressing it

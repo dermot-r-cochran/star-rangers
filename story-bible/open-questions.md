@@ -9945,8 +9945,7 @@ at his word. What the treatment leaves his is below.
   (recommended); no convergence; or the officer's arrival read from below.
 - From the eighteenth section: whether Five-O's second season carries the
   handover beat, and who on the Rangers' side is the one called in.
-  *Bearing on it (26 October 2026, `intake-2026-10-26.md`):* he lost interest
-  in the Hawaii Five-O series *"either too violent or too formulaic"*, so the
+  *Bearing on it (26 October 2026, `intake-2026-10-26.md`):* he loses interest in a detective series that is *"either too violent or too formulaic"*, so the
   season refuses both: no case-of-the-week loop that resolves the same way twice.
   What it keeps: *"the sense of inevitable justice and the confrontation of
   evil rather than fear of evil"*: the wrong is reached and faced, unafraid,
