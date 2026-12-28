@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## S25E05C01, *A Full Watch* — `scene-draft-2026-12-28-a-full-watch.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the six published chapters; HELD for Dermot's reading; five choices OPEN
+## S25E05C01, *A Full Watch* — `scene-draft-2026-12-28-a-full-watch.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the six published chapters; PUBLISHED 28 December 2026 as S25E05C01, *"All as recommended"*, (a) on all five choices
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*: (a) on all five choices, the chapter published unchanged. The paragraphs below are as first written.
 
 **HELD, not ruled.** Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 5"*. The file is the draft, and Dermot reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 5 one chapter, and this is it.
 
