@@ -34,6 +34,10 @@ Provides existence boundary conditions for all lower expressions.
 ### Observable Effects
 - Only inferred through invariants that persist across all [Concordant Zones](/star-rangers/glossary/concordant/).
 
+### Example
+
+A stone falls. Physical law describes how it falls, and near a boundary the measurements may differ. Layer 1 is not a further cause of the fall. It is the condition that there can be a stone, a fall or a law at all. The constants may vary from one Concordant Zone to the next; that there is something for them to govern does not. Ask this layer why the stone fell, and nobody is there to answer, or to decline to.
+
 ### Translation (devotional)
 
 Many traditions hold that an essence may be translated into this layer after death, by the election of [Kieme](/star-rangers/glossary/kieme/) alone and with Kieme alone choosing which aspects are carried — see [The Cosmic Cascade](/star-rangers/lore/cosmic-cascade/). The process is invisible to the Physical and Material layers, and the claim is neither testable nor falsifiable in the Survey Corps' sense of those words. The Archive records it as devotional and takes no position on it.
