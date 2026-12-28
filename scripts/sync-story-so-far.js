@@ -112,7 +112,7 @@ function existingDescriptions(block) {
 function fallbackDescription(thread) {
   let line = firstSentence(thread.description || "");
   if (thread.tier) {
-    line += ` An overlay for the ${thread.tier} reading tier, absent from the general-tier site.`;
+    line += ` An overlay for the ${thread.tier} reading tier${thread.openSeasonsTier ? "; its season is also on the main site." : ", absent from the general-tier site."}`;
   }
   return line;
 }

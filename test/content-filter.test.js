@@ -131,14 +131,30 @@ test("general tier, no filter: a church-space-tagged page is excluded - the cano
   assert.equal(isThreadIncluded("church-space", filter), false);
 });
 
-test("general tier, no filter: a season-8 chapter is excluded by season membership alone, no tag needed", () => {
-  assert.equal(isChapterIncluded({ season: 8 }, filterFor({})), false);
+test("general tier, no filter: Season 8 is open, chapters and index pages, and the rest of the thread is not", () => {
+  const { isContentIncluded } = require("../lib/classify-content");
+  const { isThreadListed } = require("../lib/content-filter");
+  const { STORYLINE_THREADS } = require("../lib/storyline-threads");
+  const thread = STORYLINE_THREADS.find((t) => t.id === "church-space");
+  const index = (dir) => ({ threadId: "church-space", page: { inputPath: `./src/${dir}/index.md`, url: "/x/" } });
+  const main = filterFor({});
+  assert.equal(isChapterIncluded({ season: 8, tags: ["church-space"] }, main), true);
+  assert.equal(isContentIncluded(index("seasons/s08"), main), true);
+  assert.equal(isContentIncluded(index("seasons/s08/e01"), main), true);
+  assert.equal(isContentIncluded(index("threads/church-space"), main), false);
+  assert.equal(isThreadListed(thread, main), true);
+  // A narrowed general edition, and every lower tier, stay as they were.
+  for (const filter of [filterFor({ threads: "tissadelle-arc" }), filterFor({ tier: "young-adult" }), filterFor({ tier: "children" })]) {
+    assert.equal(isChapterIncluded({ season: 8 }, filter), false);
+    assert.equal(isContentIncluded(index("seasons/s08"), filter), false);
+    assert.equal(isThreadListed(thread, filter), false);
+  }
 });
 
 test("the gate holds on every tier below the thread's, and opens at and above it", () => {
   for (const tier of ["children", "young-adult", "general"]) {
     const filter = filterFor({ tier });
-    assert.equal(isTierExcluded({ season: 8 }, filter), true, tier);
+    assert.equal(isTierExcluded({ tags: ["church-space"] }, filter), true, tier);
     assert.equal(isThreadIncluded("church-space", filter), false, tier);
   }
   const contemplative = filterFor({ tier: "contemplative" });

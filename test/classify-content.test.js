@@ -103,7 +103,9 @@ test("isContentIncluded: gated pages placeholder on the UNFILTERED general-tier 
   const filter = filterFor({});
   assert.equal(filter.active, false);
   assert.equal(filter.tier, "general");
-  assert.equal(isContentIncluded(page("./src/seasons/s08/e01/s08e01c01.md", "/x/", { season: 8 }), filter), false);
+  assert.equal(isContentIncluded(page("./src/characters/brother-fintan.md", "/x/", { id: "brother-fintan", tags: ["church-space"] }), filter), false);
+  // Except the season, opened there on 28 December 2026.
+  assert.equal(isContentIncluded(page("./src/seasons/s08/e01/s08e01c01.md", "/x/", { season: 8 }), filter), true);
   assert.equal(isContentIncluded(page("./src/lore/hermitage.md", "/x/", { tags: ["church-space"] }), filter), false);
   // And ship on an unfiltered build at the thread's tier.
   const contemplative = filterFor({ edition: "fellowship" });
