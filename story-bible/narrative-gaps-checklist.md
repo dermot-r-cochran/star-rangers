@@ -33,7 +33,7 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 |---|---|---|---|
 | **Founding Era** | 0 | 12 | **Complete** — 2712 departure through the 2723 signing; nothing proposed |
 | **Tissadelle Shepherd's Arc** | 1, 3, 5, 6, 7, 15 | 93 | **Complete** — Season 15 closed by S15E07C01 *You're Up Early* (27 November 2026) and S15E07C02 *Consistent With* (1 December 2026, #2266); since 11 December the season ends on its coda, Episode 8, S15E08C01 *Got Twice*, the Council seated (#2628). Season 6 holds twelve since S06E00C02 and C03 were placed (8 December 2026, #2444) |
-| **Undercover Pets** | 2 | 17 | **Complete** — coda S02E13C01 *Not Carried*, Lev Saunders as a Cadet in 2837 (28 November 2026) |
+| **Undercover Pets** | 2 | 18 | **Complete** — coda S02E13C01 *Not Carried*, Lev Saunders as a Cadet in 2837 (28 November 2026) |
 | **Orbital Five-O** | 4, 10, 17 | 35 | **Complete** — coda S04E07, the Threnody matter closed (27 November 2026); a third season, Season 17, seven episodes and eight chapters (7 and 8 December 2026), closed by S17E07C01 *In Whose Hands* and S17E07C02 *Because the Bed Was Free* (#2431) |
 | **Church Space** | 8 | 9 | **Complete** — coda S08E08C01 *If There's Anything* (27 November 2026); tier-gated to the contemplative editions |
 | **Young Star Rangers** | 9 | 14 | **Complete** — coda S09E08, Varn's reposting (27 November 2026) |
@@ -46,6 +46,9 @@ Per `lib/storyline-threads.js`. Each is a self-contained narrative with its own 
 | **The Fifth Millennium** | 22 | 8 | **Season 22 complete** — *A Half Abroad*, the second cycle's first season, registered 23 December 2026 with S22E01C01 *Stops*; seven episodes, closed by the finale S22E07C01 *Counted from the Path* and S22E07C02 *The Rains*, 24 December 2026. Not tier-gated. |
 | **The Hegemony's Side** | 23 | 4 | **Season 23 published** — *The Humans File*, registered 23 December 2026: by his ruling a short season of its own, one episode of four chapters, so it is not measured against seven episodes. Not tier-gated. |
 | **Venice** | 24 | 8 | **Season 24 complete** — *The Second Showing*, registered 26 December 2026 with S24E01C01 *The Stair Door* (#3112); seven episodes, closed 27 December 2026 by the finale S24E07C01 *Whose Door* and S24E07C02 *A Day Late* (#3136). Not tier-gated. |
+| **Young Star Rangers**, second season | 25 | 10 | **Season 25 complete** — *Somebody to Come To*, added 27 December 2026 with S25E00C01 *Ready to Be Told* (#3165); an opening episode and seven more, closed 28 December 2026 by the finale S25E07C01 *At the Criterion* (#3195) and S25E07C02 *No Entry for That Day* (#3197). |
+
+**Season 25 added 28 December 2026**, on its close, and the total re-counted from disk: **308 chapter files in twenty-six seasons (0 to 25)**. 297 + 10 = 307, and one more in Season 2: S02E10C02, added after the count of 27 December.
 
 **Seasons 21 to 24 added 27 December 2026**, on the close of Season 24, and the total re-counted from disk: **297 chapter files in twenty-five seasons (0 to 24) and fifteen threads**. 269 + 8 + 8 + 4 + 8 = 297; no earlier season changed its count.
 

@@ -276,6 +276,29 @@ the 21 December triage left.
 
 ---
 
+## S25E07C02, *No Entry for That Day* — `scene-draft-2026-12-28-no-entry-for-that-day.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the nine published chapters; PUBLISHED 28 December 2026 as S25E07C02, *"Publish as recommended"*, (a) on all six choices; Season 25 complete
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"Publish as recommended"*: (a) on all six choices, with two repairs that Opus had recommended. The paragraphs below are as first written.
+
+**HELD, not ruled.** Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Draft it"*, in answer to *"Shall I have Fable draft* No Entry for That Day *for you to read?"*. The file is the draft, and Dermot reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. This is the second chapter of Episode 7, the season's release and its last chapter.
+
+**What it holds.** Part A is the working: the day, 9 June 2830, with the craft under way; the bill for that day, and why the night of the eighth is moved from Tennant; where the galley hour stands since 11 May, at twenty to fifteen after the meal, and what she has done at it on twenty-one plain days; what is shown of Thol; the leaf, the drawer and the return sleeve; what Tennant knows of the eighth; how the house is laid out, and what takes Ruairi past the galley door; the book; and the order of the viewpoints. Part B is the chapter, two scenes of 2,706 words in five blocks: Tennant and Ruairi in scene 1, and Tennant, Ruairi and Tennant in scene 2. The quoted lines were compared by script with their sources. Part C is the reading, with what stays open at the season's end.
+
+**His three sentences:** *"I have one more leaf for the school. It's to go in the return sleeve, with the record of my sitting. It asks for the engineering track."* The leaf has six lines, gives no reason, and has *"Whatever the record is found to say, I ask this."*
+
+**The last lines:** *"She did not take the book down. It was a book of outings, and it had no entry for that day."*
+
+**The six choices, each with a recommended (a):**
+
+1. **How she comes to the hour.** (a) As drafted: she takes her plan to her berth and comes back into the galley with nothing in her hands, after twenty-one plain days on which she took it up the way; (b) she stays at the table when it clears; (c) she comes in from the way.
+2. **His asking, and the leaf.** (a) Aloud at six, at the board, and the leaf in six lines with *"Whatever the record is found to say, I ask this."*; (b) the leaf without that line; (c) he asks quietly at the end of the watch.
+3. **The pilot's question, and yesterday's message.** (a) *"Not by the mail?"*, and the asking of the eighth is said to have gone by signal at eighteen hundred with the two hours of hold under it; (b) the question without the message; (c) no question.
+4. **The end of the loaf.** (a) Thol puts the end of the day's loaf by her hand and says nothing about it; (b) no loaf; (c) she takes it herself.
+5. **What takes him past the door.** (a) He has written what he expects to find in the counter's housing, goes up to the riggers' bench for her leave, waits, and comes down past the open door; (b) an errand that is not named; (c) he comes down with the cause found, and still passes.
+6. **Whether it stands as S25E07C02, and its last lines.** (a) As drafted, once Opus has recomputed part A; (b) without *"Anybody who wanted her that afternoon would have found her at the galley table."*; (c) without Tennant's working-out of the cover in scene 1.
+
+**Flagged in the file:** every hour is chosen; the design's hour of 1400 is the meal, and the hour is taken as twenty to fifteen; the night watch of 8 June, which the Criterion working gave to Tennant, is moved to Sol, so that no bill accounts for her afternoon; she is said to have kept away from the hour on twenty-one plain days, which no chapter shows; the house learns from the Cadet that the hold was a sitting; the message that he asked for on the eighth is said to have been sent, which S25E07C01 left open; the commander is said to have come up on the piloting track, from the ruled design; Tennant works out why the cover was easy to keep, and cannot say that the school was right; Thol gives her the end of the loaf; the outing of 5 June is numbered two hundred and ninety-two; the housing's cause stays unopened, and the page that Ruairi has written for it is not printed. The house's plan is assembled from six published sentences, and one sentence of S25E06C01 sits loosely beside it. No published sentence becomes untrue. **Open at the season's end:** the finding; whether the school grants the track; whether the school was right; what Thol makes of the hour; whether she comes again. **Not run:** Opus's check of the figures, the critic skills as skills, the counter-critic, a panel read, and the site build.
+
 ## S25E07C01, *At the Criterion* — `scene-draft-2026-12-28-at-the-criterion.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the eight published chapters; PUBLISHED 28 December 2026 as S25E07C01, *"Publish as recommended"*, (a) on all six choices
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"Publish as recommended"*: (a) on all six choices, with one change that Opus had recommended (*"Nobody aboard would read them."* for two sentences near the end). The paragraphs below are as first written.
