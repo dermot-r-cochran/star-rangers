@@ -418,6 +418,12 @@ written to `src/`. Each point is marked **derived** (from a cited page) or
 
 ---
 
+## Union Irish is semi-fictional (Dermot, 28 December 2026)
+
+Verbatim (`origin: his`): *"29th century Celtic or "Union Irish" is a semi-fictional language. You may create an in-story "fluent speaker" or skill if needed."*
+
+He said it when a new glossary form (*Rigeálaí*, on `src/glossary/rigger.md`) was reported to him as unchecked by a fluent speaker. **Read as (the reading is Claude's, his to correct):** a Union Irish form does not wait on a living fluent speaker, and need not be flagged as unchecked. Where ruling 1 below asks for a fluent speaker's check, a check against the record's own rules, or an in-story speaker, may stand for it. A present-day Irish song or text used as itself is not Union Irish and is not covered.
+
 ## Rulings on the Union's languages (11 November 2026: Dermot's *"As recommended"* and *"Keep Union Irish"*)
 
 Four gaps were found while the record's language rulings were being gathered into one

@@ -26,7 +26,7 @@ A buoy is four tonnes. Outside it weighs nothing and is as hard to stop as it ev
 
 Nothing outside falls. A thing let go leaves at the speed the hand gave it, and keeps that speed. So every tool is on a lanyard, and every load is on a line before its latches are opened. A buoy is set by being brought to rest beside the craft and then let go. One let go with a millimetre a second still on it has gone eighty-six metres by the same hour the next day.
 
-The craft's arm does the carrying. The riggers do what is too small for it: the covers, the pins, the seating of a connector, the mast that travels folded. They also answer for the release. A buoy is let go on a rigger's word, and the setting sheet carries that rigger's name.
+The craft's arm does the carrying. The riggers do what is too small for it: the covers, the pins, the seating of a connector, the mast that travels folded. They also answer for the release. A buoy is let go on a rigger's word, and the setting sheet carries that rigger's name. A machine could carry a buoy, and the arm does. A rigger is there because somebody has to answer for letting it go.
 
 Nobody goes outside alone. She goes out with the craft's other rigger, who is a [Deputy](/star-rangers/lore/star-rangers-command-hierarchy/#the-ladder) and works under her supervision. Each of them has two tethers, and one is made fast before the other is let go. Each wears a manoeuvring pack. It is for getting back to the hull if both tethers have come off it, and she has fired hers only in drills.
 
