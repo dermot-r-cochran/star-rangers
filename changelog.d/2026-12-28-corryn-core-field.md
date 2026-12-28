@@ -1,0 +1,3 @@
+### Changed
+
+- **Corryn Prime's own field is made in its core** (`src/lore/planets/corryn.md`, `story-bible/intake-2026-12-28-corryn-core-field.md`, a note in `story-bible/species-design.md`, 2026-12-28, Opus). The page named the planet's natural fields and never said what makes them. It now says they are made in the core, that the Spiralites' speech does not depend on them, and that they let some of the Carillon's low hum reach the ground. The line on the boundary zone now says it accounts for the system's *unusual* electromagnetic behaviour. `origin: accepted` (Dermot's *"Yes, sounds right"*, 28 December 2026, to the first of three options); `origin: extension` for the wording.
