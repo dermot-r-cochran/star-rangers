@@ -1,0 +1,3 @@
+### Changed
+
+- **Weekly triage of the open-questions index** (`story-bible/open-questions.md`, 2026-12-28, Fable). Story bible only; nothing in `src/` changes. One line settled by recommendation, his to overrule: whether every people discovers science *when ready* (no, since `civilisation-comparison.md` already refuses the ladder; `origin: extension`). One line left for Dermot as three options, with no decision owed now: whether science is an archetype. Thirteen stale clauses closed against the repository, several only in part, each saying what was and was not verified. A dated triage note is added at the top.
