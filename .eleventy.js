@@ -14,6 +14,7 @@ const { imageSize } = require("./lib/image-size");
 const { isPlaceholderImage } = require("./lib/placeholder-marker");
 const { seasonPortraits } = require("./lib/season-portraits");
 const { chapterNeighbours, episodeNeighbours, seasonNeighbours } = require("./lib/episode-nav");
+const { buildSeasonEpub, lastChanged, longDate } = require("./lib/season-epub");
 const { readingMinutes, chapterPosition } = require("./lib/reading-time");
 const { shortSetting } = require("./lib/short-setting");
 const { followNeighbours } = require("./lib/follow-character");
@@ -722,6 +723,42 @@ module.exports = function(eleventyConfig) {
   // (src/_includes/episode-nav.njk; lib/episode-nav.js).
   eleventyConfig.addFilter("episodeNeighbours", (chapters, season, episode) => episodeNeighbours(chapters, season, episode));
   eleventyConfig.addFilter("seasonNeighbours", (chapters, season) => seasonNeighbours(chapters, season));
+
+  // The season's chapters as one EPUB, offered on its page (lib/season-epub.js,
+  // 2026-12-28). Made when the page is rendered, so the page can give its date
+  // and size, and written after the build. Null unless SITE_BOOKS=1.
+  const seasonBooks = new Map();
+  eleventyConfig.on("eleventy.before", () => seasonBooks.clear());
+  eleventyConfig.addFilter("seasonBook", (chapters, season, site) => {
+    if (process.env.SITE_BOOKS !== "1") return null;
+    const own = (chapters || []).filter((c) => Number(c.data.season) === Number(season));
+    if (!own.length) return null;
+    const code = `s${String(season).padStart(2, "0")}`;
+    const updated = lastChanged(
+      own.map((c) => c.inputPath),
+      own.map((c) => new Date(c.data.date).toISOString().slice(0, 10)).sort().pop()
+    );
+    const file = buildSeasonEpub({
+      season, updated,
+      siteName: site.name,
+      siteUrl: `${String(site.canonicalBase || site.url).replace(/\/+$/, "")}/seasons/${code}/`,
+      buildTier: getEdition().tier,
+      chapters: own.map((c) => ({
+        id: c.data.id, episode: Number(c.data.episode), chapter: Number(c.data.chapter),
+        title: c.data.title, timestamp: c.data.timestamp, location: c.data.location,
+        image: c.data.image, imageAlt: c.data.image_alt, povs: c.data.povs, raw: c.rawInput
+      }))
+    });
+    const name = `fian-ilchruinne-${code}.epub`;
+    seasonBooks.set(name, file);
+    return { url: `/books/${name}`, updated, updatedText: longDate(updated), megabytes: Math.max(0.1, file.length / 1e6).toFixed(1) };
+  });
+  eleventyConfig.on("eleventy.after", ({ dir }) => {
+    if (!seasonBooks.size) return;
+    const out = path.join((dir && dir.output) || "_site", "books");
+    fs.mkdirSync(out, { recursive: true });
+    for (const [name, file] of seasonBooks) fs.writeFileSync(path.join(out, name), file);
+  });
 
   // Inside the chapter's own cycle (lib/episode-nav.js).
   eleventyConfig.addFilter("previousChapterIn", (chapters, id) => chapterNeighbours(chapters, id).previous);
