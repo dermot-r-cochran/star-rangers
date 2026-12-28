@@ -22,7 +22,7 @@ The Carillon rings, and for thirty years nobody asked whether anything was liste
 
 It sits near an **inter-membrane boundary zone**: a [flexure](/star-rangers/lore/boundary-zones/) drawing a patch of this membrane toward a neighbour, so the [Interval](/star-rangers/glossary/interval/) narrows locally and nowhere else. Which membrane lies on the far side is not identified, as it is not identified at Threshold or the Marsh Causeway either. The Interval carries no bearing and no distance, and the record has instruments for measuring that a neighbour is close and none for asking which one.
 
-**That proximity accounts for the system's electromagnetic behaviour, and for nothing else.** It is worth stating plainly because the local literature has repeatedly asked it to carry more.
+**That proximity accounts for the system's unusual electromagnetic behaviour, and for nothing else.** It is worth stating plainly because the local literature has repeatedly asked it to carry more.
 
 ## The Carillon
 
@@ -39,6 +39,8 @@ They pulse: electromagnetic activity in blues, purples and greens, visible to in
 Corryn Prime carries diverse biomes dominated by spiral-form flora growing in mathematical progressions, an adaptation to the system's electromagnetic fields. The indigenous people are the **Spiralites**: semi-translucent, with bioluminescent neural structure visible beneath the skin, building intricate spiral habitats that resonate with the Carillon's ring frequencies.
 
 **They communicate through electromagnetic pulse.** Not as an adjunct to speech — as speech. Their reproduction depends on it too.
+
+**The planet's own steady field is a separate thing, and of an ordinary kind.** It is made in the planet's core, as such fields usually are. The Spiralites do not speak with it, and their speech does not depend on it. What it does for them is indirect. The upper air turns back most of the Carillon's low hum, and the field gives some of it a way down to the ground, where their habitats are tuned to it.
 
 **They are three kin lineages of one people.** The record's reading, from the system's own literature and from [Beside the Ringing](/star-rangers/codex/beside-the-ringing/), is that the Spiralites are not one kind of body but three, of descent independent enough to be filed as three [lineages](/star-rangers/lore/cross-biosphere-taxonomy/) of one world. On the same reading they are one people by the people's own rule for who is somebody: a thing which keeps a count is somebody. The rule names no shape, no size and no kind, which is the rule a people of more than one kind would need. Every kind carries the same faint blue-green light where a pulse is made, and the kinds differ in the tint of the body around it. None is a stage of another, none keeps a turn for another, and the record ranks none. [Inner Turn](/star-rangers/characters/inner-turn/) is of the walking kind.
 
