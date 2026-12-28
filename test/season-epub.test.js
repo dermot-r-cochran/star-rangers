@@ -84,6 +84,22 @@ test("a season book lists every file, dates itself and is the same twice", () =>
   fs.rmSync(srcDir, { recursive: true });
 });
 
+test("the contents number every episode, whether it has one chapter or several", () => {
+  const ch = (episode, chapter, title) => ({ id: `s99e0${episode}c0${chapter}`, episode, chapter, title, timestamp: "T", location: "L", povs, raw: "Text.\n" });
+  const files = unzip(buildSeasonEpub({ season: 99, updated: "2026-12-28", siteName: "Site", siteUrl: "https://example.org/", srcDir: os.tmpdir(), chapters: [ch(1, 1, "One"), ch(1, 2, "Two"), ch(2, 1, "Alone")] }));
+  const nav = files.get("OEBPS/nav.xhtml").raw.toString();
+  assert.match(nav, /<span>Episode 1<\/span><ol><li><a href="s99e01c01\.xhtml">1\. One<\/a>/);
+  assert.match(nav, /<li><a href="s99e02c01\.xhtml">Episode 2: Alone<\/a><\/li>/);
+});
+
+test("a book's title gives the season number first, so a library sorts in order", () => {
+  const chapters = [{ id: "s99e01c01", episode: 1, chapter: 1, title: "One", timestamp: "T", location: "L", povs, raw: "Text.\n" }];
+  const titleOf = (season) => unzip(buildSeasonEpub({ season, updated: "2026-12-28", siteName: "Site", siteUrl: "https://example.org/", srcDir: os.tmpdir(), chapters })).get("OEBPS/content.opf").raw.toString().match(/<dc:title>(.*?)<\/dc:title>/)[1];
+  assert.strictEqual(titleOf(4), "Site: Season 4");
+  assert.strictEqual(titleOf(24), "Site: Season 24, The Second Showing");
+  assert.strictEqual(titleOf(0), "Site: Season 0, Founding Era");
+});
+
 test("the back section follows the last chapter and is in both contents lists", () => {
   const back = parseSeasonBack("<!-- note -->\n## People\n\n- **Ann Lee**: Mends doors & stairs.\n\n## Words\n- **The lean**: How a wall stands.\n");
   const chapters = [{ id: "s99e01c01", episode: 1, chapter: 1, title: "One", timestamp: "T", location: "L", povs, raw: "Text.\n" }];
