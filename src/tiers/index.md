@@ -208,7 +208,8 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   <p class="thread-section__description">
     Adds <a href="{% if edition.tier == "contemplative" %}/star-rangers/threads/church-space/{% else %}https://church-space.site/threads/church-space/{% endif %}">Church Space</a>, Season 8 —
     devotional reading kept beside the shared record — and the pages of the orders that
-    keep it. This is the only tier that holds the whole record. It may also carry
+    keep it. Season 8 itself is also on the canonical site. This is the only tier that
+    holds the whole record. It may also carry
     additional viewpoint scenes in any chapter of any storyline: a character sitting with
     an event after it has happened. Those scenes are simply absent on every lower tier,
     and no chapter depends on them. The oldest characters belong here, and the existing
@@ -239,9 +240,9 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
     tier you are reading carries, so the buttons and the page always agree.
   </li>
   <li>
-    <strong>The canonical site is at the general tier.</strong> It shows everything public
-    and keeps the Church Space thread aside by design, so the contemplative editions are
-    the one complete view, and that is intended.
+    <strong>The canonical site is at the general tier.</strong> It carries every
+    season, Season 8 included. The rest of the Church Space thread and the added viewpoint
+    scenes are on the contemplative editions, which are the one complete view.
   </li>
   <li>
     <strong>A tier is not a page style.</strong> The <em>Text size</em> control in the header

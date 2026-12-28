@@ -720,7 +720,9 @@ pet story on their site; the general reader has all four public threads and
 the pet and Five-O casts; the two contemplative readers have the whole main
 sequence and Season 8. The canonical site is unfiltered and at the general
 tier: its tier is what hides the church-space thread, so the contemplative
-editions are the only complete view, and that is intended.
+editions are the only complete view, and that is intended. (Since 28 December
+2026, at his *"Open Season 8"*, the canonical site carries Season 8 as well; the
+rest of the thread and the overlay scenes stay above the gate.)
 
 **The overlay rule.** A contemplative-tier POV scene may be added to any
 chapter of any thread and renders only on contemplative builds — an overlay
