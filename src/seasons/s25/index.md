@@ -17,7 +17,7 @@ permalink: /seasons/s25/
   <em>Somebody to Come To</em>: the second season of Young Star Rangers, from the autumn of 2829. It is about first postings again, a long way from the hatch on Eden's ring, and about people whose training has taught them to wait.
 </p>
 <p class="page-intro">
-  The season opens with a story of its own, on <a href="/star-rangers/lore/planets/thavren/">Thavren</a>. No prior reading is required.
+  The season opens with two stories: one on <a href="/star-rangers/lore/planets/thavren/">Thavren</a>, and one at <a href="/star-rangers/lore/callisto-station/">Callisto Station</a>, where a survey craft is about to leave. No prior reading is required.
 </p>
 <p class="thread-badge">Part of <a href="/star-rangers/threads/{{ (25 | threadForSeason).id }}/">{{ (25 | threadForSeason).name }}</a></p>
 
