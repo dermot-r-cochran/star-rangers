@@ -1,0 +1,3 @@
+### Added
+
+- **A held draft of S25E02C01, *Read Aloud*** (`story-bible/scene-draft-2026-12-28-read-aloud.md`, `story-bible/open-questions.md`, 2026-12-28, Fable). Drafted on the rulings of 27 December 2026 (`origin: accepted`) and the three published chapters of Season 25; he reads it before anything is published. It holds a small design of the leg out, with the turnover and the thrust line, and three scenes of 2,751 words with viewpoints for Brígh Tennant and Ruairi Reyne, from 1 November 2829 to 15 February 2830 UCSD. Five choices are his, each with a recommended (a). Everything it adds is `origin: extension`, and Opus has not yet checked its figures. Story bible only.

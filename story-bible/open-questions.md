@@ -243,6 +243,22 @@ reading*.
 
 ---
 
+## S25E02C01, *Read Aloud* — `scene-draft-2026-12-28-read-aloud.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the three published chapters; HELD for his reading; five choices OPEN
+
+**HELD, not ruled.** He asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 2"*. The file is the draft, and he reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited.
+
+**What it holds.** Part A is a small design of the leg: the two burns, how the *Made Fast* turns over with its rotor turning, why the thrust line creeps from two millimetres to nine as the water is burned, why it passes forty for a minute at the relight, and what an hour's delay costs. Part B is the chapter, three scenes of 2,751 words with viewpoints for Brígh Tennant and Ruairi Reyne, from 1 November 2829 to the first approach on 15 February 2830. Part C is the notes.
+
+**The five choices, each with a recommended (a):**
+
+1. **Which line passes its limit.** (a) The thrust line at the relight, because the water left in the spine's tank is still swinging after the turn; (b) the design's wording, water pumped to trim the rotor; (c) the radiators' return.
+2. **How the craft turns over.** (a) The rotor is left turning and the craft is forced round in forty minutes; (b) the rotor is stopped, as on the Knarr haulers; (c) the chapter does not say.
+3. **His mistake of December.** (a) As drafted: he opens a housing for a figure that is only the craft getting lighter; (b) he reads it off the board and opens nothing; (c) no creep.
+4. **What he says at the limit.** (a) *"Thrust line, forty-one. Turn-back."*; (b) the figure only; (c) the pilot says the word.
+5. **Whether it stands as S25E02C01.** (a) As drafted, once Opus has recomputed part A; (b) it waits for Episode 3; (c) redrafted to his direction.
+
+**Flagged in the file:** the design file's cause for Episode 2 is set aside, with the reason; the thrust line's creep rests on reading the published *two* of 1 November as a fixed moment; the approach card's two lines are printed for the first time, without limits; the board shows a picture from the head of the arm. **Not run:** Opus's check of the figures, the counter-critic, a panel read, and the site build.
+
 ## S25E01C01, *Tab First* — `scene-draft-2026-12-28-tab-first.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the published Episode 0; PUBLISHED 28 December 2026 as S25E01C01, *"All as recommended"*, (a) on all five choices
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). He was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*: (a) on all five choices, and the chapter published unchanged. The paragraphs below are as first written.
