@@ -241,6 +241,39 @@ Season 21), the 14 October worklist, the Celtic Union's distance from Sol,
 the two craft choices under *Language design*, and *Epic fantasy as a
 reading*.
 
+**Triage of 28 December 2026 (Fable).** The same pass over every line added or
+changed since 21 December, under the same rule. He ruled the whole week
+himself, nearly all of it on the day it was raised: Seasons 22, 23, 24 and
+25 to S25E07C01, the Barsuni, the Smart Book, *Templatic* and its faults, the
+Answering Book and its owner, how each people leads, debt and wealth, the
+second cycle's service, and the cook scene. What he left on 21 December was
+settled in its own section on 22 December (the three critic findings). One
+line settled by recommendation, marked *settled by Fable 28 Dec 2026, his to
+overrule*: the second half of his question on the Barsuni, whether every
+people discovers science *when ready* (no; `civilisation-comparison.md`
+already refuses the ladder). One line left for him as three options, with no
+decision owed now: the first half, whether science is an archetype ((a)
+recommended, the archetype is the asking). Thirteen stale clauses closed
+against the repository, several of them only in part: S25E00C02 *held for his
+reading* (published); the designs owed before it, before S24E02 and before
+S22E01 (all ruled, in two places for Season 22); the placing of Flavia's
+scene, in two places, and the Answering Book's entry (S24E01C01, #3140); the
+voice and letters owed before S22E02; Season 22's row in the gaps checklist;
+the canonical row for *Templatic*; the Known History lines after Season 23;
+what was owed before the Ossiri and Lentane pages could go live (#3009); and
+the 27 December improvement *awaiting his read* (#3146, merged). Nothing in
+`src/` changes. Work owed and not a decision: chapter pictures for Seasons
+18, 19, 20 and 25 (none on file), for seven of Season 24's eight, for
+S21E07C02 and for *At Its Ends* (S05E00C03), S21E05C01 having its picture
+now; the Ilveth arch's blockout study and what follows it; and the reading
+of S03E06 and S03E07 before an eighth episode of *The Humans File*. Not
+touched, since another session holds it: S25E07C02, in draft as #3197. Left
+as he left them, each waiting on a chapter, a page or his hand: what the
+Templatic faults and the Answering Book designs left open on purpose, the
+five points of Lilias Holloway's condition, the solution the shelf finds,
+Hevoran's first thread and chapter, the kind inner critic, and everything
+the 21 December triage left.
+
 ---
 
 ## S25E07C01, *At the Criterion* — `scene-draft-2026-12-28-at-the-criterion.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the eight published chapters; PUBLISHED 28 December 2026 as S25E07C01, *"Publish as recommended"*, (a) on all six choices
@@ -424,7 +457,7 @@ Asked for on 27 December 2026, verbatim (`origin: his`): *"Start the designs"*. 
 7. **Whether the commander has read the school's line:** (a) she has not: she knows from the manifest that a sealed sleeve from the college is in the pilot's keeping, and has not asked to see it; (b) she has, and is a third who keeps it; (c) Mekk shows it to her in Episode 6.
 8. **Whether the Cadet's board works the arm during an outing:** (a) yes, on the rigger's word and under Mekk's eye; (b) no, Mekk works it and the second board shows the counts; (c) the riggers work it from outside.
 
-**Flagged in the file:** the treatment's 106 days were reached by dividing the distance by a steady speed, and by the method of the Knarr hauler's sheet they need a hull hotter than any other in the record (choice 2); no hull can carry the water for both legs at 106 days (one just could at 122), so a water store in each swarm is added; the Medical Corps has no shell or tab colour on file; *Sol* is also the record's word for the Sun. **Owed:** nothing more here. S25E00C02 is drafted and held for his reading (the section above).
+**Flagged in the file:** the treatment's 106 days were reached by dividing the distance by a steady speed, and by the method of the Knarr hauler's sheet they need a hull hotter than any other in the record (choice 2); no hull can carry the water for both legs at 106 days (one just could at 122), so a water store in each swarm is added; the Medical Corps has no shell or tab colour on file; *Sol* is also the record's word for the Sun. **Owed:** nothing more here. S25E00C02 is drafted and held for his reading (the section above). (Closed 28 December 2026: S25E00C02 is published, `src/seasons/s25/e00/s25e00c02.md`.)
 
 ## The next season: *Somebody to Come To* (proposed Season 25, *Young Star Rangers*) — `young-star-rangers-second-season-treatment.md`, 27 December 2026 — TREATED by Fable under his direction of 15 December 2026; RULED 27 December 2026, all six (a), *"All as recommended"*; the crewmate RULED the same day, *"Use Siraen Thol"*
 
@@ -439,7 +472,7 @@ Drafted under his standing direction of 15 December 2026, verbatim (`origin: his
 5. **What he asks for, and what the page shows:** (a) the sitting, held aboard, with the call shown and the finding never given, and then the copper tab, asked for before any finding exists; (b) the sitting only; (c) the copper tab only; (d) the sitting on return, unshown.
 6. **Number, title, span and what follows:** (a) Season 25, *Somebody to Come To*, Episode 0 with two stories and seven episodes, ten chapters, the young-adult rung, with what follows decided after he has read it; (b) the same, titled *At the Criterion*; (c) hold the number until E00C02 is approved.
 
-**Not offered:** a second season of *The Quiet Houses* and Maeve's watch of 2841, both of which he holds. **Chosen, not ruled:** ten working titles (the season title is ruled, choice 6), every date after 13 October 2829, and *he* for Jaro Mekk, a name taken from the accepted pool in `ideas.md`. **Flagged in the treatment:** a sitting held away from the school's bay extends Reyne's page; the letter puts a ceiling of about seven months on mail from Thavren, whose distance no page holds; the intake for Reyne's page recommended a change of track sooner than this season makes it. **Owed:** nothing from him; seven designs (Fable) and five checks (Opus) before E00C02 is drafted.
+**Not offered:** a second season of *The Quiet Houses* and Maeve's watch of 2841, both of which he holds. **Chosen, not ruled:** ten working titles (the season title is ruled, choice 6), every date after 13 October 2829, and *he* for Jaro Mekk, a name taken from the accepted pool in `ideas.md`. **Flagged in the treatment:** a sitting held away from the school's bay extends Reyne's page; the letter puts a ceiling of about seven months on mail from Thavren, whose distance no page holds; the intake for Reyne's page recommended a change of track sooner than this season makes it. **Owed:** nothing from him; seven designs (Fable) and five checks (Opus) before E00C02 is drafted. (Closed 28 December 2026: the seven designs were ruled on 27 December, `design-2026-12-27-season-25-seven-designs.md`, and S25E00C02 is published. The five Opus checks were not verified by the triage.)
 
 ## Weekly flaw read, S15–S18 — `critic-read-2026-11-20-whole-story.md`, *Weekly read, 27 December 2026* — RULED 27 December 2026, *"All as recommended"*, (a) on all five
 
@@ -461,7 +494,7 @@ Four Opus readers read every chapter of S15 to S18 on 27 December 2026, and Opus
 4. **The words on the quarter's sheet (S17E07C01).** `:178-180`: Larsen *"had three that he used"*, *carried*, *closed* and *referred*. In Season 4 every line on that sheet takes one of four words, *charged*, *corrected*, *closed*, *carried* (`s04e02c01.md:67`; `s04e06c01.md:41`). *Referred* itself was ruled on 8 December (choice 7) and is not in question.
    - (a) **Recommended.** Leave it. The three are the words *he* uses, two years on, and the four are Calloway's.
    - (b) *"He had three that he used."* → *"The office had four, and two of them were near it."*, and *"He wrote the third.* Referred. *He had not thought of it before as the best of the three."* → *"He wrote* Referred*, which was none of the four."*
-5. **The week's improvement, awaiting his read.** The Kernel page and *Uncommissioned* now follow the found unit to its close, in a pull request of their own (#3146, merged 27 December 2026). `origin: extension`.
+5. **The week's improvement (merged; no read is awaited, label corrected 28 December 2026).** The Kernel page and *Uncommissioned* now follow the found unit to its close, in a pull request of their own (#3146, merged 27 December 2026). `origin: extension`.
    - (a) **Recommended.** Merge it.
    - (b) Merge it with a change of his.
    - (c) Leave both pages at Episode 6.
@@ -645,7 +678,7 @@ The idea is his, parked by ruling 13 of 13 December 2026 (`ideas.md`, *An immers
 12. **The level down:** (a) never entered; (b) one scene below.
 13. **Number, span and what follows:** (a) Season 24, seven episodes and eight chapters, early autumn 2826 to early autumn 2827, general and ungated, with what follows decided after he has read it; (b) the same with no season or month given past Episode 1; (c) hold the number until Episode 2 is approved.
 
-**Not offered:** a second season of *The Quiet Houses*, which he held on 16 December 2026. **Clashes reported in the treatment:** the age of Venice on `venice.md` against `thalassa.md`; and a rowing society, which `hobby-societies.md` does not list. **Owed:** placing the scene needs only his word on choices 1 to 3; six designs (Fable) and five checks (Opus) come before Episode 2.
+**Not offered:** a second season of *The Quiet Houses*, which he held on 16 December 2026. **Clashes reported in the treatment:** the age of Venice on `venice.md` against `thalassa.md`; and a rowing society, which `hobby-societies.md` does not list. **Owed:** placing the scene needs only his word on choices 1 to 3; six designs (Fable) and five checks (Opus) come before Episode 2. (Closed 28 December 2026: he ruled the thirteen choices on 26 December; the six designs are `design-2026-12-26-venice-six-designs.md`, ruled the same day; and the season is published to Episode 7.)
 
 ## Flavia Zennaro's first scene — `scene-draft-2026-12-25-flavia-zennaro.md`, 25 December 2026 — DRAFTED by Fable at his *"Yes, start it"*; APPROVED by him the same day (*"Flavia scene approved"*); PUBLISHED 26 December 2026 as S24E01C01
 
@@ -702,9 +735,9 @@ Already ruled, 24 December 2026 (`origin: accepted`, `design-2026-12-24-smart-bo
 5. **Does she hear?** (a) Yes, shown and never stated. (b) No. (c) Left unshown. **Recommended: (a).** Basis: the ruling says *does not speak* and nothing more.
 6. **Whose eyes the first scene is seen through** (a chapter needs at least two viewpoints). (a) Hers first, and her working partner's second. (b) A householder who has not met her, first. (c) Hers first, and a householder's second. **Recommended: (a).** Basis: inside her own head she is all words, so the reader meets a person before a silence, and the second head sees a colleague. Cost: the partner must be named, and the reader never sees how she looks to a stranger.
 
-**Left open by the design, and not put to him now:** which thread or season carries the scene, her partner's name, whether her trade holds a ticket, what Venice speaks, and how she came by the Book.
+**Left open by the design, and not put to him now:** which thread or season carries the scene, her partner's name, whether her trade holds a ticket, what Venice speaks, and how she came by the Book. (28 December 2026: the first is answered, Season 24, S24E01C01 *The Stair Door*. The others were not read against Season 24 by the triage.)
 
-**Still owed:** the scene (Fable), then the glossary entry. **Owed before any name reaches a page (Opus; the three sums were checked on 25 December and hold):** the Venetian glosses given from memory, and a search for real people of the same name.
+**Still owed:** the scene (Fable), then the glossary entry. **Owed before any name reaches a page (Opus; the three sums were checked on 25 December and hold):** the Venetian glosses given from memory, and a search for real people of the same name. (Closed in part, 28 December 2026: the scene is S24E01C01 and the glossary entry is `src/glossary/answering-book.md`, #3140. The check of the glosses and the search of names were not verified by the triage.)
 
 ---
 
@@ -749,7 +782,7 @@ The season finale of Season 22, *A Half Abroad*, in two chapters, drafted on his
 
 **Said in the intake and not a choice.** Nine things in the row or the designs cannot be met as written, and the nearest reading is given for each. The chief ones: the design's *"nothing but a half"* was written before the half went into Sabine's jacket, so the neighbour comes up with no load and asks for it; Late Salt's first sight of the row is given with its day in Late Salt's own block, since the way in is a stranger on the path; and a second night at the fourth stop is no clean number by the star. Ten things the season leaves open are listed, and none is planted for a second season. What is owed after a season ends is listed and not done.
 
-**For Opus: read the same day** (the intake, *Opus review*); the three ages were corrected for 4276. **Two chapter images** were filed the same day (`images.md` § 157). **Owed, and not decisions:** the season's row in the tables of `narrative-gaps-checklist.md`, and a read of the whole season as one story.
+**For Opus: read the same day** (the intake, *Opus review*); the three ages were corrected for 4276. **Two chapter images** were filed the same day (`images.md` § 157). **Owed, and not decisions:** the season's row in the tables of `narrative-gaps-checklist.md`, and a read of the whole season as one story. (28 December 2026: the row is in `narrative-gaps-checklist.md`, *Seasons 21 to 24 added 27 December 2026*. The read of the whole season was not verified by the triage.)
 
 ## S22E06, *On File* — `intake-2026-12-24-s22e06.md`, 24 December 2026 — DRAFTED by Fable on his *"Start Episode 6"*; RULED the same day, all as recommended (`origin: accepted`)
 
@@ -829,7 +862,7 @@ He ruled on 24 December 2026, verbatim *"Yes (b) as recommended"* (`origin: acce
 
 ***Archetypal* was tested and is not recommended.** Archetypes are the Archewrights' work, so it has the fault he found in *Formative*, one tier down. Outside the record the word means shapes that recur across cultures, which is the observable of Layer 2.
 
-**Owed after he picks, and Opus's:** the canonical glossary row, the list of uses by voice, the sweep, and a fluent check of the Irish form.
+**Owed after he picks, and Opus's:** the canonical glossary row, the list of uses by voice, the sweep, and a fluent check of the Irish form. (Closed in part, 28 December 2026: the canonical row and its name rule are in the guide under *Templatic*, and `src/glossary/etheric.md` is retitled, with *Teimpléadach*. The list of uses, the sweep and the check of the Irish were not verified by the triage.)
 
 ## The Mnemari body, checked for clumsiness: three small choices — `species-design.md` (*Mnemari — a body from Ilenne*, *Clumsy, or only strange: three checks of the body*), 24 December 2026 — REVIEWED by Fable at his *"Yes, add the Mnemari review"* (23 December 2026); the figures were checked on Opus the same day and hold; RULED 25 December 2026 (*"All as recommended"*): (A) on all three
 
@@ -920,7 +953,7 @@ Open (`origin: recommendation`, (a) in each; bases in the intake):
 4. **Whether a human names the Coherence Wars on the page.** (a) Recommended, as drafted: no; Tamura gives the span and the dead, unnamed. (b) She names them once.
 5. **A sentence on meat for the published account.** (a) Recommended: none. (b) One sentence in `cerebraun.md`, drafted in the intake.
 
-Filed since: the four chapter pictures and Merovai's portrait (`images.md`, sections 148 and 149). Owed: Known History lines on four character pages and the station's page; and, now the story is drafted, whether the Cerebraun join the children's page. (Answered *"Yes"* the same day; the answer is published, see the section above.)
+Filed since: the four chapter pictures and Merovai's portrait (`images.md`, sections 148 and 149). Owed: Known History lines on four character pages and the station's page; and, now the story is drafted, whether the Cerebraun join the children's page. (Answered *"Yes"* the same day; the answer is published, see the section above.) (28 December 2026: a Known History line for Season 23 stands on Signe Tamura's page, and the pages of Merovai, Sohrel, Tavesh and Vaurel and `halyx-relay-station.md` cite its chapters.)
 
 ## The Cerebraun view of humans, dated; and a Cerebraun viewpoint storyline — `intake-2026-12-23-cerebraun-view-of-humans.md`, `cerebraun-viewpoint-treatment.md`, 23 December 2026 — RULED 23 December 2026, *"Yes, all as recommended"*; nothing open here
 
@@ -969,7 +1002,7 @@ The two lore pages held since 15 December, written in their first form now that 
 4. **The wording of the line at the top.** (a) *"This page follows from Season 21. You may prefer to read that first."* (b) The same, naming *The Measure*. (c) His own.
 5. **The two lowest-band readings on the people's page.** (a) Named as entries on file, with their band. (b) They wait for the Codex working paper.
 
-**Owed before the pages can go live, and not decisions:** a picture or a card on each page (Opus); the Codex working paper by Strozzi and Maalouf; Opus's canon check, direction check and style read; the mechanical pass that links the eight chapters to the pages.
+**Owed before the pages can go live, and not decisions:** a picture or a card on each page (Opus); the Codex working paper by Strozzi and Maalouf; Opus's canon check, direction check and style read; the mechanical pass that links the eight chapters to the pages. (Closed in part, 28 December 2026: both pages are published, #3009, each with a picture. No working paper by the two authors was found in `src/codex/`; *Heard Alone* is Maalouf's alone.)
 
 ## Lilias Holloway's condition (22 December 2026): RULED, five points left open, no decision owed now
 
@@ -1894,7 +1927,7 @@ The first chapter of Season 22, *A Half Abroad*, of the thread *The Fifth Millen
 7. **Whether the file's grades are named:** (a) *sole*, then *consistent* in the margin, the entry left as it stood; (b) *entered at its grade*.
 8. **The two focus lines** proposed in `focus.md`: (a) as written; (b) his wording; (c) held.
 
-**Owed, and not decisions:** before Episode 2, the master's voice and the two letters.
+**Owed, and not decisions:** before Episode 2, the master's voice and the two letters. (Closed 28 December 2026: Episode 2, S22E02C01 *The Reply*, is published, and the season with it.)
 
 ## The Fifth Millennium, its first season: *A Half Abroad* (proposed Season 22) — `fifth-millennium-season-treatment.md`, 23 December 2026 — TREATED by Fable at his *"start the Fifth Millennium treatment now"*; RULED 23 December 2026, all fourteen as recommended (*"All as recommended"*, `origin: accepted`); nothing drafted, nothing registered
 
@@ -1917,7 +1950,7 @@ His words, relayed by the coordinating session on 23 December 2026 (`origin: his
 13. **Number, title and length:** (a) Season 22, *A Half Abroad*, seven episodes, no Episode 0; (b) an Episode 0 set in the Community; (c) hold the number.
 14. **The camp's standing** (added by the Opus review): (a) as drafted, thirteen years without an invitation, said plainly in Episode 2; (b) the camp was set before anyone knew the world was lived in; (c) the party stayed in orbit until a carrier could be asked.
 
-**Clashes reported in the treatment:** the tenth-of-light-speed bearing against the published fusion-ceiling figures; and whether light may carry news across a gap no fold reaches. **Owed before Episode 1:** eight designs (Fable) and six checks (Opus), listed there.
+**Clashes reported in the treatment:** the tenth-of-light-speed bearing against the published fusion-ceiling figures; and whether light may carry news across a gap no fold reaches. **Owed before Episode 1:** eight designs (Fable) and six checks (Opus), listed there. (Closed 28 December 2026: the designs were ruled on 23 December, `design-2026-12-23-half-abroad.md`, and the season is published to Episode 7. The six checks were not verified by the triage.)
 
 ## *A Half Abroad*: the designs owed before Episode 1 — `design-2026-12-23-half-abroad.md`, 23 December 2026 — DESIGNED by Fable at his *"Start now"*; RULED 23 December 2026, all seven as recommended (*"All as recommended"*, `origin: accepted`); figures recomputed by Opus
 
@@ -1933,7 +1966,7 @@ His words, relayed by the coordinating session on 23 December 2026: *"All as rec
 6. **The Keeping's grades:** (a) the Survey Archive's four, carried forward; (b) new words of 4275; (c) none named.
 7. **The pressure the camp lives at:** (a) the plains' own 1.46 bar, with one bar only for going aboard; (b) one bar, as the treatment's figures read.
 
-**Settled on the recommendation, his to overrule:** listed in the design file. **Owed (Opus):** every figure on sheet K and in the climb's table, and the treatment's six checks. **Still owed before Episode 1:** his ruling, then the draft.
+**Settled on the recommendation, his to overrule:** listed in the design file. **Owed (Opus):** every figure on sheet K and in the climb's table, and the treatment's six checks. **Still owed before Episode 1:** his ruling, then the draft. (Closed 28 December 2026: ruled 23 December, and the season is published to Episode 7.)
 
 ## Tessellate energy beings arrive in the Fifth Millennium (first given as *metaphasic*) — `intake-2026-12-14-metaphasic-energy-beings.md`, 14 December 2026 — RULED 14 December 2026, all as recommended (*"All as recommended"*): (a) in each of the four; 4 SUPERSEDED the same day, the word is *tessellate* (his *"Tessellate"*); the body RULED 14 December 2026, all as recommended (*"All as recommended"*): the reading of *bodies are energy* and option A
 
@@ -1970,7 +2003,7 @@ About a dozen distant regions and five new peoples, the tessellate beings among 
 
 **The tessellate beings' date:** (b) ruled, it stays open, as on 14 December 2026, and is fixed when the first season is planned. Four new peoples are known by 4275 without them. Not taken: (a) they arrived by 4275.
 
-## The Barsuni, a people of the Fifth Millennium whose magic is empirical — `intake-2026-12-22-fifth-millennium-workings-people.md`, 22 December 2026 — RECORDED (*"Yes, record it"*, `origin: accepted`); DESIGNED by Fable and RULED 23 December 2026, all twelve as recommended (*"All as recommended"*, `origin: accepted`), `design-2026-12-23-barsuni.md`; his question about science stays open
+## The Barsuni, a people of the Fifth Millennium whose magic is empirical — `intake-2026-12-22-fifth-millennium-workings-people.md`, 22 December 2026 — RECORDED (*"Yes, record it"*, `origin: accepted`); DESIGNED by Fable and RULED 23 December 2026, all twelve as recommended (*"All as recommended"*, `origin: accepted`), `design-2026-12-23-barsuni.md`; his question about science: *when ready* SETTLED BY FABLE 28 December 2026 (his to overrule), *an archetype* left for him as three options
 
 His words, verbatim: *"A newly discovered fifth millennium people with primitive or early medieval technology and an apparent system of magic based on empirical solutions without understanding of science."* They are one of the four new peoples known by 4275 besides the tessellate beings, so three are still open.
 
@@ -1993,7 +2026,16 @@ His words, verbatim: *"A newly discovered fifth millennium people with primitive
 11. **Smaller points:** *a Barsuni* for one person; *they* until a named person needs a pronoun; no name for the world yet; lifespan unsaid; and, since separate basins mean separate speeches, whose word *Barsuni* is: (a) recommended, the carriers' word, common to every basin; (b) one basin's word, the first met; (c) unsaid. His ruling on the name is not reopened.
 12. **The mirror and the quiet tension** (the intake's fourth and fifth proposals): (a) recommended, held for a treatment; (b) rule now that nothing is explained; (c) rule now that it may be.
 
-**Not designed:** finder, date, route, any meeting, whether they join the Community, their own names, how they are born or how long they live, and his question about science, which stays open.
+**Not designed:** finder, date, route, any meeting, whether they join the Community, their own names, how they are born or how long they live, and his question about science, which stays open. (See the next paragraph.)
+
+**His question about science, triaged 28 December 2026 (Fable).** His words: *"Is science an archetype and will all people discover it when ready?"* It holds two questions, and the record answers one of them.
+
+- **Will all people discover it when ready? Settled by Fable 28 Dec 2026, his to overrule: no, nothing guarantees it.** `src/lore/civilisation-comparison.md` already says so in the Archive's own voice: *"Technological levels are not points on a single scale, and this record does not rank peoples on one"*, with no ladder of rungs climbed in one sequence, and *"no two worlds asked the same questions in the same order"*. *When ready* would make science a rung, so the published page answers it. The Barsuni may come to science, or may go on answering their questions another way, and neither is a lower stage. Story bible only; no page changes. `origin: extension`, of that page.
+- **Is science an archetype? Left for him, and no decision is owed before a treatment brings the Barsuni into contact.** It would be a new statement about the Conceptual and Templatic layers, and no page makes it either way (the intake's search). Three options:
+  - (a) **Recommended.** The archetype, if there is one, is the asking: noticing, trying, and keeping what works. Science is a discipline a people may build on it, and a working is another. This is the answer the intake offered.
+  - (b) Science is itself an archetype, a form any mind may meet. Peoples still meet it in their own order or not at all, by the half settled above.
+  - (c) The record does not say. A Codex author may argue either, valid for its author.
+  - **Basis of the recommendation:** (a) adds the least to the cosmology, agrees with the published refusal of the ladder, and keeps a Barsuni working as real knowledge and not as science not yet reached. (b) puts one people's discipline into the structure of reality, which the same page argues against.
 
 ## An interstellar alliance by the time of the Fifth Millennium — `intake-2026-12-15-interstellar-alliance.md`, 15 December 2026 — RECORDED (`origin: his`); three readings RULED the same day: 1 (a) four voting seats and 2 (a) the habitats' seats continue (*"All as recommended"*, `origin: accepted`); 3 the name is *the Community* (*"The Community."*, `origin: his`)
 
