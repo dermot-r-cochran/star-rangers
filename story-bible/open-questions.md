@@ -243,6 +243,24 @@ reading*.
 
 ---
 
+## S25E04C01, *The Watch Bill* — `scene-draft-2026-12-28-the-watch-bill.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the five published chapters; PUBLISHED 28 December 2026 as S25E04C01, *"Publish with changes"*, (a) on all five choices, with two sentences changed
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`), (a) on all five choices, with two sentences changed. Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a). Dermot asked, verbatim, *"What kind of 'bills'?"*. The chapter had said *bill* and never *watch bill*. Two sentences were changed, both shown first: Tennant's now begins *"The watch bill for the sixteenth"*, and Ruairi's reads *"The commander's watch bill, which said who was on duty and when, went up beside the galley door each morning"*. The answer, verbatim: *"Publish with changes"*. The paragraphs below are as first written.
+
+**HELD, not ruled.** He asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 4"*. The file is the draft, and he reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 4 one chapter, and this is it.
+
+**What it holds.** Part A is a small design: a calendar of the first four sites and their outings, the hour at which the lock closed on each, what the commander's bill shows and does not show, how the Cadet came to be in the galley at ten past twenty-two, what may be said about the check line's counter before Episode 5 and what may not, and the count of headings in her book. Part B is the chapter, three scenes of 2,634 words with viewpoints for Brígh Tennant and Ruairi Reyne, on 16, 26 and 29 March 2830. Part C is the notes.
+
+**The five choices, each with a recommended (a):**
+
+1. **How much the table gives him.** (a) As drafted: Thol rules out the carrying and wear, and Tennant says how a line is tried and where a closed plan is kept; (b) they answer only what he asks, and the plans are his own thought later; (c) the talk reported and not printed.
+2. **What he reads, and how far he gets.** (a) Ten bills, his own twelve lock times, three nights, and a conclusion bounded to what the hour was not; (b) he sees them at that table a second time first; (c) he states to himself that the hour is theirs.
+3. **Her book that night.** (a) Written the same night, with no heading and no second line; (b) with a second line in her own idiom; (c) without her three sentences about the bill.
+4. **The third scene.** (a) As drafted: 29 March, the next long night, her heading back and him in his berth; (b) end at scene 2; (c) his block only.
+5. **Whether it stands as S25E04C01.** (a) As drafted, once Opus has recomputed part A; (b) it waits for Episode 5; (c) redrafted to his direction.
+
+**Flagged in the file:** the calendar of sites and outings to 29 March is chosen, and so is every lock time but one; the long outings after the first are made the second at each site; the fault log's three entries get their closing words and are put on three voyages; Tennant's sentence about a line she rigs sits close to the gap that Episode 5 turns on; a closed plan is kept in the craft's record, and he has begun on the three by the chapter's end, which is the start of Episode 5's method; the bill is said to be left up under the next day's; a tenth and a later entry headed *Written next day* become canon. No published sentence becomes untrue. **Not run:** Opus's check of the figures, the counter-critic, a panel read, and the site build.
+
 ## S25E03C01, *Six Hours* — `scene-draft-2026-12-28-six-hours.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the four published chapters; PUBLISHED 28 December 2026 as S25E03C01, *"All as recommended"*, (a) on all five choices
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*: (a) on all five choices, the chapter published unchanged, and one sentence of `brigh-tennant.md` changed, since the crewmate of the late watch now has a name on a page. The paragraphs below are as first written.
