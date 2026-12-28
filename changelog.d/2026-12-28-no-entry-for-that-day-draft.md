@@ -1,0 +1,3 @@
+### Added
+
+- **A held draft of S25E07C02, *No Entry for That Day*** (`story-bible/scene-draft-2026-12-28-no-entry-for-that-day.md`, `story-bible/open-questions.md`, 2026-12-28, Fable). Drafted at Dermot's *"Draft it"* on the rulings of 27 December 2026 (`origin: accepted`) and the nine published chapters of Season 25; Dermot reads it before anything is published. It holds the working for 9 June 2830 UCSD and two scenes of 2,706 words with viewpoints for Brígh Tennant and Ruairi Reyne. The quoted lines were compared by script with their sources. Six choices are Dermot's, each with a recommended (a). Everything it adds is `origin: extension`, and Opus has not yet checked its figures. Story bible only.
