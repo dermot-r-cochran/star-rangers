@@ -1,0 +1,3 @@
+### Added
+
+- **S25E02C01, *Read Aloud*, Episode 2 of Season 25** (`src/seasons/s25/e02/`, `story-bible/starship-design.md`, `story-bible/scene-draft-2026-12-28-read-aloud.md`, `story-bible/open-questions.md`, 2026-12-28). The *Made Fast* crosses to Jupiter's trailing swarm, and one burn is put off an hour. Drafted by Fable, figures recomputed by Opus, and published unchanged at Dermot's *"All as recommended"* on its five choices. Sheet M gains the turnover and what the leg does to the thrust line. The chapter description, its canon facts and the episode introduction are chosen, not ruled. No picture yet. `origin: accepted`.
