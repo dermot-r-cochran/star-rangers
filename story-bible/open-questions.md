@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## S25E00C02, *Not to Be Offered* — `scene-draft-2026-12-27-not-to-be-offered.md`, 27 December 2026 — DRAFTED by Fable after his *"All as recommended"* on the eight design choices; HELD for his reading; three choices OPEN
+## S25E00C02, *Not to Be Offered* — `scene-draft-2026-12-27-not-to-be-offered.md`, 27 December 2026 — DRAFTED by Fable after his *"All as recommended"* on the eight design choices; PUBLISHED 28 December 2026 as S25E00C02, *"Change and publish"*, (a) on all three
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). He read the whole scene in chat, asked *"Mail desk?"*, was offered a courier officer at a courier lock in its place, and answered, verbatim, *"Change and publish"*: (a) on all three choices, with that change. The paragraphs below are as first written.
 
 **HELD, not ruled.** Drafted on 27 December 2026 (`origin: accepted` for what it rests on: the six ruled choices of the treatment, the eight of the designs, and *"Use Siraen Thol"*). He was told that the ruling on the designs lets this chapter be drafted, and that he reads the draft before anything is published. Story bible only: no chapter file, nothing under `src/` or `lib/`, and no image prompt. Everything the draft adds is `origin: extension`, chosen and not ruled.
 

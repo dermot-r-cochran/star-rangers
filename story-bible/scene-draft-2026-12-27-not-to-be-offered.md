@@ -1,6 +1,8 @@
 # Scene draft — *Not to Be Offered*: a crew list at Callisto Station (27 December 2026)
 
-**Status: HELD for Dermot's reading. Unpublished, story-bible only. Drafted by Fable (Fable 5.2) on 27 December 2026.** Not a chapter file: no front matter, no `comment_id`, nothing under `src/` or `lib/`, no image prompt. Nothing here is canon until he has read it and it is published. The slot is S25E00C02, the second story of Episode 0 of Season 25, *Somebody to Come To* (*Young Star Rangers*). The title is the treatment's working title.
+**PUBLISHED 28 December 2026 as S25E00C02** (`src/seasons/s25/e00/s25e00c02.md`), (a) on all three choices (`origin: accepted`). He was shown the whole scene in chat with the choices. He asked, verbatim, *"Mail desk?"*, and was offered a courier officer at the station's courier lock in place of a mail desk and its clerk, with the new lines shown. He answered, verbatim, *"Change and publish"*. The scene below carries that change, in six places, and no other. The chapter is the text of record from that day.
+
+**Status, as first written: HELD for Dermot's reading. Unpublished, story-bible only. Drafted by Fable (Fable 5.2) on 27 December 2026.** Not a chapter file: no front matter, no `comment_id`, nothing under `src/` or `lib/`, no image prompt. Nothing here is canon until he has read it and it is published. The slot is S25E00C02, the second story of Episode 0 of Season 25, *Somebody to Come To* (*Young Star Rangers*). The title is the treatment's working title.
 
 **The authority** (`origin: accepted`): his rulings of 27 December 2026, verbatim *"All as recommended"*, on the six choices of `young-star-rangers-second-season-treatment.md` and on the eight of `design-2026-12-27-season-25-seven-designs.md`, and verbatim *"Use Siraen Thol"*. He was told that the second ruling lets this chapter be drafted, and that he reads the draft before anything is published. The brief for this draft came from the coordinating session and is not his words.
 
@@ -18,9 +20,9 @@
 
 ::: pov jaro-mekk
 
-The crew list for the *Made Fast* was signed on 20 October 2829, and by the middle of the day watch the mail desk at Callisto Station had a copy on a leaf for its pilot.
+The crew list for the *Made Fast* was signed on 20 October 2829, and by the middle of the day watch the courier officer at Callisto Station had a copy on a leaf for its pilot.
 
-Jaro Mekk read it standing at the desk. It had a heading, seven lines and a name at the foot.
+Jaro Mekk read it standing at the courier lock. It had a heading, seven lines and a name at the foot.
 
 *Survey Corps, Callisto Station. Survey craft Made Fast, to the trailing swarm and return. Undocking 1 November 2829.*
 
@@ -48,9 +50,9 @@ The seventh berth on a survey craft was the second board's. Most voyages gave it
 
 Mekk counted it forward once and back once. Whatever month of 2825 it had been, the Cadet was in his fifth year, or would be before this year was out. Mekk had not met a Cadet in his fifth year, and he did not think that he had met one in his fourth.
 
-"There's this for you as well." The clerk at the desk had waited for him to reach the foot. "It came on the eighteenth, on the hull that brought your Cadet. I couldn't give it out before today. It's addressed to a seat, and until that list was signed there was nobody in the seat."
+"There's this for you as well." The courier officer had waited for him to reach the foot. "It came on the eighteenth, on the hull that brought your Cadet. I couldn't give it out before today. It's addressed to a seat, and until that list was signed there was nobody in the seat."
 
-It was a sealed sleeve of leaves, as wide as his hand, with the college's seal across the flap. The clerk passed it under the desk's reader, which showed the seal whole, and turned it to face him. The cover had four lines of routing.
+It was a sealed sleeve of leaves, as wide as his hand, with the college's seal across the flap. The officer passed it under a reader, which showed the seal whole, and turned it to face him. The cover had four lines of routing.
 
 *Survey Corps college. Piloting and navigation school.*
 
@@ -68,7 +70,7 @@ He read them four times, which was three more than he gave most things.
 
 The first sentence gave him no trouble. A school held its piloting assessment before it put a Cadet forward for Deputy, so this Cadet had not been put forward, and the school had sent the means out after him. The second sentence was addressed to whoever had the sleeve in his hand. Mekk looked over the cover for a date, and for a count of sittings, and for any word of what the Cadet had done at the school since 2825. Then he turned the sleeve over. The back was blank.
 
-"Sign here for it," the clerk said, and entered it on the craft's manifest in the desk's own short form: *one sealed sleeve, Survey Corps college, in the pilot's keeping.* The entry left out which school, and whose name was on the cover. Seven people could read a manifest.
+"Sign here for it," the officer said, and entered it on the craft's manifest in the short form couriers use: *one sealed sleeve, Survey Corps college, in the pilot's keeping.* The entry left out which school, and whose name was on the cover. Seven people could read a manifest.
 
 "He's berthed on the second corridor, if you want him. He's been here two days."
 
@@ -170,7 +172,7 @@ He would have turned it over for her. She had not asked him to, and she was a co
 
 The two boards stood side by side at the end of the house. They were alike, matte, and read by the light of the room. He sat down at the first.
 
-He went back over the bench in the cradle hall. He had put a sealed sleeve down on it with the cover up, in front of an officer it was not addressed to. The cause was at the mail desk. Two things had been put into his hand together, and one of them was a list, which was for anyone. He had carried the pair as a list. The rigger had read two sentences because of it.
+He went back over the bench in the cradle hall. He had put a sealed sleeve down on it with the cover up, in front of an officer it was not addressed to. The cause was at the courier lock. Two things had been put into his hand together, and one of them was a list, which was for anyone. He had carried the pair as a list. The rigger had read two sentences because of it.
 
 She had been slow down the list, slower than seven lines wanted, and he had put that down to the third. The two sentences she had read once. He had watched her do it. Then she had taken her hand from the bench and waited, and when he gave her the hour of the drill she had read it back to him and added nothing. He had been about to say something about the sleeve. Standing there he had found that the cover had already said it, and to her as much as to him. So he had said nothing, and she had asked nothing. What she did with two sentences was hers. He settled his own part at the board, since the board was where it would come up.
 
@@ -200,7 +202,7 @@ Each item is `origin: extension` of the ruled treatment and the ruled designs, u
 
 1. **The crew list of the *Made Fast*,** signed by Lira Tomasi on 20 October 2829 UCSD: Tomasi (Chief, general operations, the commander), Jaro Mekk (Principal, piloting and navigation, the pilot), Ruairi Reyne (Cadet, at the second board, held under Mekk), Brígh Tennant (Field Officer, engineering, rigger), Ral Vesh (Deputy Officer, engineering, rigger, under Tennant), Siraen Thol (Field Officer, survey, the instrument bench) and Nira Sol (Field Officer, Medical Corps, the medic). The craft goes to the trailing swarm and undocks on 1 November 2829.
 2. **What a crew list carries.** A rank, a track and a seat for each. A Cadet's line also gives the year he was taken on and the officer who holds him. A Deputy's line names the Field Officer.
-3. **The school's sleeve.** Its four lines of routing and its cover line, word for word as ruled. It came to Callisto on 18 October 2829 on the hull that brought the Cadet. The mail desk kept it until the list was signed, since it is addressed to a seat. The manifest has it as *one sealed sleeve, Survey Corps college, in the pilot's keeping*.
+3. **The school's sleeve.** Its four lines of routing and its cover line, word for word as ruled. It came to Callisto on 18 October 2829 on the hull that brought the Cadet. The courier officer kept it until the list was signed, since it is addressed to a seat. The manifest has it as *one sealed sleeve, Survey Corps college, in the pilot's keeping*.
 4. **Reyne has been at Callisto Station since 18 October** and comes aboard on the 25th. Mekk has not met him on the 20th and does not go to find him.
 5. **Tennant read the cover line because Mekk put the sleeve down beside the list with its cover up.** Neither said a word to the other about it. He did not turn it over.
 6. **What was settled at the bench:** the second board works the craft's arm on the rigger's word and under the pilot's eye; two centimetres a second in the swarm and one in drill; each word and each figure read back before the arm moves; an arm drill on 27 October at 1400.
@@ -208,7 +210,7 @@ Each item is `origin: extension` of the ruled treatment and the ruled designs, u
 8. **Tennant:** twelve years of outings by 2829; she counts every pin on every mast with a finger on each; she had sailed in the *Made Fast* before and never with Mekk; Vesh is with her for a second voyage; she last read Thol's line on a list signed in the autumn of 2825, with the same seat on it.
 9. **The commander knows the manifest entry and has not asked to see the sleeve.** On 20 October she is aboard, making the watch bill.
 10. **The second board can be put in hold,** cut off from the craft and running a written profile, and crews use it for their own drills. **The card** is read aloud before every burn and every approach, and the second board answers each line.
-11. **Small particulars:** a buoy's mast travels folded on sixteen pins; a buoy is the station's until a rigger has counted it; Callisto Station has a mail desk with a clerk and a reader that attests a seal, a cradle hall with twelve cradles and a carrier, and a mess where lists are posted; the house of the craft has its weight while it lies at Callisto; the drawer under the first board holds the pilot's log.
+11. **Small particulars:** a buoy's mast travels folded on sixteen pins; a buoy is the station's until a rigger has counted it; Callisto Station has a courier lock, with a courier officer and a reader that attests a seal, a cradle hall with twelve cradles and a carrier, and a mess where lists are posted; the house of the craft has its weight while it lies at Callisto; the drawer under the first board holds the pilot's log.
 
 ## Notes
 
@@ -218,20 +220,20 @@ Written with the draft, before you read it.
 
 1. **The wording of the list.** Its heading, the order of the seven, *taken on 2825* and *held under J. Mekk* on the Cadet's line, *under B. Tennant* on the Deputy's, and *Deputy Officer* where the design table has *Deputy*. The ladder gives both forms, and the published C01 signs *Deputy Officer*. The ranks, tracks and seats are the design table's.
 2. **Why the year is on the Cadet's line.** The treatment has *a Cadet in his fifth year* on the list. A list that gave every officer's year would invent five dates. So only a Cadet's line carries one, *"so that the officer who held him would know how much there was to hold"*. Mekk's count is exact for what the list gives: taken on at any time in 2825, he is in his fifth year on 20 October 2829, or will be by the end of that year.
-3. **The mail desk held the sleeve for two days.** The design has it reach Callisto on the 18th and be in front of both officers on the 20th. The reason given is that it is addressed to *the officer under whose supervision the Cadet is held*, and no such officer exists until the list is signed. The clerk is unnamed and has no pronoun.
-4. **Mekk's slip.** The design says only that both officers have the list and the packet in front of them. Here the desk hands him two things together, he carries them as one, and he puts both on her bench. That is choice 2 below.
+3. **The courier officer held the sleeve for two days.** The design has it reach Callisto on the 18th and be in front of both officers on the 20th. The reason given is that it is addressed to *the officer under whose supervision the Cadet is held*, and no such officer exists until the list is signed. The courier officer is unnamed and has no pronoun.
+4. **Mekk's slip.** The design says only that both officers have the list and the packet in front of them. Here the courier officer hands him two things together, he carries them as one, and he puts both on her bench. That is choice 2 below.
 5. **The exchange about the arm.** The speeds are her page's two centimetres a second and its six hours. One centimetre a second in drill, the read-back and the drill's date are new. They bind Episode 1 lightly.
-6. **Mekk does not look for the Cadet,** though the clerk offers. *"He's aboard on the twenty-fifth"*.
+6. **Mekk does not look for the Cadet,** though the courier officer offers. *"He's aboard on the twenty-fifth"*.
 7. **Thol was at the instrument bench in 2825 as well** (*"The seat had been the same"*). Her page marks absent what work the late watch was in 2826, and the ruling gave him the bench for this voyage. The line carries the bench back to the earlier one. Nothing else is said of him.
 8. **The house has weight at Callisto.** Sheet M says that the rotor is not stopped on station in the swarm. It says nothing of Callisto. Scene 2 has three-fifths of Earth's weight in the house there.
 9. **How the craft lies at Callisto, and how its crew reach it, are not narrated.** A scene break carries Mekk from the cradle hall to the house. The chapter commits only to this: the craft is not in the cradle hall, he is at the station by day and aboard later the same day, and the commander is aboard. Episode 1 will need the rest.
-10. **The rooms of the station:** a mail desk, a cradle hall, a mess with a wall where lists go up, a *second corridor* with berths. The page gives *"plain corridors cut and lined"*, *"instrument benches, buoy cradles"* and the name *One*.
+10. **The rooms of the station:** a courier lock, a cradle hall, a mess with a wall where lists go up, a *second corridor* with berths. The page gives *"plain corridors cut and lined"*, *"instrument benches, buoy cradles"* and the name *One*.
 11. **The carrier** is a handling machine in the hall. It is passed once and not explained, by the rule for quiet hints of the future. The other hints are the leaf, the reader that attests a seal, the tab, and boards that are matte and read by the room's light.
 12. **Sixteen pins,** and her finger on each. Her page has *"the mast that travels folded"* and a pin *"counted out and not counted in"*.
 13. **The drawer holds the pilot's log and a stylus.** The sleeve goes in cover down.
 14. **Nobody remarks on the craft's name,** as the design asks. It is on the list and in the narration.
 15. **Who knows the commander.** Mekk has met her aboard, and by scene 2 knows how she speaks. Tennant knows her by name only. The design says of neither whether they have sailed with her.
-16. **The clerk has seen the cover.** A desk that hands a sleeve over and attests its seal has read what is on it. So a third person at Callisto has read the line, though not an officer of the craft, and the clerk is not aboard. The treatment's *two officers* still holds.
+16. **The courier officer has seen the cover.** An officer who hands a sleeve over and attests its seal has read what is on it. So a third person at Callisto has read the line, though not an officer of the craft, and the courier officer is not aboard. The treatment's *two officers* still holds.
 
 ### The mistakes, as section 12 asks
 
@@ -320,7 +322,7 @@ Three. Each has a recommended (a), its basis and its cost.
 2. **How Tennant comes to read the cover line.**
    - (a) **Recommended. By Mekk's slip:** he carries the list and the sleeve as one thing and puts both on her bench. *Basis:* it keeps the two decisions separate, with no word between them, and it gives him a small mistake of his own that he works out on the page. *Cost:* a pilot's first act in the season is a carelessness with a school's sealed sleeve.
    - (b) He shows it to her on purpose, since her word will move the Cadet's hands. *Cost:* he then chooses to show a rigger what his commander has not seen, and two officers who have spoken of it look like a crew's arrangement about the Cadet, which is the cost for which the designs' choice 7 (b) was not taken.
-   - (c) The clerk hands it to him at her bench. *Cost:* a third person carries the scene's one accident, and Mekk has nothing to work out.
+   - (c) The courier officer hands it to him at her bench. *Cost:* a third person carries the scene's one accident, and Mekk has nothing to work out.
 3. **How much the page shows at Thol's name.**
    - (a) **Recommended. As drafted:** the line printed alone, the list of 2825, the lost count, and the posted list read a second time. *Basis:* the bound is that the name's effect is shown by what she does, and her page's own manner is this bare. *Cost:* a reader who has not read her page may pass over it, and wait until Episode 3 to learn what it was.
    - (b) Barer: the lost count only. *Cost:* the young-adult reader is given almost nothing to hold.

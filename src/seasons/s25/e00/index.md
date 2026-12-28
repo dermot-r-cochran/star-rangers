@@ -18,7 +18,10 @@ permalink: /seasons/s25/e00/
   A chorus on <a href="/star-rangers/lore/planets/thavren/">Thavren</a> keeps everything its world knows about humans, and gives it aloud. A young linguist has been sitting at the edge of its floor for more than four hundred days, with a pen and one rule: he writes down what he hears, and he does not say what it means.
 </p>
 <p class="page-intro">
-  The story stands alone, and a reader needs nothing from any other.
+  A week later, at <a href="/star-rangers/lore/callisto-station/">Callisto Station</a>, a crew list is signed for a voyage of about a year. The pilot and one of the riggers each read it, and each finds a line to stop at.
+</p>
+<p class="page-intro">
+  Each story stands alone, and either can be read first.
 </p>
 
 {% set seasonNumber = "25" %}
