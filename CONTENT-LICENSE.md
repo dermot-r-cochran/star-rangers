@@ -18,7 +18,7 @@ The full licence below includes a No-Derivatives term. Notwithstanding that term
 
 Conditions:
 
-- **Non-commercial only** — no ads, paywalls, subscriptions, or other monetization tied to the fan work.
+- **Non-commercial only** — no ads, paywalls, subscriptions, or other monetization tied to the fan work. Adverts a hosting site shows on its own account don't break this condition, provided the fan work's author earns nothing from them.
 - **Clearly labeled as unofficial fan work** — not presented as canon, and not implying endorsement by Dermot R. Cochran.
 - **Attribution** to Dermot R. Cochran, with a link back to [dermot-r-cochran/star-rangers](https://github.com/dermot-r-cochran/star-rangers) or [sciencefiction.site](https://sciencefiction.site) somewhere reasonably visible.
 
