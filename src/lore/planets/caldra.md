@@ -14,7 +14,7 @@ image_alt: "In black water lit only by a small lamp, a shimmering plume of hot w
 
 Most worlds are surveyed from above. Caldra was surveyed from below its own sky, because it has one, and the sky is ice.
 
-**Caldra** is a moon of a gas giant that carries a survey catalogue number, the working name the survey gave it, and no name of its own. It is a little smaller than Earth's Moon, rock at the core, and its whole surface is a shell of water ice between twenty and thirty kilometres thick. Under the shell lies an ocean about a hundred kilometres deep that covers the moon entirely. Nothing under the ice has ever been lit by the star, and nothing that lives there has eyes. Surface gravity is about a seventh of standard.
+**Caldra** is a moon of a gas giant that carries a survey catalogue number, the working name the survey gave it, and no name of its own. It is a little smaller than Earth's Moon, rock at the core, and its whole surface is a shell of water ice between twenty and thirty kilometres thick. Under the shell lies an ocean about a hundred kilometres deep that covers the moon entirely. Nothing under the ice has ever been lit by the star, and nothing that lives there has eyes. Surface gravity is about 1.4 m/s², so a human would weigh about a seventh of what they do on Earth.
 
 ## Heat From Below
 
@@ -24,7 +24,7 @@ The vents do not stay put. A fault releases its heat where the rock is cracked, 
 
 ## The Pressure and the Floor
 
-At the ocean floor the weight of the ice shell and a hundred kilometres of water under a seventh of standard gravity comes to about seventeen hundred atmospheres. Nothing at that depth has a gas-filled space anywhere in it, and nothing needs one. The vent water carries what the life there is built from and lives on: dissolved hydrogen and sulphide to burn against the oxidants that the moon's chemistry supplies, and the iron, silica and calcium that come out of the water as it cools, as chimneys and crusts and pale mineral films over everything near a vent.
+At the ocean floor the weight of the ice shell and a hundred kilometres of water under a gravity of 1.4 m/s² comes to about seventeen hundred atmospheres. Nothing at that depth has a gas-filled space anywhere in it, and nothing needs one. The vent water carries what the life there is built from and lives on: dissolved hydrogen and sulphide to burn against the oxidants that the moon's chemistry supplies, and the iron, silica and calcium that come out of the water as it cools, as chimneys and crusts and pale mineral films over everything near a vent.
 
 The flexing that heats the core also shakes it. Small quakes come every few days on the tide's schedule, and larger ones less often. A chimney grown too tall falls, and what is under it is buried. A fault that slips can open a new vent beneath something that was living a safe metre from an old one, or close the old one under it in an hour.
 

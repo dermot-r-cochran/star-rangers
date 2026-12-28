@@ -28,7 +28,7 @@ The Archive holds Halcyon's charter as a Compact member and not the year it was 
 
 ## Structure
 
-Halcyon is one ring. It is about **1,800 metres across** at its outer deck and turns **once a minute**, which gives Earth-standard weight there. A turn that slow asks no vestibular adaptation of anyone born on it.
+Halcyon is one ring. It is about **1,800 metres across** at its outer deck and turns **once a minute**, which gives about 9.8 m/s² there, a human's full weight. A turn that slow asks no vestibular adaptation of anyone born on it.
 
 The ring carries several decks, one inside another, and weight falls off a little with each deck toward the axis. The working floors are on the outer deck, where weight is full. Most of the habitat's roughly **60,000 residents** live on the decks above them. The decks are joined by service ways, which are walked. The detective bureau's deck is above the bonded hall's, a quarter of an hour away on foot ([Held in Place (S17E02C01)](/star-rangers/seasons/s17/e02/s17e02c01/)).
 

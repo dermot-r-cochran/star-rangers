@@ -724,7 +724,7 @@ Two checks against the record, and both pass:
 - *Flight is cheap* on Prismere (`prismeri.md`). At under 2 W/kg, a
   45-kilogram flier spends less per kilogram than an Earth bat, and the slow
   speeds suit glasswood groves and a hanging launch.
-- *On a standard-gravity station a Prismeri can neither fly nor hang*
+- *On a station kept at human gravity, about 9.8 m/s², a Prismeri can neither fly nor hang*
   (`prismeri.md`). At 1 g in station air the same body needs five to six
   times the power per kilogram and stalls at over 10 m/s, which no corridor
   allows, and its feet would carry two and a half times the load they evolved
@@ -1652,7 +1652,7 @@ Every figure is marked the record's or assumed, in the table below. The formulas
 
 | Figure | Value used | Whose |
 | --- | --- | --- |
-| Ilenne's gravity | *"a little under nine-tenths of standard"*; taken as 0.88, so 8.63 m/s² | The page's (`planets/ilenne.md`); 0.88 is assumed |
+| Ilenne's gravity | *"a little under 8.8 m/s²"* (until 28 December 2026, *"a little under nine-tenths of standard"*); taken as 0.88 of 9.81, so 8.63 m/s² | The page's (`planets/ilenne.md`); 0.88 is assumed |
 | Gravity in a shared facility | Standard, 9.81 m/s² | Derived above (*near-standard gravity*) |
 | Mass | *"some 200 kg"* | The design's, proposed; see *One figure fails* |
 | Height of the hub | *"about 2.2 m"* | The design's, proposed |

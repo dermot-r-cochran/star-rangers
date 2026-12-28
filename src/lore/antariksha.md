@@ -28,7 +28,7 @@ The foundry's machines reach it through the commissioning gate, as every machine
 
 ## Structure
 
-Two cylinders, each about **two kilometres long and twelve hundred metres across**, turning in opposite directions on a common axis, joined at the non-rotating hub. Counter-rotation is the reason for two: the pair carries no net spin, so turning the whole habitat to face the sun costs almost nothing, where a single cylinder of that size would fight every turn like a gyroscope. Each cylinder turns about **1.2 times a minute** for Earth-standard weight at the floor, with a floor speed of about 77 metres a second, slow enough that residents born there need no vestibular adaptation.
+Two cylinders, each about **two kilometres long and twelve hundred metres across**, turning in opposite directions on a common axis, joined at the non-rotating hub. Counter-rotation is the reason for two: the pair carries no net spin, so turning the whole habitat to face the sun costs almost nothing, where a single cylinder of that size would fight every turn like a gyroscope. Each cylinder turns about **1.2 times a minute** to give about 9.8 m/s² at the floor, a human's full weight, with a floor speed of about 77 metres a second, slow enough that residents born there need no vestibular adaptation.
 
 The two cylinders have about fifteen square kilometres of floor between them, and Antariksha's roughly **150,000 residents** live at the density of a busy city, which by the habitat's own account is how they prefer it. The hub is weightless and works around the clock; the cylinders keep a day.
 

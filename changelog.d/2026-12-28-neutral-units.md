@@ -1,0 +1,3 @@
+### Changed
+
+- **Gravity in m/s², and lanthanides for rare earths** (ten lore pages, `src/characters/essarith.md`, the migration map, 2026-12-28, Opus). Dermot's idea: *"check for biased terminology such as "standard" gravity or near Earth gravity; replace with appropriate numbers"*, which *"Also applies to terms like "rare earth" metals or minerals"*. Where the Archive used Earth as an unnamed norm, or *g* as a unit, the page now gives the figure. Each is the page's own value converted, so no fact changes. Comparisons that name Earth, *human gravity*, chapters and the Codex are left as they were. `origin: his` for the idea; `origin: extension` for the wording and the two rows in the migration map.

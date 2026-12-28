@@ -19,7 +19,7 @@ Every survey of Ilenne has opened with the weather, and none has closed with it,
 
 ## Ground and Air
 
-Surface gravity is a little under nine-tenths of standard. Seas cover less of Ilenne than they cover of Earth, and none of them is deep or wide; most of the land lies far from any of them, on old, worn uplands of plateau and broad valley, high and dry.
+Surface gravity is a little under 8.8 m/s², so a human weighs a little under nine-tenths of what they would on Earth. Seas cover less of Ilenne than they cover of Earth, and none of them is deep or wide; most of the land lies far from any of them, on old, worn uplands of plateau and broad valley, high and dry.
 
 The air is nitrogen and oxygen at about Earth's surface pressure, with somewhat less oxygen than Earth's and about seventy times as much carbon dioxide. That carbon dioxide is what keeps the uplands above freezing under a dim star, and it is also what keeps a human off them. Unassisted, a human on Ilenne breathes harder within minutes, aches and thinks poorly within hours, and cannot live on the air for long; a mask that scrubs carbon dioxide is all the help needed, and it is still help: the world asks something of a human first, which is the line [Habitable, for Whom](/star-rangers/lore/habitable-for-whom/) draws. The standard air of a shared facility, thinner in carbon dioxide than Ilenne's, sits inside what a Mnemari body tolerates, which is why the species page can call them fully compatible with it.
 
