@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## S25E06C01, *In His Own Hand* — `scene-draft-2026-12-28-in-his-own-hand.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the seven published chapters; HELD for Dermot's reading; five choices OPEN
+## S25E06C01, *In His Own Hand* — `scene-draft-2026-12-28-in-his-own-hand.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the seven published chapters; PUBLISHED 28 December 2026 as S25E06C01, *"Yes, publish it and add all three"*, (a) on all five choices
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"Yes, publish it and add all three"*: (a) on all five choices, the chapter published unchanged. The paragraphs below are as first written.
 
 **HELD, not ruled.** Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 6"*. A note sent during the drafting, verbatim (`origin: his`): *"The 'Commander' as a role rather than a rank"*; the draft keeps *the commander* and *the pilot* in lower case as jobs, and says once of each that the rank is Chief and Principal. The file is the draft, and Dermot reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 6 one chapter, and this is it.
 
