@@ -26,17 +26,19 @@ permalink: /threads/
   </a>
   {%- endfor -%}
 </div>
-{#- Season 8 is the church-space thread, carried only by the contemplative
-    tier; on every lower tier it is absent rather than a placeholder
+{#- Season 8 is the church-space thread, carried by the contemplative tier and,
+    since 2026-12-28, by the main site; on every other edition it is absent rather than a placeholder
     (CLAUDE.md, the tier gate). On the general tier that leaves a numbered
     list with a gap in it, which a 2026-10-09 site review read as a slip.
     The Official Editions page already names church-space.site, so saying
     where the season lives gives nothing away; Dermot ruled the line in the
     same day. Only the general tier shows it: a narrowed edition is missing
     other seasons too, and the line would single one out. -#}
-{%- if edition.tier == "general" %}
+{%- set hasSeason8 = false -%}
+{%- for thread in threads %}{% if thread.id == "church-space" %}{% set hasSeason8 = true %}{% endif %}{% endfor -%}
+{%- if edition.tier == "general" and not hasSeason8 %}
 <p class="page-intro">
-  Season 8 is not missing. It belongs to a thread carried only by the contemplative edition, listed on the <a href="/star-rangers/official/">Official Editions</a> page.
+  Season 8 is not missing. It is on the main site and the contemplative editions, listed on the <a href="/star-rangers/official/">Official Editions</a> page.
 </p>
 {%- endif %}
 {% else %}

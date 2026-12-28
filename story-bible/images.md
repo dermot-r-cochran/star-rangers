@@ -18058,3 +18058,15 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **Alts** are in the pages' front matter.
 
 **What went wrong, and the lesson.** The first takes put a stranger's shoulder in the foreground when the prompt named *a person out of frame*, turned *lime plaster* green, gave the level a modern bubble and the coat lapels and buttons. An edit that made Flavia's smile smaller also turned her eyes to the camera, and *eyes lowered to the weight* sent Tullio's to the floor, so that he looked bereaved. **Say where the eyes land and that we can see them, and check the gaze again after every edit.**
+
+### 160. Chapter illustration — Season 2, Episode 10, *A Quarter To* (written, PICKED and filed 28 December 2026, Opus, desktop)
+
+**Why.** Dermot, 28 December 2026, verbatim: *"Make a picture for A Quarter To"*. Shown one frame, with what was chosen and its flaws named, he answered *"Publish it"* (`origin: accepted`). Prompt as run: `image-prompts.md`, 28 December 2026. The workings are on the desktop, in `F:\CLAUDE\Star Rangers Photo Fixes\s02e10-a-quarter-to-picture\`.
+
+- **`s02e10c02.jpg`**, at the head of the chapter — *He looked up the side passage himself. It was a plain passage, with nobody in it.* Round 1, take 3 of 4, as generated.
+- **From the chapter:** the first batch in the oven and the rest shaped; the doorway; the folded cloth and the saucer in the warm patch; the empty passage. Muffin is not there and is not drawn.
+- **Odell Marwa's look is now settled by this frame.** The chapter does not describe him. Chosen here: about fifty, solidly built, dark brown skin, close-cut hair going grey. His face is mostly turned away. A later picture keeps him.
+- **Also chosen:** his clothes, the bench, the oven's form, and the number of loaves (seven were asked for and eight drawn; the chapter gives none).
+- **Flaws passed, named.** A small oval fitting shows in the passage ceiling, where none was asked. The oven reads slightly retro. The doorway and floor are not the ones in `muffin.jpg` (grey floor, a vent in the wall).
+- **Not taken:** take 1 had no fault noted and a plainer doorway; take 2 has light fittings in the passage, a handle on the oven and the saucer inside the galley; take 4 has a switch-like fitting on the wall.
+- **Alt, as filed:** *In the doorway of a small, warm-lit galley a solidly built man with dark brown skin and short greying hair stands with his back to us, head turned to look left along a plain, empty passage that curves out of sight. He wears a loose undyed tunic, a grey-green apron and grey felt boots, and there is flour on his forearms. On the floor just past the threshold, in a patch of warm light, lie a folded cloth and an empty saucer. On a floured bench in the left foreground are eight rounds of raw dough, and loaves show dimly through the window of an oven set flush in the wall.*
