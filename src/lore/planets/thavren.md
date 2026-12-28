@@ -28,6 +28,8 @@ The air also burns willingly. The Ovruhn had fire early and cheap, and they hear
 
 The deep air will lift a body, and buoyant craft are almost free on Thavren. The Ovruhn rose through the haze early. What the climbers found above the roof was not stars but quiet: the air thinning until the world's sound fell away beneath them, and above that nothing the far sense could reach. From those climbs the Ovruhn learned that their world is round and finite and wrapped in a silence with no far side. Their word for space is still a form of their word for *quiet*. They did not go into it, and the oldest chorus says plainly that nothing stopped them. Thavren reached space by being reached.
 
+There is a quiet under the Ovruhn too. By comparing what far-apart choruses had heard of the same great quakes, they learned that Thavren is liquid deep inside, and they call that *the quiet below* ([The Ovruhn](/star-rangers/lore/ovruhn/)).
+
 ## The World the Ovruhn Keep
 
 Thavren's record is not written. Anything worth keeping is chorus-kept: retold in overlapping voices, checked against every keeper present. Different choruses keep different things. The meeting-chorus keeps the loud people, which is to say humans ([Vhen](/star-rangers/characters/vhen/)). The oldest chorus keeps the history ([Mhoren](/star-rangers/characters/mhoren/)). Law on Thavren is precedent chanted, and its foundries listen before they do anything else: a flawed casting rings wrong, and a stressed member sings its stress.
