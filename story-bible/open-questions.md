@@ -243,6 +243,27 @@ reading*.
 
 ---
 
+## Season 2: the cook scene — `scene-draft-2026-12-28-the-cook.md`, 28 December 2026 — DRAFTED by Fable at his *"Start the cook scene"*; RULED 28 December 2026, *"All as recommended"*, (a) on all four; PUBLISHED the same day as S02E10C02, *"Publish it"*
+
+**RULED 28 December 2026** (`origin: accepted`), verbatim *"All as recommended"*. He read the whole scene in chat with the four choices below: 1 (a), a new chapter straight after *Four Seconds*, S02E10C02; 2 (a), two cooks; 3 (a), Odell Marwa; 4 (a), the two looks kept. A chapter needs two viewpoints (`scripts/validate-content.js`), so (a) on the first was put to him as: a short passage from the day cook is added, and he reads it before anything is published.
+
+**PUBLISHED 28 December 2026 as S02E10C02** (`src/seasons/s02/e10/s02e10c02.md`), *A Quarter To* (`origin: accepted`). He read the day cook's passage in chat, was told that it opens the chapter, what that costs, and that her name and her being a woman were the drafter's choices and his to change, and was asked whether to publish it so. His answer, verbatim: *"Publish it"*. The scene is published unchanged and is the text of record from that day. The chapter's description, its canon facts, the sentence added to the episode's introduction and the link on Muffin's page are chosen, not ruled.
+
+His go-ahead, 28 December 2026 (`origin: accepted`), verbatim *"Start the cook scene"*, to the idea on his list: *"The cook scene: Muffin and the cook he waits for, from the cook's side."* Story bible only. Nothing is written to `src/`, nothing is canon, and no chapter slot is taken. Everything in the scene is `origin: extension`, his to change.
+
+**What it holds.** One scene of about 1,100 words in one viewpoint block, the cook's, on the fourth day of S02E10C01 with nine months behind it. He bakes by choice. Muffin is at the door a quarter of an hour before him and has never taken anything he put down. On the walkway he sees that the look it gives everyone is not the one he gets. Nothing is explained, the kind of animal is not described, and the power and the heat are not in it. It ends on him in the doorway, at the empty warm patch. Then notes: the fixed points checked against the pages, what it would make canon, and what is chosen.
+
+**The seam, and how it is read.** S02E10C01 has a cook who gives a bit of a roll and laughs (Lev's block), and a cook who gives a look and stands in the doorway (Achebe's and Barsik's). The file has one cook from whom it has never accepted anything. The draft reads them as two people at one shift change, the day cook going off and the late cook coming on, which leans on no published line.
+
+**The four choices, as put and now ruled (a):**
+
+1. **Where it goes.** (a) Recommended: a new chapter, S02E10C02, after *Four Seconds*; the slot is free. (b) A fifth block inside S02E10C01. (c) A Codex or Journal piece. (d) It stays in the story bible.
+2. **One cook or two.** (a) Recommended: two, as drafted. (b) One, who offers the roll on the walkway and is not taken up.
+3. **Whether he has a name.** (a) Recommended: Odell Marwa, as drafted; no clash in the repo, not searched on the web. (b) No name. (c) A name of his.
+4. **The two looks.** (a) Recommended: as drafted. (b) Cut them, so that he watches and the scene says nothing of what he sees.
+
+**Found and not moved.** Barsik's last block in S02E10C01 has the warm patch *"empty for the first time since the spring"*; `src/characters/muffin.md` has the animal eleven days in the laundry over the summer. The two stood side by side before this draft, which repeats neither count.
+
 ## S25E02C01, *Read Aloud* — `scene-draft-2026-12-28-read-aloud.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the three published chapters; PUBLISHED 28 December 2026 as S25E02C01, *"All as recommended"*, (a) on all five choices
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*: (a) on all five choices, and the chapter published unchanged. The paragraphs below are as first written.

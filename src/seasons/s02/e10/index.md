@@ -22,7 +22,8 @@ permalink: /seasons/s02/e10/
   his cat is fine, and finds Knopka instead. Muffin goes down a service hatch that nobody on the walkway
   can fit, Knopka goes in after the warm, and Lev goes in after Knopka with the detective's box. There he
   does the one thing the agency's file says works. It takes him four seconds, and he does not notice it
-  was hard.
+  was hard. The second chapter is the same afternoon from two cooks of the galley, one going off shift and
+  one coming on.
 </p>
 
 {% set seasonNumber = "2" %}
