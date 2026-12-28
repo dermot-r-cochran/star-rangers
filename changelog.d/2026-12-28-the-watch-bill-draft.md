@@ -1,3 +1,0 @@
-### Added
-
-- **A held draft of S25E04C01, *The Watch Bill*** (`story-bible/scene-draft-2026-12-28-the-watch-bill.md`, `story-bible/open-questions.md`, 2026-12-28, Fable). Drafted at Dermot's *"Draft Episode 4"* on the rulings of 27 December 2026 (`origin: accepted`) and the five published chapters of Season 25; he reads it before anything is published. It holds a small design of the bill, the outings to 29 March 2830 UCSD and the talk about the check line's counter, and three scenes of 2,634 words with viewpoints for Brígh Tennant and Ruairi Reyne, on 16, 26 and 29 March. Five choices are his, each with a recommended (a). Everything it adds is `origin: extension`, and Opus has not yet checked its figures. Story bible only.

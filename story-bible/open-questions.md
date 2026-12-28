@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## S25E04C01, *The Watch Bill* — `scene-draft-2026-12-28-the-watch-bill.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the five published chapters; HELD for his reading; five choices OPEN
+## S25E04C01, *The Watch Bill* — `scene-draft-2026-12-28-the-watch-bill.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the five published chapters; PUBLISHED 28 December 2026 as S25E04C01, *"Publish with changes"*, (a) on all five choices, with two sentences changed
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`), (a) on all five choices, with two sentences changed. Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a). Dermot asked, verbatim, *"What kind of 'bills'?"*. The chapter had said *bill* and never *watch bill*. Two sentences were changed, both shown first: Tennant's now begins *"The watch bill for the sixteenth"*, and Ruairi's reads *"The commander's watch bill, which said who was on duty and when, went up beside the galley door each morning"*. The answer, verbatim: *"Publish with changes"*. The paragraphs below are as first written.
 
 **HELD, not ruled.** He asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 4"*. The file is the draft, and he reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 4 one chapter, and this is it.
 

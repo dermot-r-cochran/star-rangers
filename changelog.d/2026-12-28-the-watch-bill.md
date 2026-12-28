@@ -1,0 +1,3 @@
+### Added
+
+- **S25E04C01, *The Watch Bill*, Episode 4 of Season 25** (`src/seasons/s25/e04/`, `story-bible/starship-design.md`, `story-bible/scene-draft-2026-12-28-the-watch-bill.md`, `story-bible/open-questions.md`, 2026-12-28). An hour in the galley, and what Ruairi reads ten days later. Drafted by Fable, dates and counts recomputed by Opus, and published at Dermot's *"Publish with changes"*: (a) on its five choices, and two sentences changed so that the chapter says what a watch bill is. Sheet M gains the bill and the house's hours. The chapter description, its canon facts and the episode introduction are chosen, not ruled. No picture yet. `origin: accepted`.
