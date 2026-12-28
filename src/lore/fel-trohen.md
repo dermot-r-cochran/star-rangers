@@ -9,7 +9,7 @@ known: specialist
 revealed_by: s05e00c02
 ---
 
-A command ship is the one hull in a theatre that is built to arrive last. The record of this one opens with its High Captain reading that figure and leaving it as it stood.
+A command ship is not built to get anywhere first. The record first meets this one on the day its High Captain read its transit figure and left it as it stood.
 
 The ***Fel Trohen*** is a command ship of the [Star Rangers](/star-rangers/lore/formation-of-star-rangers/). Since the late spring of 2831 UCSD it has been the command ship of [High Captain Karla Wender](/star-rangers/characters/karla-wender/), with [Arashobal](/star-rangers/characters/arashobal/) as her chief of staff. The record does not gloss the name.
 

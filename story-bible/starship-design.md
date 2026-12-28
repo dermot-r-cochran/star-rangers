@@ -2225,16 +2225,19 @@ mass, and chooses a size only so that the sums can be done.
   command ship is given no heavier a floor than the hulls it commands.
   Each house is a cylinder **10 m across and 36 m long**, lying along the
   axis so that its decks run long and level: 2,827 m³ a house, 11,310 m³
-  in all, 188 m³ a berth. Each has three decks, at 60 m, 56.5 m and 53 m
-  from the axis, which weigh 0.60, 0.57 and 0.53 g. The four houses are
-  (*chosen*):
-  - *the records house*, forward rotor: the records deck on its lower two
-    decks, which is the chapter's *"two decks of it"*, and the flight deck
-    on the deck above, so that the High Captain *"went down to the records
-    deck"* from it;
+  in all, 188 m³ a berth. Its own axis is 58 m from the spin axis, so it
+  spans 53 m to 63 m. Each has **two decks**, at 60 m and 56.5 m from the
+  spin axis, which weigh 0.60 and 0.57 g. They are 9.2 m and 9.5 m wide,
+  each with 3.5 m of height at the middle, and there is up to 3 m of hold
+  under the lower one: 673 m² of deck a house, 45 m² a berth. The four
+  houses are (*chosen*):
+  - *the records house*, forward rotor: the records deck on both decks,
+    which is the chapter's *"two decks of it"*, with the flight deck at
+    the forward end of the upper one, so that the High Captain *"went
+    down to the records deck"* from it;
   - *the staff house*, forward rotor, on the other arm: the weighing
-    desks, the High Captain's office and the chief of staff's office
-    eight paces apart on one deck, and the relay watch;
+    desks and the relay watch on the lower deck, and above them the High
+    Captain's office and the chief of staff's office, eight paces apart;
   - *the table house*, after rotor: the room with the long table, the
     mess and the medical bay;
   - *the berth house*, after rotor, on the other arm.
@@ -2246,7 +2249,7 @@ mass, and chooses a size only so that the sums can be done.
 - **The shell** (*chosen*, to meet the chapter's words). The rotors turn
   inside a fixed, unpressurised shell: a plain cylinder **132 m across and
   80 m long** (2 + 36 + 4 + 36 + 2), closed at both ends, which does not
-  turn. It gives the hull the outline the chapter reports: long and deep,
+  turn. Its wall is 3 m clear of the houses' outer sides. It gives the hull the outline the chapter reports: long and deep,
   and a building more than a ship. It has three uses. Tenders, boats and
   couriers can come alongside a headquarters at any hour without an arm
   sweeping past them. The still surface carries the relay watch's arrays.
@@ -2319,7 +2322,8 @@ mass, and chooses a size only so that the sums can be done.
   and **two locks**, on the spine, which does not turn. Crates come in at
   the collar, along the spine to a rotor's hub, and down an arm.
 - **The flight deck** (canon that it is small and who holds it; its place
-  *chosen*). On the top deck of the records house, at 0.53 g. A seat for
+  *chosen*). At the forward end of the records house's upper deck, at
+  0.57 g. A seat for
   the watch, and the instruments *"in the places she would have put
   them"*. A board is a matte, still, unlit sheet, read by the light of the
   room (`src/story-engine/what-the-record-refuses.md`). The hull's sheet
@@ -2390,10 +2394,16 @@ mass, and chooses a size only so that the sums can be done.
   4. The count: 1 + 1 + 16 + 12 + 12 + 4 + 2 + 2 + 4 = 54; 54 − 1 = 53
      posts; 60 − 54 = 6 berths in hand.
   5. The rotors: 60 × 9 ÷ 895 = 0.603 g (0.604 by ω²*r* ÷ *g*); a turn
-     in 20 s; floor speed 2π × 60 ÷ 20 = 18.8 m/s. The upper decks: 56.5
-     × 9 ÷ 895 = 0.568 g; 53 × 9 ÷ 895 = 0.533 g.
+     in 20 s; floor speed 2π × 60 ÷ 20 = 18.8 m/s. The upper deck: 56.5
+     × 9 ÷ 895 = 0.568 g. A house's axis at 58 m: 58 − 5 = 53 m and 58 +
+     5 = 63 m; 66 − 63 = 3 m to the shell. Deck widths, by 2√(5² − *h*²)
+     with *h* the deck's distance from the house's axis: 2√(25 − 2²) =
+     9.17 m at 60 m, and 2√(25 − 1.5²) = 9.54 m at 56.5 m. Height above
+     the upper deck at the middle: 56.5 − 53 = 3.5 m. Hold under the
+     lower deck: 63 − 60 = 3 m.
   6. The houses: π × 5² × 36 = 2,827.4 m³; four are 11,309.7 m³; 188.5 m³
-     a berth for sixty. 11,310 m³ × (120 ÷ 700) t/m³ = 1,939 t, entered
+     a berth for sixty. Deck: 36 × (9.165 + 9.539) = 673.4 m² a house;
+     2,693 m² in all; 44.9 m² a berth. 11,310 m³ × (120 ÷ 700) t/m³ = 1,939 t, entered
      as 1,940.
   7. The shell: 2π × 66 × 80 = 33,175 m²; two ends, 2π × 66² = 27,370 m²;
      60,545 m² in all; 605 t at 10 kg/m², entered as 610. 2 + 36 + 4 +

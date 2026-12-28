@@ -65,7 +65,7 @@ In full: `CLAUDE.md`; S05E00C02, S05E02C01, S05E06C02; `src/characters/karla-wen
 
 By passage, found by search: every line under `src/` and `story-bible/` that names the ship; `star-rangers-command-hierarchy.md` (*The Ladder*, *Reading Rank at a Glance*, *Where an Order Has to Stop*); `arashobal.md`, `hevoran.md`, `lumbarian.md` and `xenon.md`; `intake-2026-10-17.md`, `intake-2026-11-20-continuity-seams.md`, `critic-read-2026-11-26-loose-ends.md` and `intake-2026-12-11-council-seated.md` at the places that name the ship; `images.md` at its two frames; `open-questions.md`, *Threshold Station's siting*; `the-fusion-ceiling.md` for the drive figures; `timekeeping-and-the-common-record.md` and `star-rangers-decision-and-communication.md` for how a message travels; `prose-style.md` for what it says of the Archive's voice; S05E06C03 and the chapters of Seasons 6, 7 and 15 only for where they put the High Captain, which the page does not use.
 
-Searched and found empty: any page or sheet for the hull; any chapter but the three that names it; any line that gives its class, yard, year, length, mass, drive or registry, or a count of the people aboard; any name for the previous High Captain, the Principal or the theatre; any chapter that shows the Council sitting aboard it; any chapter that names High Captain Hevoran or the *Sea Room*.
+Searched and found empty: any page or sheet for the hull; any chapter but the three that names it; any line that gives its class, yard, year, length, mass, drive or registry, or a count of the people aboard; any name for the previous High Captain, the Principal or the theatre; any chapter that shows the Council sitting aboard it (S07E02C01 names the Council and *the table she sat at*, and places no sitting); any chapter that names High Captain Hevoran or the *Sea Room*.
 
 ## The page: what each statement rests on
 
@@ -117,7 +117,7 @@ Sheet O has the working for each. In brief, for the report and for Opus:
 | The relay is 2.4 times as quick as the hull | 72 ÷ 30 | canon figures, divided |
 | 54 aboard, berths for 60 | 1 + 1 + 16 + 12 + 12 + 4 + 2 + 2 + 4 | chosen |
 | Rotor weight 0.60 g | 60 m × 3² rpm ÷ 895 | derived from chosen figures, which are sheets I's and N's |
-| Four houses, 11,310 m³ | 4 × π × 5² × 36 | chosen |
+| Four houses, 11,310 m³, of two decks each, 9.2 m and 9.5 m wide | 4 × π × 5² × 36; 2√(25 − 2²) and 2√(25 − 1.5²) | chosen |
 | The shell, 132 m by 80 m, 605 t | (2π × 66 × 80 + 2π × 66²) × 10 kg/m² | chosen; the 10 kg/m² assumed |
 | 4,000 t light, 8,000 t laden, 3.6 GW | eleven parts summed; × 2; sheet N's plant | chosen |
 | 1 AU in 85.1 days at 1.13 thousandths of a g | *T* = [8*d*² ÷ 450]^(1/3) | derived |
@@ -137,7 +137,7 @@ All of it is Fable's, **chosen, not ruled, his to amend**, and each is **origin:
 | The count | 54 aboard and berths for 60, split as on the sheet | The chapters give no number. It stays inside the Lee-class's forty to sixty, which principle 11 calls the largest crew in the record |
 | The schedule's heads | Read as three departments on the sheet | Seam 5. The page lists the four as the chapter does |
 | Weight | Two rotors of two arms, turning opposite ways, floors 60 m out at 3 rpm | Sheets I's and N's figures. The rotors turn at the berth, which the chapter's desks and standing people need |
-| The four houses | Records, staff, table and berth | The flight deck above the records deck, from *"went down to the records deck"* |
+| The four houses | Records, staff, table and berth, of two decks each | The flight deck at the forward end of the records house's upper deck, from *"went down to the records deck"*. The records deck takes both decks, the chapter's *two decks of it* |
 | The shell | A fixed unpressurised cylinder round the rotors, 132 m by 80 m | To meet *"long and deep"* and *"A building with a drive in it"*. The sheet gives it three uses and does not explain *"keep it dry"* |
 | Mass and power | 4,000 t light, 8,000 t laden, sheet N's 3.6 GW plant | The product is 0.45 kW/kg against the record's 3.5. The records' 200 t is the least supported figure |
 | Shielding | The water, and a storm cell for sixty inside the tanks | As sheet N. The chapters say nothing of it |
@@ -152,7 +152,7 @@ All of it is Fable's, **chosen, not ruled, his to amend**, and each is **origin:
 | Tense | Present for what the ship is and holds; past for what the chapters show happening in 2831 | `star-rangers-command-hierarchy.md` and `arashobal.md` use the present of the ship |
 | Front matter | `category: Technology`, `known: specialist`, no `known_note`, no `era`, `revealed_by: s05e00c02`, no `image` | S05E00C02 is the first chapter in story order to name the hull. No `era`, as on the *Sufficient Cause*: the record does not hold the year the hull was built. No `known_note`, because any sentence there would say how widely the ship is known, which no source says |
 | Tags | `fel-trohen`, then tags the chapters carry, then `technology` | See *The tier decision* |
-| The opening line | That a command ship is built to arrive last, and that this one's record opens with the figure left as it stood | It restates the hierarchy page and S05E00C02's last `canon_facts` entry |
+| The opening line | That a command ship is not built to get anywhere first, and that the record first meets this one on the day its figure was read and left | The first clause is the hierarchy page's own. The second is S05E00C02, the first chapter in story order to name the ship, and its last `canon_facts` entry |
 | How much of S05E02C01 the page retells | The draft, the return, the order, the reply and the filing, from the chapter's three `canon_facts` | Her thought of sending the three to her mentee is left to the chapter |
 | The week at Threshold | One quotation and one sentence | Item sixteen, the coordinate and what the flag was for are left to the chapter |
 | Links | None added to any other page | Owed to Opus |
