@@ -2,7 +2,7 @@
 
 Indexed in `open-questions.md`, under *The character pages of Season 25*, per the standing convention.
 
-**Status. HELD for Dermot's reading. DRAFTED by Fable (Fable 5.2), 28 December 2026, on the coordinating session's brief. Nothing is published. The pull request is held.** Seven new pages are in the worktree, on the branch `characters/season-25`. No published chapter and no existing page is edited. Three choices are his and are not ruled. Opus has since read all seven against the chapters: every quotation was matched by script, and no contradiction was found. Opus made these changes before he read them: the trade words *loop*, *check line* and *the way* are explained where they first come on Thol's, Vesh's and Sol's pages; the four pages that no chapter links (Tomasi, Thol, Vesh, Sol) carry the tag `young-star-rangers`, so that the Young Star Rangers edition carries the whole crew, by his rule of 7 December 2026; and Tennant's page has the sentence he agreed the same day (*"Add the sentence"*).
+**Status. RULED and PUBLISHED 28 December 2026** (`origin: accepted`). He was shown all seven pages in full in chat, with each choice and its costs, and answered, verbatim, *"Publish as recommended"*: (a) on all three choices, so R1 to R4, T1 and T2 are applied. What follows is as first written. **HELD for Dermot's reading. DRAFTED by Fable (Fable 5.2), 28 December 2026, on the coordinating session's brief. Nothing is published. The pull request is held.** Seven new pages are in the worktree, on the branch `characters/season-25`. No published chapter and no existing page is edited. Three choices are his and are not ruled. Opus has since read all seven against the chapters: every quotation was matched by script, and no contradiction was found. Opus made these changes before he read them: the trade words *loop*, *check line* and *the way* are explained where they first come on Thol's, Vesh's and Sol's pages; the four pages that no chapter links (Tomasi, Thol, Vesh, Sol) carry the tag `young-star-rangers`, so that the Young Star Rangers edition carries the whole crew, by his rule of 7 December 2026; and Tennant's page has the sentence he agreed the same day (*"Add the sentence"*).
 
 ## His words (`origin: his`)
 
@@ -243,9 +243,9 @@ Each is `origin: extension`, small, and his to amend.
 - **What Thol makes of the hour, and whether he knows of the book.** His page does not mention the book, the long outings, the kept meal or the afternoon of 9 June. It does not say that the record is silent on what he thinks, since that would point at it. It says only that everything on the page was seen or heard by somebody else.
 - **What is between Thol and Tennant.** Thol's page names her once, as the senior rigger at the table on 16 March, answering the same questions. No page links Tennant's *crewmate of the late watch* sentence to him. Her page already says where he is named.
 
-## Proposed additions to two existing pages, not applied
+## Additions to two existing pages, applied on publication
 
-Neither page was edited. These are the exact sentences proposed. Whether they are applied at all is choice 3.
+These are the exact sentences. They were applied at his ruling on choice 3.
 
 ### `ruairi-reyne.md`
 
@@ -294,7 +294,7 @@ None is added. A search of `CLAUDE.md` found no rule that a character page must 
 
 Nothing was found in the ten chapters that contradicts another chapter or either existing page. The day counts that the pages repeat were recomputed: 231 days from 20 October 2829 to 8 June 2830, 226 from 25 October, and 396 from the twenty-third day to the 419th.
 
-## Choices for him
+## Choices for him (RULED 28 December 2026: (a) on all three)
 
 Each is `origin: recommendation` until he rules. None is a fine number.
 

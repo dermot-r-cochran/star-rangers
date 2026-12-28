@@ -243,9 +243,11 @@ reading*.
 
 ---
 
-## The character pages of Season 25 — `intake-2026-12-28-s25-character-pages.md`, 28 December 2026 — DRAFTED by Fable at his *"Start the character pages"*; HELD for his reading; three choices put to him; in a held pull request
+## The character pages of Season 25 — `intake-2026-12-28-s25-character-pages.md`, 28 December 2026 — DRAFTED by Fable at his *"Start the character pages"*; PUBLISHED 28 December 2026, *"Publish as recommended"*, (a) on all three choices
 
-**HELD, not ruled.** Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Start the character pages"*. Seven new pages are drafted for the people of *Somebody to Come To* who had none: `kathir-ilango.md`, `dhaven.md`, `jaro-mekk.md`, `lira-tomasi.md`, `siraen-thol.md`, `ral-vesh.md` and `nira-sol.md`. He reads them before anything is published, and Opus reviews and lands them. No chapter and no existing page is edited. Everything the pages add is `origin: extension`: wording and selection over ten published chapters, the design's ruled choice 3 (a), his *"Use Siraen Thol"* and the Ovruhn pronoun ruling of 29 August 2026.
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown all seven pages in chat with each choice, and answered, verbatim, *"Publish as recommended"*: (a) on all three. The paragraphs below are as first written.
+
+Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Start the character pages"*. Seven new pages are drafted for the people of *Somebody to Come To* who had none: `kathir-ilango.md`, `dhaven.md`, `jaro-mekk.md`, `lira-tomasi.md`, `siraen-thol.md`, `ral-vesh.md` and `nira-sol.md`. He reads them before anything is published, and Opus reviews and lands them. No chapter and no existing page is edited. Everything the pages add is `origin: extension`: wording and selection over ten published chapters, the design's ruled choice 3 (a), his *"Use Siraen Thol"* and the Ovruhn pronoun ruling of 29 August 2026.
 
 **What they hold.** Ilango's has the cycle, the level, the six notes, the first reading and the table he shared with Reyne (about 1,450 words). Mekk's has how he says what comes next, the card, the sleeve, the Cadet he made up three times, and 8 June 2830 from his seat (about 1,700). Dhaven's has the part held, what Dhaven wanted, and the line that came back with the one in it (about 840). Thol's has the bench, the bread and one night's answers about a counter (about 850). Tomasi's has what she says once, and the watch bill (about 780). Vesh's is built on what they count (about 500), and Sol's is a list of the questions she asks (about 450). No page has an image or an image prompt.
 

@@ -42,7 +42,7 @@ After an outing the suits are serviced in the same watch, by the people who wore
 
 She writes the outing out from memory, from the lock out to the lock in: each anchor, each tether moved and which was moved first, each line made fast and each let go, each tool taken off its lanyard point and put back on it. Then she reads what she has written against the plan. A six-hour outing takes her about two hours. She does it alone, the same night, before she sleeps.
 
-No rule asks for it. The plan is closed at the lock when both riggers are in, and the craft keeps its own log of the outing. The book is hers. It begins with her first outing as a Cadet, in 2817, and by the summer of 2826 it holds two hundred and six.
+No rule asks for it. The plan is closed at the lock when both riggers are in, and the craft keeps its own log of the outing. The book is hers. It begins with her first outing as a Cadet, in 2817, and by the summer of 2826 it holds two hundred and six. By June 2830, on her sixth voyage, it holds two hundred and ninety-two ([No Entry for That Day (S25E07C02)](/star-rangers/seasons/s25/e07/s25e07c02/)).
 
 By her own count the going-over has turned up four things in that time. Three of them cost nothing. One was a lanyard hook she could not remember gating. The other rigger looked at it on the next outing, and it was gated. One was an anchor. She had made a tether fast to a handrail, and a handrail is not rated to hold a rigger. The third was a pin that had been counted out and not counted in. She found it in her thigh pocket before she had finished writing the sentence. The fourth it found the same night, after the fact.
 
@@ -94,7 +94,7 @@ She services her own suit, and reads the other rigger's seals before every outin
 
 ## What the Record Does Not Hold
 
-The record does not name the commander of the voyage of 2826 or most of the crew. It gives the other rigger of that voyage no name. The crew list for her next voyage in the *Made Fast* is in [S25E00C02](/star-rangers/seasons/s25/e00/s25e00c02/). The crewmate of the late watch is named in [S25E03C01](/star-rangers/seasons/s25/e03/s25e03c01/). The record does not say what the crewmate makes of the hour, or whether the crewmate knows that there is a book.
+The record does not name the commander of the voyage of 2826 or most of the crew. It gives the other rigger of that voyage no name. The crew list for her next voyage in the *Made Fast* is in [S25E00C02](/star-rangers/seasons/s25/e00/s25e00c02/). The other six on that list have pages: [Lira Tomasi](/star-rangers/characters/lira-tomasi/), [Jaro Mekk](/star-rangers/characters/jaro-mekk/), [Ruairi Reyne](/star-rangers/characters/ruairi-reyne/), [Ral Vesh](/star-rangers/characters/ral-vesh/), [Siraen Thol](/star-rangers/characters/siraen-thol/) and [Nira Sol](/star-rangers/characters/nira-sol/). The crewmate of the late watch is named in [S25E03C01](/star-rangers/seasons/s25/e03/s25e03c01/). The record does not say what the crewmate makes of the hour, or whether the crewmate knows that there is a book.
 
 It gives her no family and no world of birth, and it does not say where she trained or where she is between voyages. It does not say why she began the book.
 
