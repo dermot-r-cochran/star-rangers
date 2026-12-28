@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## S25E07C02, *No Entry for That Day* — `scene-draft-2026-12-28-no-entry-for-that-day.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the nine published chapters; HELD for Dermot's reading; 6 choices OPEN
+## S25E07C02, *No Entry for That Day* — `scene-draft-2026-12-28-no-entry-for-that-day.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the nine published chapters; PUBLISHED 28 December 2026 as S25E07C02, *"Publish as recommended"*, (a) on all six choices; Season 25 complete
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"Publish as recommended"*: (a) on all six choices, with two repairs that Opus had recommended. The paragraphs below are as first written.
 
 **HELD, not ruled.** Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Draft it"*, in answer to *"Shall I have Fable draft* No Entry for That Day *for you to read?"*. The file is the draft, and Dermot reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. This is the second chapter of Episode 7, the season's release and its last chapter.
 
