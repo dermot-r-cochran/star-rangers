@@ -1,3 +1,0 @@
-### Added
-
-- **S25E00C02, *Not to Be Offered*, the second story of Season 25's Episode 0** (`src/seasons/s25/`, `src/characters/brigh-tennant.md`, `story-bible/scene-draft-2026-12-27-not-to-be-offered.md`, `story-bible/open-questions.md`, 2026-12-28). At Callisto Station the crew list of the *Made Fast* is signed, and a sealed sleeve comes with it. Drafted by Fable on the ruled designs, placed by Opus, and published at Dermot's *"Change and publish"*: a courier officer replaces the draft's mail desk, at his question. The chapter description, its canon facts and the page introductions are chosen, not ruled. No picture yet. `origin: accepted`.

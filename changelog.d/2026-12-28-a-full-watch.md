@@ -1,3 +1,0 @@
-### Added
-
-- **S25E05C01, *A Full Watch*, Episode 5 of Season 25** (`src/seasons/s25/e05/`, `story-bible/starship-design.md`, `story-bible/scene-draft-2026-12-28-a-full-watch.md`, `story-bible/open-questions.md`, 2026-12-28). One line in the fault log, a word said a day too soon, and a setting sheet from 2823. Drafted by Fable, dates and hours recomputed by Opus, and published unchanged at Dermot's *"All as recommended"* on its five choices. Sheet M gains the check line's housing and the riggers' kit. The chapter description, its canon facts and the episode introduction are chosen, not ruled. No picture yet. `origin: accepted`.
