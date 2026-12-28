@@ -243,7 +243,9 @@ reading*.
 
 ---
 
-## S25E03C01, *Six Hours* — `scene-draft-2026-12-28-six-hours.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the four published chapters; HELD for his reading; five choices OPEN
+## S25E03C01, *Six Hours* — `scene-draft-2026-12-28-six-hours.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the four published chapters; PUBLISHED 28 December 2026 as S25E03C01, *"All as recommended"*, (a) on all five choices
+
+**RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*: (a) on all five choices, the chapter published unchanged, and one sentence of `brigh-tennant.md` changed, since the crewmate of the late watch now has a name on a page. The paragraphs below are as first written.
 
 **HELD, not ruled.** He asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 3"*. The file is the draft, and he reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 3 one chapter, and this is it.
 
