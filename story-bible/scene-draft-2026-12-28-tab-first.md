@@ -519,3 +519,19 @@ Five. Each has a recommended (a), its basis and its cost. None reopens anything 
 ## Who wrote it
 
 Fable 5.2 wrote the design, the three scenes and these notes on 28 December 2026, in one session with nobody present to ask. The figures were worked by the drafter by script and have not been checked by Opus. Nothing under `src/` or `lib/` was written, `starship-design.md` was not edited, and no image prompt was made.
+
+## Opus review, 28 December 2026
+
+Read in full by Opus 5.6 against sheet M and the published S25E00C02. Items 1 to 8 of *For Opus: figures to check* were recomputed by script from the constants given in part A, and all agree. Where the text above says that Opus has not checked a figure in those items, it is as first written.
+
+**Jupiter's phases (choice 3) agree with a computed run.** The sources were Callisto's mean longitude from the theory in Meeus and Jupiter's long-range mean elements from JPL, both entered from memory and not looked up, at noon on each day of October 2629 CE, for a site directly under the planet.
+
+| Day | Lit | The Sun |
+|---|---|---|
+| 18 October | 39% | sets about 0.6 of a day later |
+| 23 October | whole | about 4.4 days down |
+| 25 October | 84% | about 6.4 days down |
+
+So *"the Sun had been low and the planet less than half lit"* and *"the Sun was six days down and the planet was nearly whole"* both stand as drafted. The result supports (a). It is not an observatory's ephemeris, and a site away from the point under the planet moves the Sun's times.
+
+Item 11 is still not worked, but for the ephemeris: the tender, the water lifts, whether the orbit keeps its shape, and how the mooring holds a craft whose rotor turns. No line of the chapter was changed, and the five choices are still open.
