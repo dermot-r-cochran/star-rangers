@@ -1,4 +1,0 @@
-### Fixed
-
-- **The contents of every season book number every episode** (`lib/season-epub.js`, `test/season-epub.test.js`, 2026-12-28, after Dermot found it in the *Founding Era* book). An episode with one chapter was listed as *4. Counted*, straight after the numbered chapters of the episode before, and read as one more of them. It is now *Episode 4: Counted*. An episode with several chapters keeps its heading and its numbered list.
-- **A named season's book carries its number in its title** (`lib/season-epub.js`, `test/season-epub.test.js`, 2026-12-28, after Dermot asked how to list the seasons in order in Google Play Books). *Fian Ilchruinne: The Second Showing* is now *Fian Ilchruinne: Season 24, The Second Showing*, so a library sorted by title runs from Season 0 to Season 25. This is the title in the file's own details. The cover and the title page are unchanged.

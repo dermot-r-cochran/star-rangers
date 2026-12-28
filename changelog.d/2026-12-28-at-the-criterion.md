@@ -1,3 +1,0 @@
-### Added
-
-- **S25E07C01, *At the Criterion*, the first chapter of Season 25's Episode 7** (`src/seasons/s25/e07/`, `story-bible/starship-design.md`, `story-bible/scene-draft-2026-12-28-at-the-criterion.md`, `story-bible/open-questions.md`, 2026-12-28). Ruairi Reyne asks, and the drawer is opened. Drafted by Fable, dates and figures recomputed by Opus, and published at Dermot's *"Publish as recommended"*, with (a) on its six choices and one change near the end. Sheet M gains the sitting of 8 June. The chapter description, its canon facts and the episode introduction are chosen, not ruled. No picture yet. `origin: accepted`.

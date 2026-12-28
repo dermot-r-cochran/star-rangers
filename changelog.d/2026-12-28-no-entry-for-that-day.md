@@ -1,3 +1,0 @@
-### Added
-
-- **S25E07C02, *No Entry for That Day*, the last chapter of Season 25** (`src/seasons/s25/e07/`, `lib/editions.js`, `story-bible/starship-design.md`, `story-bible/narrative-gaps-checklist.md`, `story-bible/open-questions.md`, 2026-12-28). One more leaf for the school, and an afternoon with no outing behind it. Drafted by Fable, dates and counts recomputed by Opus, and published at Dermot's *"Publish as recommended"*, with (a) on its six choices and two small changes. *Somebody to Come To* is complete: ten chapters, S25E00 to S25E07. The Young Star Rangers site no longer says that the season has begun. The chapter description and its canon facts are chosen, not ruled. No picture yet. `origin: accepted`.

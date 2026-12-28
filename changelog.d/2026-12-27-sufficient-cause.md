@@ -1,3 +1,0 @@
-### Added
-
-- **A lore page and a design sheet for the *Sufficient Cause*, Line Captain Shepherd's hull, lost off Dock Seven in 2831 UCSD** (`src/lore/sufficient-cause.md`; `story-bible/starship-design.md`, sheet N; 2026-12-27, Fable). The page gathers what the chapters say: the flight deck, the company, the ship's record, the inspection circuit, the forty-one minutes, the log's line at 0531 and *not recovered*. Class, size, yard and what became of the hull are marked absent, and no figure comes from the sheet. `origin: his` for the direction of 15 December 2026; `origin: extension` for the choices, listed with twelve unmended seams in `story-bible/intake-2026-12-27-sufficient-cause.md`. Five character pages link it. No picture yet.
