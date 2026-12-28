@@ -4,6 +4,8 @@ title: "Kathir Ilango"
 id: kathir-ilango
 species: Human
 role: "Deputy Officer, Survey Corps, Xenolinguistics Branch"
+image: "kathir-ilango.jpg"
+image_alt: "Kathir Ilango, a slight man of about twenty-six with deep brown skin and thick black hair falling over his forehead and ears, in a deep olive field uniform with a pale tab of three bars at the collar. He sits cross-legged by a low stone kerb with his hands empty on his knees, looking steadily at someone out of the picture. Behind him a wide floor of pale worked rock fades into bright haze, and nothing casts a shadow."
 status: Active
 aliases: []
 tags: [human, star-rangers, survey-corps, xenolinguistics, deputy-officer, thavren, ovruhn, antariksha, academy]
@@ -69,7 +71,5 @@ From Thavren he sent Reyne a copy of the first reading, in his own hand, which i
 The record gives no birth year, and of his family only his mother, whom it does not name. It does not say when he left for Thavren or how far away that world is. It does not name the officer at the desk.
 
 It does not say whether a correction has come to his first reading, or what he did when the cycle had closed. The last it shows of him is that same day: he went out and sat down by the kerb without a sheet.
-
-It does not say what he looks like.
 
 See also: [Xenolinguistics](/star-rangers/glossary/xenolinguistics/), [The Ovruhn (Deep-Sung)](/star-rangers/lore/ovruhn/), [Thavren](/star-rangers/lore/planets/thavren/), [The Two Songs of the Loud People](/star-rangers/codex/the-two-songs-of-the-loud-people/), the desk's rendering of the keeping, [Vhen](/star-rangers/characters/vhen/), a keeper of the same chorus, [The Star Rangers Academy](/star-rangers/lore/star-rangers-academy/).

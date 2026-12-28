@@ -4,6 +4,8 @@ title: "Ral Vesh"
 id: ral-vesh
 species: Human
 role: "Deputy, Star Rangers Survey Corps (engineering track); rigger aboard the survey craft Made Fast"
+image: "ral-vesh.jpg"
+image_alt: "Ral Vesh, a small, wiry person of about twenty-nine with light golden-brown skin and short black hair, in a deep olive field uniform with a copper tab of three bars at the collar. They sit at a pale table with their eyes shut, one hand flat on the table and one finger of the other hand lifted to mark a beat, smiling a little. A plain cup stands on the table, and pale cupboards fill the wall behind them."
 status: Active
 aliases: []
 tags: [human, star-rangers, survey-corps, engineering, deputy-officer, rigger, eva, made-fast, callisto, jupiter, trojans, young-star-rangers]

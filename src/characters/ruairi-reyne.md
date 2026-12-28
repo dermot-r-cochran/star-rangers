@@ -4,6 +4,8 @@ title: "Ruairi Reyne"
 id: ruairi-reyne
 species: Human
 role: "Cadet, Survey Corps (piloting and navigation track)"
+image: "ruairi-reyne.jpg"
+image_alt: "Ruairi Reyne, a lanky, fair-skinned, freckled man of about twenty-four with curly dark copper-brown hair, in a deep olive field uniform with an indigo tab of two bars at the collar. He leans over a pale table with a stylus in his hand and a few written lines on the sheet under it, and has looked up at a smooth grey case standing shut in front of him."
 status: Active
 aliases: []
 tags: [human, star-rangers, cadet, survey-corps, academy, piloting-and-navigation, systems-repair, training]
@@ -57,7 +59,5 @@ The colleges teach failures by name. He has asked that his two sittings be taugh
 The record gives no birth year, no family and no world of birth, and it does not say who recommended him to the Corps. It does not say where the college sits. It names neither the officer who supervises him nor the officer who keeps the bay. For his voyage of 2829 to 2830 he is held under [Jaro Mekk](/star-rangers/characters/jaro-mekk/), the pilot of the *Made Fast*. It names one instructor at the school in 2826, [Essarith](/star-rangers/characters/essarith/), and does not say whether he has sat in their room.
 
 It does not say how many times the school lets the assessment be sat. He sat it a third time on 8 June 2830 UCSD, at the second board of the survey craft *Made Fast*, and the record of that sitting is sealed, to be read at the college ([At the Criterion (S25E07C01)](/star-rangers/seasons/s25/e07/s25e07c01/)). A Ranger's track may change while the corps stays the same. The next day he asked his school for the engineering track, and the record does not hold an answer ([No Entry for That Day (S25E07C02)](/star-rangers/seasons/s25/e07/s25e07c02/)). It gives a failed sitting no consequence beyond the one above: he is not put forward, and he is still a Cadet.
-
-It does not say what he looks like, and the page carries no portrait until it does.
 
 See also: [Jaro Mekk](/star-rangers/characters/jaro-mekk/), [Kathir Ilango](/star-rangers/characters/kathir-ilango/), [Brígh Tennant](/star-rangers/characters/brigh-tennant/), [The Star Rangers Academy](/star-rangers/lore/star-rangers-academy/), [Rank and the Chain of Command](/star-rangers/lore/star-rangers-command-hierarchy/), [Rank, Insignia, and the Ranger Uniform](/star-rangers/lore/rank-insignia-and-uniform/), [The Star Rangers Survey Corps](/star-rangers/lore/star-rangers-survey-corps/).
