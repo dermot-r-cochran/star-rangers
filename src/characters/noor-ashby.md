@@ -48,7 +48,7 @@ The queue is in order of arrival. No carrier's item passes another's.
 
 The post is given to nobody who has not asked for it. It may be taken by a pair or by one, as whoever takes it chooses. A term is three [seasons](/star-rangers/glossary/duty-season/), which are years. Each renewal wants her own request and a finding of the Medical Corps, [which no rank can override](/star-rangers/lore/star-rangers-command-hierarchy/#leaving-and-coming-back). It carries a passage home and back, with a relief keeper at the post meanwhile. She renewed in 2822 and in 2825, and took the passage both times. Each was about five months, much of it in hulls.
 
-The renewal sheet asks whether a second keeper is wanted. She has written *no* three times. The sheet has no line for a reason.
+The sheet for each term asks whether a second keeper is wanted. She has written *no* three times. The sheet has no line for a reason.
 
 She may also leave. Any hull that calls will take her off on her word, and the post will hold what it holds and sign for nothing until a keeper comes. That is the first rule on the sheet.
 
