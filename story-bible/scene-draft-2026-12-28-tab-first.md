@@ -10,7 +10,7 @@
 
 **Viewpoint ids are provisional.** `ruairi-reyne` has a page. `jaro-mekk` has none.
 
-**Three parts.** A is the small design that the C02 draft left owed. B is the chapter. C is the notes, with four choices that are his at the foot, each with a recommended (a).
+**Three parts.** A is the small design that the C02 draft left owed. B is the chapter. C is the notes, with five choices that are his at the foot, each with a recommended (a).
 
 ---
 
@@ -85,7 +85,7 @@ Published: *"The house of the Made Fast had its weight, three-fifths of Earth's"
 - The floor of the house holds a person down **4.8 times** as hard as the ice did: 5.92 ÷ 1.236 = 4.79.
 - **The car is pushed sideways the whole way**, because it is moving outward in something that turns: 2ω*v* = 2 × 0.3142 × 1 = 0.63 m/s². That is 0.064 of Earth's weight, and half of what the ice gave (0.63 ÷ 1.236 = 0.51). It stops when the car stops.
 
-**The weights of one morning, in order:** an eighth on the ice; the tender's own under thrust, not worked; none at the lock and in the hub; an eighth again a fifth of the way down; three-fifths at the foot.
+**The weights of one morning, in order:** an eighth on the ice; the tender's own while its jets burn, not worked; none through the coast, at the lock and in the hub; an eighth again a fifth of the way down; three-fifths at the foot.
 
 ### 6. What undocking is (chosen)
 
@@ -146,7 +146,7 @@ It did not rise or set. It was where it had been on the eighteenth, and a thumb 
 
 The pad was a hundred and fifty metres off, behind a bank of cut ice, because of what a tender throws when it leaves. He went down the track with his hood closed, in the long low step, and inside the hood there was only his own breath. It had taken him a day to learn that step, and he would have no use for it again for a year.
 
-The lift took an hour and fifty minutes, and for most of it the jets were shut and the tender was falling round the moon. At the end of it there was no weight at all. The tender seated on a lock, the lock opened, and he went through with one hand on a rail and his kit drifting behind him on its strap.
+The lift took an hour and fifty minutes. For most of it the jets were shut and the tender was falling round the moon, and he had no weight at all. The tender seated on a lock, the lock opened, and he went through with one hand on a rail and his kit drifting behind him on its strap.
 
 He read the tab first. It was six bars on indigo, at the collar of the Corps' olive. That was a Principal on the piloting track, and there was one of those on the list.
 
@@ -166,7 +166,7 @@ The sixth came out of the medic's bay behind him and asked how his knees were ta
 
 The two boards stood side by side at the end of the house, matte, read by the light of the room. The first was the pilot's.
 
-He had come to the Corps to fly. In four years and eight months he had sat at a great many boards, and every one had been fed by a profile that somebody had written. The school's boards had been in hold all their lives, though nobody there called it that. On the second board of the *Made Fast* the radiators' return was moving in its last figure, and nobody had written it.
+He had come to the Corps to fly. In four years and eight months he had sat at a great many boards, and every one had been fed by a profile that somebody had written. On the second board of the *Made Fast* the radiators' return was moving in its last figure, and nobody had written it.
 
 He stood behind the seat until the pilot said, "Sit," and then he sat.
 
@@ -182,13 +182,13 @@ Jaro Mekk had made the Cadet up out of one line of a crew list, five days before
 
 The line gave a rank, a seat and a year. A Cadet taken on in 2825 and still a Cadet had not been put forward by his school, and Mekk had taken that for slow. He had written the second board's first week on a leaf, from the easy end. He had put the twelve buoys into their cradles on the twenty-third and the twenty-fourth, from the first board, on the rigger's word and with his own hand on the arm, so that the work was done before there was a Cadet aboard to do it. On the last line of the leaf he had written the first burn. *Commander at the second board. Cadet behind.*
 
-What came through the lock had two bars on indigo, and it said the year before Mekk could have thought it. Then it read two times back, unasked, in the order given. Mekk had expected to have to ask for both.
+What came through the lock had two bars on indigo, and said the year before Mekk could have thought it. Then the Cadet read two times back, unasked, in the order given. Mekk had expected to have to ask for both.
 
 He did not change the leaf. A minute at a lock was a minute.
 
 He had changed one thing before that. The pilot's log had lived in the drawer under the first board on every voyage he had flown. Since the twenty-first it had lain on the ledge above the board, with its stylus. Nothing a watch needed was in the drawer now, and he had no cause to open it with anyone beside him.
 
-On the twenty-sixth he showed the Cadet hold, as he would have shown it to any second board: the key on the housing at the board's right side, what the board was cut off from while it was in, and the drills that crews wrote for it. The Cadet wrote it down.
+On the twenty-sixth he showed the Cadet the second board, as he would have shown it to anyone who was to sit there. He showed where the two line counts came up in an outing. He showed hold: the key on the housing at the board's right side, what the board was cut off from while it was in, and the drills that crews wrote for it. The card he kept for the thirtieth, when the tank would be nearly full and the figures would be the ones a burn would have. The Cadet wrote it all down.
 
 :::
 
@@ -230,7 +230,7 @@ He asked the commander whether he might open the housing in his own berth.
 
 Before he opened it he wrote down what he expected to find. *Bearing, dry.* He did that at every housing, and he kept the page when he was wrong.
 
-He was wrong. The bearing was sound. The fan sat on four soft feet, and the feet were pressed flat, so that the fan's shroud lay on the frame and gave its note to the wall. In Sol's berth, next to his, the same fan stood a finger's width clear, on feet that were taller and stiffer.
+He was wrong. The bearing was sound. The fan sat on four soft feet, and the feet were pressed flat, so that the fan's shroud lay on the frame and gave its note to the wall. He asked Sol whether he might open hers as well. In her berth, next to his, the same fan stood a finger's width clear, on feet that were taller and stiffer.
 
 He knew the soft ones. He had seen them for a week under every fan in the corridors of One, where a fan weighs an eighth of what it would on Earth. In the house it weighed nearly five times that.
 
@@ -330,7 +330,7 @@ Each was looked for in the published S25E00C02 and in the ruled design. **None d
 | Seven aboard, their ranks and seats | C02, the crew list; the design, section 2 |
 | The sleeve in the drawer under the first board, at the pilot's left hand, spoken of to him by nobody | C02, its last two paragraphs and `canon_facts` |
 
-**One thing in C02 that the chapter moves.** In C02 the drawer *"held the pilot's log and a stylus"*, and the sleeve was laid in on top of the log on the 20th. Here Mekk takes the log and the stylus out on the 21st and keeps them on the ledge. Nothing published is contradicted, since the published sentence is about the 20th. It is choice 5.
+**One thing in C02 that the chapter moves.** In C02 the drawer *"held the pilot's log and a stylus"*, and the sleeve was laid in on top of the log on the 20th. Here Mekk takes the log and the stylus out on the 21st and keeps them on the ledge. Nothing published is contradicted, since the published sentence is about the 20th. It is choice 4.
 
 **The mail desk** of the C02 draft is not in the published chapter, and nothing here uses it. The courier officer does not appear.
 
@@ -343,7 +343,7 @@ Each item is `origin: extension` of the ruled treatment and the ruled designs.
 3. **Jupiter from the hatches:** a thumb at arm's length covers half its width; on 18 October the Sun was low and the planet less than half lit; on the 25th the Sun was six days down and the planet nearly whole. **The phases are chosen** (part A, 7).
 4. **Mekk before the Cadet came:** he had taken a fifth-year Cadet for slow; he had put the twelve buoys into their cradles himself on 23 and 24 October, from the first board; and the last line of his leaf gave the first burn to the commander at the second board, with the Cadet behind.
 5. **The pilot's log lies on the ledge of the first board from 21 October,** and Mekk has no cause to open the drawer with anyone beside him.
-6. **On 26 October Mekk showed him hold.** The key is on the housing at the right side of the second board, through which the craft comes into the board.
+6. **On 26 October Mekk showed him the second board:** where the line counts come up, and hold. The key is on the housing at the right side of the board, through which the craft comes into the board. Mekk kept the card for the 30th, when the tank would be nearly full.
 7. **The arm drill of 27 October:** Tennant gave the words from a plan, standing behind the second board; six moves and nine metres at one centimetre a second, in an hour; every word and figure read back; nothing said to him twice. She said *"Two in the swarm"* to Mekk. Mekk then struck the leaf's last line and wrote *First burn. Cadet at the second board.*
 8. **The fan of the seventh berth.** It ran loud, and Tennant said that it had on both her voyages in this craft. He wrote *Bearing, dry* before he opened the housing, and was wrong. The fan sat on soft feet of the kind used at Callisto Station, pressed flat under the house's weight. He fitted four of the craft's own feet at 1500 on 28 October and said *found* on the morning of the 29th, after a full watch. He does not know who fitted the soft ones.
 9. **Small things about the crew.** Vesh names a note as a number (a hundred and twenty to the second). Sol asks first, and he answered her before he had found her tab. The commander's leave to open a housing was *"Yes"*, and *"Closed by the night watch."*
@@ -371,6 +371,8 @@ Besides everything marked *chosen* in part A:
 13. **The stylus that rolls.** The lean is part A's. That a stylus rolls a hand's width along the ledge is new.
 14. **The house has no window,** by sheet M's *"No window band and no glazed nose"*, which is said of the hull. Sheet I gives its houses a small one each. This chapter gives this house none.
 15. **The craft is *it*,** as in the published C02 and on sheet M.
+16. **The thrust line is used here, a chapter before the design uses it.** The design has the thrust line as the reading that passes its limit in Episode 2, at the relight, and says that any of the five lines would serve and that the choice is the drafter's. Here the same line steps and stays inside its limit, and the chapter gives it a limit of forty millimetres and a cost. Episode 2 is then bound by the forty if it keeps that line, and it is free to take another.
+17. **Mekk's leaf is not kept as a calendar.** The published C02 lists the card first, then the line counts, then the arm. Here the counts are shown on the 26th, the arm drill is on the 27th, which the bench fixed on the 20th, and Mekk keeps the card for the 30th. His reason is in his block: the tank is nearly full by then.
 
 ### The mistakes, as section 12 of the prose style asks
 
@@ -395,13 +397,13 @@ Besides everything marked *chosen* in part A:
 
 - **Ruairi** does not know of the sleeve, the drawer, the leaf, the struck line, or why the log is on the ledge. He sees the log once, when a stylus rolls against it. He does not read the manifest, and his eye does not go to the drawer. The housing he looks at is at the right side of the second board, at the far end from the drawer.
 - **Mekk** knows the cover line and nothing behind it. He does not know of two findings, six words or a bay. So he can make nothing of the look but that it was one look, and he does not.
-- **The reader** knows of the sleeve from Episode 0. Three things here touch it, all in Mekk's blocks: the log moved out of the drawer, hold shown as a part of the board, and his left hand on the drawer's face while the card is read.
+- **The reader** knows of the sleeve from Episode 0. Three things in Mekk's blocks touch it: the log moved out of the drawer, hold shown as a part of the board, and his left hand on the drawer's face while the card is read. In Ruairi's last block the log is seen once, on its ledge. The word *sleeve* is not in the chapter.
 
 **The season must not.**
 
 - *Give the third finding:* nothing is near it.
-- *Let anyone offer him the sitting, or hint at the drawer:* nobody speaks of either. Hold is taught as the published C02 has Mekk decide to teach it, *"as he would have shown it to any second board"*, and what the first board shows in hold is not asked or said.
-- *Make the school a villain:* the school is one clause, *"had not been put forward by his school"*, and one comparison of boards.
+- *Let anyone offer him the sitting, or hint at the drawer:* nobody speaks of either. Hold is taught as the published C02 has Mekk decide to teach it, *"as he would have shown it to anyone who was to sit there"*, and what the first board shows in hold is not asked or said. Ruairi's own blocks do not use the word.
+- *Make the school a villain:* the school is one clause, *"had not been put forward by his school"*, and one sentence on boards fed by a profile.
 - *Reward his mending:* the fan was his own berth's, and *"Nobody said any more about it."* Mekk strikes the line after the drill and before the fan is touched. The drill is board work.
 - *Stage a danger outside:* nobody is outside. The buoys are loaded off the page, by the arm.
 - *The galley table, and the crewmate:* Siraen Thol is one tab at a table and one name. He has no viewpoint, he says nothing, and nothing is said of bread, of the late watch, or of him and Tennant. The watch bill is not read.
@@ -441,11 +443,15 @@ Both were made by the drafter, in the drafting session, so neither is an indepen
 5. *UNSUPPORTED.* The chapter did not use the list's word. *"The Made Fast undocked at ten forty"* was added.
 6. *Viewpoint.* *"He had been told that he would not"* did not say what he had been told. It now reads *"that by now he would have stopped"*.
 7. *Clarity.* Vesh is *they*, and *"Now they found him four"* read as several people. The sentence now needs no pronoun.
-8. *Clarity.* *"It said the number"* is now *"it said the year"*. *"Each time he had waited"* now names the pilot.
+8. *Clarity.* *"It said the number"* is now *"said the year"*. *"Each time he had waited"* now names the pilot.
 9. *Style.* *"Then he sat."* stood alone as a staged beat, and is joined to its sentence. *Ready* was in Mekk's block (*"had the third line ready"*) and is gone.
 10. *Rhythm.* The first whole draft read at grade 2.9, with few long sentences. Four pairs of short sentences were joined, and it now reads at 3.1, against 3.2 for the published C02 and 3.5 for C01.
 11. *The craft's pronoun.* It was *she* in the last block and in part A, and is *it* throughout, as in the published C02.
 12. *The senses.* One clause was added on the track: *"inside the hood there was only his own breath"*.
+13. *FLAW, physics.* The lift had no weight only *"at the end of it"*. A tender falling round the moon with its jets shut has none from the moment they shut. The sentence and the list of weights in part A now say so.
+14. *FLAW, viewpoint.* Ruairi's first block said that the school's boards *"had been in hold all their lives"*, a day before Mekk shows him hold. The sentence is cut, and with it the only use of the word in his blocks.
+15. *UNSUPPORTED.* He saw the feet of the fan in Sol's berth with leave only to put a hand on her grille. He now asks her.
+16. *UNSUPPORTED.* The published C02 has the line counts and the card on Mekk's leaf. The counts are now shown on the 26th, and the card is kept for the 30th with a reason.
 
 **Left as they are, and why.**
 
@@ -455,10 +461,12 @@ Both were made by the drafter, in the drafting session, so neither is an indepen
 - *The log, when the stylus rolls against it,* in his block. He sees a log on a ledge and nothing more. The reader knows why it is there. No character points at it.
 - *"Nobody said any more about it. It had been his own berth."* It is short, and it keeps the mending from being rewarded.
 - *The card's first and third lines are not printed in full.* Printing them would have added two limits that no sheet holds.
+- *The drawer is not explained to a reader who begins here.* An episode is to read as a story by itself. Read alone, this one has a pilot who keeps his log on a ledge and rests a hand on a drawer, and it does not say why. That is left as a small thing unexplained, and to say more would be to hint at the sleeve.
+- *"What came through the lock"*, of the Cadet, in Mekk's block. Mekk had made a Cadet up, and for one sentence what arrives is not yet a person to him. An earlier draft went on calling the Cadet *it* for two sentences more, and that was cut.
 
-**Measured** with the style-critic's scanner against `src/seasons`: *does not* and *did not* at 0.6 of the corpus rate, *which is* and *which was* at 0.6 (two uses), no em-dash, no exclamation mark, no *seemed*, no *quiet*, no *eleven*, three -ly adverbs. The one sentence opening on *Not* is the card's own (*"Not above forty millimetres"*). Short sentences are 25% against the corpus's 28%. Stock phrases shared with four or more chapters: *he did not know* (40 files) is used once, in the fan block, and stays.
+**Measured** with the style-critic's scanner against `src/seasons`: *does not* and *did not* at 0.6 of the corpus rate, *which is* and *which was* at 0.6 (two uses), no em-dash, no exclamation mark, no *seemed*, no *quiet*, no *eleven*, four -ly adverbs. The one sentence opening on *Not* is the card's own (*"Not above forty millimetres"*). Short sentences are 25% against the corpus's 28%. Stock phrases shared with four or more chapters: *he did not know* (40 files) is used once, in the fan block, and stays.
 
-**Words:** 2,610 in the three scenes, counted by script with the fence lines left out. Ruairi's four blocks hold about five-eighths of it. The treatment gives no figure for a chapter, and no band for the rung was found in `edition-reader-profiles.md`, so the length follows the published C02 (2,523).
+**Words:** 2,645 in the three scenes, counted by script with the fence lines left out. Ruairi's three blocks hold about three-fifths of it. The treatment gives no figure for a chapter, and no band for the rung was found in `edition-reader-profiles.md`, so the length follows the published C02 (2,523).
 
 ### Not checked, or unsure
 
