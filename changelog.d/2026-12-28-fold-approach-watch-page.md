@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for the fold-approach watch at Eden** (`src/lore/eden-fold-approach-watch.md`, 2026-12-28, Fable; `origin: extension` of his direction of 15 December). Twenty-three chapters of Seasons 4, 9 and 10 are set in the compartment or at its door, and it had no page. The page gathers the hatch, the room, the six instruments, the log and who stands the shift, adds no canon, and marks what the record does not hold. It keeps the seasons' turns off the page. The two offices' pages and Eden's page link to it; no sentence of theirs is reworded. Sources and the seams found are in `story-bible/intake-2026-12-28-fold-approach-watch.md`; one unruled entry is in `open-questions.md`.
