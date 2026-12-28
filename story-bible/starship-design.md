@@ -1736,6 +1736,7 @@ is canon until a chapter carries it, and no picture is made from it.
   across and 26 m long; the radiators, either side of the plant; the
   drive. About 300 m in all. Dull, unmarked, and patched where it has
   been repaired. No window band and no glazed nose.
+- **At Callisto** (*chosen*; `origin: accepted` 28 December 2026 with S25E01C01, *Tab First*; working in `scene-draft-2026-12-28-tab-first.md`, part A). The craft cannot come down: 2,596 t would weigh 3,208 kN on the ice against 96 kN of thrust. It lies made fast by the spine, at the tank, to the station's **mooring**, an unturning and uncrewed frame in a round orbit 100 km up (1.691 km/s; one turn in 155 minutes; over the station every 156). The rotor is not stopped there. The crew come up in the station's **tender**, which seats on the lock aft of the rotor's plane, and go through the hub and down **the way** in the house arm by car: 60 m in a minute, an eighth of Earth's weight at 12.5 m, three-fifths at the foot, and a sideways push of 0.064 of Earth's weight while the car moves. Undocking is the mooring letting go; the craft stands off on the jets before the first card is read. Under the first burn the house leans aft six millimetres in a metre.
 - **A lit row and a shaded row** (*chosen*). On station the craft is
   held with its radiators edge-on to the Sun, so one row of cradles is
   in sunlight and the other in the hull's shadow all day. Sunlight is a
