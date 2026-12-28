@@ -243,6 +243,22 @@ reading*.
 
 ---
 
+## S25E03C01, *Six Hours* — `scene-draft-2026-12-28-six-hours.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the four published chapters; HELD for his reading; five choices OPEN
+
+**HELD, not ruled.** He asked on 28 December 2026, verbatim (`origin: his`): *"Draft Episode 3"*. The file is the draft, and he reads it before anything is published. Everything it adds is `origin: extension`, chosen and not ruled. Nothing under `src/` or `lib/` was written, and `starship-design.md` was not edited. The treatment gives Episode 3 one chapter, and this is it.
+
+**What it holds.** Part A is a small design of the first setting on station: what stands in a cradle and what moves it, why the plan gives the draw line eighty newtons, why a warm waist ring in cold guides took nearly four hours where the plan allowed two, how a buoy half out of its cradle is made fast, what the Cadet's ten minutes were worth, and the forty minutes of the next outing. Part B is the chapter, three scenes of 2,782 words with viewpoints for Brígh Tennant and Ruairi Reyne, on 18 and 19 February 2830. Part C is the notes.
+
+**The five choices, each with a recommended (a):**
+
+1. **Why six hours was not enough.** (a) A warm waist ring in cold guides, drawn at no more than eighty newtons; (b) the same afternoon with no account beyond *"Stiff one"*; (c) nothing stiff, and the hours go on reading in and reading back.
+2. **What his ten minutes were worth.** (a) Right about the arm, short for the job, unknowable for the day, and said to nobody; (b) plainly wrong; (c) plainly right.
+3. **How much of the galley is on the page.** (a) As drafted: Thol named, at the dough, asking nothing, with four sentences about the house and the dough; (b) the same with no speech; (c) the row's words only, and Thol not named.
+4. **The plan's last line.** (a) Printed and read aloud at the lock: *At six hours, make fast as it stands, and come in*; (b) known and not printed; (c) words of his.
+5. **Whether it stands as S25E03C01.** (a) As drafted, once Opus has recomputed part A; (b) it waits for Episode 4; (c) redrafted to his direction.
+
+**Flagged in the file:** the cause of the slow afternoon is chosen, with its sizes assumed and its pace fitted; the second board is given a third figure, the pull at the arm; Siraen Thol is named on a page as the crewmate of the late watch for the first time; the plan's last line is printed; a setting half that runs over may add an outing to the forty-eight. **Not run:** Opus's check of the figures, the counter-critic, a panel read, and the site build.
+
 ## S25E02C01, *Read Aloud* — `scene-draft-2026-12-28-read-aloud.md`, 28 December 2026 — DRAFTED by Fable on the rulings of 27 December and the three published chapters; PUBLISHED 28 December 2026 as S25E02C01, *"All as recommended"*, (a) on all five choices
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown the whole chapter in chat, with each choice, its options and the cost of (a), and answered, verbatim, *"All as recommended"*: (a) on all five choices, and the chapter published unchanged. The paragraphs below are as first written.

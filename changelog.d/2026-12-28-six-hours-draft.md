@@ -1,0 +1,3 @@
+### Added
+
+- **A held draft of S25E03C01, *Six Hours*** (`story-bible/scene-draft-2026-12-28-six-hours.md`, `story-bible/open-questions.md`, 2026-12-28, Fable). Drafted at Dermot's *"Draft Episode 3"* on the rulings of 27 December 2026 (`origin: accepted`) and the four published chapters of Season 25; he reads it before anything is published. It holds a small design of the first setting on station, with the cradle, the two lines and the six hours, and three scenes of 2,782 words with viewpoints for Brígh Tennant and Ruairi Reyne, on 18 and 19 February 2830 UCSD. Five choices are his, each with a recommended (a). Everything it adds is `origin: extension`, and Opus has not yet checked its figures. Story bible only.
