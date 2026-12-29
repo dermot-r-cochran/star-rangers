@@ -169,7 +169,11 @@ Not taken: (B), a secret route found before 2609, which would end 2712 as the fi
 - **Item 59.** The reissue line lost *who had not been in a room together in years*, since the two still play together.
 - **Item 68.** The four pages hold only what the entries state. No pronoun is given for any of the four, because no entry gives one.
 
-**Waiting.** Items 69 to 76 and 78 are notes on Journal essays, in his own voice. They are shown to him before they go in.
+**The Journal notes, added after he saw them.** `origin: accepted`. Items 69 to 76 and 78 are dated notes on eleven essays, in his own voice. The wording was put to him in full, and the alternative was to change it or leave the essays without. His answer:
+
+> yes, add all eleven Journal notes as worded
+
+The essays keep their words. Two notes (*Who Thought of It*, *Where the Record Lives*) go further than item 75: both essays say his photographs are never generated, and the photography site has allowed generated fill at the edges and in the background of some since 21 November 2026.
 
 ### Coverage
 

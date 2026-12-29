@@ -9,7 +9,7 @@ image_alt: "A feral pigeon standing on a black serving tray on a round wooden ta
 image_caption: "Table for One, Malmö, Sweden, 2026"
 ---
 
-*Note, 25 December 2026: Drithane was retired as the title on 4 August 2026, because search engines kept correcting it to the name of a fungicide. The work is now titled Fian Ilchruinne.*
+*Note, 25 December 2026: Drithane was retired as the title on 4 August 2026, because search engines kept correcting it to the name of a fungicide. The work is now titled Fian Ilchruinne. Added 29 December 2026: Drithane is now a planet in the story, and Season 2 names it.*
 
 I found out that this site had the wrong name because two copies of a page disagreed with each other and I opened the older one.
 
