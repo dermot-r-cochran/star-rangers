@@ -1,5 +1,7 @@
 # Intake: the Barsuni, a people of the Fifth Millennium whose magic is empirical (22 December 2026)
 
+**RULED 29 December 2026**, his *"All as recommended"* (`origin: accepted`): on whether science is an archetype, (a): the asking is, if anything is, and science is one discipline built on it. The words are in `open-questions.md`.
+
 **Status.** The people and their place in the count are RECORDED (22 December 2026, *"Yes, record it"*, `origin: accepted`). Their name is *the Barsuni* (the same day, `origin: his`). Everything under *Proposed* is Opus's suggestion, `origin: recommendation`, and is not ruled. Story bible only: no page under `src/` changes, and no first-cycle page learns of them. Indexed in `open-questions.md`.
 
 ## His words (`origin: his`)
