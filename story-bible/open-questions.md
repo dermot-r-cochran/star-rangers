@@ -276,6 +276,32 @@ the 21 December triage left.
 
 ---
 
+## Compact Administration: the Governor's office, the pictures, and the sheet's words — `intake-2026-12-29-compact-administration.md`, 29 December 2026 — RAISED by Fable while gathering the lore page; NOT RULED; nothing waits on it
+
+**Not a block.** The page *Compact Administration* (`src/lore/compact-administration.md`) is published. It follows his ruling of 24 December 2026 that the Compact's own offices stand on none of the five habitats, and marks absent where they do stand. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other fifteen seams, and everything chosen, are in the intake.
+
+**1. Whether the Governor's office is inside the Administration.** S04E06C01 is headed *"Compact Administration; Office of the Governor of Orbital Space Habitats"*, with the semicolon that the headings put between two places. No chapter says that her office is inside the Administration or outside it. The image prompt for `s04e06c01.jpg` already has it inside. The page says that it is there.
+
+- (a) **Recommended: it is an office of the Administration**, as the page has it.
+- (b) Say only that the record heads the two side by side, and take her office out of the list of the Administration's offices.
+- (c) He says where her office is, and the page follows.
+
+**2. The pictures and their notes, against the 24 December ruling.** `images.md`, under `s04e01c02.jpg`, still says that *"the record does not say which habitat houses the Compact Administration"*, and two prompts have the place *"aboard a large rotating space habitat"*. The filed frames of the task force's rail and of Calloway's office show a terraced habitat interior. The ruling has the offices on none of the five and does not say where they are. Each frame is marked *Guessed*.
+
+- (a) **Recommended: leave the frames**, and bring the note and the two prompt lines to the ruling's words when `images.md` is next edited, which is Opus's.
+- (b) He says where the offices stand, and the frames are judged against that.
+- (c) Re-make the frames with no habitat interior in them.
+
+**3. The words on the quarter's sheet.** S04E02C01: every line resolves to one of four words, *charged*, *corrected*, *closed*, *carried*. S17E07C01: the Commander has three that he uses against a line on the quarter's sheet, *carried*, *closed* and *referred*, and he writes the third. The page gives the four, as the Chief Commissioner's office's, and does not give *referred*.
+
+- (a) **Recommended: leave both chapters.** The four are the Chief Commissioner's dispositions, and *referred* is the task force's own word against its own line.
+- (b) Add *referred* to the page as the task force's word.
+- (c) Rule that the sheet has had a fifth word since 2830.
+
+**Also owed, and not a ruling:** the offer of a skill for gathering a lore page with its intake, under the rule of three (the intake's *Owed*). Nothing was built.
+
+---
+
 ## The Tideward Sisterhood: three places where published pages disagree, and one reading — `intake-2026-12-29-tideward-sisterhood.md`, 29 December 2026 — RAISED by Fable while gathering the lore page; NOT RULED; nothing waits on it
 
 **Not a block.** The page *The Tideward Sisterhood* (`src/lore/tideward-sisterhood.md`) is published, and it states neither side of any of these. Each was found in pages published before it and was left as found. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other eleven seams, and everything chosen, are in the intake.

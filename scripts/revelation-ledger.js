@@ -101,6 +101,7 @@ const NOT_NAMED_ACCEPTED = {
   "lore/gudrid.md": "S19E01C01 names the hull three times in its prose, each time in italics as a ship's name (*Gudrid*), and the check passes over a one-word name that follows an asterisk, as it does one that opens a sentence.",
   "lore/survey-corps-standards-office.md": "S01E00C05 (Survives Correction) sets its second scene on the Office's calibration floor and establishes it; its prose says only *the Standards Office*, and the full name is in its location line (story-bible/intake-2026-12-27-survey-standards-office.md, Chosen, not ruled).",
   "lore/tideward-sisterhood.md": "S13E02C01 (The Same Hand) is set in the order's scriptorium and establishes it; its prose says only *the Sisterhood* and *the Abbey*, and the full name is in its location line and its viewpoint labels (story-bible/intake-2026-12-29-tideward-sisterhood.md, Chosen, not ruled).",
+  "lore/compact-administration.md": "S04E00C01 (What It Did Not Say) sets its second scene at Compact Administration and is the first chapter headed with that name; its prose never says the name, which is in its location line, and the first chapter whose prose says it is S10E07C01 (story-bible/intake-2026-12-29-compact-administration.md, Chosen, not ruled).",
 };
 
 const ROOT = path.join(__dirname, "..");
