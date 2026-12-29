@@ -4858,8 +4858,8 @@ Designed cards, not generations: drawn by `scripts/make-emblem-card.ps1` from ea
 
 ```powershell
 .\scripts\make-emblem-card.ps1 -Page src\glossary\ashwardens.md -Device rings -Tint '#18221C' -Accent '#A8C8B0' -Epithet 'Known by its interventions'
-.\scripts\make-emblem-card.ps1 -Page src\glossary\avatar.md -Device figure -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'An incarnation of a timeless stratum'
-.\scripts\make-emblem-card.ps1 -Page src\glossary\caomhari.md -Device figure -Tint '#1E1A2A' -Accent '#C2A9C8' -Epithet 'Class II, and not predatory'
+.\scripts\make-emblem-card.ps1 -Page src\glossary\avatar.md -Device figure -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'A Celestial, or a stratum above, as a person'
+.\scripts\make-emblem-card.ps1 -Page src\glossary\caomhari.md -Device figure -Tint '#1E1A2A' -Accent '#C2A9C8' -Epithet 'Founded neighbours'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\celestials.md -Device chevron -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'Operational enforcement tier'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\champions-heroes.md -Device figure -Tint '#1A1830' -Accent '#B4AEDA' -Epithet 'The lowest named tier of the Cascade'
 .\scripts\make-emblem-card.ps1 -Page src\glossary\commissioned-standing.md -Device shield -Tint '#16202A' -Accent '#A9C4C9' -Epithet 'Not personal property, not saleable, not scrappable'

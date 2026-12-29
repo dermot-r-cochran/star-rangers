@@ -8,7 +8,7 @@ role: Detective, Eden Space Habitat detective bureau
 status: Active
 aliases: []
 tags: [human, eden, detective, orbital-habitats-compact, undercover-pets.com]
-description: "One of the three junior detectives on Eden's bureau roster, and keeper of Knopka. Her first case of her own was eleven days of missing flour, which she closed with a one-page report, no charges, and a rabbit."
+description: "One of the three junior detectives on Eden's bureau roster, and keeper of Knopka. Her first case of her own was an eleven-day-old report of missing flour, which she closed with a one-page report, no charges, and a rabbit."
 image: "marisol-achebe.jpg"
 image_alt: "A young Black woman with locs tied back, in a plain blue-grey band-collared work jacket with a small white tab bearing one black stroke at the collar, sits on cloth sacks of flour in a pale, seamless stores room with rounded shelving, crocks and baskets of vegetables, hands clasped, looking to her left. A brown rabbit sits up on the floor beside her, facing the blank wall where a patch of warm light falls."
 ---

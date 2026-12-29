@@ -208,7 +208,7 @@ Sentient minds, organic or artificial, are not purely physical. They interact wi
 ### The Record
 - Higher dimensions are real, inhabited, and causally active at every scale.
 - The full [Cosmic Cascade](/star-rangers/lore/cosmic-cascade/) spans from non-anthropomorphic origin tiers down to material-layer Champions:
-  - **Origin tiers** (Hyperomnium, Kieme, Conseleme): establish existence boundary conditions without agency, dialogue, or selective intervention.
+  - **Origin tiers** (Hyperomnium, Kieme, Conseleme): establish existence boundary conditions without dialogue or selective intervention.
   - **Design tiers** (Metawrights, Formwrights, [Archewrights](/star-rangers/lore/archewright/)): define possible forms and maintain archetypal integrity.
   - **Worldwrights**: author primary universes and their Concordant Zones.
   - **Telearchs**: govern cross-Concordant continuity from a higher-dimensional supervisory tier.

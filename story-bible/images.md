@@ -13628,8 +13628,8 @@ Notes on the borrowed set: *The Told* takes `s11e01c03.jpg`, five of the people 
 **New emblem cards** (`scripts/make-emblem-card.ps1`, `-Finish` not applicable: drawn, not imported). The device is from the geometric vocabulary; the epithet line on each is a phrase taken verbatim from the entry (checked by script against the entry's text), so no card states a fact the entry does not. Palettes by category: Cosmology and Cosmic Cascade the violet-navy of the cosmology cards (`#1A1830`/`#B4AEDA`); Physics and Misconception blue-black; Society, Records and Institutions slate; Noögenics blue-violet; Technology green-black; Entities and Species violet-black; Culture and Practices warm brown-black. The commands are in `image-prompts.md` under 17 November 2026.
 
 - `ashwardens` → `glossary/ashwardens.jpg`, rings, *Known by its interventions*
-- `avatar` → `glossary/avatar.jpg`, figure, *An incarnation of a timeless stratum*
-- `caomhari` → `glossary/caomhari.jpg`, figure, *Class II, and not predatory*
+- `avatar` → `glossary/avatar.jpg`, figure, *A Celestial, or a stratum above, as a person*
+- `caomhari` → `glossary/caomhari.jpg`, figure, *Founded neighbours*
 - `celestials` → `glossary/celestials.jpg`, chevron, *Operational enforcement tier*
 - `champions-heroes` → `glossary/champions-heroes.jpg`, figure, *The lowest named tier of the Cascade*
 - `commissioned-standing` → `glossary/commissioned-standing.jpg`, shield, *Not personal property, not saleable, not scrappable*

@@ -120,7 +120,6 @@ Its constraint layers suppress phase divergence and minimize branch proliferatio
 High-CEI Worldwright systems tend to produce:
 
 - anomaly clusters,
-- overlap-derived hostile emergents (“monsters”),
 - high volumes of seed-capable minds.
 
 Low-CEI Worldwright systems tend to produce:

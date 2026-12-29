@@ -54,7 +54,7 @@ It is **unverifiable**, and the desk means the word exactly. No cross-membrane g
 
 ## What Is Not on the List, and Why
 
-The Dock Seven event of 2831 UCSD is the most famous thing to have taken a figure's shape at this station, and it is not on this list. The [material account](/star-rangers/codex/dock-seven-material-account/) is clear that the figures registered on the non-certified arrays as structured discharge along a strain gradient — bright, directional, persisting on the order of minutes. A discharge is a thing on this side. A shadow registers on nothing but the gravimeter. Whatever Dock Seven was, and that file is somebody else's to keep open, it was not this, and the desk will not let the two be confused because both were seen as figures. The eye is not the rule. The instrument is.
+The Dock Seven event of 2831 UCSD is the most famous thing to have taken a figure's shape at this station, and it is not on this list. The [material account](/star-rangers/codex/dock-seven-material-account/) is clear that the figures the gallery crews reported were structured discharge along a strain gradient — bright, directional, persisting on the order of minutes. A discharge is a thing on this side. A shadow registers on nothing but the gravimeter. Whatever Dock Seven was, and that file is somebody else's to keep open, it was not this, and the desk will not let the two be confused because both were seen as figures. The eye is not the rule. The instrument is.
 
 Nor is there a sealed entry. The Archivist's list has one; this desk's has none, so far as this desk knows, which is what sealed means.
 

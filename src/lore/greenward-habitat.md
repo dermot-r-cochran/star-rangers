@@ -39,7 +39,7 @@ The stated reasoning, from the Ranger side and preserved in the compact file: tw
 
 ## The Watch
 
-Greenward keeps one duty nobody wrote into the instrument. Verdance's confederation is loose, its four civilisations are on one world, and the ring can see all of it at once — which means that from the day it opened, Greenward has been the only place from which certain planet-wide changes are visible as they happen rather than as they are reported.
+Greenward keeps one duty nobody wrote into the instrument. Verdance's confederation is loose, its four civilisations are on one world, and the ring can see all of it in the course of an orbit — which means that from the day it opened, Greenward has been the only place from which certain planet-wide changes are visible as they happen rather than as they are reported.
 
 It does not report them. The instrument gives it no standing to, the Rangers have no jurisdiction that would survive the attempt, and the confederation has never asked. What Greenward does is keep the record, date it, and hold it against the day somebody with standing does ask. Whether that is restraint or an evasion of responsibility is an argument the ring has had with itself for twenty years, and it is not settled there either.
 

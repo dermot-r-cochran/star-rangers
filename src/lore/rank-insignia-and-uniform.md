@@ -104,7 +104,7 @@ Two consequences follow and are worth stating because they look like omissions:
 
 Each figure is derived from what the corps does rather than chosen for looks, and the derivations are recorded because an unrecorded one drifts into decoration within a generation.
 
-- **Survey** — a **triangle, point up, open along the base.** Three strokes for the corps that goes, looks and records, and the base left open because a survey is never finished. The simplest figure in the set, which suits the largest and oldest corps.
+- **Survey** — a **triangle, point up, its base broken in the middle.** Three sides for the corps that goes, looks and records, and the base left open because a survey is never finished. The simplest figure in the set, which suits the largest and oldest corps.
 - **[Safety](/star-rangers/lore/star-rangers-safety-corps/)** — a **closed square.** A standard is four-square and the same on every side, and the figure closes because certification completes: a thing is certified or it is not.
 - **[Navigation](/star-rangers/lore/star-rangers-navigation-corps/)** — **the same square with one side missing.** The pair is the point. Navigation certifies exactly as Safety does, and **its certificate expires where the hull's does not**, because a corridor drifts away from the survey that cleared it. Two badges, one gap, and the distinction those two entries spend paragraphs on is legible across a dock.
 - **[Frontier](/star-rangers/lore/star-rangers-frontier-corps/)** — a **triangle inverted, point down.** The only device in the set that points at its own ending, for the only corps whose mandate is built to terminate. Rangers of other corps have been known to find it morbid. The Frontier Corps does not.

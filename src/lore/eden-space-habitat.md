@@ -17,7 +17,7 @@ image_alt: "Designed cover for Eden Space Habitat: a blue orbital ring/station e
 
 Eden was built to be forgettable: a civilian habitat set where supply lines were steady and traffic was thin. Then its instruments began to disagree with the sky.
 
-Eden Space Habitat was commissioned in 2671 UCSD as a civilian deep-range research and habitation platform, meant for long-duration study of the adjacent [boundary zone](/star-rangers/lore/boundary-zones/). It holds station in the Earth–Sun L2 region, about 1.5 million kilometres beyond Earth, on the side facing away from the Sun. By every model available to the MSC survey office, its location was ordinary.
+Eden Space Habitat was commissioned in 2671 UCSD as a civilian deep-range research and habitation platform, meant for long-duration deep-range study. It holds station in the Earth–Sun L2 region, about 1.5 million kilometres beyond Earth, on the side facing away from the Sun. By every model available to the MSC survey office, its location was ordinary.
 
 It was not ordinary.
 

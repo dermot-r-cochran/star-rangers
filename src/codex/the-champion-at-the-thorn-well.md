@@ -83,13 +83,13 @@ The house has moved as houses do, and set itself down beside water each time, an
 
 *In the keeper's hand, at the foot of the leaf, in the order the house reads them.*
 
-*This telling says* slave. *The* Life *says* daughter of no house the record troubles itself to name. *Nothing in the* Life *forbids the first. Nothing in it asserts it. The historians say bondage of that kind was dying in her century, which fits a girl sold at the edge of a custom rather than in the middle of one, and settles nothing.*
+*This telling says* bondmaid. *The* Life *says* daughter of no house the record troubles itself to name. *Nothing in the* Life *forbids the first. Nothing in it asserts it. The historians say bondage of that kind was dying in her century, which fits a girl sold at the edge of a custom rather than in the middle of one, and settles nothing.*
 
 *This telling says* chosen, *and gives the house's word for it. The surveyors' record says that what visited the well has never been placed in the Cascade, and this house does not place it either. Our word is* chosen. *The Rangers' word is* unsettled. *Both are kept, and neither is argued with. A house that could only stand if the surveyors were wrong is not a house we keep.*
 
 *This telling says* the Fellowship, *and says the house at Cill Aoife was ours. Whether it was, or whether we have made it ours by loving her for fourteen hundred years, the book cannot tell from the inside, and I cannot tell from here. The comparative archive files this leaf among the Arilon comparanda, which is where it files every house that is certain it was the only one visited. The shape recurs. The shape is not a verdict.*
 
-*This telling names nobody but her. The one who kept the book has no name in it. Daire's name is in the* Life *and not here, where he is only* the scribe. *The house has not supplied what the book withheld, and will not.*
+*The one who kept the book has no name in this telling. The house has not supplied what the book withheld, and will not.*
 
 *Read on the eve. Do not cite.*
 

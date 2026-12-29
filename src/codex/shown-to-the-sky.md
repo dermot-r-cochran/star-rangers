@@ -100,7 +100,7 @@ What we call ourselves in warmth. Not glossed, and not because it is kept from y
 
 Who speaks for Sardain. I do not. Nobody has told me who does, and I have not asked, because asking costs.
 
-Who lit the first fire underground, who built the first wall, who kept the watch that saw you. Not kept, or kept in a province that is not mine, and not mine to spend.
+Who banked the first floor underground, who built the first wall, who kept the watch that saw you. Not kept, or kept in a province that is not mine, and not mine to spend.
 
 ### Go in
 

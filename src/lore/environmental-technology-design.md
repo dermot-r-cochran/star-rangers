@@ -37,7 +37,7 @@ This is not concealment. Every one of these systems will identify itself plainly
 
 ## Displays and Light
 
-**Banks of screens — refused as an anachronism.** The rectangular glowing panel, in ranks along a wall or arrayed around an operator's head, is the twentieth century's idea of what a control room looks like, and this record is eleven hundred years past it. **Displays here have moved well beyond the VDU.** There are no monitor arrays, no bezels, no wall of flickering readouts, and no operator lit blue from below by the screen they are staring into.
+**Banks of screens — refused as an anachronism.** The rectangular glowing panel, in ranks along a wall or arrayed around an operator's head, is the twentieth century's idea of what a control room looks like, and this record is some six hundred years past it. **Displays here have moved well beyond the VDU.** There are no monitor arrays, no bezels, no wall of flickering readouts, and no operator lit blue from below by the screen they are staring into.
 
 **Holograms are refused with them**, on two grounds that happen to agree. The first is physical: an image standing in mid-air has to be light scattered from something, and air is not something. Every account of one quietly assumes a medium that is never specified: a haze that is always exactly dense enough to catch a picture and never dense enough to be breathed, lit from no direction, casting nothing. The second is that **nothing here needs one.** A projected figure does no work a still sheet cannot do better, and it costs the room its quiet. So there are no projected figures, no volumetric charts turning above a table, no blue schematics hanging in a room, and no message delivered by a flickering knee-high person.
 
@@ -75,7 +75,7 @@ That last resemblance is not confined to a desk. It is the reason whole worlds i
 
 What people actually like, given a free choice, turns out to be much what they always liked. So the [Kingdom of the Five Islands](/star-rangers/lore/planets/kingdom-of-the-five-islands/) keeps a court and a written archive; [Tír na nÓg](/star-rangers/lore/planets/tir-na-nog/) is farmland; a hermitage on some quiet world is a hive-yard and a handful of stone cells; a [Fellowship of Light](/star-rangers/lore/fellowship-of-light/) chapter house is a stone building on a green hill with a track running past it. None of these places is backward, poor, or cut off. They are advanced settlements that had no reason to look like anything else.
 
-**The correct reading of a thatched roof here is not "pre-industrial."** It is that thatch works, the material is local, and nothing about the last eleven centuries made it stop working. The technology is in the roof's certification, the settlement's medicine, the fold route that brought its people, and the slim matte book on the table inside. None of these changes the silhouette against the sky.
+**The correct reading of a thatched roof here is not "pre-industrial."** It is that thatch works, the material is local, and nothing about the last six centuries made it stop working. The technology is in the roof's certification, the settlement's medicine, the fold route that brought its people, and the slim matte book on the table inside. None of these changes the silhouette against the sky.
 
 This cuts the other way too, and the record is careful about it: a place that *does* look industrial looks that way for a reason (a boundary post, a dock, a working station), and the reason is always function, never era.
 

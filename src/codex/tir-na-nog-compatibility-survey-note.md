@@ -24,7 +24,7 @@ Six theories currently circulate for why Tír na nÓg is the only surveyed world
 
 **2. Undetected precursor engineering.** A civilisation with no other confirmed trace in the system deliberately seeded or adjusted the biosphere before the founding cooperative's arrival. No physical evidence has ever been recovered — no structure, no artifact, no residue any survey instrument has flagged. Absence of evidence is not evidence of absence, but this office notes plainly that "no evidence after four generations of continuous habitation and repeated survey passes" is a weaker position than its proponents usually present it as.
 
-**3. An undetected Concordant-level mechanism.** Some structural feature of Concordant law biases convergence toward Earth-compatible chemistry at this specific site, for reasons not yet modelled. This is, functionally, an admission that current physics cannot explain the result — which this office regards as the most honest of the four theories precisely because it makes no claim beyond what's actually known.
+**3. An undetected Concordant-level mechanism.** Some structural feature of Concordant law biases convergence toward Earth-compatible chemistry at this specific site, for reasons not yet modelled. This is, functionally, an admission that current physics cannot explain the result — which this office regards as the most honest of the six theories precisely because it makes no claim beyond what's actually known.
 
 **4. Levrilic influence or divine providence.** By a wide margin, the most popular opinion among the Union's own public, and the position this office is asked to rule out most often by visiting delegations who assume it already has been. It has not.
 

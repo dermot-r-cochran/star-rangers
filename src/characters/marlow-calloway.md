@@ -8,7 +8,7 @@ status: Active
 aliases:
   - "Calloway (Slipwave performing credit)"
 tags: [human, star-rangers, officer, musician-specialization, music-corps, slipwave, eden, anthem, music, culture, author]
-description: "Slipwave's strings player, who enlisted after Tissadelle Shepherd did, holds Officer rank with the musician specialization, recorded Protectors of the Fold with Perrin Ashgrove decades after the anthem, and still plays a set with both of them when postings overlap."
+description: "Slipwave's strings player, who enlisted after Tissadelle Shepherd did, holds Officer rank with the musician specialization, recorded Protectors of the Fold with Perrin Ashgrove years after the anthem, and still plays a set with him when postings overlap."
 known_codex: [protectors-of-the-fold]
 image: "marlow-calloway.jpg"
 image_alt: "Marlow Calloway, a tall lean man with dark brown skin and cropped black hair, in a dark plum-grey uniform, seated on a stool in a wood-panelled common room aboard a habitat ring, playing a pale shallow-bodied fretted string instrument with his eyes on the strings; a hand drum stands at the edge of the frame."
@@ -21,8 +21,8 @@ He and Ashgrove enlisted not long after Shepherd did, on their own account. Neit
 ## Known History
 
 - Slipwave's two clean recordings from its own era, the [Star Rangers Anthem](/star-rangers/codex/star-rangers-anthem/) and [Ballad of the Stars](/star-rangers/codex/ballad-of-the-stars/), are credited to the band with Shepherd on vocals. The two videocasts, [Odonata: Raise Your Banners](/star-rangers/codex/odonata-raise-your-banners/) and [Borrow the Angle](/star-rangers/codex/borrow-the-angle/), state no lineup.
-- Decades after the anthem sessions, he and Ashgrove recorded [Protectors of the Fold](/star-rangers/codex/protectors-of-the-fold/) without Shepherd: declarative where the original was reluctant, mixing-booth-polished, cut by a training officer under a Survey Corps orientation reel. It has no charter status. The Archive files it next to the first anthem, not above it.
-- When postings overlap, the three still play a set, unpolished and off the record. Shepherd has not played with them in years, and Calloway and Ashgrove no longer ask.
+- Years after the anthem sessions, he and Ashgrove recorded [Protectors of the Fold](/star-rangers/codex/protectors-of-the-fold/) without Shepherd: declarative where the original was reluctant, mixing-booth-polished, cut by a training officer under a Survey Corps orientation reel. It has no charter status. The Archive files it next to the first anthem, not above it.
+- When postings overlap, the two still play a set, unpolished and off the record. Shepherd has not played with them in years, and Calloway and Ashgrove no longer ask.
 
 ## Character Notes
 

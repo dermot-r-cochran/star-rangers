@@ -8,7 +8,7 @@ status: Historical
 aliases:
   - "The Honest Man of the Directorate"
 tags: [imperium, belt, bureaucracy, human, history, reform-movement]
-description: "An Imperium settlement-compliance officer three grades below anyone who could have stopped him, whose flatly accurate reports on Belt habitat conditions survived nineteen years of a system built to prevent exactly that."
+description: "An Imperium settlement-compliance officer two grades below anyone who could have stopped him, whose flatly accurate reports on Belt habitat conditions survived nineteen years of a system built to prevent exactly that."
 image: "osric-fenholt.jpg"
 image_alt: "Osric Fenholt, a plain grey-haired man in a dark grey high-collared uniform with one small plain tab at the collar, writing figures into a bound report at a pale desk in a small composite-walled habitat office, stacked folios beside him and the curve of the ring through a viewport behind."
 ---
