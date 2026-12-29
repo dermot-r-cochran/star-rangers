@@ -24,6 +24,16 @@ Mars was never fully terraformed. The technology to finish the job matured on Ea
 
 The result is a planet in two registers at once. Beneath sealed, radiation-hardened domes, the oldest districts run dense and heavily infrastructural: visible conduits, audible recyclers, centuries of retrofit layered onto retrofit. It is the same design register documented generally under [Environmental Technology Design](/star-rangers/lore/environmental-technology-design/) for remote and hostile-world stations, worn in by four hundred years of continuous habitation rather than built fresh. Outside the domes, thin-atmosphere open country stretches between settlements. It is survivable in a pressure suit for a working shift and lethal without one. It is host to a modest permanent population of surface engineers, terrain researchers, and the scattered pressure-hermitages of the [Monasteries of Mars](/star-rangers/lore/monasteries-of-mars/), whose residents chose that thinness deliberately over the reach of dome authority.
 
+## No North
+
+Mars has no magnetic north. It had a field of its own once, made by the stirring of its molten core, and the stirring stopped about four billion years before anyone came. The core did not have to freeze for that. Most of it is molten still.
+
+What is left of the field is in the rocks. The old ground of the south kept the print of it as it cooled, and a compass carried across that country turns to one patch and then to the next. Surface engineers steer by the sun, the stars and the shape of the land.
+
+Visitors like to say that the lost field cost Mars its air. That is part of it at most. Mars is small, and a small world holds its air badly. Venus has no such field either, and its air is thicker than Earth's. It is the thin air, far more than the missing field, that lets the radiation down to the ground and keeps the domes hardened.
+
+The missing field gives one thing back. On Earth the aurora gathers round the poles. On Mars, after a great solar storm, the whole night sky can glow a faint green from one horizon to the other. A storm is no time to be outside, so the people of the open country watch it from under cover, through a small window. Some of them give it as one of their reasons for staying.
+
 ## The Command Throughline
 
 [Solar Command](/star-rangers/lore/solar-command/) is the interplanetary government's operational and military nerve center, under whatever name the government of the day has used. It has been physically headquartered on Mars since the Navigation and Trade Accords of 2137 CE (2337 UCSD). Every subsequent government inherited both the building and the assumption that it belonged there.
