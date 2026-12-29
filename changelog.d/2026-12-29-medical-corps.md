@@ -1,0 +1,3 @@
+### Added
+
+- **The Star Rangers Medical Corps, a lore page** (`src/lore/star-rangers-medical-corps.md`, `story-bible/intake-2026-12-29-medical-corps.md`, 2026-12-29, Fable). The story leans on this corps and it had no page. The page gathers what the chapters and pages say: the finding no rank can overrule, the service ages set per people, what the Corps reads of a Ranger's own record, its column on the Deadwater relief list, and the one medic the record names. It says which chapters name the Corps and which show medical work without naming it. It is `origin: extension` of the direction of 15 December. It links the teleportation and PTASD pages, repeats neither, and marks the rest absent. Six seams are listed, none mended. No picture yet.
