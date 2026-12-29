@@ -29,7 +29,7 @@ He was younger than Adaeze Okafor expected. He had read the file: six names, one
 
 He had spent his whole service believing that competence, properly credentialed and properly supervised, was the load-bearing wall of any institution worth trusting with other people's safety. He still believed it on Signing Day. What he no longer believed was that competence was sufficient by itself, and the difference is the charter.
 
-He shares a surname with Governor [Petra Voss](/star-rangers/characters/petra-voss/) of Eden a century later. Whether the Governor descends from the Commodore, and whether her given name honours the Delegate, no record that has surfaced settles; her page claims neither and declines to claim their absence, and this page keeps the same silence. Kessler Anchorage appears nowhere else in the record. He is placed nowhere after 2723 UCSD.
+He shares a surname with [Petra Voss](/star-rangers/characters/petra-voss/), Governor of the five orbital habitats a century later. Whether the Governor descends from the Commodore, and whether her given name honours the Delegate, no record that has surfaced settles; her page claims neither and declines to claim their absence, and this page keeps the same silence. Kessler Anchorage appears nowhere else in the record. He is placed nowhere after 2723 UCSD.
 
 ## See also
 

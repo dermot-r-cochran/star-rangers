@@ -27,7 +27,7 @@ Petra Solano is remembered for nine seconds and owed credit for four years, and 
 
 The outer-station delegations demanded the charter's constitutional limits as the price of their support, and without their votes the Accords and the charter would have failed. Solano is the record's named instance of that demand, and the jurisdiction limits that still bind every Ranger are, by the prose's own account, in her words.
 
-What the record holds of Halyard Station is gathered on its own page. Governor [Petra Voss](/star-rangers/characters/petra-voss/) of Eden, a century later, shares her given name; whether it honours the Delegate, no record settles, and this page claims nothing either way. Solano is placed nowhere after 2723 UCSD.
+What the record holds of Halyard Station is gathered on its own page. [Petra Voss](/star-rangers/characters/petra-voss/), Governor of the five orbital habitats a century later, shares her given name; whether it honours the Delegate, no record settles, and this page claims nothing either way. Solano is placed nowhere after 2723 UCSD.
 
 ## See also
 

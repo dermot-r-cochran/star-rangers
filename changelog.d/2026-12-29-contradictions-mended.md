@@ -1,0 +1,3 @@
+### Fixed
+
+- **Contradictions between published pages** (`story-bible/intake-2026-12-29-contradictions-mended.md`, 2026-12-29, `origin: accepted`; echoes `origin: extension`). The Krenyi glossary entry now says their origin cannot be decided, as the lore page does. No people but humans is native to the *whole* human envelope, since Fliade's share its gravity and air. No badge is on file for the Music or Provost Corps. Also corrected: Rangers' *pay* on the Oversight Council page, Rook-7's supposed Corps marks, two counts of centuries, Petra Voss's title on two pages, a week count in the Season 6 index, Toval as the third Krenyi at Threshold, and what witnesses report of a Levril.
