@@ -56,11 +56,13 @@ line below can be checked against a file it names.
   writing) under the portfolio's CC BY-NC-ND terms, shown after a stop's
   verdict as the frame the lesson was learned on. Its camera model's
   thresholds are restated from the portfolio's `FIELD-NOTES.md`, `STYLE.md`
-  and `CLAUDE.md`, and change only when a field note changes.
+  and `CLAUDE.md`, and change only when a field note changes. Since
+  30 November 2026 it takes new field lessons and bug fixes only.
 - **`dermot-r-cochran/photo-safari-range`** — *Photo Safari Range*, the
   tutorial's sibling arcade. Same arrangement: 57 frames at the time of
   writing, shown beside the player's plate as a comparison, thresholds from
-  the same field notes.
+  the same field notes. Frozen since 30 November 2026; its `CLAUDE.md`
+  says what may still land.
 - **`dermot-r-cochran/applied-statistics-for-AI-engineers`** — its two real
   datasets come from the portfolio. Reference Set 2 is real frames with real
   EXIF and a real kept-or-not ground truth; Reference Set 3 is the
@@ -176,8 +178,8 @@ reference for how a thing is done here:
 
 - **`dermot-r-cochran/careful-memory`**, **`dermot-r-cochran/world-model`**,
   **`dermot-r-cochran/foundation-model`**, **`dermot-r-cochran/shadow-architect`**,
-  **`dermot-r-cochran/visual-llm`**, with `swarm`, `Voting` and the ADM
-  above.
+  **`dermot-r-cochran/visual-llm`** (frozen since 29 December 2026, real
+  defects only), with `swarm`, `Voting` and the ADM above.
 - **`dermot-r-cochran/virtual-anthropology`** — *The Archipelago*, a
   deterministic, event-sourced virtual civilisation of simulated digital
   persons across four law-governed islands, with a research pipeline that
