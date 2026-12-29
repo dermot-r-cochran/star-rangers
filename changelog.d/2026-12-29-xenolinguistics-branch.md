@@ -1,3 +1,0 @@
-### Added
-
-- **The Xenolinguistics Branch, a lore page** (`src/lore/xenolinguistics-branch.md`, `story-bible/intake-2026-12-29-xenolinguistics-branch.md`, 2026-12-29, Fable). Seasons 21 and 25 rest on the branch's people and on its custom of sitting a cycle, and it had only a section on the Academy page. The page gathers what the chapters and pages say: its place in the Survey Corps, the desk, the reading and the band, the cycle, and the three linguists the record names. It is `origin: extension` of the direction of 15 December. It links the Academy section and *The Ten Failures* and repeats neither. It designs nothing about any language, and marks the rest absent. Seven seams are listed, none mended. No picture yet.

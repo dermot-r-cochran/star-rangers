@@ -1,3 +1,0 @@
-### Added
-
-- **The Sceir Light, a lore page** (`src/lore/sceir-light.md`, `story-bible/intake-2026-12-29-sceir-light.md`, 2026-12-29, Fable). Four chapters of Season 1 are set at the light, and it had no page, though its attendant and its Board each have one. The page is the place: the spit and the falling tide, the tower with its door to the land, the ground room, the stair and the shelf, the lamp, and the shore in sight. It links the Lights Board and Nuala Beirne for the rest. `origin: his` for the direction of 15 December 2026; `origin: extension` for seven derived statements and the choices of form. It designs nothing and names no coast. Fifteen seams are listed, none mended. No picture yet.
