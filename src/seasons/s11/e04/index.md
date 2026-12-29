@@ -15,7 +15,7 @@ permalink: /seasons/s11/e04/
 
 <h1 class="page-title">Season 11 · Episode 4</h1>
 <p class="page-intro">
-  The same shifts from above. Egede picks a stone up off the plain, thirty paces from the station door, and carries it
+  The shifts after, from above. Egede picks a stone up off the plain, thirty paces from the station door, and carries it
   in a pocket for three shifts. It is the planet's own, so the rule holds, and it is wind-worn, and nothing below the
   roof is. Egede wants it carried to the line, once, so that the knock says where the party is from. Nakagawa asks
   what the party was given, and with what added. One line goes in the file under the refusal, and in the morning the

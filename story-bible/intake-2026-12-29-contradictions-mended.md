@@ -34,3 +34,29 @@ Then, to the list of findings and two choices:
 ## Coverage
 
 Four read-only passes. Seasons 0 to 7 and 15 and the main lore pages were read best. For Seasons 9 to 25 mostly the canon facts were read, not the chapter bodies, so this is not a clean bill for them.
+
+## Addendum, the same day: Seasons 9 to 25, read in full
+
+Dermot asked for the full chapters of Seasons 9 to 25 to be read (*"now read the full chapters of Seasons 9–25"*). Every chapter was read to its last line. He was shown fifteen slips with a fix for each. Each could also have been left as it stood, the only alternative.
+
+> yes fix all fifteen
+
+`origin: accepted`, for all of them. Each brings a line back into agreement with the pages round it, and none moves a plot.
+
+1. **S09E07C01.** The hatch line stood *for every shift*; S09E04C01 and S09E05C01 log two that differ. Now *almost every shift*.
+2. **S09E07C01.** Varn *reached the hatch*; Smith hears the steps stop a door short. Varn now stops there too.
+3. **S10E01C03.** The *n/a* is on the contractor's log (S10E01C01), so Larsen turns the log round, not the certification copy.
+4. **S10E07C02.** The corrected certification is quoted with the monitoring clause S10E01C07 gives it.
+5. **S11E02C01.** The unit stays at the junction between shifts, so it had not ridden up *every shift since the first*.
+6. **S11, Episode 4 index.** It covers the shifts after Episode 3's, not the same ones.
+7. **S11E07C01.** Two uses of *night* in Stone-First's viewpoint. The Told keep none.
+8. **S12E01C05.** Stone-First had already left the line in S12E01C02. Now *for the first time for someone else*.
+9. **S12E07C01.** Carried-It-Sleeping is named for carrying the sleeping unit, not for sleeping among the small ones.
+10. **S12E07C01.** The small sound was made at *"I don't fit"* (S12E01C05), so it had *hardly* been heard since the seep.
+11. **S12E07C02.** The log has said *one* only since the handheld went down, so the count starts there, less the shift with two.
+12. **S14E01C04.** Up-people had stood with the whole body still before, but never *for so long*.
+13. **S14E02C03.** Ferrant's timepiece agrees with the forty-four minutes, so she starts it when the channel goes off.
+14. **Caetano Brandt's page.** S17E07C02 gives his height, and the page now says so.
+15. **S19E02C01, canon fact.** The assayer's story came out differently from the telling Brede slept through, as the chapter says.
+
+**Not covered.** The character, lore, glossary and timeline pages were searched or read in part, not in full. The two halves of *Below the Roof* had different readers, and were not compared fact by fact.

@@ -45,6 +45,6 @@ He keeps what he has told the unit on a page of its own, apart from the question
 
 ## What the Record Does Not Hold
 
-The record gives no birth year, no family, and no account of where on Halcyon he lives or how he came to the bureau. It does not say what he looks like, and the page carries no portrait until it does. It does not name his Superintendent.
+The record gives no birth year, no family, and no account of where on Halcyon he lives or how he came to the bureau. It gives his height, a metre and seventy-nine, and says nothing else of what he looks like, and the page carries no portrait until it does. It does not name his Superintendent.
 
 See also: [Commander Kai Larsen](/star-rangers/characters/kai-larsen/), [Alala](/star-rangers/characters/alala/), [The Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/).
