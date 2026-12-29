@@ -100,6 +100,7 @@ const NOT_NAMED_ACCEPTED = {
   "lore/teach-na-faire.md": "S18E01C01 (The Night's Line) is set at the house and establishes it, and names it only in its front matter (its location line and first canon_facts line); the Season 18 intakes record the page as owed by revealed_by s18e01c01 (story-bible/intake-2026-12-08-s18e01.md, Owed after this lands).",
   "lore/gudrid.md": "S19E01C01 names the hull three times in its prose, each time in italics as a ship's name (*Gudrid*), and the check passes over a one-word name that follows an asterisk, as it does one that opens a sentence.",
   "lore/survey-corps-standards-office.md": "S01E00C05 (Survives Correction) sets its second scene on the Office's calibration floor and establishes it; its prose says only *the Standards Office*, and the full name is in its location line (story-bible/intake-2026-12-27-survey-standards-office.md, Chosen, not ruled).",
+  "lore/tideward-sisterhood.md": "S13E02C01 (The Same Hand) is set in the order's scriptorium and establishes it; its prose says only *the Sisterhood* and *the Abbey*, and the full name is in its location line and its viewpoint labels (story-bible/intake-2026-12-29-tideward-sisterhood.md, Chosen, not ruled).",
 };
 
 const ROOT = path.join(__dirname, "..");
