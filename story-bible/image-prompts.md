@@ -9525,7 +9525,7 @@ Round 6, take 2 of 4, on round 5: **filed**, the pins drawn by script:
 
 ### Tab First
 
-Round 2, take 1 of 2, from words alone: **filed**:
+Round 2, take 1 of 3, from words alone: **filed**:
 
 > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at standing eye height on the surface of Callisto, airless and still: one person in a pressure suit has stopped on a worn path to look up at Jupiter.
 >
@@ -9611,7 +9611,7 @@ Round 3, take 1 of 2, on round 2: **filed**:
 
 ### In His Own Hand
 
-Round 1, take 1 of 2, from the board in Mekk's portrait:
+Round 1, take 1 of 3, from the board in Mekk's portrait:
 
 > Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, close, at seated eye height over a control board on a spacecraft in a quiet hour of the afternoon: a letter has been read twice and put down.
 >
