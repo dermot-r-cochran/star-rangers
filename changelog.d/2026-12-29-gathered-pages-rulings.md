@@ -1,3 +1,0 @@
-### Changed
-
-- **Ten small points on three gathered lore pages and the Barsuni, ruled** (`src/characters/ilsabet-marrowtide.md`, `story-bible/images.md`, `story-bible/open-questions.md`, four intakes, 2026-12-29, Opus). Dermot's *"All as recommended"* (`origin: accepted`), (a) on each. The Abbess's page now says that she answered the court from the Long Accounting, not that she corrected it, because neither record changed. One image note and two prompt lines follow his ruling of 24 December that the Compact's own offices stand on none of the five habitats; the pictures stay. The other points leave the published pages as they are.

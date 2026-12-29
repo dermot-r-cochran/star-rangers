@@ -1,3 +1,0 @@
-### Added
-
-- **No north on Mars** (`src/lore/planets/mars.md`, `story-bible/intake-2026-12-29-no-north-on-mars.md`, 2026-12-29, Opus). A new section, *No North*. Mars lost its magnetic field about four billion years ago, though most of its core is molten still. Surface engineers steer by the sun, the stars and the shape of the land. The thin air, far more than the missing field, lets the radiation down. After a great solar storm the whole night sky can glow green, and some of the people of the open country give it as one of their reasons for staying. `origin: accepted` (Dermot's *"As recommended"*, 29 December 2026, to the section he read in full).
