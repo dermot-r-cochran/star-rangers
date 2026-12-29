@@ -11,7 +11,7 @@ image_caption: "Backlit Tree Fern, Wicklow, Ireland, 2026"
 
 Three days ago I wrote about losing this book's name. This is the entry about finding the other one.
 
-*Note, 25 December 2026: Drithane was retired as the title on 4 August 2026, because search engines kept correcting it to the name of a fungicide. The work is now titled Fian Ilchruinne.*
+*Note, 25 December 2026: Drithane was retired as the title on 4 August 2026, because search engines kept correcting it to the name of a fungicide. The work is now titled Fian Ilchruinne. Added 29 December 2026: Drithane is now a planet in the story, and Season 2 names it.*
 
 I want the record to say I *almost* despaired, and I want to be precise about the almost, because in the first telling I left it out. Finding a name that is unique and also evocative — genuinely both, not one wearing the other's clothes — spent most of a day looking impossible, and for a stretch in the middle I was ready to write that it was.
 

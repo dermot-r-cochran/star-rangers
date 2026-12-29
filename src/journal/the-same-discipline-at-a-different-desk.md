@@ -9,6 +9,8 @@ image_alt: "A curving pale sand beach seen from above, meeting shallow green-blu
 image_caption: "Groynes at Skagen, Skagen, Denmark, 2026"
 ---
 
+*Note, 29 December 2026: image prompts have since moved from the model that writes the prose to the one used for judgement and planning.*
+
 Today I rewrote the [About page](/star-rangers/about/#the-engineering-behind-the-record) to say plainly what I am: trained first in mathematics, a software engineer by trade, a formal-methods researcher by doctorate, and lately a specialist in applied AI. Rewriting it raised a question I had never put to myself in so many words. If writing comes to take most of my hours, are those skills set aside? The honest answer is no, and the reasons are specific enough to be worth writing down.
 
 ## The contracts became the gates

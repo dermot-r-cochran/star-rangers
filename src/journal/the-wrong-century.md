@@ -9,6 +9,8 @@ image_alt: "A rock hyrax perched on the joint of a long rusted pipe running the 
 image_caption: "Rock Hyrax in the Machinery Shed, Nairobi, Kenya, 2025"
 ---
 
+*Note, 29 December 2026: the rescue moved from 2717 to 2788, which is seventy-one years and not a hundred and three. The thirty-eight years also run from the rescue, when Wender was a small child, and not from the start of the climb.*
+
 Today I wrote a chapter and put it in the wrong century.
 
 Not by a season. By a hundred and three years. The chapter is the rescue — three machines reaching a wrecked ship with no adults left alive on it, and the children they carry out, two of whom grow up to be officers you have already met. I said it belonged in the Founding Era, and that sounded right, and it was filed there, and the site built cleanly, and every internal link resolved.

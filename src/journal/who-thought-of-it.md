@@ -9,6 +9,8 @@ image_alt: "A Masai giraffe looking directly at the camera over the top of a thi
 image_caption: "Giraffe Above the Bush Line, Maasai Mara, Kenya, 2025"
 ---
 
+*Note, 29 December 2026: my photography site now takes composites of my own frames, and each one says what it is. Generated fill is allowed at the edges and in the background of some photographs, but never for the main subject.*
+
 I've already written about [which tools built this site](/star-rangers/journal/two-copies-forty-seconds-apart/). This is the harder question, and the one people actually mean when they ask: how much of *Drithane* did I think of?
 
 The short answer is all of it, and that answer is doing more work than it looks like. So here is the long one.

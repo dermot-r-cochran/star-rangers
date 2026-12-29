@@ -9,6 +9,8 @@ image_alt: "Looking south from a gorse-covered hilltop over a long curved shingl
 image_caption: "Killiney Bay to the Sugar Loaf, Dublin, Ireland, 2026"
 ---
 
+*Note, 29 December 2026: some private material is now kept outside the public repository. The story bible is still there in full.*
+
 [The Notebook Behind the Novel](/star-rangers/journal/the-notebook-behind-the-novel/) maps the record this project keeps of its own making. A map is not much use without the questions people bring to it. I do not intend to publish every working session, which would be impractical and mostly noise. What follows instead is my best guess at what someone studying the work would want to know, with short answers and a pointer to where each answer can be checked.
 
 ## Who writes what?

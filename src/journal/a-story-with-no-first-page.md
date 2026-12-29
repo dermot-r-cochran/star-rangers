@@ -27,7 +27,7 @@ The distinction matters because it puts planning and freedom in different places
 
 ## Load-bearing walls
 
-*Note, 25 December 2026: this rule is stricter than my practice so far. While the work is in development and has few readers, a published chapter may still be rewritten, as the causeway chapters were on 10 December. Once it has readers, I will hold to the rule as written.*
+*Note, 25 December 2026: this rule is stricter than my practice so far. While the work is in development and has few readers, a published chapter may still be rewritten, as the causeway chapters were on 10 December. Once it has readers, I will hold to the rule as written. Added 29 December 2026: There is now a fourth reason to change a page: a contradiction that makes no sense is corrected. A page locks once a reader other than me has commented on it, replied or reacted.*
 
 The second answer is a rule about change. Everything published in the seasons is canon, which means it is true in the world and binds everything written afterward. A story that grows without end has to be able to add to itself without knocking down what already stands. So a published canon page may be edited in exactly three ways: by *extension*, which adds without altering what stood; by *clarification*, which says better what was already true; or by resolving a *genuine dilemma*, meaning commitments that cannot all stand together. Anything else is new material, or it is nothing. On the day that rule was made, a direction that would have reopened a settled page was dropped, because nothing forced the change.
 

@@ -9,6 +9,8 @@ image_alt: "Three European shags perched on a lichen-streaked rock above breakin
 image_caption: "Shags in the Surf, Wexford, Ireland, 2026"
 ---
 
+*Note, 29 December 2026: I no longer see every case. A model now settles the routine ones and tells me what it chose, and only a genuine dilemma or conflict comes to me.*
+
 Today I wrote down a rule I had apparently been holding for months without ever saying it out loud, and the moment it was on the page it stopped looking like a preference and started looking like the seam where the two halves of this project meet.
 
 The rule came out of something dull. I needed a process for reviewing pull requests — the small, constant business of changes arriving, being read, and being merged or not. I already had a process for reviewing the *corpus*, a thing called the Benevolent Critic, and the obvious move was to point it at diffs. That turned out to be wrong, for reasons that took a while to surface, and the interesting part is not the reasons. The interesting part is what I found underneath when I went looking for them.

@@ -15,7 +15,7 @@ Someone asked me which parts of this story are softer than science fiction and f
 
 ## Where it is softer
 
-*Note, 10 December 2026: since this entry was written, the Survey Archive has withdrawn the classification of predatory entities, the Unfounded among them ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The paragraph below names the Unfounded as the one villain; the record now has no villain at all. What the story opposes is falsehood, carried by somebody misguided, a habit or an institution. The essay is kept as it was written.*
+*Note, 10 December 2026: since this entry was written, the Survey Archive has withdrawn the classification of predatory entities, the Unfounded among them ([On Withdrawing the Predatory-Entity Classification](/star-rangers/codex/withdrawing-the-predatory-classification/)). The paragraph below names the Unfounded as the one villain; the record now has no villain at all. What the story opposes is falsehood, carried by somebody misguided, a habit or an institution. The essay is kept as it was written. Added 29 December 2026: The record no longer files any monsters either, as fauna or otherwise.*
 
 **There are no true villains.** The one villain in the story is the [Unfounded](/star-rangers/codex/withdrawing-the-predatory-classification/), and the Unfounded are nobody: they have no motive, no leader, no voice that answers and no backstory. They are countered and starved, never addressed. Every person, people, polity and institution that stands against the story's people is misguided or misaligned, and is *for* something. Most of the genre runs on an antagonist with intent. This record has none to offer, by design.
 

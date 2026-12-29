@@ -9,6 +9,8 @@ image_alt: "A reservoir drawn far below its normal level in a mountain valley, a
 image_caption: "Low Water in Glenasmole, Bohernabreena, Dublin, Ireland, 2026"
 ---
 
+*Note, 29 December 2026: the figures sixty-five, fifty-seven and around twenty are not in any published version of the earlier essay. I have left them as I wrote them.*
+
 Two days ago I published an essay admitting that roughly half the illustrated pages on this site were contemporary stock photography, that around twenty of them were photographs of real people standing in for characters, and that I had not fixed it. I filed the number, described the worst example, and stopped. That is a respectable thing to do once. It is not respectable twice.
 
 So: twenty-eight images are gone. What follows is not the tally — the changelog has that — but the four things the work taught that the essay could not have guessed.
