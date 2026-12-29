@@ -276,6 +276,37 @@ the 21 December triage left.
 
 ---
 
+## The Tideward Sisterhood: three places where published pages disagree, and one reading — `intake-2026-12-29-tideward-sisterhood.md`, 29 December 2026 — RAISED by Fable while gathering the lore page; NOT RULED; nothing waits on it
+
+**Not a block.** The page *The Tideward Sisterhood* (`src/lore/tideward-sisterhood.md`) is published, and it states neither side of any of these. Each was found in pages published before it and was left as found. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other eleven seams, and everything chosen, are in the intake.
+
+**1. Whether the charter mentions the Accounting.** `kingdom-of-the-five-islands.md`: *"The charter carries one obligation beyond grain: the Sisterhood keeps the Long Accounting"*. `ilsabet-marrowtide.md`: *"Her more consequential duty, by her own account, is the one the charter doesn't mention: keeping the Long Accounting"*.
+
+- (a) **Recommended: leave both.** The Kingdom page is the record's, and the second sentence is given as the Abbess's account.
+- (b) Change the Abbess's page to say that the charter carries the duty.
+- (c) Change the Kingdom page to say that the charter does not mention it, and that the house keeps the book by its own rule.
+
+**2. Corrected, or only disagreed.** The Abbess's page says she *"Corrected the royal court's own oral chronicle against the Long Accounting on at least two documented points of succession in living memory"*. The Kingdom page says the two records *"have disagreed on points of succession at least twice in living memory"*, and in every chapter the Abbey answers, does not press, and neither record is changed.
+
+- (a) **Recommended: reword that one line** from *Corrected* to *Answered the court from*, as a clarification, when her page is next edited.
+- (b) Leave it.
+- (c) Let a later chapter show one of the two points of succession, and settle the word there.
+
+**3. Who can date the beginning.** The Kingdom page and S13E02C01 say that nobody *outside the order* can confirm when the Accounting began. The Abbess's page says *"a founding charter neither the throne nor the Abbey can independently date"*.
+
+- (a) **Recommended: leave unstated what the order itself can date.** The Abbess's answer to the novice in S13E02C01 depends on it.
+- (b) Bring the Abbess's page to the Kingdom page's wording.
+- (c) Say plainly that the order cannot date it either.
+
+**4. Whether a sister works the ground.** His reading of 6 December 2026 has vowed communities that *"live by their own labour"*. The Kingdom page has reeves working the strips and owing the Abbey a fixed share, and no page says whether a sister works any ground. The new page says the sisters live by the Abbeylands' terraces, shows their labour as the book, and marks the rest as not held.
+
+- (a) **Recommended: leave it absent** until a chapter shows it.
+- (b) One sentence saying that the house keeps strips of its own, which the sisters and novices work.
+
+**Also owed, not a decision:** the page has no picture yet (an emblem card, or a borrowed chapter frame), and an Opus read of its figures and quotations.
+
+---
+
 ## The character pages of Season 25 — `intake-2026-12-28-s25-character-pages.md`, 28 December 2026 — DRAFTED by Fable at his *"Start the character pages"*; PUBLISHED 28 December 2026, *"Publish as recommended"*, (a) on all three choices
 
 **RULED and PUBLISHED 28 December 2026** (`origin: accepted`). Dermot was shown all seven pages in chat with each choice, and answered, verbatim, *"Publish as recommended"*: (a) on all three. The paragraphs below are as first written.

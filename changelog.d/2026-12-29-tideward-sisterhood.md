@@ -1,0 +1,3 @@
+### Added
+
+- **The Tideward Sisterhood, a lore page** (`src/lore/tideward-sisterhood.md`, `story-bible/intake-2026-12-29-tideward-sisterhood.md`, 2026-12-29, Fable). Nine chapters of Season 13 name the order, the Abbeylands and the Long Accounting, and none had a page. This one gathers what they say: the terraces, the grain render, the offices, the one hand, what the book holds, and how the Abbey answers and corrects. It gives no name the Abbey does not offer and no date for the charter. Two small statements are new, both `origin: extension`: the order is named for standing *tideward*, and *goes up the steps* is a reciter's phrase. Three pages link it, and the revelation ledger accepts its chapter. No picture yet.
