@@ -18087,3 +18087,24 @@ All three are filed through `scripts/import-image.ps1` at the default finish, 1,
 - **Alts** are in the pages' front matter.
 
 **What went wrong, and the lesson.** *An old scar through the eyebrow* came back as a metal piercing, and an inpaint left a smudge; an edit that asked for a whole eyebrow fixed it. **The generator cannot count bars:** four of six tabs came back with the wrong number or no clear one, and were drawn by script (`portraits/tabs.py` in the workings). **Settle a person's portrait before any chapter picture that shows a hand, a head of hair or a build.**
+
+### 162. Chapter illustrations — Season 25, *Somebody to Come To*, all ten chapters (written, PICKED and filed 29 December 2026, Opus, desktop)
+
+**Why.** Dermot, 28 December 2026, after the six portraits of section 161: *"Go on with the pictures"*. Shown one frame for each chapter, with what was made up and the flaws named, he answered *"Redo number 2 first"*, and on the new one *"Publish all ten"* (`origin: accepted`). Prompts as run: `image-prompts.md`, 29 December 2026. Workings on the desktop: `F:\CLAUDE\Star Rangers Photo Fixes\s25-chapter-pictures\`.
+
+All ten are in `src/images/chapters/`, each at the head of its chapter. People are held to their portraits.
+
+- **`s25e00c01.jpg`**, *Ready to Be Told*: Kathir's pen has stopped, and three Ovruhn have their fans toward him. The bodies are held to `vhen.jpg`. No flaw noted.
+- **`s25e00c02.jpg`**, *Not to Be Offered*: Tennant's finger is on the ninth pin of sixteen and her eyes have gone to the sleeve. The buoy is held to the one in `s25e03c01.jpg`. **The sixteen pins were drawn by script** (`pins.py` in the workings), and the ninth is under her finger. *Flaws passed:* the sleeve is longer than a hand's width and its cover is blank; the mast stops short of the buoy's near end; nothing shows how the carrier stands on the floor. *Not taken:* the first version, whose buoy was too big and whose mast ended in a present-day bracket.
+- **`s25e01c01.jpg`**, *Tab First*: Reyne has stopped to look up at Jupiter. *Flaws passed:* the hatch reads as a concrete box, and more of the ferry shows than the text suggests.
+- **`s25e02c01.jpg`**, *Read Aloud*: the first buoy, one side white and the other black. *Flaw passed:* a small disc at the mast's tip.
+- **`s25e03c01.jpg`**, *Six Hours*: two riggers, one buoy half out, one draw line. *Flaws passed:* the shadows should be blacker, the white tops glow a little, and the counter's housing is too big.
+- **`s25e04c01.jpg`**, *The Watch Bill*: the galley seen from the dark deck, as Reyne comes to it. Tennant's tab was redrawn by script. No flaw noted.
+- **`s25e05c01.jpg`**, *A Full Watch*: Reyne draws the marked line through the housing. *Flaws passed:* the pressure suits look thin, and the housing is still a little larger than two fists.
+- **`s25e06c01.jpg`**, *In His Own Hand*: the leaf on the ledge beside the stylus. *Flaw passed:* its four opening lines are not set apart. The writing cannot be read, on purpose.
+- **`s25e07c01.jpg`**, *At the Criterion*: Mekk's left hand on the opened drawer, the sealed sleeve in it, and Reyne waiting at the second board. Mekk's tab was redrawn by script. *Flaw passed:* the drawer is deeper than in `jaro-mekk.jpg`.
+- **`s25e07c02.jpg`**, *No Entry for That Day*: Tennant's hands on the table with nothing under them. No flaw noted.
+- **Settled by these frames, and kept by a later picture:** the galley's pale wooden walls and rounded doorway; the ice hall at Callisto Station, and its carrier as smooth pale arms; the olive pressure suits; the buoys close to, as plain grey cylinders with one waist ring and a folded mast.
+- **Alts** are in the chapters' front matter.
+
+**What went wrong, and the lesson.** Given the failed picture as a reference for the hall alone, the generator gave its whole composition back, four takes in four. **To change a composition, leave the old picture out;** a picture of the one object that must match, already turned the way it should lie, did it at once. *Leaf*, meaning a sheet, draws a botanical leaf: write *a thin sheet*. A jacket seen from behind becomes a one-piece overall unless the prompt gives it a hem and separate trousers.

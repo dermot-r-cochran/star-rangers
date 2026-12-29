@@ -9474,3 +9474,197 @@ Round 1, take 1 of 2, from words alone: **filed**:
 > They wear the deep olive field uniform of a survey service: a plain, matte, soft jacket with a low standing collar and no visible fastening, and plain dark olive trousers. The only mark on it is one small flat tab at the collar, copper-coloured, with three short bars side by side. No name tape, no patch, no badge, no other mark. On the table stand one plain pale cup and nothing else. Behind them are shut cupboards of plain pale wood set flush in a warm, pale, matte wall with rounded corners, softly out of focus.
 >
 > Photographed, not rendered: natural colour, true skin with pores and small unevennesses, a real lens, fine grain, off-centre composition. The shut eyelids are in focus. The light is soft and even and comes from no visible source. Clean and well kept. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp, no window, no make-up, no jewellery, no glasses, not airbrushed, not a fashion portrait. One person only: nobody else, not even a shoulder at the edge.
+
+## 29 December 2026 — Chapter pictures: Season 25, *Somebody to Come To*, all ten (Opus) — PICKED
+
+Dermot, 29 December 2026, verbatim *"Publish all ten"*. Filed in `src/images/chapters/` at 1600 px, finish strength 1, tagged `generated`. Choices, flaws and lesson: `images.md`, section 162. Generator: Gemini, `gemini-3.1-flash-image`, 2K, 16:9, through `scripts/image-edit.js`. Only the rounds that led to a filed frame are printed here; the others are in the workings.
+
+### Ready to Be Told
+
+Round 2, take 1 of 2, from the portrait and `vhen.jpg`: **filed**:
+
+> Documentary photograph taken inside the world by a 29th-century camera, held at standing eye height, never posed, available light, 16:9 landscape. A young linguist sits on the ground at the edge of a wide stone floor on another world, before three very large, quiet beings who are listening to him.
+>
+> The first attached photograph shows the man. Keep him exactly: his face, his deep brown skin, his thick uncut black hair, his slight build and his deep olive uniform. The second attached photograph shows one of the beings, and the same floor and kerb. Keep that body exactly: a broad, low, heavy mass of creased grey-brown hide with no head and no face, and one full fan of long, smooth, boneless tendrils that grows out of the hide at its front and rests on the stone.
+>
+> The man sits low on the left, cross-legged beside the low kerb, seen from behind and to one side, so that we see his back, his shoulder and the edge of his cheek. On his knee is one thin plain sheet. His right hand has stopped with a plain stylus lifted a little off it. He is upright and very still, his head up: he has just understood something. 
+>
+> Three beings are on the floor in front of him, at uneven distances and turned at different angles: the nearest about four metres from him, wider than three of him side by side and taller than he would be standing, the second further off to the right, the third half lost in haze. All three have their fans turned toward him with the tips laid lightly on the stone. No eyes, mouths, ears, trunks, tusks or tails.
+>
+> The floor is pale worked bedrock. The light comes from everywhere at once, bright and hazy, so nothing casts a shadow, and past a stone's throw everything fades into pale haze. No sun, no buildings, no plants, no water.
+>
+> Photographed, not rendered: true skin with pores, natural colour, a real lens, fine grain, off-centre composition, soft even light from no visible source. The uniforms are plain and matte, with a low standing collar and no visible fastening, and the only mark on each is its one small collar tab. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp or light fitting, no window, no knobs, dials, switches or cables. Clean and well kept. Never a render, a model or an illustration.
+
+### Not to Be Offered
+
+Round 5, take 1 of 4, from the portrait and the buoy of *Six Hours*, turned on its side:
+
+> Documentary photograph taken inside the world by a 29th-century camera, held at standing eye height, never posed, available light, 16:9 landscape. A rigger is counting the pins on a spacecraft buoy at her work bench, in a long hall cut in ice, and her eyes have gone to something else.
+>
+> The first attached photograph shows the woman. Keep her exactly: her face, her dark brown skin, her close-cropped curly black hair, her strong shoulders and her deep olive uniform with its copper tab of four bars. The second attached photograph shows one buoy, turned on its side; ignore the rails beside it. This picture must show that same buoy, lying level and seen from the side: a smooth, seamless, plain, pale grey cylinder with softly rounded edges, just over twice as long as it is thick, four metres long, with one slim ring round its waist, and one long, thin, plain mast, no thicker than her wrist, folded flat along its side in a shallow straight channel.
+>
+> We stand about six metres back and look straight at the long side of the buoy, square on, so that the whole buoy is in the picture from one rounded end to the other. It lies level on its side across the right two-thirds of the picture, floating just clear of the floor in the grip of one large, quiet, plain lifting machine behind it: two broad, smooth, pale arms that close round the buoy from behind, one on each side of the waist ring. No straps, hoses, chains, rails or pistons. The buoy's thickness is a little more than the woman's height. The folded mast runs along the side that faces us, at the height of her chest, held by one single row of sixteen small, plain, round, dark pins, evenly spaced from end to end.
+>
+> The woman stands at the left, in front of the near end of the buoy, at full length to the knee, turned to it. Her left arm is stretched to the mast and the tip of her forefinger rests on one of the pins. The finger stays there. A narrow plain pale bench stands in front of her, at the height of her hips. Her head has turned down to the bench, and her eyes, which we can see, rest on a flat pale envelope that lies on it, as wide as a hand, blank. Beside it lies one thin sheet of paper. Nothing else is on the bench. Her face has gone still: she has read something that was not meant for her.
+>
+> The hall is cut in ice: a low vault of blue-white ice over walls lined with smooth, plain, pale panels to shoulder height. Behind the buoy it goes back a long way, with more buoys of just the same kind, pale plain cylinders with one ring, each lying in a plain open cradle along the wall. Cold, even light from no visible source. Nobody else is there.
+>
+> Photographed, not rendered: true skin with pores, natural colour, a real lens, deep focus, fine grain. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp or light fitting, no rivets or bolts, no knobs, dials or cables. Clean and well kept. Never a render, a model or an illustration.
+
+Round 6, take 2 of 4, on round 5: **filed**, the pins drawn by script:
+
+> Edit this photograph. Change these things only.
+>
+> First, her eyes and head: her head is bent further down and toward the bench, and her eyes are lowered to the pale envelope that lies beside her right hand. She is plainly looking at the envelope and not at the buoy. Her left forefinger stays exactly where it is, resting on one of the small dark pins.
+>
+> Second, the folded mast: along the side of the buoy, in the narrow channel where the pins are, lies one long, slim, smooth, pale grey tube, no thicker than her wrist, running the whole length of the buoy from one rounded edge to the other. The small dark pins stand in one evenly spaced row along it and hold it flat to the buoy.
+>
+> Third, the envelope lies flat, plain, blank and closed, as wide as a hand.
+>
+> Everything else stays exactly as it is: her face, hair, uniform and collar tab, her pose, the buoy, its ring, the arms that hold it, the bench, the sheet of paper, the ice hall, the framing and the light. Photographed, not rendered: natural colour, a little grain. No text, letters or numerals anywhere.
+
+### Tab First
+
+Round 2, take 1 of 2, from words alone: **filed**:
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, at standing eye height on the surface of Callisto, airless and still: one person in a pressure suit has stopped on a worn path to look up at Jupiter.
+>
+> The person stands left of centre at full length, seen from behind and a little to the left, about six metres away. The suit is a loose, layered, matte, dark olive field pressure suit with soft folds at the elbows and knees, and thick-soled boots. It has a large, rounded, rigid helmet, wider than the head, with a dark, clear, curved faceplate that wraps round the front and shows at its right-hand edge, and a plain olive cover over the back of it; it is plainly a helmet and not a bare head. A flat life-support pack sits between the shoulders. One soft kit bag hangs from the right hand. The helmet is tilted back: he is looking up. No face is seen.
+>
+> High in the black sky, ahead of him and to the right, hangs Jupiter, almost full, with level cream, rust and white bands. It is one tenth of the picture's width. A few faint stars. No Sun: it is night, and the only light comes from Jupiter itself, soft and warm-white like strong moonlight. So the front of him, turned away from us, is lit, his back is in soft shade, and his one long soft shadow falls toward us and to the left, away from Jupiter. The ground is dim but every stone can be seen.
+>
+> The ground is dark grey-brown dust over ice, old and cratered, with scattered bright frost. A narrow footpath worn by boots leads away to the right and passes behind a long low bank of cut ice; above the bank shows only the rounded top of a small plain ferry craft. Beside him, on the left, is the way he came up: a low square concrete-grey coaming in the ground, as wide as a door, with its thick lid raised on one side and a dim light below. The horizon is near and rough. No wheel tracks, no flags, no dome, no antenna.
+>
+> It is a real photograph with fine grain, a real lens, natural colour and an off-centre composition. No text, letters, numerals, logos or signs anywhere. No screen, nothing that glows, no lamp fitting, no dials, knobs, cables, rivets or screws. Clean and well kept, no dirt, rust or clutter. Never a render, a model, an illustration or a painting.
+
+### Read Aloud
+
+Round 1, take 2 of 2, from words alone: **filed**:
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, taken by a camera on the end of a spacecraft's long arm, in deep space five times farther from the Sun than Earth: one unlit instrument buoy, alone.
+>
+> The buoy is a plain squat cylinder about four metres long, dull and unmarked, with a flat round head, a ring of small plain fittings round its waist and one long, thin, straight mast standing out from its head. It lies at a slant across the right half of the picture, forty metres away.
+>
+> There is one light, a very small and distant Sun far off to the left, out of the picture. It strikes one side of the buoy only. That side is hard white, and every small fitting on it throws a thin black shadow as sharp as itself. The other side gets no light of any kind and is completely black, with no outline at all: it cannot be told from the sky, so the buoy looks as if it had been cut in half along its length. The far end of the mast has already turned into the dark and disappears part of the way along.
+>
+> The rest of the picture is black, empty space with a few faint, small, even stars. No planet, no asteroids, no nebula, no Milky Way, no spacecraft, no lens flare, no blue tint, no fill light, no rim light on the dark side.
+>
+> It is a real photograph with fine grain, a real lens, natural colour and an off-centre composition. No text, letters, numerals, logos or signs anywhere. No screen, nothing that glows, no lamp fitting, no dials, knobs, cables, rivets or screws. Clean and well kept, no dirt, rust or clutter. Never a render, a model, an illustration or a painting.
+
+### Six Hours
+
+Round 3, from words alone:
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, in deep space, taken from beside the hull of a long spacecraft, looking along it: two riggers in pressure suits work at a buoy that has been drawn half out of its cradle.
+>
+> The hull is a long, straight, narrow, dull grey spine that runs away from us from the lower left into the distance on the right. On top of it stand six instrument buoys in one straight row. Each is a smooth, seamless, pale grey cylinder with softly rounded edges, four metres tall and two metres wide, standing upright on its flat end, with one slim close-fitting ring of fittings round its waist and one long thin folded mast laid flat up its side. They have no ribs, no hoops, no raised rim and no lid: they are spacecraft and look nothing like oil drums or barrels. Each stands in an open cradle of four straight upright guide rails that reach three-quarters of the way up its side. All the buoys stand the same way, parallel to one another; not one of them lies on its side.
+>
+> The second buoy from us has been drawn straight up out of its cradle by half its height. It is still upright and still between the tops of its rails, and it stands clearly higher than the others. From the centre of its flat top one thin taut line runs straight up and out of the picture. From its foot a second thin line runs down to a small, smooth, closed grey case, no bigger than two fists, fixed to the hull beside the cradle.
+>
+> Two people in matte, dark olive pressure suits with large rounded helmets and dark faceplates float beside that cradle, one on each side, weightless, each held to a handrail on the hull by two short tethers. A person is less than half as tall as a buoy. The nearer one holds a small hand lamp, and its beam falls on the ring round the buoy's waist. The other has one glove on the rail and is looking up along the thin taut line. Neither touches the buoy, and nobody is under it.
+>
+> The light is one small, distant, very hard Sun, out of the picture, high above the buoys. The flat tops of the buoys are brilliant white. Their sides, the cradles and the hull below lie in deep black shadow, so that much of the cradle is lost in the dark except where the lamp shines. Black sky, a few faint stars. No planet, no windows, no solar panels, no flags, no toolbox, no gold visors.
+>
+> It is a real photograph with fine grain, a real lens, natural colour and an off-centre composition. No text, letters, numerals, logos or signs anywhere. No screen, nothing that glows, no lamp fitting, no dials, knobs, cables, rivets or screws. Clean and well kept, no dirt, rust or clutter. Never a render, a model, an illustration or a painting.
+
+Round 4, take 2 of 2, on round 3: **filed**:
+
+> Edit this photograph. Change these things only. First, the second thin line, the slanting one that runs from the raised hand of the figure on the right up out of the picture, is gone completely; that figure's raised hand now rests on the upright guide rail beside it. Only the one straight line from the centre of the tall buoy's top remains. Second, the grey carrying case with a handle on the hull is gone, and in its place, fixed to the hull at the foot of the cradle, is a small, smooth, closed, rounded grey box no bigger than the figure's helmet, with no handle, and the thin line from the foot of the tall buoy runs into it. Everything else stays exactly as it is. No text, letters or numerals anywhere.
+
+### The Watch Bill
+
+Round 2, take 1 of 2, from the two portraits:
+
+> Documentary photograph taken inside the world by a 29th-century camera, held at standing eye height, never posed, available light, 16:9 landscape. Late in the evening on a spacecraft, seen from the dim passage outside, through the open doorway of its small galley: two people who are not at work and are not talking.
+>
+> The first attached photograph shows the man and the galley. The second attached photograph shows the woman. Keep both people exactly: faces, skin, hair, builds, deep olive uniforms, his grey-green tab and her copper one. Keep the plain pale wooden cupboards set flush in the wall.
+>
+> We stand in the passage, three metres away. The plain rounded edge of the doorway and the dark wall of the passage fill the left third of the picture and a strip along the right. Inside, in warm low light, the man stands at the counter at the back, right of centre, seen from behind and to one side, sleeves rolled up, folding a round of pale dough over on itself, his eyes on it. On the counter beside him are a wide plain bowl and one smooth domed ceramic cover over a dish.
+>
+> The woman sits at a small bare pale table nearer to us, left of him, turned three-quarters away from him and toward us. Her forearms rest on the table and her hands are loose. In front of her is one empty bowl with a spoon in it, and nothing else is on the table. She is tired from six hours of heavy work, and entirely at ease; her eyes are lowered to nothing in particular. They do not look at each other, and there is no strain in it. There is an arm's length and more between them. It is quiet, ordinary and warm.
+>
+> No bread on the table, no apron, no taps, no stove, no hanging pans, no clock.
+>
+> Photographed, not rendered: true skin with pores, natural colour, a real lens, fine grain, off-centre composition, soft even light from no visible source. The uniforms are plain and matte, with a low standing collar and no visible fastening, and the only mark on each is its one small collar tab. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp or light fitting, no window, no knobs, dials, switches or cables. Clean and well kept. Never a render, a model or an illustration.
+
+Round 3, take 2 of 2, on round 2: **filed**, tab redrawn:
+
+> Edit this photograph. Change these things only. First, the man no longer wears a one-piece overall. He wears a plain, soft, deep olive jacket that hangs loose and straight to the hip over separate plain dark olive trousers, with no belt, no waist seam and no back pockets. Second, the woman's bowl is empty and stands in front of her with a spoon in it, and both her hands rest loosely on the table beside it. Everything else stays exactly as it is: the faces, hair, skin, uniforms, collar tabs, positions, framing and light. Photographed, not rendered: natural colour, a little grain. No text, letters or numerals anywhere.
+
+### A Full Watch
+
+Round 2, take 2 of 2, from the portrait:
+
+> Documentary photograph taken inside the world by a 29th-century camera, held at standing eye height, never posed, available light, 16:9 landscape. In a small weightless workshop on a spacecraft, a young man tests a small instrument case by drawing a marked line through it by hand.
+>
+> The attached photograph shows the man. Keep him exactly: his face, his fair freckled skin, his curly dark copper-brown hair, his lanky build and his deep olive uniform with its indigo tab. The grey case on the table in that photograph is far too large: here it is a smooth, closed, dull grey case no bigger than his two fists together, with softly rounded corners and one narrow slot at each end.
+>
+> He is seen from the chest up, right of centre, behind a narrow plain metal-grey bench that runs across the bottom of the picture, turned three-quarters to our left. There is no weight here: he floats, held by one foot out of sight, and his hair lifts a little from his head. The case is held down on the bench by one flat plain spring clip. A flat, tightly woven, pale cord, as wide as a finger, runs in at the slot on the left and out at the slot on the right. It has one short dark band woven into it at long, even intervals. He holds the cord in both hands to the right of the case, finger and thumb just behind a dark band, drawing it slowly out. The cord he has already drawn drifts off behind his hands in one long, open, weightless curve. His eyes, which we can see, are on the dark band in his fingers. He looks satisfied, a little too soon.
+>
+> Along the front edge of the bench is a row of small plain flat spring clips. Under one of them lies one tiny bent metal shoe no longer than a fingernail. Behind him is a plain pale rounded wall, softly out of focus, and a rail with two bulky dark olive pressure suits held flat to it, each with its large round helmet. No tools, no wires, no gauges.
+>
+> Photographed, not rendered: true skin with pores, natural colour, a real lens, fine grain, off-centre composition, soft even light from no visible source. The uniforms are plain and matte, with a low standing collar and no visible fastening, and the only mark on each is its one small collar tab. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp or light fitting, no window, no knobs, dials, switches or cables. Clean and well kept. Never a render, a model or an illustration.
+
+Round 3, take 1 of 2, on round 2: **filed**:
+
+> Edit this photograph. Change these things only. First, the grey case on the bench is much smaller: half its present width and height, small enough to close two hands round, sitting under one flat spring clip. Second, the cord. It comes in straight and level from the left edge of the picture, just above the bench, and goes into the slot on the left of the case. It comes out of the slot on the right, goes up to his two hands, which hold it close together with finger and thumb just behind one short dark band, and the loose end beyond his hands floats away to the right in one long open curve and out of the picture. It does not loop back over the case, and there is no ring or closed loop anywhere. Third, his eyes are on the dark band between his fingers. Everything else stays exactly as it is: the faces, hair, skin, uniforms, collar tabs, positions, framing and light. Photographed, not rendered: natural colour, a little grain. No text, letters or numerals anywhere.
+
+### In His Own Hand
+
+Round 1, take 1 of 2, from the board in Mekk's portrait:
+
+> Documentary photograph taken inside the world by a 29th-century camera, available light, 16:9 landscape, close, at seated eye height over a control board on a spacecraft in a quiet hour of the afternoon: a letter has been read twice and put down.
+>
+> The attached photograph shows the board and the room. Keep them exactly: a wide, plain, matte, dark warm grey panel, sloping like a writing desk, with nothing lit on it, and along its top a narrow plain ledge; pale matte composite walls with rounded corners behind it. This picture shows the second board, the one on the right. There is no drawer in the picture, no envelope and no book.
+>
+> On the ledge, a little left of centre and in sharp focus, one single sheet of thin, matte, off-white writing material lies face up at a slight angle, slightly curled at one corner. It is closely covered from near the top to the foot with a person's handwriting in dark ink, small, upright and even, in one hand, with four short lines set apart above and the rest closer below, and a short signature at the foot. We see the sheet at a very low, raking angle, so that the lines are plainly handwriting and cannot be read. Beside it lies one plain matte stylus, not touched.
+>
+> The seat in front of the board is empty and turned a little aside. Nobody is in the picture. At the far left edge, out of focus, is the near corner of the first board, an arm's length away.
+>
+> Soft, even daylight-coloured light from no visible source.
+>
+> It is a real photograph with fine grain, a real lens, natural colour and an off-centre composition. No print, numerals, logos or signs, and no writing except on the one sheet. No screen, nothing that glows, no lamp fitting, no dials, knobs, cables, rivets or screws. Clean and well kept, no dirt, rust or clutter. Never a render, a model, an illustration or a painting.
+
+Round 2, take 2 of 2, on round 1: **filed**:
+
+> Edit this photograph. Change these things only. First, the sheet of paper no longer lies in the middle of the sloping board. It lies face up at the very top of the board, along the narrow ledge there, resting on the ledge with its lower edge hanging over onto the slope, a little left of the centre of the board, and the plain stylus lies on the ledge just to the right of it. We see the sheet at a much lower angle than before, foreshortened. Second, the handwriting on it is smaller, softer and slightly out of focus, small upright strokes in even lines, so that it is plainly handwriting and no word can be made out. The middle of the board is bare. The two boards, the empty chair, the walls and the light stay exactly as they are. No other text, letters or numerals anywhere.
+
+### At the Criterion
+
+Round 2, take 2 of 2, from the two portraits:
+
+> Documentary photograph taken inside the world by a 29th-century camera, held at standing eye height, never posed, available light, 16:9 landscape. At the two control boards of a spacecraft, ten minutes before the engines are lit: an older man has opened a drawer that has been shut for two hundred days.
+>
+> The first attached photograph shows the older man and his board. The second attached photograph shows the younger man. Keep both exactly: faces, skin, hair, beard, builds, deep olive uniforms and indigo tabs. Keep the board: a wide, plain, matte, dark warm grey panel sloping like a writing desk, nothing lit on it, a narrow ledge along its top, a shallow pale wooden drawer beneath.
+>
+> There are two of these boards, side by side, an arm's length apart, with a man seated at each, both facing the same way, toward our right. We stand to the left of the older man and a little in front of him, so he is near and large, left of centre, and the younger man sits beyond him, smaller and slightly out of focus. The older man's left hand, nearest to us, has drawn the drawer half open and rests on its edge. In the drawer lies one thing only: a flat, pale, sealed envelope as wide as a hand, face down, with one plain round dark blue seal across its flap. The seal has no mark on it. The older man looks down into the drawer. His eyes can be seen, and his face is grave and decided.
+>
+> The younger man sits upright with both hands resting at the near edge of his own board and his eyes straight ahead on it. He has just said something that cost him a good deal, and he is waiting. He does not look at the drawer or at the older man.
+>
+> Behind them are pale matte composite walls with rounded corners. No paper with writing, no buttons, no joystick, no headset, no straps.
+>
+> Photographed, not rendered: true skin with pores, natural colour, a real lens, fine grain, off-centre composition, soft even light from no visible source. The uniforms are plain and matte, with a low standing collar and no visible fastening, and the only mark on each is its one small collar tab. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp or light fitting, no window, no knobs, dials, switches or cables. Clean and well kept. Never a render, a model or an illustration.
+
+Round 3, take 1 of 2, on round 2: **filed**, tab redrawn:
+
+> Edit this photograph. Change these things only. The drawer does not come out of the side of the board. The side of the near board is plain and closed. The shallow pale wooden drawer slides out from under the front edge of the board, the edge nearest to the older man, straight toward him over his lap, and is half open. His left hand, the one nearest to us, rests on its front edge. In it, seen from above and from the side, lies the same flat pale envelope with its plain round dark blue seal. He looks down at it. Everything else stays exactly as it is: the faces, hair, skin, uniforms, collar tabs, positions, framing and light. Photographed, not rendered: natural colour, a little grain. No text, letters or numerals anywhere.
+
+### No Entry for That Day
+
+Round 1, take 1 of 2, from the two portraits:
+
+> Documentary photograph taken inside the world by a 29th-century camera, held at standing eye height, never posed, available light, 16:9 landscape. An afternoon on a spacecraft, in its small galley: a woman who has always had something in her hands sits at a table with nothing under them.
+>
+> The first attached photograph shows the woman. The second attached photograph shows the man and the galley. Keep both people exactly: faces, skin, hair, builds, deep olive uniforms, her copper tab and his grey-green one. Keep the plain pale wooden cupboards set flush in the wall.
+>
+> She is near to us and large, left of centre, seated at a bare pale table, facing us three-quarters. Both her hands lie flat and open on the bare table in front of her, a little apart, in sharp focus: strong, still, with nothing under them and nothing between them. Her eyes are lowered to her own hands and can be seen. She is a little surprised to find herself there, and she is staying. On the table by her elbow are a few crumbs and nothing else: no cup, no plate, no book, no paper.
+>
+> Behind her on the right, further away and slightly out of focus, the man stands at the counter with his back half turned to us, sleeves rolled up, folding a round of pale dough. A wide plain bowl stands beside him. He does not look round.
+>
+> The light is clear, pale and warm, the light of an ordinary afternoon indoors. Quiet, unhurried and kind. No strain between them, and no embrace, no glance, no smile for a camera. No apron, no taps, no stove, no hanging pans, no clock.
+>
+> Photographed, not rendered: true skin with pores, natural colour, a real lens, fine grain, off-centre composition, soft even light from no visible source. The uniforms are plain and matte, with a low standing collar and no visible fastening, and the only mark on each is its one small collar tab. No text, letters or numerals anywhere, no screen, nothing that glows, no lamp or light fitting, no window, no knobs, dials, switches or cables. Clean and well kept. Never a render, a model or an illustration.
+
+Round 2, take 2 of 2, on round 1: **filed**:
+
+> Edit this photograph. Change these things only. First, her lips are closed and her face is quiet, with her eyes lowered to her own hands on the table. Second, there are only four or five small crumbs on the table. Third, the pattern of bars on her copper collar tab stays as it is, and the man's jacket is loose and plain. Everything else stays exactly as it is: the faces, hair, skin, uniforms, collar tabs, positions, framing and light. Photographed, not rendered: natural colour, a little grain. No text, letters or numerals anywhere.
