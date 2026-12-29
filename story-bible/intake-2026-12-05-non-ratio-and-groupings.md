@@ -45,7 +45,7 @@ Each stands on the recommendation unless he overrules.
 1. The plane layer is taken above the line (recommended), or the line only.
 2. The triad is the plane's points and lines (recommended), or no geometry is designed yet.
 3. No grouping of Metawrights or regimes finer than the floor (recommended); or a rung above the regime by logic alone; or a lineage among Metawrights.
-4. The absence of kinship and dealings among Metawrights is asserted in the story bible (Fable's recommendation), or left unruled. Opus settled it as left unruled, by the precedent *explain the epistemology, never invent the fact*; the reasoning is in `regime-groupings.md`. He may overrule it.
+4. The absence of kinship and dealings among Metawrights is asserted in the story bible (Fable's recommendation), or left unruled. Opus settled it as left unruled, by the precedent *explain the epistemology, never invent the fact*; the reasoning is in `regime-groupings.md`. Confirmed by him on 29 December 2026, verbatim *"3a"* (`origin: accepted`; the alternative offered was to assert that there is none).
 
 ## Ruled
 

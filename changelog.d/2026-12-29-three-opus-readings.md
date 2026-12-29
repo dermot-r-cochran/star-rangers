@@ -1,0 +1,3 @@
+### Changed
+
+- **Three readings Opus had settled alone, put to Dermot and answered** (story bible and `CLAUDE.md` only, 2026-12-29). Ending a rogue made mind now meets a slightly lower bar than taking a human life, and only when necessary (`origin: accepted`, option (b) against the recommendation; the condition, and *very close* to the human bar, are `origin: his`). Only a little certainty is given up, not personhood or rank (`origin: extension`; `story-bible/intake-2026-12-07-defence-systems.md`, addendum). Two are confirmed, `origin: accepted`: the approval of Arashobal's elders stays counsel (`story-bible/intake-2026-10-17.md`), and kinship among Metawrights stays unruled (`story-bible/regime-groupings.md`, `story-bible/intake-2026-12-05-non-ratio-and-groupings.md`).
