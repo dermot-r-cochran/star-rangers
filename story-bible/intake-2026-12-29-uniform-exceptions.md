@@ -12,7 +12,7 @@ He was reminded of his ruling of 10 September 2026 (*"there are no plain clothes
 
 ## Decisions
 
-1. **Musicians are not always required to wear the uniform.** `origin: his`. When they are and are not is not stated.
+1. **Musicians are not always required to wear the uniform.** `origin: his`. When was answered later the same day (addendum below).
 2. **Provost detectives may wear a suit, or be undercover.** `origin: his`. This amends the 10 September ruling.
 3. **Undercover only among Rangers.** `origin: accepted`, option (a). Not taken: (b) inside a polity whose government has been told; (c) anywhere, unannounced. The invitation rule stands.
 4. **S05E00C03, one word.** `origin: accepted`. *"The Corps had no Rangers out of uniform except the ones who were off duty"* becomes *"The Frontier Corps had no Rangers…"*. The alternative was to leave a line the ruling made untrue. Kane is a Frontier Corps Chief, and the scene is unchanged.
@@ -21,3 +21,9 @@ He was reminded of his ruling of 10 September 2026 (*"there are no plain clothes
 ## Where it lands
 
 `src/lore/rank-insignia-and-uniform.md` (*Why a Uniform at All*), one sentence on `src/characters/tissadelle-shepherd.md`, S05E00C03, and `CLAUDE.md`. `src/lore/eden-bureau-uniform.md` was read and stands: its undercover officers are the bureau's.
+
+## Addendum, the same day: when a musician wears it
+
+> Some bands do wear uniforms - it depends on the occasion
+
+`origin: his`. The uniform page says so. It adds one case already in the record: S01E00C06, where Shepherd, a Novice placed with a civilian band, is told *"You sing in your own clothes"*. Which occasions call for the uniform is not listed, and nothing needs it to be.

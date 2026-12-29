@@ -322,7 +322,7 @@ exists to fix (a solid crest, one mark repeated for three, a luminous tab,
 tailored ornament). The rank is her Season 5 Line Captain tab: three
 concentric rings, and no coloured insert because the command ladder carries
 none above Chief. No corps badge is named because general operations is not
-one of the eight corps. **Where the result goes is Dermot's call**: as
+one of the ten corps. **Where the result goes is Dermot's call**: as
 reference it files under `reference-art/`; as a replacement for the published
 portrait it is a new character image, draft-and-stop, with the prompt
 recorded in `image-prompts.md` alongside.
