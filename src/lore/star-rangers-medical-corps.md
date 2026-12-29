@@ -19,7 +19,7 @@ The **Star Rangers Medical Corps** is one of the specialist corps of the Star Ra
 
 The Corps has a college at [the Academy](/star-rangers/lore/star-rangers-academy/), which owns its certification criteria and examines against them. The Academy keeps a school for each branch of a corps. The record names no branch of the Medical Corps, and so no school.
 
-Its badge is a lens, two curves meeting at two points. It is the only curved device among [the eight corps badges](/star-rangers/lore/rank-insignia-and-uniform/), and that makes it findable by touch. The page on [guild distinctions](/star-rangers/lore/guild-distinctions/) takes it as the comparison for a mark that a hand can read. Every corps badge is struck in one finish, and colour distinguishes no corps.
+Its badge is a lens, two curves meeting at two points. It is the only curved device among [the ten corps badges](/star-rangers/lore/rank-insignia-and-uniform/), and that makes it findable by touch. The page on [guild distinctions](/star-rangers/lore/guild-distinctions/) takes it as the comparison for a mark that a hand can read. Every corps badge is struck in one finish, and colour distinguishes no corps.
 
 ## The Finding
 

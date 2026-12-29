@@ -13,7 +13,7 @@ Then, to the list of findings and two choices:
 ## The two choices
 
 1. **Who else can live in Earthlike conditions.** `origin: accepted`. Three pages said no other people is natively compatible with Earthlike gravity or atmosphere. Fliade's people are, by his *"Option A"* on its air (`intake-2026-10-03.md`) and its gravity (`intake-2026-12-04-gravity.md`). Chosen: (a), the claim is narrowed to the whole human envelope, so Tír na nÓg stays the singular exception (`intake-2026-10-17.md`). Not taken: (b), Fliade named as an exception.
-2. **Corps badges.** `origin: accepted`. The uniform page said every corps has one and listed eight. Chosen: (a), none is on file for the Music Corps or the Provost Corps, and the page says so. Not taken: (b), design two.
+2. **Corps badges.** *(Superseded the same day by his "Design missing badges if needed": `intake-2026-12-29-two-corps-badges.md`.)* `origin: accepted`. The uniform page said every corps has one and listed eight. Chosen: (a), none is on file for the Music Corps or the Provost Corps, and the page says so. Not taken: (b), design two.
 
 ## Mended with them
 
