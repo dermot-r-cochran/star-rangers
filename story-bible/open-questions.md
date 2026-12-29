@@ -10239,7 +10239,7 @@ Two comparisons at his ask, canon unmoved. Open from them:
 
 ## The uniform, and its equivalents — `intake-2026-09-10.md`, fourth section — nothing open; the per-species media are fill-when-a-page-needs-one (the *OPEN* label corrected 2 November 2026)
 
-Ruled 10 September 2026 and realized on the uniform page. Open from it:
+Ruled 10 September 2026 and realized on the uniform page. **Amended 29 December 2026:** musicians and Provost detectives are exceptions, and undercover is only among Rangers (`intake-2026-12-29-uniform-exceptions.md`). Open from it:
 
 - **The medium of each people's uniform equivalent** — shapes per species in
   `species-design.md`; none asserted until a page needs one.

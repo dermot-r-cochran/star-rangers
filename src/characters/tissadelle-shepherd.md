@@ -120,7 +120,7 @@ Both relationships begin at Starwarden, in the same week of 2829 ([Not Asked (S0
 
 In public every member answers to *Tissadelle*, and none of them says directly who is fronting. A change of front is not announced, and a colleague is not told. Her mother, [Órla Shepherd](/star-rangers/characters/orla-shepherd/), can tell the difference anyway: she reads it in micro-expressions, the way she reads weather.
 
-Some members look like the body they share and are told apart by how they dress. Others are more distinctive in a form of their own, Tobble and Asteria among them. Each keeps a style of dress, in the inner world and off duty, where what the body wears changes with whoever is fronting. On duty it does not show. The Rangers have no plain-clothes roles, and every member who fronts on duty does so in the same uniform ([Rank, Insignia and Uniform](/star-rangers/lore/rank-insignia-and-uniform/)).
+Some members look like the body they share and are told apart by how they dress. Others are more distinctive in a form of their own, Tobble and Asteria among them. Each keeps a style of dress, in the inner world and off duty, where what the body wears changes with whoever is fronting. On duty it does not show. Every member who fronts on duty does so in the same uniform ([Rank, Insignia and Uniform](/star-rangers/lore/rank-insignia-and-uniform/)).
 
 ## Tobble
 
