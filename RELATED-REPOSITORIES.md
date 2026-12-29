@@ -178,8 +178,8 @@ reference for how a thing is done here:
 
 - **`dermot-r-cochran/careful-memory`**, **`dermot-r-cochran/world-model`**,
   **`dermot-r-cochran/foundation-model`**, **`dermot-r-cochran/shadow-architect`**,
-  **`dermot-r-cochran/visual-llm`**, with `swarm`, `Voting` and the ADM
-  above.
+  **`dermot-r-cochran/visual-llm`** (frozen since 29 December 2026, real
+  defects only), with `swarm`, `Voting` and the ADM above.
 - **`dermot-r-cochran/virtual-anthropology`** — *The Archipelago*, a
   deterministic, event-sourced virtual civilisation of simulated digital
   persons across four law-governed islands, with a research pipeline that
