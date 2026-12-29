@@ -293,7 +293,7 @@ const PLACE_RULES = {
     polity: 'unknown',
     polity_pages: ['formation-of-star-rangers'],
     peoples: ['Krenyi'],
-    evidence: ['a Survey Corps post with a Starwarden answering for it and a crew drawn from several peoples', 'the second Krenyi in the record to serve at Threshold']
+    evidence: ['a Survey Corps post with a Starwarden answering for it and a crew drawn from several peoples', 'the third Krenyi in the record to serve at Threshold']
   },
   'tsittak': {
     polity: 'independent',
