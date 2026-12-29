@@ -7,7 +7,6 @@ description: "The Star Rangers Medical Corps as the record holds it: a corps who
 plain: "The Star Rangers Medical Corps is the part of the Rangers that looks after the health of the people who serve. When it says something about a Ranger's health, that is called a finding, and no captain of any rank can change it. Bodies differ from one people to another, so the Corps works out for each people how long a Ranger may serve. It reads a Ranger's own health record only if she agrees, or if she is too hurt to say. Three chapters name the Corps, and the record names one of its medics. It does not say when the Corps began or who leads it."
 known: specialist
 known_note: "Known across the Rangers, whose relief lists and renewals carry its findings."
-revealed_by: s01e00c09
 ---
 
 The record has no account of this corps as a whole. It has a rule, a column on a relief list, and one medic.
