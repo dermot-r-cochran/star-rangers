@@ -18,7 +18,7 @@ Ask a Ranger why the ranks sound like a navy and most will shrug: ships and stat
 
 The rank structure reads oddly on first encounter because it is not one lineage. It is two, spliced together at founding.
 
-The lower and middle ranks, Novice through Chief, read like a certification career track because that is exactly their institutional ancestor: the promotion-by-review, competency-graded culture the [Safety Corps](/star-rangers/lore/star-rangers-safety-corps/) carried in from seven centuries of civil standards-body service, absorbed into the Star Rangers at the same founding moment. Advancement through this half of the ladder is documented, examined, and appealable, the same way a certification is.
+The lower and middle ranks, Novice through Chief, read like a certification career track because that is exactly their institutional ancestor: the promotion-by-review, competency-graded culture the [Safety Corps](/star-rangers/lore/star-rangers-safety-corps/) carried in from more than six centuries of civil standards-body service, absorbed into the Star Rangers at the same founding moment. Advancement through this half of the ladder is documented, examined, and appealable, the same way a certification is.
 
 The upper ranks, Starwarden and above, read like a navy because their institutional ancestors were vessel and station commanders, many of them veterans of deep-space command rather than MSC staff postings, who reached for vocabulary that centuries of watch-standing had already proven: unambiguous, well understood, built for environments where the wrong person hesitating for the wrong reason is how people die.
 

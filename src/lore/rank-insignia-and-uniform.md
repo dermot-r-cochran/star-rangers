@@ -20,13 +20,13 @@ The [charter's neutrality clause](/star-rangers/lore/formation-of-star-rangers/)
 
 What replaced the forbidden ornament was function. A rank tab tells a Safety Corps inspector what a Ranger is authorized to command. A certification patch tells them what a Ranger is qualified to do. The two are deliberately never the same mark, because rank and qualification fail independently and a uniform that conflated them would hide that fact exactly when it mattered.
 
-**There is a third mark, and it follows the same reasoning.** Each corps carries its own badge, and branches within a corps carry their own beneath it: a device saying which part of the service this officer belongs to. It is never the rank tab and never the certification plate, for the reason the pair above already gives: corps, rank and qualification fail independently of one another. An officer can be posted out of a corps and keep her rank, hold a certification her corps rarely uses, or command a section of a corps she did not climb through. A uniform that ran the three together would conceal exactly those cases.
+**There is a third mark, and it follows the same reasoning.** A corps carries its own badge, and branches within a corps carry their own beneath it: a device saying which part of the service this officer belongs to. It is never the rank tab and never the certification plate, for the reason the pair above already gives: corps, rank and qualification fail independently of one another. An officer can be posted out of a corps and keep her rank, hold a certification her corps rarely uses, or command a section of a corps she did not climb through. A uniform that ran the three together would conceal exactly those cases.
 
 **A corps badge is not a faction crest, and the distinction is the whole of why it is allowed.** What the neutrality clause forbids is a mark that gives a party to a dispute a reason to read a Ranger as taking a side: a government's flag, a world's arms, one polity's honour. A corps device says which part of the Rangers arrived. Every party on every side of a dispute is looking at the same service either way, which is precisely the thing the clause exists to protect.
 
 ## The Uniform
 
-The standard field uniform is a modular shell over a thermal-and-pressure liner, not a single garment cut to one body plan. It has to work across a service that includes [Krenyi](/star-rangers/lore/krenyi/) like [Syra](/star-rangers/characters/syra/), [Pelagene Littoral](/star-rangers/lore/pelagene-littoral/) surveyors like [Mira of Brine](/star-rangers/characters/mira-of-brine/), [Veyr Basaltborn](/star-rangers/lore/veyr-basaltborn/) specialists like [Qiren Tal](/star-rangers/characters/qiren-tal/), [Serephine Dunekin](/star-rangers/lore/serephine-dunekin/) scouts like [Sethka Ru](/star-rangers/characters/sethka-ru/), and analytical chassis like [Rook-7](/star-rangers/characters/rook-7/). Rook-7 has no garment at all and mounts its marks directly on the hull, as a Veyr seats theirs on the lattice.
+The standard field uniform is a modular shell over a thermal-and-pressure liner, not a single garment cut to one body plan. It has to work across a service that includes [Krenyi](/star-rangers/lore/krenyi/) like [Syra](/star-rangers/characters/syra/), [Pelagene Littoral](/star-rangers/lore/pelagene-littoral/) surveyors like [Mira of Brine](/star-rangers/characters/mira-of-brine/), [Veyr Basaltborn](/star-rangers/lore/veyr-basaltborn/) specialists like [Qiren Tal](/star-rangers/characters/qiren-tal/), and [Serephine Dunekin](/star-rangers/lore/serephine-dunekin/) scouts like [Sethka Ru](/star-rangers/characters/sethka-ru/). A Veyr wears no garment at all and seats the marks directly on the lattice. An analytical chassis would mount them on its hull in the same way, were one to hold a Corps rank.
 
 That is the entire reason insignia is never sewn on. Every rank and certification mark is a magnetically-seated tab or plate, sized and positioned per body plan by the wearer's own quartermaster record, and moved to a new shell without re-issue whenever the uniform underneath it changes. A robotic chassis wears the same tab standard as a human sleeve. It is simply bolted to a different surface.
 
@@ -81,7 +81,7 @@ The word *smart* survives because a cadet's first hour in a shell that warms its
 
 ## Corps and Branch Badges
 
-Every corps carries a device, and a branch inside a corps carries its own beneath it. The system is two levels deep and stops there, on the same instinct that keeps the rank ladder legible: a mark nobody can hold in their head is a mark nobody reads.
+A corps carries a device, and a branch inside a corps carries its own beneath it. Eight corps badges are on file, and they are set out below. None is on file for the [Music Corps](/star-rangers/lore/star-rangers-music-corps/) or the Provost Corps, and the record does not say why. The system is two levels deep and stops there, on the same instinct that keeps the rank ladder legible: a mark nobody can hold in their head is a mark nobody reads.
 
 ### The Two Rules That Keep Them Apart From Rank
 
@@ -94,7 +94,7 @@ That also decides the vocabulary. Rank owns bars, stripes, chevrons, stars, ring
 Two consequences follow and are worth stating because they look like omissions:
 
 - **Colour distinguishes no corps.** All badges are struck in one finish, matte where a rank tab is plain-finished. Colour is already spoken for: the rank tab keys it to service track. A set that survives monochrome survives emergency lighting, smoke, and eyes that sort colour differently.
-- **Position is not fixed by the standard.** It cannot be. This is a service with Krenyi, Pelagene, Veyr and Serephine officers and analytical chassis in it, and a rule naming a shoulder assumes a shoulder. The badge is seated per body plan by the wearer's own quartermaster record, exactly as every other tab is, and the only fixed requirement is that it never sits where that wearer's rank tab sits.
+- **Position is not fixed by the standard.** It cannot be. This is a service with Krenyi, Pelagene, Veyr and Serephine officers in it, and a rule naming a shoulder assumes a shoulder. The badge is seated per body plan by the wearer's own quartermaster record, exactly as every other tab is, and the only fixed requirement is that it never sits where that wearer's rank tab sits.
 
 ### The Eight
 
@@ -130,7 +130,7 @@ Branch devices sit inside the corps outline. The [Safety Corps](/star-rangers/lo
 **The badges obey every constraint the rest of the uniform does**, which is what makes them permissible rather than an exception carved out of the standard:
 
 - **Shapes, not words.** A service carrying Krenyi, Pelagene, Veyr and Serephine officers alongside humans cannot put its corps into any one people's alphabet any more than it can put its chain of command there. A geometry has no first language.
-- **Seated, not sewn** — the same magnetic tab-and-plate standard, sized and positioned per body plan by the wearer's own quartermaster record, so a badge moves to a new shell without re-issue and bolts to an analytical chassis as readily as it seats on a sleeve.
+- **Seated, not sewn** — the same magnetic tab-and-plate standard, sized and positioned per body plan by the wearer's own quartermaster record, so a badge moves to a new shell without re-issue and would bolt to an analytical chassis as readily as it seats on a sleeve.
 - **No name, still.** A badge says which part of the service, never which officer. Nothing on the change above touches the rule that no Ranger's name is written on their clothing.
 - **Never the rank tab.** Different position, different finish, and the two are not permitted to resemble each other.
 
