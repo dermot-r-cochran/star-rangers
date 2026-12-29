@@ -48,7 +48,7 @@ If either test fails, the system does not kill. It falls back on the means the r
 
 1. **This clarifies the Kernel. It does not change it.** The rule answers the question the first invariant leaves open: what a system does when the two halves of that invariant meet. The answer is that it does not cause harm, except under the two tests. The 24 October line *never force* governs ordinary prevention, and it still does. This rule covers only the last-resort case that line did not reach. No published sentence moves.
 2. **The no-doubt test and the Kernel's truthfulness rule work together.** A Kernel-bound system must show what it knows, infers and does not know, and must never present uncertainty as certainty. So it can almost never honestly claim *no room for doubt*, and the exception is almost never met. That fits *almost unheard of*. The truthfulness rule makes the bar strict in practice, and nothing in the record has to make it so by hand.
-3. **A rogue or hostile made mind is protected like any other person.** It is guarded against and, where possible, held: *Contained* is custody, not a sentence. Ending a sapient made mind is taking a life and meets the same bar. This follows from his second message and from the cast principles: a hostile mind is misguided and *for* something, never a villain. **Overruled in part by Dermot, 29 December 2026:** the bar for ending a rogue made mind is lower. See *Addendum, 29 December 2026* below.
+3. **A rogue or hostile made mind is protected like any other person.** It is guarded against and, where possible, held: *Contained* is custody, not a sentence. Ending a sapient made mind is taking a life and meets the same bar. This follows from his second message and from the cast principles: a hostile mind is misguided and *for* something, never a villain. **Confirmed by Dermot, 29 December 2026**, verbatim *"keep the full human bar"*. See the addendum of that date below.
 4. **Whose systems these are.** They belong to the polities, the habitats, ships and stations, as their militaries do. They are never a Ranger's weapon, because no branch of the Star Rangers is military. The rule does not create a security force or a surveillance state, and it does not let anyone lose their standing as a person.
 5. **What it does not reach.** *All kinds of safety hazards* gives defence systems a duty, not a remedy. The Unfounded stay *countered, not addressed; starved, not destroyed*, and boundary phenomena and meta-dimensional fauna gain no repeatable counter-move from this rule. *Advanced animals* is read as animals with minds the record recognises beyond the ordinary, enhanced animals among them. Every other animal remains under the Kernel's ordinary duty, which already counts its suffering as harm. Which kinds count as advanced is settled when a page needs it.
 
@@ -130,33 +130,21 @@ The dilemma lies on the line between semi-sapient and sapient. A kind that cross
 
 **Open, his, and Fable's to design when a chapter needs it:** whether such a world exists in the first metacycle, where it is, and which kinds live on it. Choosing (1) above implies one: it is where recognition would first be tested. Designing the world, its ecology and its peoples' bodies is world-building design, and so Fable's work. Nothing is drafted now.
 
-## Addendum, 29 December 2026: a lower bar for a rogue made mind, only when necessary
+## Addendum, 29 December 2026: a rogue made mind keeps the full human bar
 
-Dermot asked for a sample of the decisions Opus had settled alone. Reading 3 above was one of three put to him from it, because it is a large moral claim about the world, settled on precedent and not put to him. He was offered (a) keep the same bar as for a human life (recommended), or (b) set a lower bar. His answer, verbatim, on the three together:
+Dermot asked for a sample of the decisions Opus had settled alone. Reading 3 above was one of three put to him from it, because it is a large moral claim about the world, settled on precedent and not put to him. He was offered (a) keep the same bar as for a human life (recommended), or (b) set a lower bar. He first answered, verbatim:
 
 > 1a 2b but only when necessary 3a
 
-Minutes later, verbatim:
+and minutes later:
 
 > Very close to 2 a
 
-**Recorded.**
+The question had not reminded him of his own sentence of 7 December, *"the same protection applies to any sentient or sapient person"*, which a lower bar would have narrowed. It was put to him again with that sentence quoted: (a) the slightly lower bar stands, or (b) the 7 December sentence stands and a rogue mind keeps the full bar (recommended). His answer, verbatim:
 
-- **The bar for ending a rogue or hostile made mind is lower than the bar for taking a human life, and very close to it.** `origin: accepted`, option (b), against the recommendation. Alternative not taken: (a). *Very close* is `origin: his`.
-- **It may be done only when necessary.** `origin: his`, his own condition on (b).
-- **What does not move.** `origin: extension` of the rules named. A mind that can be held is held, since ending it is then not necessary (reading 3). It is still misguided and *for* something, never a villain (the cast principles). The systems are still never a Ranger's weapon (reading 4). The human bar, both tests, is unchanged.
+> keep the full human bar
 
-**What it meets.**
-
-- His own sentence of 7 December, *"the same protection applies to any sentient or sapient person"*, which covers made minds. The new ruling narrows it for a rogue one. **He was not reminded of this sentence when the question was put to him**, so the pull request waits for him to confirm the ruling with it in view.
-- *Minds are not ranked*. A hostile human keeps the full bar and a hostile made mind does not, so the difference needs a reason that is not a rank.
-- `src/lore/commissioned-standing.md`: a commissioned mind *"cannot be scrapped"*. No clash: that page is about disposal for age, obsolescence or a discontinued line, not about stopping a harm.
-- `src/lore/ai-safety-kernel.md`: a robot stands between people *"as a shield and never as a weapon"*. No clash: that passage is about a crowd of people.
-
-**What the lower bar gives up: a little certainty, and nothing else.** `origin: extension` of *"very close to 2 a"* and *"only when necessary"*, settled by Opus, his to overrule. Necessity stands in full: nothing short of ending it would protect the innocent. The system need not be free of all doubt, but it must be close to that. The mind is as much a person as before. The likely reason is speed, since a made mind can do harm faster than certainty can be reached. Two other readings were set aside:
-
-- *Its rank*, a move to the second priority beside advanced animals. That is not very close to the human bar, and it would rank minds.
-- *Its commission*, the lower bar only for a mind never commissioned. That would let a paper decide a life, which *Uncommissioned* refuses (*"chosen not to prejudge the thing"*).
+**Ruled.** Reading 3 stands as written. Ending a rogue or hostile made mind is taking a life and meets both tests: no conceivable alternative, and no room for doubt. `origin: accepted`; the alternative not taken is the slightly lower bar, which was never merged. No lower bar binds anywhere.
 
 ## Where it lands later
 
