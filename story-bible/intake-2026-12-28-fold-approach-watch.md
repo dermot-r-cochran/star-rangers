@@ -1,5 +1,7 @@
 # Intake, 28 December 2026: the fold-approach watch, a lore page
 
+**RULED 29 December 2026**, his *"All as recommended"* (`origin: accepted`): (a) on both points raised below. The words are in `open-questions.md`.
+
 One question is raised and none is put to him as a block: `open-questions.md` gains one entry, *The fold-approach watch: its hours, and what is in the housings*, with a recommendation that changes nothing on the page. Everything chosen is listed under *Chosen, not ruled*. Every seam found between the chapters is listed under *Seams found and not mended*. All of it is his to amend.
 
 **What this is.** One new lore page, `src/lore/eden-fold-approach-watch.md`, titled *The Fold-Approach Watch*: the Star Rangers' compartment behind the hatch on Eden's ring, its six instruments, its log and the officers who stand it. Twenty-three chapters of Seasons 4, 9 and 10 name the watch in their `location:` and it had no page (`ls src/lore`, and `git grep -il "fold-approach watch" src/lore src/glossary src/codex` found only the two offices' pages). The page gathers what the chapters say. **It invents no custom, no person, no date and no figure.** No chapter is edited, no `canon_facts` change, no image is made and no image prompt is written. Drafted by Fable (Fable 5.2) in the weekly scheduled pass, on a brief from another session. The form follows `eden-passage-oversight.md` and its intake of 26 December.

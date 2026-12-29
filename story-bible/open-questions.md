@@ -276,7 +276,9 @@ the 21 December triage left.
 
 ---
 
-## Compact Administration: the Governor's office, the pictures, and the sheet's words — `intake-2026-12-29-compact-administration.md`, 29 December 2026 — RAISED by Fable while gathering the lore page; NOT RULED; nothing waits on it
+## Compact Administration: the Governor's office, the pictures, and the sheet's words — `intake-2026-12-29-compact-administration.md`, 29 December 2026 — RAISED by Fable while gathering the lore page; RULED 29 December 2026, *"All as recommended"* (`origin: accepted`), (a) on all three
+
+**Ruled 29 December 2026, (a) on all three.** 1: the Governor's office is an office of the Administration, as the page has it. 2: the frames stay; the note and the two prompt lines in `images.md` now follow his ruling of 24 December. 3: both chapters stay as they are, and *referred* is the task force's own word.
 
 **Not a block.** The page *Compact Administration* (`src/lore/compact-administration.md`) is published. It follows his ruling of 24 December 2026 that the Compact's own offices stand on none of the five habitats, and marks absent where they do stand. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other fifteen seams, and everything chosen, are in the intake.
 
@@ -302,7 +304,9 @@ the 21 December triage left.
 
 ---
 
-## The Tideward Sisterhood: three places where published pages disagree, and one reading — `intake-2026-12-29-tideward-sisterhood.md`, 29 December 2026 — RAISED by Fable while gathering the lore page; NOT RULED; nothing waits on it
+## The Tideward Sisterhood: three places where published pages disagree, and one reading — `intake-2026-12-29-tideward-sisterhood.md`, 29 December 2026 — RAISED by Fable while gathering the lore page; RULED 29 December 2026, *"All as recommended"* (`origin: accepted`), (a) on all four
+
+**Ruled 29 December 2026, (a) on all four.** 1: both pages stay as they are on the charter. 2: the line on the Abbess's page now reads *Answered the court from the Long Accounting*. 3: what the order itself can date stays unstated. 4: whether a sister works the ground stays absent until a chapter shows it.
 
 **Not a block.** The page *The Tideward Sisterhood* (`src/lore/tideward-sisterhood.md`) is published, and it states neither side of any of these. Each was found in pages published before it and was left as found. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other eleven seams, and everything chosen, are in the intake.
 
@@ -353,7 +357,7 @@ Dermot asked on 28 December 2026, verbatim (`origin: his`): *"Start the characte
 
 ---
 
-## The fold-approach watch: its hours, and what is in the housings — `intake-2026-12-28-fold-approach-watch.md`, 28 December 2026 — RAISED by Fable while gathering the lore page; NOT RULED; nothing waits on it
+## The fold-approach watch: its hours, and what is in the housings — `intake-2026-12-28-fold-approach-watch.md`, 28 December 2026 — RAISED by Fable while gathering the lore page; RULED 29 December 2026, *"All as recommended"* (`origin: accepted`), (a) on both: the hours and the housings stay unstated until a chapter or a picture needs them
 
 **Not a block.** The page *The Fold-Approach Watch* (`src/lore/eden-fold-approach-watch.md`) is published with both points marked as things the record does not hold. Each is a design point that a later chapter at the hatch might want. `origin: extension` for the page; the options below are proposals only.
 
@@ -2121,7 +2125,7 @@ About a dozen distant regions and five new peoples, the tessellate beings among 
 
 **The tessellate beings' date:** (b) ruled, it stays open, as on 14 December 2026, and is fixed when the first season is planned. Four new peoples are known by 4275 without them. Not taken: (a) they arrived by 4275.
 
-## The Barsuni, a people of the Fifth Millennium whose magic is empirical — `intake-2026-12-22-fifth-millennium-workings-people.md`, 22 December 2026 — RECORDED (*"Yes, record it"*, `origin: accepted`); DESIGNED by Fable and RULED 23 December 2026, all twelve as recommended (*"All as recommended"*, `origin: accepted`), `design-2026-12-23-barsuni.md`; his question about science: *when ready* SETTLED BY FABLE 28 December 2026 (his to overrule), *an archetype* left for him as three options
+## The Barsuni, a people of the Fifth Millennium whose magic is empirical — `intake-2026-12-22-fifth-millennium-workings-people.md`, 22 December 2026 — RECORDED (*"Yes, record it"*, `origin: accepted`); DESIGNED by Fable and RULED 23 December 2026, all twelve as recommended (*"All as recommended"*, `origin: accepted`), `design-2026-12-23-barsuni.md`; his question about science: *when ready* SETTLED BY FABLE 28 December 2026 (his to overrule), *an archetype* RULED 29 December 2026, (a), the asking is the archetype and not science, his *"All as recommended"* (`origin: accepted`)
 
 His words, verbatim: *"A newly discovered fifth millennium people with primitive or early medieval technology and an apparent system of magic based on empirical solutions without understanding of science."* They are one of the four new peoples known by 4275 besides the tessellate beings, so three are still open.
 
@@ -2149,7 +2153,7 @@ His words, verbatim: *"A newly discovered fifth millennium people with primitive
 **His question about science, triaged 28 December 2026 (Fable).** His words: *"Is science an archetype and will all people discover it when ready?"* It holds two questions, and the record answers one of them.
 
 - **Will all people discover it when ready? Settled by Fable 28 Dec 2026, his to overrule: no, nothing guarantees it.** `src/lore/civilisation-comparison.md` already says so in the Archive's own voice: *"Technological levels are not points on a single scale, and this record does not rank peoples on one"*, with no ladder of rungs climbed in one sequence, and *"no two worlds asked the same questions in the same order"*. *When ready* would make science a rung, so the published page answers it. The Barsuni may come to science, or may go on answering their questions another way, and neither is a lower stage. Story bible only; no page changes. `origin: extension`, of that page.
-- **Is science an archetype? Left for him, and no decision is owed before a treatment brings the Barsuni into contact.** It would be a new statement about the Conceptual and Templatic layers, and no page makes it either way (the intake's search). Three options:
+- **Is science an archetype? RULED 29 December 2026, (a), his *"All as recommended"* (`origin: accepted`): the archetype, if there is one, is the asking.** As first put to him: It would be a new statement about the Conceptual and Templatic layers, and no page makes it either way (the intake's search). Three options:
   - (a) **Recommended.** The archetype, if there is one, is the asking: noticing, trying, and keeping what works. Science is a discipline a people may build on it, and a working is another. This is the answer the intake offered.
   - (b) Science is itself an archetype, a form any mind may meet. Peoples still meet it in their own order or not at all, by the half settled above.
   - (c) The record does not say. A Codex author may argue either, valid for its author.
