@@ -41,7 +41,7 @@ The missing field gives one thing back. On Earth the aurora gathers round the po
 - Under the **United Space Consortium**, Mars-orbital interests sat close enough to Solar Command to informally out-influence Earth-based delegations on procedural matters. It was a structural advantage the USC's own charter never formally acknowledged.
 - Under **the Imperium**, the Inner System Defence Fleet's officer corps was Mars-headquartered from its first unified command structure onward. This was the institution that ended the Coherence Wars and then ruled for sixty years. Command culture on Mars during this period ran openly stratified by service record, exactly as Imperium doctrine prescribed everywhere else.
 - The **Military Space Command** kept Solar Command on Mars without debate. It kept, too, the overcentralization its own historians would later name as a structural flaw: a single-habitat incident elsewhere in the system still routed through Mars for resolution, adding weeks to decisions that boundary environments needed answered in hours.
-- Today's **Solar System Defence Command**, narrowed and civilian-overseen under the Consolidation Accords, maintains Solar Command on Mars still. It is smaller in mandate than its predecessors, but occupies the same command floor as all three.
+- Today's **Solar System Defence Command**, narrowed and civilian-overseen under the Consolidation Accords, maintains Solar Command on Mars still. It is smaller in mandate than its predecessors, but occupies the same command floor as every one of them.
 
 ## Martian Civic Life
 

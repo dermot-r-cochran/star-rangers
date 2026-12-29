@@ -11,7 +11,7 @@ image_alt: "Adaeze Okafor, a Black woman with her natural hair drawn back, in a 
 description: "The civilian sister of Patience First's boundary analyst, who wrote to the Military Space Command ten times, got a form letter, and spent savings that would not survive a second trip to sit across a desk on Mars and ask the only question she had actually asked: what happened to her."
 ---
 
-Adaeze Okafor is the civilian voice of the founding era: one sister, one form letter, ten replies, and a desk on Mars.
+Adaeze Okafor is the civilian voice of the founding era: one sister, one form letter, ten letters of her own, and a desk on Mars.
 
 The form letter had arrived eleven months before she came to Mars. *The Military Space Command regrets to confirm that the vessel Patience First, having departed Eden Space Habitat without operational authorisation, falls outside the scope of Command liability, inquiry findings, or survivor support. This correspondence closes the matter absent new information.* She wrote back nine times, and the tenth letter went unanswered entirely, so she took the transit to Mars herself, on savings that would not survive a second trip.
 

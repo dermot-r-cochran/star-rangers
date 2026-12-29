@@ -74,7 +74,7 @@ And the privacy answer collapses at exactly this point. Granted that the model h
 
 ### 3. The animal was not asked either
 
-The [Kernel's first invariant](/star-rangers/lore/ai-safety-kernel/) counts harm to an animal as harm, and has since ratification, without the animal needing standing to claim it. Specialist Egede's strongest argument — that nothing is done to the Anstolik's mind — concedes the question instead of answering it. Nobody alleged the herd would be altered. The question is whether a member of a first-contact world's biosphere may be fitted as survey equipment because it goes where we have agreed not to go. That is [the same asymmetry this world already puts to the charter](/star-rangers/lore/planets/fliade/), arriving a second time in a smaller body.
+The [Kernel's first invariant](/star-rangers/lore/ai-safety-kernel/) counts harm to an animal as harm, and has since ratification, without the animal needing standing to claim it. Specialist Egede's strongest argument — that nothing is done to the Anstolik's mind — concedes the question instead of answering it. Nobody alleged the herd would be altered. The question is whether a member of a first-contact world's biosphere may be conscripted as survey equipment because it goes where we have agreed not to go. That is [the same asymmetry this world already puts to the charter](/star-rangers/lore/planets/fliade/), arriving a second time in a smaller body.
 
 ### 4. The premise is not established
 

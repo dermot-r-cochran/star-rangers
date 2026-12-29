@@ -36,9 +36,11 @@ She did not ask her daughter to break Ranger protocol for her. She asked a narro
 
 ## As Remembered
 
-After Dock Seven, in the autumn of 2831 UCSD, Órla appears twice more in the record, and in neither is she on Tír na nÓg. Both chapters are set inside the interior Shepherd's mind keeps after the closure, and both name her *as remembered*: a figure of memory, not the woman on the croft. The record does not follow the woman on the croft past that autumn.
+After Dock Seven, in the autumn of 2831 UCSD and the winter that followed, Órla appears three more times in the record, and in none of them is she on Tír na nÓg. All three chapters are set inside the interior Shepherd's mind keeps after the closure, and the Órla in them is the one *as remembered*: a figure of memory, not the woman on the croft. The record does not follow the woman on the croft past that autumn.
 
 In [First Light, Off the Record (S06E01C01)](/star-rangers/seasons/s06/e01/s06e01c01/), the remembered Órla meets a daughter come down the hill unannounced at first light, plainly her daughter and plainly unable to be there. She does what the holding taught: she lets both be true, puts the kettle on, and says "You're up early." What frightens her afterward is not that the thing on her step was a stranger. "That it wasn't."
+
+In [Got It Twice (S06E05C01)](/star-rangers/seasons/s06/e05/s06e05c01/), the remembered Órla can tell when her daughter is listening inward. She cannot tell from outside what is heard, or whether anything is, and she says so.
 
 In [Shown, Not Healed (S07E01C02)](/star-rangers/seasons/s07/e01/s07e01c02/), the chapter calls her the made Órla, a memory doing memory's work. She tells Shepherd that the keeping is the thing (keep the rule, don't invent the reason) and passes the discipline on: "Don't let them decide what all this meant."
 

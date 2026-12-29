@@ -5,7 +5,7 @@ irish: "Ionchollú"
 irish_gloss: "an incarnation, literally an in-fleshing"
 id: avatar
 category: "Cosmic Cascade"
-short: "An incarnation of a Celestial or of a timeless stratum as a person operating at Celestial level or below — like its source, without being the same person as its source, and without its full authority, power, or knowledge."
+short: "An incarnation of a Celestial, or of a stratum above the Celestials, as a person operating at Celestial level or below — like its source, without being the same person as its source, and without its full authority, power, or knowledge."
 plain: "An avatar is an incarnation of a Celestial, or of a stratum of the Cosmic Cascade above the Celestials: a limited person, living in ordinary time at Celestial level or below, who can be met. It is like its source without being the same person, and has only limited knowledge and power; the source itself never enters ordinary time. From inside time, an avatar's record cannot be told apart from that of a Champion chosen by a Levril."
 related:
   - "Cosmic Cascade"
@@ -14,7 +14,7 @@ related:
   - "Champions / Heroes (Heros)"
 tags: [avatar, incarnation, cascade, timeless, immanent, kieme, arilon, cosmology]
 image: "glossary/avatar.jpg"
-image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmic Cascade in spaced capitals at the top, the thin outline of an oval head over an arch in a soft glow at the centre, and below a short rule the title Avatar in pale serif capitals, with the line “An incarnation of a timeless stratum”"
+image_alt: "Designed emblem card on a deep violet-navy ground: the category Cosmic Cascade in spaced capitals at the top, the thin outline of an oval head over an arch in a soft glow at the centre, and below a short rule the title Avatar in pale serif capitals, with the line “A Celestial, or a stratum above, as a person”"
 ---
 
 An **Avatar** is the one crossing between the Cascade's temporal registers: an incarnation of a stratum above the [Celestials](/star-rangers/glossary/celestials/) as a person operating at Celestial level or below: immanent, Material-time-bound, encounterable. The stratum may be one of the middle strata, in conceptual time, or one of the eternal strata above the [Worldwrights](/star-rangers/glossary/worldwright/).

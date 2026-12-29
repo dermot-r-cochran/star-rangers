@@ -22,13 +22,13 @@ The paper is written in the Institute's plural voice and uses no cosmology. It a
 
 - Author of [Three Claims Concerning the Dead, Considered Separately](/star-rangers/codex/three-claims-concerning-the-dead/), Institute Papers no. 9204, circulated open. Its finding is that filing judgment, punishment and reward as one doctrine is the error, and the only error the paper is confident of. Punishment reads a true regularity about parasitic structures backwards and carries it past its evidence to persons. Reward is not a claim the paper can evaluate, and is filed. Judgment compresses a plain observational fact, that nothing done is erasable, into a form teachable to anyone.
 - Its null-results section, printed at the finding's length per house rule, records that inheritance, the Institute's standard account of true content in devotional vocabulary, cannot explain why traditions with no demonstrable contact converge on the same architecture, and that the paper cannot construct the observation that would overturn its own finding on judgment. The items are left open.
-- The paper is undated. Its number follows the fold-dynamics unit's Dock Seven paper, no. 8811, and the record places it after that account, which puts it after 2831 UCSD.
+- The paper is undated, and its number does not date it: the Institute's numbers do not run in the order its papers were written.
 
 ## Character Notes
 
 What the writing shows is a discipline that will not soften a sentence for the reader it knows it has. The paper says it is read by the bereaved, says it has not softened a sentence on that account, and calls softening discourteous. The same page refuses to doubt grieving witnesses or think them foolish, since grief is a circumstance of observation and not a disqualification of the observer. It accepts the Survey Archive's finding on the [Cosmic Limitation on Evil](/star-rangers/codex/cosmic-limitation-on-evil/) and declines the Archive's explanation in the same sentence. The record's judgement is that the paper delivers its courtesy to people it has just told that their dead are survived by what they did, the coldest thing the Institute has ever meant kindly.
 
-The record gives Ilves no species, no age, no world and no career outside paper 9204. Whether the paper's plural is the section or one researcher is not stated. The record places Ilves at the Institute after 2831 UCSD and nowhere else.
+The record gives Ilves no species, no age, no world and no career outside paper 9204. Whether the paper's plural is the section or one researcher is not stated. The record places Ilves at the Institute as the paper's author, in no stated year, and nowhere else.
 
 ## See also
 

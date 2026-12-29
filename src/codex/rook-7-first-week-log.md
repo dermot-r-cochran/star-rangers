@@ -34,7 +34,7 @@ Team lead (Thorne, G.): prior Krenyi experience confirmed by observation. Reads 
 
 Krenyi analyst (Syra): coherence-maintenance posture active throughout orientation. Normal for boundary-proximate environments. *She will be the most accurate observer in the group.*
 
-**Day 2 — Survey Office Briefing**
+**Day 1 — Survey Office Briefing**
 
 Cross-referenced physical incident report copies against the boundary survey record.
 
@@ -42,9 +42,9 @@ Finding: the stress patterns documented in the incident reports (Sections G, J, 
 
 *Hypothesis: the boundary oscillation is not uniform. It has a propagation pattern.*
 
-**Day 5 — East Wall, Survey Office**
+**Day 1 — East Wall, Survey Office**
 
-Micro-crystalline stress pattern in the east wall (boundary-side) matches the dock panel from Day 1. Same resonance frequency.
+Micro-crystalline stress pattern in the east wall (boundary-side) matches the dock panel from this morning. Same resonance frequency.
 
 *The resonance extends through the boundary-proximate section of the station.*
 

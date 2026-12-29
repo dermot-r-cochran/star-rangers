@@ -180,7 +180,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   <p class="thread-section__description">
     And <a href="/star-rangers/threads/fifth-millennium/">The Fifth Millennium</a>, Season 22 —
     another time, 4275, more than fourteen centuries on. A survey party on the cold plains of a
-    dry world, and the carriers it meets at a ledge in the cloud. One season, begun.
+    dry world, and the carriers it meets at a ledge in the cloud. One season.
   </p>
   <p class="thread-section__description">
     And <a href="/star-rangers/threads/hegemony-side/">The Hegemony's Side</a>, Season 23 — a
@@ -189,7 +189,7 @@ description: "The four reading tiers of Fian Ilchruinne — children, young adul
   </p>
   <p class="thread-section__description">
     And <a href="/star-rangers/threads/venice/">Venice</a>, Season 24 — the floating city from
-    inside its houses, with the people who keep them in repair. One season, begun.
+    inside its houses, with the people who keep them in repair. One season.
   </p>
   <p class="thread-section__description">
     <strong>Where:</strong> <strong>fianilchruinne.com</strong>, the canonical address,

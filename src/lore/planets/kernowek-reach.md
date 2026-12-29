@@ -3,8 +3,8 @@ layout: lore-entry.njk
 title: "Kernowek Reach"
 category: "Locations"
 tags: [kernowek-reach, celtic-union, terraforming, reclamation-world, locations, lyonesse-system]
-description: "The Celtic Union's newest documented charter world — a volcanic planet still mid-terraform, where colonists live in an engineered breathable band between an unbreathable summit and an unreclaimed, volcanically fouled lowland."
-plain: "Kernowek Reach is the Celtic Union's most recently documented charter world, a volcanic planet in the Lyonesse System still being terraformed four generations on. Its native air is thin and oxygen-poor, so its founders built not a dome but a band: processor stations along the mid-altitude ridges keep a layer of breathable air around the highlands, with the unbreathable summit above and the fouled lowland below, the band's lower edge marked by the permanent Cloud Line. The machinery is the habitat and never stops. Outside contact was only recently remade, by a Survey Corps team."
+description: "The Celtic Union's fourth documented charter world — a volcanic planet still mid-terraform, where colonists live in an engineered breathable band between an unbreathable summit and an unreclaimed, volcanically fouled lowland."
+plain: "Kernowek Reach is the fourth of the Celtic Union's charter worlds to be documented, a volcanic planet in the Lyonesse System still being terraformed four generations on. Its native air is thin and oxygen-poor, so its founders built not a dome but a band: processor stations along the mid-altitude ridges keep a layer of breathable air around the highlands, with the unbreathable summit above and the fouled lowland below, the band's lower edge marked by the permanent Cloud Line. The machinery is the habitat and never stops. Outside contact was only recently remade, by a Survey Corps team."
 known: specialist
 known_note: "The name stood in Union and Solar System records for decades; what the world is like was confirmed only by later Survey Corps contact."
 era: historical
@@ -17,7 +17,7 @@ locationType: "Planet"
 
 Every other Currach Fleet ark found a world and settled it. The ark that reached Lyonesse found a world and started rebuilding it, and four generations later, still isn't finished.
 
-**Kernowek Reach** is the fourth planet of the **Lyonesse System** and the most recently documented of the [Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/)' charter worlds, after decades logged in Solar System record as a name with no survey data behind it. The system was named by its Cornish-speaking founding cooperative for the drowned land of their own mythology, a choice survey botanists still call the bleakest joke in the Union's naming conventions.
+**Kernowek Reach** is the fourth planet of the **Lyonesse System** and the fourth documented of the [Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/)' charter worlds, after decades logged in Solar System record as a name with no survey data behind it. The system was named by its Cornish-speaking founding cooperative for the drowned land of their own mythology, a choice survey botanists still call the bleakest joke in the Union's naming conventions.
 
 ## Why the Reach Needed Reclaiming
 

@@ -73,7 +73,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 - **Layer:** Universe Structure (In-Universe)
 - **Definition:** Bounded regions within a universe where one internally consistent physical and Templatic rule-set holds. *Concordant Zones* is the plural, never *Concordants* (ruled 13 Dec 2026). A universe's *Universal Concordance* is its Universal Authority, which its Council of Harmonarchs forms with a presiding seat (ruled 14 Dec 2026). It is not the zones taken together. *Concordant* alone always means one zone.
 - **Synonyms, by register (settled 2026-07-28):** **Coherent cosmic region** — the Survey Corps' plain-language gloss, for first mention and cross-species records; exact, and clumsy in running prose. **Megaexpanse** — popular, non-specialist, and imprecise: it names the scale and drops the internal consistency, which is the whole content of the term. Both are legitimate in the mouths of the people who use them; neither replaces *Concordant Zone*, and the Archive's own voice uses the canonical term.
-- **Notes:** Places, not minds. A Concordant Zone exists only inside a universe a Worldwright made.
+- **Notes:** Places, not minds. A Concordant Zone exists only inside a universe.
 
 ### Solar System Concord (settled 2026-07-28)
 - **Layer:** Institution (In-Universe, Material)
@@ -249,7 +249,7 @@ The listing above is the spine, and it is *mostly* hierarchical — with two mat
 
 ### Avatar (Incarnated)
 - **Layer:** Exception (Temporal-Register Crossing)
-- **Definition:** An incarnation of a higher stratum — conceptual-time or eternal — as a person operating at Celestial level or below, without the full authority, power, or knowledge of its source — like its source, without being the same person as its source.
+- **Definition:** An incarnation of a Celestial, or of a stratum above the Celestials in conceptual time or eternity, as a person operating at Celestial level or below, without the full authority, power, or knowledge of its source — like its source, without being the same person as its source.
 - **Notes:** The source remains in its own register, unbreached; the avatar is a separate, limited, immanent person. From inside Material time an avatar's record is indistinguishable from a Champion's. For middle strata this is a working instrument, not a theory: Telearch avatars are how protouniverse jurisdiction is exercised from inside.
 
 ### Levrils

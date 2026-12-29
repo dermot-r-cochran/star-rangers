@@ -24,7 +24,7 @@ threadId: church-space
   It is not canon: nothing here binds the main published story, and the main story never depends on it. Nor is it
   Codex, whose entries are each one named in-universe source's account. This is a layer laid over the whole record
   rather than a document inside it, and it belongs to the contemplative reading tier: present on the editions
-  built at that tier, absent — not hidden behind a link, simply not there — on every edition below it.
+  built at that tier, absent from every edition below it, except that Season 8 can also be read on the main site.
   See TECHNICAL-README.md's cPanel deployment section for how a clone's tier is resolved.
 </p>
 <p class="page-intro">

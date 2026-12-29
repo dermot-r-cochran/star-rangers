@@ -4,7 +4,7 @@ title: "Causeway Convergence: Elvira, Galahad, and Aldera"
 timestamp: "2826 UCSD, Late Autumn"
 sort_order: 110
 era: "2826-onward"
-summary: "Galahad, Elvira, and Aldera converge at the Marsh Causeway after Elvira's third failed ritual. The loop that keeps the circles failing is first named."
+summary: "Galahad, Elvira, and Aldera converge at the Marsh Causeway after Elvira's third failed ritual of the month. The loop that keeps the circles failing is first named."
 tags: [causeway, elvira, galahad, aldera, boundary]
 image: "chapters/s01e02c01.jpg"
 image_alt: "At dusk in a reed marsh, a dark-haired woman in a grey-green coat sits on muddy ground at the centre of a wide chalk ring marked with small stone weights, glasses of water and a stretched thread, looking down; a bearded man in grey-green field dress crouches at its rim, touching nothing. Behind them a broken line of old lichened stone blocks runs into standing water, and far off a long low hull-shaped form with three lights lies on the horizon, with a small drone hanging over the reeds."
@@ -23,7 +23,7 @@ image_alt: "At dusk in a reed marsh, a dark-haired woman in a grey-green coat si
 </header>
 <div class="lore-entry__body">
 
-Elvira's third ritual attempt at the Marsh Causeway fails. Galahad arrives shortly after — having been monitoring the causeway from the station — and the two share working vocabulary for the first time. Aldera has been observing from the reeds throughout.
+Elvira's third ritual attempt of the month at the Marsh Causeway fails. Galahad arrives shortly after — having been monitoring the causeway from the station — and the two share working vocabulary for the first time. Aldera has been observing from the reeds throughout.
 
 The failure is not technique error. The boundary's own oscillation shifts the pattern substrate between each circle's drawing and its activation, by an amount small enough that a careful practitioner puts it down to her own hand, and each failed working leaves residue in the structure it was meant to close. Aldera's log attaches no presence to it. Nothing is feeding at the causeway; the loop is kept by people who do not know why the circles fail.
 

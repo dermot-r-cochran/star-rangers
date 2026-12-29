@@ -3,7 +3,7 @@ layout: codex.njk
 title: "Protectors of the Fold (Slipwave Recording)"
 category: "Cultural Record"
 tags: [slipwave, anthem, perrin-ashgrove, marlow-calloway, tissadelle-shepherd, star-rangers, music, culture]
-description: "Transcribed lyrics of 'Protectors of the Fold,' a later Slipwave recording by Perrin Ashgrove and Marlow Calloway, written decades after 'Half-Light Causeway' and pitched at a very different register — declarative where the original was reluctant."
+description: "Transcribed lyrics of 'Protectors of the Fold,' a later Slipwave recording by Perrin Ashgrove and Marlow Calloway, written years after 'Half-Light Causeway' and pitched at a very different register — declarative where the original was reluctant."
 author: "Slipwave (Perrin Ashgrove & Marlow Calloway)"
 institution: "Star Rangers Corps — no formal commission, no charter status; first surfaced running under a Survey Corps orientation reel"
 location: "Circulated master held in Ashgrove's own audio stock; copies passed post to post the way the first anthem was"
@@ -13,7 +13,7 @@ image_alt: "Designed cover for Protectors of the Fold: a gold serif title over a
 
 **RECOVERED RECORDING — TRANSCRIPTION**
 **Performing credit:** Slipwave (Ashgrove, Calloway)
-**Recorded:** decades after the [original anthem](/star-rangers/codex/star-rangers-anthem/) sessions, well into both musicians' Ranger service
+**Recorded:** years after the [original anthem](/star-rangers/codex/star-rangers-anthem/) sessions, well into both musicians' Ranger service
 **Current standing:** No charter status, same as the first anthem. Unlike the first, this one did not spread by muster singing — it spread because someone cut it under the opening titles of a cadet orientation reel, and nobody has taken it back out since.
 
 ---
@@ -66,4 +66,4 @@ image_alt: "Designed cover for Protectors of the Fold: a gold serif title over a
 
 ---
 
-*Archivist's note (S., Survey Archive): every intake asks me the same thing about this one, and it isn't "who wrote it" — everyone already knows. It's "why does it sound official when the charter says nothing does." I've checked. Nobody signed off on it. Nobody cut the orientation reel on anyone's authority above a training officer with a deadline and a spare afternoon of Ashgrove's back catalogue. It reads like a charter document because Ashgrove and Calloway have spent decades playing memorials and musters and know exactly which words land in a room that size. That's craft, not endorsement. Filed next to the first anthem, not above it.*
+*Archivist's note (S., Survey Archive): every intake asks me the same thing about this one, and it isn't "who wrote it" — everyone already knows. It's "why does it sound official when the charter says nothing does." I've checked. Nobody signed off on it. Nobody cut the orientation reel on anyone's authority above a training officer with a deadline and a spare afternoon of Ashgrove's back catalogue. It reads like a charter document because Ashgrove and Calloway have spent years playing memorials and musters and know exactly which words land in a room that size. That's craft, not endorsement. Filed next to the first anthem, not above it.*

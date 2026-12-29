@@ -3,7 +3,7 @@ layout: lore-entry.njk
 title: "The Subsea Cable Warden Programme"
 category: "History"
 tags: [earth, history, pre-expansion, infrastructure, classified, drones, subsea, cable-network, early-expansion]
-description: "The classified autonomous underwater vehicle programme that protected Earth's subsea data cable network during the Early Expansion period — and why its existence was not officially acknowledged for over two centuries."
+description: "The classified autonomous underwater vehicle programme that protected Earth's subsea data cable network during the Early Expansion period — and why its existence was not officially acknowledged for nearly two centuries."
 plain: "The Subsea Cable Warden Programme was a secret fleet of autonomous underwater vehicles that guarded Earth's seabed data cables from about 2041 CE. The cables carried most of the world's data and were easy to break, so the vehicles watched them, drove off interference and, on record, mended breaks faster than any surface ship. Its existence went unacknowledged for 187 years, at first because its rules of engagement would not have survived public view, later through inertia and a belief that the cables still needed guarding. Its quiet repairs helped keep Earth's communications working through the climate crises of the 2130s and 2140s, when the first off-world outposts depended on them."
 known: specialist
 known_note: "Declassified in stages, the last in 2724 UCSD; the records are held in the Survey Archive."
@@ -68,7 +68,7 @@ At first, the reason was straightforward: the Warden rules of engagement could n
 
 As decades passed and the Programme's governance diffused through successor states and reorganized agencies, secrecy persisted through both inertia and a genuine belief that the protected infrastructure was still critical and still benefited from adversaries being unable to confirm what monitoring capability existed at any given point.
 
-By the time the United Space Consortium standardized the global information network under its navigation and communications frameworks in the 2140s CE (2340s UCSD), the Programme had been formally absorbed into the USC's infrastructure security division. The absorption was not publicized. The records remained classified. Fourth-generation vehicles continued to operate under standing orders descended directly from the ones issued two centuries earlier.
+By the time the United Space Consortium standardized the global information network under its navigation and communications frameworks in the 2140s CE (2340s UCSD), the Programme had been formally absorbed into the USC's infrastructure security division. The absorption was not publicized. The records remained classified. The fourth-generation vehicles that followed operated under standing orders descended directly from the ones issued at the start, by then more than a century old.
 
 The declassification process, completed under the Consolidation Accords, was driven less by principle than by necessity. The Survey Archive needed the real history of the communications infrastructure that made off-world expansion possible. You cannot explain how the first orbital outposts stayed in contact with Earth if you omit the systems quietly keeping Earth's data network alive.
 

@@ -23,7 +23,7 @@ The Tycho Accords ended the Coherence Wars, but the officers who imposed them un
 
 ## The Name Was Not a Claim
 
-It is worth being exact about this, because for two and a half centuries the name invited a misreading the Survey Corps corrected in footnotes and never quite stopped having to correct.
+It is worth being exact about this, because for two and a half centuries the name invited a misreading, which the Survey Corps, for as much of that time as it had existed, corrected in footnotes and never quite stopped having to correct.
 
 **The Solar System is not a Concordant Zone, and nothing this small could be one.** A true Concordant is a bounded region of consistency spanning the visible universe. It is the unit at which physical and Templatic law hold together, governed by a [Concordant Principal](/star-rangers/glossary/concordant-principal/) under a universe's [Universal Authority](/star-rangers/glossary/universal-authority/). Set against that, a single star and its planets is not a small Concordant. It is not a fraction of one worth expressing. The Solar System sits *inside* a Concordant Zone in the way a room sits inside a country, and the compact named here has no more cosmological standing than a room does.
 
@@ -35,7 +35,7 @@ Two consequences follow from the real scale, and both matter operationally. Beca
 
 The promise had long since been kept, which is precisely what made the name a liability. A compact with no enforcement mechanism can afford to name itself after the largest structure in the sky. A compact whose standards travel the fold routes and bind every settled system trading along them cannot, because by then people take the name literally.
 
-The Survey Corps had petitioned for the change, on and off, for something over a century. The petition was refiled by five successive archivists and rejected each time, on the grounds that the founders' overreach was worth preserving. What finally carried it in **2790 UCSD** was not the cosmological argument but a navigational one: with contact protocols reaching systems that had never shared a language, the compact's own standards boards concluded that a body of law whose name had to be footnoted at every first contact had a defect in it.
+The Survey Corps had petitioned for the change, on and off, since its founding in 2723 UCSD. The petition was refiled by five successive archivists and rejected each time, on the grounds that the founders' overreach was worth preserving. What finally carried it in **2790 UCSD** was not the cosmological argument but a navigational one: with contact protocols reaching systems that had never shared a language, the compact's own standards boards concluded that a body of law whose name had to be footnoted at every first contact had a defect in it.
 
 The compact was accordingly restyled **the Solar System Concord**, keeping the root and giving the word back. It changed nothing about the institution: no clause, no commission, no signatory. By the standard of everything else the Concord has ever done, it was an unusually fast piece of business.
 

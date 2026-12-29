@@ -129,7 +129,7 @@ permalink: /story-engine/
   setting the type. Editions frame the record; they never vary it. The chapters, the Lore and the Glossary are the
   same wherever they appear, and an edition that carries less shows a part of the one record rather than a version
   of it. A page an edition leaves out still answers at its address, so no link breaks. Each edition also has its
-  own reading posture (line length, type size, density), and the <strong>Reading</strong> control in the header
+  own reading posture (line length, type size, density), and the <strong>Text size</strong> control in the header
   lets you choose another; the choice is kept in your own browser and nowhere else.
   <a href="/star-rangers/tiers/">Reading Tiers</a> says what each tier holds and which address serves it.
 </p>

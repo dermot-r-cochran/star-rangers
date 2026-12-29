@@ -68,7 +68,7 @@ The thesis in one line, for anyone who needs to quote it: **every fold is held o
 
 **It does not reach beyond the local archecluster.** The Common Manifold page says a neighbouring archecluster folds by the same rules, and nothing here disputes that. Whether the debt's arithmetic is the same where the kernel composes differently is a question for a bench that has been there.
 
-**It does not model failure.** The Institute's account of Dock Seven, an aperture held open for four months on overused and miscalibrated equipment, is what this model would call a debt left unpaid. The model adds nothing to that account, and says nothing about what the witnesses saw.
+**It does not model failure.** An aperture held open for months on overused and miscalibrated equipment is what this model would call a debt left unpaid. The model names that state. It does not say what happens next.
 
 **It excludes every Etheric term.** If the extension of the kernel contributes to an aperture, this paper has not counted it.
 

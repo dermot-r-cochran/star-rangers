@@ -4,7 +4,7 @@ title: "The Star Rangers Navigation Corps"
 category: "Institutions"
 tags: [star-rangers, navigation-corps, drift-routes, certification, fold-transit, survey-corps, lagrange, institutions]
 description: "The corps that certifies routes rather than hulls, why route certificates expire when hull certificates do not, and why the body that measures a corridor's drift cannot be the body that clears it."
-plain: "The Star Rangers Navigation Corps certifies routes, while the Safety Corps certifies hulls; a lawful fold transit needs both. Corridors drift, so a route certificate expires while a hull certificate does not, and a ship that has changed in no way can become uncleared overnight. It was split from the Survey Corps partly so that the body measuring a corridor's drift is never the one that must justify closing it. It clears nothing where it is not invited, mutual recognition with other polities' bodies takes centuries, and where a re-survey was its to schedule, it files a loss on the lapsed route against itself."
+plain: "The Star Rangers Navigation Corps certifies routes, while the Safety Corps certifies hulls; a lawful fold transit needs both. Corridors drift, so a route certificate expires while a hull certificate does not, and a ship that has changed in no way can become uncleared overnight. It was split from the Survey Corps partly so that the body measuring a corridor's drift is never the one that must justify closing it. It clears nothing where it is not invited, mutual recognition with other polities' bodies takes decades, and where a re-survey was its to schedule, it files a loss on the lapsed route against itself."
 known: specialist
 image: "star-rangers-navigation-corps.jpg"
 image_alt: "A small smooth cylindrical buoy with a single slim mast, almost all in shadow and caught by one thin edge of cold light, hanging slightly off true against a dense starfield, unlit and unmarked"
@@ -66,7 +66,7 @@ The distinction operators care about is narrower and more awkward. A certificate
 
 Where a sister organisation exists, both bodies will ordinarily attempt to certify each other. Each audits the other's standard, its testing regime, its re-survey intervals, and the assumptions neither wrote down because neither had ever needed to. That last part consumes the time.
 
-**The process is measured in centuries.** This is not obstruction on either side. A mature standard encodes a great deal its own authors cannot articulate on request: what a tolerance was set against, which failure the interval was chosen to catch, what the silence in a clause is understood locally to cover. Two bodies discovering each other's silences is slow work, and neither will accept an audit it did not perform, which means the work is done twice by construction.
+**The process is measured in decades.** This is not obstruction on either side. A mature standard encodes a great deal its own authors cannot articulate on request: what a tolerance was set against, which failure the interval was chosen to catch, what the silence in a clause is understood locally to cover. Two bodies discovering each other's silences is slow work, and neither will accept an audit it did not perform, which means the work is done twice by construction.
 
 Three outcomes appear in the record, and the Corps' archivists are careful that none is described as success or failure:
 

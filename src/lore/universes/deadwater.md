@@ -30,7 +30,7 @@ Inside Deadwater, every journey between stars is sublight. Not slow FTL, not deg
 
 The record's timekeeping discipline holds there, stretched to its limit. With no harmonic couriers, [carried time](/star-rangers/lore/universal-cosmic-stardate/) crawls at the speed of hulls: synchronisation loops that close in months elsewhere would close in generations inside Deadwater, and a date deep in that membrane is pedigree stacked on pedigree. The survey's own logs are annotated accordingly, and honestly.
 
-Whether anyone lives deeper in is not known, and the survey is careful about the shape of that ignorance. The one staged system holds worlds no more or less promising than anywhere, and no signal, wake, or artifact has been logged. But in a membrane where no signal outruns a hull and no hull outruns light, absence of contact is what neighbours look like at any distance beyond the near stars. A sky full of neighbours nobody can visit, and no way to learn which. Survey crews rotate home early from Deadwater postings, and the Medical Corps has stopped pretending the reason is radiation.
+Whether anyone lives deeper in is not known, and the survey is careful about the shape of that ignorance. The one staged system holds worlds no more or less promising than anywhere, and no signal, wake, or artifact has been logged. But in a membrane where no signal and no hull outruns light, absence of contact is what neighbours look like at any distance beyond the near stars. A sky full of neighbours nobody can visit, and no way to learn which. Survey crews rotate home early from Deadwater postings, and the Medical Corps has stopped pretending the reason is radiation.
 
 ## The Boundary, and the File Left Open
 

@@ -40,7 +40,7 @@ Two consequences are worth the filing.
 
 The Doctrinal Division notes the limit of its own remit, and also where that limit is not. It has shown that the description cannot be satisfied — that nothing could occupy the place the codices describe — and that is a finding about the description. It is not an instruction to the traditions about what their language is for. Devotional vocabulary routinely carries what no available vocabulary holds, and the [Fellowship's chapters](/star-rangers/lore/fellowship-of-light/) file the general resurrection on exactly that reading without the Archive adjudicating it either. What the Division will not do is leave the category open on the strength of that courtesy: the finding is settled, and a tradition's freedom to keep its own words is not a reservation about the record. An annotation from one of the traditions on an earlier revision reads, in full, *"You have proven that he cannot be filed. We were not asking you to file him."* The Division regards that as the correct division of labour and has let it stand.
 
-*Filed until 2026 under the title **The False Dragon**, which was retired for
+*Filed at first under the title **The False Dragon**, which was retired for
 working against the paper it sat on top of: a reader meeting that title in an
 index met the adversary and the word* dragon *side by side, which is the exact
 association the argument below exists to break. The paper's position was sharpened in the same
