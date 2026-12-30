@@ -37,3 +37,4 @@ The record holds nothing of Soln beyond the one watch: no origin, no species sta
 - [Maintenance Log Extract — Dock Seven Chronometers, Day 49](/star-rangers/codex/maintenance-log-day-49-dock-seven/)
 - [Instrument Drift](/star-rangers/glossary/instrument-drift/)
 - [Threshold Station](/star-rangers/lore/threshold-station/)
+- [Dock Seven](/star-rangers/lore/dock-seven/)
