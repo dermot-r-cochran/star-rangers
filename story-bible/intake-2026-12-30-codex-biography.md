@@ -1,6 +1,6 @@
 # Intake, 30 December 2026: the Codex's first biography, *Read Over: A Life of Dorcas Yalden*
 
-**Status. The three choices are RULED by Dermot, 30 December 2026: *"All as recommended"*, so (a) stands on all three. The text is still DRAFTED AND HELD for his reading.** He ruled from the choices as put to him and had not yet read the draft. The pull request is open and is not to be merged until he has read the text and says so. The other new facts below stay chosen, not ruled. Drafted by Fable (Fable 5.2). The dates and counts were checked by calculation (below) and are still owed an Opus read, as every computed part is (`CLAUDE.md`, *Which model does which work*).
+**Status. The three choices are RULED by Dermot, 30 December 2026: *"All as recommended"*, so (a) stands on all three. The text is READ AND PUBLISHED on his word, the same day: *"Mend and publish"*.** He read the whole entry in chat. The mend is one word: the clerk counts the roofs at midsummer, not midwinter, because she thatches from spring and the long barn, done that summer, has to be the next line in her book. He was first offered a different repair, calling the long barn her first roof of the year; it would have contradicted *"From the first dry week of spring she is on a roof"*, so the wording used is chosen, his to amend. The other new facts below stay chosen, not ruled. Drafted by Fable (Fable 5.2). The dates and counts were checked by calculation (below) and had their Opus read on 30 December 2026, as every computed part must (`CLAUDE.md`, *Which model does which work*).
 
 **What this is.** One Codex entry, `src/codex/read-over-a-life-of-dorcas-yalden.md`, about 1,100 words: the life of a thatcher of Hazelcombe on Winterbourne, written by her parish clerk and read over to her, with her corrections set beside his text. One character page for its author, `src/characters/abel-pinnock.md`, as *A Codex author is a character* requires. No lore, glossary, timeline or chapter page is edited, and there are no `canon_facts`. No image is made.
 
@@ -99,7 +99,7 @@ The entry counts in years as its author does. The UCSD years below are a reading
 | Jude came sixty years ago | 2826 − 60 | about 2766, when she was thirty-three |
 | Shoulder mended the winter she was eighty | 2733 + 80 | about 2813, thirteen years back |
 | Thirty names drawn before hers | 30 + 1 | hers is the thirty-first; the first draw about 2796 |
-| His count 212, hers 209 | 212 − 3 ridges | agrees |
+| His count at midsummer 212, hers 209 | 212 − 3 ridges | agrees |
 | After the long barn: 213 and 210 | 212 + 1, 209 + 1 | agrees |
 | 209 roofs in 74 years of her own | 209 ÷ 74 | under three roofs a year, with one apprentice |
 
@@ -157,5 +157,5 @@ These are routine and are not put as choices (13 October 2026):
 
 - **A title card** for the entry, from `scripts/make-codex-cover.ps1` (Opus). It has no `image:` until then. The author's page borrows `lore/winterbourne.jpg`, as Hester Aldous's does.
 - **A picture, if he wants one** (Opus, and photo-first): thatch, a ladder and a dry stream bed are all things a camera can photograph, so it would come from his own frames before any generator.
-- **Links** from the Winterbourne page's *See also* to the entry, once it is ruled (Opus).
-- **An Opus read** of the dates and of the judgement around a Fable-drafted Codex entry.
+- ~~**Links**~~ **Done 30 December 2026.** Was: links from the Winterbourne page's *See also* to the entry, once it is ruled (Opus).
+- ~~**An Opus read**~~ **Done 30 December 2026.** Was: a read of the dates and of the judgement around a Fable-drafted Codex entry.

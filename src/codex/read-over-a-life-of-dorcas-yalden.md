@@ -31,7 +31,7 @@ From the first dry week of spring she is on a roof. A coat of reed is laid from 
 
 A roof is certified when it is laid, and again whenever its certificate falls due. She holds that she and the certifier want the same thing and look for it from opposite ends. The certifier goes up with an instrument and reads the coat from the ridge down. She comes down the ladder and reads it from the lane. A roof, she says, is judged from below, by people with their hands in their pockets.
 
-She keeps a book of roofs, one line to a roof: the house, the year, the weight of reed, the ridge. At midwinter I counted two hundred and twelve.
+She keeps a book of roofs, one line to a roof: the house, the year, the weight of reed, the ridge. At midsummer I counted two hundred and twelve.
 
 > *Read over. She says:* Two hundred and nine. Three of those are ridges only. A ridge is not a roof.
 
