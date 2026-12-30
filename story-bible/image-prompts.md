@@ -9247,6 +9247,14 @@ Dermot, 27 December 2026, verbatim *"Publish it"*; it is filed as `src/images/ch
 
 **3. The worn quarter-circle,** drawn by a short script in the floor's perspective: centre at the hinge foot, radius the door's width, the stone chips dulled and paled along it.
 
+## Codex title card: *Read Over: A Life of Dorcas Yalden* (30 December 2026)
+
+Governments, offices and agencies family: the parish council of Hazelcombe issued the Life, and the Survey Archive does not hold it.
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "READ OVER" -Category "BIOGRAPHY" -Subtitle "A Life of Dorcas Yalden" -Institution "Hazelcombe parish council, Winterbourne" -Author "ABEL PINNOCK, PARISH CLERK" -Motif rules -Accent "#C8908A" -Symbol seal -Out src\images\codex\read-over-a-life-of-dorcas-yalden.jpg
+```
+
 ## Codex title card: *Who Lives There* (27 December 2026)
 
 Houses of faith family: the letter comes from a Fellowship of Light chapter, and the Survey Archive only received it.

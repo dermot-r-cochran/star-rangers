@@ -6,6 +6,8 @@ library: "Circulating and scattered holdings"
 author: "Abel Pinnock, clerk to the Hazelcombe parish council, Winterbourne; read over to its subject before it was entered, with her corrections set beside his text"
 institution: "Hazelcombe parish council, Winterbourne"
 location: "The Hazelcombe parish book, among its Lives; entered in the autumn of 2826 UCSD. Not held by the Survey Archive. The ages and spans are the parish's own count of its own years"
+image: "read-over-a-life-of-dorcas-yalden.jpg"
+image_alt: "Designed codex title card in the house navy palette, with clay-rose accents and a mark of a square within a square: the category line Biography, ruled lines, and the title Read Over above the subtitle A Life of Dorcas Yalden, the line Hazelcombe parish council, Winterbourne, and the name Abel Pinnock, parish clerk."
 tags: [winterbourne, albion-system, hazelcombe, biography, thatch, parish-record, culture, human]
 description: "The life of a thatcher of Hazelcombe on Winterbourne, ninety-three and still on a roof, written by her parish clerk because her name was the one drawn that year. He sets down her work, her household and what she keeps, reads it over to her, and leaves her corrections standing beside what he wrote."
 ---
