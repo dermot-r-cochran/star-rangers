@@ -37,3 +37,4 @@ The record holds nothing of Halvard beyond the one report: no origin, no species
 - [Maintenance Log Extract — Dock Seven Chronometers, Day 49](/star-rangers/codex/maintenance-log-day-49-dock-seven/)
 - [Dock Seven Night Watch Addendum — Day 52](/star-rangers/codex/dock-seven-night-watch-addendum-day-52/), by [Mera Soln](/star-rangers/characters/mera-soln/)
 - [Instrument Drift](/star-rangers/glossary/instrument-drift/)
+- [Dock Seven](/star-rangers/lore/dock-seven/)
