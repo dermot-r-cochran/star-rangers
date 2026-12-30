@@ -1,12 +1,14 @@
 # Stand One: *There Were to Be Others* (proposed Season 26)
 
-**Status.** TREATMENT, drafted by Fable (Fable 5.2) on 30 December 2026. **The premise is ruled. Nothing else here is ruled, nothing is canon, and no chapter is drafted before he rules** (`CLAUDE.md`, *New material when Fable has spare capacity*). Nothing under `src/` changes, no thread is registered, `lib/storyline-threads.js` is not edited, and no image prompt is written. Eight numbered choices are his. They are indexed in `open-questions.md`. **The figures were checked by Opus the same day, and two were corrected (see *Figures*); the botany, pathology and chemistry are still to check.** The pull request that carries this file stays open for his ruling.
+**Status.** TREATMENT, drafted by Fable (Fable 5.2) on 30 December 2026. **The premise and all eight choices are ruled (30 December 2026). The designs and checks under *Owed before Episode 1* come before any chapter, and nothing is canon until its chapter is published.** Nothing under `src/` changes, no thread is registered, `lib/storyline-threads.js` is not edited, and no image prompt is written. The eight numbered choices are indexed in `open-questions.md`. **The figures were checked by Opus the same day, and two were corrected (see *Figures*); the botany, pathology and chemistry are still to check.**
+
+**RULED 30 December 2026: all eight choices (a), as recommended** (`origin: accepted`), verbatim *"All as recommended"*. He was shown choices 1 and 2 in chat with their options, the main cost of 1 (a), and (a) for each of the other six in a line; he was told that the botany and the chemistry are still unchecked. The other options stay in the file for the record.
 
 **The premise is ruled, and is recorded here as ruled, not as a choice.** RULED 30 December 2026 (`origin: accepted`), verbatim *"All as recommended"*, on a question whose recommended option was (a): Stand One leads. That is Edda Fernhaugh and the dieback in the roofed oak wood on Mars. The options he did not take were (b) a second season of *The Fifth Millennium* and (c) a premise of his own (the question as put to him that morning, added here by Opus from the coordinating session's record). This paragraph is the repository's record of the ruling.
 
 **His words.** The direction this is drafted under, 15 December 2026, verbatim (`origin: his`): *"add new characters, locations, lore, chapters, seasons and episodes when Fable has spare capacity"* (`intake-2026-12-15-new-material.md`). The seed, accepted at gist on 8 December 2026 (*"Yes, agreed"*, `origin: accepted`): *"Edda Fernhaugh, forest ecologist. She traces a blight through a terraformed forest."* The five points of her intake, ruled 15 December 2026, *"All as recommended"*: among them, the first name *Edda* stays hers. The wood's picture, 24 December 2026: *"Yes, make a picture for Stand One"*, then *"Use A"*. He has ruled on no detail of the wood or of her beyond these. The brief for this file came from the coordinating session and is not his words.
 
-**Origin labels.** `origin: his`: the direction of 15 December. `origin: accepted`: the premise, the seed, the name and the picture. Every numbered choice is `origin: recommendation`. Everything else is `origin: extension`, Fable's proposal inside the rulings and pages cited beside it. The season title, the thread id, every working title, every new name and pronoun, every date after 2826 and every figure under *Chosen here* are **chosen, not ruled, and his to amend**.
+**Origin labels.** `origin: his`: the direction of 15 December. `origin: accepted`: the premise, the seed, the name and the picture. Every numbered choice was `origin: recommendation` and is `origin: accepted` since his ruling, (a) on each. Everything else is `origin: extension`, Fable's proposal inside the rulings and pages cited beside it. The season title, the thread id, every working title, every new name and pronoun, every date after 2826 and every figure under *Chosen here* are **chosen, not ruled, and his to amend**.
 
 **Who does what next.** The prose and the designs listed under *Owed before Episode 1* are Fable's. The figures, the real botany and chemistry, the registry edit, the canon checks and any image prompt are Opus's.
 
@@ -65,7 +67,7 @@ Four were weighed, for the record. The first is ruled.
 - It is the second season running that ends without the answer a reader came for.
 - It spends the best line on her page.
 - It leans on real botany and real Martian chemistry, which must be right.
-- It fixes one thing her wood's page marks absent, if he takes choice 3 (a): the hemisphere.
+- It fixes one thing her wood's page marks absent, under choice 3 (a): the hemisphere.
 
 **Why not B, yet.** Season 22 closed with *"Nothing is planted for a second season"* (`fifth-millennium-season-treatment.md`). The Relay was ruled on 27 December 2026, three days before this file, and nothing has been built on it. The earlier treatment's reason stands: *"The home end is the part of 4275 left undesigned on purpose (Earth, made minds, the Community at home)."* A season there states what Earth and its institutions are fourteen centuries on, which binds every later season of that cycle. Its design debt is far larger than A's, and all of it is his.
 
@@ -259,7 +261,7 @@ Under every option the wood's `known_note`, the Mars page, *The Forest Is Waitin
 
 ## Choices that are his
 
-Each opens with what he has already said that bears on it, or says that nothing was found. Each has a recommendation, (a), with its basis and its cost. **Choices 1 and 2 decide the rest.** Each is `origin: recommendation` until he rules. None reopens the premise.
+Each opens with what he has already said that bears on it, or says that nothing was found. Each has a recommendation, (a), with its basis and its cost. **Choices 1 and 2 decide the rest.** **Ruled 30 December 2026, (a) on all eight.** None reopens the premise.
 
 1. **What the season finds.** *Decides the rest.* *He has said:* nothing on the cause itself. The intake of 15 December 2026 says *"The cause is left untraced on purpose"*. That is Fable's wording, and the cause was not among the five points he ruled that day. His standing rules: *"Several unsolved mysteries. Not murders, just shadows."* (8 September 2026), which `CLAUDE.md` reads as *"no detective plot as the engine of a season"*; and of each season, *"the quiet intensity reaches a natural climax and gentle release"* (8 December 2026).
    (a) **Recommended.** No cause. A first finding of another kind: what is shown, what is not, and what one stand cannot show. *Basis:* the published pages and their intake; the endings rule, which allows an open question that is *"larger and better lit"* with its cost paid on the page; and real plant pathology, in which a decline of old trees is seldom shown to have one cause. *Cost:* a reader is refused the answer for the second season running. Two pages need the dated lines of row (a).
@@ -311,7 +313,7 @@ Each is `origin: extension`, and each rests on the precedent named.
 
 ## Owed before Episode 1
 
-**His.** Choices 1 to 8.
+**His.** Nothing. Choices 1 to 8 were ruled 30 December 2026, (a) on each.
 
 **Fable's (design).**
 
