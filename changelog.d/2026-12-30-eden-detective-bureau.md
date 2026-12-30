@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for Eden's Detective Bureau** (`src/lore/eden-detective-bureau.md`, 2026-12-30, Fable). The civil bureau that polices Eden's decks gets a page: its two doors, the floor and the records room, how a matter comes in, four closing lines, what goes up to Orbital Five-O, the evidence shelf of 2827, and what its books hold of a cat and a rabbit. Gathered from Seasons 2 and 4; it designs nothing and answers nothing the chapters leave open. `origin: his` for the direction of 15 December 2026; `origin: extension` for the derived statements, listed with twenty seams in `story-bible/intake-2026-12-30-eden-detective-bureau.md`. Linked from the roster and the uniform page, with one accepted-naming line in `scripts/revelation-ledger.js`. No picture yet.
