@@ -67,4 +67,4 @@ Winterbourne is not a member of the [Celtic Union of Planets](/star-rangers/lore
 
 Union membership has been raised informally more than once. On each occasion the parish councils have undertaken to consider it at the next meeting, and on each occasion they have.
 
-See also: [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/), [Tír na nÓg](/star-rangers/lore/planets/tir-na-nog/), [The Kingdom of the Five Islands](/star-rangers/lore/planets/kingdom-of-the-five-islands/), [The Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/), [Planetary Liaisons and Recruiters](/star-rangers/lore/planetary-liaisons-and-recruiters/).
+See also: [Read Over: A Life of Dorcas Yalden](/star-rangers/codex/read-over-a-life-of-dorcas-yalden/), [What the Record Refuses](/star-rangers/story-engine/what-the-record-refuses/), [Tír na nÓg](/star-rangers/lore/planets/tir-na-nog/), [The Kingdom of the Five Islands](/star-rangers/lore/planets/kingdom-of-the-five-islands/), [The Celtic Union of Planets](/star-rangers/lore/celtic-union-of-planets/), [Planetary Liaisons and Recruiters](/star-rangers/lore/planetary-liaisons-and-recruiters/).
