@@ -1,5 +1,7 @@
 # Intake, 29 December 2026: the *Made Fast*, a lore page
 
+**RULED 30 December 2026**, his *"All as recommended"* (`origin: accepted`), on seam 1, put to him under *What is owed*: (a), which other voyage Tennant made in the *Made Fast* stays unsaid on every page. The alternatives he did not take are (b) and (c), listed there. The page is unchanged.
+
 No question is open for him here that blocks anything, so `open-questions.md` gains no entry. Nobody was available to answer questions while this was made, so every choice was made and is marked. Everything Fable chose is listed under *Chosen, not ruled* and stands unless he says otherwise: **chosen, not ruled, his to amend**. One seam is his if he wants it settled, and it is put as choices under *What is owed*.
 
 **What this is.** A lore page, `src/lore/made-fast.md`, for the Callisto survey craft of Season 25. Nine published chapters and seven character pages name the craft, and it had no page. The page gathers what the chapters and those pages say of it, and marks the rest absent. It designs nothing. The craft's design is sheet M of `starship-design.md`, which is not changed here.

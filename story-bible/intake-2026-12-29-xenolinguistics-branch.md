@@ -1,5 +1,7 @@
 # Intake, 29 December 2026: the Xenolinguistics Branch, a lore page
 
+**RULED 30 December 2026**, his *"All as recommended"* (`origin: accepted`), on the two seams put to him under *What is owed*. Seam 1 (a): whose a translation desk is stays unsaid. Seam 3 (a): both sentences stand, the branch that owns no conclusions and the linguist who decides, until a chapter turns on it. The alternatives he did not take are (b) and (c) of each, listed there. The page is unchanged.
+
 No question is open for him here that blocks anything, so `open-questions.md` gains no entry. Nobody was available to answer questions while this was made, so every choice was made and is marked. Everything Fable chose is listed under *Chosen, not ruled* and stands unless he says otherwise: **chosen, not ruled, his to amend**. Two seams are his if he wants them settled, and they are put as choices under *What is owed*.
 
 **What this is.** A lore page, `src/lore/xenolinguistics-branch.md`, for the Survey Corps branch that learns languages. Seasons 21 and 25 rest on its people and on its custom of sitting a cycle, and it had a glossary entry and one section of the Academy page. The page gathers what the chapters and pages say of the branch at work, and marks the rest absent. It designs nothing.
