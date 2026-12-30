@@ -25,7 +25,7 @@
   },
   "homepage": "https://github.com/dermot-r-cochran/star-rangers#readme",
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.5",
+    "@11ty/eleventy": "^3.2.0",
     "@11ty/eleventy-navigation": "^1.0.5",
     "gray-matter": "^4.0.3",
     "luxon": "^3.7.2",
