@@ -1,6 +1,6 @@
 # Intake, 30 December 2026: the Codex's first biography, *Read Over: A Life of Dorcas Yalden*
 
-**Status. DRAFTED AND HELD for Dermot's reading and his choices. Nothing here is ruled.** The pull request is open and is not to be merged until he has read the text and ruled on the three choices at the foot of this note. Drafted by Fable (Fable 5.2). The dates and counts were checked by calculation (below) and are still owed an Opus read, as every computed part is (`CLAUDE.md`, *Which model does which work*).
+**Status. The three choices are RULED by Dermot, 30 December 2026: *"All as recommended"*, so (a) stands on all three. The text is still DRAFTED AND HELD for his reading.** He ruled from the choices as put to him and had not yet read the draft. The pull request is open and is not to be merged until he has read the text and says so. The other new facts below stay chosen, not ruled. Drafted by Fable (Fable 5.2). The dates and counts were checked by calculation (below) and are still owed an Opus read, as every computed part is (`CLAUDE.md`, *Which model does which work*).
 
 **What this is.** One Codex entry, `src/codex/read-over-a-life-of-dorcas-yalden.md`, about 1,100 words: the life of a thatcher of Hazelcombe on Winterbourne, written by her parish clerk and read over to her, with her corrections set beside his text. One character page for its author, `src/characters/abel-pinnock.md`, as *A Codex author is a character* requires. No lore, glossary, timeline or chapter page is edited, and there are no `canon_facts`. No image is made.
 
@@ -114,7 +114,9 @@ The long barn is in her book *"for the first time"* because its old coat was Amo
 
 *Never without Dermot*, item by item. *A second instance of a singular exception:* none; Winterbourne stays outside Tír na nÓg's category, and the entry says nothing of air or acclimatisation. *An exception to the peaceable present:* none. *Anything ruled unestablished:* none touched. *A people's designed body:* none. *A tier gate:* none; the entry carries no edition or thread tag. *The shut mysteries:* none.
 
-## Choices for Dermot
+## Choices for Dermot: RULED, 30 December 2026
+
+**origin: his.** *"All as recommended"*. (a) on all three: Dorcas Yalden as drafted; the draw kept, as one parish's custom on its clerk's word; the carrier's lines kept as drafted, with no second trade named. The options stand below as they were put to him.
 
 **1. Who, where and when.**
 - *What he has said:* *"My story is more about social history, exploration or discovery"* (24 December 2026); and of this piece only *"Add it"* (29 December 2026). Nothing on record names a person, a place or a year for it.
