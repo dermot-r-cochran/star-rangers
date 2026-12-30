@@ -26,4 +26,6 @@ tags: [meta-dimensional, classification, withdrawn, archive-doctrine, undercover
 
 *Unfounded* does not mean unreal. The suffering in such a pattern is real and is answered as real, and a person who suffers is never told that their pain has no ground. What has no ground is the pattern's claim on them: its claim to be owed, to be necessary, or to be part of how things are made. The Archive uses the word as an adjective only. It never makes the word a noun again, and never writes *an Unfounded* or *the Unfounded* for anything that exists.
 
+The Conceptual layer keeps such a pattern as it keeps every pattern that has ever held, but only as a negative example: a shape that can be recognised when it comes again. It is not alive, it is not conscious, and it directs nothing, itself included. A virus is the nearest likeness. Outside a living cell it does nothing at all, and inside one, the only life it has is the life it borrows. The person who carries such a pattern is not the pattern, any more than a patient is the illness.
+
 The noun survives in older Codex sources, and the record files it there as what their authors believed.
