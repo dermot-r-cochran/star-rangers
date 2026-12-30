@@ -131,7 +131,7 @@ const PLACE_RULES = {
     polity: 'independent',
     polity_pages: ['the-imperium'],
     peoples: ['Spiralites', 'Humans'],
-    evidence: ['it holds a valid charter from a government that no longer exists', 'The settlement is a remnant of the Old Imperium', 'The indigenous people are the Spiralites', 'interfere with human equipment']
+    evidence: ['it holds a valid licence from a government that no longer exists', 'The settlement is a remnant of the Old Imperium', 'The indigenous people are the Spiralites', 'interfere with human equipment']
   },
   'planets/drithane': {
     polity: 'Celtic Union of Planets',

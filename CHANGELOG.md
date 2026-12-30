@@ -8,6 +8,42 @@ The format loosely follows [Keep a Changelog](https://keepachangelog.com/en/1.1.
 
 Entries for the next release are in [`changelog.d/`](changelog.d/), one file per change, and are gathered here when a release is cut (`scripts/gather-changelog.js`). Nothing is written under this heading.
 
+## [1.115.0] — 2026-12-30
+
+The Codex has its first biography, *Read Over: A Life of Dorcas Yalden*, and Dock Seven and Eden's Detective Bureau have lore pages of their own. Four Codex authors who had no character page now have one. The whole site was read for contradictions, and about seventy pages were brought back into agreement; on Corryn, the licence is old and the colony is later. The *Unfounded* page says how a pattern of evil exists, and eleven Journal essays carry a dated note where things have since changed. In the story bible only, a treatment for a proposed Season 26 is drafted.
+
+### Added
+
+- **A treatment for a proposed Season 26, *There Were to Be Others*, on a new thread, *Stand One*** (`story-bible/stand-one-season-treatment.md`, `story-bible/open-questions.md`, 2026-12-30, Fable). Drafted under Dermot's direction of 15 December 2026 (`origin: his`). The premise is his ruling of 30 December 2026, *"All as recommended"* (`origin: accepted`): Edda Fernhaugh and the dieback in the roofed oak wood on Mars. Seven episodes across one Martian year, 2826 to 2828. He ruled its eight choices the same day, *"All as recommended"*, (a) on each (`origin: accepted`); everything else is `origin: extension`. Story bible only: nothing under `src/` or `lib/` changes, and the designs come before any chapter.
+
+- **A lore page for Eden's Detective Bureau** (`src/lore/eden-detective-bureau.md`, 2026-12-30, Fable). The civil bureau that polices Eden's decks gets a page: its two doors, the floor and the records room, how a matter comes in, four closing lines, what goes up to Orbital Five-O, the evidence shelf of 2827, and what its books hold of a cat and a rabbit. Gathered from Seasons 2 and 4; it designs nothing and answers nothing the chapters leave open. `origin: his` for the direction of 15 December 2026; `origin: extension` for the derived statements, listed with twenty seams in `story-bible/intake-2026-12-30-eden-detective-bureau.md`. Linked from the roster and the uniform page, with one accepted-naming line in `scripts/revelation-ledger.js`. No picture yet.
+
+- **A lore page for Dock Seven** (`src/lore/dock-seven.md`, 2026-12-30, Fable). The furthest dock at Threshold Station gets a page: the seal and the hatch, the two chronometers, the watch log and who has kept it, the outer gallery and its work order, the approach. Gathered from Seasons 1, 3, 5, 6, 7 and 15; it designs nothing, explains nothing, and gives the loss of 2831 a few lines and links. `origin: his` for the direction of 15 December 2026; `origin: extension` for the derived statements, listed with twenty-four seams in `story-bible/intake-2026-12-30-dock-seven.md`. Linked from six pages. Its picture is borrowed from *Boundary Zones*.
+
+- **The Codex's first biography, *Read Over: A Life of Dorcas Yalden*** (`src/codex/read-over-a-life-of-dorcas-yalden.md`, 2026-12-30, Fable; read by Dermot and published on his *"Mend and publish"*). The life of a thatcher of Hazelcombe on Winterbourne, ninety-three and still working, written by her parish clerk and read over to her, with her corrections set beside his text. Its author, Abel Pinnock, has a character page. The Winterbourne page links to it. `origin: his` for the idea of 25 December 2026 and his *"Add it"*; `origin: extension` for the person, the place and every new fact, each listed as chosen, not ruled, in `story-bible/intake-2026-12-30-codex-biography.md`, with his three choices ruled on 30 December 2026 (*"All as recommended"*).
+
+- **Four Codex authors have character pages** (`story-bible/intake-2026-12-29-contradictions-mended.md`, second addendum, 2026-12-29, `origin: accepted`): Sigrun Mortensen, Oswin Pargeter, Sacha Pereira and Aideen Farrant.
+
+### Changed
+
+- **The *Unfounded* page says how a pattern of evil exists** (2026-12-30, Opus). A new paragraph in `src/glossary/unfounded.md`: the Conceptual layer keeps such a pattern only as a negative example, neither alive, conscious nor self-directed. A virus is the likeness, and the person who carries a pattern is not the pattern. The ruling and the metaphor are Dermot's; he approved the passage (*"Yes, add it"*). Recorded in `story-bible/intake-2026-12-10-unfounded-rederived.md`.
+
+- **Seven small points left by the gathered lore pages are ruled, and no page changes** (story bible only, 2026-12-30, Opus). Dermot's *"All as recommended"*, 30 December 2026 (`origin: accepted`), takes (a) on each. Left unsaid: whose a translation desk is, whose clinic a post keeps, which corps Dr. Vale is in, and which other voyage Tennant made in the *Made Fast*. A linguist's reading and the Survey Corps' *no conclusions* both stand as written. The Sceir Light page keeps its sentence about the shore. The *Fel Trohen*'s size stays a working figure on its sheet and off its page. Each ruling is recorded in its intake: `story-bible/intake-2026-12-29-medical-corps.md`, `intake-2026-12-29-xenolinguistics-branch.md`, `intake-2026-12-29-made-fast.md`, `intake-2026-12-29-sceir-light.md` and `intake-2026-12-28-fel-trohen.md`, with a line in `starship-design.md`.
+
+- ***The Borrowed Silhouette* says what the withdrawal of the Unfounded cost its argument, and what still stands** (2026-12-30, Opus). The closing Verification Desk annotation in `src/codex/the-borrowed-silhouette.md` no longer says the conclusion was only *made shorter*. The three proofs went with the class; the contradiction beneath them did not. A person may begin a lie and command those who believe it, but no one can found it. The 2823 paper is unchanged. Dermot's *"Yes, add it"*, recorded in `story-bible/intake-2026-12-10-unfounded-rederived.md`.
+
+- **Eleven Journal essays carry a dated note** where the practice or the figures they describe have since changed (`story-bible/intake-2026-12-29-contradictions-mended.md`, second addendum, 2026-12-29, `origin: accepted`). The essays keep their words.
+
+- **Corryn: an old licence, a later colony** (`story-bible/intake-2026-12-29-contradictions-mended.md`, second addendum, 2026-12-29, `origin: accepted`). The Imperium issued the licence before 2609 UCSD, and the Halvern Combine first used it in the 2720s, once ships could reach another star.
+
+### Fixed
+
+- **The places extractor follows Corryn's corrected wording** (`scripts/extract-places-and-peoples.js`, 2026-12-30, Opus, at the 1.115.0 release). The page now says the colony holds a valid *licence*, and the rule that quotes that line still said *charter*, so the extractor stopped. It quotes the page's present words.
+
+- **Contradictions found by reading the whole site** (`story-bible/intake-2026-12-29-contradictions-mended.md`, second addendum, 2026-12-29, `origin: accepted`). About seventy pages were brought back into agreement with the pages round them: counts, dates, links, quotations and wording that a later ruling had overtaken. The licence page now carries the official licence text word for word. The church-space pages say that Season 8 can be read on the main site.
+
+- **The places extractor follows Threshold Station's corrected count** (`scripts/extract-places-and-peoples.js`, 2026-12-29, Opus, at the 1.114.0 release). The page now calls Toval the third Krenyi in the record to serve there, and the rule that quotes that line still said the second, so the extractor stopped. It quotes the page's present words.
+
 ## [1.114.0] — 2026-12-29
 
 Six places and offices the chapters already lean on now have lore pages of their own: Compact Administration, the *Made Fast*, the Star Rangers Medical Corps, the Sceir Light, the Tideward Sisterhood and the Xenolinguistics Branch. Each of the ten chapters of Season 25 has a picture. The Mars page explains why there is no north there, and the Music Corps and the Provost Corps have badges, with a note of when their members may go without the uniform. Contradictions between published pages are mended, along with fifteen small slips in Seasons 9 to 25, and several earlier readings are confirmed or ruled. One working rule is added: a question put to Dermot or Fable opens with a reminder of what was said before.
