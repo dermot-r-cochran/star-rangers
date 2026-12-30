@@ -33,5 +33,6 @@ The record holds nothing of Hale beyond that week: no birthplace, no age, no ear
 ## See also
 
 - [Threshold Station](/star-rangers/lore/threshold-station/)
+- [Dock Seven](/star-rangers/lore/dock-seven/), the dock and its outer gallery
 - [Rook-7](/star-rangers/characters/rook-7/), who was on the gallery
 - [Instrument Drift](/star-rangers/glossary/instrument-drift/)
