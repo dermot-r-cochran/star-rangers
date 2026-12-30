@@ -1,3 +1,0 @@
-### Added
-
-- **A lore page for Dock Seven** (`src/lore/dock-seven.md`, 2026-12-30, Fable). The furthest dock at Threshold Station gets a page: the seal and the hatch, the two chronometers, the watch log and who has kept it, the outer gallery and its work order, the approach. Gathered from Seasons 1, 3, 5, 6, 7 and 15; it designs nothing, explains nothing, and gives the loss of 2831 a few lines and links. `origin: his` for the direction of 15 December 2026; `origin: extension` for the derived statements, listed with twenty-four seams in `story-bible/intake-2026-12-30-dock-seven.md`. Linked from six pages. Its picture is borrowed from *Boundary Zones*.

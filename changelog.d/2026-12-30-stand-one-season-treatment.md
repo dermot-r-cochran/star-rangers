@@ -1,3 +1,0 @@
-### Added
-
-- **A treatment for a proposed Season 26, *There Were to Be Others*, on a new thread, *Stand One*** (`story-bible/stand-one-season-treatment.md`, `story-bible/open-questions.md`, 2026-12-30, Fable). Drafted under Dermot's direction of 15 December 2026 (`origin: his`). The premise is his ruling of 30 December 2026, *"All as recommended"* (`origin: accepted`): Edda Fernhaugh and the dieback in the roofed oak wood on Mars. Seven episodes across one Martian year, 2826 to 2828. He ruled its eight choices the same day, *"All as recommended"*, (a) on each (`origin: accepted`); everything else is `origin: extension`. Story bible only: nothing under `src/` or `lib/` changes, and the designs come before any chapter.
