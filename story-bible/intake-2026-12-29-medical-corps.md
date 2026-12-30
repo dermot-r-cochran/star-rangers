@@ -1,5 +1,7 @@
 # Intake, 29 December 2026: the Star Rangers Medical Corps, a lore page
 
+**RULED 30 December 2026**, his *"All as recommended"* (`origin: accepted`), on the two seams put to him under *What is owed*. Seam 1 (a): whose clinic a post keeps stays unsaid. Seam 2 (a): Dr. Vale's corps stays unstated until a chapter turns on it. The alternatives he did not take are (b) and (c) of each, listed there. The page is unchanged.
+
 No question is open for him here that blocks anything, so `open-questions.md` gains no entry. Nobody was available to answer questions while this was made, so every choice was made and is marked. Everything Fable chose is listed under *Chosen, not ruled* and stands unless he says otherwise: **chosen, not ruled, his to amend**. Two seams are his if he wants them settled, and they are put as choices under *What is owed*.
 
 **What this is.** A lore page, `src/lore/star-rangers-medical-corps.md`, for the one specialist corps the story leans on that had no page. The Survey, Safety, Science, Navigation, Frontier and Music Corps each have one. The page gathers what the chapters and pages say of the Medical Corps, says which chapters name it and which show medical work without naming it, and marks the rest absent. It designs nothing.

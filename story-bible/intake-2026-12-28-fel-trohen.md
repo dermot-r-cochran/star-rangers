@@ -1,5 +1,7 @@
 # Intake, 28 December 2026: the *Fel Trohen*, a vessel sheet and a lore page
 
+**RULED 30 December 2026**, his *"All as recommended"* (`origin: accepted`), on the size of the *Fel Trohen*: (a), sheet O's figures stay as the working size, on the sheet only and off the page. The alternatives he did not take are (b) a size of his own and (c) a size never stated and no exterior pictured. The page is unchanged.
+
 No question is open for him here that blocks anything, so `open-questions.md` gains no entry. Nobody was available to answer questions while this was made, so every choice was made and is marked. Everything Fable chose is listed under *Chosen, not ruled* and stands unless he says otherwise: **chosen, not ruled, his to amend**. The figures are for Opus to check.
 
 **What this is.** Two things for High Captain Karla Wender's command ship, which three chapters of Season 5 are set aboard or beside and which had neither.
