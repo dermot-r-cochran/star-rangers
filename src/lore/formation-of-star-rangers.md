@@ -23,7 +23,7 @@ Three pressures converged in the decade after the [*Constant Margin*](/star-rang
 
 **Second:** The MSC's response to Eden left a paper trail visible to anyone patient enough to file for it: fourteen months to reach a preliminary report on a first-contact-class discovery, six years to continue the review, and a stack of compliance additions that addressed liability far more effectively than operations.
 
-**Third:** The disappearance of *Patience First* created pressure the MSC's advisory-council architecture could not absorb. The crew had families. The families had lawyers. The lawyers had the committee record. See [Unauthorised, Therefore (S00E02C01)](/star-rangers/seasons/s00/e02/s00e02c01/) for what that pressure looked like from one family's side of the correspondence.
+**Third:** The disappearance of [*Patience First*](/star-rangers/lore/patience-first/) created pressure the MSC's advisory-council architecture could not absorb. The crew had families. The families had lawyers. The lawyers had the committee record. See [Unauthorised, Therefore (S00E02C01)](/star-rangers/seasons/s00/e02/s00e02c01/) for what that pressure looked like from one family's side of the correspondence.
 
 ## The Outer Stations Consolidation Hearing
 
