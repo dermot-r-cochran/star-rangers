@@ -112,7 +112,7 @@ Nothing here is a language that acts, and nothing passes from mind to mind.
 ## 4. Why the published sentences stay true
 
 - **An untrained Krenyi reads nothing of the skin.** That is every Krenyi the record names. The design claims no reader among them.
-- **Seeing is not reading.** The one sentence that needs this said is *"reliably miss the second channel entirely"*. Shepherd's chapter already shows an untrained observer who sees the patch and misses what it says. A Krenyi is in her position at every sentence.
+- **Seeing is not reading.** The one sentence that needs this said is *"reliably miss the second channel entirely"*. Shepherd's chapter already shows an untrained observer who sees the patch and misses what it says. A Krenyi is in her position at every sentence. The Handbook's second failure says an untrained observer *"never sees the second channel where the meeting was actually held"*. That is a Codex entry, valid for its authors, and it is read the same way: the activity is seen, and the meeting held on it is not.
 - **A trained Krenyi would be one of the *almost no one*.** The Krenyi are few, a Cerebraun teacher is hard to come by, and the training is years. Its result is the formal display on one side of the body, which is the standard of any trained outside reader.
 - **The Krenyi advantage is in noticing and in timing, and it is not in meaning.** A Krenyi is no nearer the content than a human who looks.
 
