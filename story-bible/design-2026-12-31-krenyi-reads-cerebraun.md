@@ -1,8 +1,8 @@
 # Design: what a Krenyi reads of a Cerebraun, and how far the two can talk with no device (31 December 2026)
 
-**Status.** HELD for Dermot: five choices are open (section 8). Designed by Fable on 31 December 2026. Story bible only. Nothing under `src/` changes, and nothing here is canon until a page says it. The Opus check of section 5 has not been run.
+**Status.** HELD for Dermot: five choices are open (section 8). Designed by Fable on 31 December 2026. Story bible only. Nothing under `src/` changes, and nothing here is canon until a page says it. Section 5 was checked on Opus the same day: the sums were redone, and nothing needed changing.
 
-**Written to Dermot.** *You* is Dermot throughout. For a ten-minute read, take sections 3, 4 and 8. Section 2 is the evidence, and section 5 is for the check.
+**Written to Dermot.** *You* is Dermot throughout. For a ten-minute read, take sections 3, 4 and 8. Section 2 is the evidence, and section 5 is the figures.
 
 **Labels.** Every point is **his** (`origin: his`, your words quoted), **derived** (`origin: extension`, from the page named) or **chosen** (`origin: recommendation`: chosen here, not ruled, yours to overrule).
 
@@ -116,7 +116,7 @@ Nothing here is a language that acts, and nothing passes from mind to mind.
 - **A trained Krenyi would be one of the *almost no one*.** The Krenyi are few, a Cerebraun teacher is hard to come by, and the training is years. Its result is the formal display on one side of the body, which is the standard of any trained outside reader.
 - **The Krenyi advantage is in noticing and in timing, and it is not in meaning.** A Krenyi is no nearer the content than a human who looks.
 
-## 5. Real-world facts and figures, for the Opus check
+## 5. Real-world facts and figures, checked on Opus
 
 Each is a yardstick. None is a claim about either people's body: the record gives a Krenyi eye no figures and a Cerebraun no size.
 
@@ -125,7 +125,7 @@ Each is a yardstick. None is a claim about either people's body: the record give
 3. **Share of a body in view.** From a point at distance d, a sphere of radius R shows (1 − R/d)/2 of its surface: 36.7% for R = 0.4 m and d = 1.5 m, and always under half. The radius is illustrative.
 4. **Colour in dim light.** Human colour vision fades below about 3 cd/m² and is gone below about 0.001 cd/m². The human visible band is about 380 to 750 nm. The record shows humans seeing the display's colour. It does not say the whole display lies in that band.
 5. **A body's own field.** A human heart's magnetic field is at most about 100 pT at the chest. The Earth's field is about 50 µT, some 500,000 times as strong.
-6. **Speed of writing.** Human speech runs at about 150 words a minute and handwriting at about 13 to 20, so writing is between a seventh (150/20 = 7.5) and a twelfth (150/13 = 11.5) as fast.
+6. **Speed of writing.** Human speech runs at about 150 words a minute and handwriting at about 13 to 20, so writing is between a seventh (150/20 = 7.5) and a twelfth (150/13 = 11.5) as fast. Studies of adults copying text differ, from about 13 to 22 words a minute, so take it as a rough range.
 7. **A closed code.** The International Code of Signals gives one meaning to each of its 26 single-letter flags. Such a code says only what was agreed beforehand.
 8. **True and false from sums.** Freudenthal's *Lincos* (1960) builds from numerals to equality to true and false.
 9. **Years to a language.** The United States Foreign Service Institute allows 88 weeks, about 2,200 class hours, for an English speaker to reach working proficiency in its hardest group of languages. That is between two human languages, in one medium, with teachers to hand.
