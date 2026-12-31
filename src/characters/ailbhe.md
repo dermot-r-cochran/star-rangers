@@ -12,7 +12,7 @@ tags: [human, quiet-houses, fellowship-of-light, vigil, binder, civilian, season
 description: "A binder at Teach na Faire, a working house of the Fellowship of Light, raised over a bakehouse a day down the road, two years at the bench in 2836 UCSD, who asked at midsummer of that year to sit her first vigil on the longest night, said at the house's table that the asking was hers, and sat it."
 ---
 
-Ailbhe works at the binder's bench of [Teach na Faire](/star-rangers/lore/teach-na-faire/), a working house of the [Fellowship of Light](/star-rangers/lore/fellowship-of-light/)'s contemplative chapters. In 2836 UCSD she had been two years in the house, all of them under Tomás, its binder. She sews sections, letters spines, and on the mornings when the day's first work is hers she takes the vigil book from the keeper and puts it on the shelf over the sewing frame.
+Ailbhe works at the binder's bench of [Teach na Faire](/star-rangers/lore/teach-na-faire/), a working house of the [Fellowship of Light](/star-rangers/lore/fellowship-of-light/)'s contemplative chapters. In 2836 UCSD she had been two years in the house, all of them under [Tomás](/star-rangers/characters/tomas-teach-na-faire/), its binder. She sews sections, letters spines, and on the mornings when the day's first work is hers she takes the vigil book from the keeper and puts it on the shelf over the sewing frame.
 
 She was raised over a bakehouse in a town a day by the post from the settlement below the house. Her mother, [Róisín](/star-rangers/characters/roisin/), has the bakehouse from her own mother, and keeps it with Ailbhe's father, Colm. Her brother Dónal, nineteen in 2836, has the end of the bench that was hers. She was twenty-four in the late autumn of that year.
 
