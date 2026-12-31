@@ -62,7 +62,7 @@ The cadet who followed her was told on the first watch that the log is kept in s
 
 The record names the dock's people a few at a time, and years apart.
 
-In 2815 UCSD the night watch, 00:00 to 04:00 station time, was stood by Watch Officer [Mera Soln](/star-rangers/characters/mera-soln/) of the station's Operations Desk. Her [addendum of Day 52](/star-rangers/codex/dock-seven-night-watch-addendum-day-52/) has the watch calling both clocks aloud at every docking transaction. Confirming on two clocks added delay to every vessel handoff. Traffic Control called the delay manageable then, and unsafe under surge.
+In 2815 UCSD the night watch, 00:00 to 04:00 station time, was stood by Watch Officer [Mera Soln](/star-rangers/characters/mera-soln/) of the station's Operations Desk. Her [addendum of Day 52](/star-rangers/codex/dock-seven-night-watch-addendum-day-52/) has the watch calling both clocks aloud at every docking transaction. Confirming on two clocks added delay to every vessel handoff. [Traffic Control](/star-rangers/lore/threshold-traffic-control/) called the delay manageable then, and unsafe under surge.
 
 In 2826 UCSD the watch on the dock was the general operations watch. A cadet stood the night under a supervising Principal, *not present, and entirely responsible*. The Principal came down perhaps twice a week, at no hour a cadet could learn, read the log standing and initialled under the cadet's initial. The record names neither that Principal nor the cadet who followed Shepherd.
 
