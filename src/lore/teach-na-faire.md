@@ -28,10 +28,10 @@ Three of the roofs are known by their work. The glasshouse is under the roof wit
 The record names five of the seventeen, and knows a sixth by her work.
 
 - **Máire Aireach** is the glazier. The nearest settlement buys her lamp glasses for its tables, and the lamp of the vigil burns under one.
-- **Tomás** is the binder. He has his glue warming before anyone else has eaten.
+- **[Tomás](/star-rangers/characters/tomas-teach-na-faire/)** is the binder. He has his glue warming before anyone else has eaten.
 - **[Ailbhe](/star-rangers/characters/ailbhe/)** works at his bench. At midsummer of 2836 UCSD she had been two years in the house.
-- **Conall** is the joiner, and measures everything. The gate of the lower field, the oak door of the yard and the boxes that the glass travels in are his work.
-- **Fiachra** keeps the pumps and flues, and whatever else in the house stops working. He was a surface engineer on Mars for nine years before he came.
+- **[Conall](/star-rangers/characters/conall/)** is the joiner, and measures everything. The gate of the lower field, the oak door of the yard and the boxes that the glass travels in are his work.
+- **[Fiachra](/star-rangers/characters/fiachra/)** keeps the pumps and flues, and whatever else in the house stops working. He was a surface engineer on Mars for nine years before he came.
 - A woman of the house works the lower field. Its straw packs the glass. The record does not give her name.
 
 Somebody generally has a flute going softly at the window end of the table. It stops for the month's figures and takes up again after them.
