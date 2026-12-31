@@ -15,7 +15,7 @@ description: "The boundary analyst of Patience First, who read every caveat in D
 
 Wren Okafor is the person who went to find out. The model said the corridor was stable and said nothing about where it ended, and she had read the caveats, on page one hundred and ninety, and could quote them, and she was still going. *That's the whole reason to go, Doctor. Somebody has to be the first person in a position to say either.*
 
-She was the boundary analyst of *Patience First*, under its captain, Fenwick, for whom she had worked four years. Six names were on the manifest instead of three, and Okafor had insisted on every one of them personally, because a boundary analyst who let someone else pick the crew for a first-of-its-kind terminus approach deserved whatever the crew turned out to be short of.
+She was the boundary analyst of [*Patience First*](/star-rangers/lore/patience-first/), under its captain, Fenwick, for whom she had worked four years. Six names were on the manifest instead of three, and Okafor had insisted on every one of them personally, because a boundary analyst who let someone else pick the crew for a first-of-its-kind terminus approach deserved whatever the crew turned out to be short of.
 
 ## Known History
 

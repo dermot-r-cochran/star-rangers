@@ -2575,6 +2575,7 @@ Asked whether the *Patience First* terminus is a loose end, the answer was no: t
 - **The full account is classified, and the public record says so**, a seal acknowledged as a seal (*Marked Absences*).
 - **Six crew on a ship departing Eden in 2714**, on Pitch's model, which had been confirmed only as far as the corridor's crossing point (the timeline entry's canon facts).
 - **Pages that point at 2732 and say nothing of it**: Adaeze Okafor's (*"says nothing of what she learned in 2732"*), the charter's line for all six as Kilbride reads it (S00E03C02), and the Survey Corps letter to the six families (S00E07C02), which promised no recovery and ruled none out.
+- **The ship's own page** (`src/lore/patience-first.md`, 31 December 2026; `intake-2026-12-31-patience-first.md`) repeats the facts above in their published words and adds none. A season that lands on this list lands on that page too.
 
 Not on the record, and not to be assumed before that season: where the terminus is, who did the finding, whether or when the crew came back to the Solar System, and what the families heard. A guess that any return would come back through the Eden Passage was raised in the same conversation and deliberately left unrecorded as canon. Check this list before any page touches *Patience First*, and before that season's treatment.
 
