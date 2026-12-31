@@ -1,6 +1,6 @@
 # Design: the eight designs owed before Episode 1 of *There Were to Be Others* (31 December 2026)
 
-**Status. DRAFTED by Fable (Fable 5.2), 31 December 2026. HELD for his ruling. Nothing here is canon until he rules, and after that nothing is canon until a chapter shows it.** Three numbered choices are his and are not ruled. Story bible only. No chapter, no scene, no page under `src/` or `lib/`, no thread registration and no image prompt is made or changed. The pull request that carries this file stays open for his ruling. Indexed in `open-questions.md`. **Opus has not read it. The botany, pathology, soil chemistry, air handling and physics are unchecked, and each claim is listed under *Science checks owed by Opus*.**
+**Status. DRAFTED by Fable (Fable 5.2), 31 December 2026. HELD for his ruling. Nothing here is canon until he rules, and after that nothing is canon until a chapter shows it.** Three numbered choices are his and are not ruled. Story bible only. No chapter, no scene, no page under `src/` or `lib/`, no thread registration and no image prompt is made or changed. The pull request that carries this file stays open for his ruling. Indexed in `open-questions.md`. **Opus has read it and corrected two details; some of the science is checked and the rest is still owed (*Opus review*, at the end).** Each claim is listed under *Science checks owed by Opus*.
 
 **What this is.** `stand-one-season-treatment.md`, *Owed before Episode 1*, lists eight designs that are Fable's: the lock's books; the made soil; the envelope; the body that keeps the wood; the keeping walk and the visitors' days; the fallen oak and the pit; the finding in its final words; and the three new people. This file holds all eight, in that order.
 
@@ -132,7 +132,7 @@ The water was raised at the far end from early 2824 to leaf-fall in November 282
 
 1. **Pressure.** It makes up what the roof and the rock lose, from the air of Mars.
 2. **Mixture.** A sealed wood does not hold its own mixture. In leaf the oaks draw the carbon dioxide down and push the oxygen up; in the bare months the soil does the reverse. The plant trades against both swings, and takes out the traces that trees give off and that would otherwise build up under a roof.
-3. **Water.** It dries or wets the air, and returns the roof's condensate to the head of the stream.
+3. **Water.** It dries or wets the air, and returns the water it takes out to the head of the stream (corrected by Opus: the draft had the roof's condensate, and a roof kept warmer than the air gathers none).
 4. **Warmth, and this is why the air is still.** The roof's inner skin is kept a little warmer than the air under it, and the ground is the cool side. Air that is warm above and cool below lies in layers and does not turn over. A cold roof over a warm floor would stir the whole wood all day. The plant lets the wood cool through the bare months, since an oak needs its winter, and that is how the roof *"passes the planet's own seasons"*.
 
 **How it changes the air without moving it.** Pale porous bands run along the foot of both walls and again under the spring of the roof, for the whole reach. Each stretch gives and takes its own air through them, a few millimetres a second at the face. Nothing flows from one end to the other. The page's sentence is read as it would be measured: no movement that a person, a leaf or a grain of pollen can show.
@@ -246,7 +246,7 @@ Some of the nurse trees have died in a hundred and seventy years, birch mostly. 
 
 ### The oak
 
-A night in February 2828, with the wood bare and the Sun near its nearest. An oak in the third row from the far wall, dead since the summer of ring 90 (2825), in ground that was kept wet for two years. It has stood dead for nearly three. Nobody is in the wood. It strikes no standing stem.
+A night in February 2828, with the wood bare and the Sun near its nearest. An oak in the third row from the far wall, dead since the summer of ring 90 (2825), in ground that was kept wet for two years. It has stood dead for about two and a half (corrected by Opus: the summer of ring 90 runs from late May to late November 2825, so nearly three does not fit; the treatment's *nearly three years* would need it to have died in the spring of that ring). Nobody is in the wood. It strikes no standing stem.
 
 **Why it fell** (check 19). Its roots died first and have rotted in wet ground. An oak grown in still air is tall for its girth, and it has never had to hold itself against a wind. It leaned, and went over under its own weight.
 
@@ -657,4 +657,38 @@ No new personal name is coined in this file. The three people's names were searc
 
 ## Who wrote it
 
-Fable 5.2 wrote this file on 31 December 2026, in one session with nobody present to ask, and worked its dates by script. No chapter prose, image or image prompt was made. Nothing under `src/` or `lib/` was edited. One line was added to the treatment, pointing here. The finding in section 7 is the only prose written to be printed, with the charge and the board's answer in choices 2 and 3. Opus has not read the file.
+Fable 5.2 wrote this file on 31 December 2026, in one session with nobody present to ask, and worked its dates by script. No chapter prose, image or image prompt was made. Nothing under `src/` or `lib/` was edited. One line was added to the treatment, pointing here. The finding in section 7 is the only prose written to be printed, with the charge and the board's answer in choices 2 and 3. Opus read the file the same day (*Opus review*, below).
+
+---
+
+## Opus review (31 December 2026)
+
+Read in full on Opus the same evening, against the treatment and `src/lore/stand-one.md`. **Nothing in it names or leans toward a cause, and nothing clashes with that page.** The wording of the finding, the charge and the board's answer is untouched, since those are his choices. The searches below read search results and abstracts, not whole papers.
+
+**Corrected in place, two.** The roof's condensate (section 3), and how long the fallen oak had been dead (section 6).
+
+**One line of the finding to amend, if he takes choice 1 (a).** *"The map filed with this has every oak on it, and against each the ring in which it first laid less wood than its neighbours."* A sound oak has no such ring. Suggested: *"and against each that is in it, the ring in which it first laid less wood than its neighbours."*
+
+**Figures.** Read through by hand and they agree: the seven thirty-seconds and the sixteenth, the twenty-five and thirty rings, 85 rings as 159.9 standard years, the ages, the visitors, the push of the drift, and the water's climb. The table of ring dates was not run again.
+
+**Science, supported by a search.**
+
+- *Checks 1 and 2.* Oak, alder and birch are wind-pollinated and mostly self-incompatible. It is not absolute (some selfed birch and alder set seed), so *almost no seed* is the right strength.
+- *Check 3.* First seed at about 40 to 50 years in the open, and later, 70 to 80, in a dense stand.
+- *Check 4.* Oak seedlings are limited by light in a closed stand, though they bear moderate shade.
+- *Check 8.* Growth often falls ten years or more before an oak dies, and in some studies twenty to fifty. The season's nine standard years fit.
+- *Check 10.* No single agent is recognised for chronic oak decline.
+- *Check 11 (b).* *Phytophthora* is tied to fine-root damage and decline in oak on the wetter, heavier soils. That it was also found under sound oaks is likely from the abstract and was not confirmed in the paper.
+- *Checks 14 and 16.* About half of one per cent perchlorate harms plants, and willow takes it up into the leaf. Nothing was found on oak.
+
+**Science, not settled.**
+
+- *Check 21, the one that matters most.* The search found nothing on dating oak roots. It stays open.
+- *Check 23.* No source was found for a threshold at 0.1 m/s. Keep *perhaps*.
+- *Checks 5 to 7, 9, 12, 13, 15, 17 to 20, 22 and 24 to 30* were not looked up.
+
+**Three questions a careful reader could ask, which the file does not answer.**
+
+1. *Could the organism's own genes date its arrival?* A strain that came in 2790 and spread from one end would leave a different pattern from one present everywhere since 2656. The file's answer is partial: living soil from the same gardens went in at the planting, so an old and a new arrival may be the same strain. The drafter needs that said once.
+2. *Could the salts be read ring by ring in the stem?* The likely answer is that dissolved salts move between rings in living sapwood, so they do not keep a date. Not looked up. It belongs beside check 21.
+3. *Does sunlight on the crowns stir the air?* The warm roof caps the air above, but a crown in sunlight warms the air round it. Check 24 should cover a sunlit canopy as well as the roof and the floor.
