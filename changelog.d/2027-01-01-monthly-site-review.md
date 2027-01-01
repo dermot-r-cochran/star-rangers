@@ -1,3 +1,0 @@
-### Fixed
-
-- **The homepage's *Newest* is the newest again, and three framing lines match the record** (monthly site review, 2027-01-01, Opus). On a fresh deploy checkout every file's time is later than its commit, so *Newest* fronted whichever lore page was written to disk last. `src/_data/latestLore.js` now uses the date each page was added (`lib/added-dates.js`, formerly `lib/last-commit-dates.js`). The Seasons introduction no longer dates the whole story to 2826 UCSD, and names the Founding Era and the later seasons only on editions that carry them. The Young Star Rangers and Season 25 pages mention the *Made Fast*'s voyage. The Atlas drops a date earlier than one of its own worlds.
