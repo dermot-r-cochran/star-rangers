@@ -15,7 +15,7 @@ image_alt: "Sohrel at a bare desk in a dim station office: a soft, headless slat
 
 Sohrel has held the Halyx System portfolio long enough to have personally signed the original filing that closed the Sentinel's case three centuries before its reclassification in 2828 UCSD, and long enough to be the one who reopened it.
 
-As Administrator-Voice, Sohrel answers to the Prime Ganglion for every matter of trade, resource extraction, and defence posture touching the Halyx System — which in practice means final Hegemony authority over both [Meridian](/star-rangers/lore/planets/meridian/)'s reef-cities and [the Sentinel](/star-rangers/lore/planets/sentinel/), the system's two most consequential holdings, one inhabited and disputed, one uninhabited and, until 2828 UCSD, considered settled.
+As Administrator-Voice, Sohrel answers to [the Prime Ganglion](/star-rangers/lore/prime-ganglion/) for every matter of trade, resource extraction, and defence posture touching the Halyx System — which in practice means final Hegemony authority over both [Meridian](/star-rangers/lore/planets/meridian/)'s reef-cities and [the Sentinel](/star-rangers/lore/planets/sentinel/), the system's two most consequential holdings, one inhabited and disputed, one uninhabited and, until 2828 UCSD, considered settled.
 
 ## Known History
 
