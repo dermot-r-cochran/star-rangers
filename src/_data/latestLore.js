@@ -1,4 +1,5 @@
-// Powers the homepage Lore card's teaser paragraph: at build time, finds
+// Powers the homepage's Newest button, and the Lore card's teaser on a
+// children's build (the card is fixed elsewhere): at build time, finds
 // whichever src/lore/**/*.md entry was most recently added and surfaces
 // its opening line, so the homepage always fronts the newest lore without
 // anyone having to edit src/index.md by hand.
