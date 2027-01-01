@@ -221,7 +221,7 @@ None is a genuine dilemma, and nothing waits on them: each stands as recommended
    - (a) **Recommended** (`origin: recommendation`). Keep the Hegemony's card, borrowed, as Essaran's page borrows it. Its alt text says whose card it is.
    - (b) A card of the page's own, from `scripts/make-emblem-card.ps1`. Its epithet line would be authored, and the card could not show a seat, a chamber or a person without guessing one.
    - (c) No picture, with the page recorded as pending.
-3. **The four days (seam 9).** What he has said: nothing found on where the Hegemony's centre is. The homeworld is ruled unestablished. `ftl-mechanics.md` has no faster-than-light signal.
+3. **The four days (seam 9).** **RULED 1 January 2027: (a), leave both chapters and leave the page silent**, verbatim *"All as recommended"* (`origin: accepted`), on the three options put to him in chat. What he had said before: nothing found on where the Hegemony's centre is. The homeworld is ruled unestablished. `ftl-mechanics.md` has no faster-than-light signal.
    - (a) **Recommended** (`origin: recommendation`). Leave both chapters and leave the page silent. The timing fits a centre near Halyx or a nearer desk that answers in the office's name, and the record need not choose.
    - (b) Rule that something nearer than the centre answers for the office in the Halyx region. That would be new canon about the Hegemony's structure, and the page would gain a sentence.
    - (c) Treat the two timings as slips and vary them in the chapters as clarifications. That edits published chapters, and is his to order.
