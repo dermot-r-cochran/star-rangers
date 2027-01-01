@@ -1,6 +1,6 @@
 # Design: what a Krenyi reads of a Cerebraun, and how far the two can talk with no device (31 December 2026)
 
-**Status.** HELD for Dermot: five choices are open (section 8). Designed by Fable on 31 December 2026. Story bible only. Nothing under `src/` changes, and nothing here is canon until a page says it. Section 5 was checked on Opus the same day: the sums were redone, and nothing needed changing.
+**Status.** RULED by Dermot, 1 January 2027, *"All as recommended"*: option (a) on all five choices (section 8; `origin: accepted`, the alternatives are listed there). Designed by Fable on 31 December 2026. Story bible only. Nothing under `src/` changes, and nothing here is canon until a page says it. Section 5 was checked on Opus the same day: the sums were redone, and nothing needed changing.
 
 **Written to Dermot.** *You* is Dermot throughout. For a ten-minute read, take sections 3, 4 and 8. Section 2 is the evidence, and section 5 is the figures.
 
@@ -142,7 +142,9 @@ Each is a yardstick. None is a claim about either people's body: the record give
 
 A scene with a Krenyi Ranger and a Cerebraun when the instrument is lost or left behind: a small agreed code, a job done on it, and one thing that could not be said. Hevoran's ship is the nearest place for it, since Krenyi serve in the Corps and Hevoran writes. A Krenyi's first mistake with a Cerebraun, the false drift, and the working out of why. And one candidate for the reserved recovery season, not designed here: to a people who read skin, a human face is never still and a Krenyi face always is.
 
-## 8. Open choices (yours)
+## 8. The five choices, RULED (a) on each, 1 January 2027
+
+**RULED by Dermot, 1 January 2027, verbatim *"All as recommended"*** (`origin: accepted`). He was shown the five recommended options in summary, in the rounds report. The options stay below as they were put to him.
 
 Most important first.
 
