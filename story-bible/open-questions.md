@@ -276,6 +276,18 @@ the 21 December triage left.
 
 ---
 
+## The Castle on Krilzat: which of two doors is the keep's one door — `intake-2027-01-01-castle-on-krilzat.md`, 1 January 2027 — RAISED by Fable while gathering the lore page; not ruled
+
+**Not a block.** The page *The Castle on Krilzat* (`src/lore/the-castle-on-krilzat.md`) gives the way in as S13E01C01 does and marks the point absent. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other nineteen seams, and everything chosen, are in the intake.
+
+**What he has said that bears on it.** 3 October 2026, *"Draft the Infinite Castle first chapter"*, and on its draft the next day, *"1 a 2 yes 3 yes"*: the pair of viewpoints, the chronicle's first names and its lines stand (`intake-2026-10-03.md`, `intake-2026-10-04.md`). Nothing was found in which he speaks of the doors themselves. **Why:** no reason recorded.
+
+**1. Which door is the keep's one door.** S13E01C01 has Bram Tollick bar a door behind Wren, with the notched post beside it. Then come the post's own rooms, a passage, and *"a second door, old and plain, that Bram opened without a key, and then the keep"*. The chapter's `canon_facts`, `kingdom-of-the-five-islands.md` and `bram-tollick.md` all say that the keep has one door and that the watch keeps it. None says which of the two it is.
+
+- (a) **Recommended: leave it marked absent.** The page stands as it is, and a later chapter may show it. It contradicts nothing.
+- (b) The barred door with the notched post is the keep's own, and the plain door is an inner door of the post. This fits *the bar of the Castle's one door* on Bram Tollick's page. It puts the post's own rooms inside the keep's door, which the chapter does not say.
+- (c) The plain door is the keep's own, and the barred door is the watch's. This fits *"a second door ... and then the keep"*. The door the watch bars and notches would then not be the keep's, which would want one clarifying clause on his page and on the Kingdom's.
+
 ## The next season: *There Were to Be Others* (proposed Season 26, a new thread, *Stand One*) — `stand-one-season-treatment.md`, 30 December 2026 — TREATED by Fable under his direction of 15 December 2026; the premise RULED 30 December 2026 (*"All as recommended"*); all eight choices RULED the same day, *"All as recommended"*, (a) on each
 
 **RULED 30 December 2026: all eight choices (a), as recommended** (`origin: accepted`), verbatim *"All as recommended"*. He was shown choices 1 and 2 in chat with their options, the main cost of 1 (a), and (a) for each of the other six in a line; he was told that the botany and the chemistry are still unchecked. Nothing is owed by him before Episode 1 is drafted.
