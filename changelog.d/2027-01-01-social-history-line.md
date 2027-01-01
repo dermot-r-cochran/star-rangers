@@ -1,0 +1,1 @@
+- **A line that says what kind of story this is** (the home page, the About page and `README.md`, 2027-01-01): *"It's a social history of people who went exploring."* The thought is Dermot's (*"My story is more about social history, exploration or discovery"*, 24 December 2026), the wording Claude's, accepted on 1 January 2027 (*"Add the line"*).
