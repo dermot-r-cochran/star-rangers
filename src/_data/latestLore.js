@@ -1,5 +1,5 @@
 // Powers the homepage Lore card's teaser paragraph: at build time, finds
-// whichever src/lore/**/*.md entry was most recently touched and surfaces
+// whichever src/lore/**/*.md entry was most recently added and surfaces
 // its opening line, so the homepage always fronts the newest lore without
 // anyone having to edit src/index.md by hand.
 const fs = require("fs");
@@ -8,7 +8,7 @@ const matter = require("gray-matter");
 const { getContentFilter, isTopicPageIncluded } = require("../../lib/content-filter");
 const { getEdition } = require("../../lib/editions");
 const { pickNewest } = require("../../lib/newest-lore");
-const { lastCommitDates } = require("../../lib/last-commit-dates");
+const { addedDates } = require("../../lib/added-dates");
 
 const REPO_ROOT = path.join(__dirname, "..", "..");
 const LORE_DIR = path.join(__dirname, "..", "lore");
@@ -59,20 +59,20 @@ module.exports = function () {
   const filter = getContentFilter();
   const entries = [];
 
-  // Git's last-commit time for each file that has one, from a single pass
-  // over the history (lib/last-commit-dates.js). A working-tree edit that
-  // hasn't been committed yet has no such entry - the loop falls back to
-  // filesystem mtime for that case, which is always at least as recent.
-  const lastCommitDate = lastCommitDates(REPO_ROOT, "src/lore");
+  // When each file was added, from a single pass over the history
+  // (lib/added-dates.js). A page that hasn't been committed yet has no such
+  // date, and only then does the loop use filesystem mtime: a CI checkout
+  // writes every file at build time, so mtime there says nothing about age,
+  // and comparing the two made the live homepage front a page at random.
+  const addedDate = addedDates(REPO_ROOT, "src/lore");
 
   for (const filePath of findMarkdownFiles(LORE_DIR)) {
     const raw = fs.readFileSync(filePath, "utf8");
     const { data, content } = matter(raw);
     if (!data.title || !isTopicPageIncluded(data, filter)) continue;
 
-    const commitDate = lastCommitDate(path.relative(REPO_ROOT, filePath).split(path.sep).join("/"));
-    const mtime = fs.statSync(filePath).mtime;
-    const updated = commitDate && commitDate > mtime ? commitDate : mtime;
+    const updated = addedDate(path.relative(REPO_ROOT, filePath).split(path.sep).join("/"))
+      || fs.statSync(filePath).mtime;
 
     // path.relative returns backslashes on Windows, and they went straight
     // into the href - local builds emitted /lore\entry/ . Production never
