@@ -34,7 +34,7 @@ description: "Fian Ilchruinne is hard science fiction with a hopeful heart. Real
   <p class="home-hero__subtitle">{{ edition.heroSubtitle | safe }}</p>
   {#- The newest entry used to be appended to the subtitle above, title and
       full excerpt both. `latestLore.excerpt` is the whole first paragraph of
-      the entry, uncapped, and the Lore card below renders the same string - so
+      the entry, uncapped, and the Lore card below rendered the same string - so
       the homepage carried it twice and the hero ran to 162 words, of which 105
       were the duplicate. The pitch was buried and the one call to action was
       stranded under it. The entry keeps its place in the hero as the second
@@ -81,11 +81,15 @@ description: "Fian Ilchruinne is hard science fiction with a hopeful heart. Real
       <p class="home-card__desc">Read the fixed sequence of events first. Then trace how later testimony argues over what those events mean.</p>
     </a>
     {%- endif -%}
+    {#- The card says what Lore is, as the other five do (Dermot, 2027-01-01,
+        "Fixed description"): the newest page's opening means little to a
+        newcomer, and the Newest button above already leads to it. A
+        children's build keeps the newest page's plain lines (2026-12-07). -#}
     {%- if collections.lore.length -%}
     <a class="home-card" href="/star-rangers/lore/">
       <span class="home-card__icon" aria-hidden="true">🌌</span>
       <h2 class="home-card__title">Lore</h2>
-      <p class="home-card__desc">{% if latestLore %}{{ latestLore.excerpt }}{% else %}Map the layers of reality, from history and factions to species, technology, and the cosmology behind them all.{% endif %}</p>
+      <p class="home-card__desc">{% if edition.tier == "children" and latestLore %}{{ latestLore.excerpt }}{% else %}Map the layers of reality, from history and factions to species, technology, and the cosmology behind them all.{% endif %}</p>
     </a>
     {%- endif -%}
     {%- if collections.glossary.length -%}
