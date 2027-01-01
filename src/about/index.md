@@ -28,8 +28,8 @@ eleventyComputed:
 <img class="page-hero-image" src="/star-rangers/images/hero/about-writer.jpg" alt="Dublin seen from high ground to the south on a hazy November afternoon: the office blocks of Sandyford across the foot of the frame, the city beyond, the red-and-white banded Poolbeg chimneys over the docks, and the bay running out to Howth on the far shore" />
 <h1 class="page-title">About the Author</h1>
 <p class="page-intro">
-  <em>Fian Ilchruinne</em> is hard science fiction with a hopeful heart. Real physics holds
-  where people live, and the one invented thing is the shape of reality above it: five
+  <em>Fian Ilchruinne</em> is hard science fiction with a hopeful heart. It's a social history of people who went exploring.
+  Real physics holds where people live, and the one invented thing is the shape of reality above it: five
   layers, a multiverse of membranes, and boundary zones where instruments disagree lawfully.
   The Star Rangers work those edges, and they guard the public record as carefully as they
   guard people.
