@@ -24,7 +24,7 @@ image_alt: "Hesper Nakagawa, in middle age, standing still in a grey-green field
 </header>
 <div class="lore-entry__body">
 
-In 2832 UCSD, the survey's second year on the ground on [Fliade](/star-rangers/lore/planets/fliade/), Instrument Specialist [Toma Egede](/star-rangers/characters/toma-egede/) proposes fitting twelve Anstolik with passive detection collars against unauthorised taking. Survey Lead [Hesper Nakagawa](/star-rangers/characters/nakagawa/) withholds the countersign, because the herds range into the upper cavern levels and the instrument would walk toward the deep networks on a schedule nobody sets, and files the prospectus complete with the refusal. A copy is lodged with the Survey Archive at Threshold Station the same year, at the survey lead's request.
+In 2832 UCSD, the survey's second year on the ground on [Fliade](/star-rangers/lore/planets/fliade/), Instrument Specialist [Toma Egede](/star-rangers/characters/toma-egede/) proposes fitting twelve [Anstolik](/star-rangers/lore/anstolik/) with passive detection collars against unauthorised taking. Survey Lead [Hesper Nakagawa](/star-rangers/characters/nakagawa/) withholds the countersign, because the herds range into the upper cavern levels and the instrument would walk toward the deep networks on a schedule nobody sets, and files the prospectus complete with the refusal. A copy is lodged with the Survey Archive at Threshold Station the same year, at the survey lead's request.
 
 **Canon facts:**
 - The proposal was not adopted. Neither half of the filed document is the Archive's voice.

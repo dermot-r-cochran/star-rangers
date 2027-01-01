@@ -12,7 +12,7 @@ image: "wren-pellam.jpg"
 image_alt: "Wren of Knight Pellam grown, a woman in her thirties with brown hair braided around her head, in a plain high-necked dark grey wool dress. She stands in an ancient stone hall with her hands loosely clasped, looking down its length toward the daylight at its end, her lips parted as if saying a name."
 ---
 
-Wren is the youngest of a Knight's house, the floor of the [Kingdom's](/star-rangers/lore/planets/kingdom-of-the-five-islands/) hereditary ladder, which presides and administers nothing and still sends its youngest to the Castle in every generation to learn the chronicle. That is the custom the record has her for: the court's record of descent and deed is kept by being recited, and it is learned in the Castle's rooms and about them, and a house that cannot put a reciter under the Elder Grove at the next coronation is a house that has let its part of the record lapse. Pellam has never let it lapse. Wren is fifteen and is the one sent.
+Wren is the youngest of a Knight's house, the floor of the [Kingdom's](/star-rangers/lore/planets/kingdom-of-the-five-islands/) hereditary ladder, which presides and administers nothing and still sends its youngest to [the Castle](/star-rangers/lore/the-castle-on-krilzat/) in every generation to learn the chronicle. That is the custom the record has her for: the court's record of descent and deed is kept by being recited, and it is learned in the Castle's rooms and about them, and a house that cannot put a reciter under the Elder Grove at the next coronation is a house that has let its part of the record lapse. Pellam has never let it lapse. Wren is fifteen and is the one sent.
 
 ## What the Record Holds
 

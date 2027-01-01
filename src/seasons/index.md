@@ -16,7 +16,9 @@ permalink: /seasons/
   Begin with the record: one history, many witnesses. Read a chapter in any available character's point of view, then switch inside the chapter to see how duty, fear, and memory reshape the same event.
 </p>
 <p class="page-intro">
-  The story's present is 2826 UCSD: Threshold Station has carried an unresolved instrument discrepancy for eleven years, while the Marsh Causeway has endured three years of independent boundary monitoring. The earliest thread opens more than a century before that, in 2712 UCSD, with the Founding Era.
+  The main line opens in 2826 UCSD: Threshold Station has carried an unresolved instrument discrepancy for eleven years, while the Marsh Causeway has endured three years of independent boundary monitoring.
+  {%- if collections.chapters | seasonsInThread("founding-era") | length %} The earliest thread opens more than a century before that, in 2712 UCSD, with the Founding Era.{% endif %}
+  {%- if collections.chapters | seasonsInThread("fifth-millennium") | length %} Other seasons run later, as far as 2842, and <a href="/star-rangers/threads/fifth-millennium/">The Fifth Millennium</a> opens in 4275.{% endif %}
 </p>
 <p class="page-intro">
   Seasons are grouped below by <a href="/star-rangers/threads/">storyline thread</a> — each thread is an independent narrative, not a strict release order. See the <a href="/star-rangers/threads/">Threads</a> page for what each one covers. First visit? The <a href="/star-rangers/start/">reading plan</a> lays out a guided path.

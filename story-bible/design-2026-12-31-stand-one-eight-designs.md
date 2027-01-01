@@ -1,6 +1,6 @@
 # Design: the eight designs owed before Episode 1 of *There Were to Be Others* (31 December 2026)
 
-**Status. DRAFTED by Fable (Fable 5.2), 31 December 2026. HELD for his ruling. Nothing here is canon until he rules, and after that nothing is canon until a chapter shows it.** **Updated 1 January 2027, after an independent read by Opus 5.6 and another by Fable 5.2 (*Second read*, at the end): choice 3 is settled at (a) under his rule of that day, *"I will approve as recommended if and when you and Fable high confidence in the decision"*; choices 1 and 2 are still his and are not ruled.** Story bible only. No chapter, no scene, no page under `src/` or `lib/`, no thread registration and no image prompt is made or changed. The pull request that carries this file stays open for his ruling. Indexed in `open-questions.md`. **Opus has read it and corrected two details; some of the science is checked and the rest is still owed (*Opus review*, at the end).** Each claim is listed under *Science checks owed by Opus*.
+**Status. DRAFTED by Fable (Fable 5.2), 31 December 2026. RULED 1 January 2027, verbatim *"All as recommended"* (`origin: accepted`): choice 1 (a), choice 2 (a), and the board's question with the reading's 68, 23 and 9 kept. Nothing here is canon until a chapter shows it.** **Updated 1 January 2027, after an independent read by Opus 5.6 and another by Fable 5.2 (*Second read*, at the end): choice 3 is settled at (a) under his rule of that day, *"I will approve as recommended if and when you and Fable high confidence in the decision"*; choices 1 and 2 were then put to him in chat and ruled the same day.** He was shown the finding quoted in full as it stands in section 7, the options for choice 2 with the charge quoted, and the three figures. Story bible only. No chapter, no scene, no page under `src/` or `lib/`, no thread registration and no image prompt is made or changed. Indexed in `open-questions.md`. **Opus has read it and corrected two details; some of the science is checked and the rest is still owed (*Opus review*, at the end).** Each claim is listed under *Science checks owed by Opus*.
 
 **What this is.** `stand-one-season-treatment.md`, *Owed before Episode 1*, lists eight designs that are Fable's: the lock's books; the made soil; the envelope; the body that keeps the wood; the keeping walk and the visitors' days; the fallen oak and the pit; the finding in its final words; and the three new people. This file holds all eight, in that order.
 
@@ -10,9 +10,9 @@
 
 - `origin: his`: the direction of 15 December 2026.
 - `origin: accepted`: the premise, the eight ruled choices of the treatment, the two published pages and the two published pictures.
-- `origin: recommendation`: each of the three numbered choices below, until he rules.
+- `origin: accepted` also covers the three numbered choices below, and the question as put with the reading's three figures, since 1 January 2027. The options not taken stay `origin: recommendation`, as written.
 - `origin: extension`: every other particular in this file. Each section names the page or the ruled choice that it extends.
-- **Chosen, not ruled, and his to amend:** the one new name (*the Stand One Board*), every date, depth, count and figure, and the three pieces of wording that would be printed (the finding, the board's charge and the board's answer on the air).
+- **Chosen, not ruled, and his to amend:** the one new name (*the Stand One Board*), and every date, depth, count and figure outside the finding and the reading. The finding, the board's charge and the reading were quoted to him and accepted; the board's answer on the air was settled by his rule of 1 January 2027.
 
 **What binds every line.** All eight choices of the treatment are ruled (a), and none is reopened. The treatment's *The season must not* binds every particular. Published pages are fixed, and this file extends them and moves nothing. Where this file and the treatment differ, the treatment is right and this file is wrong; the differences found are under *Clashes*.
 
@@ -174,7 +174,7 @@ Fears 1 and 2 answer one line each, and neither can be measured at this strength
 
 ### The two votes
 
-This is choice 2. The recommendation: **a proposal to convert meets two votes, in a fixed order.**
+This is choice 2, ruled (a) on 1 January 2027: **a proposal to convert meets two votes, in a fixed order.**
 
 1. **The districts' people vote first,** each district on its own dome: whether it would be opened to a converted sky. That is the popular vote of the Venice page, and it is why the oldest domed districts are un-terraformed *by popular vote*.
 2. **The planetary council votes second,** on the planet, with the districts' counts in front of it. That is the vote of the Mars page and of the wood's page. The council *"voted the proposal down"*, in a year that the page does not hold and no chapter gives.
@@ -205,7 +205,7 @@ So both published sentences are true of the same proposals. Emre Fallowfield has
 - **The question is open, never a yes or a no.** As put in August 2827 (chosen): *What should be done about the dying end of Stand One?*
 - **A made mind that measures for the council asks it across the whole people it concerns,** which is Mars. It has no name in the season and is never in a room. It decides nothing and names nobody.
 - **The reading comes back as a leaf,** at leaf-fall 2827. It gives how widely each answer is held, and beside that how strongly, which counts as feeling and not as weight. It gives the reasons people gave, in their own words, grouped.
-- **What this reading says** (chosen; the drafter may move the figures). Of every hundred asked, 68 would have the dying end cut out to save the rest, 23 would wait for the ecologist, and 9 would leave the wood alone whatever came. Most of the 68 gave as their reason that it spreads from tree to tree, and about half of them named the alders. Nearly all hundred held strongly that the wood should be kept.
+- **What this reading says** (ruled 1 January 2027: the figures stay as they are). Of every hundred asked, 68 would have the dying end cut out to save the rest, 23 would wait for the ecologist, and 9 would leave the wood alone whatever came. Most of the 68 gave as their reason that it spreads from tree to tree, and about half of them named the alders. Nearly all hundred held strongly that the wood should be kept.
 - **What it is.** A true reading of what Mars believes. It says nothing about the oaks. The board reads it aloud at the sitting, and no member says what it means.
 
 ---
@@ -299,7 +299,7 @@ Edda Fernhaugh asks for a pit, and it is the first thing she has asked for since
 
 ## 7. The finding, in its final words
 
-*Extends the treatment's choice 1 (a), its choice 2 (a) and its Episode 7. This is choice 1. The words are NOT CANON until a chapter carries them.*
+*Extends the treatment's choice 1 (a), its choice 2 (a) and its Episode 7. This is choice 1. The words were accepted on 1 January 2027, and are NOT CANON until a chapter carries them.*
 
 ### What it is
 
@@ -430,15 +430,15 @@ Edda Fernhaugh asks for a pit, and it is the first thing she has asked for since
 
 ---
 
-## The choices that are his
+## The choices that were his
 
-Each is `origin: recommendation` until he rules. Option (a) is the recommendation. None reopens any of the season's eight. Each opens with what he has already said that bears on it.
+**RULED 1 January 2027, (a) on each:** 1 and 2 by his *"All as recommended"*, and 3 under his rule of that day. They are kept below as they were put. None reopens any of the season's eight. Each opens with what he has already said that bears on it.
 
-1. **The finding, in its final words.** *He has said:* nothing on the words. He ruled on 30 December 2026 (*"All as recommended"*) that the season finds no cause, that the finding has three parts, that she signs under the second, and that she asks for the air to be moved. *Why:* the treatment's basis was the endings rule and real plant pathology.
+1. **The finding, in its final words.** **RULED (a), 1 January 2027.** *He has said:* nothing on the words. He ruled on 30 December 2026 (*"All as recommended"*) that the season finds no cause, that the finding has three parts, that she signs under the second, and that she asks for the air to be moved. *Why:* the treatment's basis was the endings rule and real plant pathology.
    - (a) **Recommended. The words in section 7.** *Basis:* they keep to every line of *The season must not*; each line of enquiry has two things and lacks their mirror; her own mistake is inside the part she signs; the request refuses the name of a cure and charges its cost to the finding. *Cost:* it is long for a climax, about 700 words, and a chapter may not print all of it. The third part comes close to the season's recognition, since it says what would show the cause. The last line may read as cold.
    - (b) A barer finding of four short paragraphs: *Shown: where the trouble is, tree by tree, on the map filed with this; that it moves a thirty-second of the reach in a ring; that no oak here grew from seed. Not shown: the cause. Two lines stand, and what is at the dying end is at the sound end.* Then her name, *Cannot be shown from one stand: which of the two it is*, and the request in two sentences. *Cost:* it reads as a form. What each line has and lacks is left to earlier chapters, and the cost of the request goes unnamed.
    - (c) Words of his.
-2. **How the two votes of Mars fit, and whose the wood is.** *He has said:* nothing found on how Mars votes. The Mars page has councils voting proposals down, the Venice page has districts kept *"by popular vote for four centuries running"*, and the treatment's clash 5 asks that the board fit both. *Why:* no reason is recorded.
+2. **How the two votes of Mars fit, and whose the wood is.** **RULED (a), 1 January 2027.** *He has said:* nothing found on how Mars votes. The Mars page has councils voting proposals down, the Venice page has districts kept *"by popular vote for four centuries running"*, and the treatment's clash 5 asks that the board fit both. *Why:* no reason is recorded.
    - (a) **Recommended. Two votes on every proposal to convert, in order: each district's people on its own dome, then the planetary council on the planet. The wood is the council's, kept by a board of five of its members, the Stand One Board, under the charge *To keep the first stand. Not to plant a second, and not to lengthen the roof.*** *Basis:* both published sentences stay true of the same proposals, and so does the treatment's line that Fallowfield has voted against every proposal of his lifetime. The charge is why nobody can ask the board for a second stand, and why the break and the moved air are the board's to answer. Its words *a second* are the page's own (*"No second stand was planted"*). *Cost:* it states how Mars governs itself, which no page does. The charge is a new piece of printed wording, and it says *second* in a season whose title is about the others.
    - (b) Two kinds of matter and not two stages: a district's people vote on the district's own affairs, the council votes on the planet's, and the board is the council's. No charge is quoted. *Cost:* *"every conversion proposal of his lifetime"* then means only his years on the council. Nothing says why the board cannot be asked for a second stand.
    - (c) Leave how Mars votes unsaid, and show the board only by what it does. *Cost:* clash 5 stays open, and Episodes 4 and 7 have to improvise a procedure.
@@ -463,7 +463,7 @@ Each is `origin: extension`, chosen and not ruled.
 8. **The roof's inner skin is the warm side,** which is why the air lies still.
 9. **The purge faces in the end walls,** never run through the wood before 2828; the drift from the lock end to the far end only.
 10. **The board:** five members, three to answer, sitting in a dome; each member says what they can support.
-11. **The question as put,** and the reading's three figures.
+11. **The question as put,** and the reading's three figures. **RULED 1 January 2027: keep them** (`origin: accepted`).
 12. **The walk's company and form;** Book 10 opened at the ninety-first.
 13. **Visitors' days:** one in twenty, thirty people, three sentences at the inner door, the whole walk open.
 14. **The oak in the third row from the far wall;** the pit asked for by her; the stain faint in her own old cores.
@@ -701,9 +701,9 @@ Read in full on Opus the same evening, against the treatment and `src/lore/stand
 
 Dermot, 1 January 2027: *"Start the read"*. Opus 5.6 and Fable 5.2 each read the file and the treatment separately, and the two were then compared. Every finding below was checked against the text before it was acted on.
 
-**The choices.** 3 is settled at (a), above. 1 and 2 go to him. In 1 both readers prefer (a) to (b), and neither will settle about 700 words in her voice at the climax for him. In 2 both lean to (a), and it is new canon on how Mars governs itself.
+**The choices.** 3 is settled at (a), above. 1 and 2 went to him, and he ruled (a) on both the same day, *"All as recommended"*. In 1 both readers prefer (a) to (b), and neither will settle about 700 words in her voice at the climax for him. In 2 both lean to (a), and it is new canon on how Mars governs itself.
 
-**Put to him as well:** the board's question and the reading's 68, 23 and 9 (*Settled here*, 11), since it is printed wording about what a whole people believes.
+**Put to him as well:** the board's question and the reading's 68, 23 and 9 (*Settled here*, 11), since it is printed wording about what a whole people believes. He kept it, by the same words.
 
 **Repaired in place.** The council's vote is no longer dated, by the sentence in section 4 or by a board at the first walk. The fallen oak died in the spring of ring 90. The ground line paces by dose and not by when roots arrived. Four lines of the finding: the map, the log, *more of each at the dying end*, and both delays given together.
 

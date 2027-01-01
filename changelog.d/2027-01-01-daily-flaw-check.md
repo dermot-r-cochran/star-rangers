@@ -1,0 +1,3 @@
+### Fixed
+
+- **Two slips of time from the daily flaw check** (2027-01-01, Opus; both on Dermot's *"Approved"*). The Codex piece *Second Doses* (`src/codex/second-doses.md`) is entered on the day its medic refuses to sign first for a choir, but its last paragraph gives the choir a first name, thirty more and a practice day. One line now marks that paragraph as added later, and its words are unchanged. `origin: accepted`; the options not taken were to move the day of the note, or to leave it. In S08E06C01 the Keeper's telling is at dusk, so *"something that afternoon"* is now *"something that evening"*.

@@ -9247,6 +9247,21 @@ Dermot, 27 December 2026, verbatim *"Publish it"*; it is filed as `src/images/ch
 
 **3. The worn quarter-circle,** drawn by a short script in the floor's perspective: centre at the hinge foot, radius the door's width, the stone chips dulled and paled along it.
 
+## Codex title card: *Which Was There First* (1 January 2027)
+
+The Star Rangers corps family, as Halloran's paper, which it answers: a Survey Corps desk issued it.
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "WHICH WAS","THERE FIRST" -Category "WORKING PAPERS" -Institution "Survey Corps · Planetology Branch" -Author "SURVEYOR RAVI SANDOVAL, DRAINAGE DESK" -Motif rules -Accent "#7FBFB4" -Symbol sight -Out src\images\codex\which-was-there-first.jpg
+
+## Codex title card: *Second Doses* (1 January 2027)
+
+Governments, offices and agencies family, as the Hazelcombe parish card: a habitat's clinic keeps the day-book, and the Survey Archive does not hold it.
+
+```powershell
+.\scripts\make-codex-cover.ps1 -TitleLines "SECOND DOSES" -Category "CLINIC RECORDS" -Institution "A ring clinic, Ligeia Habitat" -Author "THORA WEKESA, MEDIC" -Motif rules -Accent "#C8908A" -Symbol seal -Out src\images\codex\second-doses.jpg
+```
+
 ## Codex title card: *Read Over: A Life of Dorcas Yalden* (30 December 2026)
 
 Governments, offices and agencies family: the parish council of Hazelcombe issued the Life, and the Survey Archive does not hold it.

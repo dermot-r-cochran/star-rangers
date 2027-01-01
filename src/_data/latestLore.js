@@ -1,14 +1,14 @@
 // Powers the homepage Lore card's teaser paragraph: at build time, finds
-// whichever src/lore/**/*.md entry was most recently touched and surfaces
+// whichever src/lore/**/*.md entry was most recently added and surfaces
 // its opening line, so the homepage always fronts the newest lore without
 // anyone having to edit src/index.md by hand.
 const fs = require("fs");
 const path = require("path");
-const { execFileSync } = require("child_process");
 const matter = require("gray-matter");
 const { getContentFilter, isTopicPageIncluded } = require("../../lib/content-filter");
 const { getEdition } = require("../../lib/editions");
 const { pickNewest } = require("../../lib/newest-lore");
+const { addedDates } = require("../../lib/added-dates");
 
 const REPO_ROOT = path.join(__dirname, "..", "..");
 const LORE_DIR = path.join(__dirname, "..", "lore");
@@ -25,22 +25,6 @@ function findMarkdownFiles(dir) {
   }
   return results;
 }
-
-// Git's last-commit time for the file, when it has one. A working-tree edit
-// that hasn't been committed yet has no such entry - the caller falls back
-// to filesystem mtime for that case, which is always at least as recent.
-function lastCommitDate(filePath) {
-  try {
-    const out = execFileSync("git", ["log", "-1", "--format=%cI", "--", filePath], {
-      cwd: REPO_ROOT,
-      encoding: "utf8"
-    }).trim();
-    return out ? new Date(out) : null;
-  } catch {
-    return null;
-  }
-}
-
 
 // Inline Markdown to plain words. Deliberately not a Markdown renderer:
 // only the constructs that actually turn up mid-paragraph in this corpus.
@@ -75,14 +59,20 @@ module.exports = function () {
   const filter = getContentFilter();
   const entries = [];
 
+  // When each file was added, from a single pass over the history
+  // (lib/added-dates.js). A page that hasn't been committed yet has no such
+  // date, and only then does the loop use filesystem mtime: a CI checkout
+  // writes every file at build time, so mtime there says nothing about age,
+  // and comparing the two made the live homepage front a page at random.
+  const addedDate = addedDates(REPO_ROOT, "src/lore");
+
   for (const filePath of findMarkdownFiles(LORE_DIR)) {
     const raw = fs.readFileSync(filePath, "utf8");
     const { data, content } = matter(raw);
     if (!data.title || !isTopicPageIncluded(data, filter)) continue;
 
-    const commitDate = lastCommitDate(filePath);
-    const mtime = fs.statSync(filePath).mtime;
-    const updated = commitDate && commitDate > mtime ? commitDate : mtime;
+    const updated = addedDate(path.relative(REPO_ROOT, filePath).split(path.sep).join("/"))
+      || fs.statSync(filePath).mtime;
 
     // path.relative returns backslashes on Windows, and they went straight
     // into the href - local builds emitted /lore\entry/ . Production never

@@ -12,7 +12,7 @@ image: "bram-tollick.jpg"
 image_alt: "Bram Tollick grown, a fit man of about thirty-five with untidy dark hair in a plain undyed wool tunic and leather belt, pushing a heavy timber bar through black iron brackets across a tall oak door in a stone keep, looking away along the dim hall, grey daylight from a slit window."
 ---
 
-Bram Tollick keeps a door. The [Casimor watch-post](/star-rangers/lore/planets/kingdom-of-the-five-islands/) on Krilzat is the one hereditary command in the Kingdom, handed keeper to keeper, that still means something on the ground, held on service rather than blood and filled the way the Sergeant tier has always been filled, and the service it holds is the Castle: the old keep inside the watch's own stone, with one door, which the watch has kept since before the Kingdom's count of monarchs begins. Bram is the keeper's son and has had the bar of that door in his hands since he could reach it.
+Bram Tollick keeps a door. The [Casimor watch-post](/star-rangers/lore/planets/kingdom-of-the-five-islands/) on Krilzat is the one hereditary command in the Kingdom, handed keeper to keeper, that still means something on the ground, held on service rather than blood and filled the way the Sergeant tier has always been filled, and the service it holds is [the Castle](/star-rangers/lore/the-castle-on-krilzat/): the old keep inside the watch's own stone, with one door, which the watch has kept since before the Kingdom's count of monarchs begins. Bram is the keeper's son and has had the bar of that door in his hands since he could reach it.
 
 ## What the Record Holds
 

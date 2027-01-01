@@ -315,7 +315,7 @@ Each is `origin: extension`, and each rests on the precedent named.
 
 **His.** Nothing. Choices 1 to 8 were ruled 30 December 2026, (a) on each.
 
-**Fable's (design).** Drafted 31 December 2026 and held for his ruling: `design-2026-12-31-stand-one-eight-designs.md`.
+**Fable's (design).** Drafted 31 December 2026, and ruled 1 January 2027 (*"All as recommended"*): `design-2026-12-31-stand-one-eight-designs.md`.
 
 1. The lock's books: their form, and the entries since the planting that the season reads, the alders of 2790 among them.
 2. The made soil: how it was made in 2656, how deep it lies at each end, and what is under it. The salts of the floor and the stain in the wood, each named for the checks and unnamed in the chapters.
