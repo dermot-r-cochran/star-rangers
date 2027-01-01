@@ -59,7 +59,7 @@ She keeps one other thing, a seat. In the dry months, whenever the work takes he
 
 The long barn came due this summer. Its coat had stood seventy-four years, which is long for reed anywhere, and she stripped it herself.
 
-She was three days at it. On the third she reached the eaves, and stopped, and sent Kit down for the tea, and was some time looking. The spars were not hers. They were twisted the other way and set a hand closer together, which is how Amos set them. Her second course, begun the next morning, lay over them as she had left it at nineteen. So he had lifted her eaves course that same night and laid it again, and had said nothing about it in all the years he had left to say it in.
+She was three days at it. On the third she reached the eaves, and stopped, and sent Kit, her apprentice, down for the tea, and was some time looking. The spars were not hers. They were twisted the other way and set a hand closer together, which is how Amos set them. Her second course, begun the next morning, lay over them as she had left it at nineteen. So he had lifted her eaves course that same night and laid it again, and had said nothing about it in all the years he had left to say it in.
 
 I wrote that she was much moved.
 

@@ -1,6 +1,6 @@
 # Intake, 31 December 2026: *Second Doses*, a Codex piece on what a bad experience leaves behind
 
-**Status. DRAFTED AND HELD. Nothing below is ruled. The pull request is not to be merged until Dermot has read the text and ruled on the numbered choices.** Drafted by Fable (Fable 5.2) on a brief from the Opus session that holds his ideas list. The biology was checked by Opus on 31 December 2026 before drafting, and the draft states no biological fact the check does not hold (*The biology, checked*, below).
+**Status. RULED AND PUBLISHED, 1 January 2027.** The full text was pasted to Dermot in chat and he was asked whether to publish both Codex pieces as they stand, with the recommended option on each of their other choices. His answer: *"Publish both"*. So each of the six choices below stands at its recommended option, (a) (`origin: accepted`; the alternatives are the other options listed). Drafted by Fable (Fable 5.2) on a brief from the Opus session that holds his ideas list. The biology was checked by Opus on 31 December 2026 before drafting, and the draft states no biological fact the check does not hold (*The biology, checked*, below).
 
 **What this is.** One Codex entry, `src/codex/second-doses.md`, about 970 words of prose under a six-line entry head: a medic on Ligeia Habitat enters her own reaction on the page her clinic's day-book keeps for reactions. One character page for its author, `src/characters/thora-wekesa.md`, as *A Codex author is a character* requires. No lore, glossary, timeline or chapter page is edited, and there are no `canon_facts`. No image is made: the entry has no `image:` until its title card, and the author's page borrows the filed picture of Ligeia.
 
@@ -101,7 +101,7 @@ Also from the check, as the limits of the likeness and not as biology: the cells
 
 ## The choices that are Dermot's
 
-Each opens with what he has already said, as the reminder rule of 29 December 2026 asks. Every one is `origin: recommendation` until he rules.
+Each opens with what he has already said, as the reminder rule of 29 December 2026 asks. **RULED by Dermot, 1 January 2027: *"Publish both"***, (a) on all six.
 
 **1. Whether it is published.**
 *Already said:* the two lines of 30 December 2026 quoted above, and *"All as recommended"* the same day, for one Codex piece holding both halves. Nothing was found on the text itself, which he has not seen. No reason is recorded beyond *"works for me"*. *What each changes:* (a) adds one Codex entry and one character page; (b) keeps them and changes lines; (c) leaves the *Unfounded* entry's likeness where it stands.
@@ -148,7 +148,9 @@ Each opens with what he has already said, as the reminder rule of 29 December 20
 
 ## Owed
 
-- **A title card** (Opus): `scripts/make-codex-cover.ps1`, once the title and the name are ruled. The entry has no `image:` until then.
-- **Opus's read** of the one point beyond the biology check, above, and of the peaceable-present reading in choice 3.
+Nothing.
+
+- **The title card** was made on 1 January 2027; its command is in `image-prompts.md`.
+- **Opus's read, 1 January 2027.** A course of two doses rests on the same fact as the entry, that a second meeting is answered faster and more strongly, so it is sound biology and claims nothing about how every habitat inoculates. The peaceable-present reading in choice 3 was put to him by name before he ruled.
 
 Indexed in `open-questions.md`.

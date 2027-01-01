@@ -6,6 +6,8 @@ library: "Circulating and scattered holdings"
 author: "Thora Wekesa, medic at a ring clinic on Ligeia Habitat; her own entry on the page her clinic's day-book keeps for reactions, released by her as it stands"
 institution: "A ring clinic, Ligeia Habitat"
 location: "The day-book of a ring clinic on Ligeia Habitat, on its page for reactions; entered in 2834 UCSD, in the week of second doses. Not held by the Survey Archive"
+image: "second-doses.jpg"
+image_alt: "Designed codex title card in the house navy palette, with clay-rose accents and a mark of a square within a square: the category line Clinic Records, ruled lines, and the title Second Doses above the line A ring clinic, Ligeia Habitat and the name Thora Wekesa, medic."
 tags: [ligeia, titan, titan-settlement-authority, sol-system, clinic, memory, trust, culture, human]
 description: "A medic on Ligeia enters her own reaction in her clinic's day-book. Asked to put the clinic's name first on a list for a children's choir, she had said no before she knew what the list was for. Nine years earlier hers was the first name on a list for a garden that was never planted. She sets what a body keeps after an illness beside what she kept, says how the garden got in, and says where the likeness stops."
 ---

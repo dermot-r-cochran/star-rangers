@@ -25,7 +25,7 @@ image_alt: "A woman in a plain grey coverall, seen from behind, walks alone down
 
 Six crew members. A modified survey vessel. The same unauthorised corridor [*Constant Margin*](/star-rangers/lore/constant-margin/) proved two years earlier — this time with a mission scope no expedition had yet attempted: proceeding past the confirmed transit point to investigate conditions at the fold terminus itself.
 
-In 2714 UCSD, *Patience First* departs [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/) using Dr. Ysolde Maren Pitch's navigation model, empirically confirmed for the corridor transit two years prior and never tested past it. The Military Space Command has issued no operational guidance in the intervening two years; its compliance framework governs paperwork at Eden, not conduct at an unmapped terminus.
+In 2714 UCSD, [*Patience First*](/star-rangers/lore/patience-first/) departs [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/) using Dr. Ysolde Maren Pitch's navigation model, empirically confirmed for the corridor transit two years prior and never tested past it. The Military Space Command has issued no operational guidance in the intervening two years; its compliance framework governs paperwork at Eden, not conduct at an unmapped terminus.
 
 *Patience First* does not return. Its fate remains unconfirmed for eighteen years.
 

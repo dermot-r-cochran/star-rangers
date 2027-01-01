@@ -44,7 +44,7 @@ He keeps one old leaf in a sleeve, in the drawer at his right hand. He was drawi
 
 ## The Review
 
-In the late autumn of 2826 UCSD the survey team's lead, [Sir Galahad Thorne](/star-rangers/characters/galahad-thorne/), sent an advisory to Traffic Control on the survey's own certification, with the station administration copied in the same transmission. In mid-winter the review of it came due, in the Station Manager's office. *"Sit down, Thorne. It's a review. It isn't the other thing."*
+In the late autumn of 2826 UCSD the survey team's lead, [Sir Galahad Thorne](/star-rangers/characters/galahad-thorne/), sent an advisory to [Traffic Control](/star-rangers/lore/threshold-traffic-control/) on the survey's own certification, with the station administration copied in the same transmission. In mid-winter the review of it came due, in the Station Manager's office. *"Sit down, Thorne. It's a review. It isn't the other thing."*
 
 He put first the part he had no quarrel with. *"You went over. I read it at the hour they did."* His quarrel was the route. Traffic Control has one line for where a paper comes from, and on it a survey's advisory and a station's are the same word, so that *"for twelve days Threshold told every hull in the sector that its margins were not to be trusted, on a finding I had not read"*. The ships had come through, and nothing had happened. *"So I am asked to review an advisory under which nothing happened, and I cannot tell you whether it was needed, and neither can you."* Thorne said a fourth paper from the survey office would have had the answer the first three had. Delveyne said *"You don't know what it would have had. You did not send it."*
 
