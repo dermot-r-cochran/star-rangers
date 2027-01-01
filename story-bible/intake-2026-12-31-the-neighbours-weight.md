@@ -1,8 +1,8 @@
 # Intake, 31 December 2026: a reply to *Weighing the Neighbours*
 
-**Status. DRAFTED AND HELD. Nothing below is ruled. The pull request is not to be merged until Dermot has read the text and ruled on the numbered choices.** Drafted by Fable (Fable 5.2) on a brief from the session that holds his ideas list. The astronomy was checked by Opus on 31 December 2026 before drafting, and the draft adds no figure the check does not hold (*The astronomy, checked*, below).
+**Status. RULED AND PUBLISHED, 1 January 2027.** The full text was pasted to Dermot in chat and he was asked whether to publish both Codex pieces as they stand, with the recommended option on each of their other choices. His answer: *"Publish both"*. So each of the seven choices below stands at its recommended option, (a) (`origin: accepted`; the alternatives are the other options listed). Choice 7(a) holds only until he rules on *Real astronomy in the record*. Drafted by Fable (Fable 5.2) on a brief from the session that holds his ideas list. The astronomy was checked by Opus on 31 December 2026 before drafting, and the draft adds no figure the check does not hold (*The astronomy, checked*, below).
 
-**What this is.** One Codex entry, `src/codex/which-was-there-first.md`, about 900 words of prose and one small table (Halloran's paper runs to about 1,470): a short working paper by a new in-world author, replying to `src/codex/weighing-the-neighbours.md` (Surveyor Maren Halloran, 2825 UCSD) on the one objection that paper could not answer. No lore, glossary, timeline, chapter or character page is edited, Halloran's paper and page included. There are no `canon_facts`. No image is made. No character page is added (choice 6).
+**What this is.** One Codex entry, `src/codex/which-was-there-first.md`, about 900 words of prose and one small table (Halloran's paper runs to about 1,470): a short working paper by a new in-world author, replying to `src/codex/weighing-the-neighbours.md` (Surveyor Maren Halloran, 2825 UCSD) on the one objection that paper could not answer. No lore, glossary, timeline, chapter or character page is edited, Halloran's paper and page included. There are no `canon_facts`. The title card and the author's page, `src/characters/ravi-sandoval.md`, were added by Opus on 1 January 2027, after the ruling (choice 6).
 
 ## Dermot's words
 
@@ -10,7 +10,7 @@
 
 > Galaxy formation, design and alternative for very large structures in deep space
 
-**origin: accepted.** That idea was triaged into pieces, and he approved this one on 30 December 2026: a reply in the Codex to Halloran's open objection, offering a third answer. The wording of his approval was not passed to the drafting session, so it is not quoted here, and the session that holds it should add it. The alternatives he was offered are in that session's triage and are not known to this one.
+**origin: accepted.** That idea was triaged into pieces, and he approved this one on 30 December 2026: a reply in the Codex to Halloran's open objection, offering a third answer. His words, added here on 1 January 2027 from his ideas list: *"All as recommended"*. No alternatives were put to him beyond leaving the idea on the list.
 
 **origin: extension, everything else.** The author, the desk, the date, the title, the figure the paper is built on and every sentence of the argument are Fable's, inside the Codex rule (*The Codex is not canon; each entry is canon-for-its-author*) and the reader test (*never doubt about canon*). All of it is chosen, not ruled, and listed below.
 
@@ -88,7 +88,7 @@ The heritage particle predicts all four as well. They separate the three answers
 
 ## The choices that are Dermot's
 
-Each opens with what he has already said, as the reminder rule of 29 December 2026 asks.
+Each opens with what he has already said, as the reminder rule of 29 December 2026 asks. **RULED by Dermot, 1 January 2027: *"Publish both"***, (a) on all seven.
 
 **1. Whether it is published.**
 *Already said:* the idea of 28 December 2026, quoted above, and his approval of this item on 30 December. Nothing was found on the text itself, which he has not seen. *What each changes:* (a) adds one Codex entry; (b) keeps it and changes lines; (c) leaves Halloran's objection with two answers.
@@ -134,8 +134,6 @@ Each opens with what he has already said, as the reminder rule of 29 December 20
 
 ## Owed
 
-- **A title card** (Opus): `scripts/make-codex-cover.ps1`, category *WORKING PAPERS*, once the title and the name are ruled. The entry has no `image:` until then.
-- **His words of 30 December 2026**, to be added above by the session that holds them.
-- **The character page**, if he chooses 6(a).
+Nothing. The title card (its command is in `image-prompts.md`), his words of 30 December 2026 and the character page were all added on 1 January 2027. The page borrows the picture of Winterbourne, and says nothing that the paper does not.
 
 Indexed in `open-questions.md`.

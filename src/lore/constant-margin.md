@@ -53,7 +53,7 @@ It held. The hauler came back to Eden with its log and its navigational data, an
 
 The log is in Kilbride's own hand. [Mette Sarpong](/star-rangers/characters/mette-sarpong/), the assessor who read it three times in 2723 UCSD, found it a good log. The drift-corridor telemetry had been run three times before the threshold. The threshold had come where the model put it. The margins were entered to more places than she would have asked for.
 
-[Wren Okafor](/star-rangers/characters/wren-okafor/) read the transit data before she went out in 2714 UCSD: both directions, and the full instrument log. The six-person *Patience First* flew on the same model, and the corridor took it as the hauler's logs said it would, precise to the same margin Kilbride's crew had recorded two years before. Then it went on past the point where the hauler had turned. This page does not follow it ([Beyond MSC Liability (S00E01C02)](/star-rangers/seasons/s00/e01/s00e01c02/)).
+[Wren Okafor](/star-rangers/characters/wren-okafor/) read the transit data before she went out in 2714 UCSD: both directions, and the full instrument log. The six-person [*Patience First*](/star-rangers/lore/patience-first/) flew on the same model, and the corridor took it as the hauler's logs said it would, precise to the same margin Kilbride's crew had recorded two years before. Then it went on past the point where the hauler had turned. This page does not follow it ([Beyond MSC Liability (S00E01C02)](/star-rangers/seasons/s00/e01/s00e01c02/)).
 
 Eleven years after the hauler flew, Pitch wrote of her model: *"It describes the corridor, and the corridor has behaved as it describes on every transit flown."*
 

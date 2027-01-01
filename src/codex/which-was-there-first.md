@@ -6,6 +6,8 @@ library: "Survey Archive, Threshold Station"
 author: "Surveyor Ravi Sandoval, Drainage Desk"
 institution: "Survey Corps — Planetology Branch, Drainage Desk"
 location: "Survey Archive, Threshold Station — working-paper series, shelved beside the paper it answers; filed 2828 UCSD, marked *a reply, not a finding*"
+image: "which-was-there-first.jpg"
+image_alt: "Designed codex title card in the house navy palette, with teal accents and a mark of a ringed cross-sight: the category line Working Papers, ruled lines, and the title Which Was There First above the line Survey Corps · Planetology Branch and the name Surveyor Ravi Sandoval, Drainage Desk."
 tags: [cosmology, dark-matter, membrane-shadows, intermembrane-bleed, gravimetry, interval, working-paper, archive-doctrine]
 description: "A Planetology Branch surveyor's short reply to Weighing the Neighbours, on the one objection that paper could not answer: why the dark halos follow our galaxies. Beside Halloran's two answers it sets a third, that our galaxies gathered where the neighbours were already heavy. It lists four signs that would tell the three answers apart, says plainly that the heritage particle predicts the same four, and gives the places where the third answer is weak, heaviest first."
 ---

@@ -10,6 +10,7 @@ Plain Node modules required by `.eleventy.js`, by `src/_data/*.js` and by `scrip
 | `storyline-threads.js` | `STORYLINE_THREADS`, the registry of threads, their seasons and their cycle; `threadForSeason`, `cycleForSeason` |
 | `editions.js` | The registry of per-domain editions keyed by domain, the tier ladder, `tierVisible`, `PRESENTATION_MODES`, `validateEditions`; an untracked `editions.local.json` overlays it for a fork |
 | `newest-lore.js` | `pickNewest`: which lore entry the homepage fronts as Newest, confined to an edition's `newestTopics` when it names any |
+| `last-commit-dates.js` | `lastCommitDates`: the last commit time of every file under a folder from one `git log` pass, the same answer as `git log -1 -- <file>`; behind `src/_data/latestLore.js` |
 | `markdown-containers.js` | The `::::: scene` and `::: pov` containers, shared by the chapter render and `scenePovPages.js` |
 | `image-size.js` | JPEG/PNG dimensions from the header, null rather than guess, for Open Graph tags |
 | `placeholder-marker.js` | Detects the PLACEHOLDER stamp in a JPEG COM segment |
