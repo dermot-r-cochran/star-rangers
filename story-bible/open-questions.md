@@ -276,6 +276,18 @@ the 21 December triage left.
 
 ---
 
+## *Second Doses*: the last paragraph is later than the entry's own day — `src/codex/second-doses.md`, 1 January 2027 — RAISED by the daily flaw check (Opus); not ruled
+
+**Not a block.** The piece is published and nothing in it has been changed. The options below are proposals only (`origin: recommendation`).
+
+**What he has said that bears on it.** 1 January 2027, *"Publish both"*, with every choice at (a). Choice 5 of `intake-2026-12-31-second-doses.md` kept this ending: the choir in the garden's bay, and the author not shown there. The intake does not mention the timing. **Why:** no reason recorded.
+
+**1. When the last paragraph was written.** The day-book's page is *"entered by the medic on duty, on the day they are seen"*, and the note keeps to one day: *"This morning I gave nineteen second doses"*, *"this afternoon it answered before I did"*, *"Mine turned out today against a choir"*. That same day the woman was still looking for a first name. The last paragraph says that the choir *"had its first name from a keeper at the air plant, and has thirty since"*, and that it *"practises on rest days"*. `thora-wekesa.md` also says that she entered it that day.
+
+- (a) **Recommended: mark the paragraph as added later.** One short line goes above it, *"Added under the same entry, later:"*, with no date. The ending he chose stands word for word, and the character page stays true of the entry itself.
+- (b) Move the day. The note is then written some weeks after the request, so *this morning*, *this afternoon* and *today* change, and so does the character page's *that day*. This moves more, and it goes against the day-book's own rule.
+- (c) Leave it. A reader may take the last paragraph as a later addition without being told.
+
 ## The Castle on Krilzat: which of two doors is the keep's one door — `intake-2027-01-01-castle-on-krilzat.md`, 1 January 2027 — RAISED by Fable while gathering the lore page; not ruled
 
 **Not a block.** The page *The Castle on Krilzat* (`src/lore/the-castle-on-krilzat.md`) gives the way in as S13E01C01 does and marks the point absent. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other nineteen seams, and everything chosen, are in the intake.
