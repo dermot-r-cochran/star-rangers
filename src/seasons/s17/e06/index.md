@@ -18,7 +18,7 @@ permalink: /seasons/s17/e06/
   A first looking. An examiner of the <a href="/star-rangers/lore/ai-safety-kernel/">commissioning gate</a> looks at a new machine on three days, and the first is made before the machine has ever run. On <a href="/star-rangers/lore/antariksha/">Antariksha</a>, Examiner <a href="/star-rangers/characters/nazira-kadowaki/">Nazira Kadowaki</a> makes it on a tender that a foundry line has wanted since the autumn, while four people carry a reel out past her by hand. The next call on her round is Halcyon, where the thing she is directed to look at has already run.
 </p>
 <p class="page-intro">
-  Detective <a href="/star-rangers/characters/caetano-brandt/">Caetano Brandt</a> answers for the lines he signed and is sent out for the rest. One chapter, and a whole short story: it begins with a reader laid against a frame that has done nothing yet, and ends with four hundred kilograms on a plate that nobody has asked anything to lift.
+  Detective <a href="/star-rangers/characters/caetano-brandt/">Caetano Brandt</a> answers for the lines he signed and is sent out for the rest. One chapter, and a whole short story: it begins with a reader laid against a frame that has done nothing yet, and ends with four hundred kilograms on a plate that nobody has yet seen it lift.
 </p>
 
 {% set seasonNumber = "17" %}
