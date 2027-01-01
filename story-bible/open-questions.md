@@ -298,6 +298,22 @@ Drafted on his ruling of 30 December 2026 on the season's eight choices, verbati
 - (b) Move the day. The note is then written some weeks after the request, so *this morning*, *this afternoon* and *today* change, and so does the character page's *that day*. This moves more, and it goes against the day-book's own rule.
 - (c) Leave it. A reader may take the last paragraph as a later addition without being told.
 
+## Ostrel: where the delegation's linguist takes the boat from Kalenjar — `intake-2027-01-01-ostrel.md`, 1 January 2027 — RAISED by Fable while gathering the lore page; not ruled
+
+**Not a block.** The page *Ostrel* (`src/lore/ostrel.md`) says that a boat from Kalenjar has put her ashore on Aduine, and marks the point absent. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other twelve seams, and everything chosen, are in the intake.
+
+**What he has said that bears on it.** Nothing was found in which he speaks of how the delegation's officers cross, or of where the Kalenjar boat calls. `five-islands-treatment.md` has la Chapelle *"work the Accounting three days a week"* and the delegation hold *"a single standing delegation on Vellamar"*. **Why:** no reason recorded.
+
+**1. Where she boards.** The delegation's compound is on Vellamar. La Chapelle writes *"at the compound, under the lamp"* the night before a day at the Abbey (S13E04C01). The boat that puts her on Aduine is *"the boat from Kalenjar"* in S13E02C01, S13E04C01 and S13E08C02. No chapter says where she boards, or that the boat calls at Vellamar.
+
+- (a) **Recommended: leave it marked absent.** *The boat from Kalenjar* can be read as the boat that works out of Kalenjar, wherever it calls. It contradicts nothing.
+- (b) The Kalenjar boat calls at Vellamar on its way to Aduine. One sentence on the page. It would make Kalenjar's boat the ordinary carrier between all three islands, which no chapter says.
+- (c) She lodges at Kalenjar before her days at the Abbey. It contradicts *"She read what she had written the night before, at the compound"* unless that night is an earlier one, and it puts an officer of the delegation on Ostrel, which the court's single standing permission does not cover.
+
+**Also owed, not a decision:** a picture of the page's own (it borrows the frame of S13E03C01), and an Opus read of its figures and quotations.
+
+---
+
 ## The Castle on Krilzat: which of two doors is the keep's one door — `intake-2027-01-01-castle-on-krilzat.md`, 1 January 2027 — RAISED by Fable while gathering the lore page; not ruled
 
 **Not a block.** The page *The Castle on Krilzat* (`src/lore/the-castle-on-krilzat.md`) gives the way in as S13E01C01 does and marks the point absent. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other nineteen seams, and everything chosen, are in the intake.

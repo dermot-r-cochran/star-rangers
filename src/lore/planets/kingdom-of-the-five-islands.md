@@ -74,7 +74,7 @@ and tall flowering spikes, violet shading to crimson at the bud, grown along the
 
 ## The Other Three Islands
 
-Court protocol names Vellamar first and always, but the Kingdom's practical survival runs through the other three. **Casimor**, the outermost island, absorbs the archipelago's worst weather almost by design and holds little beyond a hereditary watch-post, handed keeper to keeper, whose keepers are honoured above nearly every other commoner rank. **Aduine**, terraced from shoreline to ridge, grows most of the Kingdom's food. A wedge of it is held as the Abbeylands, described below, rather than royal demesne. **Ostrel**, the sheltered-harbour island, holds the fishing fleets and what little inter-island trade the Kingdom conducts. A monarch is crowned on Vellamar, but a Vellamar cut off from the other three, court economists are quick to note, would not outlast a single storm season.
+Court protocol names Vellamar first and always, but the Kingdom's practical survival runs through the other three. **Casimor**, the outermost island, absorbs the archipelago's worst weather almost by design and holds little beyond a hereditary watch-post, handed keeper to keeper, whose keepers are honoured above nearly every other commoner rank. **Aduine**, terraced from shoreline to ridge, grows most of the Kingdom's food. A wedge of it is held as the Abbeylands, described below, rather than royal demesne. [**Ostrel**](/star-rangers/lore/ostrel/), the sheltered-harbour island, holds the fishing fleets and what little inter-island trade the Kingdom conducts. A monarch is crowned on Vellamar, but a Vellamar cut off from the other three, court economists are quick to note, would not outlast a single storm season.
 
 ## Difenland, Krilzat, and Kalenjar
 
