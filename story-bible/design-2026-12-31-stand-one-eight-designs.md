@@ -1,6 +1,6 @@
 # Design: the eight designs owed before Episode 1 of *There Were to Be Others* (31 December 2026)
 
-**Status. DRAFTED by Fable (Fable 5.2), 31 December 2026. HELD for his ruling. Nothing here is canon until he rules, and after that nothing is canon until a chapter shows it.** Three numbered choices are his and are not ruled. Story bible only. No chapter, no scene, no page under `src/` or `lib/`, no thread registration and no image prompt is made or changed. The pull request that carries this file stays open for his ruling. Indexed in `open-questions.md`. **Opus has read it and corrected two details; some of the science is checked and the rest is still owed (*Opus review*, at the end).** Each claim is listed under *Science checks owed by Opus*.
+**Status. DRAFTED by Fable (Fable 5.2), 31 December 2026. HELD for his ruling. Nothing here is canon until he rules, and after that nothing is canon until a chapter shows it.** **Updated 1 January 2027, after an independent read by Opus 5.6 and another by Fable 5.2 (*Second read*, at the end): choice 3 is settled at (a) under his rule of that day, *"I will approve as recommended if and when you and Fable high confidence in the decision"*; choices 1 and 2 are still his and are not ruled.** Story bible only. No chapter, no scene, no page under `src/` or `lib/`, no thread registration and no image prompt is made or changed. The pull request that carries this file stays open for his ruling. Indexed in `open-questions.md`. **Opus has read it and corrected two details; some of the science is checked and the rest is still owed (*Opus review*, at the end).** Each claim is listed under *Science checks owed by Opus*.
 
 **What this is.** `stand-one-season-treatment.md`, *Owed before Episode 1*, lists eight designs that are Fable's: the lock's books; the made soil; the envelope; the body that keeps the wood; the keeping walk and the visitors' days; the fallen oak and the pit; the finding in its final words; and the three new people. This file holds all eight, in that order.
 
@@ -143,7 +143,7 @@ The water was raised at the far end from early 2824 to leaf-fall in November 282
 
 - **The plant can already do it, and has never done it through the wood** (chosen). Each end wall of the reach is a porous face, shut since 2656. They are the purge: the means of changing the wood's whole air from end to end after a breach. The fans are tried each ring against shut faces.
 - **The drift is the purge, run at a small part of its rating.** The lock-end face gives and the far-end face takes, and the side bands are shut. The air under the roof moves along the reach as one slow body, in its layers.
-- **Weak.** A tenth of a metre a second at the height of the crowns. By the oldest scale of wind in use that is *calm*, the step below the lightest air (check 22). No leaf moves and no litter stirs. A person feels it on a wet finger, perhaps.
+- **Weak.** About a tenth of a metre a second at the height of the crowns, and never above two tenths, which is the written limit. By the oldest scale of wind in use that is *calm*, the step below the lightest air (check 22). No leaf moves and no litter stirs. A person feels it on a wet finger, perhaps.
 - **Borrowed.** No machine is added. The fans, the faces and the air are the wood's own. The plant makes nothing that it was not built to make. It sends its air through the wood from one end, where before it gave and took at every stretch.
 - **Brief.** From the day of the walk until the last oak catkins are down: three to four weeks by the keeper's log of other rings, with a written limit of twenty-eight days (chosen; choice 3).
 - **One way only: from the lock end to the far end** (chosen). Nothing from the dying end is carried over the sound end, and the far face takes its air through the plant's filters, as every band does.
@@ -177,7 +177,7 @@ Fears 1 and 2 answer one line each, and neither can be measured at this strength
 This is choice 2. The recommendation: **a proposal to convert meets two votes, in a fixed order.**
 
 1. **The districts' people vote first,** each district on its own dome: whether it would be opened to a converted sky. That is the popular vote of the Venice page, and it is why the oldest domed districts are un-terraformed *by popular vote*.
-2. **The planetary council votes second,** on the planet, with the districts' counts in front of it. That is the vote of the Mars page and of the wood's page. In 2656 the council *"voted the proposal down"*.
+2. **The planetary council votes second,** on the planet, with the districts' counts in front of it. That is the vote of the Mars page and of the wood's page. The council *"voted the proposal down"*, in a year that the page does not hold and no chapter gives.
 
 So both published sentences are true of the same proposals. Emre Fallowfield has *"voted against every conversion proposal of his lifetime"* in both: in his district since he was of age, and in the council since he was elected.
 
@@ -195,7 +195,7 @@ So both published sentences are true of the same proposals. Emre Fallowfield has
 ### How it sits
 
 - **In a dome, in a room of the council's house,** in open sitting (chosen). This is the treatment's *"one room in a dome, once"*. The dome is not named.
-- **Once a Martian year it walks the wood,** and the line in the keeper's log is that sitting's whole record (section 5).
+- **Once a Martian year it walks the wood,** and the line in the keeper's log is that sitting's record (section 5).
 - **The form.** A matter comes as a leaf and is spoken to by whoever brings it. The members ask. Then each member says, in turn, **what they can support**, and why. The answer is whatever three of the five can support. It is written in one sentence, and the keeper enters it in the wood's log.
 - **Who may bring a matter:** any member, the keeper, the ecologist. The board hears anyone it asks to hear.
 
@@ -216,7 +216,7 @@ So both published sentences are true of the same proposals. Emre Fallowfield has
 
 ### The keeping walk
 
-- **When.** Once a Martian year, at leaf-out. The keeper calls the day when the oaks of row one are in leaf, and gives the board seven days. The first was in mid-2657. The ninety-first is 20 October 2826 and the ninety-second is 6 September 2828 (the treatment's dates).
+- **When.** Once a Martian year, at leaf-out. The keeper calls the day when the oaks of row one are in leaf, and gives the board seven days. The first was in mid-2657. The walk is older than the board: who walked the first is not on file, and no chapter says that a board did, since that would date the council's vote. The ninety-first is 20 October 2826 and the ninety-second is 6 September 2828 (the treatment's dates).
 - **Who.** The five of the board, the keeper, and the ecologist. Nobody sends another in their place, and others walk only at the board's asking.
 - **How.** From the lock to the far wall, on the walk, in the order in which the wood was planted. Nothing is carried in and nothing is picked up. Nobody speaks for the board on the way. People talk as people do.
 - **The line.** At the far wall the keeper writes in the wood's log, and the members watch it written: ***Walked, lock to end. Kept.*** The words have been the same ninety-one times. Who first wrote them is not on file. Anything else about the day goes in the entry below.
@@ -246,7 +246,7 @@ Some of the nurse trees have died in a hundred and seventy years, birch mostly. 
 
 ### The oak
 
-A night in February 2828, with the wood bare and the Sun near its nearest. An oak in the third row from the far wall, dead since the summer of ring 90 (2825), in ground that was kept wet for two years. It has stood dead for about two and a half (corrected by Opus: the summer of ring 90 runs from late May to late November 2825, so nearly three does not fit; the treatment's *nearly three years* would need it to have died in the spring of that ring). Nobody is in the wood. It strikes no standing stem.
+A night in February 2828, with the wood bare and the Sun near its nearest. An oak in the third row from the far wall, dead since the spring of ring 90, early in 2825, in ground that was kept wet for two years. It has stood dead for nearly three, as the treatment has it (Opus's correction of 31 December, to the summer and two and a half years, is withdrawn: eighty-nine rings *and the start of another* is a death early in the growing season). Nobody is in the wood. It strikes no standing stem.
 
 **Why it fell** (check 19). Its roots died first and have rotted in wet ground. An oak grown in still air is tall for its girth, and it has never had to hold itself against a wind. It leaned, and went over under its own weight.
 
@@ -256,7 +256,7 @@ A night in February 2828, with the wood bare and the Sun near its nearest. An oa
 2. **Roots through the gravel.** Under the gravel the roots are red with the floor. They went through into it, and they are dead and short.
 3. **The hole it left.** Water stands in it within the hour, and the water is reddish.
 4. **The stem,** cut through where it lies, so that it can be read. Cutting a tree that has fallen is not felling one. There is a blue-black stain in the outer rings, heaviest at the foot.
-5. **The rings: eighty-nine, and the start of another.** It died in the growing season of ring 90.
+5. **The rings: eighty-nine, and the start of another.** It died early in the growing season of ring 90.
 
 **What each of them sees.** Runa Catterick sees the stain, rising from the roots as something living would climb. Joss Averill sees the red roots and the water in the hole. Each is right about what is there.
 
@@ -279,7 +279,7 @@ Edda Fernhaugh asks for a pit, and it is the first thing she has asked for since
 | What is seen | The stock line reads it as | The ground line reads it as |
 |---|---|---|
 | It began at the far end | The alders of 2790 went there; and the water runs that way, so anything living in the water gathers there | The soil is thinnest there; and the water runs that way, so anything dissolved in it gathers there |
-| It moves toward the lock at a steady pace | An organism spreading from root to root, against the water, slowly | The soil deepens evenly toward the lock, so each row's roots met the floor later than the row before |
+| It moves toward the lock at a steady pace | An organism spreading from root to root, against the water, slowly | The soil deepens evenly toward the lock, so a smaller share of each row's roots is in the floor than of the row before, and the harm takes longer to gather |
 | Thin rings five rings before the crown shows it | An infection takes the fine roots before the crown | A poisoning takes the fine roots before the crown |
 | It took eighty-five rings to begin | Old trees fail under what young trees carry | It took that long for enough to climb and be kept |
 | The alders' entry, 2790 | The day it came in | The day the far end first needed new trees |
@@ -316,7 +316,7 @@ Edda Fernhaugh asks for a pit, and it is the first thing she has asked for since
 >
 > **Shown.**
 >
-> The trouble is in the rings before it is in the crown. An oak here lays a thin ring about five rings before its crown begins to die back. The map filed with this has every oak on it, and against each the ring in which it first laid less wood than its neighbours.
+> The trouble is in the rings before it is in the crown. An oak here lays a thin ring about five rings before its crown begins to die back. The map filed with this has every oak on it, and against each that is in it, the ring in which it first laid less wood than its neighbours.
 >
 > It began at the far end in ring 85, which was laid from June 2815. The first crowns showed it after ring 89.
 >
@@ -324,7 +324,7 @@ Edda Fernhaugh asks for a pit, and it is the first thing she has asked for since
 >
 > At that pace the thin rings are at the lock end in twenty-five rings and the bare crowns in thirty.
 >
-> No oak in Stand One grew from seed that fell here. Every oak on the map stands in a planted row. The keeper's log has the oaks in flower at every walk since their first flowering, and no seedling at any of the ninety-one.
+> No oak in Stand One grew from seed that fell here. Every oak on the map stands in a planted row. The keeper's log records the oaks in flower at every walk since their first flowering, and no seedling at any of the ninety-one.
 >
 > **Not shown.**
 >
@@ -335,6 +335,8 @@ Edda Fernhaugh asks for a pit, and it is the first thing she has asked for since
 > One is that it came in with the wood's own living stock, at the planting or since. It has an entry in the lock's books, for alders brought to the far end in 2790, and it has organisms in the roots and the wood of the dying oaks. It lacks this: the same organisms are in the roots and the wood of sound oaks at the lock end.
 >
 > The other is that it is the ground. It has roots gone through the made soil into the floor of the rift, and it has the floor's salts in the far sump and in the leaves of the dying oaks. It lacks this: the roots are through at the lock end too, and the same salts are in the leaves of sound oaks there.
+>
+> There is more of each at the dying end, the organisms and the salts alike. I count that for neither.
 >
 > The stain in the wood is in every oak I have cored, at both ends. I count it for neither.
 >
@@ -348,7 +350,7 @@ Edda Fernhaugh asks for a pit, and it is the first thing she has asked for since
 >
 > Which of the two it is.
 >
-> What would show it is the same stock, set on ground made as this ground was made and on ground made otherwise, and watched until the trouble came or did not. Here it took eighty-five rings to come, which is a hundred and sixty standard years.
+> What would show it is the same stock, set on ground made as this ground was made and on ground made otherwise, and watched until the trouble came or did not. Here that was fourteen rings after the alders, and eighty-five after the planting. The longer would have to be waited out, and it is a hundred and sixty standard years.
 >
 > Nothing that I can core, dig or count in this wood stands in for that. This finding does not ask for it.
 >
@@ -374,7 +376,7 @@ Edda Fernhaugh asks for a pit, and it is the first thing she has asked for since
 - **They do not explain why one stand cannot tell.** The third part gives what would show it and how long that takes, and stops. That everything in the wood runs one way along the reach is left to the chapters before it and to the reader.
 - **The cost is named by her, on the page,** as the treatment requires, and it is charged to the finding itself.
 - **Her page's own words are in it:** *thirst*, the first page of her file, *prefer*, *its neighbours*.
-- **Left out on purpose:** the fourteen rings between the alders and the first thin ring, and the eighty-five rings for which the soil lay on the floor before any oak showed anything. Each line has a delay to account for, and naming one of the two would lean.
+- **Both delays are given, side by side** (1 January 2027): fourteen rings from the alders and eighty-five from the planting. The first draft gave only the eighty-five, which counts from the planting and so set the alders aside. Naming one of the two would lean.
 
 ---
 
@@ -440,8 +442,8 @@ Each is `origin: recommendation` until he rules. Option (a) is the recommendatio
    - (a) **Recommended. Two votes on every proposal to convert, in order: each district's people on its own dome, then the planetary council on the planet. The wood is the council's, kept by a board of five of its members, the Stand One Board, under the charge *To keep the first stand. Not to plant a second, and not to lengthen the roof.*** *Basis:* both published sentences stay true of the same proposals, and so does the treatment's line that Fallowfield has voted against every proposal of his lifetime. The charge is why nobody can ask the board for a second stand, and why the break and the moved air are the board's to answer. Its words *a second* are the page's own (*"No second stand was planted"*). *Cost:* it states how Mars governs itself, which no page does. The charge is a new piece of printed wording, and it says *second* in a season whose title is about the others.
    - (b) Two kinds of matter and not two stages: a district's people vote on the district's own affairs, the council votes on the planet's, and the board is the council's. No charge is quoted. *Cost:* *"every conversion proposal of his lifetime"* then means only his years on the council. Nothing says why the board cannot be asked for a second stand.
    - (c) Leave how Mars votes unsaid, and show the board only by what it does. *Cost:* clash 5 stays open, and Episodes 4 and 7 have to improvise a procedure.
-3. **How far the board's answer on the air runs.** *He has said:* he ruled on 30 December 2026 that she asks for the air to be moved *"for the weeks of flowering"*, and that the board's answer is given in the season. The treatment flags that a drift must stay weak, borrowed and brief beside the page's *"does not manufacture weight, light or wind"*. *Why:* the treatment's reason is the page's sentence.
-   - (a) **Recommended. This flowering only, with the limits in the answer itself:** *for the flowering of ring 92, by the plant's own air and nothing added, from the lock end to the far end, not above a tenth of a metre a second, for not more than twenty-eight days, and stopped at the keeper's word.* *Basis:* the three words of the treatment's clash 2 become a sentence that somebody in the record wrote. It answers Joss's third fear. It promises nothing about ring 93, so the close is clean and the record does not yet know what follows. *Cost:* the question comes back at every leaf-out, and a reader may hear a second season in that. The dated line on the wood's page can say only that the air was moved once.
+3. **How far the board's answer on the air runs.** **SETTLED at (a), 1 January 2027**, under his rule of that day, *"I will approve as recommended if and when you and Fable high confidence in the decision"* (`origin: accepted`, by that rule and not by a ruling on this choice; his to overrule). Opus and Fable read it separately and each was highly confident: the finding asks for ring 92 only, so (b) grants more than was asked, and (c) leaves *weak, borrowed and brief* written nowhere. Both also raised the limit from one tenth to two, so that the treatment's drift *"that a person can feel on a wet finger"* has room; two tenths is still *calm* (check 22). *He has said:* he ruled on 30 December 2026 that she asks for the air to be moved *"for the weeks of flowering"*, and that the board's answer is given in the season. The treatment flags that a drift must stay weak, borrowed and brief beside the page's *"does not manufacture weight, light or wind"*. *Why:* the treatment's reason is the page's sentence.
+   - (a) **Recommended. This flowering only, with the limits in the answer itself:** *for the flowering of ring 92, by the plant's own air and nothing added, from the lock end to the far end, not above two tenths of a metre a second, for not more than twenty-eight days, and stopped at the keeper's word.* *Basis:* the three words of the treatment's clash 2 become a sentence that somebody in the record wrote. It answers Joss's third fear. It promises nothing about ring 93, so the close is clean and the record does not yet know what follows. *Cost:* the question comes back at every leaf-out, and a reader may hear a second season in that. The dated line on the wood's page can say only that the air was moved once.
    - (b) Every flowering from 2828 on, under the same limits. *Cost:* a standing change to the wood on its first asking. It reads as a programme, which is nearer to a remedy. The page's *"the air does not move"* would need a longer line.
    - (c) The answer says only that the air is moved, and the rest is the keeper's. *Cost:* nothing on any page holds the drift to weak and brief, and clash 2 rests on the drafter alone.
 
@@ -585,7 +587,7 @@ UCSD is CE plus 200. Ring dates use the treatment's equinox of 29 September 2826
 5. **Visitors.** 687 ÷ 20 = 34 days in a Martian year. 34 × 30 = 1,020 people.
 6. **The drift.** The push of moving air on a surface is ½ρ*v*². With air at 1.2 kg/m³ and 0.1 m/s that is 0.5 × 1.2 × 0.01 = 0.006 pascals. On a crown that shows 50 m² to the air it is about a third of a newton, the weight of a few grams. For the sum only, a reach 40 m wide and 30 m to the roof would pass 40 × 30 × 0.1 = 120 cubic metres a second. No width or height is given on any page, and none is given by this.
 7. **Water in a soil.** 1 ÷ 0.38 = 2.63. A soil in which water climbs 0.5 m above standing water on Earth would lift it 1.3 m here, which is more than the 0.8 m of the far end and less than the 2.0 m of the lock end.
-8. **The soil.** 2.0 ÷ 0.8 = 2.5. If roots deepen at a steady rate, the lock end's roots reached the floor two and a half times as late as the far end's. No ring is put on either.
+8. **The soil.** 2.0 ÷ 0.8 = 2.5. The lock end's soil is two and a half times as deep, so a smaller share of an oak's roots is in the floor there. Oak roots reach either depth within a few decades, so the pace is one of dose and not of arrival, and no ring is put on either. (Corrected 1 January 2027; it also means that the design no longer rests on check 21.)
 9. **The reading.** 68 + 23 + 9 = 100.
 10. **The board.** Five members; three make an answer.
 
@@ -692,3 +694,17 @@ Read in full on Opus the same evening, against the treatment and `src/lore/stand
 1. *Could the organism's own genes date its arrival?* A strain that came in 2790 and spread from one end would leave a different pattern from one present everywhere since 2656. The file's answer is partial: living soil from the same gardens went in at the planting, so an old and a new arrival may be the same strain. The drafter needs that said once.
 2. *Could the salts be read ring by ring in the stem?* The likely answer is that dissolved salts move between rings in living sapwood, so they do not keep a date. Not looked up. It belongs beside check 21.
 3. *Does sunlight on the crowns stir the air?* The warm roof caps the air above, but a crown in sunlight warms the air round it. Check 24 should cover a sunlit canopy as well as the roof and the floor.
+
+---
+
+## Second read (1 January 2027)
+
+Dermot, 1 January 2027: *"Start the read"*. Opus 5.6 and Fable 5.2 each read the file and the treatment separately, and the two were then compared. Every finding below was checked against the text before it was acted on.
+
+**The choices.** 3 is settled at (a), above. 1 and 2 go to him. In 1 both readers prefer (a) to (b), and neither will settle about 700 words in her voice at the climax for him. In 2 both lean to (a), and it is new canon on how Mars governs itself.
+
+**Put to him as well:** the board's question and the reading's 68, 23 and 9 (*Settled here*, 11), since it is printed wording about what a whole people believes.
+
+**Repaired in place.** The council's vote is no longer dated, by the sentence in section 4 or by a board at the first walk. The fallen oak died in the spring of ring 90. The ground line paces by dose and not by when roots arrived. Four lines of the finding: the map, the log, *more of each at the dying end*, and both delays given together.
+
+**For the drafter.** *The organisms' genes* would date an arrival and not a cause, and both lines have organisms at both ends. *Salts read ring by ring in the stem:* all seven thin rings are young wood in which dissolved salts are likely to move from ring to ring; not looked up, and it should be before Episode 3. *Sunlit crowns stirring the air* (check 24) is still open. The ground line rests on *the floor's salts* in general, since bacteria in a wet soil would break some of them down. The claim about seedlings stays with the oaks and says nothing of birch or alder.
