@@ -276,9 +276,9 @@ the 21 December triage left.
 
 ---
 
-## *Second Doses*: the last paragraph is later than the entry's own day — `src/codex/second-doses.md`, 1 January 2027 — RAISED by the daily flaw check (Opus); not ruled
+## *Second Doses*: the last paragraph is later than the entry's own day — `src/codex/second-doses.md`, 1 January 2027 — RAISED by the daily flaw check (Opus); RULED 1 January 2027, *"Approved"* (`origin: accepted`), (a)
 
-**Not a block.** The piece is published and nothing in it has been changed. The options below are proposals only (`origin: recommendation`).
+**Ruled and applied.** He was shown the three options with (a) recommended, and answered *"Approved"*. The line now stands above the last paragraph. Nothing is open here.
 
 **What he has said that bears on it.** 1 January 2027, *"Publish both"*, with every choice at (a). Choice 5 of `intake-2026-12-31-second-doses.md` kept this ending: the choir in the garden's bay, and the author not shown there. The intake does not mention the timing. **Why:** no reason recorded.
 

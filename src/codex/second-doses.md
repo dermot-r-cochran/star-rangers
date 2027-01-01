@@ -50,6 +50,8 @@ No test would have told me, nine years ago. The garden's drawings were better th
 
 The likeness stops in two places. A body has no choice in what it keeps, and answers to nobody for it. I can take mine out and ask what it is evidence of. It is evidence that one man once used one sentence, and of nothing about a woman from the nitrogen dock. And he is not a virus. A virus chooses nothing. He chose this more than once, and he can stop. The entry says that the person who carries such a pattern is not the pattern, as a patient is not the illness, and a later note under [The Borrowed Silhouette](/star-rangers/codex/the-borrowed-silhouette/) says that any of them may put it down. I am told he has. I would have no way to tell, and I notice that I hope it is true.
 
+*Added under the same entry, later:*
+
 The choir had its first name from a keeper at the air plant, and has thirty since. It practises on rest days in the weavers' bay, which is the bay the garden was enrolled to.
 
 — *Thora Wekesa, medic.*
