@@ -90,7 +90,7 @@ In the summer Field Officer [Zoe Smith](/star-rangers/characters/zoe-smith/) was
 
 The order does not say where Smith was ([A Hatch Shut (S09E04C01)](/star-rangers/seasons/s09/e04/s09e04c01/)).
 
-Engineers came first in the spring. On the sixteenth day of Deputy Officer [Iklix Varn](/star-rangers/characters/iklix-varn/)'s posting to the watch, the Starwarden sent two from the oversight, a senior and a junior, on the watch's request. On the twenty-sixth day two engineers of the Corps' Engineering Corps came from the oversight for the joint inspection of approach mount three: one human and one [Chthonari](/star-rangers/lore/chthonari/). They stood under the dock ring at Orbital Five-O's invitation, beside two of Eden's own engineers. The Chthonari engineer stood on the mount for the length of a long breath and struck the answer into the plating. The human engineer read it off a slate to the habitat's two:
+Engineers came first in the spring. On the sixteenth day of Deputy Officer [Iklix Varn](/star-rangers/characters/iklix-varn/)'s posting to the watch, the Starwarden sent two from the oversight, a senior and a junior, on the watch's request. On the twenty-sixth day two engineers of the Corps' Engineering Corps came from the oversight for the joint inspection of approach mount three: one human and one [Chthonari](/star-rangers/lore/chthonari/). They stood under [the dock ring](/star-rangers/lore/eden-dock-ring/) at Orbital Five-O's invitation, beside two of Eden's own engineers. The Chthonari engineer stood on the mount for the length of a long breath and struck the answer into the plating. The human engineer read it off a slate to the habitat's two:
 
 > "Root. Under the original skin. Not the new work."
 

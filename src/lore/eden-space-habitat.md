@@ -72,3 +72,5 @@ Who may come to live at Eden is the habitat's own decision, made on its civil si
 The route is now mapped, [monitored](/star-rangers/lore/eden-fold-approach-watch/), and named: the Eden Passage.
 
 *Patience First* was found in 2732 UCSD. The crew were alive. The classified record contains the full account. Publicly, only this is stated: they were found by entities who were not human, not [Krenyi](/star-rangers/lore/krenyi/), and not mechanical—and who had been waiting for someone to arrive.
+
+See also: [Eden's Dock Ring](/star-rangers/lore/eden-dock-ring/).
