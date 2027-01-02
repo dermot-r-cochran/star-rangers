@@ -276,6 +276,16 @@ the 21 December triage left.
 
 ---
 
+## Where Eden's hulls berth: the hub or the ring — `intake-2027-01-02-eden-dock-ring.md` (seam 1), 2 January 2027 — RAISED by Fable while gathering the lore page; RULED 2 January 2027, *"as recommended for where Eden's hulls berth too"* (`origin: accepted`), (a): it stays unstated until a picture or a chapter needs it
+
+**Not a block.** The page *Eden's Dock Ring* (`src/lore/eden-dock-ring.md`) is published with the point marked as a thing the record does not hold. The Ring-Rail page and the spoke-car glossary entry put docking at Eden's low-gravity hub; the chapters of Seasons 4 and 10 give the dock ring a deck that crews walk, with a gallery above it. No published page changes.
+
+- (a) **Ruled: leave it unstated.** If a picture needs it first, it goes through `starship-design.md`, which already holds *How the hull lay at Eden* as open.
+- (b) Not taken: two places, the hub for hulls arriving from outside and the ring for tugs and refit.
+- (c) Not taken: change the two published pages so that docking is at the ring.
+
+---
+
 ## Season 26: the eight designs owed before Episode 1 — `design-2026-12-31-stand-one-eight-designs.md`, 31 December 2026 — DESIGNED by Fable on the rulings of 30 December 2026; RULED 1 January 2027, (a) on all three
 
 Drafted on his ruling of 30 December 2026 on the season's eight choices, verbatim *"All as recommended"* (`origin: accepted`), which made eight designs the next step. The file holds the lock's books and the entries the season reads, the alders of 2790 among them; the made soil, what is under it, and the floor's salts and the stain in the wood, each named for the checks and unnamed in the chapters; the envelope, how its plant can push a weak, borrowed and brief drift, and what Joss fears from it; the Stand One Board and the two votes of Mars; the keeping walk and the visitors' days; the fallen oak and the pit, with a table that reads every piece of evidence both ways; the finding in its final words; and Joss Averill, Runa Catterick and Emre Fallowfield as design notes. Story bible only: no chapter, no page under `src/` or `lib/`, no thread registration and no image prompt. The rest is `origin: extension`, and the one new name, every date, depth and figure and the three pieces of printed wording are chosen, not ruled. None of the season's eight ruled choices is reopened. **Read again on 1 January 2027 by Opus and by Fable separately: choice 3 is settled at (a) under his rule of that day, *"I will approve as recommended if and when you and Fable high confidence in the decision"*; 1 and 2, and the reading's figures, were put to him in chat and **RULED the same day, verbatim *"All as recommended"*** (`origin: accepted`): (a) on both, and 68, 23 and 9 kept. Flaws repaired in the file (*Second read*).** **Thirty checks of botany, pathology, soil chemistry, air handling and physics are listed in the file, each with its working and a source from memory.** Basis and cost for each option are in the file.
