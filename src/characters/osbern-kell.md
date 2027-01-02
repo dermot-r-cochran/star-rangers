@@ -12,7 +12,7 @@ tags: [human, five-islands, reciters, kalenjar, ostrel, young-adult]
 description: "A reciter of the court's chronicle, seventy-three, living at Kalenjar on Ostrel, who took the line given in Pellam's time from the girl who carried it, and climbed the Abbey's steps to have it looked for."
 ---
 
-Osbern Kell is a reciter: one of the people by whom the court of the [Kingdom of the Five Islands](/star-rangers/lore/planets/kingdom-of-the-five-islands/) keeps its chronicle of descent and deed, which is kept by being said. He is seventy-three, lives at Kalenjar on Ostrel, and has been saying the chronicle for fifty-one years.
+Osbern Kell is a reciter: one of the people by whom the court of the [Kingdom of the Five Islands](/star-rangers/lore/planets/kingdom-of-the-five-islands/) keeps its chronicle of descent and deed, which is kept by being said. He is seventy-three, lives at Kalenjar on [Ostrel](/star-rangers/lore/ostrel/), and has been saying the chronicle for fifty-one years.
 
 ## What the Record Holds
 

@@ -1,0 +1,3 @@
+### Added
+
+- **Season 26, *There Were to Be Others*, opens with *Walked, Lock to End*** (`src/seasons/s26/`, `src/threads/stand-one/`, `lib/storyline-threads.js`, `lib/editions.js`, `lib/season-backs/s26.md`, `src/tiers/index.md`, `story-bible/scene-draft-2027-01-01-walked-lock-to-end.md`, 2027-01-02, drafted by Fable, placed by Opus). S26E01C01 is published unchanged on a new general-tier thread, *Stand One*, at Dermot's *"Publish as recommended"*. Three botanical points were checked first, and no line changed. The page introductions, description and canon facts are chosen, not ruled. No picture yet. `origin: accepted`.

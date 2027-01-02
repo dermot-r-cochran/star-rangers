@@ -1,0 +1,3 @@
+### Added
+
+- **A lore page for Eden's dock ring** (`src/lore/eden-dock-ring.md`, 2027-01-02, Fable; `origin: extension`, of the 15 December 2026 direction on new locations). It gathers what the chapters say of the deck and its working customs: the berths and clamps, the dock master's log and rota, the gallery, the bonded hall and the structure underneath. It gives no count of berths and no size, does not say what the transient of 2826 was, and does not join the *docking ring* of the earliest chapters to it. The Eden habitat page and the three office pages gain one link each. No picture is made. The basis, the chosen-not-ruled list and the seams are in `story-bible/intake-2027-01-02-eden-dock-ring.md`.

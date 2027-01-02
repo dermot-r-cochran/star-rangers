@@ -1,0 +1,1 @@
+- **Lore follows the measurements, the Codex follows beliefs** (story bible and `CLAUDE.md` only, 2027-01-02; `story-bible/intake-2027-01-02-lore-measures-codex-believes.md`, origin: his): in general, and except that the Institute always follows the measurements. No page changes.

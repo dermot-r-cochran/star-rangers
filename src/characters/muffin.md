@@ -31,7 +31,7 @@ Muffin was entered on Eden's hazard register as a **lamb-mask**: Class III, non-
 Class III meant no goals beyond the immediate feed, no learning, no preferences. What the log holds instead:
 
 - **It learns a door.** When the galley's warm-air vent was rerouted during a refit, Muffin was at the new outlet inside two days, having tried three wrong ones first. Instinct does not try three wrong ones first.
-- **It has favourites.** There is one cook it waits for, whose shift it anticipates by roughly a quarter hour, and from whom it has never once accepted anything. See [A Quarter To (S02E10C02)](/star-rangers/seasons/s02/e10/s02e10c02/).
+- **It has favourites.** There is one cook it waits for, whose shift it anticipates by roughly a quarter hour, and from whom it has never once accepted anything. See [Odell Marwa](/star-rangers/characters/odell-marwa/) and [A Quarter To (S02E10C02)](/star-rangers/seasons/s02/e10/s02e10c02/).
 - **It gets bored.** The handouts on the galley approach fell off over the summer as the deck's newer staff rotated in already in the habit and less inclined to make a fuss of it, and Muffin's attendance fell off with them — not to a better source of food, but to the laundry, where it did nothing for eleven days and then came back.
 - **It knows who is not going to work.** See below.
 

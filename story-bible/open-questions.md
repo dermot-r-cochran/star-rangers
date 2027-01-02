@@ -276,7 +276,9 @@ the 21 December triage left.
 
 ---
 
-## S26E01C01, *Walked, Lock to End* — `scene-draft-2027-01-01-walked-lock-to-end.md`, 1 January 2027 — DRAFTED by Fable on the rulings of 30 December 2026 and 1 January 2027; HELD, not ruled
+## S26E01C01, *Walked, Lock to End* — `scene-draft-2027-01-01-walked-lock-to-end.md`, 1 January 2027 — DRAFTED by Fable on the rulings of 30 December 2026 and 1 January 2027; PUBLISHED 2 January 2027 as S26E01C01, *"Publish as recommended"*, (a) on all five
+
+**RULED and PUBLISHED 2 January 2027** (`origin: accepted`). He was shown the whole chapter in chat on 2 January 2027, with its five choices, and answered, verbatim, *"Publish as recommended"*, and then *"Check the science please"*: (a) on all five choices, and the chapter published unchanged. The science is recorded at the head of the draft file. The paragraphs below are as first written.
 
 **HELD, not ruled.** Drafted on 1 January 2027 (`origin: accepted` for what it rests on: the premise and the eight ruled choices of the treatment, *"All as recommended"*, 30 December 2026, and the ruled choices of the eight designs, *"All as recommended"*, 1 January 2027). No word of his asked for it by name, and he reads the draft before anything is published. Story bible only: no chapter file, nothing under `src/` or `lib/`, no thread registration, no character page and no image prompt. Everything the draft adds is `origin: extension`, chosen and not ruled.
 
@@ -291,6 +293,16 @@ the 21 December triage left.
 5. **Whether it stands as S26E01C01:** (a) it stands as drafted, to be published at his word once Opus has recomputed the figures and written the front matter and the registry line; (b) it stands and waits for Episode 2; (c) it is redrafted to a direction of his.
 
 **Flagged in the file:** no figure has been checked by Opus; the position on 20 October 2826 is worked from the treatment's sums as one thirty-second of the reach for the bare crowns and three sixteenths for the thin rings, with the oaks of the second thirty-second shown leafing low and bare at the top, which is a reading; the first page's words are printed wording that Episode 3 and the finding must agree with; a member is new to the board, which implies a seating that no file dates; that pollen is seen to fall, that oak catkins are shedding a week after leaf-out and that the roof as the warm side keeps sunlit crowns still are unchecked; when Joss Averill learns the ring date is left to Episode 3. **Not run:** the counter-critic and a panel read. Both critic passes were the drafter's own.
+
+---
+
+## Where Eden's hulls berth: the hub or the ring — `intake-2027-01-02-eden-dock-ring.md` (seam 1), 2 January 2027 — RAISED by Fable while gathering the lore page; RULED 2 January 2027, *"as recommended for where Eden's hulls berth too"* (`origin: accepted`), (a): it stays unstated until a picture or a chapter needs it
+
+**Not a block.** The page *Eden's Dock Ring* (`src/lore/eden-dock-ring.md`) is published with the point marked as a thing the record does not hold. The Ring-Rail page and the spoke-car glossary entry put docking at Eden's low-gravity hub; the chapters of Seasons 4 and 10 give the dock ring a deck that crews walk, with a gallery above it. No published page changes.
+
+- (a) **Ruled: leave it unstated.** If a picture needs it first, it goes through `starship-design.md`, which already holds *How the hull lay at Eden* as open.
+- (b) Not taken: two places, the hub for hulls arriving from outside and the ring for tugs and refit.
+- (c) Not taken: change the two published pages so that docking is at the ring.
 
 ---
 
@@ -315,6 +327,22 @@ Drafted on his ruling of 30 December 2026 on the season's eight choices, verbati
 - (a) **Recommended: mark the paragraph as added later.** One short line goes above it, *"Added under the same entry, later:"*, with no date. The ending he chose stands word for word, and the character page stays true of the entry itself.
 - (b) Move the day. The note is then written some weeks after the request, so *this morning*, *this afternoon* and *today* change, and so does the character page's *that day*. This moves more, and it goes against the day-book's own rule.
 - (c) Leave it. A reader may take the last paragraph as a later addition without being told.
+
+## Ostrel: where the delegation's linguist takes the boat from Kalenjar — `intake-2027-01-01-ostrel.md`, 1 January 2027 — RAISED by Fable while gathering the lore page; not ruled
+
+**Not a block.** The page *Ostrel* (`src/lore/ostrel.md`) says that a boat from Kalenjar has put her ashore on Aduine, and marks the point absent. `origin: extension` for the page; the options below are proposals only (`origin: recommendation`). The other twelve seams, and everything chosen, are in the intake.
+
+**What he has said that bears on it.** Nothing was found in which he speaks of how the delegation's officers cross, or of where the Kalenjar boat calls. `five-islands-treatment.md` has la Chapelle *"work the Accounting three days a week"* and the delegation hold *"a single standing delegation on Vellamar"*. **Why:** no reason recorded.
+
+**1. Where she boards.** The delegation's compound is on Vellamar. La Chapelle writes *"at the compound, under the lamp"* the night before a day at the Abbey (S13E04C01). The boat that puts her on Aduine is *"the boat from Kalenjar"* in S13E02C01, S13E04C01 and S13E08C02. No chapter says where she boards, or that the boat calls at Vellamar.
+
+- (a) **Recommended: leave it marked absent.** *The boat from Kalenjar* can be read as the boat that works out of Kalenjar, wherever it calls. It contradicts nothing.
+- (b) The Kalenjar boat calls at Vellamar on its way to Aduine. One sentence on the page. It would make Kalenjar's boat the ordinary carrier between all three islands, which no chapter says.
+- (c) She lodges at Kalenjar before her days at the Abbey. It contradicts *"She read what she had written the night before, at the compound"* unless that night is an earlier one, and it puts an officer of the delegation on Ostrel, which the court's single standing permission does not cover.
+
+**Also owed, not a decision:** a picture of the page's own (it borrows the frame of S13E03C01), and an Opus read of its figures and quotations.
+
+---
 
 ## The Castle on Krilzat: which of two doors is the keep's one door — `intake-2027-01-01-castle-on-krilzat.md`, 1 January 2027 — RAISED by Fable while gathering the lore page; not ruled
 
