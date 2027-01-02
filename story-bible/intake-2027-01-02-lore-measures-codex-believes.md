@@ -1,6 +1,6 @@
 # Intake, 2 January 2027: lore follows the measurements, the Codex follows beliefs
 
-Story bible only. No published page changes, and nothing here is open for a ruling.
+The first ruling is story bible only. The addendum below adds two passages to `src/lore/the-institute.md`.
 
 ## His direction
 
@@ -28,3 +28,24 @@ Then, asked whether to record it here as his ruling: *"Record it"*.
 - *In general* is kept. A lore page may still report what people believe, if it says whose belief it is, as the Quern page does.
 - Following the measurements does not make an Institute paper canon, or right. Its explanation can still be wrong, as with any Codex source.
 - It guides new pages. No existing page was checked against it or is to be rewritten for it.
+
+## Addendum, the same day: People Studies, and the Fellowship
+
+**origin: his.** Verbatim, on Claude calling the Institute's silence on meaning a blind spot (*disciple* read as *discipline*):
+
+> Is that really a blind spot or a discipline? The Institute also covers "humanities" or the equivalent.
+
+and, naming it (*Sciene* read as *Science*):
+
+> "People Science" or "People Studies", for example.
+
+**origin: accepted.** *"Do both"*, to *People Studies* as the name, recommended beside *People Science* and *Peoples Studies*, and to these two points:
+
+1. For the Institute, testimony, texts and customs are evidence, as instrument readings are. Its silence on meaning is a discipline and not a blind spot.
+2. A faculty of People Studies on the Institute's page, the first of its faculties to be named.
+
+**origin: his.** The same day, verbatim:
+
+> I suppose The Institute is almost a foil or contrast for the Fellowship of Light, but they do respect each other as friends with different opinions.
+
+**Chosen, not ruled.** The wording of both passages. That the faculty tests any part of a belief that can be observed, which is what *Three Claims Concerning the Dead* does. That each trusts the other to report a witness in full. The page does not say that the comparative testimony unit or the Comparative Records fellowship belongs to the faculty; neither has a faculty on record.
