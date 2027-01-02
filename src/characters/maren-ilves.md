@@ -35,4 +35,4 @@ The record gives Ilves no species, no age, no world and no career outside paper 
 - [Three Claims Concerning the Dead, Considered Separately](/star-rangers/codex/three-claims-concerning-the-dead/)
 - [The Institute](/star-rangers/lore/the-institute/), and [A Material Account of the Dock Seven Event](/star-rangers/codex/dock-seven-material-account/), the paper whose number precedes this one
 - [The Cosmic Limitation on Evil](/star-rangers/codex/cosmic-limitation-on-evil/), accepted as a finding and declined as an explanation
-- [Ausma Reihl](/star-rangers/characters/ausma-reihl/) and [Ilsabet Corren](/star-rangers/characters/ilsabet-corren/), the Institute's other authors on the record
+- [Ausma Reihl](/star-rangers/characters/ausma-reihl/), [Ilsabet Corren](/star-rangers/characters/ilsabet-corren/) and [Oren Halsey](/star-rangers/characters/oren-halsey/), other Institute authors on the record
