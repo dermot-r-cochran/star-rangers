@@ -4,6 +4,9 @@ title: "When in Doubt"
 date: "2027-01-02"
 description: "Walking the line between hard fantasy and hard science fiction: what the two share in logic and mathematics, why this story leans towards science when it is unsure, and why speculative fiction is perhaps too broad a name for it."
 tags: [craft, editorial, genre]
+image: "when-in-doubt.jpg"
+image_alt: "Two large soap bubbles joining against dark trees, one deep violet and blue with a line of trees reflected in it, the other folded and gold, both marbled with fine swirls of colour"
+image_caption: "Thin Film, Wicklow, Ireland, 2025"
 ---
 
 *A statement of how the work is made, written for readers who study the writing.*
@@ -45,3 +48,7 @@ It leaves room for belief. In general, the [lore](/star-rangers/lore/) follows t
 So when a measurement and a belief both fit, the reader is not told which of them is true. The reader is told who is speaking.
 
 The leaning settles how things work. It does not settle what they are worth. A vow is not weaker for having no instrument that can read it, and a prayer is not explained by the hour at which it was said. Fantasy has always known how to take such things seriously, and that is what I would like to bring back with me from its side of the line.
+
+## The photograph
+
+Two soap bubbles sharing a wall, on a summer morning at Powerscourt. The colour depends on how thick the film is, which can be measured. It is no less lovely for that.
