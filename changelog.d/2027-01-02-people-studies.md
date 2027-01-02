@@ -1,0 +1,1 @@
+- **People Studies, and friends who disagree** (`src/lore/the-institute.md`, 2027-01-02; `story-bible/intake-2027-01-02-lore-measures-codex-believes.md`, addendum; origin: accepted and his): the Institute has a faculty of People Studies, covering every people by testimony, texts and customs, and it and the Fellowship of Light are friends with different opinions.
