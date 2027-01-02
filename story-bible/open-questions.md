@@ -276,6 +276,25 @@ the 21 December triage left.
 
 ---
 
+## S26E02C01, *Everything Living* — `scene-draft-2027-01-02-everything-living.md`, 2 January 2027 — DRAFTED by Fable on the rulings of 30 December 2026, 1 January 2027 and 2 January 2027; HELD for his reading; six choices open, each with a recommended (a)
+
+**HELD, not ruled.** Drafted on 2 January 2027 (`origin: accepted` for what it rests on: the treatment's eight ruled choices, *"All as recommended"*, 30 December 2026; the ruled designs, *"All as recommended"*, 1 January 2027; and the published S26E01C01, *"Publish as recommended"*, 2 January 2027). No word of his asked for it by name, and he reads the draft before anything is published. Story bible only: no chapter file, nothing under `src/` or `lib/`, no character page, no thread edit and no image prompt. Everything the draft adds is `origin: extension`, chosen and not ruled.
+
+**What it holds.** Part A, three scenes, 2,263 words, with viewpoints for Runa Catterick and Edda Fernhaugh: 5, 26 and 27 January 2827 UCSD. An archivist of the civic record comes to read the lock's ten books, and is made to enter her own loaf before she reads. Three weeks on she finds alders carried in for the far end on 9 September 2790, in their own soil, from a garden in the domes. The ecologist puts the entry on her map and does not prefer it. The archivist writes home that she has found where it came in, and starts on the 2780s. Part B, notes: how the reader is shown what the ecologist holds, what it would make canon, what is chosen, the figures with their working, what is planted, how each bound is kept, clashes found, and what was not checked.
+
+**The six choices, each with a recommended (a),** with basis and cost in the file:
+
+1. **How the reader is shown what she holds:** (a) said as a fact in her own blocks, as Episode 1 has it, overheard in Runa Catterick's, and never judged; (b) unsaid in her blocks; (c) she comes near to offering it and does not.
+2. **Whether anyone asks her about the rings:** (a) nobody asks, and Runa Catterick takes 2824 from the crowns herself; (b) she asks which years the first page means and is told that nothing on the rings is filed; (c) she asks Joss Averill.
+3. **The entry's particulars:** (a) 9 September 2790, forty trees, the garden named in the book and not in the chapter, and the same garden in Book 1; (b) the year and the ring only; (c) as (a), without the garden in Book 1.
+4. **What she says aloud at the far end, and the old alders in the log:** (a) that the alders are sound, that the garden is in the first book, and whether the book says why alders were wanted there, with old alders taken down at that end in the wood's log; (b) she marks the map and asks for the other seven books, and no more; (c) as (a), without the log.
+5. **The letter:** (a) three short paragraphs printed, with *"I have found where it came in"*, read against her index before it is sent; (b) reported and not quoted; (c) words of his.
+6. **Whether it stands as S26E02C01:** (a) it stands as drafted, to be published at his word once Opus has recomputed the figures; (b) it stands and waits for Episode 3; (c) it is redrafted to a direction of his.
+
+**Flagged in the file:** no figure has been checked by Opus; her reason for not giving the ring is now printed in a second form, and one pair of sentences in her second block is the nearest the chapter comes to the theme said aloud; the core book, the old alders in the log, the day and the count of the entry and the table in the inner room are new; the ring column is taken to turn with the book, at the walk; whether three weeks is enough for two books with every seal checked is unsure. **Not run:** the benevolent-critic and counter-critic as separate passes, and a panel read. The critic passes were the drafter's own.
+
+---
+
 ## S26E01C01, *Walked, Lock to End* — `scene-draft-2027-01-01-walked-lock-to-end.md`, 1 January 2027 — DRAFTED by Fable on the rulings of 30 December 2026 and 1 January 2027; PUBLISHED 2 January 2027 as S26E01C01, *"Publish as recommended"*, (a) on all five
 
 **RULED and PUBLISHED 2 January 2027** (`origin: accepted`). He was shown the whole chapter in chat on 2 January 2027, with its five choices, and answered, verbatim, *"Publish as recommended"*, and then *"Check the science please"*: (a) on all five choices, and the chapter published unchanged. The science is recorded at the head of the draft file. The paragraphs below are as first written.
