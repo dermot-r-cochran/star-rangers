@@ -1,0 +1,1 @@
+- **A photograph for *When in Doubt*** (`src/journal/when-in-doubt.md`, `src/images/journal/when-in-doubt.jpg`, 2027-01-02): Dermot's *Thin Film*, two soap bubbles sharing a wall, with three lines on it at the close (his *"Add Thin Film"*).
