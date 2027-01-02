@@ -461,6 +461,23 @@ test("venice is an ungated general-tier thread: the general and contemplative ti
   }
 });
 
+test("stand-one is an ungated general-tier thread: the general and contemplative tiers carry it, the rungs below do not", () => {
+  // Dermot, 2026-12-30 ("All as recommended" on
+  // story-bible/stand-one-season-treatment.md, choice 4).
+  const { STORYLINE_THREADS } = require("../lib/storyline-threads");
+  const thread = STORYLINE_THREADS.find((t) => t.id === "stand-one");
+  assert.ok(thread, "the thread is registered");
+  assert.equal(thread.tier, undefined, "church-space stays the only gated thread");
+  assert.deepEqual(thread.seasons, [26]);
+  assert.ok(TIERS.general.threads.includes("stand-one"));
+  assert.ok(TIERS.contemplative.threads.includes("stand-one"), "the contemplative tier inherits it");
+  assert.ok(!TIERS["young-adult"].threads.includes("stand-one"));
+  assert.ok(!TIERS.children.threads.includes("stand-one"));
+  for (const id of ["starquest", "young-star-rangers", "pets", "the-told"]) {
+    assert.ok(!editionFor(id).threads.includes("stand-one"), `${id} keeps its own face`);
+  }
+});
+
 test("five-islands is seated young-adult and listed on the general tier, so no young-adult face gains it by accident", () => {
   // Dermot, 2026-09-19 ("young adult, listed on the general tier") and
   // 2026-10-10 ("Approved"): Season 13 sits on the young-adult rung of

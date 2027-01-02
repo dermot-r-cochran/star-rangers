@@ -276,6 +276,26 @@ the 21 December triage left.
 
 ---
 
+## S26E01C01, *Walked, Lock to End* — `scene-draft-2027-01-01-walked-lock-to-end.md`, 1 January 2027 — DRAFTED by Fable on the rulings of 30 December 2026 and 1 January 2027; PUBLISHED 2 January 2027 as S26E01C01, *"Publish as recommended"*, (a) on all five
+
+**RULED and PUBLISHED 2 January 2027** (`origin: accepted`). He was shown the whole chapter in chat on 2 January 2027, with its five choices, and answered, verbatim, *"Publish as recommended"*, and then *"Check the science please"*: (a) on all five choices, and the chapter published unchanged. The science is recorded at the head of the draft file. The paragraphs below are as first written.
+
+**HELD, not ruled.** Drafted on 1 January 2027 (`origin: accepted` for what it rests on: the premise and the eight ruled choices of the treatment, *"All as recommended"*, 30 December 2026, and the ruled choices of the eight designs, *"All as recommended"*, 1 January 2027). No word of his asked for it by name, and he reads the draft before anything is published. Story bible only: no chapter file, nothing under `src/` or `lib/`, no thread registration, no character page and no image prompt. Everything the draft adds is `origin: extension`, chosen and not ruled.
+
+**What it holds.** Part A, three scenes, 2,178 words, with viewpoints for Joss Averill and Edda Fernhaugh: 20 October 2826 UCSD, the ninety-first keeping walk of Stand One. The keeper calls the day and opens the tenth book of the lock. The catkins are out and the pollen falls straight down. The walk ends under bare crowns. A member new to the board asks her what he should say it is, and she says what she can show: where it is, since when, and that it is not thirst. Asked how fast, she answers from the crowns only. She reads the first page of her file aloud, unasked, and the keeper enters the line, *Walked, lock to end. Kept.* Part B, notes: what it would make canon, what is chosen, the figures with their working, what is planted for later episodes, how each bound is kept, clashes found, what the critic passes changed, and what was not checked.
+
+**The five choices, each with a recommended (a),** with basis and cost in the file:
+
+1. **Whether the reader can see, in this chapter, that she holds the ring date:** (a) here, in her own block, as a fact and with no judgement on it; (b) only a place where it can be noticed as not said, with the rest in Episode 2; (c) half, with what the cores hold kept for Episode 2.
+2. **Who asks her what he should say it is:** (a) a member new to the board, unnamed, with Emre Fallowfield named and present; (b) Fallowfield; (c) an unnamed member of long standing.
+3. **The first page, its words and who reads it:** (a) as drafted, one paragraph of 89 words read by her from a copy; (b) read and not quoted; (c) words of his.
+4. **Whether she said *thirst* to the board, aloud, at the ninetieth walk:** (a) she did, and four of the present five heard her; (b) it was only in her file and in the order to raise the water; (c) she said it, and the chapter does not say where the word went.
+5. **Whether it stands as S26E01C01:** (a) it stands as drafted, to be published at his word once Opus has recomputed the figures and written the front matter and the registry line; (b) it stands and waits for Episode 2; (c) it is redrafted to a direction of his.
+
+**Flagged in the file:** no figure has been checked by Opus; the position on 20 October 2826 is worked from the treatment's sums as one thirty-second of the reach for the bare crowns and three sixteenths for the thin rings, with the oaks of the second thirty-second shown leafing low and bare at the top, which is a reading; the first page's words are printed wording that Episode 3 and the finding must agree with; a member is new to the board, which implies a seating that no file dates; that pollen is seen to fall, that oak catkins are shedding a week after leaf-out and that the roof as the warm side keeps sunlit crowns still are unchecked; when Joss Averill learns the ring date is left to Episode 3. **Not run:** the counter-critic and a panel read. Both critic passes were the drafter's own.
+
+---
+
 ## Where Eden's hulls berth: the hub or the ring — `intake-2027-01-02-eden-dock-ring.md` (seam 1), 2 January 2027 — RAISED by Fable while gathering the lore page; RULED 2 January 2027, *"as recommended for where Eden's hulls berth too"* (`origin: accepted`), (a): it stays unstated until a picture or a chapter needs it
 
 **Not a block.** The page *Eden's Dock Ring* (`src/lore/eden-dock-ring.md`) is published with the point marked as a thing the record does not hold. The Ring-Rail page and the spoke-car glossary entry put docking at Eden's low-gravity hub; the chapters of Seasons 4 and 10 give the dock ring a deck that crews walk, with a gallery above it. No published page changes.
