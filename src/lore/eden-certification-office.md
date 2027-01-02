@@ -14,7 +14,7 @@ A certification answers what it was asked. In the spring of 2828 UCSD the rest w
 
 The **Certification Office** is the office on the Compact side of [Eden Space Habitat](/star-rangers/lore/eden-space-habitat/)'s ring where the habitat certifies structural work and files the record. Eden's civil administration runs under the [Orbital Habitats Compact](/star-rangers/lore/orbital-habitats-compact/), and the ring is the habitat's own to certify. The office is two hundred metres further round the ring from the compartment where the Star Rangers' [fold-approach watch](/star-rangers/lore/eden-fold-approach-watch/) stands its shift. Past it on the Compact side, in a corridor, is the room the Compact lends [Orbital Five-O](/star-rangers/characters/kai-larsen/).
 
-The record follows the office through one year, 2828 UCSD, and through the papers of one member of the dock ring, approach mount three. Everything on this page is the office as those papers show it.
+The record follows the office through one year, 2828 UCSD, and through the papers of one member of [the dock ring](/star-rangers/lore/eden-dock-ring/), approach mount three. Everything on this page is the office as those papers show it.
 
 ## The Counter and the Wall
 

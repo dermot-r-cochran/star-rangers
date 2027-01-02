@@ -104,6 +104,7 @@ const NOT_NAMED_ACCEPTED = {
   "lore/compact-administration.md": "S04E00C01 (What It Did Not Say) sets its second scene at Compact Administration and is the first chapter headed with that name; its prose never says the name, which is in its location line, and the first chapter whose prose says it is S10E07C01 (story-bible/intake-2026-12-29-compact-administration.md, Chosen, not ruled).",
   "lore/eden-detective-bureau.md": "S02E01C01 (The Desk That Called First) opens at the bureau's side door and establishes it; its prose says only *the bureau*, and the name is in its location line, *Eden Space Habitat, Detective Bureau* (story-bible/intake-2026-12-30-eden-detective-bureau.md).",
   "lore/the-castle-on-krilzat.md": "S13E01C01 (The Names Go By) is set at the Castle and establishes it; its prose says *the Castle* and *Krilzat* and never joins the two, and the joined form is in its first canon_facts line (story-bible/intake-2027-01-01-castle-on-krilzat.md, Chosen, not ruled).",
+  "lore/eden-dock-ring.md": "S01E00C06 (The Time the Study Needs) sets a scene in a common room under the ring and is the first chapter whose prose says *dock ring*; it says *a dock ring* and *the ring*, never the possessive of the page's title, which the chapters first use in S04E02C01 (story-bible/intake-2027-01-02-eden-dock-ring.md, Chosen, not ruled).",
 };
 
 const ROOT = path.join(__dirname, "..");
